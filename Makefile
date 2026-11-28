@@ -173,7 +173,8 @@ $(BUILD_DIR)/%.o: %.c $(BUILD_DIR)/%.d
 	@echo "CC $<"
 	@$(CPP) $(CPPFLAGS) $< | $(CC1) $(CFLAGS) -o $(BUILD_DIR)/$*.s
 	@tools/scripts/align_sections.sh $(BUILD_DIR)/$*.s
-	@$(AS) $(ASFLAGS) $(BUILD_DIR)/$*.s -o $@ 
+	@$(AS) $(ASFLAGS) $(BUILD_DIR)/$*.s -o $@
+	@python3 tools/scripts/lower_section_align.py $@
 
 # C++ dependency file
 $(BUILD_DIR)/%.d: %.cc
@@ -189,6 +190,7 @@ $(BUILD_DIR)/%.o: %.cc $(BUILD_DIR)/%.d
 	@$(CPP) $(CPPFLAGS) $< | ($(CC1PLUS) $(CXXFLAGS) -o $(BUILD_DIR)/$*.s || false)
 	@tools/scripts/align_sections.sh $(BUILD_DIR)/$*.s
 	@$(AS) $(ASFLAGS) $(BUILD_DIR)/$*.s -o $@
+	@python3 tools/scripts/lower_section_align.py $@
 
 # ASM dependency file (dummy, generated with the object)
 $(BUILD_DIR)/%.d: $(BUILD_DIR)/%.o

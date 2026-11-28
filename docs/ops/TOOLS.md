@@ -668,6 +668,12 @@ python3 tools/scripts/decomp_engine.py learn | hint <func> | sectors
   -> simbol bergeser 2 byte); `thumb_func_start` di section align-1 diganti
   `non_word_aligned_thumb_func_start`, dan `.align` penutup fungsi dibuang.
   Batas alignment diambil dari state modul + section di `src/<stem>.cc`.
+- `lower_section_align.py <objek.o>` — turunkan `sh_addralign` ke 2
+  PASCACOMPILE (`objcopy --set-section-alignment`) untuk section yang
+  alamatnya 2-mod-4 dan ditandai `DECOMP-TAIL` di `src/`. GAS `.align` hanya
+  menaikkan alignment, jadi `.align 2, 0` warisan penutup section membuat
+  `2**2` dan linker menyisipkan 2 byte (seluruh ROM bergeser). Dipanggil
+  Makefile tepat setelah `$(AS)` pada rule `%.o: %.c` dan `%.o: %.cc`.
 - `tools/migrate_proot.py` — jalur migrasi di proot/Termux saat `make compare`
   belum bisa hijau: gate-nya zero-diff old-vs-new (link tidak menggeser satu
   byte) + judge MATCH per fungsi, hanya untuk modul pre-m4a

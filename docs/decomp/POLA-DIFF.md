@@ -6565,3 +6565,65 @@ masih `promote-only` (24 dari total tetap); tidak ada gate yang dilemahkan.
 Sisa langkah: paksa `sh_addralign` 2 untuk section src 2-mod-4 (mis. lewat
 penulisan `.align 1` pasca-agbcc untuk section yang namanya 2-mod-4), lalu
 ulangi `migrate.py --group`.
+
+### §144a. Blocker alignment 2-mod-4: DIPECAHKAN (objcopy pascacompile)
+
+Penyebabnya bukan `align_sections.py` gagal menormalkan, melainkan GAS:
+`.align` hanya MENAIKKAN alignment section. Body fungsi dari `src/` memuat
+direktif `.align 2, 0` **di dalam** section-nya (penutup section yang
+disintesis `close_section()`), jadi walau header sudah `.align 1, 0`:
+
+```
+$ arm-none-eabi-as build/src/code_entities.s -o /tmp/ce.o
+$ arm-none-eabi-objdump -h /tmp/ce.o | grep 31E0A
+107 .text.code_entities.08031E0A 00000114 ... 2**2    # tetap 4 walau `.align 1`
+```
+
+Uji sintetis mengonfirmasi aturannya:
+
+```
+a.s: .section .text.foo.08000002,"ax",%progbits / .align 1, 0 / .byte 1,2,3
+  -> 2**1
+b.s: idem + .align 2, 0 di tengah
+  -> 2**2
+```
+
+Menurunkan `.align` di dalam section itu tidak bisa dipakai: mengganti semua
+`.align 2, 0` di section align-1 menjadi `.align 1, 0` membuat build baseline
+MERAH (`make compare` rc=2), karena ada section lain yang memang butuh filler
+nol dari directive itu.
+
+Jalan yang dipakai: turunkan **pascacompile** dengan
+`objcopy --set-section-alignment` (binutils 2.42 mendukungnya), dibatasi pada
+section yang ditandai `DECOMP-TAIL` di `src/` agar build yang sudah benar tak
+tersentuh. Lihat `tools/scripts/lower_section_align.py`, dipanggil Makefile
+tepat setelah `$(AS)` pada rule `%.o: %.c` dan `%.o: %.cc`.
+
+Hasil (terukur):
+
+```
+$ make compare            # baseline, tanpa migrasi
+fomt.gba: OK
+$ # setelah migrate --group:
+$ arm-none-eabi-objdump -h build/src/code_entities.o | grep 31E0A
+107 .text.code_entities.08031E0A 00000114 ... 2**1
+$ arm-none-eabi-nm fomt.elf | grep -w sub_08031E0A
+08031e0a T sub_08031E0A            # tepat, tak lagi 08031e0c
+$ cmp -l <hasil> baserom.gba | wc -l
+48                                 # dari 5.841.044 (seluruh ROM bergeser)
+```
+
+### §144b. Sisa 48 byte: tabel jump `func_0802F0EC` + 2 byte pad section
+
+1. 2 byte di `0x08031F1E..F1F`: section kode berakhir 2 byte lebih awal,
+   celah antar-section diisi linker `0xFF` (`ff ff` vs `00 00` di ROM).
+   Draf `--code-only` perlu memuat padding sampai batas 4
+   (`0x08031F20 - 0x08031E0A = 278`, bukan 276).
+2. 43 byte di `0x0802F160..0x0802F220`: tabel jump `func_0802F0EC` memuat
+   `.4byte .L0802FC14` / `.L08031A92` / `.L08031DB8` — label **interior**
+   milik `sub_0802FBFC` / `sub_08031A5E` / `sub_08031D74`. Setelah fungsi
+   itu pindah ke `src/`, labelnya tak ada lagi dan rujukannya jadi simbol
+   `STT_FUNC`; ld menambahkan bit Thumb sehingga nilai di pool menjadi
+   **ganjil** (`...13` vs `...14` di ROM, `...91` vs `...92`, `...b7` vs
+   `...b8`). Perlu kompensasi 1 pada rujukan label interior lintas-section,
+   atau pertahankan label itu di section asm pemiliknya.
