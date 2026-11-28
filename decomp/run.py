@@ -1343,8 +1343,14 @@ def _judge(name: str, tag: str | None = None) -> tuple[bool, str]:
                 _recollected = None
                 try:
                     _st = _E(_B(data)).get_section_by_name(".symtab")
-                    if next(s["st_size"] for s in _st.iter_symbols()
-                            if s.name == nm) == 0:
+                    _st_size = next((s["st_size"] for s in _st.iter_symbols()
+                                     if s.name == nm), 0)
+                    # `_so & 1`: simbol Thumb ber-st_value ganjil (agbcc juga
+                    # begitu). extract_function memakai st_value mentah
+                    # sebagai awal potong -> relokasi di offset 0 hilang dan
+                    # sisanya bergeser 1. Recollection di bawah menormalkan
+                    # `_so0 = _so & ~1` sehingga relokasi itu ikut.
+                    if _st_size == 0 or (_so & 1):
                         _starts = sorted((o & ~1) for (sx, o, s) in _dd.values()
                                          if sx == _sx)
                         _so0 = _so & ~1

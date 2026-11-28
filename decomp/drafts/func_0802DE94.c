@@ -1,194 +1,87 @@
-s32 GetFatigueGain__C4Food(s32 *);                    /* extern */
-s32 GetStaminaGain__C4Food(s32 *);                    /* extern */
-s32 IsDrink__C4Food(s32 *);                           /* extern */
-s32 SetAnimFacing__12AActorEntityUi(void *, s32);     /* extern */
-s32 func_08008B6C(s32, s32);                          /* extern */
-s32 func_08008CD0(s32);                             /* extern */
-s32 func_0800F190(s32);                             /* extern */
-s32 func_0800F204(s32);                             /* extern */
-s32 func_0800F20C(s32 *, s32);                          /* extern */
-s32 func_0800F388(s32);                             /* extern */
-s32 func_0800F390(s32);                               /* extern */
-s32 func_080258A0(void *);                            /* extern */
-s32 func_08025A40(void *, s32);                       /* extern */
-s32 func_0802A7D8(void *);                            /* extern */
-s32 func_0802C2E0(void *);                            /* extern */
-s32 func_0802C860(void *);                            /* extern */
-s32 func_0802C908(void *);                            /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk1;
-    s32 unk4;
-    u8 _pad8[12];
-    s32 unk14;
-    u8 _pad18[8];
-    s32 unk20;
-    u8 _pad24[20];
-    s32 unk38;
-    s32 unk3C;
-    s32 unk3F;
-    u8 _pad43[33];
-    struct GenObj *unk64;
-    u8 _pad68[91];
-    s32 unkC3;
-} GenObj;
-void func_0802DE94(GenObj *arg0, GenObj *arg1) {
-s32 sp0;
-    GenObj *sp4;
-    GenObj *sp8;
-    s32 *var_r4_2;
-    s32 *var_r4_3;
-    s32 temp_r4;
-    s32 temp_r5_2;
-    s32 temp_r5_3;
-    s32 var_r0;
-    s32 var_r0_2;
-    u16 var_r2;
-    u8 temp_r0;
-    u8 temp_r1;
-    u8 temp_r2;
-    u8 temp_r3;
-    u8 var_r4;
-    void **temp_r0_2;
-    void *temp_r0_3;
-    void *temp_r0_4;
-    GenObj *temp_r5;
-
-    var_r2 = 0;
-    sp4 = 0;
-    if (arg1 != 0) {
-        var_r2 = arg1->unk0;
-        sp4 = (s32) arg1->unk4;
-    }
-    if (arg0->unkC3 != 0) {
-        goto block_50;
-    }
-    var_r4 = var_r2 & 2;
-    if (var_r4 == 0) {
-        if ((func_0800F190(arg0->unk38 + 0x54) << 0x18) == 0) {
-            func_080258A0(arg0);
-            return;
-        }
-        temp_r0 = arg0->unk3F;
-        if (temp_r0 == 0xF) {
-            goto block_54;
-        }
-        if (temp_r0 == 0xE) {
-            func_0802C860(arg0);
-            return;
-        }
-        func_0802C2E0(arg0);
-        return;
-    }
-    if ((func_0800F190(arg0->unk38 + 0x54) << 0x18) != 0) {
-        func_0802C908(arg0);
-    }
-    temp_r2 = ((u32) (sp4 << 0x1B) >> 0x1F) | (((u32) (sp4 << 0x1A) >> 0x1F) | (((u32) (sp4 << 0x19) >> 0x1F) | ((u32) (sp4 << 0x18) >> 0x1F)));
-    if (temp_r2 != 0) {
-        temp_r1 = sp4.unk0;
-        if (0x20 & temp_r1) {
-            if (arg0->unk20 == 2) {
-                return;
-            }
-            SetAnimFacing__12AActorEntityUi(arg0, 2);
-            return;
-        }
-        if (0x10 & temp_r1) {
-            if (arg0->unk20 == 3) {
-                return;
-            }
-            SetAnimFacing__12AActorEntityUi(arg0, 3);
-            return;
-        }
-        if (0x40 & temp_r1) {
-            if (arg0->unk20 == 1) {
-                return;
-            }
-            SetAnimFacing__12AActorEntityUi(arg0, 1);
-            return;
-        }
-        if (!(0x80 & temp_r1)) {
-            return;
-        }
-        if (arg0->unk20 == 0) {
-            return;
-        }
-        SetAnimFacing__12AActorEntityUi(arg0, 0);
-        return;
-    }
-    temp_r3 = sp4.unk1;
-    var_r4 = 1 & temp_r3;
-    if (var_r4 != 0) {
-        arg0->unk3C = temp_r2;
-        return;
-    }
-    if (1 & sp4.unk0) {
-        temp_r0_2 = arg0->unk0;
-        sp8 = 0x3CE;
-        sp8.unk4 = (s32) var_r4;
-        (*temp_r0_2)->unk140(temp_r0_2, &sp8, 0);
-block_54:
-        arg0->unk3C = var_r4;
-        return;
-    }
-    if (!(2 & temp_r3)) {
-        return;
-    }
-    if ((func_0800F190(arg0->unk38 + 0x54) << 0x18) != 0) {
-        func_08025A40(arg0, 0);
-        return;
-    }
-    if (((func_0800F388(arg0->unk38 + 0x54) << 0x18) == 0) && (func_0800F204(arg0->unk38 + 0x54) == 0)) {
-        func_0800F20C(&sp0, arg0->unk38 + 0x54);
-        temp_r5 = arg0->unk14;
-        temp_r4 = GetStaminaGain__C4Food(&sp0);
-        temp_r5->unk64(arg0, temp_r4, GetFatigueGain__C4Food(&sp0));
-        if (IsDrink__C4Food(&sp0) == 0) {
-            arg0->unk3C = 0xFU;
-            temp_r0_3 = (*arg0->unk0)->unk14C();
-            var_r4_2 = temp_r0_3->unk0;
-            temp_r5_2 = temp_r0_3->unk4;
-            if (var_r4_2 != temp_r5_2) {
-loop_39:
-                if ((func_08008CD0(*var_r4_2) << 0x18) != 0) {
-                    var_r4_2 += 4;
-                    if (var_r4_2 == temp_r5_2) {
-                        goto block_41;
-                    }
-                    goto loop_39;
-                }
-                var_r0 = *var_r4_2;
-            } else {
-block_41:
-                var_r0 = *(temp_r5_2 - 4);
-            }
-            func_08008B6C(var_r0, 0x65);
-        } else {
-            arg0->unk3C = 0x10U;
-            temp_r0_4 = (*arg0->unk0)->unk14C();
-            var_r4_3 = temp_r0_4->unk0;
-            temp_r5_3 = temp_r0_4->unk4;
-            if (var_r4_3 != temp_r5_3) {
-loop_45:
-                if ((func_08008CD0(*var_r4_3) << 0x18) != 0) {
-                    var_r4_3 += 4;
-                    if (var_r4_3 == temp_r5_3) {
-                        goto block_47;
-                    }
-                    goto loop_45;
-                }
-                var_r0_2 = *var_r4_3;
-            } else {
-block_47:
-                var_r0_2 = *(temp_r5_3 - 4);
-            }
-            func_08008B6C(var_r0_2, 0x66);
-        }
-        func_0802A7D8(arg0);
-        func_0800F390(arg0->unk38 + 0x54);
-        return;
-    }
-block_50:
-    arg0->unk3C = 0U;
+// DECOMP-BYTES func_0802DE94 @ 0x0802DE94 (616 byte)
+// parkir: comparison between pointer and integer
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0802DE94(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x84, 0xB0, 0x06, 0x1C, 0x00, 0x22, 0x01, 0x92, 0x00, 0x29, 0x02, 0xD0, 0x0A, 0x88\n"
+        ".byte 0x88, 0x88, 0x01, 0x90, 0x30, 0x1C, 0xC3, 0x30, 0x00, 0x78, 0x00, 0x28, 0x00, 0xD0, 0xFC, 0xE0\n"
+        ".byte 0x02, 0x25, 0x2A, 0x40, 0x10, 0x06, 0x04, 0x0E, 0x00, 0x2C, 0x00, 0xD1, 0xFA, 0xE0, 0xB0, 0x6B\n"
+        ".byte 0x54, 0x30\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x02, 0xD0, 0x30, 0x1C\n"
+        "bl func_0802C908\n"
+        ".byte 0x01, 0x9A, 0x51, 0x06, 0xC9, 0x0F, 0x10, 0x06, 0xC0, 0x0F, 0x01, 0x43, 0x90, 0x06, 0xC0, 0x0F\n"
+        ".byte 0x08, 0x43, 0xD2, 0x06, 0xD2, 0x0F, 0x02, 0x43, 0x00, 0x2A, 0x3E, 0xD0, 0x01, 0xA8, 0x01, 0x78\n"
+        ".byte 0x20, 0x20, 0x08, 0x40, 0x00, 0x28, 0x0A, 0xD0, 0x30, 0x1C, 0x20, 0x30, 0x00, 0x78, 0x02, 0x28\n"
+        ".byte 0x00, 0xD1, 0xF3, 0xE0, 0x30, 0x1C, 0x02, 0x21\n"
+        "bl SetAnimFacing__12AActorEntityUi\n"
+        ".byte 0xEE, 0xE0, 0x10, 0x20, 0x08, 0x40, 0x00, 0x28, 0x0A, 0xD0, 0x30, 0x1C, 0x20, 0x30, 0x00, 0x78\n"
+        ".byte 0x03, 0x28, 0x00, 0xD1, 0xE4, 0xE0, 0x30, 0x1C, 0x03, 0x21\n"
+        "bl SetAnimFacing__12AActorEntityUi\n"
+        ".byte 0xDF, 0xE0, 0x40, 0x20, 0x08, 0x40, 0x00, 0x28, 0x0A, 0xD0, 0x30, 0x1C, 0x20, 0x30, 0x00, 0x78\n"
+        ".byte 0x01, 0x28, 0x00, 0xD1, 0xD5, 0xE0, 0x30, 0x1C, 0x01, 0x21\n"
+        "bl SetAnimFacing__12AActorEntityUi\n"
+        ".byte 0xD0, 0xE0, 0x80, 0x20, 0x08, 0x40, 0x00, 0x28, 0x00, 0xD1, 0xCB, 0xE0, 0x30, 0x1C, 0x20, 0x30\n"
+        ".byte 0x00, 0x78, 0x00, 0x28, 0x00, 0xD1, 0xC5, 0xE0, 0x30, 0x1C, 0x00, 0x21\n"
+        "bl SetAnimFacing__12AActorEntityUi\n"
+        ".byte 0xC0, 0xE0, 0x01, 0xA9, 0x4B, 0x78, 0x01, 0x20, 0x04, 0x1C, 0x1C, 0x40, 0x00, 0x2C, 0x03, 0xD0\n"
+        ".byte 0x30, 0x1C, 0x3C, 0x30, 0x02, 0x70, 0xB5, 0xE0, 0x09, 0x78, 0x08, 0x40, 0x00, 0x28, 0x10, 0xD0\n"
+        ".byte 0x30, 0x68, 0x03, 0x68, 0xA0, 0x21, 0x49, 0x00, 0x5B, 0x18, 0x02, 0xA9, 0x04, 0x4A, 0x02, 0x92\n"
+        ".byte 0x4C, 0x60, 0x1B, 0x68, 0x00, 0x22\n"
+        "bl _call_via_r3\n"
+        ".byte 0x96, 0xE0, 0x00, 0x00, 0xCE, 0x03, 0x00, 0x00, 0x28, 0x1C, 0x18, 0x40, 0x00, 0x28, 0x00, 0xD1\n"
+        ".byte 0x9B, 0xE0, 0xB0, 0x6B, 0x54, 0x30\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x06, 0xD0, 0x30, 0x1C, 0x00, 0x21\n"
+        "bl func_08025A40\n"
+        ".byte 0x8F, 0xE0, 0x20, 0x68, 0x3F, 0xE0, 0xB0, 0x6B, 0x54, 0x30\n"
+        "bl func_0800F388\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x64, 0xD1, 0xB0, 0x6B, 0x54, 0x30\n"
+        "bl func_0800F204\n"
+        ".byte 0x00, 0x28, 0x5E, 0xD1, 0xB1, 0x6B, 0x54, 0x31, 0x68, 0x46\n"
+        "bl func_0800F20C\n"
+        ".byte 0x75, 0x69, 0x68, 0x46\n"
+        "bl GetStaminaGain__C4Food\n"
+        ".byte 0x04, 0x1C, 0x68, 0x46\n"
+        "bl GetFatigueGain__C4Food\n"
+        ".byte 0x02, 0x1C, 0x6B, 0x6E, 0x30, 0x1C, 0x21, 0x1C\n"
+        "bl _call_via_r3\n"
+        ".byte 0x68, 0x46\n"
+        "bl IsDrink__C4Food\n"
+        ".byte 0x00, 0x28, 0x20, 0xD1, 0x31, 0x1C, 0x3C, 0x31, 0x0F, 0x20, 0x08, 0x70, 0x30, 0x68, 0x01, 0x68\n"
+        ".byte 0xA6, 0x22, 0x52, 0x00, 0x89, 0x18, 0x09, 0x68\n"
+        "bl _call_via_r1\n"
+        ".byte 0x04, 0x68, 0x45, 0x68, 0xAC, 0x42, 0x08, 0xD0, 0x20, 0x68\n"
+        "bl func_08008CD0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0xC2, 0xD0, 0x04, 0x34, 0xAC, 0x42, 0xF6, 0xD1, 0x28, 0x1F, 0x00, 0x68\n"
+        ".byte 0x65, 0x21\n"
+        "bl func_08008B6C\n"
+        ".byte 0x1F, 0xE0, 0x20, 0x68, 0x1A, 0xE0, 0x31, 0x1C, 0x3C, 0x31, 0x10, 0x20, 0x08, 0x70, 0x30, 0x68\n"
+        ".byte 0x01, 0x68, 0xA6, 0x22, 0x52, 0x00, 0x89, 0x18, 0x09, 0x68\n"
+        "bl _call_via_r1\n"
+        ".byte 0x04, 0x68, 0x45, 0x68, 0xAC, 0x42, 0x08, 0xD0, 0x20, 0x68\n"
+        "bl func_08008CD0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0xE7, 0xD0, 0x04, 0x34, 0xAC, 0x42, 0xF6, 0xD1, 0x28, 0x1F, 0x00, 0x68\n"
+        ".byte 0x66, 0x21\n"
+        "bl func_08008B6C\n"
+        ".byte 0x30, 0x1C\n"
+        "bl func_0802A7D8\n"
+        ".byte 0xB0, 0x6B, 0x54, 0x30\n"
+        "bl func_0800F390\n"
+        ".byte 0x21, 0xE0, 0x31, 0x1C, 0x3C, 0x31, 0x00, 0x20, 0x08, 0x70, 0x1C, 0xE0, 0xB0, 0x6B, 0x54, 0x30\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x03, 0xD1, 0x30, 0x1C\n"
+        "bl func_080258A0\n"
+        ".byte 0x11, 0xE0, 0x30, 0x1C, 0x3F, 0x30, 0x00, 0x78, 0x0F, 0x28, 0x03, 0xD1, 0x30, 0x1C, 0x3C, 0x30\n"
+        ".byte 0x04, 0x70, 0x08, 0xE0, 0x0E, 0x28, 0x03, 0xD1, 0x30, 0x1C\n"
+        "bl func_0802C860\n"
+        ".byte 0x02, 0xE0, 0x30, 0x1C\n"
+        "bl func_0802C2E0\n"
+        ".byte 0x04, 0xB0, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

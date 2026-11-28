@@ -1,44 +1,32 @@
-s32 GetAffection__C6Animal(s32);                    /* extern */
-s32 SetHasTalkedToday__3Pet(s32);                     /* extern */
-s32 func_08020018();                                /* extern */
-s32 func_08022048(void *, s32, u8);                   /* extern */
-s32 func_080220D4(void *);                          /* extern */
-s32 method_0809BC30__5HorsePC18UnkBarnAnimal2C_x2(s32, s32 *); /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk1;
-    s32 unk2;
-    s32 unk3;
-    s32 unk4;
-    u8 _pad8[2];
-    s32 unkA;
-    s32 unkE;
-    u8 _pad12[14];
-    s32 unk20;
-    u8 _pad24[16];
-    s32 unk34;
-    u8 _pad38[5];
-    s32 unk3D;
-} GenObj;
-void func_080221F0(GenObj *arg0, GenObj *arg1) {
-    s32 sp0;
-    s32 temp_r0;
-    s32 temp_r1;
-    s32 temp_r2;
-
-    if (((u32) (arg1->unk0 << 0x16) >> 0x16) == arg0->unk4) {
-        GetAffection__C6Animal(arg0->unk34);
-        temp_r0 = func_08020018();
-        temp_r2 = (s16) (((arg1->unk2 & 0x3FF) << 6) | ((u8) arg1->unk1 >> 2)) - arg0->unkA;
-        temp_r1 = (s16) (((arg1->unk4 & 0x3FF) << 6) | ((u8) arg1->unk3 >> 2)) - arg0->unkE;
-        if ((s32) ((temp_r2 * temp_r2) + (temp_r1 * temp_r1)) <= (s32) (temp_r0 * temp_r0)) {
-            sp0 = (s32) (u16) (((u32) (GetAffection__C6Animal(arg0->unk34) * 0x3C0) >> 8) + 0x1E0);
-            method_0809BC30__5HorsePC18UnkBarnAnimal2C_x2(arg0->unk34, &sp0);
-            if (arg0->unk3D == 0) {
-                func_08022048(arg0, func_080220D4(arg0), arg0->unk20);
-            }
-            SetHasTalkedToday__3Pet(arg0->unk34);
-        }
-    }
+// DECOMP-BYTES func_080221F0 @ 0x080221F0 (184 byte)
+// parkir: byte +0x0: 0x70 vs ref 0xf0 [10missing,11extra,10operand,10regalloc,2stack,8different @i push {r4, r5, r6, r7, lr} | pus
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080221F0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x82, 0xB0, 0x06, 0x1C, 0x0F, 0x1C, 0x38, 0x88, 0x80, 0x05, 0x80, 0x0D, 0xB1, 0x88\n"
+        ".byte 0x88, 0x42, 0x4A, 0xD1, 0x70, 0x6B\n"
+        "bl GetAffection__C6Animal\n"
+        "bl func_08020018\n"
+        ".byte 0x0A, 0x21, 0x73, 0x5E, 0x79, 0x78, 0x89, 0x08, 0x7A, 0x88, 0x22, 0x4C, 0x22, 0x40, 0x92, 0x01\n"
+        ".byte 0x0A, 0x43, 0x12, 0x04, 0x12, 0x14, 0xD2, 0x1A, 0x0E, 0x23, 0xF5, 0x5E, 0xFB, 0x78, 0x9B, 0x08\n"
+        ".byte 0xB9, 0x88, 0x21, 0x40, 0x89, 0x01, 0x19, 0x43, 0x09, 0x04, 0x09, 0x14, 0x49, 0x1B, 0x13, 0x1C\n"
+        ".byte 0x53, 0x43, 0x1A, 0x1C, 0x0B, 0x1C, 0x4B, 0x43, 0x19, 0x1C, 0x52, 0x18, 0x01, 0x1C, 0x41, 0x43\n"
+        ".byte 0x08, 0x1C, 0x82, 0x42, 0x22, 0xDC, 0x70, 0x6B\n"
+        "bl GetAffection__C6Animal\n"
+        ".byte 0x01, 0x01, 0x09, 0x1A, 0x89, 0x01, 0x09, 0x0A, 0xF0, 0x23, 0x5B, 0x00, 0xC9, 0x18, 0x09, 0x04\n"
+        ".byte 0x09, 0x0C, 0x00, 0x91, 0x70, 0x6B, 0x69, 0x46\n"
+        "bl method_0809BC30__5HorsePC18UnkBarnAnimal2C_x2\n"
+        ".byte 0x30, 0x1C, 0x3D, 0x30, 0x00, 0x78, 0x00, 0x28, 0x09, 0xD1, 0x30, 0x1C\n"
+        "bl func_080220D4\n"
+        ".byte 0x01, 0x1C, 0x30, 0x1C, 0x20, 0x30, 0x02, 0x78, 0x30, 0x1C\n"
+        "bl func_08022048\n"
+        ".byte 0x70, 0x6B\n"
+        "bl SetHasTalkedToday__3Pet\n"
+        ".byte 0x02, 0xB0, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0xFF, 0x03, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

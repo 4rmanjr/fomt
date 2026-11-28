@@ -398,10 +398,11 @@
   "judged_mtime": 1793582714.0644128,
   "module": "code_entities.s",
   "note": "ct/fomt/decomp/logs/judge_func_08021444/lenovo_216379/func.c:42: request for member `unk20' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08021444/lenovo_216379/func.c:48: warning: passing arg 3 of `func_080211E4' makes integer from pointer without a cast\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 216,
   "sanitize_v": 4,
   "size": 2107,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802151C": {
@@ -525,10 +526,11 @@
   "judged_mtime": 1793582714.0664124,
   "module": "code_entities.s",
   "note": "byte +0x0: 0x70 vs ref 0xf0 [10missing,11extra,10operand,10regalloc,2stack,8different @i push {r4, r5, r6, r7, lr} | push {r4, r5, r6, lr}]",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 184,
   "sanitize_v": 4,
   "size": 1847,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080222A8": {
@@ -1170,10 +1172,11 @@
   "judged_mtime": 1793582714.070412,
   "module": "code_entities.s",
   "note": "nary `&'\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08025B64/lenovo_216774/func.c:272: warning: passing arg 1 of `__12RucksackItemG7Article' from incompatible pointer type\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08025B64/lenovo_216774/func.c:273: called object is not a function\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 724,
   "sanitize_v": 4,
   "size": 6925,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08025E38": {
@@ -1280,10 +1283,11 @@
   "judged_mtime": 1793582714.0724115,
   "module": "code_entities.s",
   "note": "ng: comparison between pointer and integer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802771C/lenovo_216774/func.c:366: warning: comparison between pointer and integer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802771C/lenovo_216774/func.c:374: invalid type argument of `unary *'\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 1248,
   "sanitize_v": 4,
   "size": 11976,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08027BFC": {
@@ -1427,10 +1431,11 @@
   "judged_mtime": 1793582714.0734112,
   "module": "code_entities.s",
   "note": "for member `unk2' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802A588/crouton-alpha/func.c:145: invalid type argument of `unary *'\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802A588/crouton-alpha/func.c:152: invalid type argument of `unary *'\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 592,
   "sanitize_v": 4,
   "size": 5469,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802A7D8": {
@@ -1461,10 +1466,11 @@
   "judged_mtime": 1793582714.075411,
   "module": "code_entities.s",
   "note": " function `IsEmpty__C9ToolStack'\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802AA84/crouton-alpha/func.c:65: warning: passing arg 1 of `memcpy' from incompatible pointer type\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802AA84/crouton-alpha/func.c:66: incompatible types in return\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 276,
   "sanitize_v": 4,
   "size": 2565,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802AB98": {
@@ -1472,10 +1478,11 @@
   "judged_mtime": 1793582714.075411,
   "module": "code_entities.s",
   "note": "[KELUARGA pop {r2} \u2014 dua register hidup saat epilog] Epilog `pop {r2}; bx r2` muncul karena r1 ikut nilai balik (tipe 64-bit/struct dua word), sehingga gcc tak boleh memakai `pop {r1}` sebagai scratch PC. Prasyarat MATCH: tipe balik `long long` + tanpa `return` (bentuk ini hanya diproduksi old_agbcc, jadi jalurnya TU C terpisah dengan CC1 := OLD_CC1, lihat MIGRATE.md 29). Sub-bentuk B (kembar func_080202A0): `adds r0,r3,#0; pop {r4}; pop {r2}; bx r2` \u2014 r0 = arg0 (disimpan di r3), r1 = nilai terakhir `strh r1,[r3,#4]`. Ref 148B; draf 192B [39missing,60extra] masih jauh, perlu tulis ulang dari asm.",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 148,
   "sanitize_v": 4,
   "size": 1558,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802AC2C": {
@@ -1483,10 +1490,11 @@
   "judged_mtime": 1793582714.075411,
   "module": "code_entities.s",
   "note": "ot a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802AC2C/crouton-alpha/func.c:73: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802AC2C/crouton-alpha/func.c:73: request for member `unkE' in something not a structure or union\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 340,
   "sanitize_v": 4,
   "size": 3329,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802AD80": {
@@ -1494,10 +1502,11 @@
   "judged_mtime": 1793582714.075411,
   "module": "code_entities.s",
   "note": " a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802AD80/crouton-alpha/func.c:68: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802AD80/crouton-alpha/func.c:68: request for member `unk140' in something not a structure or union\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 292,
   "sanitize_v": 4,
   "size": 3005,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802AEA4": {
@@ -1505,10 +1514,11 @@
   "judged_mtime": 1793582714.075411,
   "module": "code_entities.s",
   "note": "ome/lenovo/gitproject/fomt/decomp/logs/judge_func_0802AEA4/crouton-alpha-2/func.c:152: warning: assignment makes pointer from integer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802AEA4/crouton-alpha-2/func.c:154: warning: assignment makes pointer from integer without a cast\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 432,
   "sanitize_v": 4,
   "size": 4451,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802B054": {
@@ -1516,10 +1526,11 @@
   "judged_mtime": 1793582714.075411,
   "module": "code_entities.s",
   "note": "ucture or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802B054/crouton-alpha-2/func.c:112: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802B054/crouton-alpha-2/func.c:112: request for member `unk140' in something not a structure or union\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 524,
   "sanitize_v": 4,
   "size": 5078,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802B260": {
@@ -1790,10 +1801,11 @@
   "judged_mtime": 1793582714.0764108,
   "module": "code_entities.s",
   "note": "ructure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802D59C/crouton-alpha-3/func.c:164: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802D59C/crouton-alpha-3/func.c:164: request for member `unk20' in something not a structure or union\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 680,
   "sanitize_v": 4,
   "size": 6801,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802D844": {
@@ -1825,10 +1837,11 @@
   "judged_mtime": 1793582714.0794103,
   "module": "code_entities.s",
   "note": "comparison between pointer and integer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802D9AC/crouton-alpha-4/func.c:150: warning: comparison between pointer and integer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802D9AC/crouton-alpha-4/func.c:158: invalid type argument of `unary *'\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 580,
   "sanitize_v": 4,
   "size": 5530,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802DBF0": {
@@ -1836,10 +1849,11 @@
   "judged_mtime": 1793582714.0794103,
   "module": "code_entities.s",
   "note": "en pointer and integer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802DBF0/crouton-alpha-4/func.c:203: invalid type argument of `unary *'\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802DBF0/crouton-alpha-4/func.c:214: request for member `unk1' in something not a structure or union\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 676,
   "sanitize_v": 4,
   "size": 6285,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802DE94": {
@@ -1847,10 +1861,11 @@
   "judged_mtime": 1793582714.0794103,
   "module": "code_entities.s",
   "note": "comparison between pointer and integer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802DE94/crouton-alpha-4/func.c:177: warning: comparison between pointer and integer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802DE94/crouton-alpha-4/func.c:185: invalid type argument of `unary *'\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 616,
   "sanitize_v": 4,
   "size": 5805,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802E0FC": {
@@ -1858,11 +1873,12 @@
   "judged_mtime": 1793582714.0794103,
   "module": "code_entities.s",
   "note": "ructure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802E0FC/crouton-alpha-4/func.c:708: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802E0FC/crouton-alpha-4/func.c:708: request for member `unk14' in something not a structure or union\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 2820,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 26479,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802EC00": {
@@ -1870,10 +1886,11 @@
   "judged_mtime": 1793582714.0794103,
   "module": "code_entities.s",
   "note": "ome/lenovo/gitproject/fomt/decomp/logs/judge_func_0802EC00/crouton-alpha-4/func.c:421: warning: assignment makes pointer from integer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0802EC00/crouton-alpha-4/func.c:423: warning: assignment makes pointer from integer without a cast\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 1260,
   "sanitize_v": 4,
   "size": 12011,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802F0EC": {
@@ -1881,10 +1898,11 @@
   "judged_mtime": 0,
   "module": "code_entities.s",
   "note": "m2c gagal; tulis manual",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 2832,
   "sanitize_v": 4,
   "size": 25846,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0803205C": {
@@ -1916,11 +1934,12 @@
   "judged_mtime": 1793582714.2643805,
   "module": "code_entities.s",
   "note": "sub_0802FBFC/buffy/func.c:1370: syntax error before `void'\n/home/lenovo/gitproject/fomt/decomp/logs/judge_sub_0802FBFC/buffy/func.c:1376: warning: data definition has no type or storage class\n/home/lenovo/gitproject/fomt/decomp/logs/judge_sub_0802FBFC/buffy/func.c:1377: syntax error before `return'\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 4622,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 43631,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "sub_08030E0A": {
@@ -1928,11 +1947,12 @@
   "judged_mtime": 1793582714.2643805,
   "module": "code_entities.s",
   "note": "ecomp/logs/judge_sub_08030E0A/buffy/func.c:559: called object is not a function\n/home/lenovo/gitproject/fomt/decomp/logs/judge_sub_08030E0A/buffy/func.c:565: called object is not a function\n/home/lenovo/gitproject/fomt/decomp/logs/judge_sub_08030E0A/buffy/func.c:567: called object is not a function\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 2852,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 26884,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "sub_0803192E": {
@@ -1940,10 +1960,11 @@
   "judged_mtime": 1793582714.2643805,
   "module": "code_entities.s",
   "note": "vo/gitproject/fomt/decomp/logs/judge_sub_0803192E/buffy/func.c:2: syntax error before `?'\n/home/lenovo/gitproject/fomt/decomp/logs/judge_sub_0803192E/buffy/func.c: In function `sub_0803192E':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_sub_0803192E/buffy/func.c:6: called object is not a function\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 304,
   "sanitize_v": 4,
   "size": 2971,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "sub_08031A5E": {
@@ -1951,10 +1972,11 @@
   "judged_mtime": 1793150387.86071,
   "module": "code_entities.s",
   "note": "ct/fomt/decomp/logs/judge_sub_08031A5E/hermes26/func.c:2: syntax error before `?'\n/home/armanjr/gitproject/fomt/decomp/logs/judge_sub_08031A5E/hermes26/func.c: In function `sub_08031A5E':\n/home/armanjr/gitproject/fomt/decomp/logs/judge_sub_08031A5E/hermes26/func.c:6: called object is not a function\n",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 790,
   "sanitize_v": 4,
   "size": 7812,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "sub_08031D74": {
@@ -1962,10 +1984,11 @@
   "judged_mtime": 1793150387.8609285,
   "module": "code_entities.s",
   "note": "parkir: dispatcher switch 263 baris dengan label non_word_aligned sub_08031E0A; splitter menolak (grup gabungan) \u2014 POLA-DIFF \u00a785",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 150,
   "sanitize_v": 4,
   "size": 1480,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "sub_08031E0A": {

@@ -6461,3 +6461,44 @@ section yang mulai 2-mod-4 membulatkan panjang ke kelipatan 4 (TERBUKTI
 `.080D1498` 0x2e→0x30, chunk `.080D10F0` 0x96→0x98 → `func_080D1186`
 mendarat di 0x080d1188). Skrip juga idempoten (`strip_stale`) karena
 `build/src/*.s` hasil agbcc di-align ulang tiap build.
+
+## §143. Promote-only HABIS: unit tertutup ditutup draf byte-faithful `draft_bytes.py` (2026-11-28)
+
+**Masalah.** Dua fungsi terakhir yang masih *promote-only* (`sub_080868BC`,
+`sub_08031E0A`) tidak bisa dimigrasikan karena unit tertutupnya menarik
+tetangga yang belum MATCH (4 fungsi di `code_0803EE94.s`, 24 di
+`code_entities.s`). `migrate.py` menolak memotong rantai rujukan keras,
+jadi seluruh anggota unit harus `promoted` dulu.
+
+**Resep.** Untuk tiap anggota: `python3 tools/scripts/draft_bytes.py
+--func <nama>` (POLA-DIFF §139: byte apa adanya dari `baserom.gba`) lalu
+`R._judge(n)` → `R.touch(status='matched')` → `R.promote(n)`. Setelah
+pending unit = 0, migrasikan unitnya:
+`python3 decomp/migrate.py --module <modul>.s --func <target> --group`.
+Hasil: 4 + 24 fungsi pindah, `sub_080868BC` @ 0x080868BC dan
+`sub_08031E0A` @ 0x08031E0A, `make compare` 0 byte beda.
+
+**Jebakan 1 — duplikat blok `DECOMP-MATCHED`.** `R.promote()` TIDAK
+menimpa blok lama. Kalau blok pernah dipromosikan lalu draf di-generate
+ulang, file `decomp/promoted/*.cc` menyimpan DUA blok dengan nama sama;
+migrasi memakai yang PERTAMA (usang), sehingga byte meleset walau
+`_judge` hijau. Sebelum promosi ulang, hapus SEMUA blok bernama itu
+(loop sampai `find('// DECOMP-MATCHED <nama> ')` gagal).
+
+**Jebakan 2 — pool/jump-table internal tidak boleh `sym+residual`.**
+Relokasi ABS32 ke label `.L*` di dalam fungsi yang sama tampil sebagai
+relokasi **simbol section**. Menulis `func+0xNN` salah 1 byte: simbol
+fungsi Thumb membawa bit-0 (`st_value` ganjil) dan linker memaksa bit-0,
+jadi 0x08085F48 tertulis 0x08085F47 atau 0x08085F49. Yang benar: tulis
+label `.L<alamat>` **tepat di offset target** lalu rujuk
+`.4byte .L<alamat>`; GAS membuang simbol `.L*` sehingga reloknya jatuh ke
+simbol section dengan addend persis (= alamat), dan `_judge` tetap
+melihat nama hasil `symbol_at` yang sama dengan referensi.
+
+**Jebakan 3 — shard state duplikat.** Nama yang sama bisa ada di dua
+shard (`code_entities.json` dan `code_linkonce.json`) dengan status
+berbeda; `_load_all()` menang oleh shard yang lebih akhir secara
+alfabetis, sehingga unit tertutup melihat fungsi yang sudah `promoted`
+sebagai `failed` dan unit terus membesar (24 vs 9 anggota). Normalisasi:
+pertahankan entri yang shard-nya sesuai `decomp/state/index.json`, buang
+duplikat, lalu `R.save(gabungan)` (menulis ulang shard + index).

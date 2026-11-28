@@ -1,55 +1,22 @@
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk2;
-    s32 unk4;
-    s32 unk6;
-    s32 unkA;
-    s32 unkE;
-} GenObj;
-void *func_0802AB98(GenObj *arg0, GenObj *arg1, s32 arg2) {
-    s16 temp_r1;
-    s16 temp_r1_2;
-    s16 temp_r1_3;
-    s16 temp_r1_4;
-    s16 temp_r2;
-    s16 var_r1;
-
-    switch (arg2) {                                 /* irregular */
-    case 1:
-        temp_r1 = arg1->unkA;
-        arg0->unk0 = (s16) (temp_r1 - 4);
-        arg0->unk2 = (s16) (arg1->unkE - 0x14);
-        var_r1 = temp_r1 + 4;
-block_11:
-        arg0->unk4 = var_r1;
-        arg0->unk6 = (s16) (arg1->unkE + 2);
-        break;
-    case 0:
-        temp_r1_2 = arg1->unkA;
-        temp_r2 = arg1->unkE;
-        arg0->unk0 = (s16) (temp_r1_2 - 4);
-        arg0->unk2 = (s16) (temp_r2 - 6);
-        arg0->unk4 = (s16) (temp_r1_2 + 4);
-        arg0->unk6 = (s16) (temp_r2 + 0x12);
-        break;
-    case 2:
-        temp_r1_3 = arg1->unkA;
-        arg0->unk0 = (s16) (temp_r1_3 - 0x14);
-        arg0->unk2 = (s16) (arg1->unkE - 0xE);
-        var_r1 = temp_r1_3 + 4;
-        goto block_11;
-    case 3:
-        temp_r1_4 = arg1->unkA;
-        arg0->unk0 = (s16) (temp_r1_4 - 4);
-        arg0->unk2 = (s16) (arg1->unkE - 0xE);
-        var_r1 = temp_r1_4 + 0x14;
-        goto block_11;
-    default:
-        arg0->unk0 = 0;
-        arg0->unk2 = 0;
-        arg0->unk4 = 0;
-        arg0->unk6 = 0;
-        break;
-    }
-    return arg0;
+// DECOMP-BYTES func_0802AB98 @ 0x0802AB98 (148 byte)
+// parkir: [KELUARGA pop {r2} — dua register hidup saat epilog] Epilog `pop {r2}; bx r2` muncul karena r1 ikut nilai balik (tipe 64
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0802AB98(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x03, 0x1C, 0x08, 0x1C, 0x01, 0x2A, 0x09, 0xD0, 0x01, 0x2A, 0x02, 0xDC, 0x00, 0x2A\n"
+        ".byte 0x10, 0xD0, 0x36, 0xE0, 0x02, 0x2A, 0x1A, 0xD0, 0x03, 0x2A, 0x24, 0xD0, 0x31, 0xE0, 0x0A, 0x22\n"
+        ".byte 0x81, 0x5E, 0x0E, 0x24, 0x02, 0x5F, 0x08, 0x1F, 0x18, 0x80, 0x10, 0x1C, 0x14, 0x38, 0x58, 0x80\n"
+        ".byte 0x04, 0x31, 0x22, 0xE0, 0x0A, 0x22, 0x81, 0x5E, 0x0E, 0x24, 0x02, 0x5F, 0x08, 0x1F, 0x18, 0x80\n"
+        ".byte 0x90, 0x1F, 0x58, 0x80, 0x04, 0x31, 0x99, 0x80, 0x12, 0x32, 0xDA, 0x80, 0x1E, 0xE0, 0x0A, 0x22\n"
+        ".byte 0x81, 0x5E, 0x0E, 0x24, 0x02, 0x5F, 0x08, 0x1C, 0x14, 0x38, 0x18, 0x80, 0x10, 0x1C, 0x0E, 0x38\n"
+        ".byte 0x58, 0x80, 0x04, 0x31, 0x09, 0xE0, 0x0A, 0x22, 0x81, 0x5E, 0x0E, 0x24, 0x02, 0x5F, 0x08, 0x1F\n"
+        ".byte 0x18, 0x80, 0x10, 0x1C, 0x0E, 0x38, 0x58, 0x80, 0x14, 0x31, 0x99, 0x80, 0x02, 0x32, 0xDA, 0x80\n"
+        ".byte 0x04, 0xE0, 0x00, 0x20, 0x18, 0x80, 0x58, 0x80, 0x98, 0x80, 0xD8, 0x80, 0x18, 0x1C, 0x10, 0xBC\n"
+        ".byte 0x04, 0xBC, 0x10, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

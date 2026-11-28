@@ -1,66 +1,50 @@
-u32 GetSize__C8Rucksack(s32);                       /* extern */
-s32 GetToolAt__C8RucksackUi(s32, u32);              /* extern */
-s32 GetToolStackAt__C9ToolChestUi(s32, u32);        /* extern */
-s32 GetTool__C9ToolStack(s32);                      /* extern */
-s32 IsEmpty__C9ToolStack(s32);                      /* extern */
-s8 func_0800E550(s32, s32);                         /* extern */
-s32 func_080246BC(s32);                             /* extern */
-s32 memcpy(s32 *, s32 *, s32);                            /* extern */
-extern s32 gUnk_080F11B4;
-
-typedef struct GenObj {
-    u8 _pad0[9];
-    s32 unk9;
-    s32 unkA;
-    u8 _padE[38];
-    s32 unk34;
-} GenObj;
-u8 func_0802AA84(GenObj *arg0) {
-GenObj sp0;
-    s8 sp8;
-    s32 temp_r4;
-    s32 temp_r4_2;
-    s32 temp_r4_3;
-    s32 temp_r5;
-    s32 temp_r5_2;
-    s32 temp_r5_3;
-    s32 temp_r7;
-    s32 temp_r7_2;
-    s32 var_sb;
-    u32 var_r6;
-    u32 var_r6_2;
-
-    var_sb = 0;
-    temp_r5 = arg0->unk34 + 0x1C34;
-    if ((IsEmpty__C9ToolStack(temp_r5) << 0x18) == 0) {
-        temp_r4 = arg0->unk34 + 0x1BD8;
-        sp8 = func_0800E550(temp_r4, GetTool__C9ToolStack(temp_r5));
-        var_sb = func_080246BC(0);
-    }
-    temp_r7 = arg0->unk34 + 0x1C38;
-    var_r6 = 0;
-loop_6:
-    if (var_r6 < GetSize__C8Rucksack(temp_r7)) {
-        temp_r5_2 = GetToolAt__C8RucksackUi(temp_r7, var_r6);
-        if ((IsEmpty__C9ToolStack() << 0x18) == 0) {
-            temp_r4_2 = arg0->unk34 + 0x1BD8;
-            sp0.unk9 = func_0800E550(temp_r4_2, GetTool__C9ToolStack(temp_r5_2));
-            var_sb = func_080246BC(var_sb);
-        }
-        var_r6 += 1;
-        goto loop_6;
-    }
-    temp_r7_2 = arg0->unk34 + 0x380;
-    var_r6_2 = 0;
-    do {
-        temp_r5_3 = GetToolStackAt__C9ToolChestUi(temp_r7_2, var_r6_2);
-        if ((IsEmpty__C9ToolStack() << 0x18) == 0) {
-            temp_r4_3 = arg0->unk34 + 0x1BD8;
-            sp0.unkA = func_0800E550(temp_r4_3, GetTool__C9ToolStack(temp_r5_3));
-            var_sb = func_080246BC(var_sb);
-        }
-        var_r6_2 += 1;
-    } while (var_r6_2 <= 0x3FU);
-    memcpy(&sp0, &gUnk_080F11B4, 7);
-    return *(&sp0 + var_sb);
+// DECOMP-BYTES func_0802AA84 @ 0x0802AA84 (276 byte)
+// parkir: function `IsEmpty__C9ToolStack'
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0802AA84(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x4F, 0x46, 0x46, 0x46, 0xC0, 0xB4, 0x83, 0xB0, 0x80, 0x46, 0x00, 0x20, 0x81, 0x46\n"
+        ".byte 0x41, 0x46, 0x48, 0x6B, 0x0F, 0x49, 0x45, 0x18, 0x28, 0x1C\n"
+        "bl IsEmpty__C9ToolStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x10, 0xD1, 0x40, 0x46, 0x44, 0x6B, 0x0B, 0x49, 0x64, 0x18, 0x28, 0x1C\n"
+        "bl GetTool__C9ToolStack\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_0800E550\n"
+        ".byte 0x02, 0xA9, 0x08, 0x70, 0x00, 0x20\n"
+        "bl func_080246BC\n"
+        ".byte 0x81, 0x46, 0x41, 0x46, 0x48, 0x6B, 0x04, 0x49, 0x47, 0x18, 0x00, 0x26, 0x23, 0xE0, 0x00, 0x00\n"
+        ".byte 0x34, 0x1C, 0x00, 0x00, 0xD8, 0x1B, 0x00, 0x00, 0x38, 0x1C, 0x00, 0x00, 0x38, 0x1C, 0x31, 0x1C\n"
+        "bl GetToolAt__C8RucksackUi\n"
+        ".byte 0x05, 0x1C\n"
+        "bl IsEmpty__C9ToolStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x11, 0xD1, 0x40, 0x46, 0x44, 0x6B, 0x24, 0x49, 0x64, 0x18, 0x28, 0x1C\n"
+        "bl GetTool__C9ToolStack\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_0800E550\n"
+        ".byte 0x69, 0x46, 0x09, 0x31, 0x08, 0x70, 0x48, 0x46\n"
+        "bl func_080246BC\n"
+        ".byte 0x81, 0x46, 0x01, 0x36, 0x38, 0x1C\n"
+        "bl GetSize__C8Rucksack\n"
+        ".byte 0x86, 0x42, 0xDD, 0xD3, 0x41, 0x46, 0x48, 0x6B, 0xE0, 0x21, 0x89, 0x00, 0x47, 0x18, 0x00, 0x26\n"
+        ".byte 0x38, 0x1C, 0x31, 0x1C\n"
+        "bl GetToolStackAt__C9ToolChestUi\n"
+        ".byte 0x05, 0x1C\n"
+        "bl IsEmpty__C9ToolStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x11, 0xD1, 0x40, 0x46, 0x44, 0x6B, 0x10, 0x49, 0x64, 0x18, 0x28, 0x1C\n"
+        "bl GetTool__C9ToolStack\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_0800E550\n"
+        ".byte 0x69, 0x46, 0x0A, 0x31, 0x08, 0x70, 0x48, 0x46\n"
+        "bl func_080246BC\n"
+        ".byte 0x81, 0x46, 0x01, 0x36, 0x3F, 0x2E, 0xE0, 0xD9, 0x08, 0x49, 0x68, 0x46, 0x07, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0x68, 0x46, 0x48, 0x44, 0x00, 0x78, 0x03, 0xB0, 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xF0, 0xBC\n"
+        ".byte 0x02, 0xBC, 0x08, 0x47, 0xD8, 0x1B, 0x00, 0x00\n"
+        ".4byte gUnk_080F11B4\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

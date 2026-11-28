@@ -638,6 +638,13 @@ python3 tools/scripts/decomp_engine.py learn | hint <func> | sectors
   kandidat, `--write` menulis draf. Simbol bermangle C++ (`_._10ANpcEntity`)
   dideklarasikan lewat `__asm__("...")`. `pop {r0}` = epilog void
   (POLA-DIFF §2.1). Hanya menulis draf; penilaian byte tetap `fomt`.
+- `draft_bytes.py --func <nama>` — draf *byte-faithful* (naked + `.byte`)
+  dari `baserom.gba` untuk fungsi yang tidak bisa direkonstruksi C murni
+  (POLA-DIFF §139/§143). Byte mentah diganti direktif simbolik HANYA di
+  offset relokasi: `bl <simbol>`, `.4byte <simbol>`, dan untuk pool/jump-table
+  internal label `.L<alamat>` yang ditulis tepat di offset target (jangan
+  `sym+residual`: simbol Thumb memaksa bit-0 sehingga meleset 1 byte).
+  `--dry-run` mencetak tanpa menulis; `--raw` untuk potongan mentah.
 - `synth_types.py` — sintesis typedef dari offset asm (v3: 0/10 MATCH, 7/10
   compile pada pilot); heuristik typing bukan jalan MATCH, lanjutkan dengan
   diff byte.
@@ -728,7 +735,9 @@ pool/runa kontigu, `DECOMP-ABSORB`, rujukan label `.L*`),
 2-mod-4 dan padding ekor), `test_migrate_group_unit.py` (`extend_unit_by_blocks`:
 rujukan `b`/`bl` di dalam blok ikut menarik fungsi ke unit grup),
 `test_audit_consistency.py` (`orphan_entries`: blok di `promoted/*.cc` mana pun
-bukan state yatim, termasuk untuk shard agregat).
+bukan state yatim, termasuk untuk shard agregat), `test_draft_bytes.py`
+(`render`: byte apa adanya, `bl`/`.4byte` hanya di offset relokasi, label
+`.L<alamat>` mendarat tepat di offset target).
 `check_docs.py` menolak skrip `tools/**/*.py` yang belum disebut di berkas ini
 (folder vendored dikecualikan), jadi tes baru tanpa entri menggagalkan gate.
 

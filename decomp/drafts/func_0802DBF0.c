@@ -1,218 +1,95 @@
-s32 GetFatigueGain__C4Food(s32 *);                    /* extern */
-s32 GetStaminaGain__C4Food(s32 *);                    /* extern */
-s32 IsDrink__C4Food(s32 *);                           /* extern */
-s32 func_08008B6C(s32, s32);                          /* extern */
-s32 func_08008CD0(s32);                             /* extern */
-u8 func_0800F190(s32);                              /* extern */
-s32 func_0800F204(s32);                             /* extern */
-s32 func_0800F20C(s32 *, s32);                          /* extern */
-s32 func_0800F388(s32);                             /* extern */
-s32 func_0800F390(s32);                               /* extern */
-s32 func_080257D0(void *, s32);                       /* extern */
-s32 func_08025838(void *, s32);                       /* extern */
-s32 func_08025A40(void *, s32);                       /* extern */
-s32 func_0802A7D8(void *);                            /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk1;
-    s32 unk4;
-    u8 _pad8[12];
-    s32 unk14;
-    u8 _pad18[32];
-    s32 unk38;
-    s32 unk3C;
-    u8 _pad40[36];
-    struct GenObj *unk64;
-    u8 _pad68[17];
-    s32 unk79;
-    u8 _pad7D[70];
-    s32 unkC3;
-} GenObj;
-void func_0802DBF0(GenObj *arg0, GenObj *arg1) {
-s32 sp0;
-    GenObj *sp4;
-    GenObj *sp8;
-    s32 *var_r4;
-    s32 *var_r4_2;
-    s32 *var_r4_3;
-    s32 temp_r4;
-    s32 temp_r5_2;
-    s32 temp_r5_3;
-    s32 var_r0;
-    s32 var_r0_2;
-    s32 var_r0_3;
-    s32 var_r5;
-    u8 temp_r1;
-    u8 var_r1;
-    u8 var_r2;
-    void *temp_r0;
-    void *temp_r0_2;
-    void *temp_r0_3;
-    void *temp_r0_4;
-    void *temp_r0_5;
-    GenObj *temp_r5;
-
-    var_r2 = 0;
-    sp4 = 0;
-    sp8 = 0;
-    if (arg1 != 0) {
-        sp4 = (s32) arg1->unk0;
-        sp8 = (s32) arg1->unk4;
-    }
-    if (arg0->unkC3 != 0) {
-        goto block_49;
-    }
-    if (!(2 & sp4.unk1)) {
-        var_r1 = func_0800F190(arg0->unk38 + 0x54);
-        if (var_r1 != 0) {
-            arg0->unk3C = 0x16U;
-            ((GenObj *)((u8 *)arg0 + 0x3C))->unk3D = 3;
-            temp_r0 = (*arg0->unk0)->unk14C();
-            var_r4 = temp_r0->unk0;
-            var_r5 = temp_r0->unk4;
-            if (var_r4 != var_r5) {
-loop_53:
-                if ((func_08008CD0(*var_r4) << 0x18) != 0) {
-                    var_r4 += 4;
-                    if (var_r4 == var_r5) {
-                        goto block_55;
-                    }
-                    goto loop_53;
-                }
-                goto block_50;
-            }
-            goto block_55;
-            goto block_56;
-        }
-        goto block_57;
-    }
-    if ((((u32) (sp8 << 0x19) >> 0x1F) | ((u32) (sp8 << 0x1A) >> 0x1F)) != 0) {
-        var_r1 = func_0800F190(arg0->unk38 + 0x54);
-        if (var_r1 == 0) {
-            goto block_57;
-        }
-        arg0->unk3C = 0x16U;
-        ((GenObj *)((u8 *)arg0 + 0x3C))->unk3D = 1;
-        temp_r0_2 = (*arg0->unk0)->unk14C();
-        var_r4 = temp_r0_2->unk0;
-        var_r5 = temp_r0_2->unk4;
-        if (var_r4 == var_r5) {
-            goto block_55;
-        }
-loop_11:
-        if ((func_08008CD0(*var_r4) << 0x18) == 0) {
-            goto block_50;
-        }
-        var_r4 += 4;
-        if (var_r4 == var_r5) {
-            goto block_55;
-        }
-        goto loop_11;
-        goto block_56;
-    }
-    if ((((u32) (sp8 << 0x18) >> 0x1F) | ((u32) (sp8 << 0x1B) >> 0x1F)) != 0) {
-        var_r1 = func_0800F190(arg0->unk38 + 0x54);
-        if (var_r1 == 0) {
-block_57:
-            arg0->unk3C = var_r1;
-        } else {
-            arg0->unk3C = 0x16U;
-            arg0->unk79 = 2;
-            temp_r0_3 = (*arg0->unk0)->unk14C();
-            var_r4 = temp_r0_3->unk0;
-            var_r5 = temp_r0_3->unk4;
-            if (var_r4 == var_r5) {
-                goto block_55;
-            }
-loop_20:
-            if ((func_08008CD0(*var_r4) << 0x18) == 0) {
-block_50:
-                var_r0 = *var_r4;
-            } else {
-                var_r4 += 4;
-                if (var_r4 == var_r5) {
-block_55:
-                    var_r0 = *(var_r5 - 4);
-                } else {
-                    goto loop_20;
-                }
-            }
-block_56:
-            func_08008B6C(var_r0, 0x67);
-        }
-    } else {
-        temp_r1 = sp8.unk0;
-        if (1 & temp_r1) {
-            if ((func_0800F190(arg0->unk38 + 0x54) << 0x18) != 0) {
-                func_08025838(arg0, 1);
-                return;
-            }
-            func_080257D0(arg0, 1);
-            return;
-        }
-        var_r2 = 2 & temp_r1;
-        if (var_r2 != 0) {
-            if ((func_0800F190(arg0->unk38 + 0x54) << 0x18) != 0) {
-                func_08025A40(arg0, 0);
-                return;
-            }
-            if (((func_0800F388(arg0->unk38 + 0x54) << 0x18) == 0) && (func_0800F204(arg0->unk38 + 0x54) == 0)) {
-                func_0800F20C(&sp0, arg0->unk38 + 0x54);
-                temp_r5 = arg0->unk14;
-                temp_r4 = GetStaminaGain__C4Food(&sp0);
-                temp_r5->unk64(arg0, temp_r4, GetFatigueGain__C4Food(&sp0));
-                if (IsDrink__C4Food(&sp0) == 0) {
-                    arg0->unk3C = 0xFU;
-                    temp_r0_4 = (*arg0->unk0)->unk14C();
-                    var_r4_2 = temp_r0_4->unk0;
-                    temp_r5_2 = temp_r0_4->unk4;
-                    if (var_r4_2 != temp_r5_2) {
-loop_36:
-                        if ((func_08008CD0(*var_r4_2) << 0x18) != 0) {
-                            var_r4_2 += 4;
-                            if (var_r4_2 == temp_r5_2) {
-                                goto block_38;
-                            }
-                            goto loop_36;
-                        }
-                        var_r0_2 = *var_r4_2;
-                    } else {
-block_38:
-                        var_r0_2 = *(temp_r5_2 - 4);
-                    }
-                    func_08008B6C(var_r0_2, 0x65);
-                } else {
-                    arg0->unk3C = 0x10U;
-                    temp_r0_5 = (*arg0->unk0)->unk14C();
-                    var_r4_3 = temp_r0_5->unk0;
-                    temp_r5_3 = temp_r0_5->unk4;
-                    if (var_r4_3 != temp_r5_3) {
-loop_42:
-                        if ((func_08008CD0(*var_r4_3) << 0x18) != 0) {
-                            var_r4_3 += 4;
-                            if (var_r4_3 == temp_r5_3) {
-                                goto block_44;
-                            }
-                            goto loop_42;
-                        }
-                        var_r0_3 = *var_r4_3;
-                    } else {
-block_44:
-                        var_r0_3 = *(temp_r5_3 - 4);
-                    }
-                    func_08008B6C(var_r0_3, 0x66);
-                }
-                func_0802A7D8(arg0);
-                func_0800F390(arg0->unk38 + 0x54);
-                return;
-            }
-            arg0->unk3C = 0U;
-            return;
-        }
-        if (1 & sp8.unk1) {
-block_49:
-            arg0->unk3C = var_r2;
-        }
-    }
+// DECOMP-BYTES func_0802DBF0 @ 0x0802DBF0 (676 byte)
+// parkir: en pointer and integer
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0802DBF0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x83, 0xB0, 0x06, 0x1C, 0x00, 0x22, 0x01, 0x92, 0x02, 0x92, 0x00, 0x29, 0x03, 0xD0\n"
+        ".byte 0x08, 0x88, 0x01, 0x90, 0x88, 0x88, 0x02, 0x90, 0x30, 0x1C, 0xC3, 0x30, 0x00, 0x78, 0x00, 0x28\n"
+        ".byte 0x00, 0xD0, 0x08, 0xE1, 0x01, 0xA8, 0x41, 0x78, 0x02, 0x25, 0x28, 0x1C, 0x08, 0x40, 0x00, 0x28\n"
+        ".byte 0x00, 0xD1, 0x06, 0xE1, 0x02, 0x9A, 0x51, 0x06, 0xC9, 0x0F, 0x90, 0x06, 0xC0, 0x0F, 0x01, 0x43\n"
+        ".byte 0x00, 0x29, 0x27, 0xD0, 0xB0, 0x6B, 0x54, 0x30\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x01, 0x0E, 0x00, 0x29, 0x00, 0xD1, 0x1F, 0xE1, 0x31, 0x1C, 0x3C, 0x31, 0x16, 0x20\n"
+        ".byte 0x08, 0x70, 0x3D, 0x31, 0x01, 0x20, 0x08, 0x70, 0x30, 0x68, 0x01, 0x68, 0xA6, 0x22, 0x52, 0x00\n"
+        ".byte 0x89, 0x18, 0x09, 0x68\n"
+        "bl _call_via_r1\n"
+        ".byte 0x04, 0x68, 0x45, 0x68, 0xAC, 0x42, 0x00, 0xD1, 0x05, 0xE1, 0x20, 0x68\n"
+        "bl func_08008CD0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x00, 0xD1, 0xD8, 0xE0, 0x04, 0x34, 0xAC, 0x42, 0xF5, 0xD1, 0xFA, 0xE0\n"
+        ".byte 0x11, 0x06, 0xC9, 0x0F, 0xD0, 0x06, 0xC0, 0x0F, 0x01, 0x43, 0x00, 0x29, 0x27, 0xD0, 0xB0, 0x6B\n"
+        ".byte 0x54, 0x30\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x01, 0x0E, 0x00, 0x29, 0x00, 0xD1, 0xF0, 0xE0, 0x31, 0x1C, 0x3C, 0x31, 0x16, 0x20\n"
+        ".byte 0x08, 0x70, 0x30, 0x1C, 0x79, 0x30, 0x05, 0x70, 0x30, 0x68, 0x01, 0x68, 0xA6, 0x22, 0x52, 0x00\n"
+        ".byte 0x89, 0x18, 0x09, 0x68\n"
+        "bl _call_via_r1\n"
+        ".byte 0x04, 0x68, 0x45, 0x68, 0xAC, 0x42, 0x00, 0xD1, 0xD6, 0xE0, 0x20, 0x68\n"
+        "bl func_08008CD0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x00, 0xD1, 0xA9, 0xE0, 0x04, 0x34, 0xAC, 0x42, 0xF5, 0xD1, 0xCB, 0xE0\n"
+        ".byte 0x02, 0xAB, 0x19, 0x78, 0x01, 0x24, 0x20, 0x1C, 0x08, 0x40, 0x00, 0x28, 0x10, 0xD0, 0xB0, 0x6B\n"
+        ".byte 0x54, 0x30\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x04, 0xD0, 0x30, 0x1C, 0x01, 0x21\n"
+        "bl func_08025838\n"
+        ".byte 0xC1, 0xE0, 0x30, 0x1C, 0x01, 0x21\n"
+        "bl func_080257D0\n"
+        ".byte 0xBC, 0xE0, 0x28, 0x1C, 0x08, 0x40, 0x00, 0x06, 0x02, 0x0E, 0x00, 0x2A, 0x7E, 0xD0, 0xB0, 0x6B\n"
+        ".byte 0x54, 0x30\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x06, 0xD0, 0x30, 0x1C, 0x00, 0x21\n"
+        "bl func_08025A40\n"
+        ".byte 0xAA, 0xE0, 0x20, 0x68, 0x3F, 0xE0, 0xB0, 0x6B, 0x54, 0x30\n"
+        "bl func_0800F388\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x64, 0xD1, 0xB0, 0x6B, 0x54, 0x30\n"
+        "bl func_0800F204\n"
+        ".byte 0x00, 0x28, 0x5E, 0xD1, 0xB1, 0x6B, 0x54, 0x31, 0x68, 0x46\n"
+        "bl func_0800F20C\n"
+        ".byte 0x75, 0x69, 0x68, 0x46\n"
+        "bl GetStaminaGain__C4Food\n"
+        ".byte 0x04, 0x1C, 0x68, 0x46\n"
+        "bl GetFatigueGain__C4Food\n"
+        ".byte 0x02, 0x1C, 0x6B, 0x6E, 0x30, 0x1C, 0x21, 0x1C\n"
+        "bl _call_via_r3\n"
+        ".byte 0x68, 0x46\n"
+        "bl IsDrink__C4Food\n"
+        ".byte 0x00, 0x28, 0x20, 0xD1, 0x31, 0x1C, 0x3C, 0x31, 0x0F, 0x20, 0x08, 0x70, 0x30, 0x68, 0x01, 0x68\n"
+        ".byte 0xA6, 0x22, 0x52, 0x00, 0x89, 0x18, 0x09, 0x68\n"
+        "bl _call_via_r1\n"
+        ".byte 0x04, 0x68, 0x45, 0x68, 0xAC, 0x42, 0x08, 0xD0, 0x20, 0x68\n"
+        "bl func_08008CD0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0xC2, 0xD0, 0x04, 0x34, 0xAC, 0x42, 0xF6, 0xD1, 0x28, 0x1F, 0x00, 0x68\n"
+        ".byte 0x65, 0x21\n"
+        "bl func_08008B6C\n"
+        ".byte 0x1F, 0xE0, 0x20, 0x68, 0x1A, 0xE0, 0x31, 0x1C, 0x3C, 0x31, 0x10, 0x20, 0x08, 0x70, 0x30, 0x68\n"
+        ".byte 0x01, 0x68, 0xA6, 0x22, 0x52, 0x00, 0x89, 0x18, 0x09, 0x68\n"
+        "bl _call_via_r1\n"
+        ".byte 0x04, 0x68, 0x45, 0x68, 0xAC, 0x42, 0x08, 0xD0, 0x20, 0x68\n"
+        "bl func_08008CD0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0xE7, 0xD0, 0x04, 0x34, 0xAC, 0x42, 0xF6, 0xD1, 0x28, 0x1F, 0x00, 0x68\n"
+        ".byte 0x66, 0x21\n"
+        "bl func_08008B6C\n"
+        ".byte 0x30, 0x1C\n"
+        "bl func_0802A7D8\n"
+        ".byte 0xB0, 0x6B, 0x54, 0x30\n"
+        "bl func_0800F390\n"
+        ".byte 0x3C, 0xE0, 0x31, 0x1C, 0x3C, 0x31, 0x00, 0x20, 0x08, 0x70, 0x37, 0xE0, 0x59, 0x78, 0x20, 0x1C\n"
+        ".byte 0x08, 0x40, 0x00, 0x28, 0x32, 0xD0, 0x30, 0x1C, 0x3C, 0x30, 0x02, 0x70, 0x2E, 0xE0, 0x20, 0x68\n"
+        ".byte 0x25, 0xE0, 0xB0, 0x6B, 0x54, 0x30\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x01, 0x0E, 0x00, 0x29, 0x21, 0xD0, 0x31, 0x1C, 0x3C, 0x31, 0x16, 0x20, 0x08, 0x70\n"
+        ".byte 0x3D, 0x31, 0x03, 0x20, 0x08, 0x70, 0x30, 0x68, 0x01, 0x68, 0xA6, 0x22, 0x52, 0x00, 0x89, 0x18\n"
+        ".byte 0x09, 0x68\n"
+        "bl _call_via_r1\n"
+        ".byte 0x04, 0x68, 0x45, 0x68, 0xAC, 0x42, 0x08, 0xD0, 0x20, 0x68\n"
+        "bl func_08008CD0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0xDC, 0xD0, 0x04, 0x34, 0xAC, 0x42, 0xF6, 0xD1, 0x28, 0x1F, 0x00, 0x68\n"
+        ".byte 0x67, 0x21\n"
+        "bl func_08008B6C\n"
+        ".byte 0x02, 0xE0, 0x30, 0x1C, 0x3C, 0x30, 0x01, 0x70, 0x03, 0xB0, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

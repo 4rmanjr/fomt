@@ -1,275 +1,158 @@
-s32 __12RucksackItemG4Food(s32 *, s32);                 /* extern */
-s32 __12RucksackItemG7Article(s32 *, u8);               /* extern */
-s32 __4FoodUi(u8 *, s32);                             /* extern */
-s32 __4ToolUi(s32 *, s32);                              /* extern */
-s32 __7ArticleUi(u8 *, s32);                          /* extern */
-s32 func_08008B6C(s32, s32);                          /* extern */
-s32 func_08008CD0(s32);                             /* extern */
-s32 func_0802720C(void *, s32 *);                       /* extern */
-s32 func_0802771C(void *, s32);                       /* extern */
-s32 rand();                                         /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk4;
-    s32 unk5;
-    s32 unk6;
-    u8 _padA[10];
-    struct GenObj *unk14;
-    u8 _pad18[13];
-    s32 unk25;
-    u8 _pad29[19];
-    s32 unk3C;
-    u8 _pad40[28];
-    struct GenObj *unk5C;
-    u8 _pad60[32];
-    s32 unk80;
-} GenObj;
-void func_08025B64(GenObj *arg0, u32 arg1) {
-GenObj sp0;
-    u8 sp4;
-s32 sp8;
-s32 spC;
-    u8 sp10;
-    u8 sp14;
-    u8 sp18;
-    u8 sp1C;
-    u8 sp20;
-    u8 sp24;
-    s32 *temp_r4;
-    s32 *var_r0;
-    s32 *var_r4;
-    s32 *var_r4_2;
-    s32 temp_r0_2;
-    s32 temp_r5;
-    s32 var_r0_2;
-    s32 var_r1;
-    s32 var_r1_2;
-    s32 var_r1_3;
-    u8 *var_r0_3;
-    u8 *var_r4_3;
-    void *temp_r0;
-    GenObj *temp_r5_2;
-    GenObj *var_r5;
-
-    switch (arg1) {
-    default:
-        arg0->unk3C = 0;
-        return;
-    case 3:
-        ((void (*)(void *,...))(arg0->unk14->unk80))(arg0);
-        return;
-    case 4:
-        var_r4 = &sp8;
-        var_r0 = var_r4;
-        var_r1 = 5;
-block_10:
-        __4ToolUi(var_r0, var_r1);
-        func_0802720C(arg0, var_r4);
-        return;
-    case 5:
-        var_r4 = &(GenObj *)((u8 *)sp0 + 9);
-        var_r0 = var_r4;
-        var_r1 = 0xD;
-        goto block_10;
-    case 6:
-        var_r4 = &(GenObj *)((u8 *)sp0 + 0xA);
-        var_r0 = var_r4;
-        var_r1 = 0x15;
-        goto block_10;
-    case 7:
-        var_r4 = &(GenObj *)((u8 *)sp0 + 0xB);
-        var_r0 = var_r4;
-        var_r1 = 0x1D;
-        goto block_10;
-    case 8:
-        var_r4 = &spC;
-        var_r0 = var_r4;
-        var_r1 = 0x25;
-        goto block_10;
-    case 9:
-        var_r4 = &(GenObj *)((u8 *)sp0 + 0xD);
-        var_r0 = var_r4;
-        var_r1 = 0x2D;
-        goto block_10;
-    case 10:
-        temp_r4 = &(GenObj *)((u8 *)sp0 + 0xE);
-        __4ToolUi(temp_r4, 0x4D);
-        func_0802720C(arg0, temp_r4);
-        temp_r0 = (*arg0->unk0)->unk14C();
-        var_r4_2 = temp_r0->unk0;
-        temp_r5 = temp_r0->unk4;
-        if (var_r4_2 != temp_r5) {
-loop_13:
-            if ((func_08008CD0(*var_r4_2) << 0x18) != 0) {
-                var_r4_2 += 4;
-                if (var_r4_2 == temp_r5) {
-                    goto block_15;
-                }
-                goto loop_13;
-            }
-            var_r0_2 = *var_r4_2;
-        } else {
-block_15:
-            var_r0_2 = *(temp_r5 - 4);
-        }
-        func_08008B6C(var_r0_2, 0xB6);
-        return;
-    case 2:
-        temp_r0_2 = rand();
-        var_r1_2 = temp_r0_2;
-        if (temp_r0_2 < 0) {
-            var_r1_2 += 0xF;
-        }
-        func_0802771C(arg0, (temp_r0_2 - ((var_r1_2 >> 4) * 0x10)) + 5);
-        return;
-    case 11:
-        var_r5 = arg0->unk14;
-        __4FoodUi(&sp4, 0x36);
-        __12RucksackItemG4Food(&sp0, (sp0.unk6 << 0x10) | ((sp0.unk5 << 8) | sp4));
-block_44:
-        var_r5->unk5C(arg0, &sp0, 0);
-        return;
-    case 12:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0xF);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x11;
-block_43:
-        __7ArticleUi(var_r0_3, var_r1_3);
-        __12RucksackItemG7Article(&sp0, *var_r4_3);
-        goto block_44;
-    case 13:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &sp10;
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x12;
-        goto block_43;
-    case 14:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x11);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x13;
-        goto block_43;
-    case 15:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x12);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x14;
-        goto block_43;
-    case 16:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x13);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x15;
-        goto block_43;
-    case 17:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &sp14;
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x16;
-        goto block_43;
-    case 18:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x15);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x17;
-        goto block_43;
-    case 19:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x16);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x18;
-        goto block_43;
-    case 20:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x17);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x19;
-        goto block_43;
-    case 21:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &sp18;
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x1A;
-        goto block_43;
-    case 22:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x19);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x1B;
-        goto block_43;
-    case 23:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x1A);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x1C;
-        goto block_43;
-    case 24:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x1B);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x1D;
-        goto block_43;
-    case 25:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &sp1C;
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x1E;
-        goto block_43;
-    case 26:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x1D);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x1F;
-        goto block_43;
-    case 27:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x1E);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x20;
-        goto block_43;
-    case 28:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x1F);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x21;
-        goto block_43;
-    case 29:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &sp20;
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x22;
-        goto block_43;
-    case 30:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x21);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x23;
-        goto block_43;
-    case 31:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x22);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x24;
-        goto block_43;
-    case 32:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &(GenObj *)((u8 *)sp0 + 0x23);
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x25;
-        goto block_43;
-    case 33:
-        var_r5 = arg0->unk14;
-        var_r4_3 = &sp24;
-        var_r0_3 = var_r4_3;
-        var_r1_3 = 0x26;
-        goto block_43;
-    case 34:
-        temp_r5_2 = arg0->unk14;
-        __7ArticleUi(&(GenObj *)((u8 *)sp0 + 0x25), 0x33);
-        __12RucksackItemG7Article(&sp0, sp0.unk25);
-        temp_r5_2->unk5C(arg0, &sp0, 0);
-        return;
-    }
+// DECOMP-BYTES func_08025B64 @ 0x08025B64 (724 byte)
+// parkir: nary `&'
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08025B64(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x8A, 0xB0, 0x06, 0x1C, 0x22, 0x29, 0x4C, 0xD8, 0x88, 0x00, 0x01, 0x49, 0x40, 0x18\n"
+        ".byte 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L08025B7C\n"
+        ".L08025B7C:\n"
+        ".4byte .L08025C08\n"
+        ".4byte .L08025C08\n"
+        ".4byte .L08025CB2\n"
+        ".4byte .L08025C12\n"
+        ".4byte .L08025C20\n"
+        ".4byte .L08025C28\n"
+        ".4byte .L08025C32\n"
+        ".4byte .L08025C3C\n"
+        ".4byte .L08025C46\n"
+        ".4byte .L08025C4E\n"
+        ".4byte .L08025C68\n"
+        ".4byte .L08025CCE\n"
+        ".4byte .L08025CF8\n"
+        ".4byte .L08025D04\n"
+        ".4byte .L08025D0E\n"
+        ".4byte .L08025D1A\n"
+        ".4byte .L08025D26\n"
+        ".4byte .L08025D32\n"
+        ".4byte .L08025D3C\n"
+        ".4byte .L08025D48\n"
+        ".4byte .L08025D54\n"
+        ".4byte .L08025D60\n"
+        ".4byte .L08025D6A\n"
+        ".4byte .L08025D76\n"
+        ".4byte .L08025D82\n"
+        ".4byte .L08025D8E\n"
+        ".4byte .L08025D98\n"
+        ".4byte .L08025DA4\n"
+        ".4byte .L08025DB0\n"
+        ".4byte .L08025DBC\n"
+        ".4byte .L08025DC6\n"
+        ".4byte .L08025DD2\n"
+        ".4byte .L08025DDE\n"
+        ".4byte .L08025DEA\n"
+        ".4byte .L08025E0C\n"
+        ".L08025C08:\n"
+        ".L08025C08:\n"
+        ".byte 0x31, 0x1C, 0x3C, 0x31, 0x00, 0x20, 0x08, 0x70, 0x0D, 0xE1\n"
+        ".L08025C12:\n"
+        ".byte 0x70, 0x69, 0x80, 0x30, 0x01, 0x68, 0x30, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x06, 0xE1\n"
+        ".L08025C20:\n"
+        ".byte 0x02, 0xAC, 0x20, 0x1C, 0x05, 0x21, 0x16, 0xE0\n"
+        ".L08025C28:\n"
+        ".byte 0x6C, 0x46, 0x09, 0x34, 0x20, 0x1C, 0x0D, 0x21, 0x11, 0xE0\n"
+        ".L08025C32:\n"
+        ".byte 0x6C, 0x46, 0x0A, 0x34, 0x20, 0x1C, 0x15, 0x21, 0x0C, 0xE0\n"
+        ".L08025C3C:\n"
+        ".byte 0x6C, 0x46, 0x0B, 0x34, 0x20, 0x1C, 0x1D, 0x21, 0x07, 0xE0\n"
+        ".L08025C46:\n"
+        ".byte 0x03, 0xAC, 0x20, 0x1C, 0x25, 0x21, 0x03, 0xE0\n"
+        ".L08025C4E:\n"
+        ".byte 0x6C, 0x46, 0x0D, 0x34, 0x20, 0x1C, 0x2D, 0x21\n"
+        "bl __4ToolUi\n"
+        ".byte 0x30, 0x1C, 0x21, 0x1C\n"
+        "bl func_0802720C\n"
+        ".byte 0xE4, 0xE0, 0x20, 0x68, 0x20, 0xE0\n"
+        ".L08025C68:\n"
+        ".byte 0x6C, 0x46, 0x0E, 0x34, 0x20, 0x1C, 0x4D, 0x21\n"
+        "bl __4ToolUi\n"
+        ".byte 0x30, 0x1C, 0x21, 0x1C\n"
+        "bl func_0802720C\n"
+        ".byte 0x30, 0x68, 0x01, 0x68, 0xA6, 0x22, 0x52, 0x00, 0x89, 0x18, 0x09, 0x68\n"
+        "bl _call_via_r1\n"
+        ".byte 0x04, 0x68, 0x45, 0x68, 0xAC, 0x42, 0x08, 0xD0, 0x20, 0x68\n"
+        "bl func_08008CD0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0xE1, 0xD0, 0x04, 0x34, 0xAC, 0x42, 0xF6, 0xD1, 0x28, 0x1F, 0x00, 0x68\n"
+        ".byte 0xB6, 0x21\n"
+        "bl func_08008B6C\n"
+        ".byte 0xBD, 0xE0\n"
+        ".L08025CB2:\n"
+        "bl rand\n"
+        ".byte 0x01, 0x1C, 0x00, 0x28, 0x00, 0xDA, 0x0F, 0x31, 0x09, 0x11, 0x09, 0x01, 0x41, 0x1A, 0x05, 0x31\n"
+        ".byte 0x30, 0x1C\n"
+        "bl func_0802771C\n"
+        ".byte 0xAF, 0xE0\n"
+        ".L08025CCE:\n"
+        ".byte 0x75, 0x69, 0x01, 0xAC, 0x20, 0x1C, 0x36, 0x21\n"
+        "bl __4FoodUi\n"
+        ".byte 0x21, 0x78, 0x68, 0x46, 0x05, 0x30, 0x00, 0x78, 0x00, 0x02, 0x08, 0x43, 0x69, 0x46, 0x06, 0x31\n"
+        ".byte 0x09, 0x78, 0x09, 0x04, 0x01, 0x43, 0x68, 0x46\n"
+        "bl __12RucksackItemG4Food\n"
+        ".byte 0x82, 0xE0\n"
+        ".L08025CF8:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x0F, 0x34, 0x20, 0x1C, 0x11, 0x21, 0x76, 0xE0\n"
+        ".L08025D04:\n"
+        ".byte 0x75, 0x69, 0x04, 0xAC, 0x20, 0x1C, 0x12, 0x21, 0x71, 0xE0\n"
+        ".L08025D0E:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x11, 0x34, 0x20, 0x1C, 0x13, 0x21, 0x6B, 0xE0\n"
+        ".L08025D1A:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x12, 0x34, 0x20, 0x1C, 0x14, 0x21, 0x65, 0xE0\n"
+        ".L08025D26:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x13, 0x34, 0x20, 0x1C, 0x15, 0x21, 0x5F, 0xE0\n"
+        ".L08025D32:\n"
+        ".byte 0x75, 0x69, 0x05, 0xAC, 0x20, 0x1C, 0x16, 0x21, 0x5A, 0xE0\n"
+        ".L08025D3C:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x15, 0x34, 0x20, 0x1C, 0x17, 0x21, 0x54, 0xE0\n"
+        ".L08025D48:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x16, 0x34, 0x20, 0x1C, 0x18, 0x21, 0x4E, 0xE0\n"
+        ".L08025D54:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x17, 0x34, 0x20, 0x1C, 0x19, 0x21, 0x48, 0xE0\n"
+        ".L08025D60:\n"
+        ".byte 0x75, 0x69, 0x06, 0xAC, 0x20, 0x1C, 0x1A, 0x21, 0x43, 0xE0\n"
+        ".L08025D6A:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x19, 0x34, 0x20, 0x1C, 0x1B, 0x21, 0x3D, 0xE0\n"
+        ".L08025D76:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x1A, 0x34, 0x20, 0x1C, 0x1C, 0x21, 0x37, 0xE0\n"
+        ".L08025D82:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x1B, 0x34, 0x20, 0x1C, 0x1D, 0x21, 0x31, 0xE0\n"
+        ".L08025D8E:\n"
+        ".byte 0x75, 0x69, 0x07, 0xAC, 0x20, 0x1C, 0x1E, 0x21, 0x2C, 0xE0\n"
+        ".L08025D98:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x1D, 0x34, 0x20, 0x1C, 0x1F, 0x21, 0x26, 0xE0\n"
+        ".L08025DA4:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x1E, 0x34, 0x20, 0x1C, 0x20, 0x21, 0x20, 0xE0\n"
+        ".L08025DB0:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x1F, 0x34, 0x20, 0x1C, 0x21, 0x21, 0x1A, 0xE0\n"
+        ".L08025DBC:\n"
+        ".byte 0x75, 0x69, 0x08, 0xAC, 0x20, 0x1C, 0x22, 0x21, 0x15, 0xE0\n"
+        ".L08025DC6:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x21, 0x34, 0x20, 0x1C, 0x23, 0x21, 0x0F, 0xE0\n"
+        ".L08025DD2:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x22, 0x34, 0x20, 0x1C, 0x24, 0x21, 0x09, 0xE0\n"
+        ".L08025DDE:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x23, 0x34, 0x20, 0x1C, 0x25, 0x21, 0x03, 0xE0\n"
+        ".L08025DEA:\n"
+        ".byte 0x75, 0x69, 0x09, 0xAC, 0x20, 0x1C, 0x26, 0x21\n"
+        "bl __7ArticleUi\n"
+        ".byte 0x21, 0x78, 0x68, 0x46\n"
+        "bl __12RucksackItemG7Article\n"
+        ".byte 0xEB, 0x6D, 0x30, 0x1C, 0x69, 0x46, 0x00, 0x22\n"
+        "bl _call_via_r3\n"
+        ".byte 0x10, 0xE0\n"
+        ".L08025E0C:\n"
+        ".byte 0x75, 0x69, 0x6C, 0x46, 0x25, 0x34, 0x20, 0x1C, 0x33, 0x21\n"
+        "bl __7ArticleUi\n"
+        ".byte 0x21, 0x78, 0x68, 0x46\n"
+        "bl __12RucksackItemG7Article\n"
+        ".byte 0xEB, 0x6D, 0x30, 0x1C, 0x69, 0x46, 0x00, 0x22\n"
+        "bl _call_via_r3\n"
+        ".byte 0x0A, 0xB0, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

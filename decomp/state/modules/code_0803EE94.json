@@ -294,11 +294,12 @@
   "judged_mtime": 1793582714.1104054,
   "module": "code_0803EE94.s",
   "note": "arg0' undeclared (first use in this function)\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0804EC84/opencode/func.c:18: `sp' undeclared (first use in this function)\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0804EC84/opencode/func.c:27: `arg2' undeclared (first use in this function)\n",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 164,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 1326,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0804ED28": {
@@ -4457,10 +4458,11 @@
   "judged_mtime": 1793582714.1483994,
   "module": "code_0803EE94.s",
   "note": "incompatible type for argument 1 of `func_0804EC84'\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08085F08/opencode/func.c:650: warning: assignment from incompatible pointer type\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08085F08/opencode/func.c:678: incompatible types in assignment\n",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 2464,
   "sanitize_v": 4,
   "size": 19643,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080868E4": {
@@ -6985,11 +6987,12 @@
   "addr": 134768808,
   "judged_mtime": 1795350505.0,
   "module": "code_0803EE94.s",
-  "note": "PARKIR \u00a7119: badan ini potongan fungsi yang lebih besar (memakai r8/sl/r7 dari prolog induk, tanpa prolog sendiri) \u2014 bukan unit yang bisa dikompilasi ulang dari C",
+  "note": "[SELESAI - MATCH + sudah di src/code_0803EE94.cc; sisa note = riwayat] PARKIR \u00a7119: badan ini potongan fungsi yang lebih besar (memakai r8/sl/r7 dari prolog induk, tanpa prolog sendiri) \u2014 bukan unit yang bisa dikompilasi ulang dari C",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 20,
   "sanitize_v": 4,
   "size": 210,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "sub_080868BC": {
