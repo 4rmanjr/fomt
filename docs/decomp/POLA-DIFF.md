@@ -6613,17 +6613,52 @@ $ cmp -l <hasil> baserom.gba | wc -l
 48                                 # dari 5.841.044 (seluruh ROM bergeser)
 ```
 
-### §144b. Sisa 48 byte: tabel jump `func_0802F0EC` + 2 byte pad section
+### §144b. Pad 4-batas: DIPECAHKAN; tabel jump interior: DINDING (gate judge)
 
-1. 2 byte di `0x08031F1E..F1F`: section kode berakhir 2 byte lebih awal,
-   celah antar-section diisi linker `0xFF` (`ff ff` vs `00 00` di ROM).
-   Draf `--code-only` perlu memuat padding sampai batas 4
-   (`0x08031F20 - 0x08031E0A = 278`, bukan 276).
-2. 43 byte di `0x0802F160..0x0802F220`: tabel jump `func_0802F0EC` memuat
-   `.4byte .L0802FC14` / `.L08031A92` / `.L08031DB8` — label **interior**
-   milik `sub_0802FBFC` / `sub_08031A5E` / `sub_08031D74`. Setelah fungsi
-   itu pindah ke `src/`, labelnya tak ada lagi dan rujukannya jadi simbol
-   `STT_FUNC`; ld menambahkan bit Thumb sehingga nilai di pool menjadi
-   **ganjil** (`...13` vs `...14` di ROM, `...91` vs `...92`, `...b7` vs
-   `...b8`). Perlu kompensasi 1 pada rujukan label interior lintas-section,
-   atau pertahankan label itu di section asm pemiliknya.
+**Pad 278 byte (beres).** Section src untuk `sub_08031E0A` harus 278 byte
+(0x08031E0A..0x08031F1F) supaya section berikutnya jatuh tepat di 0x08031F20.
+Dua hal membuatnya meleset:
+
+1. draf `--code-only` memotong di 277 byte -> linker mengisi celah 2 byte
+   dengan `0xFF` (`...0047ffff` vs ROM `...00470000`). Sekarang drafter
+   membulatkan kode ke batas 4 absolut memakai byte ROM:
+   `code-only: 278 byte (ekor data 316B dipilah)`.
+2. `close_section()` menyintesis `.align 2, 0` **di dalam** section align-1;
+   GAS hanya MENAIKKAN alignment, jadi section membulat ke 280 byte
+   (`00000118`) dan section berikutnya bergeser +4. Untuk section bertanda
+   `DECOMP-TAIL` penutup itu kini dilewati (`skip_tail_pad`, hanya untuk
+   berkas `build/src/*.s` — kalau dipakai juga untuk `.split.s`, baseline
+   justru merah).
+
+Hasil: `objdump -h` -> `00000116 ... 2**1`, `nm` -> `08031e0a`, ukuran ROM
+`8388608`, dan sisa beda tinggal 46 byte.
+
+**46 byte sisa (dinding).** `func_0802F0EC` punya tabel jump di
+0x0802F160..0x0802F220 berisi 46 kata `.4byte .L0802FC14` /
+`.L08031A92` / `.L08031DB8` — label **interior** milik
+`sub_0802FBFC`/`sub_08031A5E`/`sub_0803192E`/`sub_08030E0A`/`sub_08031D74`.
+Selama fungsi-fungsi itu di asm, GAS merelokasi lewat **simbol section**
+(addend = offset), jadi kata di ROM genap. Begitu pindah ke `src/`, satu-
+satunya bentuk yang lolos gate judge adalah relokasi abs ke **simbol fungsi**
+(`sub_08031A5E+0x33`), dan simbol Thumb tak bisa menyatakan alamat genap:
+
+| addend ditulis | hasil di ROM | seharusnya |
+|---|---|---|
+| `+0x17` | `...13` | `...14` |
+| `+0x18` | `...15` | `...14` |
+
+(GAS menggeser addend 1 untuk simbol Thumb, ld menambahkan bit-0; addend
+ganjil -> nilai = addend, addend genap -> nilai = addend+1, sehingga hasil
+selalu **ganjil**.) Jalan keluar yang dicoba dan ditolak gate:
+
+* `.4byte 0x0802FC14` literal -> `byte +0x74: 0x14 vs ref 0x0` (judge
+  mem-mask byte di offset berelokasi; kandidat tanpa relokasi = DIFF);
+* `.set .Labs..., 0x0802FC14` -> GAS melipat, tak ada relokasi (DIFF sama);
+* `.4byte 0x... + .reloc .-4, R_ARM_ABS32, .Lzero` -> relokasinya jadi milik
+  section sendiri: `reloc [(76, 2, 'func_0802F0EC'), ...]` vs ref
+  `sub_08031A5E` -> DIFF.
+
+Sisa jalan (belum diambil): definisikan simbol NON-fungsi di alamat interior
+itu (menambah satu simbol ke inventaris — dilarang misi), atau ubah gate
+relokasi judge (dilarang), atau biarkan `func_0802F0EC` tetap di asm
+(migrasi unit tak tuntas). Karena itu unit ini masih promote-only.

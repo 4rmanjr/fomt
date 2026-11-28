@@ -150,7 +150,33 @@ def strip_stale(text):
     return "\n".join(keep) + "\n"
 
 
-def rewrite(text, addrs, src_present=None):
+TAIL_RE = re.compile(r"DECOMP-TAIL\s+(\.[\w.]+)")
+_TAIL_CACHE = None
+
+
+def tail_marked() -> set:
+    """Section yang ditandai `DECOMP-TAIL` di src/ (ekornya dipilah splitter).
+
+    Section itu WAJIB berkas kode yang panjangnya 2-mod-4 tepat sampai batas
+    4 absolut, jadi penutup `.align 2, 0` milik close_section justru
+    membulatkan panjangnya ke 280 byte (GAS menganggap section 4-aligned),
+    menabrak section berikutnya dan menggeser seluruh ROM +4 byte.
+    """
+    global _TAIL_CACHE
+    if _TAIL_CACHE is not None:
+        return _TAIL_CACHE
+    names = set()
+    for pat in ("*.cc", "*.c"):
+        for q in (REPO / "src").glob(pat):
+            try:
+                names.update(TAIL_RE.findall(q.read_text(errors="replace")))
+            except OSError:
+                continue
+    _TAIL_CACHE = names
+    return names
+
+
+def rewrite(text, addrs, src_present=None, skip_tail_pad=False):
     text = strip_stale(text)
     present = {addr_of(m.group(1)) for m in SEC_RE.finditer(text)
                if is_code_section(m.group(1))}
@@ -170,6 +196,8 @@ def rewrite(text, addrs, src_present=None):
         0x080e0eee; `.align 2, 0` sendiri terverifikasi menulis byte 0).
         """
         if cur_addr is None or cur_addr % 4 != 0:
+            return
+        if skip_tail_pad and sec in tail_marked():
             return
         nxt = addr_of(next_name) if next_name else None
         if nxt is None or nxt % 4 != 0:
@@ -204,6 +232,12 @@ def rewrite(text, addrs, src_present=None):
             if seen == 0:
                 held = f"\t.align {al}, 0"
                 seen = 1
+            elif skip_tail_pad and sec in tail_marked():
+                # Section DECOMP-TAIL wajib tetap align-1: GAS hanya MENAIKKAN
+                # alignment section, jadi sisa `.align 2, 0` (codegen/penutup)
+                # membuat sh_addralign 4 dan panjang section membulat 280 ->
+                # section berikutnya bergeser +4 (seluruh ROM).
+                held = "\t.align 1, 0"
             else:
                 held = line
             continue
@@ -255,7 +289,8 @@ def main(argv):
         present0 = {addr_of(m.group(1)) for m in SEC_RE.finditer(src)
                     if is_code_section(m.group(1))}
         addrs = sorted(x for x in (present0 | srv) if x is not None)
-    new = rewrite(src, addrs, srv or None)
+    new = rewrite(src, addrs, srv or None,
+                  skip_tail_pad="/src/" in str(p))
     present = {addr_of(m.group(1)) for m in SEC_RE.finditer(new)
                if is_code_section(m.group(1))}
     new += tail(new, addrs, present, srv or None)

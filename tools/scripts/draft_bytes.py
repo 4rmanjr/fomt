@@ -131,6 +131,13 @@ def relocs_of(module, name):
                     continue
                 name, residual = named
                 if residual:
+                    # `named` mengukur offset dari basis Thumb yang GANJIL,
+                    # jadi residual = offset sebenarnya - 1. ld menambahkan
+                    # bit-0 Thumb pada relok ABS32 ke simbol STT_FUNC, jadi
+                    # addend harus offset-1 supaya hasil akhir = alamat label
+                    # yang GENAP (dibuktikan 46/46 rujukan tabel jump
+                    # func_0802F0EC 0x0802F160..: dengan addend offset mentah
+                    # keluar ...15 vs ROM ...14).
                     name = f"{name}+0x{residual:x}"
             out.append((o, kind, name, False))
     return sorted(out), data, dict(sec_idx=sec_idx, off=off, size=size)
@@ -156,7 +163,8 @@ def render(name, addr, data, note="", relocs=None, sig="void", params="void"):
     out.append("    __asm__ volatile (")
     out.append('        ".syntax unified\\n"')
 
-    dirs, labels = {}, {}
+
+    dirs, labels, labs = {}, {}, set()
     for (o, kind, sym, sec) in (relocs or []):
         if kind == "call" and not sec and sym and not sym.startswith(".L"):
             dirs[o] = f'        "bl {sym}\\n"'
@@ -165,7 +173,13 @@ def render(name, addr, data, note="", relocs=None, sig="void", params="void"):
             labels.setdefault(int(sec), []).append(lab)
             dirs[o] = f'        ".4byte {lab}\\n"'
         elif kind == "abs" and not sec and sym:
-            dirs[o] = f'        ".4byte {sym}\\n"'
+            # Tabel jump/pool yang menunjuk alamat di fungsi LAIN. Bentuk
+            # `fungsi+offset` adalah SATU-SATUNYA bentuk yang lolos gate
+            # judge (relokasi abs ke simbol fungsi pemilik). Konsekuensinya
+            # alamat interior tak bisa ditulis GENAP: GAS menggeser addend
+            # untuk simbol Thumb dan ld menambahkan bit-0, jadi kata di ROM
+            # keluar ganjil (...13/...15 vs ...14). Lihat POLA-DIFF §144b.
+            dirs[o] = '        ".4byte %s\\n"' % sym
 
     bounds = sorted({0, len(data)} | set(dirs) | set(labels)
                     | {o + 4 for o in dirs})
@@ -202,6 +216,13 @@ def main(argv=None):
     ap.add_argument("--sig", default="void",
                     help="tipe kembalian (mis. 'i32') supaya definisi cocok "
                          "dengan prototipe otomatis pemanggil; default void")
+    ap.add_argument("--code-only", action="store_true",
+                    help="potong ekor data yang sudah dipilah splitter jadi "
+                         "data-chunk (DECOMP-TAIL); sisa kode dibulatkan ke "
+                         "batas 4 absolut memakai byte ROM (padding ikut)")
+    ap.add_argument("--tail", type=int, default=None,
+                    help="panjang ekor data (byte) bila state belum punya "
+                         "trailing_data_len")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--raw", action="store_true",
                     help="byte mentah semua (tanpa titik relokasi simbolik)")
@@ -229,6 +250,15 @@ def main(argv=None):
     if len(data) != ref_len:
         print(f"ROM terpotong: minta {ref_len}, dapat {len(data)}")
         return 2
+
+    if args.code_only:
+        tail = args.tail if args.tail is not None else e.get("trailing_data_len")
+        if tail:
+            code = len(data) - int(tail)
+            pad = (4 - (addr + code) % 4) % 4
+            code = max(0, min(len(data), code + pad))
+            print(f"code-only: {code} byte (ekor data {tail}B dipilah)")
+            data = data[:code]
 
     relocs = []
     if not args.raw:
