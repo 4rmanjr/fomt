@@ -6658,7 +6658,29 @@ selalu **ganjil**.) Jalan keluar yang dicoba dan ditolak gate:
   section sendiri: `reloc [(76, 2, 'func_0802F0EC'), ...]` vs ref
   `sub_08031A5E` -> DIFF.
 
-Sisa jalan (belum diambil): definisikan simbol NON-fungsi di alamat interior
-itu (menambah satu simbol ke inventaris — dilarang misi), atau ubah gate
-relokasi judge (dilarang), atau biarkan `func_0802F0EC` tetap di asm
-(migrasi unit tak tuntas). Karena itu unit ini masih promote-only.
+**Bentuk data-carry literal: byte-benar, tapi ditolak gate promote.** Sesuai
+resep "data milik unit", drafter juga sudah dicoba menulis kata tabel itu
+sebagai byte literal lebar-tetap (tanpa relokasi di offset tersebut):
+
+```
+$ grep -m1 'byte 0x14, 0xFC' decomp/drafts/func_0802F0EC.c
+        ".byte 0x14, 0xFC, 0x02, 0x08\n"
+$ python3 -c 'rom[0x2f160:0x2f164].hex()'   # 14fc0208  (sama persis)
+```
+
+Hasil gate promote-nya:
+
+```
+judge False
+byte +0x74: 0x14 vs ref 0x0 [4missing,4extra,2operand,88different @>  | .byte 0x14, 0xfc]
+```
+
+`4missing/4extra` itulah beda 4 byte yang terlihat: gate `_judge` mem-MASK
+4 byte di setiap offset yang berelokasi pada **referensi** (ref asm masih
+`.4byte .L…`, jadi dimask ke nol), sementara kandidat literal menyimpan byte
+asli. Gate karena itu **mensyaratkan relokasi abs** di 46 offset itu —
+persis kasus yang membuat bentuk simbolik (selalu ganjil) jadi satu-satunya
+bentuk yang lolos. Tidak ada varian yang memenuhi keduanya tanpa menambah
+simbol.
+
+Karena itu unit ini masih promote-only.
