@@ -136,7 +136,7 @@ def relocs_of(module, name):
     return sorted(out), data, dict(sec_idx=sec_idx, off=off, size=size)
 
 
-def render(name, addr, data, note="", relocs=None, sig="void"):
+def render(name, addr, data, note="", relocs=None, sig="void", params="void"):
     """Teks draf C untuk satu fungsi (naked + .byte per PER_LINE byte).
 
     `relocs` = [(offset, kind, simbol, sec)]; `sec` = offset target relatif
@@ -152,7 +152,7 @@ def render(name, addr, data, note="", relocs=None, sig="void"):
     if note:
         out.append(f"// parkir: {note.strip().splitlines()[0][:120]}")
     out.append(HEADER.rstrip("\n"))
-    out.append(f"__attribute__((naked)) {sig} {name}(void) {{")
+    out.append(f"__attribute__((naked)) {sig} {name}({params}) {{")
     out.append("    __asm__ volatile (")
     out.append('        ".syntax unified\\n"')
 
@@ -196,6 +196,9 @@ def main(argv=None):
     ap.add_argument("--func", required=True)
     ap.add_argument("--module", default=None,
                     help="modul .s (default: dari state)")
+    ap.add_argument("--params", default="void",
+                    help="daftar parameter (mis. 'u8 *arg0, s32 arg1') supaya "
+                         "definisi cocok dengan deklarasi pemanggil")
     ap.add_argument("--sig", default="void",
                     help="tipe kembalian (mis. 'i32') supaya definisi cocok "
                          "dengan prototipe otomatis pemanggil; default void")
@@ -235,7 +238,7 @@ def main(argv=None):
             print(f"relokasi gagal dibaca ({exc}); pakai byte mentah")
     relocs = [r for r in relocs if 0 <= r[0] and r[0] + 4 <= len(data)]
     text = render(args.func, addr, data, e.get("note") or "", relocs,
-                  sig=args.sig)
+                  sig=args.sig, params=args.params)
     out = REPO / "decomp" / "drafts" / f"{args.func}.c"
     if args.dry_run:
         print(text[:400])

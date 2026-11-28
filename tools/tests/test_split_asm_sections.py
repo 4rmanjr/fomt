@@ -278,5 +278,33 @@ class TestDataJoinRegression(unittest.TestCase):
         self.assertEqual(ds[0]["secname"], ".text.game_state.08007020")
 
 
+class TailSplitTest(unittest.TestCase):
+    """DECOMP-TAIL: ekor `.byte` panjang dipilah hanya bila diminta."""
+
+    CHUNK = [
+        "    push {lr}\n",
+        "    bx lr\n",
+        "    .align 2, 0\n",
+        ".L08000F20:\n",
+        "    .byte 1, 2, 3, 4\n",
+        "    .byte 5, 6, 7, 8\n",
+        "    .byte 9, 10, 11, 12\n",
+        "\n",
+    ]
+
+    def test_panjang_ditolak_tanpa_allow_long(self):
+        self.assertIsNone(S._trailing_data_start(self.CHUNK, set()))
+
+    def test_panjang_diterima_allow_long(self):
+        self.assertEqual(S._trailing_data_start(self.CHUNK, set(),
+                                                 allow_long=True), 2)
+
+    def test_rujukan_simbol_tetap_ditolak(self):
+        chunk = list(self.CHUNK)
+        chunk[4] = "    .4byte func_08001000\n"
+        self.assertIsNone(S._trailing_data_start(chunk, set(),
+                                                 allow_long=True))
+
+
 if __name__ == "__main__":
     unittest.main()

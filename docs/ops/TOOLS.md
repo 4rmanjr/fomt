@@ -644,7 +644,11 @@ python3 tools/scripts/decomp_engine.py learn | hint <func> | sectors
   offset relokasi: `bl <simbol>`, `.4byte <simbol>`, dan untuk pool/jump-table
   internal label `.L<alamat>` yang ditulis tepat di offset target (jangan
   `sym+residual`: simbol Thumb memaksa bit-0 sehingga meleset 1 byte).
-  `--dry-run` mencetak tanpa menulis; `--raw` untuk potongan mentah.
+  `--dry-run` mencetak tanpa menulis; `--raw` untuk potongan mentah;
+  `--sig`/`--params` menyamakan tanda tangan definisi dengan deklarasi
+  pemanggil (mis. `--sig s32 --params "s32 arg0"`); `--code-only` memotong
+  ekor data (`trailing_data_len`) setelah splitter memilahnya jadi
+  data-chunk via penanda `DECOMP-TAIL <secname>` di `src/`.
 - `synth_types.py` — sintesis typedef dari offset asm (v3: 0/10 MATCH, 7/10
   compile pada pilot); heuristik typing bukan jalan MATCH, lanjutkan dengan
   diff byte.

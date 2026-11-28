@@ -6502,3 +6502,66 @@ alfabetis, sehingga unit tertutup melihat fungsi yang sudah `promoted`
 sebagai `failed` dan unit terus membesar (24 vs 9 anggota). Normalisasi:
 pertahankan entri yang shard-nya sesuai `decomp/state/index.json`, buang
 duplikat, lalu `R.save(gabungan)` (menulis ulang shard + index).
+
+## §144. Ekor 316B `sub_08031E0A` DIPILAH (resep `DECOMP-TAIL`); blocker sisa: section 2-mod-4 (2026-11-28)
+
+**Resep pemilahan (berhasil, byte-identik).** Ekor 316 B itu bukan data
+direktif simbolik melainkan dump `.byte` kode-tanpa-simbol setelah
+`.align 2, 0`, jadi `_trailing_data_start()` menolaknya (aturan `.align`
+selalu menghentikan scan; pengecualian lama dibatasi ≤2 baris). Jalan yang
+dipakai:
+
+1. Tulis penanda di `src/` (bukan menyunting `.s`):
+   `// DECOMP-TAIL .text.code_entities.08031E0A`.
+2. `split_asm_sections.py`: `SRC_TAIL_RE` + `_src_tail_names()`; bila
+   section ditandai, `_trailing_data_start(..., allow_long=True)` boleh
+   memilah ekor panjang asalkan isinya murni `.byte` numerik
+   (`_byte_only_numeric`). Data-chunk hasilnya **tidak** di-union ke fungsi
+   berikutnya (`forced_data`), jadi tetap milik fungsi di atasnya.
+3. Draf fungsi jadi kode saja: `draft_bytes.py --func sub_08031E0A
+   --code-only` → `code-only: 277 byte (ekor data 316B dipilah)`,
+   `_judge` MATCH 277 B (gate judge memang memotong `trailing_data_len`).
+4. `migrate.py --module code_entities.s --func sub_08031E0A --group --dry-run`
+   tidak lagi `tidak ada kandidat`/SKIP; rencana memuat
+   `.text.code_entities.08031E0A` (kode) + `.text.code_entities.08031F20`
+   (data, 316 B).
+
+Bukti byte-netral (tanpa migrasi): `rm -rf build && make compare -j4` →
+`rc=0`, `fomt.gba: OK`.
+
+**Jebakan: ekor panjang TIDAK boleh dipilah global.** Menaikkan batas
+2-baris untuk semua chunk menambah **+396 B** dan menggeser seluruh ROM
+(`ndiff 5.841.044`, `sizes 8388608 vs 8389004`) karena ratusan chunk lain
+punya ekor `.byte` yang bukan milik fungsi pemiliknya. Karena itu pemilahan
+hanya aktif untuk section yang dinamai `DECOMP-TAIL`.
+
+**Blocker sisa (terukur).** Saat unit dimigrasikan, section fungsi berasal
+dari `src/` dan mulai di alamat **2-mod-4** (0x08031E0A). Objek memberinya
+`sh_addralign` 4 → linker menyisipkan 2 byte di depan:
+
+```
+$ arm-none-eabi-objdump -h build/src/code_entities.o | grep 08031E0A
+  .text.code_entities.08031E0A ... 2**2      # seharusnya 2**1
+$ arm-none-eabi-nm fomt.elf | grep 08031E0A
+  08031e0c T sub_08031E0A                    # +2 dari 0x08031e0a
+$ make compare
+  sizes 8388608 vs 8388612, ndiff 5.841.044  # seluruh ROM bergeser
+```
+
+Percobaan menambal dari sisi C ditolak agbcc:
+
+```
+$ make
+stdin:4638: alignment may not be specified for `void sub_08031E0A()'
+```
+
+(`__attribute__((section("..." ), aligned(2)))` tidak didukung untuk fungsi
+di agbcc.) `align_sections.py` sendiri sudah menulis `.align 1, 0` untuk nama
+section 2-mod-4 saat diuji langsung, jadi sisa pekerjaan ada di jalur emit
+src/agbcc, bukan di aturan splitter.
+
+**Status angka.** Karena blocker di atas, `sub_08031E0A` + 23 tetangganya
+masih `promote-only` (24 dari total tetap); tidak ada gate yang dilemahkan.
+Sisa langkah: paksa `sh_addralign` 2 untuk section src 2-mod-4 (mis. lewat
+penulisan `.align 1` pasca-agbcc untuk section yang namanya 2-mod-4), lalu
+ulangi `migrate.py --group`.

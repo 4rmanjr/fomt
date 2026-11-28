@@ -70,6 +70,10 @@ SRC_SECTION_RE = re.compile(r'section\s*\(\s*"([^"]+)"\s*\)')
 # (mis. blok naked yg memuat ekor data 22B). Splitter harus meng-omit section
 # itu dari asm; kalau tidak, byte-nya dobel. Dipakai migrate._absorbed_data_chunks.
 SRC_ABSORB_RE = re.compile(r"DECOMP-ABSORB\s+(\.[\w.]+)")
+# Penanda di src: EKOR data section asm ini harus dipilah jadi data-chunk
+# sendiri (blob `.byte` numerik sesudah `.align` terakhir). Eksplisit
+# per-section supaya chunk lain tak ikut berpindah tata letak.
+SRC_TAIL_RE = re.compile(r"DECOMP-TAIL\s+(\.[\w.]+)")
 _SPACE_FILL_RE = re.compile(r"^\.(space|fill|skip)\b")
 _ALIGN2_RE = re.compile(r"^\.align\s+2,\s*0\s*$")
 _ALIGN_RE = re.compile(r"^\.align\b")
@@ -348,7 +352,54 @@ def _func_addr(body):
     return None
 
 
-def _trailing_data_start(chunk, refs):
+_NUM_ITEM_RE = re.compile(r"^[+-]?(?:0[xX][0-9a-fA-F]+|\d+)$")
+_SRC_TAIL_CACHE: tuple[float, set] | None = None
+
+
+def _byte_only_numeric(lines) -> bool:
+    """True bila semua baris = direktif `.byte` berisi angka murni.
+
+    Bentuk ini dump kode/data tanpa simbol (mis. sub_08031E0A 316B).
+    Label telanjang & baris kosong diabaikan; `.4byte`/`.space`/direktif
+    simbolik DITOLAK supaya jump table/padding tak ikut dipilah.
+    """
+    seen = False
+    for ln in lines:
+        t = _strip(ln)
+        if not t or (t.endswith(":") and LABEL_RE.match(t)):
+            continue
+        m = DATA_RE.match(t)
+        if not m or m.group(2) != "byte":
+            return False
+        for item in t[m.end():].split(","):
+            item = item.strip()
+            if item and not _NUM_ITEM_RE.match(item):
+                return False
+        seen = True
+    return seen
+
+
+def _src_tail_names() -> set:
+    """Section asm yang ekornya WAJIB dipilah (`DECOMP-TAIL <sec>` di src)."""
+    global _SRC_TAIL_CACHE
+    try:
+        files = list((REPO / "src").glob("*.cc")) + list((REPO / "src").glob("*.c"))
+        newest = max((q.stat().st_mtime for q in files), default=0.0)
+    except OSError:
+        return set()
+    if _SRC_TAIL_CACHE is not None and _SRC_TAIL_CACHE[0] >= newest:
+        return _SRC_TAIL_CACHE[1]
+    names = set()
+    for q in files:
+        try:
+            names.update(SRC_TAIL_RE.findall(q.read_text(errors="replace")))
+        except OSError:
+            continue
+    _SRC_TAIL_CACHE = (newest, names)
+    return names
+
+
+def _trailing_data_start(chunk, refs, allow_long=False):
     """Indeks awal suffix data tak-bermarker di ekor chunk, atau None.
 
     Suffix = deretan direktif data (label opsional) yang labelnya tidak
@@ -442,9 +493,6 @@ def _trailing_data_start(chunk, refs):
             ok = False
             break
         n += 1
-        if n > 2:
-            ok = False
-            break
         k -= 1
     if ok and ai is not None:
         # kandidat valid: data menempel `.align`, DITUTUP >=1 baris
@@ -461,7 +509,9 @@ def _trailing_data_start(chunk, refs):
         t = ai + 1
         while t <= j and _strip(chunk[t]):
             t += 1
-        tail_ok = ai if t > ai + 1 and j < len(chunk) - 1 else None
+        long_ok = n <= 2 or (allow_long and _byte_only_numeric(chunk[ai + 1:j + 1]))
+        tail_ok = (ai if (t > ai + 1 and j < len(chunk) - 1 and long_ok)
+                   else None)
     i = len(chunk) - 1
     start = None
     stopped_at_align = False
@@ -573,6 +623,7 @@ def _analyze_body(lines, stem: str, migrated, prefix: str = ""):
     refs = _refs(lines)
     preamble = "".join(lines[: starts[0]])
     chunks = []
+    forced_data = set()   # data-chunk dari DECOMP-TAIL (milik fungsi di atasnya)
     for idx, i in enumerate(starts):
         name = START_RE.match(lines[i]).group(2)
         end = starts[idx + 1] if idx + 1 < len(starts) else len(lines)
@@ -582,7 +633,8 @@ def _analyze_body(lines, stem: str, migrated, prefix: str = ""):
             secname = f".text.{stem}.{prefix}{addr:08X}"
         else:
             secname = f".text.{stem}.{prefix}func_{name}"
-        ds = _trailing_data_start(body, refs)
+        ds = _trailing_data_start(body, refs,
+                                  allow_long=secname in _src_tail_names())
         func_body = body if ds is None else body[:ds]
         chunks.append({
             "kind": "func", "name": name, "secname": secname,
@@ -599,6 +651,8 @@ def _analyze_body(lines, stem: str, migrated, prefix: str = ""):
                 dsec = f".text.{stem}.{prefix}{daddr:08X}"
             else:
                 dsec = f"{secname}.zz"
+            if secname in _src_tail_names():
+                forced_data.add(len(chunks))
             chunks.append({
                 "kind": "data", "name": "data", "secname": dsec,
                 "lines": data, "migrated": dsec in migrated,
@@ -626,6 +680,8 @@ def _analyze_body(lines, stem: str, migrated, prefix: str = ""):
     # (mulai kelipatan 4) dan menambah 2 byte 0x00 hantu.
     # Pengecualian: data di ekor fungsi TERAKHIR modul (tak ada berikut).
     for ci, ch in enumerate(chunks):
+        if ci in forced_data:
+            continue
         if ch["kind"] == "data" and ci > 0 and ci + 1 < len(chunks):
             if chunks[ci - 1]["kind"] == "func" and chunks[ci + 1]["kind"] == "func":
                 uf.union_range(ci, ci + 1)

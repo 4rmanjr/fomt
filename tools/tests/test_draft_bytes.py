@@ -28,5 +28,16 @@ class RenderTest(unittest.TestCase):
         self.assertNotIn("baris dua", text)
 
 
+class SigParamsTest(unittest.TestCase):
+    def test_sig_dan_params_dipakai(self):
+        txt = render("f", 0x08000000, b"\x01\x02\x03\x04",
+                        sig="s32", params="s32 arg0")
+        self.assertIn("naked)) s32 f(s32 arg0)", txt)
+
+    def test_default_void_void(self):
+        txt = render("f", 0x08000000, b"\x01\x02")
+        self.assertIn("naked)) void f(void)", txt)
+
+
 if __name__ == "__main__":
     unittest.main()
