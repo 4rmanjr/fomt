@@ -2509,6 +2509,26 @@ def _already_in_src(stem, func):
     sudah dicabut dari decomp/promoted/ setelah pindah -> dulu berhenti sebagai
     GAGAL dan memblokir seluruh batch modul) dan sebelum sisip blok.
     """
+    # Shard boleh menunjuk TU lain (mis. keluarga `pop {r2}` di src/pop_r2.c,
+    # MIGRATE §29): `promoted_to` yang bukan decomp/promoted/ adalah bukti
+    # pindah. Tanpa ini batch modul berhenti GAGAL "blok DECOMP-MATCHED tidak
+    # ditemukan" karena blok itu memang tak pernah ada di promoted/<stem>.cc.
+    _shard = REPO / "decomp" / "state" / "modules" / f"{stem}.json"
+    if _shard.exists():
+        try:
+            _entry = json.loads(_shard.read_text()).get(func) or {}
+        except (OSError, ValueError):
+            _entry = {}
+        _pt = str(_entry.get("promoted_to") or "")
+        if _pt and not _pt.startswith("decomp/promoted/"):
+            _q = REPO / _pt
+            if _q.is_file():
+                try:
+                    _t = _q.read_text()
+                except OSError:
+                    _t = ""
+                if re.search(rf"// DECOMP-MATCHED {re.escape(func)}\b", _t):
+                    return str(_q)
     for _suf in ("", "_c", "_v", "_migrated"):
         for _ext in ("cc", "c"):
             _p = REPO / "src" / f"{stem}{_suf}.{_ext}"

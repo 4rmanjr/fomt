@@ -377,267 +377,507 @@
   "code_entities.s:func_08020060": {
     "detail": "func_08020060 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
     "status": "SKIP",
-    "when": "2026-11-26T11:49:31"
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_08020080": {
     "detail": "func_08020080 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
     "status": "SKIP",
-    "when": "2026-11-26T11:49:31"
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_08020130": {
     "detail": "func_08020130 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
     "status": "SKIP",
-    "when": "2026-11-26T11:49:31"
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202A0": {
-    "detail": "blok DECOMP-MATCHED tidak ditemukan di /workspace/chats/19fd550f73b6fba36b4523aa/decomp/promoted/code_entities.cc",
-    "status": "GAGAL",
-    "when": "2026-11-26T11:49:31"
+    "detail": "func_080202A0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/pop_r2.c (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
+  },
+  "code_entities.s:func_080202C4": {
+    "detail": "func_080202C4 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202C8": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:10:29"
+    "detail": "func_080202C8 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202CC": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:49:58"
+    "detail": "func_080202CC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202D0": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:50:07"
+    "detail": "func_080202D0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202D4": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:50:18"
+    "detail": "func_080202D4 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202D8": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:50:28"
+    "detail": "func_080202D8 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202DC": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:50:38"
+    "detail": "func_080202DC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202E0": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:50:53"
+    "detail": "func_080202E0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202E4": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:51:01"
+    "detail": "func_080202E4 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202E8": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:51:09"
+    "detail": "func_080202E8 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202EC": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:51:18"
+    "detail": "func_080202EC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202F0": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:51:28"
+    "detail": "func_080202F0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202F4": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:51:39"
+    "detail": "func_080202F4 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202F8": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:51:55"
+    "detail": "func_080202F8 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_080202FC": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:52:02"
+    "detail": "func_080202FC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_08020300": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:52:12"
+    "detail": "func_08020300 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_08020304": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:52:22"
+    "detail": "func_08020304 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_08020308": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:52:32"
+    "detail": "func_08020308 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_0802030C": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:52:40"
+    "detail": "func_0802030C sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_08020310": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:12:52"
+    "detail": "func_08020310 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
+  },
+  "code_entities.s:func_08020410": {
+    "detail": "func_08020410 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
+  },
+  "code_entities.s:func_08020460": {
+    "detail": "func_08020460 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
+  },
+  "code_entities.s:func_0802110C": {
+    "detail": "func_0802110C sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:13:48"
   },
   "code_entities.s:func_08021444": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:14:11"
+  },
+  "code_entities.s:func_0802161C": {
+    "detail": "func_0802161C sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:11"
+  },
+  "code_entities.s:func_08021620": {
+    "detail": "func_08021620 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:11"
+  },
+  "code_entities.s:func_080216BC": {
+    "detail": "func_080216BC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:11"
+  },
+  "code_entities.s:func_08021EE0": {
+    "detail": "func_08021EE0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:11"
+  },
+  "code_entities.s:func_08021F3C": {
+    "detail": "func_08021F3C sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:11"
+  },
+  "code_entities.s:func_08021F88": {
+    "detail": "func_08021F88 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:11"
   },
   "code_entities.s:func_080221F0": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08022320": {
+    "detail": "func_08022320 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08022334": {
+    "detail": "func_08022334 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08022950": {
+    "detail": "func_08022950 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08022980": {
+    "detail": "func_08022980 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
   },
   "code_entities.s:func_080229A4": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:12:10"
+    "detail": "func_080229A4 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08022B58": {
+    "detail": "func_08022B58 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08022B5C": {
+    "detail": "func_08022B5C sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_080233B4": {
+    "detail": "func_080233B4 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
   },
   "code_entities.s:func_08023400": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:12:14"
+    "detail": "func_08023400 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_080237F0": {
+    "detail": "func_080237F0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
   },
   "code_entities.s:func_080240BC": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:12:18"
+    "detail": "func_080240BC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_080244C4": {
+    "detail": "func_080244C4 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_080244D8": {
+    "detail": "func_080244D8 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_080245E0": {
+    "detail": "func_080245E0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_080246BC": {
+    "detail": "func_080246BC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08024BE8": {
+    "detail": "func_08024BE8 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08024C54": {
+    "detail": "func_08024C54 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08024C64": {
+    "detail": "func_08024C64 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08024C74": {
+    "detail": "func_08024C74 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08024C88": {
+    "detail": "func_08024C88 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08024C98": {
+    "detail": "func_08024C98 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
   },
   "code_entities.s:func_08025018": {
-    "detail": "func_08025018 sudah ada di /workspace/chats/8e431e267938c019828ff924/src/code_entities.cc (dilewati)",
+    "detail": "func_08025018 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
     "status": "SKIP",
-    "when": "2026-11-23T11:56:33"
+    "when": "2026-11-30T07:14:30"
   },
   "code_entities.s:func_08025248": {
-    "detail": "sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75334: use of r13 is deprecated arm-none-eabi-ld: warning: ../fomt.elf has a LOAD s",
-    "status": "OK",
-    "when": "2026-11-23T11:39:08"
+    "detail": "func_08025248 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08025AFC": {
+    "detail": "func_08025AFC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:14:30"
   },
   "code_entities.s:func_08025B64": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:14:51"
   },
   "code_entities.s:func_0802771C": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:15:13"
+  },
+  "code_entities.s:func_0802907C": {
+    "detail": "func_0802907C sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:15:13"
+  },
+  "code_entities.s:func_080299D0": {
+    "detail": "func_080299D0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:15:13"
+  },
+  "code_entities.s:func_0802A4C0": {
+    "detail": "func_0802A4C0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:15:13"
+  },
+  "code_entities.s:func_0802A510": {
+    "detail": "func_0802A510 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:15:13"
   },
   "code_entities.s:func_0802A588": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:15:31"
+  },
+  "code_entities.s:func_0802A7D8": {
+    "detail": "func_0802A7D8 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:15:31"
   },
   "code_entities.s:func_0802AA84": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:15:48"
   },
   "code_entities.s:func_0802AB98": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:16:04"
   },
   "code_entities.s:func_0802AC2C": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:16:20"
   },
   "code_entities.s:func_0802AD80": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:16:36"
   },
   "code_entities.s:func_0802AEA4": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:16:52"
   },
   "code_entities.s:func_0802B054": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:17:10"
+  },
+  "code_entities.s:func_0802B8EC": {
+    "detail": "func_0802B8EC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:17:10"
+  },
+  "code_entities.s:func_0802B908": {
+    "detail": "func_0802B908 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:17:10"
+  },
+  "code_entities.s:func_0802B944": {
+    "detail": "func_0802B944 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:17:10"
+  },
+  "code_entities.s:func_0802B9C0": {
+    "detail": "func_0802B9C0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:17:10"
+  },
+  "code_entities.s:func_0802BE68": {
+    "detail": "func_0802BE68 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:17:10"
+  },
+  "code_entities.s:func_0802BEFC": {
+    "detail": "func_0802BEFC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:17:10"
+  },
+  "code_entities.s:func_0802BFA0": {
+    "detail": "func_0802BFA0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:17:10"
   },
   "code_entities.s:func_0802C210": {
-    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
-    "status": "OK",
-    "when": "2026-11-26T11:13:29"
+    "detail": "func_0802C210 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:17:10"
+  },
+  "code_entities.s:func_0802C2DC": {
+    "detail": "func_0802C2DC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:17:10"
+  },
+  "code_entities.s:func_0802C860": {
+    "detail": "func_0802C860 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:17:10"
+  },
+  "code_entities.s:func_0802C908": {
+    "detail": "func_0802C908 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:17:10"
   },
   "code_entities.s:func_0802D59C": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:17:27"
+  },
+  "code_entities.s:func_0802D844": {
+    "detail": "func_0802D844 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:17:27"
+  },
+  "code_entities.s:func_0802D8E8": {
+    "detail": "func_0802D8E8 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:17:27"
   },
   "code_entities.s:func_0802D9AC": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:17:44"
   },
   "code_entities.s:func_0802DBF0": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:18:02"
   },
   "code_entities.s:func_0802DE94": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:18:20"
   },
   "code_entities.s:func_0802E0FC": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:18:40"
   },
   "code_entities.s:func_0802EC00": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:19:01"
   },
   "code_entities.s:func_0802F0EC": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "func_0802F0EC grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati",
+    "status": "SKIP",
+    "when": "2026-11-30T07:19:01"
+  },
+  "code_entities.s:func_0803205C": {
+    "detail": "func_0803205C sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:19:01"
+  },
+  "code_entities.s:func_08032090": {
+    "detail": "func_08032090 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-11-30T07:19:01"
   },
   "code_entities.s:sub_0802FBFC": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "sub_0802FBFC grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati",
+    "status": "SKIP",
+    "when": "2026-11-30T07:19:01"
   },
   "code_entities.s:sub_08030E0A": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "sub_08030E0A grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati",
+    "status": "SKIP",
+    "when": "2026-11-30T07:19:01"
   },
   "code_entities.s:sub_0803192E": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "sub_0803192E grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati",
+    "status": "SKIP",
+    "when": "2026-11-30T07:19:01"
   },
   "code_entities.s:sub_08031A5E": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "sub_08031A5E grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati",
+    "status": "SKIP",
+    "when": "2026-11-30T07:19:01"
   },
   "code_entities.s:sub_08031D74": {
-    "detail": "stdin:1024: previous declaration `i32 func_0802A588(int)' here stdin: In function `void func_0802F0EC()': stdin:3312: declaration of C function `void func_0802F0EC()' conflicts with stdin:1073: previo",
-    "status": "GAGAL",
-    "when": "2026-11-28T16:28:26"
+    "detail": "sub_08031D74 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati",
+    "status": "SKIP",
+    "when": "2026-11-30T07:19:01"
   },
   "code_entities.s:sub_08031E0A": {
-    "detail": "sub_08031E0A data asing 316B menempel ekor (ref 593B, kode saja MATCH); pindah butuh pemilik data tsb (SKIP-PERMANEN by-design), dilewati",
+    "detail": "sub_08031E0A grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati",
     "status": "SKIP",
-    "when": "2026-11-26T12:56:06"
+    "when": "2026-11-30T07:19:01"
   },
   "code_entities_080320DC.s:func_08032A00": {
     "detail": "tidak ada kandidat: status di shard bukan promoted (butuh MATCH dulu)",

@@ -178,6 +178,38 @@ membaca direktori repo — sudah ditambal dengan `is_file()`).
 jadi `"migrated"` menghilangkan fungsi dari statistik sekaligus dari
 verify. Status yang benar untuk “selesai & ada di src” adalah `promoted`.
 
+## 7b. Batch modul berhenti `[GAGAL] blok DECOMP-MATCHED tidak ditemukan` pada TU alternatif
+
+Gejala: `python3 decomp/migrate.py --module <stem>.s` berhenti di fungsi pertama
+dengan
+
+```text
+   [GAGAL] blok DECOMP-MATCHED tidak ditemukan di decomp/promoted/<stem>.cc
+  MERAH <func> (<stem>.s): ... -> direvert, berhenti.
+```
+
+padahal fungsi itu sudah dipindah, hanya **bukan** ke `src/<stem>.cc`:
+keluarga `pop {r2}` pindah ke `src/pop_r2.c` (§29) dan shard-nya mencatat
+`promoted_to: src/pop_r2.c`. `_already_in_src()` dulu hanya memeriksa
+`src/<stem>{,_c,_v,_migrated}.{cc,c}`, jadi bukti pindah di TU lain tidak
+terlihat dan GAGAL itu menghentikan **seluruh batch modul** — semua fungsi
+sesudahnya tidak pernah dicoba (gejala: `pindah: 0` berulang sesi demi sesi).
+
+Perbaikan (2026-11-30, `decomp/migrate.py:_already_in_src`): sebelum memindai
+varian nama file, baca shard `decomp/state/modules/<stem>.json`; bila
+`promoted_to` bukan `decomp/promoted/...` dan berkas itu ada serta memuat
+marker `// DECOMP-MATCHED <func>`, jawab SKIP dengan path tersebut.
+
+Efek terukur: batch `code_entities.s` yang sebelumnya selalu berhenti di
+`func_080202A0` (di `src/pop_r2.c`) kini berjalan penuh dan memindahkan 17
+unit promote-only dalam satu compare (`pindah: 17`, semuanya `HIJAU`).
+
+Cek cepat sebelum menyalahkan draf:
+
+```bash
+python3 decomp/migrate.py --module <stem>.s --dry-run | grep -E 'GAGAL|SKIP'
+```
+
 ## 8. Verifikasi
 
 - `migrate.py` sudah menjalankan `make compare` (baseline + target);
