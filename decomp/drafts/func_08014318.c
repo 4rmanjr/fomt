@@ -1,51 +1,24 @@
-s32 func_0803CD4C(s32, s32, s32);
-s32 func_080D7F08(void *);
-
-typedef struct Vt {
-    u8 _pad0[0xB0];
-    s32 (*unkB0)(void *);
-    u8 _padB4[8];
-    s32 (*unkBC)(void *);
-} Vt;
-
-typedef struct Actor {
-    Vt *vt;
-} Actor;
-
-typedef struct Inner {
-    u8 _pad0[0x12];
-    u16 unk12;
-} Inner;
-
-typedef struct Sub {
-    u8 _pad0[0x8C];
-    s32 unk8C;
-    u8 _pad90[0x18];
-    Actor *unkA8;
-    u8 _padAC[8];
-    s32 unkB4;
-} Sub;
-
-typedef struct Top {
-    u8 _pad0[4];
-    Sub *unk4;
-} Top;
-
-void func_08014318(Top *arg0) {
-    Sub *sub;
-    s32 v;
-    s32 flag;
-
-    sub = arg0->unk4;
-    sub->unkA8->vt->unkBC(sub->unkA8);
-    v = sub->unkB4;
-    if (v != 0) {
-        flag = 0;
-        if (((sub->unkA8->vt->unkB0(sub->unkA8) << 0x18) != 0) ||
-            ((1 & (((u32)((Inner *)sub->unk8C)->unk12 << 0x15) >> 0x1A)) != 0)) {
-            flag = 1;
-        }
-        func_0803CD4C(v + 8, sub->unk8C + 0x10, flag);
-    }
-    func_080D7F08(sub);
+// DECOMP-BYTES func_08014318 @ 0x08014318 (100 byte)
+// parkir: len 98 vs ref 100 [2missing,1extra,6operand,14regalloc @r ldr r2, [r0] | ldr r1, [r0]]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08014318(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x44, 0x68, 0x25, 0x1C, 0xA8, 0x35, 0x28, 0x68, 0x02, 0x68, 0xBC, 0x32, 0x12, 0x68\n"
+        "bl _call_via_r2\n"
+        ".byte 0x20, 0x1C, 0xB4, 0x30, 0x00, 0x68, 0x00, 0x28, 0x1C, 0xD0, 0x06, 0x1C, 0x00, 0x27, 0x28, 0x68\n"
+        ".byte 0x01, 0x68, 0xB0, 0x31, 0x09, 0x68\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x06, 0x23, 0x1C, 0x8C, 0x33, 0x00, 0x28, 0x07, 0xD1, 0x18, 0x68, 0x41, 0x8A, 0x49, 0x05\n"
+        ".byte 0x89, 0x0E, 0x01, 0x20, 0x08, 0x40, 0x00, 0x28, 0x00, 0xD0, 0x01, 0x27, 0x3A, 0x1C, 0x19, 0x68\n"
+        ".byte 0x10, 0x31, 0x30, 0x1C, 0x08, 0x30\n"
+        "bl func_0803CD4C\n"
+        ".byte 0x20, 0x1C\n"
+        "bl func_080D7F08\n"
+        ".byte 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

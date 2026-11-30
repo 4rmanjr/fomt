@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_08032A00 @ 0x08032A00 (44 byte)
-// parkir: 44 B konstruktor 8-arg (4 stack). Ref: `add r2, sp, #0xc; strb r0, [r2]`; kita `str r0, [sp, #0xc]`. DIFF `len 42 vs ref
+// parkir: reloc [(26, 10, 'func_080324BC')] vs ref [(26, 10, 'func_080324BC'), (44, 2, 'vtable_unk_080E6864')]
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

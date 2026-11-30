@@ -1,32 +1,18 @@
-void func_08077E64(s32 dummy, s32 arg1, u32 arg2, u32 arg3, s32 arg4, s32 arg5, u16 *arg6) {
-    s32 _d = dummy;
-    u16 *var_r2;
-    u16 *var_r3_2;
-    u32 temp_r1;
-    u32 temp_r5;
-    u32 var_r1;
-    u32 var_r3;
-
-    var_r3 = arg3;
-    var_r2 = arg6;
-    temp_r5 = arg2 + arg4;
-    temp_r1 = arg5 + var_r3;
-    _d = _d;
-    if (var_r3 < temp_r1) {
-        do {
-            var_r1 = arg2;
-            if (var_r1 < temp_r5) {
-                var_r3_2 = (arg2 * 2) + ((var_r3 << 6) + 0x06000000 + (arg1 << 0xB));
-                do {
-                    *var_r3_2 = *var_r2;
-                    var_r2 += 2;
-                    var_r3_2 += 2;
-                    var_r1 += 1;
-                } while (var_r1 < temp_r5);
-            }
-            var_r3 += 1;
-        } while (var_r3 < temp_r1);
-    }
+// DECOMP-BYTES func_08077E64 @ 0x08077E64 (92 byte)
+// parkir: byte +0xa: 0x17 vs ref 0x16 [3missing,3extra,3operand,8regalloc @r adds r6, r2, #0 | adds r7, r2, #0]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08077E64(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x4F, 0x46, 0x46, 0x46, 0xC0, 0xB4, 0x0C, 0x1C, 0x16, 0x1C, 0x07, 0x98, 0x08, 0x99\n"
+        ".byte 0x09, 0x9A, 0x35, 0x18, 0xC9, 0x18, 0x89, 0x46, 0x4B, 0x45, 0x18, 0xD2, 0x70, 0x00, 0x80, 0x46\n"
+        ".byte 0xE4, 0x02, 0xA4, 0x46, 0x31, 0x1C, 0x5C, 0x1C, 0xA9, 0x42, 0x0D, 0xD2, 0x98, 0x01, 0xC0, 0x23\n"
+        ".byte 0xDB, 0x04, 0xC0, 0x18, 0x60, 0x44, 0x47, 0x46, 0x3B, 0x18, 0x10, 0x88, 0x18, 0x80, 0x02, 0x32\n"
+        ".byte 0x02, 0x33, 0x01, 0x31, 0xA9, 0x42, 0xF8, 0xD3, 0x23, 0x1C, 0x4B, 0x45, 0xEA, 0xD3, 0x18, 0xBC\n"
+        ".byte 0x98, 0x46, 0xA1, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
-
-/* ATTEMPT-NOTE opencode: dummy agar r4=arg1 + stack offset pas; sisa arg2 di r6 (ref r7); _e-var/self-assign dicoba. */

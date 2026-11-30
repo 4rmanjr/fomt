@@ -926,13 +926,14 @@
  "func_08036BB0": {
   "addr": 134441904,
   "draft_src": "manual",
-  "judged_mtime": 0,
+  "judged_mtime": 1796026381.6688442,
   "module": "code_entities_08034CEC.s",
-  "note": "parkir 6/5: sisa 4 regalloc pada register offset 0xA/0xE (r1/r2 tertukar). Draf diregenerasi m2c.",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 72,
   "sanitize_v": 4,
   "size": 733,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08036BF8": {
@@ -1094,13 +1095,15 @@
  },
  "func_08037048": {
   "addr": 134443080,
-  "judged_mtime": 1795435162.9260097,
+  "draft_src": "manual",
+  "judged_mtime": 1796026423.090536,
   "module": "code_entities_08034CEC.s",
-  "note": "len 76 vs ref 72 [5extra,4operand,8regalloc,2different @i ldr r0, [pc, #0x3c] | ldr r0, [pc, #0x40]]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 80,
   "sanitize_v": 4,
   "size": 870,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08037098": {
@@ -1461,26 +1464,30 @@
  },
  "func_08037A5C": {
   "addr": 134445660,
-  "judged_mtime": 1795686852.2261503,
+  "draft_src": "manual",
+  "judged_mtime": 1796026710.295915,
   "module": "code_entities_08034CEC.s",
-  "note": "len 142 vs ref 110 [10missing,27extra,3operand,4regalloc,2different @>  | ldr r3, [pc, #0x68]]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 116,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 1116,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08037AD0": {
   "addr": 134445776,
-  "judged_mtime": 1793925737.3598313,
+  "draft_src": "manual",
+  "judged_mtime": 1796026740.5637913,
   "module": "code_entities_08034CEC.s",
-  "note": "e/lenovo/gitproject/fomt/decomp/logs/judge_func_08037AD0/crouton-alpha-5/func.c:27: request for member `unk4' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08037AD0/crouton-alpha-5/func.c:28: request for member `unk6' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 120,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 1147,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08037B48": {
@@ -1853,13 +1860,15 @@
  },
  "func_08038740": {
   "addr": 134448960,
-  "judged_mtime": 1795696561.7516205,
+  "draft_src": "manual",
+  "judged_mtime": 1796026539.6327343,
   "module": "code_entities_08034CEC.s",
-  "note": "/chats/19fd550f73b6fba36b4523aa/decomp/logs/judge_func_08038740/buffy/func.c:22: request for member `unk4' in something not a structure or union\n/workspace/chats/19fd550f73b6fba36b4523aa/decomp/logs/judge_func_08038740/buffy/func.c:22: request for member `unk4' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 96,
   "sanitize_v": 4,
   "size": 984,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080387A0": {
@@ -2265,13 +2274,15 @@
  },
  "func_08039DA8": {
   "addr": 134454696,
-  "judged_mtime": 1793582714.0974073,
+  "draft_src": "manual",
+  "judged_mtime": 1796026692.1515222,
   "module": "code_entities_08034CEC.s",
-  "note": "c.c: In function `func_08039DA8':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08039DA8/opencode/func.c:17: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08039DA8/opencode/func.c:17: request for member `unkC' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 112,
   "sanitize_v": 4,
   "size": 1077,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08039E18": {

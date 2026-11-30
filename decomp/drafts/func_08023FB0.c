@@ -1,34 +1,28 @@
-s32 func_0802405C(u8 *);
-void SetAnim__12AActorEntityUi(u8 *, s32);
-void SetAnimFacing__12AActorEntityUi(u8 *, s32);
-s32 func_080240BC(u8 *, s32);
-void func_08020080(u8 *, s32);
-void func_08032384(u8 *, s32, s32);
-void func_080323C8(u8 *);
-
-void func_08023FB0(u8 *arg0, s32 arg1, s32 arg2) {
-    s32 v;
-    s32 t;
-
-    v = func_0802405C(arg0);
-    if (*(u16 *)(arg0 + 0x22) != v) {
-        SetAnim__12AActorEntityUi(arg0, v);
-    }
-    if (*(u8 *)(arg0 + 0x20) != arg2) {
-        SetAnimFacing__12AActorEntityUi(arg0, arg2);
-    }
-    v = func_080240BC(arg0, arg1);
-    func_08020080(arg0, v);
-    if (arg1 != *(u8 *)(arg0 + 0x38)) {
-        t = -1;
-        if (arg1 == 4) {
-            t = 8;
-        }
-        if (t >= 0) {
-            func_08032384(arg0, t, 1);
-        } else {
-            func_080323C8(arg0);
-        }
-        *(u8 *)(arg0 + 0x38) = (u8)arg1;
-    }
+// DECOMP-BYTES func_08023FB0 @ 0x08023FB0 (112 byte)
+// parkir: Kembaran func_08023308 (helper func_0802405C/func_080240BC); DIFF sama `byte +0x46: 0xf vs ref 0xe [1operand @i beq #0x6
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08023FB0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x04, 0x1C, 0x0D, 0x1C, 0x16, 0x1C\n"
+        "bl func_0802405C\n"
+        ".byte 0x01, 0x1C, 0x60, 0x8C, 0x88, 0x42, 0x02, 0xD0, 0x20, 0x1C\n"
+        "bl SetAnim__12AActorEntityUi\n"
+        ".byte 0x20, 0x1C, 0x20, 0x30, 0x00, 0x78, 0xB0, 0x42, 0x03, 0xD0, 0x20, 0x1C, 0x31, 0x1C\n"
+        "bl SetAnimFacing__12AActorEntityUi\n"
+        ".byte 0x20, 0x1C, 0x29, 0x1C\n"
+        "bl func_080240BC\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_08020080\n"
+        ".byte 0x20, 0x1C, 0x38, 0x30, 0x06, 0x1C, 0x30, 0x78, 0x85, 0x42, 0x0E, 0xD0, 0x01, 0x21, 0x49, 0x42\n"
+        ".byte 0x04, 0x2D, 0x00, 0xD1, 0x08, 0x21, 0x00, 0x29, 0x04, 0xDB, 0x20, 0x1C, 0x01, 0x22\n"
+        "bl func_08032384\n"
+        ".byte 0x02, 0xE0, 0x20, 0x1C\n"
+        "bl func_080323C8\n"
+        ".byte 0x35, 0x70, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,31 +1,25 @@
-s32 GetDaysPregnant__C10BarnAnimal(s32);            /* extern */
-s32 GetGrowthStage__C5Sheep(s32);                   /* extern */
-s32 IsPregnant__C10BarnAnimal(s32);                 /* extern */
-s32 IsSheared__C5Sheep(s32);                        /* extern */
-extern s32 gUnk_080F0E34;
-
-typedef struct GenObj {
-    u8 _pad0[52];
-    s32 unk34;
-} GenObj;
-u16 func_0802405C(GenObj *arg0, s32 arg1) {
-    s32 temp_r0;
-    s32 temp_r4;
-    s32 var_r0;
-    u32 var_r6;
-
-    var_r6 = 0;
-    if ((IsPregnant__C10BarnAnimal(arg0->unk34) << 0x18) != 0) {
-        temp_r0 = GetDaysPregnant__C10BarnAnimal(arg0->unk34);
-        var_r6 = (u32) ((0 - temp_r0) | temp_r0) >> 0x1F;
-    }
-    temp_r4 = arg1 * 2;
-    if (var_r6 != 0) {
-        var_r0 = temp_r4 + 0x2A;
-    } else if ((IsSheared__C5Sheep(arg0->unk34) << 0x18) != 0) {
-        var_r0 = temp_r4 + 0x1C;
-    } else {
-        var_r0 = temp_r4 + (GetGrowthStage__C5Sheep(arg0->unk34) * 0xE);
-    }
-    return *(&gUnk_080F0E34 + var_r0);
+// DECOMP-BYTES func_0802405C @ 0x0802405C (96 byte)
+// parkir: len 90 vs ref 94 [4missing,5extra,6operand,1regalloc @i push {r4, r5, r6, r7, lr} | push {r4, r5, r6, lr}]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0802405C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x05, 0x1C, 0x0C, 0x1C, 0x00, 0x26, 0x68, 0x6B\n"
+        "bl IsPregnant__C10BarnAnimal\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x05, 0xD0, 0x68, 0x6B\n"
+        "bl GetDaysPregnant__C10BarnAnimal\n"
+        ".byte 0x41, 0x42, 0x01, 0x43, 0xCE, 0x0F, 0x03, 0x4F, 0x64, 0x00, 0x00, 0x2E, 0x05, 0xD0, 0x20, 0x1C\n"
+        ".byte 0x2A, 0x30, 0x12, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_080F0E34\n"
+        ".byte 0x68, 0x6B\n"
+        "bl IsSheared__C5Sheep\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x02, 0xD0, 0x20, 0x1C, 0x1C, 0x30, 0x06, 0xE0, 0x68, 0x6B\n"
+        "bl GetGrowthStage__C5Sheep\n"
+        ".byte 0xC1, 0x00, 0x09, 0x1A, 0x49, 0x00, 0x60, 0x18, 0x38, 0x18, 0x00, 0x88, 0xF0, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

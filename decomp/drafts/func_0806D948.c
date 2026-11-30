@@ -1,42 +1,19 @@
-s32 func_0806A1F4(s32 *, s32);                     /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-} GenObj;
-
-typedef struct Guard12 {
-    void *p;        /* 0x0 */
-    void *self;     /* 0x4 */
-    void *v;        /* 0x8 */
-} Guard12;
-
-typedef struct Vt0806D948 {
-    u8 _pad0[8];
-    s32 (*fn8)(void *, s32);
-} Vt0806D948;
-
-void **func_0806D948(void ***arg0, GenObj *arg1) {
-    volatile Guard12 h;
-    void **res;
-    void **bp;
-    void **p;
-    register void **q __asm__("r1");
-    Vt0806D948 *vt;
-
-    func_0806A1F4((s32 *) &h.p, arg1->unk4);
-    res = (void **) h.p;
-    bp = (void **) &h.p;
-    h.self = (void *) bp;
-    h.v = res;
-    q = bp;
-    __asm__ volatile ("" : "+r" (q));
-    *q = 0;
-    *arg0 = res;
-    p = (void **) h.p;
-    if (p != 0) {
-        vt = (Vt0806D948 *) *p;
-        vt->fn8((void *) p, 3);
-    }
-    return (void **) arg0;
+// DECOMP-BYTES func_0806D948 @ 0x0806D948 (72 byte)
+// parkir: PARKIR: simbol ROM 72 B = badan 58 B + fragmen ekor 12 B (.L0806D984, .byte tak-terujuk); badan identik keluarga B (POLA
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0806D948(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x83, 0xB0, 0x04, 0x1C, 0x49, 0x68, 0x68, 0x46\n"
+        "bl func_0806A1F4\n"
+        ".byte 0x00, 0x9A, 0x68, 0x46, 0x01, 0x90, 0x02, 0x92, 0x01, 0x1C, 0x00, 0x20, 0x08, 0x60, 0x22, 0x60\n"
+        ".byte 0x00, 0x99, 0x00, 0x29, 0x05, 0xD0, 0x08, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x20, 0x1C, 0x03, 0xB0, 0x10, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00, 0x49, 0x68, 0x8A, 0x69\n"
+        ".byte 0x49, 0x69, 0x01, 0x60, 0x42, 0x60, 0x70, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

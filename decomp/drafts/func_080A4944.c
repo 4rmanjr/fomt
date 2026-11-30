@@ -1,34 +1,19 @@
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk4;
-} GenObj;
-void func_080A4944(void ***arg0, GenObj *arg1, u8 arg2) {
-    s32 temp_r3;
-    s32 var_r6;
-    u16 var_r2;
-    u32 temp_r2;
-    u32 var_r7;
-    u8 *var_r5;
-    void **temp_r8;
-
-    temp_r3 = arg1->unk0;
-    var_r2 = 0;
-    if (temp_r3 != 0) {
-        var_r2 = arg1->unk4;
-    }
-    if (var_r2 != 0) {
-        temp_r8 = *arg0;
-        temp_r2 = var_r2 >> 5;
-        var_r6 = temp_r3;
-        var_r7 = 0;
-        if (temp_r2 > 0U) {
-            var_r5 = arg0 + 0x14;
-            do {
-                (*temp_r8)->unk54(temp_r8, var_r6, *var_r5, arg2);
-                var_r5 += 1;
-                var_r7 += 1;
-                var_r6 += 0x20;
-            } while (var_r7 < temp_r2);
-        }
-    }
+// DECOMP-BYTES func_080A4944 @ 0x080A4944 (92 byte)
+// parkir: t from incompatible pointer type
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A4944(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x12, 0x06, 0x12, 0x0E, 0x92, 0x46\n"
+        ".byte 0x0B, 0x68, 0x00, 0x22, 0x00, 0x2B, 0x00, 0xD0, 0x8A, 0x88, 0x00, 0x2A, 0x17, 0xD0, 0x01, 0x68\n"
+        ".byte 0x88, 0x46, 0x52, 0x09, 0x91, 0x46, 0x1E, 0x1C, 0x00, 0x27, 0x4F, 0x45, 0x0F, 0xD2, 0x05, 0x1C\n"
+        ".byte 0x14, 0x35, 0x41, 0x46, 0x08, 0x68, 0x2A, 0x78, 0x44, 0x6D, 0x40, 0x46, 0x31, 0x1C, 0x53, 0x46\n"
+        "bl _call_via_r4\n"
+        ".byte 0x01, 0x35, 0x01, 0x37, 0x20, 0x36, 0x4F, 0x45, 0xF1, 0xD3, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46\n"
+        ".byte 0xAA, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

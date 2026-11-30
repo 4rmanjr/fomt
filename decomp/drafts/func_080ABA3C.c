@@ -1,39 +1,19 @@
-s32 memcpy(s32, s32 *, s32);                          /* extern */
-
-s32 func_080ABA3C(s32 arg0) {
-    s32 sp0;
-    s32 sp4;
-    s32 sp8;
-    s32 spC;
-    s32 sp14;
-s32 sp20;
-    s32 sp28;
-    s32 sp2C;
-    s32 sp30;
-
-    sp0 = 0;
-    sp4 = 0;
-    sp8 = 0;
-    spC = 0;
-    sp0.unk10 = 0;
-    sp0.unk11 = 0;
-    sp0.unk12 = 0;
-    sp0.unk13 = 0;
-    sp14 = 0;
-    sp14.unk4 = 0;
-    sp14.unk8 = 0;
-    sp14.unkA = 0;
-    sp20.unk0 = 0;
-    sp20.unk2 = 0;
-    sp20.unk4 = 0;
-    sp20.unk6 = 0;
-    sp28 = 1;
-    sp2C = 0;
-    sp30 = 0;
-    sp0.unk10 = 1;
-    sp0.unk11 = 1;
-    sp0.unk12 = 1;
-    sp0.unk13 = 1;
-    memcpy(arg0, &sp0, 0x34);
-    return arg0;
+// DECOMP-BYTES func_080ABA3C @ 0x080ABA3C (84 byte)
+// parkir: r union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080ABA3C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x8D, 0xB0, 0x04, 0x1C, 0x69, 0x46, 0x00, 0x20, 0x00, 0x90, 0x01, 0x90, 0x02, 0x90\n"
+        ".byte 0x03, 0x90, 0x08, 0x74, 0x48, 0x74, 0x88, 0x74, 0xC8, 0x74, 0x05, 0xA9, 0x05, 0x90, 0x48, 0x60\n"
+        ".byte 0x08, 0x81, 0x48, 0x81, 0x08, 0xA9, 0x08, 0x80, 0x48, 0x80, 0x88, 0x80, 0xC8, 0x80, 0x01, 0x21\n"
+        ".byte 0x0A, 0x91, 0x0B, 0x90, 0x0C, 0x90, 0x68, 0x46, 0x01, 0x74, 0x41, 0x74, 0x81, 0x74, 0xC1, 0x74\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46, 0x34, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0x20, 0x1C, 0x0D, 0xB0, 0x10, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -859,13 +859,15 @@
  },
  "func_08012860": {
   "addr": 134293600,
-  "judged_mtime": 1793582714.0414164,
+  "draft_src": "manual",
+  "judged_mtime": 1796026683.0170722,
   "module": "game_state.s",
-  "note": "novo/gitproject/fomt/decomp/logs/judge_func_08012860/opencode/func.c:30: warning: passing arg 7 of `func_08050E30' makes integer from pointer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08012860/opencode/func.c:32: warning: assignment makes pointer from integer without a cast\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/game_state.cc",
   "ref_len": 112,
   "sanitize_v": 4,
   "size": 1143,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080128D0": {
@@ -1627,13 +1629,14 @@
  "func_08014318": {
   "addr": 134300440,
   "draft_src": "manual",
-  "judged_mtime": 1795688422.18447,
+  "judged_mtime": 1796026588.268801,
   "module": "game_state.s",
-  "note": "len 98 vs ref 100 [2missing,1extra,6operand,14regalloc @r ldr r2, [r0] | ldr r1, [r0]]",
+  "note": "",
+  "promoted_to": "decomp/promoted/game_state.cc",
   "ref_len": 100,
   "sanitize_v": 4,
   "size": 964,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0801437C": {
@@ -2371,13 +2374,14 @@
  "func_08017180": {
   "addr": 134312320,
   "draft_src": "manual",
-  "judged_mtime": 1795688043.1913595,
+  "judged_mtime": 1796026735.7726097,
   "module": "game_state.s",
-  "note": "len 100 vs ref 120 [10missing,11operand,13regalloc,1stack,4different @< push {r4, r5, r6, r7, lr} | ]",
+  "note": "",
+  "promoted_to": "decomp/promoted/game_state.cc",
   "ref_len": 120,
   "sanitize_v": 4,
   "size": 1195,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080171F8": {
@@ -2683,13 +2687,15 @@
  },
  "func_0801D8CC": {
   "addr": 134338764,
-  "judged_mtime": 1793582714.0604134,
+  "draft_src": "manual",
+  "judged_mtime": 1796026748.9105353,
   "module": "game_state.s",
-  "note": " something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0801D8CC/opencode/func.c:23: warning: assignment from incompatible pointer type\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0801D8CC/opencode/func.c:35: warning: assignment from incompatible pointer type\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/game_state.cc",
   "ref_len": 124,
   "sanitize_v": 4,
   "size": 1267,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0801D948": {

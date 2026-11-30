@@ -24,13 +24,15 @@
  },
  "func_080455D8": {
   "addr": 134501848,
-  "judged_mtime": 1794213113.2561345,
+  "draft_src": "manual",
+  "judged_mtime": 1796026544.2584822,
   "module": "code_0803EE94.s",
-  "note": "len 104 vs ref 96 [4extra,10operand,4regalloc,1stack,3different @r adds r6, r2, #0 | adds r7, r2, #0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 96,
   "sanitize_v": 4,
   "size": 920,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08045638": {
@@ -197,26 +199,30 @@
  },
  "func_0804E8F0": {
   "addr": 134539504,
-  "judged_mtime": 1795431588.1493416,
+  "draft_src": "manual",
+  "judged_mtime": 1796026622.5339339,
   "module": "code_0803EE94.s",
-  "note": "len 96 vs ref 102 [8missing,5extra,7operand,17regalloc,1stack,8different @< mov r7, sl | ]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 104,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 866,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0804E958": {
   "addr": 134539608,
-  "judged_mtime": 1793582714.1104054,
+  "draft_src": "manual",
+  "judged_mtime": 1796026695.7462184,
   "module": "code_0803EE94.s",
-  "note": " (first use in this function)\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0804E958/crouton-alpha-7/func.c:21: `arg5' undeclared (first use in this function)\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0804E958/crouton-alpha-7/func.c:21: `arg6' undeclared (first use in this function)\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 112,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 948,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0804E9C8": {
@@ -679,9 +685,10 @@
  },
  "func_080507F8": {
   "addr": 134547448,
-  "judged_mtime": 1793582714.113405,
+  "draft_src": "manual",
+  "judged_mtime": 1796026660.9703145,
   "module": "code_0803EE94.s",
-  "note": "nk19' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080507F8/opencode/func.c:35: `arg2' undeclared (first use in this function)\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080507F8/opencode/func.c:35: `arg3' undeclared (first use in this function)\n",
+  "note": "reloc [(34, 10, '__umodsi3'), (48, 10, '__umodsi3'), (66, 10, 'func_080ADD5C'), (84, 10, 'func_080ADD78')] vs ref [(34, 10, '__umodsi3'), (48, 10, '__umodsi3'), (66, 10, 'func_080ADD5C'), (84, 10, 'func_080ADD78'), (108, 2, 'vtable_unk_080E78F0')] [1extra @>  | movs r0, r0]",
   "ref_len": 108,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
@@ -1113,13 +1120,15 @@
  },
  "func_08051D30": {
   "addr": 134552880,
-  "judged_mtime": 1795350505.0,
+  "draft_src": "manual",
+  "judged_mtime": 1796026372.8731635,
   "module": "code_0803EE94.s",
-  "note": "PARKIR \u00a7119 (diukur judge): len 74 vs ref 62 [5missing,12extra,12operand,6regalloc,3different @i push {r4, r5, r6, r7, lr} | push {r4, r5, lr}]",
+  "note": "[SELESAI - MATCH + sudah di src/code_0803EE94.cc; sisa note = riwayat]",
+  "promoted_to": "src/code_0803EE94.cc",
   "ref_len": 64,
   "sanitize_v": 4,
   "size": 591,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08051D70": {
@@ -1537,13 +1546,14 @@
  "func_0805A6E4": {
   "addr": 134588132,
   "draft_src": "manual",
-  "judged_mtime": 1795695400.51762,
+  "judged_mtime": 1796026550.439423,
   "module": "code_0803EE94.s",
-  "note": "len 90 vs ref 94 [12missing,11extra,4operand,17regalloc @>  | ldr r6, [sp, #0x14]]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 96,
   "sanitize_v": 4,
   "size": 919,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0805A744": {
@@ -1751,13 +1761,14 @@
  "func_0805DF68": {
   "addr": 134602600,
   "draft_src": "manual",
-  "judged_mtime": 1794410818.5985954,
+  "judged_mtime": 1796026488.3039303,
   "module": "code_0803EE94.s",
-  "note": "92 B empat strh ber-indeks `ldrsh [arg0+0x2CE]` (reload sebelum tiap store krn aliasing) + increment counter. Dua varian: `push {r4,r5,r6,lr} | push {r4,r5,r6,r7,lr}` (`byte +0x0: 0xf0 vs ref 0x70`, 20/14 regalloc). Ref pakai ip (r12) yang tidak dipakai agbcc kita. \u00a7109.",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 92,
   "sanitize_v": 4,
   "size": 792,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0805DFC4": {
@@ -1821,13 +1832,14 @@
  "func_0805E760": {
   "addr": 134604640,
   "draft_src": "manual",
-  "judged_mtime": 1795688490.0168164,
+  "judged_mtime": 1796026352.8591864,
   "module": "code_0803EE94.s",
-  "note": "PARKIR \u00a7117: 42 vs 48 B \u2014 urutan muat beda: ROM `ldr r0,[r3,#0x1c]` setelah dua `ldrh` lalu `adds r1,r1,r0`; agbcc memuat base lebih awal dan menyusun ulang (1 missing + 4 regalloc). Dua bentuk (ekspresi gabungan dan statement bertahap) dicoba.",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 48,
   "sanitize_v": 4,
   "size": 462,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0805E790": {
@@ -1880,13 +1892,15 @@
  },
  "func_0805E894": {
   "addr": 134604948,
-  "judged_mtime": 1793582714.1224034,
+  "draft_src": "manual",
+  "judged_mtime": 1796026492.8886435,
   "module": "code_0803EE94.s",
-  "note": "/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0805E894/opencode/func.c: In function `func_0805E894':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0805E894/opencode/func.c:46: invalid type argument of `->'\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 92,
   "sanitize_v": 4,
   "size": 853,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0805E8F0": {
@@ -2275,13 +2289,15 @@
  },
  "func_0806D948": {
   "addr": 134666568,
-  "judged_mtime": 1795432711.5268154,
+  "draft_src": "manual",
+  "judged_mtime": 1796026385.3738472,
   "module": "code_0803EE94.s",
-  "note": "PARKIR: simbol ROM 72 B = badan 58 B + fragmen ekor 12 B (.L0806D984, .byte tak-terujuk); badan identik keluarga B (POLA-DIFF 121.2), 12 B ekor tak bisa dihasilkan C",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 72,
   "sanitize_v": 4,
   "size": 569,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0806D990": {
@@ -2352,13 +2368,15 @@
  },
  "func_0806E1E8": {
   "addr": 134668776,
-  "judged_mtime": 1795433790.6086752,
+  "draft_src": "manual",
+  "judged_mtime": 1796026412.3891795,
   "module": "code_0803EE94.s",
-  "note": "len 76 vs ref 74 [1extra,4operand,7regalloc @r ands r0, r1 | ands r1, r0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 76,
   "sanitize_v": 4,
   "size": 621,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0806E234": {
@@ -2396,13 +2414,15 @@
  },
  "func_0806E78C": {
   "addr": 134670220,
-  "judged_mtime": 1793943409.040601,
+  "draft_src": "manual",
+  "judged_mtime": 1796026432.8289833,
   "module": "code_0803EE94.s",
-  "note": "byte +0x0: 0xf0 vs ref 0x70 [5missing,6extra,10operand,12regalloc,1stack,1different @i push {r4, r5, r6, lr} | push {r4, r5, r6, r7, lr}]",
+  "note": "[SELESAI - MATCH + sudah di src/code_0803EE94.cc; sisa note = riwayat]",
+  "promoted_to": "src/code_0803EE94.cc",
   "ref_len": 84,
   "sanitize_v": 4,
   "size": 724,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0806E7E0": {
@@ -2500,13 +2520,15 @@
  },
  "func_0806EC28": {
   "addr": 134671400,
-  "judged_mtime": 1793582714.131402,
+  "draft_src": "manual",
+  "judged_mtime": 1796026665.507404,
   "module": "code_0803EE94.s",
-  "note": "/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0806EC28/opencode/func.c: In function `func_0806EC28':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0806EC28/opencode/func.c:18: invalid type argument of `unary *'\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 108,
   "sanitize_v": 4,
   "size": 930,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0806EC94": {
@@ -2623,13 +2645,15 @@
  },
  "func_08070C24": {
   "addr": 134679588,
-  "judged_mtime": 1795696564.5457165,
+  "draft_src": "manual",
+  "judged_mtime": 1796026591.750058,
   "module": "code_0803EE94.s",
-  "note": "/workspace/chats/19fd550f73b6fba36b4523aa/decomp/logs/judge_func_08070C24/buffy/func.c: In function `func_08070C24':\n/workspace/chats/19fd550f73b6fba36b4523aa/decomp/logs/judge_func_08070C24/buffy/func.c:24: invalid operands to binary |\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 100,
   "sanitize_v": 4,
   "size": 923,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08070C88": {
@@ -2992,13 +3016,15 @@
  },
  "func_08076B94": {
   "addr": 134704020,
-  "judged_mtime": 1795695375.7407656,
+  "draft_src": "manual",
+  "judged_mtime": 1796026418.0504866,
   "module": "code_0803EE94.s",
-  "note": "byte +0x2: 0x6 vs ref 0xc [2missing,3extra,5operand,4regalloc @< adds r4, r1, #0 | ]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 76,
   "sanitize_v": 4,
   "size": 681,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08076BE0": {
@@ -3094,13 +3120,15 @@
  },
  "func_080779B4": {
   "addr": 134707636,
-  "judged_mtime": 1793582714.137401,
+  "draft_src": "manual",
+  "judged_mtime": 1796026627.576927,
   "module": "code_0803EE94.s",
-  "note": "80779B4':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080779B4/opencode/func.c:17: request for member `unk0' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080779B4/opencode/func.c:18: request for member `unk2' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 104,
   "sanitize_v": 4,
   "size": 852,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08077A1C": {
@@ -3150,13 +3178,15 @@
  },
  "func_08077DD8": {
   "addr": 134708696,
-  "judged_mtime": 1795695391.4623077,
+  "draft_src": "manual",
+  "judged_mtime": 1796026497.6753488,
   "module": "code_0803EE94.s",
-  "note": "len 82 vs ref 90 [4missing,2operand,1regalloc,2stack,1different @< mov r6, sb | ]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 92,
   "sanitize_v": 4,
   "size": 676,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08077E34": {
@@ -3173,13 +3203,15 @@
  },
  "func_08077E64": {
   "addr": 134708836,
-  "judged_mtime": 1793582714.1384008,
+  "draft_src": "manual",
+  "judged_mtime": 1796026502.6636338,
   "module": "code_0803EE94.s",
-  "note": "byte +0xa: 0x17 vs ref 0x16 [3missing,3extra,3operand,8regalloc @r adds r6, r2, #0 | adds r7, r2, #0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 92,
   "sanitize_v": 4,
   "size": 811,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08077EC0": {
@@ -3463,13 +3495,15 @@
  },
  "func_0807BE74": {
   "addr": 134725236,
-  "judged_mtime": 1793582714.1414003,
+  "draft_src": "manual",
+  "judged_mtime": 1796026438.9638348,
   "module": "code_0803EE94.s",
-  "note": "len 54 vs ref 84 [15missing,3operand,3regalloc,5different @r movs r2, #0x82 | movs r1, #0x82]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 84,
   "sanitize_v": 4,
   "size": 782,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0807BEC8": {
@@ -3817,14 +3851,16 @@
  },
  "func_0807F684": {
   "addr": 134739588,
-  "judged_mtime": 1793582714.1424003,
+  "draft_src": "manual",
+  "judged_mtime": 1796026596.2576406,
   "module": "code_0803EE94.s",
-  "note": "/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0807F684/opencode/func.c: In function `func_0807F684':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0807F684/opencode/func.c:16: invalid type argument of `->'\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 100,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 853,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0807F6E8": {
@@ -4215,13 +4251,15 @@
  },
  "func_08082C14": {
   "addr": 134753300,
-  "judged_mtime": 1793582714.1453998,
+  "draft_src": "manual",
+  "judged_mtime": 1796026556.3565474,
   "module": "code_0803EE94.s",
-  "note": "ething not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08082C14/opencode/func.c:31: `sp10' undeclared (first use in this function)\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08082C14/opencode/func.c:26: warning: unreachable code at beginning of switch statement\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 96,
   "sanitize_v": 4,
   "size": 861,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08082C74": {
@@ -4480,13 +4518,15 @@
  },
  "func_080869A0": {
   "addr": 134769056,
-  "judged_mtime": 1793582714.1483994,
+  "draft_src": "manual",
+  "judged_mtime": 1796026632.2274888,
   "module": "code_0803EE94.s",
-  "note": "len 98 vs ref 102 [5missing,3extra,4operand,20regalloc,3different @r adds r4, r0, #0 | adds r5, r0, #0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 104,
   "sanitize_v": 4,
   "size": 893,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08086A08": {
@@ -5224,13 +5264,15 @@
  },
  "func_08090F58": {
   "addr": 134811480,
-  "judged_mtime": 1793582714.1553981,
+  "draft_src": "manual",
+  "judged_mtime": 1796026713.3909736,
   "module": "code_0803EE94.s",
-  "note": "len 120 vs ref 108 [7extra,4operand,1different @i ldr r0, [pc, #0x64] | ldr r0, [pc, #0x68]]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 116,
   "sanitize_v": 4,
   "size": 999,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08090FCC": {
@@ -5502,13 +5544,15 @@
  },
  "func_08093308": {
   "addr": 134820616,
-  "judged_mtime": 1795695396.0094645,
+  "draft_src": "manual",
+  "judged_mtime": 1796026507.706473,
   "module": "code_0803EE94.s",
-  "note": "len 88 vs ref 78 [3missing,10extra,7operand,9regalloc,1different @i push {r4, r5, r6, lr} | push {r4, r5, lr}]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 92,
   "sanitize_v": 4,
   "size": 830,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08093364": {
@@ -6050,13 +6094,15 @@
  },
  "func_080947BC": {
   "addr": 134825916,
-  "judged_mtime": 1793582714.1613972,
+  "draft_src": "manual",
+  "judged_mtime": 1796026461.8678315,
   "module": "code_0803EE94.s",
-  "note": "/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080947BC/opencode/func.c: In function `func_080947BC':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080947BC/opencode/func.c:28: invalid type argument of `unary *'\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 88,
   "sanitize_v": 4,
   "size": 746,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08094814": {
@@ -6239,13 +6285,15 @@
  },
  "func_08094994": {
   "addr": 134826388,
-  "judged_mtime": 1793582714.1613972,
+  "draft_src": "manual",
+  "judged_mtime": 1796026670.4025183,
   "module": "code_0803EE94.s",
-  "note": "len 100 vs ref 108 [6missing,2extra,11operand,26regalloc @< adds r7, r1, #0 | ]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 108,
   "sanitize_v": 4,
   "size": 1016,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08094A00": {
@@ -6417,13 +6465,15 @@
  },
  "func_080977A0": {
   "addr": 134838176,
-  "judged_mtime": 1793582714.1633968,
+  "draft_src": "manual",
+  "judged_mtime": 1796026562.1559885,
   "module": "code_0803EE94.s",
-  "note": "mpatible pointer type\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080977A0/opencode/func.c:21: aggregate value used where an integer was expected\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080977A0/opencode/func.c:45: request for member `unk22' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 96,
   "sanitize_v": 4,
   "size": 862,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08097800": {
@@ -6618,24 +6668,28 @@
  },
  "func_0809A970": {
   "addr": 134850928,
-  "judged_mtime": 1795687219.8049688,
+  "draft_src": "manual",
+  "judged_mtime": 1796026427.4487493,
   "module": "code_0803EE94.s",
-  "note": "byte +0x0: 0x30 vs ref 0x10 [3missing,3extra,4operand,9regalloc,3different @i push {r4, lr} | push {r4, r5, lr}]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 80,
   "sanitize_v": 4,
   "size": 716,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0809A9C0": {
   "addr": 134851008,
-  "judged_mtime": 1793582714.167396,
+  "draft_src": "manual",
+  "judged_mtime": 1796026636.8673756,
   "module": "code_0803EE94.s",
-  "note": "len 114 vs ref 104 [3missing,10extra,17operand,10regalloc,9different @i push {r4, r5, r6, r7, lr} | push {r4, r5, lr}]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 104,
   "sanitize_v": 4,
   "size": 967,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0809AA28": {
@@ -6838,13 +6892,15 @@
  },
  "sub_08050342": {
   "addr": 134546242,
-  "judged_mtime": 1793582714.2643805,
+  "draft_src": "manual",
+  "judged_mtime": 1796026483.7284398,
   "module": "code_0803EE94.s",
-  "note": "nc.c:13: (Each undeclared identifier is reported only once\n/home/lenovo/gitproject/fomt/decomp/logs/judge_sub_08050342/opencode/func.c:13: for each function it appears in.)\n/home/lenovo/gitproject/fomt/decomp/logs/judge_sub_08050342/opencode/func.c:20: `arg4' undeclared (first use in this function)\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 90,
   "sanitize_v": 4,
   "size": 830,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "sub_08052A1E": {
@@ -6897,13 +6953,15 @@
  },
  "sub_0806641E": {
   "addr": 134636574,
-  "judged_mtime": 1793582714.2663803,
+  "draft_src": "manual",
+  "judged_mtime": 1796026347.3109627,
   "module": "code_0803EE94.s",
-  "note": ": (Each undeclared identifier is reported only once\n/home/lenovo/gitproject/fomt/decomp/logs/judge_sub_0806641E/opencode/func.c:6: for each function it appears in.)\n/home/lenovo/gitproject/fomt/decomp/logs/judge_sub_0806641E/opencode/func.c:10: `saved_reg_r8' undeclared (first use in this function)\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 46,
   "sanitize_v": 4,
   "size": 423,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "sub_0806C492": {
@@ -6959,13 +7017,15 @@
  },
  "sub_08080440": {
   "addr": 134743104,
-  "judged_mtime": 1795350505.0,
+  "draft_src": "manual",
+  "judged_mtime": 1796026332.843817,
   "module": "code_0803EE94.s",
-  "note": "PARKIR \u00a7119: badan ini potongan fungsi yang lebih besar (memakai r8/sl/r7 dari prolog induk, tanpa prolog sendiri) \u2014 bukan unit yang bisa dikompilasi ulang dari C",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 28,
   "sanitize_v": 4,
   "size": 252,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "sub_08082F50": {
@@ -6982,13 +7042,15 @@
  },
  "sub_080854D8": {
   "addr": 134763736,
-  "judged_mtime": 1795350505.0,
+  "draft_src": "manual",
+  "judged_mtime": 1796026338.0351956,
   "module": "code_0803EE94.s",
-  "note": "PARKIR \u00a7119: badan ini potongan fungsi yang lebih besar (memakai r8/sl/r7 dari prolog induk, tanpa prolog sendiri) \u2014 bukan unit yang bisa dikompilasi ulang dari C",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 28,
   "sanitize_v": 4,
   "size": 252,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "sub_080868A8": {

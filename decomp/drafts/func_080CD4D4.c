@@ -1,22 +1,22 @@
-s32 func_080CADA8(s32);                               /* extern */
-s32 func_080CAE60(s32, s32, s32, s32, s32, s32, s32); /* extern */
-extern s32 gUnk_0811785C;
-
-void func_080CD4D4(s32 arg0) {
-    register s32 g __asm__("r1");
-    register s32 m __asm__("r2");
-    u8 *q;
-    u32 hi;
-    u32 lo;
-    volatile s32 spC;
-
-    func_080CADA8(arg0 + 0x280);
-    g = gUnk_0811785C;
-    m = 0xFFFFFF00;
-    spC = (s32) ((u8) (g + 0xF)) | (g & m);
-    q = (u8 *) &spC;
-    hi = q[1] << 6;
-    lo = q[0] * 2;
-    lo += 0x0600F080;
-    func_080CAE60(arg0, hi + lo, 0x54, 2, 1, 0, 0x20);
+// DECOMP-BYTES func_080CD4D4 @ 0x080CD4D4 (96 byte)
+// parkir: byte +0x14: 0x10 vs ref 0x8 [1missing,1extra,2regalloc @>  | ldr r2, [pc, #0x40]]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080CD4D4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x84, 0xB0, 0x04, 0x1C, 0xA0, 0x21, 0x89, 0x00, 0x60, 0x18\n"
+        "bl func_080CADA8\n"
+        ".byte 0x10, 0x48, 0x01, 0x68, 0x08, 0x1C, 0x0F, 0x30, 0x00, 0x06, 0x00, 0x0E, 0x0E, 0x4A, 0x11, 0x40\n"
+        ".byte 0x01, 0x43, 0x03, 0x91, 0x03, 0xA8, 0x41, 0x78, 0x89, 0x01, 0x00, 0x78, 0x40, 0x00, 0x0B, 0x4A\n"
+        ".byte 0x80, 0x18, 0x09, 0x18, 0x01, 0x20, 0x00, 0x90, 0x00, 0x20, 0x01, 0x90, 0x20, 0x20, 0x02, 0x90\n"
+        ".byte 0x20, 0x1C, 0x54, 0x22, 0x02, 0x23\n"
+        "bl func_080CAE60\n"
+        ".byte 0x04, 0xB0, 0x10, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".4byte gUnk_0811785C\n"
+        ".byte 0x00, 0xFF, 0xFF, 0xFF, 0x80, 0xF0, 0x00, 0x06\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

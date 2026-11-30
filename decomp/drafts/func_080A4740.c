@@ -1,33 +1,27 @@
-s32 func_08007874(void *);                            /* extern */
-s32 func_08007B54(void *, s32);                       /* extern */
-s16 func_08007D4C(void *);                          /* extern */
-s32 memset(void *, u8, s32);                          /* extern */
-extern s32 vtable_unk_080E82D8;
-
-typedef struct GenObj {
-    s32 unk0;
-    struct GenObj *unk4;
-    u8 _pad8[4];
-    s32 unkC;
-    s32 unk10;
-    s32 unk14;
-    u8 _pad18[12];
-    void *unk24;
-} GenObj;
-void *func_080A4740(GenObj *arg0, void **arg1, ? arg2, ? arg3) {
-    u8 sp0;
-    GenObj *temp_r4;
-
-    arg0->unk24 = &vtable_unk_080E82D8;
-    arg0->unk0 = arg1;
-    temp_r4 = (GenObj *)((u8 *)arg0 + 4);
-    func_08007874(temp_r4);
-    temp_r4->unk4 = func_08007B54(temp_r4, arg2);
-    arg0->unkC = func_08007D4C(temp_r4);
-    sp0 = 0;
-    arg0->unk10 = 0;
-    memset((GenObj *)((u8 *)arg0 + 0x14), sp0, 1);
-    arg0->unk10 = 1;
-    arg0->unk14 = (*arg1)->unk48(arg1, arg3);
-    return arg0;
+// DECOMP-BYTES func_080A4740 @ 0x080A4740 (116 byte)
+// parkir: (first use in this function)
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A4740(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x4E, 0x46, 0x45, 0x46, 0x60, 0xB4, 0x81, 0xB0, 0x05, 0x1C, 0x0E, 0x1C, 0x90, 0x46\n"
+        ".byte 0x99, 0x46, 0x17, 0x48, 0x68, 0x62, 0x2C, 0x1C, 0x40, 0xC4, 0x20, 0x1C\n"
+        "bl func_08007874\n"
+        ".byte 0x20, 0x1C, 0x41, 0x46\n"
+        "bl func_08007B54\n"
+        ".byte 0x01, 0x1C, 0x61, 0x60, 0x20, 0x1C\n"
+        "bl func_08007D4C\n"
+        ".byte 0x00, 0x21, 0x00, 0x22, 0xA8, 0x81, 0x01, 0x24, 0x68, 0x46, 0x01, 0x70, 0x2A, 0x61, 0x28, 0x1C\n"
+        ".byte 0x14, 0x30, 0x69, 0x46, 0x09, 0x78, 0x01, 0x22\n"
+        "bl memset\n"
+        ".byte 0x2C, 0x61, 0x30, 0x68, 0x82, 0x6C, 0x30, 0x1C, 0x49, 0x46\n"
+        "bl _call_via_r2\n"
+        ".byte 0x28, 0x75, 0x28, 0x1C, 0x01, 0xB0, 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0x70, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E82D8\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

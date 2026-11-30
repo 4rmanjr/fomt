@@ -1,46 +1,19 @@
-s32 func_08034EB4(void *);                            /* extern */
-
-typedef struct Vt {
-    u8 _pad0[0x114];
-    void *unk114;
-} Vt;
-
-typedef struct GenObj {
-    void *unk0;
-    u16 unk4;
-    u8 _pad6[4];
-    s16 unkA;
-    u8 _padC[2];
-    s16 unkE;
-} GenObj;
-
-void func_08036BB0(GenObj *arg0) {
-    register s32 oa __asm__("r0");
-    register s32 oa2 __asm__("r1");
-    register s32 oe __asm__("r2");
-    register s32 temp_r5 __asm__("r5");
-    register s32 temp_r6 __asm__("r6");
-    s32 a;
-    s32 e;
-    void *o;
-    Vt *vt;
-
-    oa = 0xA;
-    temp_r5 = *(s16 *) ((u8 *) arg0 + oa);
-    oe = 0xE;
-    __asm__ volatile("" : "+r"(oe));
-    temp_r6 = *(s16 *) ((u8 *) arg0 + oe);
-    func_08034EB4(arg0);
-    if ((arg0->unk4 == 2) && ((temp_r5 != 0xF4) || (temp_r6 != 0xAB))) {
-        oa2 = 0xA;
-        __asm__ volatile("" : "+r"(oa2));
-        a = *(s16 *) ((u8 *) arg0 + oa2);
-        oe = 0xE;
-        e = *(s16 *) ((u8 *) arg0 + oe);
-        if ((a == 0xF4) && (e == 0xAB)) {
-            o = arg0->unk0;
-            vt = *(Vt **) o;
-            ((void (*)(void *)) vt->unk114)(o);
-        }
-    }
+// DECOMP-BYTES func_08036BB0 @ 0x08036BB0 (72 byte)
+// parkir: parkir 6/5: sisa 4 regalloc pada register offset 0xA/0xE (r1/r2 tertukar). Draf diregenerasi m2c.
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08036BB0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x04, 0x1C, 0x0A, 0x20, 0x25, 0x5E, 0x0E, 0x22, 0xA6, 0x5E, 0x20, 0x1C\n"
+        "bl func_08034EB4\n"
+        ".byte 0xA0, 0x88, 0x02, 0x28, 0x13, 0xD1, 0xF4, 0x2D, 0x01, 0xD1, 0xAB, 0x2E, 0x0F, 0xD0, 0x0A, 0x21\n"
+        ".byte 0x60, 0x5E, 0x0E, 0x22, 0xA1, 0x5E, 0xF4, 0x28, 0x09, 0xD1, 0xAB, 0x29, 0x07, 0xD1, 0x20, 0x68\n"
+        ".byte 0x01, 0x68, 0x8A, 0x22, 0x52, 0x00, 0x89, 0x18, 0x09, 0x68\n"
+        "bl _call_via_r1\n"
+        ".byte 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

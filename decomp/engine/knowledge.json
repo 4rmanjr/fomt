@@ -2,8 +2,8 @@
  "base": 0.2,
  "kinds": {
   "cabang": {
-   "match": 5,
-   "n": 21,
+   "match": 10,
+   "n": 26,
    "ops": [
     5,
     11,
@@ -25,12 +25,17 @@
     16,
     13,
     10,
-    16
+    16,
+    6,
+    15,
+    19,
+    20,
+    31
    ]
   },
   "copy": {
-   "match": 9,
-   "n": 37,
+   "match": 17,
+   "n": 47,
    "ops": [
     10,
     10,
@@ -68,12 +73,22 @@
     40,
     20,
     28,
-    4
+    4,
+    9,
+    9,
+    20,
+    22,
+    32,
+    26,
+    1,
+    6,
+    27,
+    45
    ]
   },
   "hanya-register": {
-   "match": 3,
-   "n": 19,
+   "match": 5,
+   "n": 21,
    "ops": [
     2,
     2,
@@ -93,13 +108,17 @@
     7,
     7,
     4,
-    8
+    8,
+    8,
+    11
    ]
   },
   "identik": {
-   "match": 2,
-   "n": 4,
+   "match": 4,
+   "n": 6,
    "ops": [
+    0,
+    0,
     0,
     0,
     0,
@@ -107,8 +126,8 @@
    ]
   },
   "instruksi": {
-   "match": 13,
-   "n": 74,
+   "match": 28,
+   "n": 89,
    "ops": [
     12,
     12,
@@ -183,14 +202,30 @@
     8,
     46,
     7,
-    46
+    46,
+    22,
+    26,
+    16,
+    10,
+    22,
+    21,
+    33,
+    10,
+    16,
+    18,
+    23,
+    38,
+    36,
+    17,
+    16
    ]
   },
   "ptr-scale": {
-   "match": 0,
-   "n": 1,
+   "match": 1,
+   "n": 2,
    "ops": [
-    6
+    6,
+    32
    ]
   },
   "sign/width": {
@@ -203,8 +238,8 @@
    ]
   },
   "width-offset": {
-   "match": 6,
-   "n": 10,
+   "match": 7,
+   "n": 11,
    "ops": [
     23,
     23,
@@ -215,7 +250,8 @@
     23,
     23,
     47,
-    47
+    47,
+    29
    ]
   },
   "zero-reload": {
@@ -244,13 +280,13 @@
   "cabang": [
    {
     "examples": [
-     "func_0805E824",
-     "func_080ADD08",
-     "func_0803A144",
-     "func_08024020",
-     "func_080370D8"
+     "func_0805E760",
+     "func_080B3948",
+     "func_080A47B4",
+     "func_08014318",
+     "func_08017180"
     ],
-    "hits": 5,
+    "hits": 10,
     "misses": 0,
     "text": "kondisi cabang terbalik (beq/bne): tulis `if (x == 0) return A; return B;` dengan A/B sesuai ref (POLA-DIFF \u00a77.2)."
    }
@@ -258,13 +294,13 @@
   "copy": [
    {
     "examples": [
-     "func_080B0934",
-     "func_080AAE14",
-     "func_08063E04",
-     "func_08023378",
-     "strcpy"
+     "func_08051D30",
+     "func_080BA284",
+     "func_0806D948",
+     "func_080CD4D4",
+     "func_08070C24"
     ],
-    "hits": 9,
+    "hits": 17,
     "misses": 0,
     "text": "ada/tak ada `add rX, rY, #0` (salinan argumen atau pointer lokal): sesuaikan pemakaian variabel lokal (POLA-DIFF \u00a79.3)."
    }
@@ -274,9 +310,11 @@
     "examples": [
      "func_0800952C",
      "func_0800951C",
-     "func_080126E4"
+     "func_080126E4",
+     "func_080CDD7C",
+     "free"
     ],
-    "hits": 3,
+    "hits": 5,
     "misses": 0,
     "text": "wall regalloc: instruksi identik, hanya nomor register berbeda. Coba urutan deklarasi var, lalu parkir."
    }
@@ -284,15 +322,25 @@
   "instruksi": [
    {
     "examples": [
-     "sub_08048FEC",
-     "rand",
-     "func_08037B48",
-     "rand",
-     "func_0800745C"
+     "func_0809EBEC",
+     "func_08038740",
+     "func_0805A6E4",
+     "func_080A64B8",
+     "func_080222A8"
     ],
-    "hits": 13,
+    "hits": 28,
     "misses": 0,
     "text": "beda instruksi umum: baca diff di atas, cek lebar akses, urutan store, dan rantai pointer."
+   }
+  ],
+  "ptr-scale": [
+   {
+    "examples": [
+     "func_080A49A0"
+    ],
+    "hits": 1,
+    "misses": 0,
+    "text": "offset pada pointer bertipe menskala sizeof: ganti `p + off` dengan `(u8 *)p + off` (POLA-DIFF \u00a711.2)."
    }
   ],
   "width-offset": [
@@ -300,11 +348,11 @@
     "examples": [
      "func_080A6640",
      "func_080A6640",
-     "func_080A6640",
      "func_080093AC",
-     "func_08034260"
+     "func_08034260",
+     "func_08037A5C"
     ],
-    "hits": 6,
+    "hits": 7,
     "misses": 0,
     "text": "akses sempit di offset besar: `add #imm` (>31) lalu ldrb/ldrh bukan salinan argumen \u2014 samakan lebar field (POLA-DIFF \u00a710.3, width_mismatch.py)."
    }
@@ -322,6 +370,6 @@
    }
   ]
  },
- "updated": "2026-11-30 07:59",
+ "updated": "2026-11-30 08:19",
  "version": 1
 }

@@ -15,14 +15,15 @@
  "memcpy": {
   "addr": 135084436,
   "draft_src": "manual",
-  "judged_mtime": 1795436649.0286186,
+  "judged_mtime": 1796026612.1593971,
   "module": "code_libc_string.s",
-  "note": "len 90 vs ref 98 [5missing,1extra,5operand,13regalloc,1different @i bls #0x40 | bls #0x4a]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_libc_string.cc",
   "ref_len": 100,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 848,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "memmove": {

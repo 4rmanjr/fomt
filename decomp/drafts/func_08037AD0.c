@@ -1,30 +1,23 @@
-void *__builtin_new(s32);                           /* extern */
-s32 func_08037008(void *, s32, s32, s32, s32);          /* extern */
-s32 func_08037244(void *, s32 *);                       /* extern */
-extern s32 vtable_unk_080E72A0;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk2;
-    s32 unk4;
-    s32 unk6;
-    u8 _padA[10];
-    void *unk14;
-    u8 _pad18[44];
-    s32 unk44;
-} GenObj;
-void *func_08037AD0(s32 arg0, ? arg1, s32 arg2) {
-s32 sp4;
-    GenObj *temp_r0;
-
-    temp_r0 = __builtin_new(0x48);
-    func_08037008(temp_r0, arg0, arg1, 0x2AC, 0xB);
-    temp_r0->unk14 = &vtable_unk_080E72A0;
-    temp_r0->unk44 = (u8) ((-4 & temp_r0->unk44) | (arg2 & 3));
-    sp4 = 0x398;
-    sp4.unk2 = 0x120;
-    sp4.unk4 = 0x4E0;
-    sp4.unk6 = 0x128;
-    func_08037244(temp_r0, &sp4);
-    return temp_r0;
+// DECOMP-BYTES func_08037AD0 @ 0x08037AD0 (120 byte)
+// parkir: e/lenovo/gitproject/fomt/decomp/logs/judge_func_08037AD0/crouton-alpha-5/func.c:27: request for member `unk4' in somethi
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08037AD0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x46, 0x46, 0x40, 0xB4, 0x83, 0xB0, 0x06, 0x1C, 0x88, 0x46, 0x14, 0x1C, 0x48, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x05, 0x1C, 0x0B, 0x20, 0x00, 0x90, 0x28, 0x1C, 0x31, 0x1C, 0x42, 0x46, 0xAB, 0x23, 0x9B, 0x00\n"
+        "bl func_08037008\n"
+        ".byte 0x12, 0x48, 0x68, 0x61, 0x2A, 0x1C, 0x44, 0x32, 0x03, 0x20, 0x04, 0x40, 0x11, 0x78, 0x04, 0x20\n"
+        ".byte 0x40, 0x42, 0x08, 0x40, 0x20, 0x43, 0x10, 0x70, 0x01, 0xAB, 0xE6, 0x21, 0x89, 0x00, 0x90, 0x22\n"
+        ".byte 0x52, 0x00, 0x18, 0x1C, 0x01, 0x80, 0x5A, 0x80, 0xA4, 0x20, 0x40, 0x00, 0x09, 0x18, 0x99, 0x80\n"
+        ".byte 0x08, 0x32, 0xDA, 0x80, 0x28, 0x1C, 0x19, 0x1C\n"
+        "bl func_08037244\n"
+        ".byte 0x28, 0x1C, 0x03, 0xB0, 0x08, 0xBC, 0x98, 0x46, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E72A0\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

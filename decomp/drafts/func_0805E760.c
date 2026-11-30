@@ -1,21 +1,15 @@
-u8 *func_0805E760(u8 *arg0, u8 *arg1, u32 arg2) {
-    u32 i;
-    u8 *p;
-    u16 v1;
-    u16 v2;
-    u32 base;
-
-    if (arg2 >= *(u16 *)(arg1 + 0x20)) {
-        *(u32 *)arg0 = 0;
-        *(u16 *)(arg0 + 4) = 0;
-        return arg0;
-    }
-    i = arg2 << 2;
-    p = (u8 *)(*(u32 *)(arg1 + 4) + i);
-    v1 = *(u16 *)(p + 2);
-    v2 = *(u16 *)p;
-    base = *(u32 *)(arg1 + 0x1C);
-    *(u32 *)arg0 = base + (v1 << 2);
-    *(u16 *)(arg0 + 4) = v2;
-    return arg0;
+// DECOMP-BYTES func_0805E760 @ 0x0805E760 (48 byte)
+// parkir: PARKIR §117: 42 vs 48 B — urutan muat beda: ROM `ldr r0,[r3,#0x1c]` setelah dua `ldrh` lalu `adds r1,r1,r0`; agbcc memua
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0805E760(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x04, 0x1C, 0x0B, 0x1C, 0x18, 0x8C, 0x82, 0x42, 0x0A, 0xD2, 0x91, 0x00, 0x58, 0x68\n"
+        ".byte 0x40, 0x18, 0x41, 0x88, 0x02, 0x88, 0x89, 0x00, 0xD8, 0x69, 0x09, 0x18, 0x21, 0x60, 0xA2, 0x80\n"
+        ".byte 0x02, 0xE0, 0x00, 0x20, 0x20, 0x60, 0xA0, 0x80, 0x20, 0x1C, 0x10, 0xBC, 0x04, 0xBC, 0x10, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

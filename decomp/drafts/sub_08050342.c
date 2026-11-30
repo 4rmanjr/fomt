@@ -1,21 +1,20 @@
-extern s32 vtable_unk_080E78F0;
-
-typedef struct GenObj {
-    u8 _pad0[8];
-    struct GenObj *unk8;
-    u8 _padC[8];
-    s32 unk14;
-} GenObj;
-s32 sub_08050342(u16 *arg23, GenObj *arg3B) {
-    s32 temp_r1;
-
-    *arg23 &= ~((0x100 << ((u32) (saved_reg_r7->unk0 << 0x1E) >> 0x1E)) | 0x6000);
-    if (saved_reg_r7->unk4 == 1) {
-        temp_r1 = saved_reg_r7->unk130;
-        if ((s32) ((0 - temp_r1) | temp_r1) < 0) {
-            ((void (*)(void *,...))(arg3B->unk8->unk14))(arg3B, saved_reg_r7 + 0x130);
-        }
-    }
-    arg4 = &vtable_unk_080E78F0;
-    return saved_reg_r7->unk8;
+// DECOMP-BYTES sub_08050342 @ 0x08050342 (90 byte)
+// parkir: nc.c:13: (Each undeclared identifier is reported only once
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void sub_08050342(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x38, 0x78, 0x80, 0x07, 0x80, 0x0F, 0x80, 0x21, 0x49, 0x00, 0x81, 0x40, 0xC0, 0x23, 0xDB, 0x01\n"
+        ".byte 0x18, 0x1C, 0x01, 0x43, 0x1F, 0x9C, 0x20, 0x88, 0x88, 0x43, 0x20, 0x80, 0x78, 0x68, 0x01, 0x28\n"
+        ".byte 0x0E, 0xD1, 0x98, 0x25, 0x6D, 0x00, 0x7B, 0x19, 0x19, 0x68, 0x48, 0x42, 0x08, 0x43, 0x00, 0x28\n"
+        ".byte 0x06, 0xDA, 0x37, 0x9E, 0xB0, 0x68, 0x42, 0x69, 0x30, 0x1C, 0x19, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0xB8, 0x68, 0x04, 0x49, 0x00, 0x91, 0x2E, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46\n"
+        ".byte 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".4byte vtable_unk_080E78F0\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

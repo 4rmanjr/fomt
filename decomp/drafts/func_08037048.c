@@ -1,34 +1,23 @@
-s32 GetLocation__C12AActorEntity(s32 *, void *);        /* extern */
-s32 __builtin_delete(void *);                         /* extern */
-extern s32 __vt_7AEntity;
-extern s32 vtable_unk_080E7328;
-
-typedef struct GenObj {
-    struct GenObj *unk0;
-    struct GenObj *unk4;
-    struct GenObj *unk8;
-    u8 _padC[4];
-    s32 unk10;
-    void *unk14;
-    u8 _pad18[24];
-    s32 unk30;
-} GenObj;
-void func_08037048(GenObj *arg0, s32 arg1) {
-s32 sp0;
-    GenObj *temp_r1;
-    GenObj *temp_r4;
-
-    arg0->unk14 = &vtable_unk_080E7328;
-    temp_r4 = arg0->unk30;
-    GetLocation__C12AActorEntity(&sp0, arg0);
-    temp_r4->unk0 = (s32) sp0;
-    temp_r4->unk4 = (s32) sp0.unk4;
-    arg0->unk14 = &__vt_7AEntity;
-    temp_r1 = arg0->unk10;
-    if (temp_r1 != 0) {
-        ((void (*)(void *,...))(temp_r1->unk4->unk8))(temp_r1, 3);
-    }
-    if (1 & arg1) {
-        __builtin_delete(arg0);
-    }
+// DECOMP-BYTES func_08037048 @ 0x08037048 (80 byte)
+// parkir: len 76 vs ref 72 [5extra,4operand,8regalloc,2different @i ldr r0, [pc, #0x3c] | ldr r0, [pc, #0x40]]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08037048(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x82, 0xB0, 0x05, 0x1C, 0x0E, 0x1C, 0x0F, 0x48, 0x68, 0x61, 0x2C, 0x6B, 0x68, 0x46\n"
+        ".byte 0x29, 0x1C\n"
+        "bl GetLocation__C12AActorEntity\n"
+        ".byte 0x68, 0x46, 0x06, 0xC8, 0x06, 0xC4, 0x0B, 0x48, 0x68, 0x61, 0x29, 0x69, 0x00, 0x29, 0x05, 0xD0\n"
+        ".byte 0x48, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x01, 0x20, 0x30, 0x40, 0x00, 0x28, 0x02, 0xD0, 0x28, 0x1C\n"
+        "bl __builtin_delete\n"
+        ".byte 0x02, 0xB0, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".4byte vtable_unk_080E7328\n"
+        ".4byte __vt_7AEntity\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

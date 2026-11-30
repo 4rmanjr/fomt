@@ -1,29 +1,28 @@
-s32 GetDesc__C4Tool(s32 *);                           /* extern */
-s32 GetDesc__C7Article(void *);                     /* extern */
-s32 __4ToolUi(s32 *, s32);                              /* extern */
-s32 __7ArticleUi(void *, s32);                        /* extern */
-s32 func_080CABEC(s32, s32);                          /* extern */
-extern s32 gUnk_080FE484;
-
-void func_0807F684(s32 arg0, s32 arg1) {
-s32 sp0;
-    s32 temp_r2;
-    s32 var_r0;
-    s32 var_r0_2;
-    void *temp_r4;
-
-    temp_r2 = ((arg1 * 4) + arg0)->unk2A8;
-    var_r0 = 0;
-    if (temp_r2 <= 2) {
-        var_r0 = 1;
-    }
-    if (var_r0 == 0) {
-        __4ToolUi(&sp0, *((temp_r2 * 8) + &gUnk_080FE484));
-        var_r0_2 = GetDesc__C4Tool(&sp0);
-    } else {
-        temp_r4 = &sp0 + 1;
-        __7ArticleUi(temp_r4, *((temp_r2 * 8) + &gUnk_080FE484));
-        var_r0_2 = GetDesc__C7Article(temp_r4);
-    }
-    func_080CABEC(arg0, var_r0_2);
+// DECOMP-BYTES func_0807F684 @ 0x0807F684 (100 byte)
+// parkir: /home/lenovo/gitproject/fomt/decomp/logs/judge_func_0807F684/opencode/func.c: In function `func_0807F684':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0807F684(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x81, 0xB0, 0x05, 0x1C, 0x89, 0x00, 0x49, 0x19, 0xAA, 0x20, 0x80, 0x00, 0x09, 0x18\n"
+        ".byte 0x0A, 0x68, 0x00, 0x20, 0x02, 0x2A, 0x00, 0xDC, 0x01, 0x20, 0x00, 0x28, 0x0C, 0xD1, 0x05, 0x48\n"
+        ".byte 0xD1, 0x00, 0x09, 0x18, 0x09, 0x68, 0x68, 0x46\n"
+        "bl __4ToolUi\n"
+        ".byte 0x68, 0x46\n"
+        "bl GetDesc__C4Tool\n"
+        ".byte 0x0D, 0xE0\n"
+        ".4byte gUnk_080FE484\n"
+        ".byte 0x6C, 0x46, 0x01, 0x34, 0x08, 0x49, 0xD0, 0x00, 0x40, 0x18, 0x01, 0x68, 0x20, 0x1C\n"
+        "bl __7ArticleUi\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetDesc__C7Article\n"
+        ".byte 0x01, 0x1C, 0x28, 0x1C\n"
+        "bl func_080CABEC\n"
+        ".byte 0x01, 0xB0, 0x30, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".4byte gUnk_080FE484\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

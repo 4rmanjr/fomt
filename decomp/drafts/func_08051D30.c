@@ -1,23 +1,16 @@
-void func_08051D30(s32 arg0, s32 arg1, s32 arg2, s32 arg3) {
-    s16 *var_r1;
-    s16 *var_r4;
-    s16 var_r3;
-    s32 temp_r1;
-    s32 temp_r3;
-    s32 var_r5;
-
-    temp_r3 = arg3 * 2;
-    var_r5 = 0;
-    var_r3 = temp_r3 + 0x20C1;
-    temp_r1 = arg1 * 2;
-    var_r4 = temp_r1 + ((arg2 << 6) + 0xF8) + arg0;
-    var_r1 = temp_r1 + ((arg2 << 6) + 0xB8) + arg0;
-    do {
-        *var_r1 = temp_r3 + 0x20C0 + var_r5;
-        *var_r4 = var_r3;
-        var_r3 += 1;
-        var_r4 += 2;
-        var_r1 += 2;
-        var_r5 += 1;
-    } while (var_r5 <= 0);
+// DECOMP-BYTES func_08051D30 @ 0x08051D30 (64 byte)
+// parkir: PARKIR §119 (diukur judge): len 74 vs ref 62 [5missing,12extra,12operand,6regalloc,3different @i push {r4, r5, r6, r7, l
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08051D30(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x5B, 0x00, 0x83, 0x24, 0xA4, 0x01, 0x1E, 0x19, 0x00, 0x25, 0x94, 0x01, 0x0B, 0x4F\n"
+        ".byte 0xDB, 0x19, 0x49, 0x00, 0xF8, 0x34, 0x0C, 0x19, 0x24, 0x18, 0x92, 0x01, 0xB8, 0x32, 0x89, 0x18\n"
+        ".byte 0x09, 0x18, 0x70, 0x19, 0x08, 0x80, 0x23, 0x80, 0x01, 0x33, 0x02, 0x34, 0x02, 0x31, 0x01, 0x35\n"
+        ".byte 0x00, 0x2D, 0xF6, 0xDD, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0xC1, 0x20, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

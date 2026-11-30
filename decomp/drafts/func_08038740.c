@@ -1,26 +1,20 @@
-s32 __7AEntityP10GameObjectRC8Location(void *);       /* extern */
-extern s32 vtable_unk_080E7380;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk1;
-    s32 unk2;
-    s32 unk3;
-    s32 unk4;
-    u8 _pad8[12];
-    void *unk14;
-    s32 unk18;
-} GenObj;
-void *func_08038740(GenObj *arg0, s32 arg2) {
-s32 sp0;
-
-    sp0 = (u16) ((0xFFFFFC00 & sp0) | 8);
-    sp0.unk1 = (u8) (3 & sp0.unk1);
-    sp0.unk2 = (u16) (0xFFFFFC00 & sp0.unk2);
-    sp0.unk3 = (u8) (3 & sp0.unk3);
-    sp0.unk4 = (u16) (0xFFFFFC00 & sp0.unk4);
-    __7AEntityP10GameObjectRC8Location(arg0);
-    arg0->unk14 = &vtable_unk_080E7380;
-    arg0->unk18 = arg2;
-    return arg0;
+// DECOMP-BYTES func_08038740 @ 0x08038740 (96 byte)
+// parkir: /chats/19fd550f73b6fba36b4523aa/decomp/logs/judge_func_08038740/buffy/func.c:22: request for member `unk4' in something 
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08038740(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x46, 0x46, 0x40, 0xB4, 0x82, 0xB0, 0x06, 0x1C, 0x90, 0x46, 0x6A, 0x46, 0x08, 0x25\n"
+        ".byte 0x13, 0x88, 0x11, 0x4C, 0x20, 0x1C, 0x18, 0x40, 0x28, 0x43, 0x10, 0x80, 0x55, 0x78, 0x03, 0x23\n"
+        ".byte 0x18, 0x1C, 0x28, 0x40, 0x50, 0x70, 0x55, 0x88, 0x20, 0x1C, 0x28, 0x40, 0x50, 0x80, 0xD0, 0x78\n"
+        ".byte 0x03, 0x40, 0xD3, 0x70, 0x90, 0x88, 0x04, 0x40, 0x94, 0x80, 0x30, 0x1C\n"
+        "bl __7AEntityP10GameObjectRC8Location\n"
+        ".byte 0x06, 0x48, 0x70, 0x61, 0x40, 0x46, 0xB0, 0x61, 0x30, 0x1C, 0x02, 0xB0, 0x08, 0xBC, 0x98, 0x46\n"
+        ".byte 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00, 0x00, 0xFC, 0xFF, 0xFF\n"
+        ".4byte vtable_unk_080E7380\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

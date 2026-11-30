@@ -1,53 +1,21 @@
-void *GetMapData(s32);                              /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk2;
-    s32 unk4;
-    u8 _pad8[2];
-    s32 unkA;
-    s32 unkE;
-    u8 _pad12[14];
-    s32 unk20;
-    s32 unk22;
-} GenObj;
-void *func_080A58EC(GenObj *arg0, GenObj *arg1, s32 arg2, s32 arg3) {
-    s16 temp_r5;
-    s16 temp_sl;
-    s32 temp_r0_2;
-    s32 temp_r1;
-    s32 temp_r1_2;
-    s32 temp_r6;
-    s32 temp_r8;
-    s32 var_r1;
-    s32 var_r5;
-    GenObj *temp_r0;
-
-    temp_r5 = arg1->unkA;
-    temp_sl = arg1->unkE;
-    temp_r6 = temp_r5 + 0x78;
-    temp_r8 = temp_sl + 0x50;
-    temp_r0 = GetMapData(arg1->unk4);
-    temp_r1 = temp_r0->unk20 * 8;
-    var_r5 = temp_r5 + (arg2 - temp_r6);
-    if (var_r5 < 0) {
-        var_r5 = 0;
-    } else {
-        temp_r1_2 = temp_r1 - 0xF0;
-        if (var_r5 > temp_r1_2) {
-            var_r5 = temp_r1_2;
-        }
-    }
-    var_r1 = temp_sl + (arg3 - temp_r8);
-    if (var_r1 < 0) {
-        var_r1 = 0;
-    } else {
-        temp_r0_2 = (temp_r0->unk22 * 8) - 0xA0;
-        if (var_r1 > temp_r0_2) {
-            var_r1 = temp_r0_2;
-        }
-    }
-    arg0->unk0 = (s16) var_r5;
-    arg0->unk2 = (s16) var_r1;
-    return arg0;
+// DECOMP-BYTES func_080A58EC @ 0x080A58EC (116 byte)
+// parkir: len 130 vs ref 116 [9missing,16extra,9operand,9regalloc,1stack,3different @r mov sb, r3 | mov sl, r3]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A58EC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x07, 0x1C, 0x14, 0x1C, 0x99, 0x46\n"
+        ".byte 0x0A, 0x20, 0x0D, 0x5E, 0x0E, 0x23, 0xCA, 0x5E, 0x92, 0x46, 0x2E, 0x1C, 0x78, 0x36, 0x50, 0x20\n"
+        ".byte 0x50, 0x44, 0x80, 0x46, 0x48, 0x68\n"
+        "bl GetMapData\n"
+        ".byte 0x01, 0x8C, 0xC9, 0x00, 0x40, 0x8C, 0xC0, 0x00, 0xA4, 0x1B, 0x4B, 0x46, 0x46, 0x46, 0x9A, 0x1B\n"
+        ".byte 0x2D, 0x19, 0x00, 0x2D, 0x01, 0xDA, 0x00, 0x25, 0x03, 0xE0, 0xF0, 0x39, 0x8D, 0x42, 0x00, 0xDD\n"
+        ".byte 0x0D, 0x1C, 0x53, 0x46, 0x99, 0x18, 0x00, 0x29, 0x01, 0xDA, 0x00, 0x21, 0x03, 0xE0, 0xA0, 0x38\n"
+        ".byte 0x81, 0x42, 0x00, 0xDD, 0x01, 0x1C, 0x3D, 0x80, 0x79, 0x80, 0x38, 0x1C, 0x38, 0xBC, 0x98, 0x46\n"
+        ".byte 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

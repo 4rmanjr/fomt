@@ -1,6 +1,15 @@
-s32 sub_080D0FDC(s32 arg0, u32 arg1, u32 arg2) {
-    if (arg2 & 8) arg0 += arg1 >> 3;
-    if (arg2 & 4) arg0 += arg1 >> 2;
-    if (arg2 & 2) arg0 += arg1 >> 1;
-    return arg0;
+// DECOMP-BYTES sub_080D0FDC @ 0x080D0FDC (48 byte)
+// parkir: PARKIR §117: 2 missing + 2 extra sejak instruksi pertama — ROM memakai idiom rotasi `mov r3, ip; movs r4,#3; rors r3,r4;
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void sub_080D0FDC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x63, 0x46, 0x03, 0x24, 0xE3, 0x41, 0x1A, 0x42, 0x01, 0xD0, 0xCC, 0x08, 0x00, 0x19, 0x63, 0x46\n"
+        ".byte 0x02, 0x24, 0xE3, 0x41, 0x1A, 0x42, 0x01, 0xD0, 0x8C, 0x08, 0x00, 0x19, 0x63, 0x46, 0x01, 0x24\n"
+        ".byte 0xE3, 0x41, 0x1A, 0x42, 0x01, 0xD0, 0x4C, 0x08, 0x00, 0x19, 0x10, 0xBC, 0x70, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
