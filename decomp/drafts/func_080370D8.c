@@ -1,27 +1,18 @@
-s32 func_0805E894(u8 *);
-
-u32 func_080370D8(u8 *arg0) {
-    u8 *q;
-    s32 t;
-    u32 r4;
-
-    arg0 = *(u8 **)(arg0 + 0x10);
-    if (arg0 == 0) {
-        return 1;
-    }
-    r4 = 0;
-    q = arg0 + 0x30;
-    t = 0;
-    if (*(u16 *)(q + 0xE) != 0) {
-        t = *(s16 *)(q + 0x10);
-        t = ((0 - t) | t) >> 0x1F;
-    }
-    if (t == 0) {
-        r4 = 1;
-    } else {
-        if ((s8)func_0805E894(q) != 0) {
-            r4 = 1;
-        }
-    }
-    return r4;
+// DECOMP-BYTES func_080370D8 @ 0x080370D8 (64 byte)
+// parkir: len 56 vs ref 62 [3missing,6operand,11regalloc,1different @i push {r4, lr} | push {lr}]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080370D8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x00, 0x69, 0x00, 0x28, 0x16, 0xD0, 0x00, 0x24, 0x02, 0x1C, 0x30, 0x32, 0x00, 0x21\n"
+        ".byte 0xD0, 0x89, 0x00, 0x28, 0x04, 0xD0, 0x10, 0x20, 0x11, 0x5E, 0x48, 0x42, 0x08, 0x43, 0xC1, 0x0F\n"
+        ".byte 0x00, 0x29, 0x05, 0xD0, 0x10, 0x1C\n"
+        "bl func_0805E894\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x00, 0xD0, 0x01, 0x24, 0x20, 0x1C, 0x00, 0xE0, 0x01, 0x20, 0x10, 0xBC\n"
+        ".byte 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

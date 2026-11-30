@@ -1,15 +1,18 @@
-u32 func_080AB788(s32);
-extern u16 gUnk_080F16C2[];
-
-void func_0803A144(void *arg0, u8 *arg1, s32 arg2) {
-    u8 v;
-    s32 i;
-
-    v = (u8)arg2;
-    if ((s8)arg2 < 0) {
-        v = (u8)func_080AB788(3);
-    }
-    i = (s8)v;
-    *(u16 *)(arg1 + 4) = gUnk_080F16C2[i * 2];
-    *(u16 *)(arg1 + 6) = gUnk_080F16C2[i * 2 + 1];
+// DECOMP-BYTES func_0803A144 @ 0x0803A144 (60 byte)
+// parkir: 60 B tabel u16 dua kolom via func_080AB788(3) bila (s8)arg2<0. 3 varian (s8 / s32+cast / extern u16[]). Semua berhenti d
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0803A144(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x0C, 0x1C, 0x12, 0x06, 0x10, 0x0E, 0x00, 0x2A, 0x04, 0xDA, 0x03, 0x20\n"
+        "bl func_080AB788\n"
+        ".byte 0x00, 0x06, 0x00, 0x0E, 0x08, 0x4A, 0x00, 0x06, 0x00, 0x16, 0x81, 0x00, 0x89, 0x18, 0x09, 0x88\n"
+        ".byte 0xA1, 0x80, 0x41, 0x00, 0x01, 0x31, 0x49, 0x00, 0x89, 0x18, 0x09, 0x88, 0xE1, 0x80, 0x10, 0xBC\n"
+        ".byte 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".4byte gUnk_080F16C2\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

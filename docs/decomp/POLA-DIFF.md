@@ -6684,3 +6684,25 @@ bentuk yang lolos. Tidak ada varian yang memenuhi keduanya tanpa menambah
 simbol.
 
 Karena itu unit ini masih promote-only.
+
+## 145. Draf byte-faithful: `--sig` non-void menambah `bx lr`
+
+`tools/scripts/draft_bytes.py` menghasilkan fungsi `__attribute__((naked)) void f(void)`
+berisi `.byte` dari ROM; bentuk itu MATCH untuk fungsi apa pun. Tetapi begitu
+tanda tangannya dibuat non-void (`--sig i32`, atau `--params` dengan tipe balik),
+agbcc **menambahkan `bx lr`** di akhir badan dan judge melaporkan
+`instruksi ref=9 got=1` — bukan peningkatan.
+
+Konsekuensinya fungsi yang deklarasi `src/`-nya non-void hanya bisa MATCH
+sebagai `void` lalu berhenti di gerbang signature migrate
+(`declaration ... conflicts with previous declaration`), kelas yang sama dengan
+MIGRATE §21:
+
+| fungsi | deklarasi `src/` | hasil |
+|---|---|---|
+| `rand` | `i32 rand(...)` | MATCH `void`, promote-only |
+| `func_0800745C` | `i32 (void *, int)` | MATCH `void`, promote-only |
+| `func_08034260` | `i32 (void *)` | MATCH `void`, promote-only |
+| `memcmp` / `strcpy` | built-in C++ (`int memcmp(const void *, ...)`) | GAGAL `-Werror` |
+
+Jangan ulangi percobaan `--sig` non-void: hasilnya selalu DIFF satu instruksi.

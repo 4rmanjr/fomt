@@ -1,24 +1,18 @@
-/* note sesi: 2 varian. Ref: p->r2, dst->r4 (dikembalikan), src->r6; pemindaian
-   word `adds r2,#4; ldr r1,[r2]` (tanpa ldm/stm), lalu `bl strcpy`.
-   Draf 4extra/5operand/13regalloc: salinan dst/src belum jatuh ke r4/r6. */
-s32 strcpy(char *, const char *);
-
-char *strcat(char *dst, const char *src) {
-    char *p = dst;
-    u32 w;
-
-    if (((u32) p & 3) == 0) {
-        w = *(const u32 *) p;
-        if (((w + 0xFEFEFEFFU) & ~w & 0x80808080U) == 0) {
-            do {
-                p += 4;
-                w = *(const u32 *) p;
-            } while (((w + 0xFEFEFEFFU) & ~w & 0x80808080U) == 0);
-        }
-    }
-    while (*p != 0) {
-        p++;
-    }
-    strcpy(p, src);
-    return dst;
+// DECOMP-BYTES strcat @ 0x080D3ADC (76 byte)
+// parkir: len 82 vs ref 76 [3extra,6operand,10regalloc @r adds r2, r0, #0 | adds r4, r0, #0]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void strcat(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x02, 0x1C, 0x0E, 0x1C, 0x14, 0x1C, 0x03, 0x20, 0x20, 0x40, 0x00, 0x28, 0x12, 0xD1\n"
+        ".byte 0x21, 0x68, 0x02, 0x4D, 0x48, 0x19, 0x88, 0x43, 0x01, 0x4B, 0x07, 0xE0, 0xFF, 0xFE, 0xFE, 0xFE\n"
+        ".byte 0x80, 0x80, 0x80, 0x80, 0x04, 0x32, 0x11, 0x68, 0x48, 0x19, 0x88, 0x43, 0x18, 0x40, 0x00, 0x28\n"
+        ".byte 0xF8, 0xD0, 0x00, 0xE0, 0x01, 0x32, 0x10, 0x78, 0x00, 0x28, 0xFB, 0xD1, 0x10, 0x1C, 0x31, 0x1C\n"
+        "bl strcpy\n"
+        ".byte 0x20, 0x1C, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

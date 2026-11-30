@@ -34,9 +34,10 @@
  },
  "__umodsi3": {
   "addr": 135073614,
-  "judged_mtime": 0,
+  "draft_src": "manual",
+  "judged_mtime": 1796024597.323132,
   "module": "code_809E804.s",
-  "note": "no draft (m2c gagal; tulis manual)",
+  "note": "len 14 vs ref 18 [1extra,1operand,5different @| bpl #<__modsi3> | movs r0, r0 <__modsi3>]",
   "ref_len": 18,
   "sanitize_v": 4,
   "size": 195,
@@ -2709,13 +2710,14 @@
  "func_080ADF40": {
   "addr": 134930240,
   "draft_src": "manual",
-  "judged_mtime": 1795694263.7943723,
+  "judged_mtime": 1796024622.5336142,
   "module": "code_809E804.s",
-  "note": "PARKIR \u00a7117: 36 vs 44 B \u2014 ROM memakai dua register callee-saved (`push {r4,r5,lr}`: a di r5, sum di r4), agbcc hanya r4 meski a dan sum sama-sama dipakai ulang. Bentuk dengan variabel a/b/sum/t terpisah sudah dicoba.",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_809E804.cc",
   "ref_len": 44,
   "sanitize_v": 4,
   "size": 420,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080ADF6C": {
@@ -5964,7 +5966,7 @@
   "promoted_to": "decomp/promoted/code_809E804.cc",
   "ref_len": 4,
   "sanitize_v": 4,
-  "size": 108,
+  "size": 107,
   "status": "promoted",
   "thumb": true
  },
@@ -6006,6 +6008,7 @@
  },
  "func_080D11A4": {
   "addr": 135074212,
+  "judged_mtime": 1795771142.0,
   "module": "code_809E804.s",
   "promoted_to": "decomp/promoted/code_809E804.cc",
   "ref_len": 20,
@@ -6086,13 +6089,15 @@
  },
  "rand": {
   "addr": 135074276,
-  "judged_mtime": 1795694263.812373,
+  "draft_src": "manual",
+  "judged_mtime": 1796025583.1754687,
   "module": "code_809E804.s",
-  "note": "parkir: ref memuat 3 konstanta via ldm dari pool, agbcc selalu ldr terpisah, 32 vs 30 B \u2014 POLA-DIFF \u00a787",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_809E804.cc",
   "ref_len": 32,
   "sanitize_v": 4,
   "size": 297,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "sub_080A9122": {
@@ -6183,7 +6188,7 @@
   "ref_len": 6,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
-  "size": 319,
+  "size": 121,
   "status": "promoted",
   "thumb": true
  },

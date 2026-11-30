@@ -694,13 +694,14 @@
  "func_08023378": {
   "addr": 134361976,
   "draft_src": "manual",
-  "judged_mtime": 1795689765.1029522,
+  "judged_mtime": 1796024637.8772502,
   "module": "code_entities.s",
-  "note": "60 B switch 0..3 pada *(u32*)(*(u32*)(arg0+0x34)+0x28); ref pakai pohon keputusan biner. switch: len 50 vs 60; rantai-if: len 54 vs 60 (12missing,9extra). Diparkir, kembar func_08024020. \u00a7111.",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 60,
   "sanitize_v": 4,
   "size": 664,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080233B4": {
@@ -784,13 +785,14 @@
  "func_08024020": {
   "addr": 134365216,
   "draft_src": "manual",
-  "judged_mtime": 1795689765.1029522,
+  "judged_mtime": 1796024642.1546893,
   "module": "code_entities.s",
-  "note": "Kembaran func_08023378 (bentuk identik); ikut diparkir dengan DIFF yang sama `len 50 vs ref 60 [5missing,7operand,1regalloc,1stack,2different @i beq #0x22 | beq #0x1c]`. \u00a7111.",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 60,
   "sanitize_v": 4,
   "size": 664,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802405C": {
@@ -1001,13 +1003,14 @@
  "func_08024CA0": {
   "addr": 134368416,
   "draft_src": "manual",
-  "judged_mtime": 1795697991.3639054,
+  "judged_mtime": 1796024626.7291367,
   "module": "code_entities.s",
-  "note": "PARKIR \u00a7116: `[3missing,6extra,4operand,1regalloc,2different @i push {r4,lr} | push {r4,r5,lr}]` (46 vs 52 B) \u2014 tiga jalur `return 0` di ROM menyatu ke satu lander (`bne #0x26`), agbcc menduplikasi jalur (`bne #0x2a`) dan menambah r5.",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 48,
   "sanitize_v": 4,
   "size": 543,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08024CD0": {

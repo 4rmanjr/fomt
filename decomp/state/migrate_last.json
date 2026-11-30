@@ -4,6 +4,11 @@
     "status": "OK",
     "when": "2026-11-28T16:04:13"
   },
+  "code_0803EE94.s:func_08063E04": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:42:25"
+  },
   "code_0803EE94.s:func_0807D194": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
     "status": "OK",
@@ -48,6 +53,21 @@
     "detail": "sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75459: use of r13 is deprecated arm-none-eabi-ld: warning: ../fomt.elf has a LOAD s",
     "status": "OK",
     "when": "2026-11-23T11:28:10"
+  },
+  "code_0803EE94.s:sub_08048FEC": {
+    "detail": "sub_08048FEC grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati",
+    "status": "SKIP",
+    "when": "2026-11-30T07:45:16"
+  },
+  "code_0803EE94.s:sub_0806D8B2": {
+    "detail": "fomt.gba: FAILED build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makef",
+    "status": "GAGAL",
+    "when": "2026-11-30T07:46:07"
+  },
+  "code_0803EE94.s:sub_0806FB8E": {
+    "detail": "sub_0806FB8E grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati",
+    "status": "SKIP",
+    "when": "2026-11-30T07:46:39"
   },
   "code_0803EE94.s:sub_080868A8": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75412: use of r13 is deprecated",
@@ -103,6 +123,11 @@
     "detail": "sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75526: use of r13 is deprecated arm-none-eabi-ld: warning: ../fomt.elf has a LOAD s",
     "status": "OK",
     "when": "2026-11-23T10:21:50"
+  },
+  "code_809E804.s:func_080ADF40": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:47:44"
   },
   "code_809E804.s:func_080B97FC": {
     "detail": "sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75498: use of r13 is deprecated arm-none-eabi-ld: warning: ../fomt.elf has a LOAD s",
@@ -193,6 +218,11 @@
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75208: use of r13 is deprecated",
     "status": "OK",
     "when": "2026-11-27T10:12:57"
+  },
+  "code_809E804.s:rand": {
+    "detail": "stdin:2093: previous declaration `i32 rand(...)' here stdin: At top level: stdin:4155: declaration of C function `i32 rand(...)' conflicts with stdin:3711: previous declaration `void rand()' here make",
+    "status": "GAGAL",
+    "when": "2026-11-30T07:47:03"
   },
   "code_809E804.s:sub_080D119E": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75208: use of r13 is deprecated",
@@ -584,6 +614,11 @@
     "status": "SKIP",
     "when": "2026-11-30T07:14:30"
   },
+  "code_entities.s:func_08023378": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:49:07"
+  },
   "code_entities.s:func_080233B4": {
     "detail": "func_080233B4 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
     "status": "SKIP",
@@ -598,6 +633,11 @@
     "detail": "func_080237F0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
     "status": "SKIP",
     "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08024020": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:49:26"
   },
   "code_entities.s:func_080240BC": {
     "detail": "func_080240BC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
@@ -653,6 +693,11 @@
     "detail": "func_08024C98 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
     "status": "SKIP",
     "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_08024CA0": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:48:05"
   },
   "code_entities.s:func_08025018": {
     "detail": "func_08025018 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
@@ -884,6 +929,16 @@
     "status": "TOLAK",
     "when": "2026-11-26T12:58:11"
   },
+  "code_entities_080320DC.s:func_08033B24": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:51:49"
+  },
+  "code_entities_080320DC.s:func_08034260": {
+    "detail": "build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated stdin:294: declaration of C function `i32 func_08034260(void *)' conflicts with stdin",
+    "status": "GAGAL",
+    "when": "2026-11-30T07:54:05"
+  },
   "code_entities_08034CEC.s:func_08036BF8": {
     "detail": "sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75334: use of r13 is deprecated arm-none-eabi-ld: warning: ../fomt.elf has a LOAD s",
     "status": "OK",
@@ -894,6 +949,11 @@
     "status": "OK",
     "when": "2026-11-26T11:02:46"
   },
+  "code_entities_08034CEC.s:func_080370D8": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:49:44"
+  },
   "code_entities_08034CEC.s:func_08037244": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75334: use of r13 is deprecated",
     "status": "OK",
@@ -903,6 +963,11 @@
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
     "status": "OK",
     "when": "2026-11-26T11:29:17"
+  },
+  "code_entities_08034CEC.s:func_08037B48": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:48:24"
   },
   "code_entities_08034CEC.s:func_08038028": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75334: use of r13 is deprecated",
@@ -918,6 +983,11 @@
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
     "status": "OK",
     "when": "2026-11-26T11:13:01"
+  },
+  "code_entities_08034CEC.s:func_0803A144": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:48:45"
   },
   "code_entities_08034CEC.s:func_0803A350": {
     "detail": "sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75459: use of r13 is deprecated arm-none-eabi-ld: warning: ../fomt.elf has a LOAD s",
@@ -949,10 +1019,25 @@
     "status": "SKIP",
     "when": "2026-11-26T10:57:19"
   },
+  "code_libc_string.s:memcmp": {
+    "detail": "agbcp.x86: warnings being treated as errors stdin: In function `void memcmp()': stdin:113: warning: declaration of `void memcmp()' stdin:113: warning: conflicts with built-in declaration `int memcmp(c",
+    "status": "GAGAL",
+    "when": "2026-11-30T07:50:02"
+  },
   "code_libc_string.s:memset": {
     "detail": "memset sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_libc_string.cc (dilewati)",
     "status": "SKIP",
     "when": "2026-11-26T10:57:19"
+  },
+  "code_libc_string.s:strcat": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:50:33"
+  },
+  "code_libc_string.s:strcpy": {
+    "detail": "agbcp.x86: warnings being treated as errors stdin: In function `void strcpy()': stdin:128: warning: declaration of `void strcpy()' stdin:128: warning: conflicts with built-in declaration `char * strcp",
+    "status": "GAGAL",
+    "when": "2026-11-30T07:50:49"
   },
   "code_libc_string.s:strlen": {
     "detail": "strlen sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_libc_string.cc (dilewati)",
@@ -1904,6 +1989,11 @@
     "status": "SKIP",
     "when": "2026-11-26T10:20:49"
   },
+  "game_state.s:func_08012464": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:52:36"
+  },
   "game_state.s:func_0801268C": {
     "detail": "sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75498: use of r13 is deprecated arm-none-eabi-ld: warning: ../fomt.elf has a LOAD s",
     "status": "OK",
@@ -1924,10 +2014,30 @@
     "status": "OK",
     "when": "2026-11-23T11:06:31"
   },
+  "game_state.s:func_08019B90": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:52:14"
+  },
+  "game_state.s:func_0801D948": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:52:58"
+  },
   "game_state.s:func_0801DCD4": {
     "detail": "sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75459: use of r13 is deprecated arm-none-eabi-ld: warning: ../fomt.elf has a LOAD s",
     "status": "OK",
     "when": "2026-11-23T11:11:38"
+  },
+  "hardware.s:func_0800745C": {
+    "detail": "build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated stdin:317: declaration of C function `i32 func_0800745C(void *, int)' conflicts with ",
+    "status": "GAGAL",
+    "when": "2026-11-30T07:53:15"
+  },
+  "hardware.s:func_080074C0": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:51:28"
   },
   "hardware.s:func_0800770C": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75307: use of r13 is deprecated",
@@ -1984,10 +2094,20 @@
     "status": "OK",
     "when": "2026-11-26T13:11:54"
   },
+  "hardware.s:func_080086BC": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:53:50"
+  },
   "hardware.s:func_080087C8": {
     "detail": "tidak ada kandidat: status di shard bukan promoted (butuh MATCH dulu)",
     "status": "TOLAK",
     "when": "2026-11-23T09:30:59"
+  },
+  "intro_scene.s:func_08000F5C": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:54:53"
   },
   "main.s:AgbMain": {
     "detail": "AgbMain sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/main.cc (dilewati)",
@@ -1998,5 +2118,10 @@
     "detail": "skip-compare (inspect mode)",
     "status": "OK",
     "when": "2026-11-26T10:55:58"
+  },
+  "new_game.s:func_08006B90": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
+    "status": "OK",
+    "when": "2026-11-30T07:54:36"
   }
 }

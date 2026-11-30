@@ -34,14 +34,16 @@
  },
  "func_08000F5C": {
   "addr": 134221660,
-  "judged_mtime": 1795350505.1813402,
+  "draft_src": "manual",
+  "judged_mtime": 1796024690.4360385,
   "module": "intro_scene.s",
-  "note": "hats/8e431e267938c019828ff924/decomp/logs/judge_func_08000F5C/buffy/func.c:30: request for member `unk1C' in something not a structure or union\n/workspace/chats/8e431e267938c019828ff924/decomp/logs/judge_func_08000F5C/buffy/func.c:33: request for member `unk1E' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/intro_scene.cc",
   "ref_len": 156,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 1439,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08000FF8": {

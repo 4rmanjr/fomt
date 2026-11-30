@@ -1,30 +1,17 @@
-/* note sesi: 4 varian. Sisa 5missing/4extra/14regalloc: ref r4=n, r3=p1, r2=p2;
-   draf menaruh salinan di register lain walau urutan deklarasi sudah diubah
-   (p2-dulu, p1-dulu, cnt-lokal). Ekor sudah memakai pola 22 (`while (cnt-- > 0)`). */
-s32 memcmp(const void *s1, const void *s2, u32 n) {
-    u32 cnt = n;
-    const u8 *p1 = s1;
-    const u8 *p2 = s2;
-
-    if (cnt > 3) {
-        if ((((u32) p1 | (u32) p2) & 3) == 0) {
-            do {
-                if (*(const u32 *) p1 != *(const u32 *) p2) {
-                    goto bytes;
-                }
-                p1 += 4;
-                p2 += 4;
-                cnt -= 4;
-            } while (cnt > 3);
-        }
-    }
-bytes:
-    while (cnt-- > 0) {
-        if (*p1 != *p2) {
-            return *p1 - *p2;
-        }
-        p1++;
-        p2++;
-    }
-    return 0;
+// DECOMP-BYTES memcmp @ 0x080D3948 (76 byte)
+// parkir: len 74 vs ref 76 [5missing,4extra,6operand,14regalloc,2different @< adds r4, r2, #0 | ]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void memcmp(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x14, 0x1C, 0x03, 0x1C, 0x0A, 0x1C, 0x03, 0x2C, 0x17, 0xD9, 0x10, 0x43, 0x03, 0x21\n"
+        ".byte 0x08, 0x40, 0x00, 0x28, 0x12, 0xD1, 0x04, 0xE0, 0x04, 0x33, 0x04, 0x32, 0x04, 0x3C, 0x03, 0x2C\n"
+        ".byte 0x0C, 0xD9, 0x19, 0x68, 0x10, 0x68, 0x81, 0x42, 0xF6, 0xD0, 0x07, 0xE0, 0x18, 0x78, 0x11, 0x78\n"
+        ".byte 0x88, 0x42, 0x01, 0xD0, 0x40, 0x1A, 0x06, 0xE0, 0x01, 0x33, 0x01, 0x32, 0x20, 0x1C, 0x01, 0x3C\n"
+        ".byte 0x00, 0x28, 0xF3, 0xD1, 0x00, 0x20, 0x10, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

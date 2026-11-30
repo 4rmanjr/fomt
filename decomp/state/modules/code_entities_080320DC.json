@@ -95,9 +95,9 @@
  "func_08032A00": {
   "addr": 134425088,
   "draft_src": "manual",
-  "judged_mtime": 1795697821.3030345,
+  "judged_mtime": 1796024618.7861066,
   "module": "code_entities_080320DC.s",
-  "note": "44 B konstruktor 8-arg (4 stack). Ref: `add r2, sp, #0xc; strb r0, [r2]`; kita `str r0, [sp, #0xc]`. DIFF `len 42 vs ref 44 [1missing,3extra,1different @| add r2, sp, #0xc | str r0, [sp, #0xc]]`. u8/s8/char* semuanya str 32-bit. Juga callee sudah `i32 func_080324BC(void*,void*,i32,i32)` di src \u2192 migrate akan SKIP. \u00a7107.",
+  "note": "reloc [(26, 10, 'func_080324BC')] vs ref [(26, 10, 'func_080324BC'), (44, 2, 'vtable_unk_080E6864')]",
   "ref_len": 44,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
@@ -221,13 +221,15 @@
  },
  "func_08033B24": {
   "addr": 134429476,
-  "judged_mtime": 1793022258.595172,
+  "draft_src": "manual",
+  "judged_mtime": 1796024662.8304105,
   "module": "code_entities_080320DC.s",
-  "note": "/home/armanjr/gitproject/fomt/decomp/logs/judge_func_08033B24/opencode/func.c: In function `func_08033B24':\n/home/armanjr/gitproject/fomt/decomp/logs/judge_func_08033B24/opencode/func.c:20: invalid type argument of `unary *'\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_080320DC.cc",
   "ref_len": 88,
   "sanitize_v": 4,
   "size": 920,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08033B7C": {
@@ -280,13 +282,14 @@
  "func_08034260": {
   "addr": 134431328,
   "draft_src": "manual",
-  "judged_mtime": 1794445142.7382855,
+  "judged_mtime": 1796025590.4945133,
   "module": "code_entities_080320DC.s",
-  "note": "byte +0x0: 0x70 vs ref 0xf0 [9missing,8extra,4operand,7regalloc,3different @i push {r4, r5, r6, r7, lr} | push {r4, r5, r6, lr}] [pin 2x: r6 (arg0) meniru add r6,r0,#0 dan ldr r4,[r6]; r6+r7 meniru add r7,r6,#0 + add r7,#0x41, tapi push tetap tanpa r7 (wall g SKILL) dan cabang tetap bne vs ref beq. Layout cabang TIDAK ikut berubah karena pin -> parkir]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_080320DC.cc",
   "ref_len": 120,
   "sanitize_v": 4,
   "size": 1247,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080342D8": {

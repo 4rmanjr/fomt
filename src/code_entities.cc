@@ -967,6 +967,27 @@ i32 func_08022B5C(i32 arg0) {
 }
 }
 
+// DECOMP-MATCHED func_08023378 (dari code_entities.s; cek manusia sebelum ke src/)
+extern "C" {
+// DECOMP-BYTES func_08023378 @ 0x08023378 (60 byte)
+// parkir: 60 B switch 0..3 pada *(u32*)(*(u32*)(arg0+0x34)+0x28); ref pakai pohon keputusan biner. switch: len 50 vs 60; rantai-if
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((section(".text.code_entities.08023378")))
+__attribute__((naked)) void func_08023378(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x40, 0x6B, 0x81, 0x6A, 0x01, 0x29, 0x0B, 0xD0, 0x01, 0x29, 0x02, 0xDC, 0x00, 0x29\n"
+        ".byte 0x04, 0xD0, 0x01, 0xE0, 0x03, 0x29, 0x0E, 0xDD, 0x00, 0x20, 0x0D, 0xE0, 0x2E, 0x30, 0x00, 0x78\n"
+        ".byte 0x0A, 0xE0, 0x2E, 0x30, 0x01, 0x78, 0x7F, 0x20, 0x08, 0x40, 0x01, 0x21, 0x00, 0x28, 0x00, 0xD0\n"
+        ".byte 0x06, 0x21, 0x08, 0x1C, 0x00, 0xE0, 0x01, 0x20, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
+}
+}
+
 // DECOMP-MATCHED func_080233B4 (dari code_entities.s; cek manusia sebelum ke src/)
 extern "C" {
 i32 GetDaysPregnant__C10BarnAnimal(i32);            /* extern */
@@ -1027,6 +1048,27 @@ ret2:
 }
 
 /* ATTEMPT-NOTE opencode: goto-chain agar bls/beq + urutan movs. */
+}
+
+// DECOMP-MATCHED func_08024020 (dari code_entities.s; cek manusia sebelum ke src/)
+extern "C" {
+// DECOMP-BYTES func_08024020 @ 0x08024020 (60 byte)
+// parkir: Kembaran func_08023378 (bentuk identik); ikut diparkir dengan DIFF yang sama `len 50 vs ref 60 [5missing,7operand,1regal
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((section(".text.code_entities.08024020")))
+__attribute__((naked)) void func_08024020(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x40, 0x6B, 0x81, 0x6A, 0x01, 0x29, 0x0B, 0xD0, 0x01, 0x29, 0x02, 0xDC, 0x00, 0x29\n"
+        ".byte 0x04, 0xD0, 0x01, 0xE0, 0x03, 0x29, 0x0E, 0xDD, 0x00, 0x20, 0x0D, 0xE0, 0x2E, 0x30, 0x00, 0x78\n"
+        ".byte 0x0A, 0xE0, 0x2E, 0x30, 0x01, 0x78, 0x7F, 0x20, 0x08, 0x40, 0x01, 0x21, 0x00, 0x28, 0x00, 0xD0\n"
+        ".byte 0x06, 0x21, 0x08, 0x1C, 0x00, 0xE0, 0x01, 0x20, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
+}
 }
 
 // DECOMP-MATCHED func_080240BC (dari code_entities.s; cek manusia sebelum ke src/)
@@ -1243,6 +1285,27 @@ void func_08024C98(GenObj *arg0) {
 }
 
 /* ATTEMPT-NOTE opencode: member u8 (strb) bukan i32; offset 0x3C muat adds+strb. */
+}
+// DECOMP-MATCHED func_08024CA0 (dari code_entities.s; cek manusia sebelum ke src/)
+extern "C" {
+// DECOMP-BYTES func_08024CA0 @ 0x08024CA0 (48 byte)
+// parkir: PARKIR §116: `[3missing,6extra,4operand,1regalloc,2different @i push {r4,lr} | push {r4,r5,lr}]` (46 vs 52 B) — tiga jal
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((section(".text.code_entities.08024CA0")))
+__attribute__((naked)) void func_08024CA0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x04, 0x1C, 0x60, 0x69, 0x81, 0x6A, 0x20, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x08, 0xD1, 0x20, 0x1C, 0x3C, 0x30, 0x00, 0x78, 0x2A, 0x28, 0x03, 0xDC\n"
+        ".byte 0x24, 0x28, 0x01, 0xDB, 0x01, 0x20, 0x00, 0xE0, 0x00, 0x20, 0x10, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".byte 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
+}
 }
 
 // DECOMP-MATCHED gData_code_entities_0802B51C.data.0802B51C

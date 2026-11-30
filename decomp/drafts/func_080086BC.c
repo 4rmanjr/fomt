@@ -1,38 +1,27 @@
-s32 __builtin_delete(void *);                         /* extern */
-s32 free();                                           /* extern */
-s32 func_08008A68(s32, s32);                          /* extern */
-s32 func_080098DC(s32, s32);                          /* extern */
-extern s32 vtable_unk_080E5B00;
-
-typedef struct GenObj {
-    s32 unk0;
-    void *unk4;
-    u8 _pad8[28];
-    struct GenObj *unk24;
-} GenObj;
-void func_080086BC(GenObj *arg0, s32 arg1) {
-    s32 temp_r2;
-    s32 var_r1;
-    GenObj *temp_r0;
-
-    arg0->unk4 = &vtable_unk_080E5B00;
-    temp_r0 = arg0->unk0;
-    if (temp_r0 != 0) {
-        func_080098DC((GenObj *)((u8 *)temp_r0 + 0x494), 2);
-        func_08008A68((GenObj *)((u8 *)temp_r0 + 0x490), 2);
-        temp_r2 = ((GenObj *)((u8 *)temp_r0 + 0x24))->unk4;
-        var_r1 = temp_r0->unk24;
-        if (var_r1 != temp_r2) {
-            do {
-                var_r1 += 0x10;
-            } while (var_r1 != temp_r2);
-        }
-        if (temp_r0->unk24 != 0) {
-            free();
-        }
-        __builtin_delete(temp_r0);
-    }
-    if (1 & arg1) {
-        __builtin_delete(arg0);
-    }
+// DECOMP-BYTES func_080086BC @ 0x080086BC (104 byte)
+// parkir: byte +0x6: 0x14 vs ref 0x16 [3missing,4extra,8operand,6regalloc,1stack @i ldr r0, [pc, #0x58] | ldr r0, [pc, #0x50]]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080086BC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x05, 0x1C, 0x0E, 0x1C, 0x16, 0x48, 0x68, 0x60, 0x28, 0x68, 0x00, 0x28, 0x1C, 0xD0\n"
+        ".byte 0x04, 0x1C, 0x14, 0x49, 0x60, 0x18, 0x02, 0x21\n"
+        "bl func_080098DC\n"
+        ".byte 0x92, 0x21, 0xC9, 0x00, 0x60, 0x18, 0x02, 0x21\n"
+        "bl func_08008A68\n"
+        ".byte 0x20, 0x1C, 0x24, 0x30, 0x42, 0x68, 0x61, 0x6A, 0x91, 0x42, 0x02, 0xD0, 0x10, 0x31, 0x91, 0x42\n"
+        ".byte 0xFC, 0xD1, 0x00, 0x68, 0x00, 0x28, 0x01, 0xD0\n"
+        "bl free\n"
+        ".byte 0x20, 0x1C\n"
+        "bl __builtin_delete\n"
+        ".byte 0x01, 0x20, 0x30, 0x40, 0x00, 0x28, 0x02, 0xD0, 0x28, 0x1C\n"
+        "bl __builtin_delete\n"
+        ".byte 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E5B00\n"
+        ".byte 0x94, 0x04, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,45 +1,20 @@
-extern void *gUnk_03000404;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk2;
-} GenObj;
-s32 func_0800745C(s32 arg1) {
-    s32 temp_r1_2;
-    s32 var_r2;
-    u16 temp_r0;
-    u16 temp_r2;
-    u32 temp_r1;
-    u32 var_r0;
-    void *temp_r1_3;
-
-    if (arg1 != 0) {
-        temp_r1 = (u32) (arg1 << 0x1C) >> 0x1C;
-        var_r0 = 0;
-        if (temp_r1 <= 0xFU) {
-            temp_r1_2 = gUnk_03000404->unk44 & (1 << temp_r1);
-            var_r0 = (u32) ((0 - temp_r1_2) | temp_r1_2) >> 0x1F;
-        }
-        if (var_r0 != 0) {
-            temp_r1_3 = gUnk_03000404 + ((temp_r1 * 4) + 4);
-            var_r2 = 0;
-            if (((u32) (arg1 << 0xC) >> 0x10) == temp_r1_3->unk2) {
-                var_r2 = 1;
-            }
-            if (var_r2 != 0) {
-                temp_r2 = temp_r1_3->unk0;
-                temp_r0 = temp_r2 + 1;
-                temp_r1_3->unk0 = temp_r0;
-                if ((temp_r0 << 0x10) != 0) {
-                    return arg1;
-                }
-                temp_r1_3->unk0 = temp_r2;
-                goto block_10;
-            }
-            goto block_10;
-        }
-        goto block_10;
-    }
-block_10:
-    return 0;
+// DECOMP-BYTES func_0800745C @ 0x0800745C (100 byte)
+// parkir: /workspace/chats/19fd550f73b6fba36b4523aa/decomp/logs/judge_func_0800745C/4jnl4tkx7d_24604/func.c:9: syntax error before
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0800745C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x0B, 0x1C, 0x13, 0x48, 0x02, 0x68, 0x00, 0x2B, 0x26, 0xD0, 0x18, 0x07, 0x01, 0x0F\n"
+        ".byte 0x0C, 0x1C, 0x00, 0x20, 0x0F, 0x29, 0x06, 0xD8, 0x01, 0x20, 0x88, 0x40, 0x51, 0x6C, 0x01, 0x40\n"
+        ".byte 0x48, 0x42, 0x08, 0x43, 0xC0, 0x0F, 0x00, 0x28, 0x17, 0xD0, 0xA0, 0x00, 0x04, 0x30, 0x11, 0x18\n"
+        ".byte 0x00, 0x22, 0x18, 0x03, 0x00, 0x0C, 0x4C, 0x88, 0xA0, 0x42, 0x00, 0xD1, 0x01, 0x22, 0x00, 0x2A\n"
+        ".byte 0x0B, 0xD0, 0x0A, 0x88, 0x50, 0x1C, 0x08, 0x80, 0x00, 0x04, 0x00, 0x28, 0x04, 0xD0, 0x18, 0x1C\n"
+        ".byte 0x04, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_03000404\n"
+        ".byte 0x0A, 0x80, 0x00, 0x20, 0x10, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

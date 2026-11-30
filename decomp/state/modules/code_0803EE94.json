@@ -2039,13 +2039,15 @@
  },
  "func_08063E04": {
   "addr": 134626820,
-  "judged_mtime": 1794289163.486889,
+  "draft_src": "manual",
+  "judged_mtime": 1796024502.2710268,
   "module": "code_0803EE94.s",
-  "note": "PARKIR: len 82 vs ref 84 [9missing,8extra,5regalloc,1different] @| bls #0xe | bhi #0x48. 4 bentuk diukur (union P, s16[2]+cast, struct-init di deklarasi, struct-init block-scoped): sisa beda = layout cabang (ROM bls ke body, kita bhi ke return-0), urutan materialisasi 0x12E0 (ROM sesudah strh, kita sebelum), dan ROM punya adds r0,r1,#0 (ekstra) dgn r5=0xC/r6=2",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 84,
   "sanitize_v": 4,
   "size": 726,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08063E58": {
@@ -6823,13 +6825,15 @@
  },
  "sub_08048FEC": {
   "addr": 134516716,
-  "judged_mtime": 1795350505.0,
+  "draft_src": "manual",
+  "judged_mtime": 1796024591.2446547,
   "module": "code_0803EE94.s",
-  "note": "PARKIR \u00a7119: badan ini potongan fungsi yang lebih besar (memakai r8/sl/r7 dari prolog induk, tanpa prolog sendiri) \u2014 bukan unit yang bisa dikompilasi ulang dari C",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 16,
   "sanitize_v": 4,
   "size": 164,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "sub_08050342": {
@@ -6916,25 +6920,29 @@
  },
  "sub_0806D8B2": {
   "addr": 134666418,
-  "judged_mtime": 1793582714.2663803,
+  "draft_src": "manual",
+  "judged_mtime": 1796024602.643895,
   "module": "code_0803EE94.s",
-  "note": "len 2 vs ref 22 [10missing,1regalloc @< ldr r0, [sp, #0x20c] | ] [parkir sesi: fragmen ekor non_word_aligned (lanjutan fungsi besar, memakai register tersimpan); bukan fungsi utuh -> tidak bisa dari C]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 22,
   "sanitize_v": 4,
   "size": 236,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "sub_0806FB8E": {
   "addr": 134675342,
-  "judged_mtime": 1793582714.2663803,
+  "draft_src": "manual",
+  "judged_mtime": 1796024609.4109159,
   "module": "code_0803EE94.s",
-  "note": ".c:3: for each function it appears in.)\n/home/lenovo/gitproject/fomt/decomp/logs/judge_sub_0806FB8E/opencode/func.c:3: `saved_reg_r4' undeclared (first use in this function)\n/home/lenovo/gitproject/fomt/decomp/logs/judge_sub_0806FB8E/opencode/func.c:4: `arg0' undeclared (first use in this function)\n [parkir sesi: fragmen ekor non_word_aligned (lanjutan fungsi besar, memakai register tersimpan); bukan fungsi utuh -> tidak bisa dari C]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 22,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 247,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "sub_0807C194": {

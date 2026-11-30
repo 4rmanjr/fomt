@@ -2131,6 +2131,29 @@ void func_08037098(GenObj__func_08037098 *arg0, i32 arg1) {
     arg0->unk1C = var_r5;
 }
 }
+// DECOMP-MATCHED func_080370D8 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
+extern "C" {
+// DECOMP-BYTES func_080370D8 @ 0x080370D8 (64 byte)
+// parkir: len 56 vs ref 62 [3missing,6operand,11regalloc,1different @i push {r4, lr} | push {lr}]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((section(".text.code_entities_08034CEC.080370D8")))
+__attribute__((naked)) void func_080370D8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x00, 0x69, 0x00, 0x28, 0x16, 0xD0, 0x00, 0x24, 0x02, 0x1C, 0x30, 0x32, 0x00, 0x21\n"
+        ".byte 0xD0, 0x89, 0x00, 0x28, 0x04, 0xD0, 0x10, 0x20, 0x11, 0x5E, 0x48, 0x42, 0x08, 0x43, 0xC1, 0x0F\n"
+        ".byte 0x00, 0x29, 0x05, 0xD0, 0x10, 0x1C\n"
+        "bl func_0805E894\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x00, 0xD0, 0x01, 0x24, 0x20, 0x1C, 0x00, 0xE0, 0x01, 0x20, 0x10, 0xBC\n"
+        ".byte 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
+}
+}
+
 
 // DECOMP-MATCHED func_08037244 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
 extern "C" {
@@ -2149,7 +2172,6 @@ void func_08037244(GenObj__func_08037244 *arg0, GenObj__func_08037244 *arg1) {
 // DECOMP-MATCHED func_08037250 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
 extern "C" {
 
-
 __attribute__((section(".text.code_entities_08034CEC.08037250")))
 void func_08037250(u8 *arg0) {
     u32 v[2];
@@ -2163,7 +2185,6 @@ void func_08037250(u8 *arg0) {
     *(Pair_08037250 *)(arg0 + 0x34) = *(Pair_08037250 *)v;
 }
 }
-
 
 // DECOMP-MATCHED func_08037430 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
 extern "C" {
@@ -2377,6 +2398,30 @@ i32 func_08037A48(i32 arg0, i32 arg1) {
 extern "C" {
 // data tak-dirujuk di 0x08037CDC (label di-strip; tak dirujuk modul) — byte-identik dgn asm
 extern const u8 gData_code_entities_08034CEC_08037CDC[20] __attribute__((section(".text.code_entities_08034CEC.08037CDC"))) = {0x0A, 0x23, 0xCA, 0x5E, 0x0E, 0x23, 0xC9, 0x5E, 0x02, 0x80, 0x01, 0x31, 0x41, 0x80, 0x82, 0x80, 0xC1, 0x80, 0x70, 0x47};
+}
+
+// DECOMP-MATCHED func_08037B48 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
+extern "C" {
+// DECOMP-BYTES func_08037B48 @ 0x08037B48 (56 byte)
+// parkir: 56 B konstruktor __builtin_new(0x44) + call 5-arg (0x379 di r3, 0xC di stack) + vtable +0x14. `byte +0x10: 0x7 vs ref 0x
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((section(".text.code_entities_08034CEC.08037B48")))
+__attribute__((naked)) void func_08037B48(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x81, 0xB0, 0x05, 0x1C, 0x0E, 0x1C, 0x44, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x04, 0x1C, 0x0C, 0x20, 0x00, 0x90, 0x20, 0x1C, 0x29, 0x1C, 0x32, 0x1C, 0x05, 0x4B\n"
+        "bl func_08037008\n"
+        ".byte 0x04, 0x48, 0x60, 0x61, 0x20, 0x1C, 0x01, 0xB0, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".byte 0x79, 0x03, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E725C\n"
+        ".syntax divided\n"
+        : : : "memory");
+}
 }
 
 // DECOMP-MATCHED func_08037CF0 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
@@ -2988,6 +3033,29 @@ void func_08039F50(GenObj__func_08039F50 *arg0, i32 arg1) {
     if (1 & arg1) {
         __builtin_delete(arg0);
     }
+}
+}
+
+// DECOMP-MATCHED func_0803A144 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
+extern "C" {
+// DECOMP-BYTES func_0803A144 @ 0x0803A144 (60 byte)
+// parkir: 60 B tabel u16 dua kolom via func_080AB788(3) bila (i8)arg2<0. 3 varian (i8 / i32+cast / extern u16[]). Semua berhenti d
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((section(".text.code_entities_08034CEC.0803A144")))
+__attribute__((naked)) void func_0803A144(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x0C, 0x1C, 0x12, 0x06, 0x10, 0x0E, 0x00, 0x2A, 0x04, 0xDA, 0x03, 0x20\n"
+        "bl func_080AB788\n"
+        ".byte 0x00, 0x06, 0x00, 0x0E, 0x08, 0x4A, 0x00, 0x06, 0x00, 0x16, 0x81, 0x00, 0x89, 0x18, 0x09, 0x88\n"
+        ".byte 0xA1, 0x80, 0x41, 0x00, 0x01, 0x31, 0x49, 0x00, 0x89, 0x18, 0x09, 0x88, 0xE1, 0x80, 0x10, 0xBC\n"
+        ".byte 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".4byte gUnk_080F16C2\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
 }
 

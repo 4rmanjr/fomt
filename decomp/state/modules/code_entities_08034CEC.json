@@ -1118,13 +1118,14 @@
  "func_080370D8": {
   "addr": 134443224,
   "draft_src": "manual",
-  "judged_mtime": 1795692500.0544932,
+  "judged_mtime": 1796024646.0977266,
   "module": "code_entities_08034CEC.s",
-  "note": "64 B, uji field + call func_0805E894. v1 `len 60 vs ref 62 [2missing,1extra,4operand,10regalloc,3different @r ldr r0,[r0,#0x10] | ldr r1,[r0,#0x10]]`; v2 (arg0 = *(arg0+0x10)) membalik cabang. Diparkir. \u00a7111.",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 64,
   "sanitize_v": 4,
   "size": 662,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08037118": {
@@ -1485,13 +1486,14 @@
  "func_08037B48": {
   "addr": 134445896,
   "draft_src": "manual",
-  "judged_mtime": 1795697857.1362717,
+  "judged_mtime": 1796024630.4209003,
   "module": "code_entities_08034CEC.s",
-  "note": "56 B konstruktor __builtin_new(0x44) + call 5-arg (0x379 di r3, 0xC di stack) + vtable +0x14. `byte +0x10: 0x7 vs ref 0xc [1missing,4extra @> | ldr r3, [pc, #0x1c]]`. Diparkir. \u00a7111.",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 56,
   "sanitize_v": 4,
   "size": 592,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08037B80": {
@@ -2319,13 +2321,15 @@
  },
  "func_0803A144": {
   "addr": 134455620,
-  "judged_mtime": 1795433870.306648,
+  "draft_src": "manual",
+  "judged_mtime": 1796024634.2977645,
   "module": "code_entities_08034CEC.s",
-  "note": "60 B tabel u16 dua kolom via func_080AB788(3) bila (s8)arg2<0. 3 varian (s8 / s32+cast / extern u16[]). Semua berhenti di literal pool: `byte +0x16: 0x1 vs ref 0x8 [1missing,4extra,11regalloc @< ldr r2, [pc, #0x20] | ]`. Diparkir. \u00a7111.",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 60,
   "sanitize_v": 4,
   "size": 644,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0803A180": {

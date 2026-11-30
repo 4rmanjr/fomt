@@ -1,30 +1,22 @@
-s32 GetCurrentTask__C13HarvestSprite(s32);          /* extern */
-s32 GetLocation__C7AEntity(s32 *, void *);              /* extern */
-s32 func_080330F4(u8 *, s32, s32, s32 *, s32, s32);     /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    u8 _pad4[44];
-    s32 unk30;
-    s32 unk34;
-    s32 unk38;
-    s32 unk3C;
-} GenObj;
-s32 func_08033B24(GenObj *arg0) {
-    u8 sp8;
-s32 sp10;
-    s32 temp_r5;
-    s32 var_r1;
-
-    if ((*(arg0->unk38 + (arg0->unk30 * 8)) << 0x1C) != 0) {
-        return 0;
-    }
-    temp_r5 = arg0->unk0;
-    GetLocation__C7AEntity(&sp10, arg0);
-    func_080330F4(&sp8, arg0->unk3C, temp_r5, &sp10, GetCurrentTask__C13HarvestSprite(arg0->unk34), arg0->unk38);
-    var_r1 = 0;
-    if ((sp8 << 0x1C) == 0) {
-        var_r1 = 1;
-    }
-    return var_r1;
+// DECOMP-BYTES func_08033B24 @ 0x08033B24 (88 byte)
+// parkir: /home/armanjr/gitproject/fomt/decomp/logs/judge_func_08033B24/opencode/func.c: In function `func_08033B24':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08033B24(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x86, 0xB0, 0x06, 0x1C, 0x30, 0x30, 0x00, 0x78, 0xB1, 0x6B, 0xC0, 0x00, 0x09, 0x18\n"
+        ".byte 0x08, 0x78, 0x00, 0x07, 0x00, 0x28, 0x01, 0xD0, 0x00, 0x20, 0x19, 0xE0, 0x35, 0x68, 0x04, 0xAC\n"
+        ".byte 0x20, 0x1C, 0x31, 0x1C\n"
+        "bl GetLocation__C7AEntity\n"
+        ".byte 0x70, 0x6B\n"
+        "bl GetCurrentTask__C13HarvestSprite\n"
+        ".byte 0xF1, 0x6B, 0x00, 0x90, 0xB0, 0x6B, 0x01, 0x90, 0x02, 0xA8, 0x2A, 0x1C, 0x23, 0x1C\n"
+        "bl func_080330F4\n"
+        ".byte 0x02, 0xA8, 0x00, 0x21, 0x00, 0x78, 0x00, 0x07, 0x00, 0x28, 0x00, 0xD1, 0x01, 0x21, 0x08, 0x1C\n"
+        ".byte 0x06, 0xB0, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

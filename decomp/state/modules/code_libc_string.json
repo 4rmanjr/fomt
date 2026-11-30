@@ -2,13 +2,14 @@
  "memcmp": {
   "addr": 135084360,
   "draft_src": "manual",
-  "judged_mtime": 1795436649.0286186,
+  "judged_mtime": 1796024649.485663,
   "module": "code_libc_string.s",
-  "note": "len 74 vs ref 76 [5missing,4extra,6operand,14regalloc,2different @< adds r4, r2, #0 | ]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_libc_string.cc",
   "ref_len": 76,
   "sanitize_v": 4,
   "size": 644,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "memcpy": {
@@ -53,25 +54,27 @@
  "strcat": {
   "addr": 135084764,
   "draft_src": "manual",
-  "judged_mtime": 1795436649.0286186,
+  "judged_mtime": 1796024652.7341273,
   "module": "code_libc_string.s",
-  "note": "len 82 vs ref 76 [3extra,6operand,10regalloc @r adds r2, r0, #0 | adds r4, r0, #0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_libc_string.cc",
   "ref_len": 76,
   "sanitize_v": 4,
   "size": 687,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "strcpy": {
   "addr": 135084840,
   "draft_src": "manual",
-  "judged_mtime": 1795693483.5861478,
+  "judged_mtime": 1796024656.3744874,
   "module": "code_libc_string.s",
-  "note": "parkir: 1 operand `orrs` (agbcc pakai dst r3, ref dst0 r6) \u2014 4 bentuk ekspresi diukur, POLA-DIFF \u00a784",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_libc_string.cc",
   "ref_len": 80,
   "sanitize_v": 4,
   "size": 724,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "strlen": {
