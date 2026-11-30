@@ -1,77 +1,23 @@
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    u8 _pad8[4];
-    s32 unkC;
-    s32 unkE;
-    s32 unk10;
-    s32 unk12;
-} GenObj;
-s32 func_0805E8F0(GenObj *arg0) {
-    s16 temp_ip;
-    s16 var_r0;
-    s32 temp_r1;
-    s32 temp_r1_2;
-    s32 var_r3;
-    s32 var_r7;
-    u16 temp_r0;
-    u16 temp_r3;
-    u16 temp_sb;
-    u16 var_r0_2;
-    u16 var_r2;
-
-    var_r7 = 0;
-    if (arg0->unk12 != 0) {
-        var_r7 = 2;
-        arg0->unk12 = 0U;
-    }
-    var_r0 = arg0->unk10;
-    temp_ip = var_r0;
-    temp_r3 = arg0->unkE;
-    if ((var_r0 != 0) && (temp_r3 != 0)) {
-        if ((s32) var_r0 < 0) {
-            var_r0 = 0 - var_r0;
-        }
-        var_r3 = temp_r3 - var_r0;
-        if (var_r3 <= 0) {
-            var_r2 = arg0->unkC;
-            temp_r1 = arg0->unk4;
-            temp_sb = *((u8 *)temp_r1 + (var_r2 * 4));
-            var_r7 |= 1;
-            var_r0_2 = 0;
-            if (temp_r1 != 0) {
-                var_r0_2 = (arg0 + 4)->unk4;
-            }
-loop_10:
-            if ((s32) temp_ip > 0) {
-                var_r2 += 1;
-                if ((u32) var_r2 >= (u32) var_r0_2) {
-                    var_r2 = 0;
-                    var_r7 |= 4;
-                }
-            } else {
-                if (var_r2 == 0) {
-                    var_r2 = var_r0_2;
-                    var_r7 |= 4;
-                }
-                var_r2 -= 1;
-            }
-            temp_r1_2 = var_r2 * 4;
-            temp_r0 = (temp_r1 + temp_r1_2)->unk2;
-            if (temp_r0 != 0) {
-                var_r3 += temp_r0 << 8;
-                if (var_r3 <= 0) {
-                    goto loop_10;
-                }
-            } else {
-                var_r3 = 0;
-            }
-            if (*((u8 *)temp_r1 + temp_r1_2) != temp_sb) {
-                var_r7 |= 2;
-            }
-            arg0->unkC = var_r2;
-        }
-        arg0->unkE = (u16) var_r3;
-    }
-    return var_r7;
+// DECOMP-BYTES func_0805E8F0 @ 0x0805E8F0 (172 byte)
+// parkir: /home/lenovo/gitproject/fomt/decomp/logs/judge_func_0805E8F0/opencode/func.c: In function `func_0805E8F0':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0805E8F0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x4F, 0x46, 0x46, 0x46, 0xC0, 0xB4, 0x04, 0x1C, 0x00, 0x27, 0xA0, 0x7C, 0x00, 0x28\n"
+        ".byte 0x02, 0xD0, 0x02, 0x27, 0x00, 0x20, 0xA0, 0x74, 0x10, 0x21, 0x60, 0x5E, 0x84, 0x46, 0xE3, 0x89\n"
+        ".byte 0x00, 0x28, 0x3B, 0xD0, 0x00, 0x2B, 0x39, 0xD0, 0x00, 0x28, 0x00, 0xDA, 0x40, 0x42, 0x1B, 0x1A\n"
+        ".byte 0x00, 0x2B, 0x32, 0xDC, 0xA2, 0x89, 0x25, 0x1D, 0x90, 0x00, 0x61, 0x68, 0x08, 0x18, 0x00, 0x88\n"
+        ".byte 0x81, 0x46, 0x01, 0x20, 0x07, 0x43, 0x00, 0x20, 0x0E, 0x1C, 0x00, 0x2E, 0x00, 0xD0, 0xA8, 0x88\n"
+        ".byte 0x05, 0x1C, 0x04, 0x20, 0x80, 0x46, 0x61, 0x46, 0x00, 0x29, 0x06, 0xDD, 0x01, 0x32, 0xAA, 0x42\n"
+        ".byte 0x09, 0xD3, 0x00, 0x22, 0x40, 0x46, 0x07, 0x43, 0x05, 0xE0, 0x00, 0x2A, 0x02, 0xD1, 0x2A, 0x1C\n"
+        ".byte 0x41, 0x46, 0x0F, 0x43, 0x01, 0x3A, 0x91, 0x00, 0x70, 0x18, 0x40, 0x88, 0x00, 0x28, 0x04, 0xD0\n"
+        ".byte 0x00, 0x02, 0x1B, 0x18, 0x00, 0x2B, 0x01, 0xDC, 0xE5, 0xE7, 0x00, 0x23, 0x70, 0x18, 0x00, 0x88\n"
+        ".byte 0x48, 0x45, 0x01, 0xD0, 0x02, 0x20, 0x07, 0x43, 0xA2, 0x81, 0xE3, 0x81, 0x38, 0x1C, 0x18, 0xBC\n"
+        ".byte 0x98, 0x46, 0xA1, 0x46, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

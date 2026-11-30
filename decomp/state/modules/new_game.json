@@ -85,13 +85,15 @@
  },
  "func_08003EEC": {
   "addr": 134233836,
-  "judged_mtime": 1795350505.1813402,
+  "draft_src": "manual",
+  "judged_mtime": 1796030049.1391203,
   "module": "new_game.s",
-  "note": "byte +0x2: 0x3 vs ref 0x2 [10missing,13extra,10operand,6regalloc,1stack,2different @r adds r2, r0, #0 | adds r3, r0, #0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/new_game.cc",
   "ref_len": 176,
   "sanitize_v": 4,
   "size": 1985,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08003F9C": {

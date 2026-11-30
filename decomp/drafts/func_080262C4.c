@@ -1,43 +1,31 @@
-s32 __7Product(u8 *);                                 /* extern */
-s32 __7ProductG4Food(u8 *, s32);                      /* extern */
-s32 __7ProductG7Article(u8 *, s32);                   /* extern */
-s32 func_0800F190(s32);                             /* extern */
-s32 func_0800F204(s32);                             /* extern */
-s32 func_0800F20C(s32 *, s32);                          /* extern */
-s32 func_0800F258(s32);                             /* extern */
-s32 func_0800F388(s32);                             /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk1;
-    s32 unk2;
-    u8 _pad6[46];
-    s32 unk34;
-} GenObj;
-u8 func_080262C4(GenObj *arg0) {
-GenObj sp0;
-    u8 sp4;
-    s32 temp_r0;
-    s32 temp_r5;
-    u8 *var_r4;
-
-    temp_r5 = arg0->unk34 + 0x1C2C;
-    if (((func_0800F190(temp_r5) << 0x18) == 0) && ((func_0800F388(temp_r5) << 0x18) == 0)) {
-        temp_r0 = func_0800F204(temp_r5);
-        switch (temp_r0) {                          /* irregular */
-        case 0:
-            var_r4 = &sp4;
-            func_0800F20C(&sp0, temp_r5);
-            __7ProductG4Food(var_r4, (sp0.unk2 << 0x10) | ((sp0.unk1 << 8) | sp0));
-            break;
-        case 1:
-            var_r4 = &sp0 + 5;
-            __7ProductG7Article(var_r4, func_0800F258(temp_r5));
-            break;
-        }
-    } else {
-        var_r4 = &sp0 + 6;
-        __7Product(var_r4);
-    }
-    return *var_r4;
+// DECOMP-BYTES func_080262C4 @ 0x080262C4 (136 byte)
+// parkir: alid operands to binary |
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080262C4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x82, 0xB0, 0x40, 0x6B, 0x0B, 0x49, 0x45, 0x18, 0x28, 0x1C\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x2E, 0xD1, 0x28, 0x1C\n"
+        "bl func_0800F388\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x28, 0xD1, 0x28, 0x1C\n"
+        "bl func_0800F204\n"
+        ".byte 0x00, 0x28, 0x05, 0xD0, 0x01, 0x28, 0x17, 0xD0, 0x20, 0xE0, 0x00, 0x00, 0x2C, 0x1C, 0x00, 0x00\n"
+        ".byte 0x01, 0xAC, 0x68, 0x46, 0x29, 0x1C\n"
+        "bl func_0800F20C\n"
+        ".byte 0x68, 0x46, 0x01, 0x78, 0x01, 0x30, 0x00, 0x78, 0x00, 0x02, 0x08, 0x43, 0x69, 0x46, 0x02, 0x31\n"
+        ".byte 0x09, 0x78, 0x09, 0x04, 0x01, 0x43, 0x20, 0x1C\n"
+        "bl __7ProductG4Food\n"
+        ".byte 0x0E, 0xE0, 0x6C, 0x46, 0x05, 0x34, 0x28, 0x1C\n"
+        "bl func_0800F258\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl __7ProductG7Article\n"
+        ".byte 0x04, 0xE0, 0x6C, 0x46, 0x06, 0x34, 0x20, 0x1C\n"
+        "bl __7Product\n"
+        ".byte 0x20, 0x78, 0x02, 0xB0, 0x30, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

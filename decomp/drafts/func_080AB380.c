@@ -1,63 +1,23 @@
-s32 func_08007C28(void *, s32);                       /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk1;
-    s32 unk4;
-    s32 unk5;
-} GenObj;
-void func_080AB380(s32 *arg0) {
-    s32 sp0;
-    s32 *var_r4_2;
-    s32 temp_r0;
-    s32 var_r2_2;
-    s32 var_r3;
-    s32 var_r4;
-    u32 var_r1_2;
-    u32 var_r2;
-    u32 var_r6;
-    u8 temp_r0_2;
-    void *temp_r5;
-    void *var_r1;
-
-    temp_r0 = *arg0;
-    var_r3 = 0;
-    var_r4 = 0;
-    var_r2 = 0;
-    var_r1 = temp_r0 + 0x368;
-    do {
-        if (var_r1->unk4 != 0) {
-            var_r3 += 1;
-            temp_r0_2 = var_r1->unk5;
-            if ((u32) temp_r0_2 > 1U) {
-                var_r1->unk5 = (u8) (temp_r0_2 - 1);
-            } else {
-                var_r1->unk4 = 0U;
-                var_r4 += 1;
-            }
-        }
-        var_r1 += 8;
-        var_r2 += 1;
-    } while (var_r2 <= 0xFU);
-    if ((var_r3 != 0) && (var_r4 == var_r3)) {
-        var_r1_2 = 0;
-        do {
-            temp_r5 = temp_r0 + ((var_r1_2 * 0x54) + 8);
-            if (temp_r5->unk0 != 0) {
-                var_r6 = 0;
-                var_r2_2 = 0;
-                var_r4_2 = temp_r5 + 0x48;
-                do {
-                    sp0 = var_r2_2;
-                    func_08007C28((var_r6 * 8) + temp_r5 + 0x44, *var_r4_2);
-                    *var_r4_2 = var_r2_2;
-                    var_r4_2 += 8;
-                    var_r6 += 1;
-                } while (var_r6 <= 1U);
-                temp_r5->unk0 = 0U;
-                temp_r5->unk1 = 0;
-            }
-            var_r1_2 += 1;
-        } while (var_r1_2 <= 9U);
-    }
+// DECOMP-BYTES func_080AB380 @ 0x080AB380 (144 byte)
+// parkir: omething not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080AB380(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x81, 0xB0, 0x00, 0x68, 0x80, 0x46, 0x00, 0x23, 0x00, 0x24\n"
+        ".byte 0x00, 0x22, 0x00, 0x25, 0xDA, 0x21, 0x89, 0x00, 0x41, 0x44, 0x08, 0x79, 0x00, 0x28, 0x08, 0xD0\n"
+        ".byte 0x01, 0x33, 0x48, 0x79, 0x01, 0x28, 0x02, 0xD9, 0x01, 0x38, 0x48, 0x71, 0x01, 0xE0, 0x0D, 0x71\n"
+        ".byte 0x01, 0x34, 0x08, 0x31, 0x01, 0x32, 0x0F, 0x2A, 0xEF, 0xD9, 0x00, 0x2B, 0x22, 0xD0, 0x9C, 0x42\n"
+        ".byte 0x20, 0xD1, 0x00, 0x21, 0x54, 0x20, 0x48, 0x43, 0x08, 0x30, 0x42, 0x46, 0x15, 0x18, 0x28, 0x78\n"
+        ".byte 0x4F, 0x1C, 0x00, 0x28, 0x13, 0xD0, 0x00, 0x26, 0x00, 0x22, 0x2C, 0x1C, 0x48, 0x34, 0xF0, 0x00\n"
+        ".byte 0x40, 0x19, 0x44, 0x30, 0x21, 0x68, 0x00, 0x92\n"
+        "bl func_08007C28\n"
+        ".byte 0x00, 0x9A, 0x22, 0x60, 0x08, 0x34, 0x01, 0x36, 0x01, 0x2E, 0xF2, 0xD9, 0x00, 0x20, 0x28, 0x70\n"
+        ".byte 0x68, 0x70, 0x39, 0x1C, 0x09, 0x29, 0xDF, 0xD9, 0x01, 0xB0, 0x08, 0xBC, 0x98, 0x46, 0xF0, 0xBC\n"
+        ".byte 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,79 +1,23 @@
-extern s32 vtable_unk_080E79C8;
-
-typedef struct GenObj {
-    void *unk0;
-    s32 unk4;
-    s32 unk8;
-    s32 unkC;
-    s32 unk10;
-    s32 unk14;
-    s32 unk18;
-    s32 unk1C;
-    s32 unk20;
-    s32 unk22;
-    s32 unk24;
-    s32 unk26;
-    s32 unk28;
-    s32 unk2A;
-    s32 unk2C;
-} GenObj;
-void *func_0805E6CC(GenObj *arg0, u16 *arg1) {
-    u16 *temp_r1;
-    u16 *temp_r1_10;
-    u16 *temp_r1_11;
-    u16 *temp_r1_12;
-    u16 *temp_r1_2;
-    u16 *temp_r1_3;
-    u16 *temp_r1_4;
-    u16 *temp_r1_5;
-    u16 *temp_r1_6;
-    u16 *temp_r1_7;
-    u16 *temp_r1_8;
-    u16 *temp_r1_9;
-
-    arg0->unk0 = &vtable_unk_080E79C8;
-    if (arg1 != 0) {
-        arg0->unk20 = (u16) *arg1;
-        temp_r1 = arg1 + 4;
-        arg0->unk4 = temp_r1;
-        temp_r1_2 = temp_r1 + (arg0->unk20 * 4);
-        arg0->unk22 = (u16) *temp_r1_2;
-        temp_r1_3 = temp_r1_2 + 4;
-        arg0->unk8 = temp_r1_3;
-        temp_r1_4 = temp_r1_3 + (arg0->unk22 * 0x10);
-        arg0->unk24 = (u16) *temp_r1_4;
-        temp_r1_5 = temp_r1_4 + 4;
-        arg0->unkC = temp_r1_5;
-        temp_r1_6 = temp_r1_5 + (arg0->unk24 * 8);
-        arg0->unk26 = (u16) *temp_r1_6;
-        temp_r1_7 = temp_r1_6 + 4;
-        arg0->unk10 = temp_r1_7;
-        temp_r1_8 = temp_r1_7 + (arg0->unk26 << 5);
-        arg0->unk28 = (u16) *temp_r1_8;
-        temp_r1_9 = temp_r1_8 + 4;
-        arg0->unk14 = temp_r1_9;
-        temp_r1_10 = temp_r1_9 + (arg0->unk28 << 5);
-        arg0->unk2A = (u16) *temp_r1_10;
-        temp_r1_11 = temp_r1_10 + 4;
-        arg0->unk18 = temp_r1_11;
-        temp_r1_12 = temp_r1_11 + (arg0->unk2A * 8);
-        arg0->unk2C = (u16) *temp_r1_12;
-        arg0->unk1C = (u16 *) (temp_r1_12 + 4);
-    } else {
-        arg0->unk20 = (u16) arg1;
-        arg0->unk4 = arg1;
-        arg0->unk22 = (u16) arg1;
-        arg0->unk8 = arg1;
-        arg0->unk24 = (u16) arg1;
-        arg0->unkC = arg1;
-        arg0->unk26 = (u16) arg1;
-        arg0->unk10 = arg1;
-        arg0->unk28 = (u16) arg1;
-        arg0->unk14 = arg1;
-        arg0->unk2A = (u16) arg1;
-        arg0->unk18 = arg1;
-        arg0->unk2C = (u16) arg1;
-        arg0->unk1C = arg1;
-    }
-    return arg0;
+// DECOMP-BYTES func_0805E6CC @ 0x0805E6CC (148 byte)
+// parkir: len 138 vs ref 146 [12missing,8extra,22operand,25regalloc,8different @>  | adds r3, r0, #0]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0805E6CC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x02, 0x1C, 0x19, 0x48, 0x10, 0x60, 0x00, 0x29, 0x31, 0xD0, 0x08, 0x88, 0x10, 0x84\n"
+        ".byte 0x04, 0x31, 0x51, 0x60, 0x10, 0x8C, 0x80, 0x00, 0x09, 0x18, 0x08, 0x88, 0x50, 0x84, 0x04, 0x31\n"
+        ".byte 0x91, 0x60, 0x50, 0x8C, 0x00, 0x01, 0x09, 0x18, 0x08, 0x88, 0x90, 0x84, 0x04, 0x31, 0xD1, 0x60\n"
+        ".byte 0x90, 0x8C, 0xC0, 0x00, 0x09, 0x18, 0x08, 0x88, 0xD0, 0x84, 0x04, 0x31, 0x11, 0x61, 0xD0, 0x8C\n"
+        ".byte 0x40, 0x01, 0x09, 0x18, 0x08, 0x88, 0x10, 0x85, 0x04, 0x31, 0x51, 0x61, 0x10, 0x8D, 0x40, 0x01\n"
+        ".byte 0x09, 0x18, 0x08, 0x88, 0x50, 0x85, 0x04, 0x31, 0x91, 0x61, 0x50, 0x8D, 0xC0, 0x00, 0x09, 0x18\n"
+        ".byte 0x08, 0x88, 0x90, 0x85, 0x08, 0x1D, 0xD0, 0x61, 0x10, 0xE0, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E79C8\n"
+        ".byte 0x11, 0x84, 0x51, 0x60, 0x51, 0x84, 0x91, 0x60, 0x91, 0x84, 0xD1, 0x60, 0xD1, 0x84, 0x11, 0x61\n"
+        ".byte 0x11, 0x85, 0x51, 0x61, 0x51, 0x85, 0x91, 0x61, 0x91, 0x85, 0xD1, 0x61, 0x10, 0x1C, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

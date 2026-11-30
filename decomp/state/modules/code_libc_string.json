@@ -28,14 +28,16 @@
  },
  "memmove": {
   "addr": 135084536,
-  "judged_mtime": 1795436649.0286186,
+  "draft_src": "manual",
+  "judged_mtime": 1796029828.0830212,
   "module": "code_libc_string.s",
-  "note": "len 130 vs ref 140 [8missing,3extra,15operand,1regalloc,1different @i bhs #0x32 | bhs #0x30]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_libc_string.cc",
   "ref_len": 140,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 1167,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "memset": {

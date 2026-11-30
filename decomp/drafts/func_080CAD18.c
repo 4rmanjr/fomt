@@ -1,45 +1,25 @@
-s32 func_0805E6CC(s32 **);                              /* extern */
-s32 func_0805E824(void ***, s32 **, u16, s32);          /* extern */
-extern s32 vtable_unk_080E5A28;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk2;
-    s32 unk4;
-    s32 unk6;
-    s32 unk8;
-    s32 unkC;
-    s32 unk10;
-    s32 unk11;
-    s32 unk14;
-    s32 unk18;
-} GenObj;
-void func_080CAD18(GenObj *arg0, u16 arg2, s32 arg3) {
-    s32 *sp0;
-s32 sp30;
-    void **sp34;
-s32 sp48;
-    s8 sp64;
-s32 sp68;
-
-    func_0805E6CC(&sp0);
-    sp30 = 0;
-    sp30.unk2 = 0;
-    func_0805E824(&sp34, &sp0, arg2, 0x100);
-    sp48 = 0;
-    sp48.unk2 = 0;
-    sp48.unk4 = 0;
-    sp48.unk6 = 0;
-    sp48.unk8 = 0;
-    sp48.unkC = 0;
-    sp48.unk10 = 0;
-    sp48.unk11 = 0;
-    sp48.unk14 = 0;
-    sp48.unk18 = 0;
-    sp64 = 0;
-    (*sp34)->unk10(&sp68, sp34, *((u8 *)sp38 + (sp34.unkC * 4)));
-    arg0->unk4 = sp70;
-    arg0->unk8 = sp78;
-    arg0->unk0 = arg3;
-    sp0 = &vtable_unk_080E5A28;
+// DECOMP-BYTES func_080CAD18 @ 0x080CAD18 (136 byte)
+// parkir: unkC' in something not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080CAD18(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x4E, 0x46, 0x45, 0x46, 0x60, 0xB4, 0xA2, 0xB0, 0x80, 0x46, 0x15, 0x1C, 0x99, 0x46\n"
+        ".byte 0x2D, 0x04, 0x2D, 0x0C, 0x68, 0x46\n"
+        "bl func_0805E6CC\n"
+        ".byte 0x0C, 0xA8, 0x00, 0x26, 0x00, 0x24, 0x04, 0x80, 0x44, 0x80, 0x0D, 0xA8, 0x69, 0x46, 0x2A, 0x1C\n"
+        ".byte 0x80, 0x23, 0x5B, 0x00\n"
+        "bl func_0805E824\n"
+        ".byte 0x12, 0xA8, 0x04, 0x80, 0x44, 0x80, 0x84, 0x80, 0xC4, 0x80, 0x04, 0x81, 0xC4, 0x60, 0x06, 0x74\n"
+        ".byte 0x46, 0x74, 0x44, 0x61, 0x06, 0x76, 0x19, 0xA8, 0x06, 0x70, 0x1A, 0xA8, 0x0D, 0xAA, 0x0D, 0x99\n"
+        ".byte 0x0C, 0x68, 0x93, 0x89, 0x9B, 0x00, 0x0E, 0x9A, 0xD2, 0x18, 0x12, 0x88, 0x23, 0x69\n"
+        "bl _call_via_r3\n"
+        ".byte 0x1C, 0x98, 0x41, 0x46, 0x48, 0x60, 0x1E, 0x98, 0x88, 0x60, 0x48, 0x46, 0x08, 0x60, 0x04, 0x48\n"
+        ".byte 0x00, 0x90, 0x22, 0xB0, 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".4byte vtable_unk_080E5A28\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

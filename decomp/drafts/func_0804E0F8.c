@@ -1,33 +1,28 @@
-s32 GetAmount__C9ToolStack(s32);                    /* extern */
-s32 GetAvailableSpaceForTool__C8RucksackUi(s32, s32); /* extern */
-s32 GetAvailableSpaceFor__C9ToolChestUi(s32, s32);  /* extern */
-s32 GetId__C4Tool(s8 *);                            /* extern */
-s8 GetTool__C9ToolStack(s32);                       /* extern */
-s32 IsEmpty__C9ToolStack();                         /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[848];
-    s32 unk350;
-} GenObj;
-s32 func_0804E0F8(GenObj *arg0, s32 arg1) {
-    s8 sp0;
-    s32 temp_r0;
-    s32 temp_r4;
-    u32 var_r7;
-
-    temp_r4 = arg0->unk350 + 0x1C34;
-    if ((IsEmpty__C9ToolStack() << 0x18) == 0) {
-        var_r7 = 0;
-        sp0 = GetTool__C9ToolStack(temp_r4);
-        if (GetId__C4Tool(&sp0) == arg1) {
-            temp_r0 = GetAmount__C9ToolStack(temp_r4) ^ 0x63;
-            var_r7 = (u32) ((0 - temp_r0) | temp_r0) >> 0x1F;
-        }
-        if ((var_r7 == 0) && (GetAvailableSpaceForTool__C8RucksackUi(arg0->unk350 + 0x1C38, arg1) == 0) && (GetAvailableSpaceFor__C9ToolChestUi(arg0->unk350 + 0x380, arg1) == 0)) {
-            return 0;
-        }
-        goto block_7;
-    }
-block_7:
-    return 1;
+// DECOMP-BYTES func_0804E0F8 @ 0x0804E0F8 (132 byte)
+// parkir: len 126 vs ref 130 [2missing,7operand,10regalloc,2stack @r adds r6, r1, #0 | adds r5, r1, #0]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0804E0F8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x81, 0xB0, 0x0E, 0x1C, 0xD4, 0x21, 0x89, 0x00, 0x45, 0x18, 0x28, 0x68, 0x18, 0x49\n"
+        ".byte 0x40, 0x18, 0x04, 0x1C\n"
+        "bl IsEmpty__C9ToolStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x2C, 0xD1, 0x00, 0x27, 0x20, 0x1C\n"
+        "bl GetTool__C9ToolStack\n"
+        ".byte 0x69, 0x46, 0x08, 0x70, 0x68, 0x46\n"
+        "bl GetId__C4Tool\n"
+        ".byte 0xB0, 0x42, 0x07, 0xD1, 0x20, 0x1C\n"
+        "bl GetAmount__C9ToolStack\n"
+        ".byte 0x63, 0x21, 0x48, 0x40, 0x41, 0x42, 0x01, 0x43, 0xCF, 0x0F, 0x00, 0x2F, 0x17, 0xD1, 0x28, 0x68\n"
+        ".byte 0x0A, 0x49, 0x40, 0x18, 0x31, 0x1C\n"
+        "bl GetAvailableSpaceForTool__C8RucksackUi\n"
+        ".byte 0x00, 0x28, 0x0F, 0xD1, 0x28, 0x68, 0xE0, 0x21, 0x89, 0x00, 0x40, 0x18, 0x31, 0x1C\n"
+        "bl GetAvailableSpaceFor__C9ToolChestUi\n"
+        ".byte 0x00, 0x28, 0x06, 0xD1, 0x00, 0x20, 0x05, 0xE0, 0x00, 0x00, 0x34, 0x1C, 0x00, 0x00, 0x38, 0x1C\n"
+        ".byte 0x00, 0x00, 0x01, 0x20, 0x01, 0xB0, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

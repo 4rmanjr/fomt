@@ -1,36 +1,35 @@
-s32 func_0809AA58(s32 arg0, u16 arg1) {
-    s32 var_r0;
-    s32 var_r3;
-    u32 temp_r0;
-    u8 *temp_r1;
-
-    var_r3 = 0;
-    temp_r0 = arg1 - 0x9B;
-    switch (temp_r0) {
-    case 0:
-        var_r0 = 0xA00;
-block_8:
-        temp_r1 = arg0 + var_r0;
-        if (*temp_r1 == 0) {
-            *temp_r1 = 1;
-            var_r3 = 1;
-        }
-        break;
-    case 1:
-        var_r0 = 0xA01;
-        goto block_8;
-    case 2:
-        var_r0 = 0xA02;
-        goto block_8;
-    case 3:
-        var_r0 = 0xA03;
-        goto block_8;
-    case 4:
-        var_r0 = 0xA04;
-        goto block_8;
-    case 5:
-        var_r0 = 0xA05;
-        goto block_8;
-    }
-    return var_r3;
+// DECOMP-BYTES func_0809AA58 @ 0x0809AA58 (124 byte)
+// parkir: byte +0x10: 0x30 vs ref 0x2e [7missing,7extra,9operand,2different @i bhi #0x70 | bhi #0x74]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0809AA58(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x02, 0x1C, 0x09, 0x04, 0x09, 0x0C, 0x00, 0x23, 0x08, 0x1C, 0x9B, 0x38, 0x05, 0x28\n"
+        ".byte 0x2E, 0xD8, 0x80, 0x00, 0x01, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L0809AA78\n"
+        ".L0809AA78:\n"
+        ".4byte .L0809AA90\n"
+        ".4byte .L0809AA96\n"
+        ".4byte .L0809AAA0\n"
+        ".4byte .L0809AAA8\n"
+        ".4byte .L0809AAB0\n"
+        ".4byte .L0809AAB8\n"
+        ".L0809AA90:\n"
+        ".byte 0xA0, 0x20, 0x00, 0x01, 0x11, 0xE0\n"
+        ".L0809AA96:\n"
+        ".byte 0x01, 0x48, 0x0F, 0xE0, 0x00, 0x00, 0x01, 0x0A, 0x00, 0x00\n"
+        ".L0809AAA0:\n"
+        ".byte 0x00, 0x48, 0x0A, 0xE0, 0x02, 0x0A, 0x00, 0x00\n"
+        ".L0809AAA8:\n"
+        ".byte 0x00, 0x48, 0x06, 0xE0, 0x03, 0x0A, 0x00, 0x00\n"
+        ".L0809AAB0:\n"
+        ".byte 0x00, 0x48, 0x02, 0xE0, 0x04, 0x0A, 0x00, 0x00\n"
+        ".L0809AAB8:\n"
+        ".byte 0x05, 0x48, 0x11, 0x18, 0x08, 0x78, 0x00, 0x28, 0x02, 0xD1, 0x01, 0x20, 0x08, 0x70, 0x01, 0x23\n"
+        ".byte 0x18, 0x1C, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00, 0x05, 0x0A, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

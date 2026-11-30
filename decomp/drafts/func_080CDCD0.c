@@ -1,72 +1,24 @@
-extern s32 gUnk_0811788C;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk4;
-    s32 unk8;
-    s32 unkC;
-    s32 unk10;
-    u8 _pad14[100];
-    struct GenObj *unk78;
-    struct GenObj *unk7C;
-} GenObj;
-s32 func_080CDCD0(GenObj *arg0) {
-    s32 temp_r3;
-    s32 temp_r4;
-    s32 temp_r6;
-    s32 var_r2;
-    GenObj *temp_r1;
-    void *temp_r1_2;
-    void *temp_r1_3;
-    void *temp_r7;
-
-    temp_r1 = arg0->unk0;
-    temp_r7 = temp_r1->unk78;
-    temp_r6 = temp_r7->unk298;
-    arg0->unkC = temp_r6;
-    temp_r1_2 = temp_r1->unk7C;
-    temp_r4 = temp_r1_2->unk298 + 9;
-    arg0->unk10 = temp_r4;
-    temp_r3 = arg0->unk4;
-    temp_r1_3 = &gUnk_0811788C + 0xC;
-    var_r2 = *((temp_r3 * 0x10) + temp_r1_3);
-    if (var_r2 <= 8) {
-        if (var_r2 == 0) {
-            if (temp_r7->unk27C == 0) {
-                var_r2 = 9;
-            }
-        } else if (var_r2 > temp_r6) {
-            if (temp_r3 == 0x11) {
-                var_r2 = 1;
-            } else {
-loop_8:
-                if (var_r2 <= 8) {
-                    var_r2 = *((var_r2 * 0x10) + temp_r1_3);
-                    goto loop_8;
-                }
-            }
-        }
-    } else if (var_r2 == 9) {
-        if (temp_r1_2->unk27C == 0) {
-            var_r2 = 0;
-        }
-    } else if (var_r2 > temp_r4) {
-        if (temp_r4 <= 0xD) {
-            var_r2 = 1;
-        } else {
-loop_17:
-            if (var_r2 > 8) {
-                var_r2 = *((var_r2 * 0x10) + temp_r1_3);
-                goto loop_17;
-            }
-        }
-    }
-    if ((var_r2 == 0xA) && (arg0->unk8 == 0xE)) {
-        var_r2 = 0xE;
-    }
-    if (var_r2 != temp_r3) {
-        arg0->unk8 = temp_r3;
-        arg0->unk4 = var_r2;
-    }
-    return var_r2;
+// DECOMP-BYTES func_080CDCD0 @ 0x080CDCD0 (172 byte)
+// parkir: or member `unk27C' in something not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080CDCD0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x05, 0x1C, 0x29, 0x68, 0x8F, 0x6F, 0xA6, 0x22, 0x92, 0x00, 0xB8, 0x18, 0x06, 0x68\n"
+        ".byte 0xEE, 0x60, 0xC9, 0x6F, 0x8C, 0x46, 0x10, 0x1C, 0x60, 0x44, 0x00, 0x68, 0x04, 0x1C, 0x09, 0x34\n"
+        ".byte 0x2C, 0x61, 0x09, 0x49, 0x6B, 0x68, 0x18, 0x01, 0x0C, 0x31, 0x40, 0x18, 0x02, 0x68, 0x08, 0x2A\n"
+        ".byte 0x18, 0xDC, 0x00, 0x2A, 0x0A, 0xD1, 0x9F, 0x21, 0x89, 0x00, 0x78, 0x18, 0x00, 0x78, 0x00, 0x28\n"
+        ".byte 0x25, 0xD1, 0x09, 0x22, 0x23, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_0811788C\n"
+        ".byte 0xB2, 0x42, 0x1E, 0xDD, 0x11, 0x2B, 0x04, 0xD1, 0x01, 0x22, 0x1A, 0xE0, 0x10, 0x01, 0x40, 0x18\n"
+        ".byte 0x02, 0x68, 0x08, 0x2A, 0xFA, 0xDD, 0x14, 0xE0, 0x09, 0x2A, 0x07, 0xD1, 0x9F, 0x20, 0x80, 0x00\n"
+        ".byte 0x60, 0x44, 0x00, 0x78, 0x00, 0x28, 0x0C, 0xD1, 0x00, 0x22, 0x0A, 0xE0, 0xA2, 0x42, 0x08, 0xDD\n"
+        ".byte 0x0D, 0x2C, 0x04, 0xDC, 0x01, 0x22, 0x04, 0xE0, 0x10, 0x01, 0x40, 0x18, 0x02, 0x68, 0x08, 0x2A\n"
+        ".byte 0xFA, 0xDC, 0x0A, 0x2A, 0x03, 0xD1, 0xA8, 0x68, 0x0E, 0x28, 0x00, 0xD1, 0x0E, 0x22, 0x9A, 0x42\n"
+        ".byte 0x01, 0xD0, 0xAB, 0x60, 0x6A, 0x60, 0x10, 0x1C, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

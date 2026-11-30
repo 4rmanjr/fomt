@@ -6706,3 +6706,18 @@ MIGRATE §21:
 | `memcmp` / `strcpy` | built-in C++ (`int memcmp(const void *, ...)`) | GAGAL `-Werror` |
 
 Jangan ulangi percobaan `--sig` non-void: hasilnya selalu DIFF satu instruksi.
+
+## §146. Kelas GAGAL-sisip saat `migrate.py` (2026-11-30, sapuan luas)
+
+Tiga kelas kegagalan yang tersisa **setelah** judge MATCH dan draf byte-faithful
+sudah benar. Semuanya duduk di `promoted/` sebagai promote-only; jangan diulang
+dengan `--func` yang sama tanpa mengubah salah satu faktornya.
+
+| kelas | gejala di log `migrate.py` | sebab | tindakan |
+|---|---|---|---|
+| cek-sum sisip | `pindah: 0` + `MERAH … fomt.gba: FAILED`, `sha1sum: 1 computed checksum did NOT match` | byte fungsi di blob `.s` asal tidak identik dengan hasil kompilasi C (posisi/padding/pool bergeser saat sisip); judge `attempt` mencocokkan salinan berdiri sendiri, bukan konteks modul | butuh pemilahan manual per fungsi (pilah ekor/pool dulu). Contoh: `func_08039E18`, `func_080ADC00`, `func_080A4A00`, `func_08023804` |
+| data asing menempel | `SKIP … data asing N B menempel ekor (ref M B, kode saja MATCH)` | fungsi punya literal/pool di ekor yang bukan bagian kode; migrasi butuh pemilahan eksplisit | resep `DECOMP-TAIL` §144; contoh `func_08007E24` (28 B), `func_0805E790` (8 B) |
+| deklarasi built-in | `-Werror` `declaration of C function … conflicts` | nama sama dengan built-in agbcc (`memcpy`, `memcmp`, `strcpy`, …) | hanya bisa lewat `--sig` non-void → §145; biarkan promote-only |
+
+Catatan: `use of r13 is deprecated` adalah peringatan assembler yang **juga ada di
+baseline hijau**; bukan penyebab kegagalan. Jangan mengejar peringatan itu.

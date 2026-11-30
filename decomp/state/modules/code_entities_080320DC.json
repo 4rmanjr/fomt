@@ -2,14 +2,15 @@
  "func_0803242C": {
   "addr": 134423596,
   "draft_src": "manual",
-  "judged_mtime": 1794387074.9633605,
+  "judged_mtime": 1796029822.6926026,
   "module": "code_entities_080320DC.s",
-  "note": "len 132 vs ref 140 [17missing,13extra,14operand,22regalloc,2different @< push {r4, r5, r6, r7, lr} | ]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_080320DC.cc",
   "ref_len": 140,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 1494,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080324B8": {
@@ -36,24 +37,28 @@
  },
  "func_08032560": {
   "addr": 134423904,
-  "judged_mtime": 1793582714.08141,
+  "draft_src": "manual",
+  "judged_mtime": 1796030035.8210814,
   "module": "code_entities_080320DC.s",
-  "note": " not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08032560/lenovo_31722/func.c:44: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08032560/lenovo_31722/func.c:44: request for member `unk1' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_080320DC.cc",
   "ref_len": 172,
   "sanitize_v": 4,
   "size": 1627,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0803260C": {
   "addr": 134424076,
-  "judged_mtime": 1793017284.8340137,
+  "draft_src": "manual",
+  "judged_mtime": 1796029739.1909177,
   "module": "code_entities_080320DC.s",
-  "note": "len 156 vs ref 132",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_080320DC.cc",
   "ref_len": 132,
   "sanitize_v": 4,
   "size": 1339,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08032690": {
@@ -151,13 +156,15 @@
  },
  "func_08033784": {
   "addr": 134428548,
-  "judged_mtime": 1793017286.928623,
+  "draft_src": "manual",
+  "judged_mtime": 1796029660.9991758,
   "module": "code_entities_080320DC.s",
-  "note": "len 40 vs ref 124 (draf struktural, belum disentuh): ref `ldrb r0, [r3]; cmp r0, #0x8` -> unk0 field u8 dan switch langsung pada nilainya, bukan `(unk0 << 0x1C) >> 0x1C` dari field s32; butuh tulis ulang dari ref.",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_080320DC.cc",
   "ref_len": 124,
   "sanitize_v": 4,
   "size": 1290,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08033800": {

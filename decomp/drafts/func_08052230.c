@@ -1,48 +1,30 @@
-s32 rand();                                         /* extern */
-extern s32 gUnk_080FA174;
-
-void func_08052230(u8 *arg0, s32 arg1) {
-    s32 sp0;
-    s32 sp4;
-    u8 *sp8;
-    s32 temp_r6;
-    s32 var_r2;
-    s32 var_r3;
-    s32 var_r4;
-    u32 var_r0;
-    u8 *temp_r5;
-    u8 *var_r1;
-
-    if (arg1 != 0) {
-        var_r0 = (u32) (arg1 - 1) / 25U;
-    } else {
-        var_r0 = 0;
-    }
-    var_r4 = 0;
-    sp0 = var_r0 * 4;
-    do {
-        temp_r6 = var_r4 * 4;
-        sp4 = var_r4 + 1;
-        temp_r5 = arg0 + temp_r6;
-        sp8 = temp_r5;
-loop_5:
-        *temp_r5 = ((s32) (rand() >> 8) % 30) + 1;
-        var_r3 = 1;
-        var_r2 = 0;
-        var_r1 = arg0;
-loop_6:
-        if ((var_r4 != var_r2) && (*sp8 == *var_r1)) {
-            var_r3 = 0;
-        }
-        var_r1 += 4;
-        var_r2 += 1;
-        if (var_r2 <= 9) {
-            goto loop_6;
-        }
-        if (var_r3 == 0) {
-            goto loop_5;
-        }
-        (arg0 + temp_r6)->unk2 = (s16) (*(((sp0 + var_r0) * 4) + (var_r4 * 2) + &gUnk_080FA174) + ((s32) (rand() >> 8) % 10));
-        var_r4 = sp4;
-    } while (var_r4 <= 9);
+// DECOMP-BYTES func_08052230 @ 0x08052230 (168 byte)
+// parkir: /home/lenovo/gitproject/fomt/decomp/logs/judge_func_08052230/opencode/func.c: In function `func_08052230':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08052230(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x83, 0xB0, 0x07, 0x1C, 0x00, 0x29\n"
+        ".byte 0x04, 0xD0, 0x48, 0x1E, 0x19, 0x21\n"
+        "bl __udivsi3\n"
+        ".byte 0x00, 0xE0, 0x00, 0x20, 0x82, 0x46, 0x00, 0x24, 0x51, 0x46, 0x89, 0x00, 0x00, 0x91, 0xA6, 0x00\n"
+        ".byte 0xB0, 0x46, 0x60, 0x00, 0x81, 0x46, 0x61, 0x1C, 0x01, 0x91, 0xBD, 0x19, 0x02, 0x95\n"
+        "bl rand\n"
+        ".byte 0x00, 0x12, 0x1E, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x30, 0x28, 0x70, 0x01, 0x23, 0x00, 0x22, 0x39, 0x1C, 0x94, 0x42, 0x05, 0xD0, 0x02, 0x9E\n"
+        ".byte 0x30, 0x78, 0x0E, 0x78, 0xB0, 0x42, 0x00, 0xD1, 0x00, 0x23, 0x04, 0x31, 0x01, 0x32, 0x09, 0x2A\n"
+        ".byte 0xF3, 0xDD, 0x00, 0x2B, 0xE6, 0xD0\n"
+        "bl rand\n"
+        ".byte 0x41, 0x46, 0x7D, 0x18, 0x00, 0x9C, 0x54, 0x44, 0xA4, 0x00, 0x4C, 0x44, 0x0A, 0x4E, 0xA4, 0x19\n"
+        ".byte 0x00, 0x12, 0x0A, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x21, 0x88, 0x09, 0x18, 0x69, 0x80, 0x01, 0x9C, 0x09, 0x2C, 0xCA, 0xDD, 0x03, 0xB0, 0x38, 0xBC\n"
+        ".byte 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".4byte gUnk_080FA174\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

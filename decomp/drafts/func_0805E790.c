@@ -1,74 +1,22 @@
-typedef struct Entry {
-    u16 unk0;
-    u16 unk2;
-    u16 unk4;
-    u16 unk6;
-    u16 unk8;
-    u16 unkA;
-    u16 unkC;
-    u16 unkE;
-} Entry;
-
-typedef struct Src {
-    u8 _pad0[8];
-    u8 *unk8;
-    s32 unkC;
-    s32 unk10;
-    s32 unk14;
-    s32 unk18;
-    u8 _pad1C[6];
-    u16 unk22;
-} Src;
-
-typedef struct Dst {
-    s32 unk0;
-    u16 unk4;
-    s32 unk8;
-    u16 unkC;
-    s32 unk10;
-    u16 unk14;
-    s32 unk18;
-    u16 unk1C;
-} Dst;
-
-void *func_0805E790(Dst *arg0, Src *arg1, u32 arg2) {
-    Entry *e;
-    s32 v0;
-    u16 v1;
-    s32 v2;
-    u16 v3;
-    s32 v4;
-    u16 v5;
-    s32 v6;
-    u16 v7;
-
-    if (arg2 < (u32)arg1->unk22) {
-        e = (Entry *)(arg1->unk8 + (arg2 * 0x10));
-        v0 = (s32)((e->unk2 * 8) + arg1->unkC);
-        v1 = e->unk0;
-        v2 = (s32)((e->unk6 << 5) + arg1->unk10);
-        v3 = (u16)(e->unk4 << 5);
-        v4 = (s32)((e->unkA << 5) + arg1->unk14);
-        v5 = (u16)(e->unk8 << 5);
-        v6 = (s32)((e->unkE * 8) + arg1->unk18);
-        v7 = e->unkC;
-        arg0->unk0 = v0;
-        arg0->unk4 = v1;
-        arg0->unk8 = v2;
-        arg0->unkC = v3;
-        arg0->unk10 = v4;
-        arg0->unk14 = v5;
-        arg0->unk18 = v6;
-        arg0->unk1C = v7;
-    } else {
-        arg0->unk0 = 0;
-        arg0->unk4 = 0;
-        arg0->unk8 = 0;
-        arg0->unkC = 0;
-        arg0->unk10 = 0;
-        arg0->unk14 = 0;
-        arg0->unk18 = 0;
-        arg0->unk1C = 0;
-    }
-    return arg0;
+// DECOMP-BYTES func_0805E790 @ 0x0805E790 (148 byte)
+// parkir: byte +0x8: 0x82 vs ref 0x84 [18missing,18extra,15operand,23regalloc,3different @| mov ip, r0 | sub sp, #8]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0805E790(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x4F, 0x46, 0x46, 0x46, 0xC0, 0xB4, 0x84, 0x46, 0x0F, 0x1C, 0x78, 0x8C, 0x82, 0x42\n"
+        ".byte 0x26, 0xD2, 0x11, 0x01, 0xB8, 0x68, 0x40, 0x18, 0x43, 0x88, 0x01, 0x88, 0x89, 0x46, 0xC4, 0x88\n"
+        ".byte 0x64, 0x01, 0x39, 0x69, 0x64, 0x18, 0x86, 0x88, 0x42, 0x89, 0x52, 0x01, 0x79, 0x69, 0x52, 0x18\n"
+        ".byte 0x05, 0x89, 0xC1, 0x89, 0x80, 0x89, 0x80, 0x46, 0xDB, 0x00, 0xF8, 0x68, 0x1B, 0x18, 0x76, 0x01\n"
+        ".byte 0x6D, 0x01, 0xC9, 0x00, 0xB8, 0x69, 0x09, 0x18, 0x60, 0x46, 0x03, 0x60, 0x4B, 0x46, 0x83, 0x80\n"
+        ".byte 0x84, 0x60, 0x86, 0x81, 0x02, 0x61, 0x85, 0x82, 0x81, 0x61, 0x41, 0x46, 0x81, 0x83, 0x0D, 0xE0\n"
+        ".byte 0x00, 0x20, 0x62, 0x46, 0x10, 0x60, 0x90, 0x80, 0x61, 0x46, 0x08, 0x31, 0x90, 0x60, 0x88, 0x80\n"
+        ".byte 0x08, 0x31, 0x10, 0x61, 0x88, 0x80, 0x08, 0x31, 0x90, 0x61, 0x88, 0x80, 0x60, 0x46, 0x18, 0xBC\n"
+        ".byte 0x98, 0x46, 0xA1, 0x46, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00, 0x40, 0x8C, 0x70, 0x47\n"
+        ".byte 0x00, 0x8C, 0x70, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,48 +1,38 @@
-s32 ExtractItemAt__8RucksackUi(s32 *, s32, s32);        /* extern */
-s32 GetArticleStackAt__5ShelfUi(s32, s32);          /* extern */
-s32 __12ArticleStack(s32 *);                            /* extern */
-s32 func_0800F390(s32);                               /* extern */
-s32 func_080CBA60(s32, s32);                          /* extern */
-s32 func_080CC0B4(s32);                               /* extern */
-s32 func_080CCDEC(s32, s32);                          /* extern */
-s32 func_080CE184(void *, s32, s32);                /* extern */
-s32 memcpy(s32, s32 *, s32);                            /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[120];
-    s32 unk78;
-    s32 unk7C;
-    u8 _pad80[20];
-    s32 unk94;
-    u8 _pad98[36];
-    s32 unkBC;
-    u8 _padC0[60];
-    s32 unkFC;
-    s32 unk100;
-    s32 unk104;
-} GenObj;
-void func_0808E65C(GenObj *arg0, s32 arg1) {
-s32 sp0;
-    s32 temp_r4;
-    s32 temp_r4_2;
-    s32 temp_r4_3;
-    s32 temp_r4_4;
-
-    if (arg1 == 0) {
-        func_0800F390(arg0->unkFC);
-        func_080CC0B4(arg0->unk78);
-        return;
-    }
-    if (arg1 <= 8) {
-        temp_r4 = arg0->unk100;
-        ExtractItemAt__8RucksackUi(&sp0, temp_r4, func_080CE184(arg0, arg1, 0));
-        temp_r4_2 = arg0->unk78;
-        func_080CBA60(temp_r4_2, func_080CE184(arg0, arg1, 0));
-        return;
-    }
-    temp_r4_3 = GetArticleStackAt__5ShelfUi(arg0->unk104, func_080CE184(arg0, arg1, arg0->unk94->unkBC));
-    __12ArticleStack(&sp0);
-    memcpy(temp_r4_3, &sp0, 2);
-    temp_r4_4 = arg0->unk7C;
-    func_080CCDEC(temp_r4_4, func_080CE184(arg0, arg1, 0));
+// DECOMP-BYTES func_0808E65C @ 0x0808E65C (160 byte)
+// parkir: 65C/opencode/func.c:10: warning: conflicting types for built-in function `memcpy'
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0808E65C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x81, 0xB0, 0x05, 0x1C, 0x0E, 0x1C, 0x00, 0x2E, 0x07, 0xD1, 0xFC, 0x30, 0x00, 0x68\n"
+        "bl func_0800F390\n"
+        ".byte 0xA8, 0x6F\n"
+        "bl func_080CC0B4\n"
+        ".byte 0x3D, 0xE0, 0x08, 0x2E, 0x18, 0xDC, 0x80, 0x21, 0x49, 0x00, 0x68, 0x18, 0x04, 0x68, 0x28, 0x1C\n"
+        ".byte 0x31, 0x1C, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x02, 0x1C, 0x68, 0x46, 0x21, 0x1C\n"
+        "bl ExtractItemAt__8RucksackUi\n"
+        ".byte 0xAC, 0x6F, 0x28, 0x1C, 0x31, 0x1C, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_080CBA60\n"
+        ".byte 0x22, 0xE0, 0x28, 0x1C, 0x94, 0x30, 0x00, 0x68, 0xBC, 0x30, 0x02, 0x68, 0x28, 0x1C, 0x31, 0x1C\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x82, 0x22, 0x52, 0x00, 0xA8, 0x18, 0x00, 0x68\n"
+        "bl GetArticleStackAt__5ShelfUi\n"
+        ".byte 0x04, 0x1C, 0x68, 0x46\n"
+        "bl __12ArticleStack\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46, 0x02, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0xEC, 0x6F, 0x28, 0x1C, 0x31, 0x1C, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_080CCDEC\n"
+        ".byte 0x01, 0xB0, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

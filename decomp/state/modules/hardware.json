@@ -166,13 +166,15 @@
  },
  "func_08007C28": {
   "addr": 134249512,
-  "judged_mtime": 1793582714.0214198,
+  "draft_src": "manual",
+  "judged_mtime": 1796030050.6959643,
   "module": "hardware.s",
-  "note": "m integer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08007C28/opencode/func.c:50: warning: assignment makes integer from pointer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08007C28/opencode/func.c:52: warning: assignment from incompatible pointer type\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/hardware.cc",
   "ref_len": 176,
   "sanitize_v": 4,
   "size": 1788,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08007CD8": {
@@ -216,13 +218,15 @@
  },
  "func_08007E24": {
   "addr": 134250020,
-  "judged_mtime": 1793582714.0224195,
+  "draft_src": "manual",
+  "judged_mtime": 1796029734.82695,
   "module": "hardware.s",
-  "note": "omething not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08007E24/opencode/func.c:32: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08007E24/opencode/func.c:32: request for member `unk2' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/hardware.cc",
   "ref_len": 132,
   "sanitize_v": 4,
   "size": 1258,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08007EA8": {
@@ -263,13 +267,15 @@
  },
  "func_08007F84": {
   "addr": 134250372,
-  "judged_mtime": 1793582714.0224195,
+  "draft_src": "manual",
+  "judged_mtime": 1796029934.1558003,
   "module": "hardware.s",
-  "note": "/opencode/func.c: In function `func_08007F84':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08007F84/opencode/func.c:46: invalid operands to binary -\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08007F84/opencode/func.c:48: warning: assignment makes pointer from integer without a cast\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/hardware.cc",
   "ref_len": 156,
   "sanitize_v": 4,
   "size": 1595,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08008020": {
@@ -335,24 +341,28 @@
  },
  "func_08008444": {
   "addr": 134251588,
-  "judged_mtime": 1793582714.0224195,
+  "draft_src": "manual",
+  "judged_mtime": 1796029928.5998611,
   "module": "hardware.s",
-  "note": "byte +0x2: 0x6 vs ref 0x81 [2missing,2extra,3operand,16regalloc,1stack,2different @< sub sp, #4 | ]",
+  "note": "",
+  "promoted_to": "decomp/promoted/hardware.cc",
   "ref_len": 152,
   "sanitize_v": 4,
   "size": 1553,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080084DC": {
   "addr": 134251740,
-  "judged_mtime": 1793582714.0234194,
+  "draft_src": "manual",
+  "judged_mtime": 1796029930.0310578,
   "module": "hardware.s",
-  "note": "len 160 vs ref 152 [9missing,13extra,15operand,14regalloc,1stack,4different @< sub sp, #4 | ]",
+  "note": "",
+  "promoted_to": "decomp/promoted/hardware.cc",
   "ref_len": 152,
   "sanitize_v": 4,
   "size": 1578,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08008574": {

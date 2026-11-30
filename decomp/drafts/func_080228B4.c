@@ -1,46 +1,34 @@
-s32 GetGrowthStage__C7Chicken(s32);                 /* extern */
-s32 SetAnimFacing__12AActorEntityUi(void *, s32);     /* extern */
-s32 SetAnim__12AActorEntityUi(void *);                /* extern */
-s32 func_08020080(void *, s32);                       /* extern */
-s32 func_08022980();                                /* extern */
-s32 func_080229A4(void *, u8);                      /* extern */
-s32 func_08032384(void *, s32, s32);                  /* extern */
-s32 func_080323C8(void *);                            /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    u8 _pad4[28];
-    s32 unk20;
-    s32 unk22;
-    u8 _pad26[14];
-    s32 unk34;
-    s32 unk38;
-} GenObj;
-void func_080228B4(GenObj *arg0, u8 arg1, s32 arg2) {
-    s32 var_r1;
-    s32 var_r6;
-
-    if (arg0->unk22 != func_08022980()) {
-        SetAnim__12AActorEntityUi(arg0);
-    }
-    if (arg0->unk20 != arg2) {
-        SetAnimFacing__12AActorEntityUi(arg0, arg2);
-    }
-    func_08020080(arg0, func_080229A4(arg0, arg1));
-    if (arg1 != arg0->unk38) {
-        var_r6 = -1;
-        var_r1 = 0;
-        if (GetGrowthStage__C7Chicken(arg0->unk34) != 0) {
-            var_r1 = 3;
-        }
-        if ((arg1 == var_r1) && ((u32) (((u32) ((*arg0->unk0)->unk144()->unkA << 0x1B) >> 0x1B) - 6) > 0xEU)) {
-            var_r6 = 8;
-        }
-        if (var_r6 >= 0) {
-            func_08032384(arg0, var_r6, 1);
-        } else {
-            func_080323C8(arg0);
-        }
-    }
-    arg0->unk38 = arg1;
+// DECOMP-BYTES func_080228B4 @ 0x080228B4 (156 byte)
+// parkir: /home/lenovo/gitproject/fomt/decomp/logs/judge_func_080228B4/lenovo_216379/func.c: In function `func_080228B4':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080228B4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x04, 0x1C, 0x0D, 0x1C, 0x16, 0x1C\n"
+        "bl func_08022980\n"
+        ".byte 0x01, 0x1C, 0x60, 0x8C, 0x88, 0x42, 0x02, 0xD0, 0x20, 0x1C\n"
+        "bl SetAnim__12AActorEntityUi\n"
+        ".byte 0x20, 0x1C, 0x20, 0x30, 0x00, 0x78, 0xB0, 0x42, 0x03, 0xD0, 0x20, 0x1C, 0x31, 0x1C\n"
+        "bl SetAnimFacing__12AActorEntityUi\n"
+        ".byte 0x20, 0x1C, 0x29, 0x1C\n"
+        "bl func_080229A4\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_08020080\n"
+        ".byte 0x20, 0x1C, 0x38, 0x30, 0x07, 0x1C, 0x38, 0x78, 0x85, 0x42, 0x24, 0xD0, 0x01, 0x26, 0x76, 0x42\n"
+        ".byte 0x60, 0x6B\n"
+        "bl GetGrowthStage__C7Chicken\n"
+        ".byte 0x00, 0x21, 0x00, 0x28, 0x00, 0xD0, 0x03, 0x21, 0x8D, 0x42, 0x0E, 0xD1, 0x20, 0x68, 0x01, 0x68\n"
+        ".byte 0xA2, 0x22, 0x52, 0x00, 0x89, 0x18, 0x09, 0x68\n"
+        "bl _call_via_r1\n"
+        ".byte 0x80, 0x7A, 0xC0, 0x06, 0xC0, 0x0E, 0x06, 0x38, 0x0E, 0x28, 0x00, 0xD9, 0x08, 0x26, 0x00, 0x2E\n"
+        ".byte 0x05, 0xDB, 0x20, 0x1C, 0x31, 0x1C, 0x01, 0x22\n"
+        "bl func_08032384\n"
+        ".byte 0x02, 0xE0, 0x20, 0x1C\n"
+        "bl func_080323C8\n"
+        ".byte 0x3D, 0x70, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

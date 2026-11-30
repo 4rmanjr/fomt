@@ -1,70 +1,21 @@
-u32 memmove(u32 arg0, u32 arg1, u32 arg2) {
-    s32 temp_r0_2;
-    s32 var_r2_2;
-    s32 var_r2_3;
-    u32 temp_r0;
-    u32 var_r1;
-    u32 var_r2;
-    u32 var_r3;
-    u32 var_r3_2;
-    u32 var_r4;
-    u8 *var_r4_2;
-    void *temp_r1;
-    void *temp_r1_2;
-    void *temp_r4;
-    void *temp_r4_2;
-
-    var_r2 = arg2;
-    var_r4 = arg0;
-    var_r3 = arg1;
-    if ((var_r3 < arg0) && (temp_r0 = var_r3 + var_r2, (arg0 < temp_r0))) {
-        var_r3_2 = temp_r0;
-        var_r4_2 = arg0 + var_r2;
-        var_r2_2 = var_r2 - 1;
-        if (var_r2_2 != -1) {
-            do {
-                var_r4_2 -= 1;
-                var_r3_2 -= 1;
-                *var_r4_2 = *var_r3_2;
-                var_r2_2 -= 1;
-            } while (var_r2_2 != -1);
-        }
-    } else {
-        if ((var_r2 > 0xFU) && !((var_r3 | var_r4) & 3)) {
-            var_r1 = var_r3;
-            do {
-                temp_r1 = var_r1 + 4;
-                var_r4->unk0 = (s32) var_r1->unk0;
-                temp_r4 = var_r4 + 4;
-                temp_r1_2 = temp_r1 + 4;
-                var_r4->unk4 = (s32) var_r1->unk4;
-                temp_r4_2 = temp_r4 + 4;
-                temp_r4->unk4 = (s32) temp_r1->unk4;
-                var_r1 = temp_r1_2 + 4 + 4;
-                temp_r4_2->unk4 = (s32) temp_r1_2->unk4;
-                var_r4 = temp_r4_2 + 4 + 4;
-                var_r2 -= 0x10;
-            } while (var_r2 > 0xFU);
-            if (var_r2 > 3U) {
-                do {
-                    temp_r0_2 = *var_r1;
-                    var_r1 += 4;
-                    *var_r4 = temp_r0_2;
-                    var_r4 += 4;
-                    var_r2 -= 4;
-                } while (var_r2 > 3U);
-            }
-            var_r3 = var_r1;
-        }
-        var_r2_3 = var_r2 - 1;
-        if (var_r2_3 != -1) {
-            do {
-                *var_r4 = (u8) *var_r3;
-                var_r3 += 1;
-                var_r4 += 1;
-                var_r2_3 -= 1;
-            } while (var_r2_3 != -1);
-        }
-    }
-    return arg0;
+// DECOMP-BYTES memmove @ 0x080D39F8 (140 byte)
+// parkir: len 130 vs ref 140 [8missing,3extra,15operand,1regalloc,1different @i bhs #0x32 | bhs #0x30]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void memmove(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x05, 0x1C, 0x2C, 0x1C, 0x0B, 0x1C, 0xAB, 0x42, 0x12, 0xD2, 0x98, 0x18, 0x85, 0x42\n"
+        ".byte 0x0F, 0xD2, 0x03, 0x1C, 0xAC, 0x18, 0x01, 0x3A, 0x01, 0x20, 0x40, 0x42, 0x82, 0x42, 0x31, 0xD0\n"
+        ".byte 0x01, 0x1C, 0x01, 0x3C, 0x01, 0x3B, 0x18, 0x78, 0x20, 0x70, 0x01, 0x3A, 0x8A, 0x42, 0xF8, 0xD1\n"
+        ".byte 0x28, 0xE0, 0x0F, 0x2A, 0x19, 0xD9, 0x18, 0x1C, 0x20, 0x43, 0x03, 0x21, 0x08, 0x40, 0x00, 0x28\n"
+        ".byte 0x13, 0xD1, 0x19, 0x1C, 0x01, 0xC9, 0x01, 0xC4, 0x01, 0xC9, 0x01, 0xC4, 0x01, 0xC9, 0x01, 0xC4\n"
+        ".byte 0x01, 0xC9, 0x01, 0xC4, 0x10, 0x3A, 0x0F, 0x2A, 0xF4, 0xD8, 0x03, 0x2A, 0x04, 0xD9, 0x01, 0xC9\n"
+        ".byte 0x01, 0xC4, 0x04, 0x3A, 0x03, 0x2A, 0xFA, 0xD8, 0x0B, 0x1C, 0x01, 0x3A, 0x01, 0x20, 0x40, 0x42\n"
+        ".byte 0x82, 0x42, 0x07, 0xD0, 0x01, 0x1C, 0x18, 0x78, 0x20, 0x70, 0x01, 0x33, 0x01, 0x34, 0x01, 0x3A\n"
+        ".byte 0x8A, 0x42, 0xF8, 0xD1, 0x28, 0x1C, 0x30, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

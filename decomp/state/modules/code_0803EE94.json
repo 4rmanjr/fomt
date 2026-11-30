@@ -70,13 +70,15 @@
  },
  "func_0804E0F8": {
   "addr": 134537464,
-  "judged_mtime": 1793582714.1094055,
+  "draft_src": "manual",
+  "judged_mtime": 1796029741.9275265,
   "module": "code_0803EE94.s",
-  "note": "len 126 vs ref 130 [2missing,7operand,10regalloc,2stack @r adds r6, r1, #0 | adds r5, r1, #0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 132,
   "sanitize_v": 4,
   "size": 1128,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0804E17C": {
@@ -476,14 +478,16 @@
  },
  "func_0804F060": {
   "addr": 134541408,
-  "judged_mtime": 1794371547.1843867,
+  "draft_src": "manual",
+  "judged_mtime": 1796029717.5501974,
   "module": "code_0803EE94.s",
-  "note": "y/func.c:27: `arg0' undeclared (first use in this function)\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0804F060/buffy/func.c:27: (Each undeclared identifier is reported only once\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0804F060/buffy/func.c:27: for each function it appears in.)\n || synth_types.py v3 (typed locals) dicoba 2026-11-11: 0/10 MATCH, tetapi compile-error 8/10 -> 3/10 (7/10 patch kini lolos kompilasi sampai tahap DIFF byte: 08045638, 0804EF20, 0804EFAC, 0804F0E0, 080A03B8, 080A17A0, 080A1890). Sisa compile-error: 0804F060, 0809FE74 (saved_reg_r10 undeclared), 080A0B18 (invalid lvalue in unary &). Diff byte terdekat: func_080A03B8 len 98 vs ref 100. Patch dibatalkan; draf verbatim.",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 128,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 1108,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0804F0E0": {
@@ -1180,14 +1184,16 @@
  },
  "func_08052230": {
   "addr": 134554160,
-  "judged_mtime": 1793582714.1164043,
+  "draft_src": "manual",
+  "judged_mtime": 1796030013.8333974,
   "module": "code_0803EE94.s",
-  "note": "/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08052230/opencode/func.c: In function `func_08052230':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08052230/opencode/func.c:46: request for member `unk2' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 168,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 1311,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080522D8": {
@@ -1339,24 +1345,28 @@
  },
  "func_08057CB0": {
   "addr": 134577328,
-  "judged_mtime": 1793582714.1184042,
+  "draft_src": "manual",
+  "judged_mtime": 1796029745.8009863,
   "module": "code_0803EE94.s",
-  "note": "byte +0xc: 0x91 vs ref 0x0 [10missing,10extra,6operand,14regalloc,1different @< str r0, [sp] | ]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 132,
   "sanitize_v": 4,
   "size": 1019,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08057D34": {
   "addr": 134577460,
-  "judged_mtime": 1793582714.1184042,
+  "draft_src": "manual",
+  "judged_mtime": 1796029990.9640462,
   "module": "code_0803EE94.s",
-  "note": "or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08057D34/opencode/func.c:48: request for member `unk18' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08057D34/opencode/func.c:52: request for member `unk4' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 164,
   "sanitize_v": 4,
   "size": 1356,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08057DD8": {
@@ -1397,14 +1407,16 @@
  },
  "func_08057E90": {
   "addr": 134577808,
-  "judged_mtime": 1793582714.1184042,
+  "draft_src": "manual",
+  "judged_mtime": 1796029905.441458,
   "module": "code_0803EE94.s",
-  "note": "ode/func.c:22: invalid operands to binary &\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08057E90/opencode/func.c:22: `arg1' undeclared (first use in this function)\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08057E90/opencode/func.c:49: `arg2' undeclared (first use in this function)\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 148,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 1160,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08057F24": {
@@ -1534,13 +1546,15 @@
  },
  "func_0805A63C": {
   "addr": 134587964,
-  "judged_mtime": 1793582714.1194038,
+  "draft_src": "manual",
+  "judged_mtime": 1796030016.8291175,
   "module": "code_0803EE94.s",
-  "note": "/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0805A63C/opencode/func.c:2: syntax error before `?'\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 168,
   "sanitize_v": 4,
   "size": 1370,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0805A6E4": {
@@ -1738,24 +1752,28 @@
  },
  "func_0805DE24": {
   "addr": 134602276,
-  "judged_mtime": 1793582714.1224034,
+  "draft_src": "manual",
+  "judged_mtime": 1796029944.1494377,
   "module": "code_0803EE94.s",
-  "note": "/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0805DE24/opencode/func.c: In function `func_0805DE24':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0805DE24/opencode/func.c:22: request for member `unk10' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 156,
   "sanitize_v": 4,
   "size": 1310,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0805DEC0": {
   "addr": 134602432,
-  "judged_mtime": 1793582714.1224034,
+  "draft_src": "manual",
+  "judged_mtime": 1796030019.9161246,
   "module": "code_0803EE94.s",
-  "note": "/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0805DEC0/opencode/func.c:2: syntax error before `?'\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 168,
   "sanitize_v": 4,
   "size": 1370,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0805DF68": {
@@ -1820,13 +1838,15 @@
  },
  "func_0805E6CC": {
   "addr": 134604492,
-  "judged_mtime": 1793582714.1224034,
+  "draft_src": "manual",
+  "judged_mtime": 1796029909.5132046,
   "module": "code_0803EE94.s",
-  "note": "len 138 vs ref 146 [12missing,8extra,22operand,25regalloc,8different @>  | adds r3, r0, #0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 148,
   "sanitize_v": 4,
   "size": 1435,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0805E760": {
@@ -1845,13 +1865,14 @@
  "func_0805E790": {
   "addr": 134604688,
   "draft_src": "manual",
-  "judged_mtime": 1795687983.568297,
+  "judged_mtime": 1796029912.8343413,
   "module": "code_0803EE94.s",
-  "note": "byte +0x8: 0x82 vs ref 0x84 [18missing,18extra,15operand,23regalloc,3different @| mov ip, r0 | sub sp, #8]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 148,
   "sanitize_v": 4,
   "size": 1321,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0805E824": {
@@ -1905,13 +1926,15 @@
  },
  "func_0805E8F0": {
   "addr": 134605040,
-  "judged_mtime": 1793582714.1224034,
+  "draft_src": "manual",
+  "judged_mtime": 1796030039.458435,
   "module": "code_0803EE94.s",
-  "note": "/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0805E8F0/opencode/func.c: In function `func_0805E8F0':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0805E8F0/opencode/func.c:61: invalid type argument of `->'\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 172,
   "sanitize_v": 4,
   "size": 1497,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0805E99C": {
@@ -2195,13 +2218,15 @@
  },
  "func_08069D84": {
   "addr": 134651268,
-  "judged_mtime": 1793582714.1274025,
+  "draft_src": "manual",
+  "judged_mtime": 1796029833.8888347,
   "module": "code_0803EE94.s",
-  "note": "1: invalid use of void expression\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08069D84/opencode/func.c:42: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08069D84/opencode/func.c:42: request for member `unk4' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 144,
   "sanitize_v": 4,
   "size": 1138,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08069E14": {
@@ -2357,13 +2382,15 @@
  },
  "func_0806E164": {
   "addr": 134668644,
-  "judged_mtime": 1793582714.130402,
+  "draft_src": "manual",
+  "judged_mtime": 1796029749.8632154,
   "module": "code_0803EE94.s",
-  "note": "/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0806E164/opencode/func.c: In function `func_0806E164':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0806E164/opencode/func.c:19: too few arguments to function `func_080088D4'\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 132,
   "sanitize_v": 4,
   "size": 1045,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0806E1E8": {
@@ -2487,24 +2514,28 @@
  },
  "func_0806EA78": {
   "addr": 134670968,
-  "judged_mtime": 1793582714.131402,
+  "draft_src": "manual",
+  "judged_mtime": 1796029663.9246542,
   "module": "code_0803EE94.s",
-  "note": " something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0806EA78/opencode/func.c:41: invalid operands to binary -\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0806EA78/opencode/func.c:46: warning: passing arg 1 of `func_080094B8' from incompatible pointer type\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 124,
   "sanitize_v": 4,
   "size": 999,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0806EAF4": {
   "addr": 134671092,
-  "judged_mtime": 1793582714.131402,
+  "draft_src": "manual",
+  "judged_mtime": 1796029668.1697154,
   "module": "code_0803EE94.s",
-  "note": " something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0806EAF4/opencode/func.c:41: invalid operands to binary -\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0806EAF4/opencode/func.c:46: warning: passing arg 1 of `func_080094B8' from incompatible pointer type\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 124,
   "sanitize_v": 4,
   "size": 999,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0806EB70": {
@@ -2577,24 +2608,28 @@
  },
  "func_080700B8": {
   "addr": 134676664,
-  "judged_mtime": 1793582714.131402,
+  "draft_src": "manual",
+  "judged_mtime": 1796029794.4686594,
   "module": "code_0803EE94.s",
-  "note": "byte +0xa: 0x83 vs ref 0x81 [7missing,8extra,9operand,30regalloc,2stack,4different @s sub sp, #4 | sub sp, #0xc]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 136,
   "sanitize_v": 4,
   "size": 1174,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08070140": {
   "addr": 134676800,
-  "judged_mtime": 1793582714.131402,
+  "draft_src": "manual",
+  "judged_mtime": 1796029672.3526223,
   "module": "code_0803EE94.s",
-  "note": " cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08070140/opencode/func.c:41: warning: passing arg 5 of `func_08075AE8' makes integer from pointer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08070140/opencode/func.c:43: warning: comparison between pointer and integer\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 124,
   "sanitize_v": 4,
   "size": 1028,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080701BC": {
@@ -2795,13 +2830,15 @@
  },
  "func_0807555C": {
   "addr": 134698332,
-  "judged_mtime": 1793582714.1324017,
+  "draft_src": "manual",
+  "judged_mtime": 1796029838.9976494,
   "module": "code_0803EE94.s",
-  "note": "1: invalid use of void expression\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0807555C/opencode/func.c:42: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0807555C/opencode/func.c:42: request for member `unk4' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 144,
   "sanitize_v": 4,
   "size": 1138,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080755EC": {
@@ -3156,24 +3193,28 @@
  },
  "func_08077CE0": {
   "addr": 134708448,
-  "judged_mtime": 1793582714.1384008,
+  "draft_src": "manual",
+  "judged_mtime": 1796029676.0725243,
   "module": "code_0803EE94.s",
-  "note": " something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08077CE0/opencode/func.c:41: invalid operands to binary -\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08077CE0/opencode/func.c:46: warning: passing arg 1 of `func_080094B8' from incompatible pointer type\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 124,
   "sanitize_v": 4,
   "size": 999,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08077D5C": {
   "addr": 134708572,
-  "judged_mtime": 1793582714.1384008,
+  "draft_src": "manual",
+  "judged_mtime": 1796029679.8136625,
   "module": "code_0803EE94.s",
-  "note": " something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08077D5C/opencode/func.c:41: invalid operands to binary -\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08077D5C/opencode/func.c:46: warning: passing arg 1 of `func_080094B8' from incompatible pointer type\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 124,
   "sanitize_v": 4,
   "size": 999,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08077DD8": {
@@ -3261,13 +3302,15 @@
  },
  "func_080785C8": {
   "addr": 134710728,
-  "judged_mtime": 1793582714.1384008,
+  "draft_src": "manual",
+  "judged_mtime": 1796029915.806393,
   "module": "code_0803EE94.s",
-  "note": " cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080785C8/opencode/func.c:38: warning: passing arg 5 of `func_08075AE8' makes integer from pointer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080785C8/opencode/func.c:40: warning: comparison between pointer and integer\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 148,
   "sanitize_v": 4,
   "size": 1194,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0807865C": {
@@ -3404,13 +3447,15 @@
  },
  "func_0807AF78": {
   "addr": 134721400,
-  "judged_mtime": 1793582714.1394007,
+  "draft_src": "manual",
+  "judged_mtime": 1796029683.62193,
   "module": "code_0803EE94.s",
-  "note": "/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0807AF78/opencode/func.c: In function `func_0807AF78':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0807AF78/opencode/func.c:28: structure has no member named `unk2'\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 124,
   "sanitize_v": 4,
   "size": 1165,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0807AFF4": {
@@ -3769,13 +3814,15 @@
  },
  "func_0807EF14": {
   "addr": 134737684,
-  "judged_mtime": 1793582714.1424003,
+  "draft_src": "manual",
+  "judged_mtime": 1796029687.4765048,
   "module": "code_0803EE94.s",
-  "note": "124 B, kembar func_08081B40. 2 varian; agbcc melipat alamat global jadi literal relokasi (`ldr r5, [pc,#0x48] | ldr r5, [pc,#0x34]`) dan melipat `+4` ke `ldr r1,[r0,#0x4]` sehingga `adds r0,#4` hilang. `len 112 vs ref 124 [17missing,11extra,6operand,2regalloc,4different]`. Diparkir. POLA-DIFF \u00a7112.",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 124,
   "sanitize_v": 4,
   "size": 1025,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0807EF90": {
@@ -4124,13 +4171,15 @@
  },
  "func_08081B40": {
   "addr": 134748992,
-  "judged_mtime": 1793582714.1453998,
+  "draft_src": "manual",
+  "judged_mtime": 1796029691.2090106,
   "module": "code_0803EE94.s",
-  "note": "Kembaran func_0807EF14 (gUnk_080FEB60); DIFF sama `len 112 vs ref 124 [... @i ldr r5,[pc,#0x48] | ldr r5,[pc,#0x34]]`. Diparkir. \u00a7112.",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 124,
   "sanitize_v": 4,
   "size": 1025,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08081BBC": {
@@ -4311,13 +4360,15 @@
  },
  "func_08083B2C": {
   "addr": 134757164,
-  "judged_mtime": 1793582714.1463995,
+  "draft_src": "manual",
+  "judged_mtime": 1796030022.8035545,
   "module": "code_0803EE94.s",
-  "note": " or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08083B2C/opencode/func.c:57: request for member `unkC' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08083B2C/opencode/func.c:64: request for member `unk8' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 168,
   "sanitize_v": 4,
   "size": 1450,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08083BD4": {
@@ -4357,13 +4408,15 @@
  },
  "func_08084050": {
   "addr": 134758480,
-  "judged_mtime": 1793582714.1463995,
+  "draft_src": "manual",
+  "judged_mtime": 1796029993.9438033,
   "module": "code_0803EE94.s",
-  "note": "eger from pointer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08084050/opencode/func.c:44: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08084050/opencode/func.c:44: request for member `unk18' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 164,
   "sanitize_v": 4,
   "size": 1357,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080840F4": {
@@ -5033,13 +5086,15 @@
  },
  "func_0808E65C": {
   "addr": 134800988,
-  "judged_mtime": 1793582714.1533985,
+  "draft_src": "manual",
+  "judged_mtime": 1796029963.9509356,
   "module": "code_0803EE94.s",
-  "note": "65C/opencode/func.c:10: warning: conflicting types for built-in function `memcpy'\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0808E65C/opencode/func.c: In function `func_0808E65C':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0808E65C/opencode/func.c:44: invalid type argument of `->'\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 160,
   "sanitize_v": 4,
   "size": 1211,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0808E6FC": {
@@ -5430,13 +5485,15 @@
  },
  "func_080926A4": {
   "addr": 134817444,
-  "judged_mtime": 1793582714.156398,
+  "draft_src": "manual",
+  "judged_mtime": 1796030055.477177,
   "module": "code_0803EE94.s",
-  "note": "len 178 vs ref 170 [5missing,12extra,13operand,7regalloc,10different @>  | push {r4, r5, r6, r7, lr}]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 176,
   "sanitize_v": 4,
   "size": 1451,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08092754": {
@@ -6119,13 +6176,15 @@
  },
  "func_08094844": {
   "addr": 134826052,
-  "judged_mtime": 1793582714.1613972,
+  "draft_src": "manual",
+  "judged_mtime": 1796029947.1692073,
   "module": "code_0803EE94.s",
-  "note": "byte +0x16: 0xa vs ref 0xf [2missing,3extra,4regalloc @r ldr r7, [r1] | ldr r2, [r1]]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 156,
   "sanitize_v": 4,
   "size": 1244,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080948E0": {
@@ -6311,13 +6370,15 @@
  },
  "func_08094A3C": {
   "addr": 134826556,
-  "judged_mtime": 1793582714.162397,
+  "draft_src": "manual",
+  "judged_mtime": 1796029754.1052084,
   "module": "code_0803EE94.s",
-  "note": "omething not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08094A3C/opencode/func.c:31: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08094A3C/opencode/func.c:31: request for member `unk4' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 132,
   "sanitize_v": 4,
   "size": 1124,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08094AC0": {
@@ -6706,13 +6767,15 @@
  },
  "func_0809AA58": {
   "addr": 134851160,
-  "judged_mtime": 1793582714.167396,
+  "draft_src": "manual",
+  "judged_mtime": 1796029696.1587648,
   "module": "code_0803EE94.s",
-  "note": "byte +0x10: 0x30 vs ref 0x2e [7missing,7extra,9operand,2different @i bhi #0x70 | bhi #0x74]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 124,
   "sanitize_v": 4,
   "size": 1252,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0809AAD4": {
@@ -6729,13 +6792,15 @@
  },
  "func_0809AB08": {
   "addr": 134851336,
-  "judged_mtime": 1793582714.167396,
+  "draft_src": "manual",
+  "judged_mtime": 1796029758.6505635,
   "module": "code_0803EE94.s",
-  "note": " `unk8' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0809AB08/opencode/func.c:51: request for member `unkC' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0809AB08/opencode/func.c:52: invalid lvalue in unary `&'\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 132,
   "sanitize_v": 4,
   "size": 1168,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0809AB8C": {

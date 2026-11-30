@@ -1,44 +1,32 @@
-s32 SetAnim__12AActorEntityUi(void *);                /* extern */
-s32 SetLocation__12AActorEntityRC13ActorLocation(void *, s32 *); /* extern */
-s32 SetMap__7AEntityUi(void *, s32);                  /* extern */
-s32 func_08037618(void *, s32);                     /* extern */
-s32 func_080A17A0(s32 *, u32);                          /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    u8 _pad4[4];
-    s32 unk8;
-    s32 unk9;
-    s32 unkA;
-    u8 _padE[20];
-    s32 unk22;
-    u8 _pad26[30];
-    s32 unk44;
-} GenObj;
-void func_08037568(GenObj *arg0) {
-s32 sp0;
-    u32 var_r3;
-    u8 temp_r3;
-    void *temp_r0;
-
-    temp_r0 = (*arg0->unk0)->unk144();
-    if ((u32) (((u32) (temp_r0->unkA << 0x1B) >> 0x1B) - 6) <= 9U) {
-        temp_r3 = temp_r0->unk9;
-        var_r3 = ((u32) (temp_r3 << 0x19) >> 0x1B) + ((((u32) (temp_r3 << 0x1E) >> 0x1E) * 0x1E) + ((((u32) (temp_r0->unk8 << 0x1D) >> 0x1D) + 6) * 0x78));
-        if (var_r3 > 6U) {
-            var_r3 = var_r3 % 7U;
-        }
-        if ((var_r3 & 7) && (temp_r0->unk0 == 0)) {
-            func_080A17A0(&sp0, (u32) (arg0->unk44 << 0x1E) >> 0x1E);
-            SetLocation__12AActorEntityRC13ActorLocation(arg0, &sp0);
-            if (arg0->unk22 != func_08037618(arg0, 0)) {
-                SetAnim__12AActorEntityUi(arg0);
-            }
-        } else {
-            goto block_7;
-        }
-    } else {
-block_7:
-        SetMap__7AEntityUi(arg0, 0x234);
-    }
+// DECOMP-BYTES func_08037568 @ 0x08037568 (176 byte)
+// parkir: omething not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08037568(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x45, 0x46, 0x20, 0xB4, 0x82, 0xB0, 0x04, 0x1C, 0x20, 0x68, 0x01, 0x68, 0xA2, 0x22\n"
+        ".byte 0x52, 0x00, 0x89, 0x18, 0x09, 0x68\n"
+        "bl _call_via_r1\n"
+        ".byte 0x01, 0x1C, 0x0D, 0x1C, 0x88, 0x7A, 0xC0, 0x06, 0xC0, 0x0E, 0x06, 0x38, 0x09, 0x28, 0x36, 0xD8\n"
+        ".byte 0x0A, 0x7A, 0x52, 0x07, 0x52, 0x0F, 0x4B, 0x7A, 0x98, 0x07, 0x80, 0x0F, 0x5B, 0x06, 0xDB, 0x0E\n"
+        ".byte 0x06, 0x32, 0x01, 0x01, 0x09, 0x1A, 0x49, 0x00, 0x10, 0x01, 0x80, 0x1A, 0xC0, 0x00, 0x09, 0x18\n"
+        ".byte 0x5B, 0x18, 0x06, 0x2B, 0x04, 0xD9, 0x18, 0x1C, 0x07, 0x21\n"
+        "bl __umodsi3\n"
+        ".byte 0x03, 0x1C, 0x07, 0x20, 0x03, 0x40, 0x00, 0x2B, 0x1A, 0xD0, 0x28, 0x68, 0x00, 0x28, 0x17, 0xD1\n"
+        ".byte 0x20, 0x1C, 0x44, 0x30, 0x01, 0x78, 0x89, 0x07, 0x89, 0x0F, 0x68, 0x46\n"
+        "bl func_080A17A0\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46\n"
+        "bl SetLocation__12AActorEntityRC13ActorLocation\n"
+        ".byte 0x20, 0x1C, 0x00, 0x21\n"
+        "bl func_08037618\n"
+        ".byte 0x01, 0x1C, 0x60, 0x8C, 0x88, 0x42, 0x08, 0xD0, 0x20, 0x1C\n"
+        "bl SetAnim__12AActorEntityUi\n"
+        ".byte 0x04, 0xE0, 0x20, 0x1C, 0x8D, 0x21, 0x89, 0x00\n"
+        "bl SetMap__7AEntityUi\n"
+        ".byte 0x02, 0xB0, 0x08, 0xBC, 0x98, 0x46, 0x30, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

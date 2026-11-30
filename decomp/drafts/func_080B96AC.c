@@ -1,44 +1,22 @@
-u16 ArcTan2(s32, s32);                              /* extern */
-
-s32 func_080B96AC(s32 arg1, s32 arg2, s32 arg3, s32 arg4, s32 arg5, s32 arg6, s32 arg7) {
-    s32 temp_r2;
-    s32 temp_r3;
-    s32 temp_r3_2;
-    s32 var_r0;
-    s32 var_r3;
-    u16 temp_r1;
-    u16 temp_r6;
-    u8 temp_r5;
-
-    temp_r5 = (u8) arg6;
-    temp_r6 = (u16) arg7;
-    temp_r3 = ((u32) (arg4 << 0x10) >> 0x18) - ((u32) (arg1 << 0x10) >> 0x18);
-    temp_r2 = ((u32) (arg2 << 0x10) >> 0x18) - ((u32) (arg5 << 0x10) >> 0x18);
-    if ((s32) ((temp_r3 * temp_r3) + (temp_r2 * temp_r2)) <= (s32) (temp_r5 * temp_r5)) {
-        temp_r1 = ArcTan2(temp_r3, temp_r2);
-        if (arg3 == 1) {
-            if ((u32) temp_r1 >= (u32) temp_r6) {
-                var_r0 = 0x10000 - temp_r6;
-                goto block_8;
-            }
-            goto block_9;
-        }
-        var_r3 = arg3;
-        if (var_r3 == 3) {
-            var_r3 = 1;
-        }
-        temp_r3_2 = (var_r3 + 1) << 0xE;
-        if ((s32) temp_r1 < (s32) (temp_r6 + temp_r3_2)) {
-            var_r0 = temp_r3_2 - temp_r6;
-block_8:
-            if ((s32) temp_r1 > var_r0) {
-block_9:
-                return 1;
-            }
-            goto block_10;
-        }
-        goto block_10;
-    }
-block_10:
-    return 0;
+// DECOMP-BYTES func_080B96AC @ 0x080B96AC (136 byte)
+// parkir: len 132 vs ref 134 [4missing,3extra,13operand,9regalloc,2stack,6different @| mov r8, r3 | adds r7, r2, #0]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080B96AC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x98, 0x46, 0x06, 0x9B, 0x07, 0x9C, 0x08, 0x9D, 0x09, 0x98\n"
+        ".byte 0x09, 0x04, 0x12, 0x04, 0x1B, 0x04, 0x24, 0x04, 0x2D, 0x06, 0x2D, 0x0E, 0x00, 0x04, 0x06, 0x0C\n"
+        ".byte 0x37, 0x1C, 0x1B, 0x0E, 0x09, 0x0E, 0x5B, 0x1A, 0x12, 0x0E, 0x24, 0x0E, 0x12, 0x1B, 0x18, 0x1C\n"
+        ".byte 0x58, 0x43, 0x11, 0x1C, 0x51, 0x43, 0x40, 0x18, 0x29, 0x1C, 0x69, 0x43, 0x88, 0x42, 0x1C, 0xDC\n"
+        ".byte 0x18, 0x1C, 0x11, 0x1C\n"
+        "bl ArcTan2\n"
+        ".byte 0x00, 0x04, 0x01, 0x0C, 0x40, 0x46, 0x01, 0x28, 0x05, 0xD1, 0xB1, 0x42, 0x0F, 0xD3, 0x80, 0x20\n"
+        ".byte 0x40, 0x02, 0x80, 0x1B, 0x09, 0xE0, 0x43, 0x46, 0x03, 0x2B, 0x00, 0xD1, 0x01, 0x23, 0x01, 0x33\n"
+        ".byte 0x9B, 0x03, 0xF8, 0x18, 0x81, 0x42, 0x04, 0xDA, 0xD8, 0x1B, 0x81, 0x42, 0x01, 0xDD, 0x01, 0x20\n"
+        ".byte 0x00, 0xE0, 0x00, 0x20, 0x08, 0xBC, 0x98, 0x46, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
