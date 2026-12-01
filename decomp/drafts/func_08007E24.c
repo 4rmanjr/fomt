@@ -1,5 +1,4 @@
 // DECOMP-BYTES func_08007E24 @ 0x08007E24 (132 byte)
-// parkir: omething not a structure or union
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

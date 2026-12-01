@@ -36,8 +36,8 @@
    ]
   },
   "copy": {
-   "match": 20,
-   "n": 56,
+   "match": 21,
+   "n": 65,
    "ops": [
     10,
     10,
@@ -93,6 +93,15 @@
     74,
     114,
     136,
+    204,
+    202,
+    45,
+    114,
+    136,
+    110,
+    72,
+    20,
+    74,
     204,
     202
    ]
@@ -262,7 +271,7 @@
   },
   "width-offset": {
    "match": 12,
-   "n": 20,
+   "n": 24,
    "ops": [
     23,
     23,
@@ -283,7 +292,11 @@
     1691,
     80,
     80,
-    8753
+    8753,
+    651,
+    1691,
+    570,
+    368
    ]
   },
   "zero-reload": {
@@ -328,13 +341,13 @@
   "copy": [
    {
     "examples": [
-     "func_080CD4D4",
      "func_08070C24",
      "func_0801D8CC",
      "func_0807EF14",
-     "func_08081B40"
+     "func_08081B40",
+     "func_080A17A0"
     ],
-    "hits": 20,
+    "hits": 21,
     "misses": 0,
     "text": "ada/tak ada `add rX, rY, #0` (salinan argumen atau pointer lokal): sesuaikan pemakaian variabel lokal (POLA-DIFF \u00a79.3)."
    }
@@ -421,6 +434,6 @@
    }
   ]
  },
- "updated": "2026-12-01 02:19",
+ "updated": "2026-12-01 03:59",
  "version": 1
 }

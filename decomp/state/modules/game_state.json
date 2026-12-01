@@ -1424,7 +1424,7 @@
  "func_08013F88": {
   "addr": 134299528,
   "draft_src": "manual",
-  "judged_mtime": 1796029983.2583523,
+  "judged_mtime": 1796097566.1791043,
   "module": "game_state.s",
   "note": "reloc [(22, 10, '__builtin_new'), (64, 10, '__builtin_new'), (118, 10, '_call_via_r2'), (146, 10, '_call_via_r2')] vs ref [(22, 10, '__builtin_new'), (64, 10, '__builtin_new'), (118, 10, '_call_via_r2'), (146, 10, '_call_via_r2'), (164, 2, 'vtable_unk_080E5E74'), (168, 2, 'vtable_unk_080E5C64')]",
   "ref_len": 164,
@@ -2519,7 +2519,7 @@
  "func_080171F8": {
   "addr": 134312440,
   "draft_src": "manual",
-  "judged_mtime": 1796037033.392471,
+  "judged_mtime": 1796097567.6676128,
   "module": "game_state.s",
   "note": "reloc [(28, 10, 'GetMapData'), (122, 10, 'method_0800A07C__C9FieldPlot'), (206, 10, 'GetUpgradeLevel__C9FarmHouse'), (248, 10, 'func_08017180'), (256, 2, 'gUnk_0810692C'), (260, 2, 'gUnk_08106944'), (284, 10, 'func_08017180'), (292, 2, 'gUnk_0810695C'), (296, 2, 'gUnk_08106974'), (318, 10, 'func_08017180'), (328, 10, 'GetUpgradeLevel__C4Barn'), (344, 2, 'gUnk_0810698C'), (348, 2, 'gUnk_081069A4'), (376, 10, 'func_08017180'), (384, 2, 'gUnk_081069BC'), (388, 2, 'gUnk_081069D4'), (412, 10, 'func_08017180'), (424, 10, 'GetUpgradeLevel__C4Coop'), (440, 2, 'gUnk_081069EC'), (444, 2, 'gUnk_08106A04'), (468, 10, 'func_08017180'), (476, 2, 'gUnk_08106A1C'), (480, 2, 'gUnk_08106A34'), (504, 10, 'func_08017180')] vs ref [(28, 10, 'GetMapData'), (122, 10, 'method_0800A07C__C9FieldPlot'), (206, 10, 'GetUpgradeLevel__C9FarmHouse'), (248, 10, 'func_08017180'), (256, 2, 'gUnk_0810692C'), (260, 2, 'gUnk_08106944'), (284, 10, 'func_08017180'), (292, 2, 'gUnk_0810695C'), (296, 2, 'gUnk_08106974'), (318, 10, 'func_08017180'), (328, 10, 'GetUpgradeLevel__C4Barn'), (344, 2, 'gUnk_0810698C'), (348, 2, 'gUnk_081069A4'), (376, 10, 'func_08017180'), (384, 2, 'gUnk_081069BC'), (388, 2, 'gUnk_081069D4'), (412, 10, 'func_08017180'), (424, 10, 'GetUpgradeLevel__C4Coop'), (440, 2, 'gUnk_081069EC'), (444, 2, 'gUnk_08106A04'), (468, 10, 'func_08017180'), (476, 2, 'gUnk_08106A1C'), (480, 2, 'gUnk_08106A34'), (504, 10, 'func_08017180'), (524, 2, 'gUnk_08106A4C'), (528, 2, 'gUnk_08106A64')]",
   "ref_len": 524,
@@ -2570,7 +2570,7 @@
  "func_080179CC": {
   "addr": 134314444,
   "draft_src": "manual",
-  "judged_mtime": 1796037077.3874342,
+  "judged_mtime": 1796097569.3011048,
   "module": "game_state.s",
   "note": "reloc [(36, 10, 'func_0800ED2C'), (58, 10, 'func_0801DB44'), (72, 10, 'func_08008CD0'), (94, 10, 'func_08008B6C'), (100, 10, 'func_080A45A8'), (124, 10, 'func_080A1484'), (132, 2, 'vtable_unk_080E5EC4'), (182, 10, 'func_0801D9A8'), (196, 10, '__builtin_vec_delete'), (234, 10, '_call_via_r2'), (296, 10, '_call_via_r2'), (316, 10, 'func_0803B0A8'), (350, 10, '_call_via_r2'), (394, 10, '_call_via_r2'), (420, 10, '_call_via_r2'), (442, 10, '_call_via_r2'), (464, 10, '_call_via_r2'), (486, 10, '_call_via_r2'), (494, 10, 'func_080AC85C'), (514, 10, '__builtin_delete')] vs ref [(36, 10, 'func_0800ED2C'), (58, 10, 'func_0801DB44'), (72, 10, 'func_08008CD0'), (94, 10, 'func_08008B6C'), (100, 10, 'func_080A45A8'), (124, 10, 'func_080A1484'), (132, 2, 'vtable_unk_080E5EC4'), (182, 10, 'func_0801D9A8'), (196, 10, '__builtin_vec_delete'), (234, 10, '_call_via_r2'), (296, 10, '_call_via_r2'), (316, 10, 'func_0803B0A8'), (350, 10, '_call_via_r2'), (394, 10, '_call_via_r2'), (420, 10, '_call_via_r2'), (442, 10, '_call_via_r2'), (464, 10, '_call_via_r2'), (486, 10, '_call_via_r2'), (494, 10, 'func_080AC85C'), (514, 10, '__builtin_delete'), (560, 2, 'vtable_unk_080E61A0')] [1extra @>  | movs r0, r0]",
   "ref_len": 560,

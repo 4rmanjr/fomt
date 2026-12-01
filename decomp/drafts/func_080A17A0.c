@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_080A17A0 @ 0x080A17A0 (240 byte)
-// parkir: byte +0x0: 0x30 vs ref 0x70 [75missing,75extra,6operand,13regalloc,3stack,2different @i push {r4, r5, r6, lr} | push {r4
+// parkir: blok promoted truncated (proses judge dibatalkan); perlu judge ulang
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_080179CC @ 0x080179CC (560 byte)
-// parkir: hout a cast
+// parkir: reloc [(36, 10, 'func_0800ED2C'), (58, 10, 'func_0801DB44'), (72, 10, 'func_08008CD0'), (94, 10, 'func_08008B6C'), (100,
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

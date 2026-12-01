@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_080A5DFC @ 0x080A5DFC (160 byte)
-// parkir: saved_reg_r8' undeclared (first use in this function)
+// parkir: reloc [(102, 10, '_call_via_r4')] vs ref [(102, 10, '_call_via_r4'), (160, 2, 'func_03000C2C')]
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

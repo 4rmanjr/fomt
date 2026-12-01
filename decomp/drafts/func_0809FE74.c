@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_0809FE74 @ 0x0809FE74 (440 byte)
-// parkir: t use in this function)
+// parkir: reloc [(64, 2, 'func_0809FE74'), (68, 2, 'func_0809FE74'), (72, 2, 'func_0809FE74'), (76, 2, 'func_0809FE74'), (80, 2, '
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

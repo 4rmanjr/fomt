@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_080507F8 @ 0x080507F8 (108 byte)
-// parkir: nk19' in something not a structure or union
+// parkir: reloc [(34, 10, '__umodsi3'), (48, 10, '__umodsi3'), (66, 10, 'func_080ADD5C'), (84, 10, 'func_080ADD78')] vs ref [(34, 
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

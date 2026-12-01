@@ -334,6 +334,11 @@
     "status": "OK",
     "when": "2026-12-01T01:21:12"
   },
+  "code_0803EE94.s:func_0805FF14": {
+    "detail": "stub",
+    "status": "OK",
+    "when": "2026-12-01T04:03:36"
+  },
   "code_0803EE94.s:func_08062E9C": {
     "detail": "stub",
     "status": "OK",
@@ -369,6 +374,11 @@
     "status": "OK",
     "when": "2026-12-01T01:21:45"
   },
+  "code_0803EE94.s:func_0806644C": {
+    "detail": "stub",
+    "status": "OK",
+    "when": "2026-12-01T04:03:38"
+  },
   "code_0803EE94.s:func_08068344": {
     "detail": "stub",
     "status": "OK",
@@ -388,6 +398,11 @@
     "detail": "build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:72660: use of r13 is deprecated stdin:9294: declaration of C function `void * func_08069F14(void *, void **, void *, ",
     "status": "GAGAL",
     "when": "2026-12-01T01:22:38"
+  },
+  "code_0803EE94.s:func_0806A1F4": {
+    "detail": "func_0806A1F4 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati",
+    "status": "SKIP",
+    "when": "2026-12-01T04:03:38"
   },
   "code_0803EE94.s:func_0806D948": {
     "detail": "fomt.gba: FAILED build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75276: use of r13 is deprecated sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makef",
@@ -508,6 +523,11 @@
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:74553: use of r13 is deprecated",
     "status": "OK",
     "when": "2026-11-30T08:48:46"
+  },
+  "code_0803EE94.s:func_080722DC": {
+    "detail": "stub",
+    "status": "OK",
+    "when": "2026-12-01T04:03:41"
   },
   "code_0803EE94.s:func_08075220": {
     "detail": "stub",
@@ -1409,6 +1429,11 @@
     "status": "OK",
     "when": "2026-12-01T01:34:54"
   },
+  "code_809E804.s:func_080A17A0": {
+    "detail": "stub",
+    "status": "OK",
+    "when": "2026-12-01T04:03:47"
+  },
   "code_809E804.s:func_080A1890": {
     "detail": "stub",
     "status": "OK",
@@ -1855,14 +1880,14 @@
     "when": "2026-12-01T03:53:28"
   },
   "code_809E804.s:func_080ADAFC": {
-    "detail": "fomt.gba: FAILED build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:74990: use of r13 is deprecated sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makef",
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-11-30T08:35:57"
+    "when": "2026-12-01T04:04:37"
   },
   "code_809E804.s:func_080ADC00": {
-    "detail": "fomt.gba: FAILED build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:73883: use of r13 is deprecated sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makef",
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-11-30T09:27:18"
+    "when": "2026-12-01T04:05:03"
   },
   "code_809E804.s:func_080ADCA4": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:74391: use of r13 is deprecated",
@@ -2294,6 +2319,11 @@
     "status": "OK",
     "when": "2026-12-01T01:39:29"
   },
+  "code_809E804.s:func_080C7B7C": {
+    "detail": "CP src/code_809E804.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/ac",
+    "status": "OK",
+    "when": "2026-12-01T04:05:19"
+  },
   "code_809E804.s:func_080C7BF0": {
     "detail": "stub",
     "status": "OK",
@@ -2380,9 +2410,9 @@
     "when": "2026-11-26T11:29:11"
   },
   "code_809E804.s:func_080CAC7C": {
-    "detail": "fomt.gba: FAILED build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:73353: use of r13 is deprecated sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makef",
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-11-30T10:01:10"
+    "when": "2026-12-01T04:05:45"
   },
   "code_809E804.s:func_080CAD18": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:73669: use of r13 is deprecated",
@@ -2472,7 +2502,7 @@
   "code_809E804.s:func_080CD14C": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T01:42:00"
+    "when": "2026-12-01T04:06:11"
   },
   "code_809E804.s:func_080CD4D4": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:74553: use of r13 is deprecated",
@@ -2590,9 +2620,9 @@
     "when": "2026-12-01T01:42:22"
   },
   "code_809E804.s:func_080CFFC0": {
-    "detail": "CP src/code_809E804.cc stdin: In function `void func_080CFFC0()': stdin:21993: declaration of C function `void func_080CFFC0()' conflicts with stdin:8488: previous declaration `void func_080CFFC0(int)",
-    "status": "GAGAL",
-    "when": "2026-12-01T01:43:31"
+    "detail": "CP src/code_809E804.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/ac",
+    "status": "OK",
+    "when": "2026-12-01T04:25:17"
   },
   "code_809E804.s:func_080D035C": {
     "detail": "stub",
@@ -2615,9 +2645,9 @@
     "when": "2026-12-01T01:43:45"
   },
   "code_809E804.s:func_080D0C2C": {
-    "detail": "fomt.gba: FAILED build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:72741: use of r13 is deprecated sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makef",
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-11-30T10:32:08"
+    "when": "2026-12-01T04:07:02"
   },
   "code_809E804.s:func_080D0CD4": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75061: use of r13 is deprecated",
@@ -2669,10 +2699,15 @@
     "status": "OK",
     "when": "2026-11-27T10:12:57"
   },
-  "code_809E804.s:rand": {
-    "detail": "stdin:2093: previous declaration `i32 rand(...)' here stdin: At top level: stdin:4155: declaration of C function `i32 rand(...)' conflicts with stdin:3711: previous declaration `void rand()' here make",
+  "code_809E804.s:malloc": {
+    "detail": "CC src/code_809E804_c.c CP src/code_809E804.cc stdin:23209: declaration of C function `void * malloc(int)' conflicts with stdin:22212: previous declaration `void malloc()' here make: *** [Makefile:190",
     "status": "GAGAL",
-    "when": "2026-11-30T07:47:03"
+    "when": "2026-12-01T04:07:30"
+  },
+  "code_809E804.s:rand": {
+    "detail": "stdin:7619: previous declaration `i32 rand(...)' here stdin: At top level: stdin:23527: declaration of C function `i32 rand(...)' conflicts with stdin:23083: previous declaration `void rand()' here ma",
+    "status": "GAGAL",
+    "when": "2026-12-01T04:07:57"
   },
   "code_809E804.s:sub_080A9122": {
     "detail": "sub_080A9122 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati",
@@ -3047,7 +3082,7 @@
   "code_entities.s:func_0802151C": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T01:45:13"
+    "when": "2026-12-01T04:08:30"
   },
   "code_entities.s:func_0802161C": {
     "detail": "func_0802161C sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
@@ -3089,6 +3124,11 @@
     "status": "OK",
     "when": "2026-11-30T07:14:30"
   },
+  "code_entities.s:func_080222A8": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
+    "status": "GAGAL",
+    "when": "2026-12-01T04:08:57"
+  },
   "code_entities.s:func_08022320": {
     "detail": "func_08022320 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
     "status": "SKIP",
@@ -3102,7 +3142,7 @@
   "code_entities.s:func_080223A8": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T01:45:47"
+    "when": "2026-12-01T04:09:27"
   },
   "code_entities.s:func_080224E4": {
     "detail": "stub",
@@ -3142,7 +3182,7 @@
   "code_entities.s:func_08022C18": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T01:46:48"
+    "when": "2026-12-01T04:09:55"
   },
   "code_entities.s:func_08023308": {
     "detail": "stub",
@@ -3170,14 +3210,14 @@
     "when": "2026-11-30T07:14:30"
   },
   "code_entities.s:func_08023804": {
-    "detail": "fomt.gba: FAILED build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:73106: use of r13 is deprecated sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makef",
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-11-30T10:19:54"
+    "when": "2026-12-01T04:10:22"
   },
   "code_entities.s:func_080238A8": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T01:47:14"
+    "when": "2026-12-01T04:10:51"
   },
   "code_entities.s:func_08023FB0": {
     "detail": "stub",
@@ -3352,7 +3392,7 @@
   "code_entities.s:func_08025FC4": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T01:48:39"
+    "when": "2026-12-01T04:11:15"
   },
   "code_entities.s:func_08026150": {
     "detail": "stub",
@@ -3507,7 +3547,7 @@
   "code_entities.s:func_0802B46C": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T01:50:02"
+    "when": "2026-12-01T04:11:40"
   },
   "code_entities.s:func_0802B8EC": {
     "detail": "func_0802B8EC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
@@ -3543,6 +3583,11 @@
     "detail": "func_0802BEFC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
     "status": "SKIP",
     "when": "2026-11-30T07:17:10"
+  },
+  "code_entities.s:func_0802BF2C": {
+    "detail": "CP src/code_entities.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
+    "status": "OK",
+    "when": "2026-12-01T04:11:51"
   },
   "code_entities.s:func_0802BFA0": {
     "detail": "func_0802BFA0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
@@ -3730,9 +3775,9 @@
     "when": "2026-12-01T01:50:20"
   },
   "code_entities_080320DC.s:func_08033928": {
-    "detail": "CP src/code_entities_080320DC.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtua",
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T01:51:10"
+    "when": "2026-12-01T04:12:16"
   },
   "code_entities_080320DC.s:func_08033B24": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
@@ -3740,9 +3785,9 @@
     "when": "2026-11-30T07:51:49"
   },
   "code_entities_080320DC.s:func_08034260": {
-    "detail": "build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated stdin:294: declaration of C function `i32 func_08034260(void *)' conflicts with stdin",
-    "status": "GAGAL",
-    "when": "2026-11-30T07:54:05"
+    "detail": "CP src/code_entities_080320DC.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtua",
+    "status": "OK",
+    "when": "2026-12-01T04:25:26"
   },
   "code_entities_08034CEC.s:func_08035380": {
     "detail": "stub",
@@ -3762,7 +3807,7 @@
   "code_entities_08034CEC.s:func_08036E70": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T01:51:53"
+    "when": "2026-12-01T04:12:49"
   },
   "code_entities_08034CEC.s:func_08037048": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75153: use of r13 is deprecated",
@@ -3847,7 +3892,7 @@
   "code_entities_08034CEC.s:func_08037B80": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T01:52:51"
+    "when": "2026-12-01T04:13:11"
   },
   "code_entities_08034CEC.s:func_08037D74": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:73106: use of r13 is deprecated",
@@ -3917,7 +3962,7 @@
   "code_entities_08034CEC.s:func_08039708": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T01:53:59"
+    "when": "2026-12-01T04:13:33"
   },
   "code_entities_08034CEC.s:func_080398A4": {
     "detail": "stub",
@@ -3929,10 +3974,15 @@
     "status": "OK",
     "when": "2026-12-01T01:54:07"
   },
+  "code_entities_08034CEC.s:func_08039DA8": {
+    "detail": "CP src/code_entities_08034CEC.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtua",
+    "status": "OK",
+    "when": "2026-12-01T04:13:45"
+  },
   "code_entities_08034CEC.s:func_08039E18": {
-    "detail": "fomt.gba: FAILED build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:74260: use of r13 is deprecated sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makef",
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-11-30T09:20:45"
+    "when": "2026-12-01T04:14:10"
   },
   "code_entities_08034CEC.s:func_08039E98": {
     "detail": "stub",
@@ -3985,14 +4035,14 @@
     "when": "2026-11-26T10:57:19"
   },
   "code_libc_string.s:memcmp": {
-    "detail": "agbcp.x86: warnings being treated as errors stdin: In function `void memcmp()': stdin:113: warning: declaration of `void memcmp()' stdin:113: warning: conflicts with built-in declaration `int memcmp(c",
+    "detail": "agbcp.x86: warnings being treated as errors stdin: In function `void memcmp()': stdin:146: warning: declaration of `void memcmp()' stdin:146: warning: conflicts with built-in declaration `int memcmp(c",
     "status": "GAGAL",
-    "when": "2026-11-30T07:50:02"
+    "when": "2026-12-01T04:14:22"
   },
   "code_libc_string.s:memcpy": {
-    "detail": "agbcp.x86: warnings being treated as errors stdin: In function `void memcpy()': stdin:128: warning: declaration of `void memcpy()' stdin:128: warning: conflicts with built-in declaration `void * memcp",
+    "detail": "agbcp.x86: warnings being treated as errors stdin: In function `void memcpy()': stdin:146: warning: declaration of `void memcpy()' stdin:146: warning: conflicts with built-in declaration `void * memcp",
     "status": "GAGAL",
-    "when": "2026-11-30T08:50:53"
+    "when": "2026-12-01T04:14:31"
   },
   "code_libc_string.s:memmove": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:73669: use of r13 is deprecated",
@@ -4010,9 +4060,9 @@
     "when": "2026-11-30T07:50:33"
   },
   "code_libc_string.s:strcpy": {
-    "detail": "agbcp.x86: warnings being treated as errors stdin: In function `void strcpy()': stdin:128: warning: declaration of `void strcpy()' stdin:128: warning: conflicts with built-in declaration `char * strcp",
+    "detail": "agbcp.x86: warnings being treated as errors stdin: In function `void strcpy()': stdin:146: warning: declaration of `void strcpy()' stdin:146: warning: conflicts with built-in declaration `char * strcp",
     "status": "GAGAL",
-    "when": "2026-11-30T07:50:49"
+    "when": "2026-12-01T04:14:41"
   },
   "code_libc_string.s:strlen": {
     "detail": "strlen sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_libc_string.cc (dilewati)",
@@ -5002,7 +5052,7 @@
   "game_state.s:func_08011DC4": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T01:55:41"
+    "when": "2026-12-01T04:15:08"
   },
   "game_state.s:func_080122E0": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:72741: use of r13 is deprecated",
@@ -5287,7 +5337,7 @@
   "game_state.s:func_08015E30": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T01:57:04"
+    "when": "2026-12-01T04:15:30"
   },
   "game_state.s:func_08016834": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:73187: use of r13 is deprecated",
@@ -5340,9 +5390,9 @@
     "when": "2026-12-01T01:57:05"
   },
   "game_state.s:func_080175B4": {
-    "detail": "AS src/crt0.s CP src/game_state.cc stdin:6674: declaration of C function `struct Fb7cObj * func_080175B4(void *, int, int, i32 *)' conflicts with stdin:5999: previous declaration `void func_080175B4()",
+    "detail": "AS src/crt0.s CP src/game_state.cc stdin:8957: declaration of C function `struct Fb7cObj * func_080175B4(void *, int, int, i32 *)' conflicts with stdin:6035: previous declaration `void func_080175B4()",
     "status": "GAGAL",
-    "when": "2026-12-01T01:58:12"
+    "when": "2026-12-01T04:15:44"
   },
   "game_state.s:func_08017C30": {
     "detail": "stub",
@@ -5372,7 +5422,7 @@
   "game_state.s:func_0801A8E0": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T01:59:33"
+    "when": "2026-12-01T04:16:09"
   },
   "game_state.s:func_0801C0F8": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:73187: use of r13 is deprecated",
@@ -5387,7 +5437,7 @@
   "game_state.s:func_0801C29C": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T02:00:20"
+    "when": "2026-12-01T04:16:42"
   },
   "game_state.s:func_0801C6EC": {
     "detail": "stub",
@@ -5397,7 +5447,7 @@
   "game_state.s:func_0801C874": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T02:01:39"
+    "when": "2026-12-01T04:17:11"
   },
   "game_state.s:func_0801CCE4": {
     "detail": "stub",
@@ -5407,7 +5457,7 @@
   "game_state.s:func_0801CDBC": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T02:02:45"
+    "when": "2026-12-01T04:17:44"
   },
   "game_state.s:func_0801D104": {
     "detail": "stub",
@@ -5417,7 +5467,7 @@
   "game_state.s:func_0801D6AC": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T02:03:54"
+    "when": "2026-12-01T04:18:17"
   },
   "game_state.s:func_0801D8CC": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:74391: use of r13 is deprecated",
@@ -5447,7 +5497,7 @@
   "game_state.s:func_0801DEB4": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T02:04:53"
+    "when": "2026-12-01T04:18:41"
   },
   "game_state.s:func_0801E67C": {
     "detail": "stub",
@@ -5495,9 +5545,9 @@
     "when": "2026-12-01T03:53:44"
   },
   "hardware.s:func_0800745C": {
-    "detail": "build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated stdin:317: declaration of C function `i32 func_0800745C(void *, int)' conflicts with ",
-    "status": "GAGAL",
-    "when": "2026-11-30T07:53:15"
+    "detail": "CP src/hardware.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/actor.",
+    "status": "OK",
+    "when": "2026-12-01T04:25:36"
   },
   "hardware.s:func_080074C0": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
@@ -5532,7 +5582,7 @@
   "hardware.s:func_08007874": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T02:06:27"
+    "when": "2026-12-01T04:19:13"
   },
   "hardware.s:func_080079E8": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75307: use of r13 is deprecated",
@@ -5632,7 +5682,7 @@
   "hardware.s:func_08008574": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: FAILED sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1",
     "status": "GAGAL",
-    "when": "2026-12-01T02:07:17"
+    "when": "2026-12-01T04:19:37"
   },
   "hardware.s:func_080086BC": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75384: use of r13 is deprecated",
@@ -5645,9 +5695,9 @@
     "when": "2026-12-01T02:07:25"
   },
   "intro_scene.s:func_08000D64": {
-    "detail": "AS src/crt0.s CP src/intro_scene.cc stdin:357: declaration of C function `void func_08000D64(void *, int)' conflicts with stdin:173: previous declaration `void func_08000D64()' here make: *** [Makefil",
-    "status": "GAGAL",
-    "when": "2026-12-01T02:07:48"
+    "detail": "CP src/intro_scene.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/act",
+    "status": "OK",
+    "when": "2026-12-01T04:25:45"
   },
   "intro_scene.s:func_08000E1C": {
     "detail": "stub",
@@ -5720,9 +5770,9 @@
     "when": "2026-12-01T02:08:19"
   },
   "new_game.s:func_08005B68": {
-    "detail": "AS src/crt0.s CP src/new_game.cc stdin:1437: declaration of C function `void func_08005B68(void *, int)' conflicts with stdin:1201: previous declaration `void func_08005B68()' here make: *** [Makefile",
-    "status": "GAGAL",
-    "when": "2026-12-01T02:08:44"
+    "detail": "CP src/new_game.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/actor.",
+    "status": "OK",
+    "when": "2026-12-01T04:25:55"
   },
   "new_game.s:func_08005CDC": {
     "detail": "stub",
@@ -5743,6 +5793,11 @@
     "detail": "stub",
     "status": "OK",
     "when": "2026-12-01T02:08:52"
+  },
+  "new_game.s:func_080068CC": {
+    "detail": "stub",
+    "status": "OK",
+    "when": "2026-12-01T04:03:47"
   },
   "new_game.s:func_080069F4": {
     "detail": "stub",

@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_080171F8 @ 0x080171F8 (524 byte)
-// parkir: or union
+// parkir: reloc [(28, 10, 'GetMapData'), (122, 10, 'method_0800A07C__C9FieldPlot'), (206, 10, 'GetUpgradeLevel__C9FarmHouse'), (24
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

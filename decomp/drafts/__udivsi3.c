@@ -1,5 +1,5 @@
 // DECOMP-BYTES __udivsi3 @ 0x080D0EDA (116 byte)
-// parkir: no draft (m2c gagal; tulis manual)
+// parkir: reloc [(4, 2, '__divsi3'), (8, 2, 'func_080D0EC0')] vs ref [(4, 103, '__divsi3'), (8, 103, 'func_080D0EC0')] [1operand,3
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

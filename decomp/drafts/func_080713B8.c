@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_080713B8 @ 0x080713B8 (3860 byte)
-// parkir: p/logs/judge_func_080713B8/opencode/func.c:1300: warning: passing arg 1 of `func_0804E9F4' makes integer from pointer wi
+// parkir: reloc [(22, 10, 'func_08070C24'), (64, 10, 'func_0804E8F0'), (70, 10, 'func_08008910'), (86, 10, 'func_08008F0C'), (216,
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

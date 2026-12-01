@@ -477,14 +477,14 @@
  "func_080068CC": {
   "addr": 134244556,
   "draft_src": "manual",
-  "judged_mtime": 0,
+  "judged_mtime": 1796097570.5513186,
   "module": "new_game.s",
-  "note": "blok promoted truncated (proses judge dibatalkan); perlu judge ulang",
+  "note": "",
   "promoted_to": "decomp/promoted/new_game.cc",
   "ref_len": 296,
   "sanitize_v": 4,
   "size": 3054,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080069F4": {

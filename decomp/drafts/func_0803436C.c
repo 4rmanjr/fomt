@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_0803436C @ 0x0803436C (1491 byte)
-// parkir: uest for member `unk9' in something not a structure or union
+// parkir: len 1492 vs ref 1486 [3extra @>  | movs r0, r0]
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

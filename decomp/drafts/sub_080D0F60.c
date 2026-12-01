@@ -1,5 +1,5 @@
 // DECOMP-BYTES sub_080D0F60 @ 0x080D0F60 (124 byte)
-// parkir: m2c gagal; tulis manual
+// parkir: reloc [(118, 2, 'sub_080D0FDC')] vs ref [(118, 103, 'sub_080D0FDC')] [2different @| bne #<sub_080D0FDC> | movs r0, r0 <s
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

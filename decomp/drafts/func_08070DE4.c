@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_08070DE4 @ 0x08070DE4 (1476 byte)
-// parkir: omp/logs/judge_func_08070DE4/opencode/func.c:490: warning: passing arg 2 of `func_0804EDB4' makes integer from pointer w
+// parkir: reloc [(24, 10, 'func_08070C24'), (64, 10, 'func_0804E8F0'), (72, 10, 'func_08008910'), (86, 10, 'func_08008F0C'), (132,
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

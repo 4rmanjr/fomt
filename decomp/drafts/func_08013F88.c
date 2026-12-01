@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_08013F88 @ 0x08013F88 (164 byte)
-// parkir: re or union
+// parkir: reloc [(22, 10, '__builtin_new'), (64, 10, '__builtin_new'), (118, 10, '_call_via_r2'), (146, 10, '_call_via_r2')] vs re
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

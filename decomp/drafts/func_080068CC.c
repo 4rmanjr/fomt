@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_080068CC @ 0x080068CC (296 byte)
-// parkir: len 306 vs ref 294 [37missing,46extra,22operand,42regalloc,1stack,11different @i push {r4, r5, r6, r7, lr} | push {r4, r
+// parkir: blok promoted truncated (proses judge dibatalkan); perlu judge ulang
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

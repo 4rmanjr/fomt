@@ -64,9 +64,9 @@
  "func_080202A0": {
   "addr": 134349472,
   "draft_src": "manual",
-  "judged_mtime": 0,
+  "judged_mtime": 1796097326.5490398,
   "module": "code_entities.s",
-  "note": "blok promoted hilang saat rollback batch; judge ulang",
+  "note": "no ref symbol",
   "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 36,
   "sanitize_v": 4,

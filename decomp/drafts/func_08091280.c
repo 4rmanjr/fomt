@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_08091280 @ 0x08091280 (300 byte)
-// parkir: byte +0x2: 0x83 vs ref 0x4f [51missing,54extra,12operand,24regalloc,3different @< push {r4, r5, r6, r7, lr} | ]
+// parkir: reloc [(54, 10, 'func_080CE184'), (62, 10, 'GetToolAt__8RucksackUi'), (66, 10, 'IsEmpty__C9ToolStack'), (84, 10, 'IsEmpt
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_0803A394 @ 0x0803A394 (1023 byte)
-// parkir: dge_func_0803A394/opencode/func.c:210: structure has no member named `unk1'
+// parkir: reloc [(48, 10, 'func_080AB788'), (80, 2, 'gUnk_080F1904'), (84, 2, 'gUnk_080F18D2'), (222, 10, 'func_080AB788'), (242, 
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

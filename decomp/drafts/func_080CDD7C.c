@@ -1,5 +1,4 @@
 // DECOMP-BYTES func_080CDD7C @ 0x080CDD7C (88 byte)
-// parkir: byte +0x5: 0x22 vs ref 0x23 [8regalloc @r movs r3, #0xa | movs r2, #0xa]
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
