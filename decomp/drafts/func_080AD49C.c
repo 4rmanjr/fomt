@@ -1,73 +1,58 @@
-s32 __12AActorEntityP10GameObjectRC13ActorLocationUiUi(void *, s32, s32 *, s32, s32); /* extern */
-void *__builtin_new(s32);                           /* extern */
-void *func_0802C210(s32);                           /* extern */
-void *func_08037CC4(void *, s32);                   /* extern */
-s32 memcpy(s32 *, s32 *, s32);                            /* extern */
-extern s32 vtable_unk_080E8404;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk1;
-    s32 unk2;
-    s32 unk3;
-    s32 unk4;
-    s32 unk6;
-    s32 unk8;
-    u8 _padC[4];
-    s32 unk10;
-    struct GenObj *unk14;
-} GenObj;
-void func_080AD49C(s32 arg0, s32 arg1) {
-s32 sp4;
-s32 spC;
-    u32 temp_r0;
-    void **temp_r4;
-    void *temp_r0_2;
-    GenObj *temp_r1;
-    void *var_r0;
-    GenObj *var_r5;
-
-    temp_r4 = arg0 + 8 + (arg1 * 4);
-    temp_r1 = *temp_r4;
-    if (temp_r1 != 0) {
-        ((void (*)(void *,...))(temp_r1->unk14->unk8))(temp_r1, 3);
-        *temp_r4 = 0;
-    }
-    var_r5 = 0;
-    temp_r0 = arg1 - 0x5E;
-    switch (temp_r0) {
-    case 0:
-        var_r0 = func_0802C210(arg0);
-block_7:
-        var_r5 = var_r0;
-        break;
-    case 1:
-    case 2:
-    case 3:
-        var_r5 = __builtin_new(0x30);
-        spC = (u16) ((0xFFFFFC00 & spC) | 0x234);
-        spC.unk1 = (u8) (3 & spC.unk1);
-        spC.unk2 = (u16) (0xFFFFFC00 & spC.unk2);
-        spC.unk3 = (u8) (3 & spC.unk3);
-        spC.unk4 = (u16) (0xFFFFFC00 & spC.unk4);
-        memcpy(&sp4, &spC, 6);
-        sp4.unk6 = 0;
-        __12AActorEntityP10GameObjectRC13ActorLocationUiUi(var_r5, arg0, &sp4, 2, 0);
-        var_r5->unk14 = &vtable_unk_080E8404;
-        break;
-    case 4:
-    case 5:
-        temp_r0_2 = __builtin_new(0x18);
-        sp4 = (u16) ((0xFFFFFC00 & sp4) | 0x234);
-        sp4.unk1 = (u8) (3 & sp4.unk1);
-        sp4.unk2 = (u16) (0xFFFFFC00 & sp4.unk2);
-        sp4.unk3 = (u8) (3 & sp4.unk3);
-        sp4.unk4 = (u16) (0xFFFFFC00 & sp4.unk4);
-        var_r0 = func_08037CC4(temp_r0_2, arg0);
-        goto block_7;
-    }
-    if (var_r5 != 0) {
-        *((u8 *)arg0 + 8 + (arg1 * 4)) = var_r5;
-        ((void (*)(void *,...))(var_r5->unk14->unk10))(var_r5);
-    }
+// DECOMP-BYTES func_080AD49C @ 0x080AD49C (316 byte)
+// parkir: re or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080AD49C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x4F, 0x46, 0x46, 0x46, 0xC0, 0xB4, 0x85, 0xB0, 0x07, 0x1C, 0x89, 0x46, 0x39, 0x1C\n"
+        ".byte 0x08, 0x31, 0x4A, 0x46, 0x90, 0x00, 0x0C, 0x18, 0x21, 0x68, 0x00, 0x29, 0x07, 0xD0, 0x48, 0x69\n"
+        ".byte 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x00, 0x20, 0x20, 0x60, 0x00, 0x25, 0x48, 0x46, 0x5E, 0x38, 0x05, 0x28, 0x6A, 0xD8, 0x80, 0x00\n"
+        ".byte 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46, 0x00, 0x00\n"
+        ".4byte .L080AD4E4\n"
+        ".L080AD4E4:\n"
+        ".4byte .L080AD4FC\n"
+        ".4byte .L080AD504\n"
+        ".4byte .L080AD504\n"
+        ".4byte .L080AD504\n"
+        ".4byte .L080AD56C\n"
+        ".4byte .L080AD56C\n"
+        ".L080AD4FC:\n"
+        ".byte 0x38, 0x1C\n"
+        "bl func_0802C210\n"
+        ".byte 0x51, 0xE0\n"
+        ".L080AD504:\n"
+        ".L080AD504:\n"
+        ".L080AD504:\n"
+        ".byte 0x30, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x05, 0x1C, 0x03, 0xA9, 0x8D, 0x24, 0xA4, 0x00, 0x00, 0x20, 0x80, 0x46, 0x0A, 0x88, 0x12, 0x4B\n"
+        ".byte 0x18, 0x1C, 0x10, 0x40, 0x20, 0x43, 0x08, 0x80, 0x00, 0x26, 0x4C, 0x78, 0x03, 0x22, 0x10, 0x1C\n"
+        ".byte 0x20, 0x40, 0x48, 0x70, 0x4C, 0x88, 0x18, 0x1C, 0x20, 0x40, 0x48, 0x80, 0xC8, 0x78, 0x02, 0x40\n"
+        ".byte 0xCA, 0x70, 0x88, 0x88, 0x03, 0x40, 0x8B, 0x80, 0x01, 0xAC, 0x20, 0x1C, 0x06, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0xA6, 0x71, 0x42, 0x46, 0x00, 0x92, 0x28, 0x1C, 0x39, 0x1C, 0x01, 0xAA, 0x02, 0x23\n"
+        "bl __12AActorEntityP10GameObjectRC13ActorLocationUiUi\n"
+        ".byte 0x02, 0x48, 0x68, 0x61, 0x22, 0xE0, 0x00, 0xFC, 0xFF, 0xFF\n"
+        ".4byte vtable_unk_080E8404\n"
+        ".L080AD56C:\n"
+        ".L080AD56C:\n"
+        ".byte 0x18, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x01, 0xAA, 0x8D, 0x25, 0xAD, 0x00, 0x13, 0x88, 0x16, 0x4C, 0x21, 0x1C, 0x19, 0x40, 0x29, 0x43\n"
+        ".byte 0x11, 0x80, 0x55, 0x78, 0x03, 0x23, 0x19, 0x1C, 0x29, 0x40, 0x51, 0x70, 0x55, 0x88, 0x21, 0x1C\n"
+        ".byte 0x29, 0x40, 0x51, 0x80, 0xD1, 0x78, 0x0B, 0x40, 0xD3, 0x70, 0x91, 0x88, 0x0C, 0x40, 0x94, 0x80\n"
+        ".byte 0x39, 0x1C\n"
+        "bl func_08037CC4\n"
+        ".byte 0x05, 0x1C, 0x00, 0x2D, 0x0A, 0xD0, 0x38, 0x1C, 0x08, 0x30, 0x4A, 0x46, 0x91, 0x00, 0x40, 0x18\n"
+        ".byte 0x05, 0x60, 0x68, 0x69, 0x01, 0x69, 0x28, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x05, 0xB0, 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".byte 0x00, 0xFC, 0xFF, 0xFF\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

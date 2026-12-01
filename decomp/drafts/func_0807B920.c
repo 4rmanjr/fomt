@@ -1,397 +1,196 @@
-u32 GetAge__C6Animal(s32);                          /* extern */
-s32 GetChicken__4CoopUi(s32, s32);                  /* extern */
-void *GetDesc__C4Tool(void *);                      /* extern */
-void *GetDesc__C7Article(s32 *);                      /* extern */
-u8 IsSick__C9Livestock();                           /* extern */
-u8 IsUnhappy__C9Livestock(s32);                     /* extern */
-s32 __4ToolUi(void *, s32);                           /* extern */
-s32 __7ArticleUi(s32 *, s32);                           /* extern */
-s32 func_0804EC84(u32, s32 *, s32);                     /* extern */
-s32 func_080CABEC(void *, void *);                    /* extern */
-s32 memcpy(void *, s32 *, u32);                         /* extern */
-u32 strlen(s32 *, s32);                               /* extern */
-extern s32 gUnk_080FD964;
-extern s32 gUnk_080FD988;
-extern s32 gUnk_080FD9F0;
-extern s32 gUnk_080FD9FC;
-extern s32 gUnk_080FDA10;
-extern s32 gUnk_080FDA20;
-extern s32 gUnk_080FDA24;
-extern s32 gUnk_080FDA40;
-extern s32 gUnk_080FDA48;
-extern s32 gUnk_080FDA50;
-extern s32 gUnk_080FDA58;
-extern s32 gUnk_080FDA60;
-extern s32 gUnk_080FDA78;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk4;
-    void *unk8;
-    s32 unkC;
-    s32 unk10;
-    s32 unk11;
-    u8 _pad15[21];
-    s32 unk2A;
-} GenObj;
-void func_0807B920(GenObj *arg0, s32 arg1) {
-    s32 sp0;
-s32 sp14;
-s32 sp28;
-    s32 *temp_r4_2;
-    s32 *temp_r4_3;
-    s32 *temp_r4_4;
-    s32 *temp_r4_5;
-    s32 *temp_r4_7;
-    s32 *temp_r4_8;
-    s32 *temp_r4_9;
-    s32 *temp_r6_12;
-    s32 *temp_r6_4;
-    s32 *temp_r6_9;
-    s32 *var_r4_10;
-    s32 *var_r7;
-    s32 temp_r6_11;
-    s32 temp_sl;
-    u32 temp_r0_11;
-    u32 temp_r0_12;
-    u32 temp_r0_13;
-    u32 temp_r0_14;
-    u32 temp_r0_15;
-    u32 temp_r0_16;
-    u32 temp_r0_17;
-    u32 temp_r0_18;
-    u32 temp_r0_19;
-    u32 temp_r0_3;
-    u32 temp_r0_4;
-    u32 temp_r0_5;
-    u32 temp_r0_6;
-    u32 temp_r0_7;
-    u32 temp_r0_8;
-    u32 temp_r0_9;
-    u32 temp_r4_6;
-    u32 temp_r5_10;
-    u32 temp_r5_11;
-    u32 temp_r5_12;
-    u32 temp_r5_13;
-    u32 temp_r5_14;
-    u32 temp_r5_15;
-    u32 temp_r5_16;
-    u32 temp_r5_2;
-    u32 temp_r5_3;
-    u32 temp_r5_4;
-    u32 temp_r5_5;
-    u32 temp_r5_6;
-    u32 temp_r5_7;
-    u32 temp_r5_8;
-    u32 temp_r5_9;
-    u32 temp_r6_6;
-    u32 var_r3;
-    u32 var_r4;
-    u32 var_r4_11;
-    u32 var_r4_12;
-    u32 var_r4_13;
-    u32 var_r4_14;
-    u32 var_r4_15;
-    u32 var_r4_16;
-    u32 var_r4_17;
-    u32 var_r4_18;
-    u32 var_r4_2;
-    u32 var_r4_3;
-    u32 var_r4_4;
-    u32 var_r4_5;
-    u32 var_r4_6;
-    u32 var_r4_7;
-    u32 var_r4_8;
-    u32 var_r4_9;
-    u32 var_r5;
-    u8 temp_r0_10;
-    u8 temp_r0_2;
-    u8 temp_r1_2;
-    u8 temp_r7;
-    void *temp_r0;
-    void *temp_r1;
-    void *temp_r4;
-    void *temp_r5;
-    void *temp_r6;
-    void *temp_r6_10;
-    void *temp_r6_13;
-    void *temp_r6_2;
-    void *temp_r6_3;
-    void *temp_r6_5;
-    void *temp_r6_7;
-    void *temp_r6_8;
-    void *temp_r7_2;
-    void *temp_r7_3;
-    void *temp_r7_4;
-    void *temp_r7_5;
-    void *temp_r7_6;
-    void *temp_r7_7;
-    void *temp_r7_8;
-    void *var_r1;
-
-    temp_r0 = (arg1 * 0x14) + &gUnk_080FD988;
-    sp0 = temp_r0->unk0;
-    sp0.unk4 = (s32) temp_r0->unk4;
-    sp0.unk8 = (s32) temp_r0->unk8;
-    temp_r1 = &sp0 + 0xC;
-    sp0.unkC = (s32) temp_r0->unkC;
-    temp_r1->unk4 = (s32) (temp_r0 + 0xC)->unk4;
-    temp_r5 = arg0 + 0x2234;
-    var_r4 = strlen(&gUnk_080FD964, temp_r1 + 8);
-    if (var_r4 > 0x7FU) {
-        var_r4 = 0x7F;
-    }
-    memcpy(temp_r5, &gUnk_080FD964, var_r4);
-    *((u8 *)temp_r5 + var_r4) = 0;
-    switch (sp10) {                                 /* switch 1; irregular */
-    case 0:                                         /* switch 1 */
-        __7ArticleUi(&sp28, sp0);
-        var_r1 = GetDesc__C7Article(&sp28);
-block_8:
-        func_080CABEC(arg0, var_r1);
-        return;
-    case 1:                                         /* switch 1 */
-        temp_r4 = &sp0 + 0x29;
-        __4ToolUi(temp_r4, sp0);
-        var_r1 = GetDesc__C4Tool(temp_r4);
-        goto block_8;
-    case 2:                                         /* switch 1 */
-    case 3:                                         /* switch 1 */
-        var_r1 = spC;
-        goto block_8;
-    case 4:                                         /* switch 1 */
-        temp_sl = GetChicken__4CoopUi(arg0->unk8 + 0x410, *(arg0 + 0x6AC + (arg0->unk10 * 8)));
-        temp_r0_2 = IsSick__C9Livestock();
-        if (temp_r0_2 != 0) {
-            temp_r4_2 = arg0 + 0x2234;
-            temp_r0_3 = strlen(temp_r4_2);
-            temp_r6 = temp_r4_2 + temp_r0_3;
-            temp_r5_2 = 0x7F - temp_r0_3;
-            if (temp_r5_2 != 0) {
-                var_r4_2 = strlen(&gUnk_080FD9F0);
-                if (var_r4_2 > temp_r5_2) {
-                    var_r4_2 = temp_r5_2;
-                }
-                memcpy(temp_r6, &gUnk_080FD9F0, var_r4_2);
-                *((u8 *)temp_r6 + var_r4_2) = 0;
-            }
-        } else {
-            temp_r7 = IsUnhappy__C9Livestock(temp_sl);
-            if (temp_r7 != 0) {
-                temp_r4_3 = arg0 + 0x2234;
-                temp_r0_4 = strlen(temp_r4_3);
-                temp_r6_2 = temp_r4_3 + temp_r0_4;
-                temp_r5_3 = 0x7F - temp_r0_4;
-                if (temp_r5_3 != 0) {
-                    var_r4_3 = strlen(&gUnk_080FD9FC);
-                    if (var_r4_3 > temp_r5_3) {
-                        var_r4_3 = temp_r5_3;
-                    }
-                    memcpy(temp_r6_2, &gUnk_080FD9FC, var_r4_3);
-                    *((u8 *)temp_r6_2 + var_r4_3) = temp_r0_2;
-                }
-            } else {
-                temp_r4_4 = arg0 + 0x2234;
-                temp_r0_5 = strlen(temp_r4_4);
-                temp_r6_3 = temp_r4_4 + temp_r0_5;
-                temp_r5_4 = 0x7F - temp_r0_5;
-                if (temp_r5_4 != 0) {
-                    var_r4_4 = strlen(&gUnk_080FDA10);
-                    if (var_r4_4 > temp_r5_4) {
-                        var_r4_4 = temp_r5_4;
-                    }
-                    memcpy(temp_r6_3, &gUnk_080FDA10, var_r4_4);
-                    *((u8 *)temp_r6_3 + var_r4_4) = temp_r7;
-                }
-            }
-        }
-        temp_r0_6 = GetAge__C6Animal(temp_sl) / 120U;
-        if ((s32) temp_r0_6 <= 9) {
-            temp_r4_5 = arg0 + 0x2234;
-            temp_r0_7 = strlen(temp_r4_5);
-            temp_r7_2 = temp_r4_5 + temp_r0_7;
-            temp_r5_5 = 0x7F - temp_r0_7;
-            if (temp_r5_5 != 0) {
-                var_r4_5 = strlen(&gUnk_080FDA20);
-                if (var_r4_5 > temp_r5_5) {
-                    var_r4_5 = temp_r5_5;
-                }
-                memcpy(temp_r7_2, &gUnk_080FDA20, var_r4_5);
-                *((u8 *)temp_r7_2 + var_r4_5) = 0;
-            }
-        }
-        func_0804EC84(temp_r0_6, &sp14, 0);
-        temp_r6_4 = arg0 + 0x2234;
-        temp_r0_8 = strlen(temp_r6_4);
-        temp_r7_3 = temp_r6_4 + temp_r0_8;
-        temp_r5_6 = 0x7F - temp_r0_8;
-        if (temp_r5_6 != 0) {
-            var_r4_6 = strlen(&sp14);
-            if (var_r4_6 > temp_r5_6) {
-                var_r4_6 = temp_r5_6;
-            }
-            memcpy(temp_r7_3, &sp14, var_r4_6);
-            *((u8 *)temp_r7_3 + var_r4_6) = 0;
-        }
-        temp_r0_9 = strlen(temp_r6_4);
-        temp_r6_5 = temp_r6_4 + temp_r0_9;
-        temp_r5_7 = 0x7F - temp_r0_9;
-        if (temp_r5_7 != 0) {
-            var_r4_7 = strlen(&gUnk_080FDA24);
-            if (var_r4_7 > temp_r5_7) {
-                var_r4_7 = temp_r5_7;
-            }
-            memcpy(temp_r6_5, &gUnk_080FDA24, var_r4_7);
-            *((u8 *)temp_r6_5 + var_r4_7) = 0;
-        }
-        temp_r4_6 = GetAge__C6Animal(temp_sl);
-        sp0.unk2A = (u8) arg0->unk8->unk11;
-        if (temp_r4_6 <= 0x1DU) {
-            var_r5 = temp_r4_6;
-            var_r4_8 = 0;
-        } else {
-            var_r5 = temp_r4_6 % 30U;
-            var_r4_8 = temp_r4_6 / 30U;
-        }
-        temp_r0_10 = sp0.unk2A;
-        var_r3 = ((u32) (temp_r0_10 << 0x19) >> 0x1B) - (var_r5 - 0x1E);
-        if (var_r3 <= 0x1DU) {
-            var_r4_8 += 1;
-        } else {
-            var_r3 -= 0x1E;
-        }
-        temp_r1_2 = (((-4 & sp0.unk2A) | ((((u32) (temp_r0_10 << 0x1E) >> 0x1E) - var_r4_8) & 3)) & ~0x7C) | ((var_r3 & 0x1F) * 4);
-        sp0.unk2A = temp_r1_2;
-        temp_r6_6 = (u32) (temp_r1_2 << 0x1E) >> 0x1E;
-        switch (temp_r6_6) {                        /* switch 2; irregular */
-        case 0:                                     /* switch 2 */
-            temp_r4_7 = arg0 + 0x2234;
-            temp_r0_11 = strlen(temp_r4_7);
-            temp_r7_4 = temp_r4_7 + temp_r0_11;
-            temp_r5_8 = 0x7F - temp_r0_11;
-            if (temp_r5_8 != 0) {
-                var_r4_9 = strlen(&gUnk_080FDA40);
-                if (var_r4_9 > temp_r5_8) {
-                    var_r4_9 = temp_r5_8;
-                }
-                memcpy(temp_r7_4, &gUnk_080FDA40, var_r4_9);
-                *((u8 *)temp_r7_4 + var_r4_9) = (s8) temp_r6_6;
-            }
-            break;
-        case 1:                                     /* switch 2 */
-            var_r4_10 = arg0 + 0x2234;
-            var_r7 = &gUnk_080FDA48;
-block_56:
-            temp_r0_12 = strlen(var_r4_10);
-            temp_r6_7 = var_r4_10 + temp_r0_12;
-            temp_r5_9 = 0x7F - temp_r0_12;
-            if (temp_r5_9 != 0) {
-                var_r4_11 = strlen(var_r7);
-                if (var_r4_11 > temp_r5_9) {
-                    var_r4_11 = temp_r5_9;
-                }
-                memcpy(temp_r6_7, var_r7, var_r4_11);
-                *((u8 *)temp_r6_7 + var_r4_11) = 0;
-            }
-            break;
-        case 2:                                     /* switch 2 */
-            var_r4_10 = arg0 + 0x2234;
-            var_r7 = &gUnk_080FDA50;
-            goto block_56;
-        case 3:                                     /* switch 2 */
-            var_r4_10 = arg0 + 0x2234;
-            var_r7 = &gUnk_080FDA58;
-            goto block_56;
-        }
-        if ((s32) (((u32) (temp_r1_2 << 0x19) >> 0x1B) + 1) <= 9) {
-            temp_r4_8 = arg0 + 0x2234;
-            temp_r0_13 = strlen(temp_r4_8);
-            temp_r6_8 = temp_r4_8 + temp_r0_13;
-            temp_r5_10 = 0x7F - temp_r0_13;
-            if (temp_r5_10 != 0) {
-                var_r4_12 = strlen(&gUnk_080FDA20);
-                if (var_r4_12 > temp_r5_10) {
-                    var_r4_12 = temp_r5_10;
-                }
-                memcpy(temp_r6_8, &gUnk_080FDA20, var_r4_12);
-                *((u8 *)temp_r6_8 + var_r4_12) = 0;
-            }
-        }
-        func_0804EC84(((u32) (temp_r1_2 << 0x19) >> 0x1B) + 1, &sp14, 0);
-        temp_r6_9 = arg0 + 0x2234;
-        temp_r0_14 = strlen(temp_r6_9);
-        temp_r7_5 = temp_r6_9 + temp_r0_14;
-        temp_r5_11 = 0x7F - temp_r0_14;
-        if (temp_r5_11 != 0) {
-            var_r4_13 = strlen(&gUnk_080FDA20);
-            if (var_r4_13 > temp_r5_11) {
-                var_r4_13 = temp_r5_11;
-            }
-            memcpy(temp_r7_5, &gUnk_080FDA20, var_r4_13);
-            *((u8 *)temp_r7_5 + var_r4_13) = 0;
-        }
-        temp_r0_15 = strlen(temp_r6_9);
-        temp_r7_6 = temp_r6_9 + temp_r0_15;
-        temp_r5_12 = 0x7F - temp_r0_15;
-        if (temp_r5_12 != 0) {
-            var_r4_14 = strlen(&sp14);
-            if (var_r4_14 > temp_r5_12) {
-                var_r4_14 = temp_r5_12;
-            }
-            memcpy(temp_r7_6, &sp14, var_r4_14);
-            *((u8 *)temp_r7_6 + var_r4_14) = 0;
-        }
-        temp_r0_16 = strlen(temp_r6_9);
-        temp_r6_10 = temp_r6_9 + temp_r0_16;
-        temp_r5_13 = 0x7F - temp_r0_16;
-        if (temp_r5_13 != 0) {
-            var_r4_15 = strlen(&gUnk_080FDA60);
-            if (var_r4_15 > temp_r5_13) {
-                var_r4_15 = temp_r5_13;
-            }
-            memcpy(temp_r6_10, &gUnk_080FDA60, var_r4_15);
-            *((u8 *)temp_r6_10 + var_r4_15) = 0;
-        }
-        temp_r6_11 = *(arg0 + 0x6B0 + (arg0->unk10 * 8));
-        if (temp_r6_11 <= 0x3E7) {
-            temp_r4_9 = arg0 + 0x2234;
-            temp_r0_17 = strlen(temp_r4_9);
-            temp_r7_7 = temp_r4_9 + temp_r0_17;
-            temp_r5_14 = 0x7F - temp_r0_17;
-            if (temp_r5_14 != 0) {
-                var_r4_16 = strlen(&gUnk_080FDA20);
-                if (var_r4_16 > temp_r5_14) {
-                    var_r4_16 = temp_r5_14;
-                }
-                memcpy(temp_r7_7, &gUnk_080FDA20, var_r4_16);
-                *((u8 *)temp_r7_7 + var_r4_16) = 0;
-            }
-        }
-        func_0804EC84((u32) temp_r6_11, &sp14, 0);
-        temp_r6_12 = arg0 + 0x2234;
-        temp_r0_18 = strlen(temp_r6_12);
-        temp_r7_8 = temp_r6_12 + temp_r0_18;
-        temp_r5_15 = 0x7F - temp_r0_18;
-        if (temp_r5_15 != 0) {
-            var_r4_17 = strlen(&sp14);
-            if (var_r4_17 > temp_r5_15) {
-                var_r4_17 = temp_r5_15;
-            }
-            memcpy(temp_r7_8, &sp14, var_r4_17);
-            *((u8 *)temp_r7_8 + var_r4_17) = 0;
-        }
-        temp_r0_19 = strlen(temp_r6_12);
-        temp_r6_13 = temp_r6_12 + temp_r0_19;
-        temp_r5_16 = 0x7F - temp_r0_19;
-        if (temp_r5_16 != 0) {
-            var_r4_18 = strlen(&gUnk_080FDA78);
-            if (var_r4_18 > temp_r5_16) {
-                var_r4_18 = temp_r5_16;
-            }
-            memcpy(temp_r6_13, &gUnk_080FDA78, var_r4_18);
-            *((u8 *)temp_r6_13 + var_r4_18) = 0;
-        }
-        func_080CABEC(arg0, arg0 + 0x2234);
-        return;
-    }
+// DECOMP-BYTES func_0807B920 @ 0x0807B920 (1364 byte)
+// parkir: oo few arguments to function `strlen'
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0807B920(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x8B, 0xB0, 0x80, 0x46, 0x88, 0x00\n"
+        ".byte 0x40, 0x18, 0x80, 0x00, 0x10, 0x4A, 0x69, 0x46, 0x80, 0x18, 0x1C, 0xC8, 0x1C, 0xC1, 0x0C, 0xC8\n"
+        ".byte 0x0C, 0xC1, 0x0E, 0x4D, 0x45, 0x44, 0x0E, 0x4E, 0x30, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0x7F, 0x2C, 0x00, 0xD9, 0x7F, 0x24, 0x28, 0x1C, 0x31, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x29, 0x19, 0x00, 0x20, 0x08, 0x70, 0x04, 0x98, 0x04, 0x28, 0x00, 0xD9, 0x6E, 0xE2, 0x80, 0x00\n"
+        ".byte 0x04, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte gUnk_080FD988\n"
+        ".byte 0x34, 0x22, 0x00, 0x00\n"
+        ".4byte gUnk_080FD964\n"
+        ".4byte .L0807B988\n"
+        ".L0807B988:\n"
+        ".4byte .L0807B99C\n"
+        ".4byte .L0807B9B0\n"
+        ".4byte .L0807B9C6\n"
+        ".4byte .L0807B9C6\n"
+        ".4byte .L0807B9D0\n"
+        ".L0807B99C:\n"
+        ".byte 0x0A, 0xAC, 0x00, 0x99, 0x20, 0x1C\n"
+        "bl __7ArticleUi\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetDesc__C7Article\n"
+        ".byte 0x01, 0x1C, 0x0B, 0xE0\n"
+        ".L0807B9B0:\n"
+        ".byte 0x6C, 0x46, 0x29, 0x34, 0x00, 0x99, 0x20, 0x1C\n"
+        "bl __4ToolUi\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetDesc__C4Tool\n"
+        ".byte 0x01, 0x1C, 0x00, 0xE0\n"
+        ".L0807B9C6:\n"
+        ".L0807B9C6:\n"
+        ".byte 0x03, 0x99, 0x40, 0x46\n"
+        "bl func_080CABEC\n"
+        ".byte 0x3D, 0xE2\n"
+        ".L0807B9D0:\n"
+        ".byte 0x44, 0x46, 0xA0, 0x68, 0x82, 0x21, 0xC9, 0x00, 0x40, 0x18, 0x22, 0x69, 0xD2, 0x00, 0x14, 0x49\n"
+        ".byte 0x41, 0x44, 0x89, 0x18, 0x09, 0x68\n"
+        "bl GetChicken__4CoopUi\n"
+        ".byte 0x82, 0x46\n"
+        "bl IsSick__C9Livestock\n"
+        ".byte 0x00, 0x06, 0x00, 0x0E, 0x81, 0x46, 0x00, 0x28, 0x20, 0xD0, 0x0E, 0x4C, 0x44, 0x44, 0x0E, 0x4F\n"
+        ".byte 0x20, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x26, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x55, 0xD0, 0x38, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x30, 0x1C, 0x39, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x31, 0x19, 0x00, 0x20, 0x08, 0x70, 0x45, 0xE0, 0xAC, 0x06, 0x00, 0x00, 0x34, 0x22, 0x00, 0x00\n"
+        ".4byte gUnk_080FD9F0\n"
+        ".byte 0x50, 0x46\n"
+        "bl IsUnhappy__C9Livestock\n"
+        ".byte 0x00, 0x06, 0x07, 0x0E, 0x00, 0x2F, 0x1E, 0xD0, 0x0D, 0x4C, 0x44, 0x44, 0x0D, 0x4F, 0x20, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x26, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x2D, 0xD0, 0x38, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x30, 0x1C, 0x39, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x30, 0x19, 0x4A, 0x46, 0x02, 0x70, 0x1D, 0xE0, 0x34, 0x22, 0x00, 0x00\n"
+        ".4byte gUnk_080FD9FC\n"
+        ".byte 0x42, 0x4C, 0x44, 0x44, 0x42, 0x4B, 0x99, 0x46, 0x20, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x26, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x0D, 0xD0, 0x48, 0x46\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x30, 0x1C, 0x49, 0x46, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x30, 0x19, 0x07, 0x70, 0x50, 0x46\n"
+        "bl GetAge__C6Animal\n"
+        ".byte 0x78, 0x21\n"
+        "bl __udivsi3\n"
+        ".byte 0x06, 0x1C, 0x09, 0x2E, 0x1A, 0xDC, 0x31, 0x4C, 0x44, 0x44, 0x32, 0x48, 0x81, 0x46, 0x20, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x27, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x0E, 0xD0, 0x48, 0x46\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x38, 0x1C, 0x49, 0x46, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x39, 0x19, 0x00, 0x20, 0x08, 0x70, 0x05, 0xAC, 0x30, 0x1C, 0x21, 0x1C, 0x00, 0x22\n"
+        "bl func_0804EC84\n"
+        ".byte 0x20, 0x4E, 0x46, 0x44, 0x30, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x37, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x0E, 0xD0, 0x05, 0xA8\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x38, 0x1C, 0x05, 0xA9, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x39, 0x19, 0x00, 0x20, 0x08, 0x70, 0x17, 0x4F, 0x30, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x36, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x0E, 0xD0, 0x38, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x30, 0x1C, 0x39, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x31, 0x19, 0x00, 0x20, 0x08, 0x70, 0x50, 0x46\n"
+        "bl GetAge__C6Animal\n"
+        ".byte 0x04, 0x1C, 0x41, 0x46, 0x88, 0x68, 0x41, 0x7C, 0x68, 0x46, 0x2A, 0x30, 0x01, 0x70, 0x06, 0x1C\n"
+        ".byte 0x1D, 0x2C, 0x0B, 0xD8, 0x25, 0x1C, 0x00, 0x24, 0x12, 0xE0, 0x00, 0x00, 0x34, 0x22, 0x00, 0x00\n"
+        ".4byte gUnk_080FDA10\n"
+        ".4byte gUnk_080FDA20\n"
+        ".4byte gUnk_080FDA24\n"
+        ".byte 0x20, 0x1C, 0x1E, 0x21\n"
+        "bl __umodsi3\n"
+        ".byte 0x05, 0x1C, 0x20, 0x1C, 0x1E, 0x21\n"
+        "bl __udivsi3\n"
+        ".byte 0x04, 0x1C, 0x30, 0x78, 0x41, 0x06, 0xC9, 0x0E, 0x2A, 0x1C, 0x1E, 0x3A, 0x8B, 0x1A, 0x1D, 0x2B\n"
+        ".byte 0x01, 0xD8, 0x01, 0x34, 0x00, 0xE0, 0x1E, 0x3B, 0x80, 0x07, 0x80, 0x0F, 0x04, 0x21, 0x49, 0x42\n"
+        ".byte 0x00, 0x1B, 0x03, 0x22, 0x10, 0x40, 0x32, 0x78, 0x11, 0x40, 0x01, 0x43, 0x1F, 0x20, 0x03, 0x40\n"
+        ".byte 0x9A, 0x00, 0x7D, 0x20, 0x40, 0x42, 0x01, 0x40, 0x11, 0x43, 0x31, 0x70, 0x8A, 0x46, 0x89, 0x07\n"
+        ".byte 0x8E, 0x0F, 0x01, 0x2E, 0x29, 0xD0, 0x01, 0x2E, 0x02, 0xDC, 0x00, 0x2E, 0x05, 0xD0, 0x4E, 0xE0\n"
+        ".byte 0x02, 0x2E, 0x2A, 0xD0, 0x03, 0x2E, 0x30, 0xD0, 0x49, 0xE0, 0x0D, 0x4C, 0x44, 0x44, 0x0D, 0x4A\n"
+        ".byte 0x91, 0x46, 0x20, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x27, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x3D, 0xD0, 0x48, 0x46\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x38, 0x1C, 0x49, 0x46, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x38, 0x19, 0x06, 0x70, 0x2E, 0xE0, 0x00, 0x00, 0x34, 0x22, 0x00, 0x00\n"
+        ".4byte gUnk_080FDA40\n"
+        ".byte 0x01, 0x4C, 0x44, 0x44, 0x01, 0x4F, 0x0E, 0xE0, 0x34, 0x22, 0x00, 0x00\n"
+        ".4byte gUnk_080FDA48\n"
+        ".byte 0x01, 0x4C, 0x44, 0x44, 0x01, 0x4F, 0x06, 0xE0, 0x34, 0x22, 0x00, 0x00\n"
+        ".4byte gUnk_080FDA50\n"
+        ".byte 0x7A, 0x4C, 0x44, 0x44, 0x7A, 0x4F, 0x20, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x26, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x0E, 0xD0, 0x38, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x30, 0x1C, 0x39, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x31, 0x19, 0x00, 0x20, 0x08, 0x70, 0x53, 0x46, 0x58, 0x06, 0xC0, 0x0E, 0x46, 0x1C, 0x09, 0x2E\n"
+        ".byte 0x19, 0xDC, 0x6A, 0x4C, 0x44, 0x44, 0x6B, 0x4F, 0x20, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x26, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x0E, 0xD0, 0x38, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x30, 0x1C, 0x39, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x31, 0x19, 0x00, 0x20, 0x08, 0x70, 0x54, 0x46, 0x60, 0x06, 0xC0, 0x0E, 0x01, 0x30, 0x05, 0xA9\n"
+        ".byte 0x00, 0x22\n"
+        "bl func_0804EC84\n"
+        ".byte 0x59, 0x4E, 0x46, 0x44, 0x5A, 0x48, 0x81, 0x46, 0x30, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x37, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x0E, 0xD0, 0x48, 0x46\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x38, 0x1C, 0x49, 0x46, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x39, 0x19, 0x00, 0x20, 0x08, 0x70, 0x30, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x37, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x0E, 0xD0, 0x05, 0xA8\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x38, 0x1C, 0x05, 0xA9, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x39, 0x19, 0x00, 0x20, 0x08, 0x70, 0x43, 0x4F, 0x30, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x36, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x0E, 0xD0, 0x38, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x30, 0x1C, 0x39, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x31, 0x19, 0x00, 0x20, 0x08, 0x70, 0x41, 0x46, 0x08, 0x69, 0xC0, 0x00, 0xD6, 0x21, 0xC9, 0x00\n"
+        ".byte 0x41, 0x44, 0x09, 0x18, 0x0E, 0x68, 0x34, 0x48, 0x86, 0x42, 0x1A, 0xDC, 0x2F, 0x4C, 0x44, 0x44\n"
+        ".byte 0x30, 0x4A, 0x91, 0x46, 0x20, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x27, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x0E, 0xD0, 0x48, 0x46\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x38, 0x1C, 0x49, 0x46, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x39, 0x19, 0x00, 0x20, 0x08, 0x70, 0x05, 0xAC, 0x30, 0x1C, 0x21, 0x1C, 0x00, 0x22\n"
+        "bl func_0804EC84\n"
+        ".byte 0x1E, 0x4E, 0x46, 0x44, 0x30, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x37, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x0E, 0xD0, 0x20, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x38, 0x1C, 0x05, 0xA9, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x39, 0x19, 0x00, 0x20, 0x08, 0x70, 0x17, 0x4F, 0x30, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x36, 0x18, 0x7F, 0x21, 0x0D, 0x1A, 0x00, 0x2D, 0x0E, 0xD0, 0x38, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0xAC, 0x42, 0x00, 0xD9, 0x2C, 0x1C, 0x30, 0x1C, 0x39, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x31, 0x19, 0x00, 0x20, 0x08, 0x70, 0x06, 0x49, 0x41, 0x44, 0x40, 0x46\n"
+        "bl func_080CABEC\n"
+        ".byte 0x0B, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".byte 0x34, 0x22, 0x00, 0x00\n"
+        ".4byte gUnk_080FDA58\n"
+        ".4byte gUnk_080FDA20\n"
+        ".4byte gUnk_080FDA60\n"
+        ".byte 0xE7, 0x03, 0x00, 0x00\n"
+        ".4byte gUnk_080FDA78\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

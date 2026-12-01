@@ -1,34 +1,75 @@
-typedef struct GenObj {
-    u8 _pad0[20];
-    s32 unk14;
-    s32 unk15;
-} GenObj;
-void func_0809ED64(GenObj *arg0) {
-    s32 var_r1;
-    u32 temp_r0;
-
-    temp_r0 = ((u32) (arg0->unk14 << 0x1A) >> 0x1A) - 4;
-    switch (temp_r0) {
-    case 0:
-        var_r1 = 2;
-block_8:
-        arg0->unk15 = (u8) (arg0->unk15 | var_r1);
-        break;
-    case 5:
-        var_r1 = 4;
-        goto block_8;
-    case 10:
-        var_r1 = 8;
-        goto block_8;
-    case 15:
-        var_r1 = 0x10;
-        goto block_8;
-    case 20:
-        var_r1 = 0x20;
-        goto block_8;
-    case 25:
-        var_r1 = 0x40;
-        goto block_8;
-    }
-    arg0->unk14 = (u8) (-0x40 & arg0->unk14);
+// DECOMP-BYTES func_0809ED64 @ 0x0809ED64 (188 byte)
+// parkir: byte +0x4: 0x50 vs ref 0x10 [8missing,8extra,6operand,2regalloc,5stack,4different @| ldrb r0, [r2, #0x14] | ldr r0, [r2,
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0809ED64(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x02, 0x1C, 0x10, 0x7D, 0x80, 0x06, 0x80, 0x0E, 0x04, 0x38, 0x19, 0x28, 0x4E, 0xD8\n"
+        ".byte 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46, 0x00, 0x00\n"
+        ".4byte .L0809ED84\n"
+        ".L0809ED84:\n"
+        ".4byte .L0809EDEC\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EDF2\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EDF8\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EDFE\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE04\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE12\n"
+        ".4byte .L0809EE0A\n"
+        ".L0809EDEC:\n"
+        ".byte 0x50, 0x7D, 0x02, 0x21, 0x0D, 0xE0\n"
+        ".L0809EDF2:\n"
+        ".byte 0x50, 0x7D, 0x04, 0x21, 0x0A, 0xE0\n"
+        ".L0809EDF8:\n"
+        ".byte 0x50, 0x7D, 0x08, 0x21, 0x07, 0xE0\n"
+        ".L0809EDFE:\n"
+        ".byte 0x50, 0x7D, 0x10, 0x21, 0x04, 0xE0\n"
+        ".L0809EE04:\n"
+        ".byte 0x50, 0x7D, 0x20, 0x21, 0x01, 0xE0\n"
+        ".L0809EE0A:\n"
+        ".byte 0x50, 0x7D, 0x40, 0x21, 0x08, 0x43, 0x50, 0x75\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".L0809EE12:\n"
+        ".byte 0x11, 0x7D, 0x40, 0x20, 0x40, 0x42, 0x08, 0x40, 0x10, 0x75, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

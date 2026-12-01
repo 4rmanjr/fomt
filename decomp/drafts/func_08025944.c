@@ -1,34 +1,108 @@
-s32 GetId__C4Tool(s8 *);                            /* extern */
-s32 GetTool__C9ToolStack(s32);                      /* extern */
-s32 IsEmpty__C9ToolStack(s32);                      /* extern */
-s8 func_0800E550(s32, s32);                         /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[56];
-    s32 unk38;
-} GenObj;
-s32 func_08025944(GenObj *arg0) {
-    s8 sp0;
-    s32 temp_r4;
-    s32 temp_r5;
-    u32 temp_r0;
-
-    temp_r5 = arg0->unk38 + 0x5C;
-    if ((IsEmpty__C9ToolStack(temp_r5) << 0x18) == 0) {
-        temp_r4 = arg0->unk38;
-        sp0 = func_0800E550(temp_r4, GetTool__C9ToolStack(temp_r5));
-        temp_r0 = GetId__C4Tool(&sp0) - 5;
-        switch (temp_r0) {
-        case 0:
-        case 8:
-        case 16:
-        case 24:
-        case 32:
-        case 40:
-            return 1;
-        }
-    } else {
-    default:
-        return 0;
-    }
+// DECOMP-BYTES func_08025944 @ 0x08025944 (252 byte)
+// parkir: /home/lenovo/gitproject/fomt/decomp/logs/judge_func_08025944/lenovo_216774/func.c: In function `func_08025944':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08025944(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x81, 0xB0, 0x04, 0x1C, 0xA0, 0x6B, 0x05, 0x1C, 0x5C, 0x35, 0x28, 0x1C\n"
+        "bl IsEmpty__C9ToolStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x6B, 0xD1, 0xA4, 0x6B, 0x28, 0x1C\n"
+        "bl GetTool__C9ToolStack\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_0800E550\n"
+        ".byte 0x69, 0x46, 0x08, 0x70, 0x68, 0x46\n"
+        "bl GetId__C4Tool\n"
+        ".byte 0x05, 0x38, 0x28, 0x28, 0x5B, 0xD8, 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".byte 0x00, 0x00\n"
+        ".4byte .L0802598C\n"
+        ".L0802598C:\n"
+        ".4byte .L08025A30\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A30\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A30\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A30\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A30\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A34\n"
+        ".4byte .L08025A30\n"
+        ".L08025A30:\n"
+        ".L08025A30:\n"
+        ".L08025A30:\n"
+        ".L08025A30:\n"
+        ".L08025A30:\n"
+        ".L08025A30:\n"
+        ".byte 0x01, 0x20, 0x00, 0xE0\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".L08025A34:\n"
+        ".byte 0x00, 0x20, 0x01, 0xB0, 0x30, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

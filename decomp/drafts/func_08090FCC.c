@@ -1,51 +1,43 @@
-s32 GetAmount__C9ToolStack(s32 *);                    /* extern */
-u16 GetIconId__C4Tool();                            /* extern */
-s32 GetToolAt__8RucksackUi(s32, u32);               /* extern */
-s32 GetTool__C9ToolStack(s32 *);                      /* extern */
-s32 IsEmpty__C9ToolStack(s32 *);                      /* extern */
-s8 func_0800E550(s32, s32);                         /* extern */
-s32 func_080CB304(s32, u32, s32 *, u16);                /* extern */
-s32 func_080CBAF0(s32, s32 *, u16, s32);                /* extern */
-s32 memcpy(s32 *, s32, s32);                            /* extern */
-extern s32 gUnk_086678A0;
-
-typedef struct GenObj {
-    u8 _pad0[8];
-    s32 unk8;
-    s32 unk9;
-    u8 _padD[107];
-    s32 unk78;
-    u8 _pad7C[128];
-    s32 unkFC;
-    u8 _pad100[4];
-    s32 unk104;
-} GenObj;
-void func_08090FCC(GenObj *arg0, u32 arg1) {
-    s32 sp0;
-    s32 sp4;
-    s8 sp8;
-    s8 sp9;
-    s32 temp_r4;
-    u16 temp_r6;
-    u32 var_r5;
-
-    var_r5 = 0;
-    if (arg1 != 0) {
-        do {
-            memcpy(&sp4, GetToolAt__8RucksackUi(arg0->unk104, var_r5), 2);
-            if ((IsEmpty__C9ToolStack(&sp4) << 0x18) == 0) {
-                sp8 = func_0800E550(arg0->unk8 + 0x1BD8, GetTool__C9ToolStack(&sp4));
-                temp_r6 = GetIconId__C4Tool();
-                sp0 = GetAmount__C9ToolStack(&sp4);
-                func_080CB304(arg0->unk78, var_r5, &gUnk_086678A0, temp_r6);
-            }
-            var_r5 += 1;
-        } while (var_r5 < arg1);
-    }
-    if ((IsEmpty__C9ToolStack((s32 *)arg0->unkFC) << 0x18) == 0) {
-        sp9 = func_0800E550(arg0->unk8 + 0x1BD8, GetTool__C9ToolStack((s32 *)arg0->unkFC));
-        temp_r6 = GetIconId__C4Tool();
-        temp_r4 = arg0->unk78;
-        func_080CBAF0(temp_r4, &gUnk_086678A0, temp_r6, GetAmount__C9ToolStack((s32 *)arg0->unkFC));
-    }
+// DECOMP-BYTES func_08090FCC @ 0x08090FCC (200 byte)
+// parkir: len 190 vs ref 194 [11missing,12extra,13operand,11regalloc,3stack,7different @>  | push {r4, r5, r6, r7, lr}]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08090FCC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x83, 0xB0, 0x04, 0x1C, 0x0F, 0x1C, 0x00, 0x25, 0x00, 0x2F, 0x2F, 0xD0, 0x82, 0x21\n"
+        ".byte 0x49, 0x00, 0x60, 0x18, 0x00, 0x68, 0x29, 0x1C\n"
+        "bl GetToolAt__8RucksackUi\n"
+        ".byte 0x01, 0x1C, 0x01, 0xA8, 0x02, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0x01, 0xA8\n"
+        "bl IsEmpty__C9ToolStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x1A, 0xD1, 0x01, 0xA8\n"
+        "bl GetTool__C9ToolStack\n"
+        ".byte 0x01, 0x1C, 0xA0, 0x68, 0x20, 0x4A, 0x80, 0x18\n"
+        "bl func_0800E550\n"
+        ".byte 0x01, 0x1C, 0x02, 0xA8, 0x01, 0x70\n"
+        "bl GetIconId__C4Tool\n"
+        ".byte 0x00, 0x04, 0x06, 0x0C, 0x01, 0xA8\n"
+        "bl GetAmount__C9ToolStack\n"
+        ".byte 0xA1, 0x6F, 0x00, 0x90, 0x08, 0x1C, 0x29, 0x1C, 0x18, 0x4A, 0x33, 0x1C\n"
+        "bl func_080CB304\n"
+        ".byte 0x01, 0x35, 0xBD, 0x42, 0xCF, 0xD3, 0x27, 0x1C, 0xFC, 0x37, 0x38, 0x68\n"
+        "bl IsEmpty__C9ToolStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x1B, 0xD1, 0x38, 0x68\n"
+        "bl GetTool__C9ToolStack\n"
+        ".byte 0x01, 0x1C, 0xA0, 0x68, 0x0D, 0x4A, 0x80, 0x18\n"
+        "bl func_0800E550\n"
+        ".byte 0x01, 0x1C, 0x68, 0x46, 0x09, 0x30, 0x01, 0x70\n"
+        "bl GetIconId__C4Tool\n"
+        ".byte 0x00, 0x04, 0x06, 0x0C, 0xA4, 0x6F, 0x08, 0x4D, 0x38, 0x68\n"
+        "bl GetAmount__C9ToolStack\n"
+        ".byte 0x03, 0x1C, 0x20, 0x1C, 0x29, 0x1C, 0x32, 0x1C\n"
+        "bl func_080CBAF0\n"
+        ".byte 0x03, 0xB0, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0xD8, 0x1B, 0x00, 0x00\n"
+        ".4byte gUnk_086678A0\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

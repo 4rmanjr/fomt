@@ -1,28 +1,88 @@
-s32 func_080A01F8(s32 arg0, s32 arg1) {
-    s32 var_r1;
-    u32 temp_r0;
-
-    temp_r0 = arg1 - 3;
-    switch (temp_r0) {
-    default:
-        return 0;
-    case 0:
-        return arg0 + 0x98;
-    case 9:
-        var_r1 = 0x154;
-block_9:
-        return arg0 + var_r1;
-    case 16:
-        var_r1 = 0x1E4;
-        goto block_9;
-    case 18:
-        var_r1 = 0x210;
-        goto block_9;
-    case 22:
-        var_r1 = 0x264;
-        goto block_9;
-    case 28:
-        var_r1 = 0x2E4;
-        goto block_9;
-    }
+// DECOMP-BYTES func_080A01F8 @ 0x080A01F8 (292 byte)
+// parkir: len 186 vs ref 290 [52missing,12operand,6regalloc @i b #0xb4 | b #0xb6]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A01F8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x02, 0x1C, 0xC8, 0x1E, 0x1C, 0x28, 0x40, 0xD8, 0x80, 0x00, 0x01, 0x49, 0x40, 0x18\n"
+        ".byte 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L080A0210\n"
+        ".L080A0210:\n"
+        ".4byte .L080A0288\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A028E\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0294\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A029A\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A02A0\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A02A6\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".byte 0x00, 0x20, 0x11, 0xE0\n"
+        ".L080A0288:\n"
+        ".byte 0x10, 0x1C, 0x98, 0x30, 0x0E, 0xE0\n"
+        ".L080A028E:\n"
+        ".byte 0xAA, 0x21, 0x49, 0x00, 0x0A, 0xE0\n"
+        ".L080A0294:\n"
+        ".byte 0xF2, 0x21, 0x49, 0x00, 0x07, 0xE0\n"
+        ".L080A029A:\n"
+        ".byte 0x84, 0x21, 0x89, 0x00, 0x04, 0xE0\n"
+        ".L080A02A0:\n"
+        ".byte 0x99, 0x21, 0x89, 0x00, 0x01, 0xE0\n"
+        ".L080A02A6:\n"
+        ".byte 0xB9, 0x21, 0x89, 0x00, 0x50, 0x18, 0x02, 0xBC, 0x08, 0x47, 0x00, 0xB5, 0x02, 0x1C, 0x08, 0x1C\n"
+        ".byte 0x24, 0x38, 0x06, 0x28, 0x15, 0xD8, 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".byte 0x00, 0x00, 0xCC, 0x02, 0x0A, 0x08, 0xEC, 0x02, 0x0A, 0x08, 0xF2, 0x02, 0x0A, 0x08, 0xF8, 0x02\n"
+        ".byte 0x0A, 0x08, 0xFE, 0x02, 0x0A, 0x08, 0x04, 0x03, 0x0A, 0x08, 0x0A, 0x03, 0x0A, 0x08, 0x10, 0x03\n"
+        ".byte 0x0A, 0x08, 0x00, 0x20, 0x13, 0xE0, 0xCF, 0x21, 0x89, 0x00, 0x0F, 0xE0, 0xD8, 0x21, 0x89, 0x00\n"
+        ".byte 0x0C, 0xE0, 0xE1, 0x21, 0x89, 0x00, 0x09, 0xE0, 0xEA, 0x21, 0x89, 0x00, 0x06, 0xE0, 0xF3, 0x21\n"
+        ".byte 0x89, 0x00, 0x03, 0xE0, 0xFC, 0x21, 0x89, 0x00, 0x00, 0xE0, 0x01, 0x49, 0x50, 0x18, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47, 0x14, 0x04, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

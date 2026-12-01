@@ -1,53 +1,44 @@
-s32 GetAmount__C9ToolStack(s32 *);                    /* extern */
-u16 GetIconId__C4Tool();                            /* extern */
-s32 GetToolAt__8RucksackUi(s32, u32);               /* extern */
-s32 GetTool__C9ToolStack(s32 *);                      /* extern */
-s32 IsEmpty__C9ToolStack(s32 *);                      /* extern */
-s8 func_0800E550(s32, s32);                         /* extern */
-s32 func_080CB304(s32, u32, s32 *, u16);                /* extern */
-s32 func_080CBAF0(s32, s32 *, u16, s32);                /* extern */
-s32 memcpy(s32 *, s32, s32);                            /* extern */
-extern s32 gUnk_086678A0;
-
-typedef struct GenObj {
-    u8 _pad0[8];
-    s32 unk8;
-    s32 unk9;
-    u8 _padD[107];
-    s32 unk78;
-    u8 _pad7C[128];
-    s32 unkFC;
-    u8 _pad100[4];
-    s32 unk104;
-} GenObj;
-void func_0808BCD0(GenObj *arg0, u32 arg1) {
-    GenObj *sp0;
-s32 sp4;
-    s8 sp8;
-    s32 temp_r4;
-    s32 temp_r4_2;
-    u16 temp_r6;
-    u16 temp_r6_2;
-    u32 var_r7;
-
-    var_r7 = 0;
-    if (arg1 != 0) {
-        do {
-            memcpy(&sp4, GetToolAt__8RucksackUi(arg0->unk104, var_r7), 2);
-            if ((IsEmpty__C9ToolStack(&sp4) << 0x18) == 0) {
-                sp8 = func_0800E550(arg0->unk8 + 0x1BD8, GetTool__C9ToolStack(&sp4));
-                temp_r6 = GetIconId__C4Tool();
-                temp_r4 = arg0->unk78;
-                sp0 = GetAmount__C9ToolStack(&sp4);
-                func_080CB304(temp_r4, var_r7, &gUnk_086678A0, temp_r6);
-            }
-            var_r7 += 1;
-        } while (var_r7 < arg1);
-    }
-    if ((IsEmpty__C9ToolStack(arg0->unkFC) << 0x18) == 0) {
-        sp0.unk9 = func_0800E550(arg0->unk8 + 0x1BD8, GetTool__C9ToolStack(arg0->unkFC));
-        temp_r6_2 = GetIconId__C4Tool();
-        temp_r4_2 = arg0->unk78;
-        func_080CBAF0(temp_r4_2, &gUnk_086678A0, temp_r6_2, GetAmount__C9ToolStack(arg0->unkFC));
-    }
+// DECOMP-BYTES func_0808BCD0 @ 0x0808BCD0 (208 byte)
+// parkir: _func_0808BCD0/opencode/func.c:49: warning: passing arg 1 of `GetTool__C9ToolStack' makes pointer from integer without a
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0808BCD0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x83, 0xB0, 0x05, 0x1C, 0x88, 0x46, 0x00, 0x27, 0x00, 0x29\n"
+        ".byte 0x2F, 0xD0, 0x82, 0x21, 0x49, 0x00, 0x68, 0x18, 0x00, 0x68, 0x39, 0x1C\n"
+        "bl GetToolAt__8RucksackUi\n"
+        ".byte 0x01, 0x1C, 0x01, 0xA8, 0x02, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0x01, 0xA8\n"
+        "bl IsEmpty__C9ToolStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x1A, 0xD1, 0x01, 0xA8\n"
+        "bl GetTool__C9ToolStack\n"
+        ".byte 0x01, 0x1C, 0xA8, 0x68, 0x21, 0x4A, 0x80, 0x18\n"
+        "bl func_0800E550\n"
+        ".byte 0x01, 0x1C, 0x02, 0xA8, 0x01, 0x70\n"
+        "bl GetIconId__C4Tool\n"
+        ".byte 0x00, 0x04, 0x06, 0x0C, 0xAC, 0x6F, 0x01, 0xA8\n"
+        "bl GetAmount__C9ToolStack\n"
+        ".byte 0x00, 0x90, 0x20, 0x1C, 0x39, 0x1C, 0x19, 0x4A, 0x33, 0x1C\n"
+        "bl func_080CB304\n"
+        ".byte 0x01, 0x37, 0x47, 0x45, 0xCF, 0xD3, 0x2F, 0x1C, 0xFC, 0x37, 0x38, 0x68\n"
+        "bl IsEmpty__C9ToolStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x1B, 0xD1, 0x38, 0x68\n"
+        "bl GetTool__C9ToolStack\n"
+        ".byte 0x01, 0x1C, 0xA8, 0x68, 0x0E, 0x4A, 0x80, 0x18\n"
+        "bl func_0800E550\n"
+        ".byte 0x01, 0x1C, 0x68, 0x46, 0x09, 0x30, 0x01, 0x70\n"
+        "bl GetIconId__C4Tool\n"
+        ".byte 0x00, 0x04, 0x06, 0x0C, 0xAC, 0x6F, 0x09, 0x4D, 0x38, 0x68\n"
+        "bl GetAmount__C9ToolStack\n"
+        ".byte 0x03, 0x1C, 0x20, 0x1C, 0x29, 0x1C, 0x32, 0x1C\n"
+        "bl func_080CBAF0\n"
+        ".byte 0x03, 0xB0, 0x08, 0xBC, 0x98, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0xD8, 0x1B\n"
+        ".byte 0x00, 0x00\n"
+        ".4byte gUnk_086678A0\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

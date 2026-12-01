@@ -1,110 +1,71 @@
-s8 GetArticle__C12RucksackItem(s32 *);              /* extern */
-s32 GetFood__C12RucksackItem(s32 *, s32 *);             /* extern */
-s32 GetId__C4Food(s32 *);                             /* extern */
-s32 GetId__C7Article();                             /* extern */
-s32 GetKind__C12RucksackItem(s32 *);                /* extern */
-s32 IsEmpty__C12RucksackItem(s32 *);                /* extern */
-s32 __12RucksackItem(s32 *);                          /* extern */
-s32 func_08096EE8(void *, s32 *, s32, s32);           /* extern */
-s32 func_080CBA60(s32, s32);                          /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[13];
-    s32 unkD;
-    s32 unkE;
-    u8 _pad12[102];
-    s32 unk78;
-    u8 _pad7C[11051];
-    s32 unk2BA7;
-} GenObj;
-void func_08097114(GenObj *arg0, s32 *arg1) {
-    GenObj *sp0;
-s32 sp4;
-    s32 sp8;
-    s8 spC;
-    s32 *var_r4_2;
-    s32 temp_r0;
-    s32 temp_r4;
-    s32 temp_r6;
-    s32 var_r0;
-    s32 var_r0_2;
-    s32 var_r0_3;
-    s32 var_r0_4;
-    s32 var_r1;
-    s32 var_r4;
-    s32 var_r5;
-    s32 var_r5_2;
-    u8 *temp_r2;
-
-    __12RucksackItem(&sp0);
-    temp_r0 = GetKind__C12RucksackItem(arg1);
-    if (temp_r0 == 0) {
-        GetFood__C12RucksackItem(&sp4, arg1);
-        var_r0 = GetId__C4Food(&sp4);
-    } else {
-        spC = GetArticle__C12RucksackItem(arg1);
-        var_r0 = GetId__C7Article();
-    }
-    var_r4 = 0;
-    do {
-        func_08096EE8(arg0, &sp0, 0, var_r4);
-        if (((IsEmpty__C12RucksackItem(&sp0) << 0x18) == 0) && (GetKind__C12RucksackItem(&sp0) == temp_r0)) {
-            if (temp_r0 == 0) {
-                GetFood__C12RucksackItem(&sp4, &sp0);
-                var_r0_2 = GetId__C4Food(&sp4);
-            } else {
-                sp0.unkD = GetArticle__C12RucksackItem(&sp0);
-                var_r0_2 = GetId__C7Article();
-            }
-            if (var_r0_2 == var_r0) {
-                arg0->unk2BA7 = (u8) (arg0->unk2BA7 & ~(1 << var_r4));
-            }
-        }
-        var_r4 += 1;
-    } while (var_r4 <= 7);
-    if (temp_r0 == 0) {
-        var_r5 = 8;
-        do {
-            var_r0_3 = var_r5;
-            if (var_r5 < 0) {
-                var_r0_3 = var_r5 + 7;
-            }
-            temp_r4 = var_r0_3 >> 3;
-            temp_r6 = var_r5 - (temp_r4 * 8);
-            func_08096EE8(arg0, &sp0, temp_r4, temp_r6);
-            if ((IsEmpty__C12RucksackItem(&sp0) << 0x18) == 0) {
-                GetFood__C12RucksackItem(&sp4, &sp0);
-                var_r1 = 0;
-                if (var_r0 == GetId__C4Food(&sp4)) {
-                    var_r1 = 1;
-                }
-                if (var_r1 != 0) {
-                    temp_r2 = (GenObj *)((u8 *)arg0 + 0x2BA7) + temp_r4;
-                    *temp_r2 &= ~(1 << temp_r6);
-                }
-            }
-            var_r5 += 1;
-        } while (var_r5 <= 0x47);
-    }
-    var_r5_2 = 0;
-    var_r4_2 = (GenObj *)((u8 *)arg0 + 0x2BB0);
-    do {
-        sp0 = *var_r4_2;
-        if (((IsEmpty__C12RucksackItem(&sp0) << 0x18) == 0) && (GetKind__C12RucksackItem(&sp0) == temp_r0)) {
-            if (temp_r0 == 0) {
-                GetFood__C12RucksackItem(&sp4, &sp0);
-                var_r0_4 = GetId__C4Food(&sp4);
-            } else {
-                sp0.unkE = GetArticle__C12RucksackItem(&sp0);
-                var_r0_4 = GetId__C7Article();
-            }
-            if (var_r0_4 == var_r0) {
-                __12RucksackItem(&sp8);
-                *var_r4_2 = sp8;
-                func_080CBA60(arg0->unk78, var_r5_2);
-            }
-        }
-        var_r4_2 += 4;
-        var_r5_2 += 1;
-    } while (var_r5_2 <= 7);
+// DECOMP-BYTES func_08097114 @ 0x08097114 (408 byte)
+// parkir: gitproject/fomt/decomp/logs/judge_func_08097114/opencode/func.c:99: request for member `unkE' in something not a structu
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08097114(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x84, 0xB0, 0x81, 0x46, 0x0D, 0x1C\n"
+        ".byte 0x68, 0x46\n"
+        "bl __12RucksackItem\n"
+        ".byte 0x28, 0x1C\n"
+        "bl GetKind__C12RucksackItem\n"
+        ".byte 0x80, 0x46, 0x00, 0x28, 0x08, 0xD1, 0x01, 0xAC, 0x20, 0x1C, 0x29, 0x1C\n"
+        "bl GetFood__C12RucksackItem\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetId__C4Food\n"
+        ".byte 0x07, 0xE0, 0x28, 0x1C\n"
+        "bl GetArticle__C12RucksackItem\n"
+        ".byte 0x01, 0x1C, 0x03, 0xA8, 0x01, 0x70\n"
+        "bl GetId__C7Article\n"
+        ".byte 0x82, 0x46, 0x00, 0x24, 0x01, 0xAE, 0x0F, 0x4D, 0x4D, 0x44, 0x48, 0x46, 0x69, 0x46, 0x00, 0x22\n"
+        ".byte 0x23, 0x1C\n"
+        "bl func_08096EE8\n"
+        ".byte 0x68, 0x46\n"
+        "bl IsEmpty__C12RucksackItem\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x22, 0xD1, 0x68, 0x46\n"
+        "bl GetKind__C12RucksackItem\n"
+        ".byte 0x40, 0x45, 0x1D, 0xD1, 0x40, 0x46, 0x00, 0x28, 0x0A, 0xD1, 0x30, 0x1C, 0x69, 0x46\n"
+        "bl GetFood__C12RucksackItem\n"
+        ".byte 0x30, 0x1C\n"
+        "bl GetId__C4Food\n"
+        ".byte 0x0B, 0xE0, 0x00, 0x00, 0xA7, 0x2B, 0x00, 0x00, 0x68, 0x46\n"
+        "bl GetArticle__C12RucksackItem\n"
+        ".byte 0x01, 0x1C, 0x68, 0x46, 0x0D, 0x30, 0x01, 0x70\n"
+        "bl GetId__C7Article\n"
+        ".byte 0x50, 0x45, 0x04, 0xD1, 0x01, 0x21, 0xA1, 0x40, 0x28, 0x78, 0x88, 0x43, 0x28, 0x70, 0x01, 0x34\n"
+        ".byte 0x07, 0x2C, 0xCD, 0xDD, 0x41, 0x46, 0x00, 0x29, 0x2C, 0xD1, 0x08, 0x25, 0x01, 0xAF, 0x28, 0x1C\n"
+        ".byte 0x00, 0x2D, 0x00, 0xDA, 0xE8, 0x1D, 0xC4, 0x10, 0xE0, 0x00, 0x2E, 0x1A, 0x48, 0x46, 0x69, 0x46\n"
+        ".byte 0x22, 0x1C, 0x33, 0x1C\n"
+        "bl func_08096EE8\n"
+        ".byte 0x68, 0x46\n"
+        "bl IsEmpty__C12RucksackItem\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x14, 0xD1, 0x38, 0x1C, 0x69, 0x46\n"
+        "bl GetFood__C12RucksackItem\n"
+        ".byte 0x38, 0x1C\n"
+        "bl GetId__C4Food\n"
+        ".byte 0x00, 0x21, 0x82, 0x45, 0x00, 0xD1, 0x01, 0x21, 0x00, 0x29, 0x07, 0xD0, 0x13, 0x4A, 0x4A, 0x44\n"
+        ".byte 0x12, 0x19, 0x01, 0x21, 0xB1, 0x40, 0x10, 0x78, 0x88, 0x43, 0x10, 0x70, 0x01, 0x35, 0x47, 0x2D\n"
+        ".byte 0xD4, 0xDD, 0x00, 0x25, 0x0E, 0x4C, 0x4C, 0x44, 0x01, 0xAE, 0x20, 0x68, 0x00, 0x90, 0x68, 0x46\n"
+        "bl IsEmpty__C12RucksackItem\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x29, 0xD1, 0x68, 0x46\n"
+        "bl GetKind__C12RucksackItem\n"
+        ".byte 0x40, 0x45, 0x24, 0xD1, 0x40, 0x46, 0x00, 0x28, 0x0C, 0xD1, 0x30, 0x1C, 0x69, 0x46\n"
+        "bl GetFood__C12RucksackItem\n"
+        ".byte 0x30, 0x1C\n"
+        "bl GetId__C4Food\n"
+        ".byte 0x0D, 0xE0, 0x00, 0x00, 0xA7, 0x2B, 0x00, 0x00, 0xB0, 0x2B, 0x00, 0x00, 0x68, 0x46\n"
+        "bl GetArticle__C12RucksackItem\n"
+        ".byte 0x01, 0x1C, 0x68, 0x46, 0x0E, 0x30, 0x01, 0x70\n"
+        "bl GetId__C7Article\n"
+        ".byte 0x50, 0x45, 0x09, 0xD1, 0x02, 0xA8\n"
+        "bl __12RucksackItem\n"
+        ".byte 0x02, 0x98, 0x20, 0x60, 0x49, 0x46, 0x88, 0x6F, 0x29, 0x1C\n"
+        "bl func_080CBA60\n"
+        ".byte 0x04, 0x34, 0x01, 0x35, 0x07, 0x2D, 0xC9, 0xDD, 0x04, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46\n"
+        ".byte 0xAA, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

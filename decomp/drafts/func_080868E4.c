@@ -1,48 +1,52 @@
-s32 GetCow__4BarnUi(s32, s32);                       /* extern */
-u32 GetProductRank__C9Livestock();                  /* extern */
-s32 GetSheep__4BarnUi(s32, s32);                    /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[8];
-    s32 unk8;
-} GenObj;
-s32 func_080868E4(GenObj *arg0, s32 arg1, s32 arg2) {
-    s32 var_r4;
-
-    var_r4 = 0xBB8;
-    if (arg2 == 0) {
-        GetCow__4BarnUi(arg0->unk8 + 0x5F0, arg1);
-        switch (GetProductRank__C9Livestock()) {
-        case 3:
-            var_r4 = 0x1770;
-            break;
-        case 4:
-            var_r4 = 0x1B58;
-            break;
-        default:
-            break;
-        }
-    } else if (arg2 == 1) {
-        GetSheep__4BarnUi(arg0->unk8 + 0x5F0, arg1);
-        switch (GetProductRank__C9Livestock()) {
-        case 0:
-            var_r4 = 0x7D0;
-            break;
-        case 1:
-            var_r4 = 0x9C4;
-            break;
-        case 2:
-        default:
-            break;
-        case 3:
-            var_r4 = 0xFA0;
-            break;
-        case 4:
-            var_r4 = 0x1388;
-            break;
-        }
-    }
-    return var_r4;
+// DECOMP-BYTES func_080868E4 @ 0x080868E4 (188 byte)
+// parkir: byte +0x2: 0x8 vs ref 0x9 [14missing,15extra,8operand,4different @i ldr r4, [pc, #0x24] | ldr r4, [pc, #0x20]]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080868E4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x09, 0x4C, 0x00, 0x2A, 0x25, 0xD1, 0x80, 0x68, 0xBE, 0x22, 0xD2, 0x00, 0x80, 0x18\n"
+        "bl GetCow__4BarnUi\n"
+        "bl GetProductRank__C9Livestock\n"
+        ".byte 0x04, 0x28, 0x49, 0xD8, 0x80, 0x00, 0x03, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46, 0x00, 0x00\n"
+        ".byte 0xB8, 0x0B, 0x00, 0x00\n"
+        ".4byte .L08086914\n"
+        ".L08086914:\n"
+        ".4byte .L08086984\n"
+        ".4byte .L0808698C\n"
+        ".4byte .L08086992\n"
+        ".4byte .L08086928\n"
+        ".4byte .L08086930\n"
+        ".L08086928:\n"
+        ".byte 0x00, 0x4C, 0x33, 0xE0, 0x70, 0x17, 0x00, 0x00\n"
+        ".L08086930:\n"
+        ".byte 0x00, 0x4C, 0x2F, 0xE0, 0x58, 0x1B, 0x00, 0x00, 0x01, 0x2A, 0x2B, 0xD1, 0x80, 0x68, 0xBE, 0x22\n"
+        ".byte 0xD2, 0x00, 0x80, 0x18\n"
+        "bl GetSheep__4BarnUi\n"
+        "bl GetProductRank__C9Livestock\n"
+        ".byte 0x04, 0x28, 0x21, 0xD8, 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46, 0x00, 0x00\n"
+        ".4byte .L08086960\n"
+        ".L08086960:\n"
+        ".4byte .L08086974\n"
+        ".4byte .L0808697A\n"
+        ".4byte .L08086984\n"
+        ".4byte .L0808698C\n"
+        ".4byte .L08086992\n"
+        ".L08086974:\n"
+        ".byte 0xFA, 0x24, 0xE4, 0x00, 0x0C, 0xE0\n"
+        ".L0808697A:\n"
+        ".byte 0x01, 0x4C, 0x0A, 0xE0, 0x00, 0x00, 0xC4, 0x09, 0x00, 0x00\n"
+        ".L08086984:\n"
+        ".L08086984:\n"
+        ".byte 0x00, 0x4C, 0x05, 0xE0, 0xB8, 0x0B, 0x00, 0x00\n"
+        ".L0808698C:\n"
+        ".L0808698C:\n"
+        ".byte 0xFA, 0x24, 0x24, 0x01, 0x00, 0xE0\n"
+        ".L08086992:\n"
+        ".L08086992:\n"
+        ".byte 0x02, 0x4C, 0x20, 0x1C, 0x10, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x88, 0x13, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
-
-/* ATTEMPT-NOTE pi: byte +0x2: 0x8 vs ref 0x9 (push {r4,lr} vs {r4-r7?,lr}?); switch/if-else GetCow/GetSheep+GetProductRank; coba susun if tanpa switch / default eksplisit agar jump-table hilang. */

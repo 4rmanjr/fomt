@@ -1,325 +1,237 @@
-s32 AddTaskExp__13HarvestSpriteQ213HarvestSprite4Taski(s32, s32, s32); /* extern */
-u8 GetArticle__C12RucksackItem(s32 *);                /* extern */
-void *GetEgg__C4CoopUi(s32);                        /* extern */
-s32 GetFood__C12RucksackItem(s32 *, s32 *);               /* extern */
-s32 GetKind__C12RucksackItem(s32 *);                  /* extern */
-s32 IsEmpty__C12RucksackItem(s32 *);                  /* extern */
-s32 SetBushelForPregnancyStall__4BarnUi(s32, u8);     /* extern */
-s32 SetBushelForStall__4BarnUi(s32, u8);              /* extern */
-s32 SetEntBushel__4CoopUi(s32, u8);                   /* extern */
-s32 SubtractStoredBushels__4BarnUi(s32, s32);         /* extern */
-s32 SubtractStoredBushels__4CoopUi(s32, s32);         /* extern */
-s32 __12RucksackItem();                               /* extern */
-s32 __4FoodUi(s32 *, s32);                              /* extern */
-s32 __7ArticleUi(u8 *, s32);                          /* extern */
-s32 __7ProductG4Food(s32 *, s32);                       /* extern */
-s32 __7ProductG7Article(void *, u8);                  /* extern */
-s32 func_08033584(s32 *, s32, void **);               /* extern */
-s32 func_08033830(s32 *, s32 *, s32, void **);            /* extern */
-s32 func_08034BFC(s32, u8, s16, s16);                 /* extern */
-s32 func_0809E994(s32, u8, s32);                      /* extern */
-u32 func_080AB788(s32);                             /* extern */
-s32 memcpy(s32 *, s32 *, s32);                            /* extern */
-s32 method_0800C9B8__4CoopUi(s32, u8);                /* extern */
-extern s32 gUnk_080F1496;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk1;
-    s32 unk2;
-    s32 unk3;
-    s32 unk4;
-    s32 unk6;
-    s32 unk9;
-    s32 unkA;
-    s32 unkE;
-    s32 unk10;
-    s32 unk11;
-    s32 unk12;
-    struct GenObj *unk14;
-    u8 _pad18[24];
-    s32 unk30;
-    s32 unk34;
-    s32 unk38;
-    s32 unk3C;
-    u8 _pad40[16];
-    s32 unk50;
-    s32 unk54;
-    s32 unk58;
-    u8 _pad5C[20];
-    s32 unk70;
-    s32 unk74;
-    s32 unk78;
-    u8 _pad7C[12];
-    s32 unk88;
-} GenObj;
-s32 func_0803436C(GenObj *arg0) {
-s32 sp0;
-s32 sp8;
-s32 sp10;
-s32 sp18;
-s32 sp1C;
-    u8 sp20;
-    GenObj *sp24;
-    void **sp28;
-    ? (**temp_r4_2)(void **, s32 *);
-    ? (**temp_r4_3)(void **, void *);
-    ? (**temp_r4_4)(void **, s32 *);
-    ? (**temp_r4_6)(void **, s32 *);
-    ? (**temp_r5_4)(void **, void *);
-    ? (*var_r2)(void **, u8);
-    s32 *temp_r6_3;
-    s32 *temp_r6_5;
-    s16 temp_r4;
-    s16 temp_r5_2;
-    s16 temp_r6;
-    s16 temp_r6_2;
-    s32 temp_r0;
-    s32 temp_r0_4;
-    s32 temp_r4_5;
-    s32 temp_r5;
-    s32 var_r1_3;
-    s32 var_r1_4;
-    s32 var_r6;
-    s32 var_r7;
-    u16 var_r0;
-    u16 var_r1;
-    u32 temp_r0_10;
-    u32 temp_r0_2;
-    u32 temp_r0_3;
-    u32 temp_r0_6;
-    u32 temp_r0_7;
-    u8 var_r1_2;
-    void **temp_r0_11;
-    void *temp_r0_5;
-    void *temp_r0_8;
-    GenObj *temp_r0_9;
-    void *temp_r1;
-    void *temp_r5_3;
-    void *temp_r6_4;
-
-    sp24 = arg0;
-    sp28 = arg0->unk0;
-    temp_r0 = sp24->unk38;
-    temp_r1 = temp_r0 + (sp24->unk30 * 8);
-    sp0 = (s32) temp_r1->unk0;
-    sp0.unk4 = (s32) temp_r1->unk4;
-    func_0809E994(temp_r0, sp24->unk30, &(GenObj *)((u8 *)sp0 + 8));
-    if ((func_08033584(&sp0, arg0->unk3C, sp28) << 0x18) == 0) {
-        goto block_71;
-    }
-    temp_r5 = sp24->unk10;
-    if (temp_r5 != 0) {
-        func_08033830(&sp18, &sp0, sp24->unk3C, sp28);
-        temp_r0_2 = (u32) ((u8) sp0 << 0x1C) >> 0x1C;
-        switch (temp_r0_2) {                        /* switch 1; irregular */
-        case 3:                                     /* switch 1 */
-            var_r0 = sp18.unk2 - 0x18;
-block_14:
-            sp18.unk2 = var_r0;
-            break;
-        case 4:                                     /* switch 1 */
-            var_r1 = (s16) sp18.unk2 + 0x18;
-            if ((u32) (sp0.unk1 & 7) <= 3U) {
-                var_r1 -= 0x38;
-            }
-            sp18.unk2 = var_r1;
-            break;
-        case 5:                                     /* switch 1 */
-            var_r0 = sp18.unk2 - 0x28;
-            goto block_14;
-        }
-        func_08034BFC(temp_r5, sp24->unk30, sp18, (s16) sp18.unk2);
-    }
-    temp_r0_3 = (u32) ((u8) sp0 << 0x1C) >> 0x1C;
-    switch (temp_r0_3) {                            /* switch 2; irregular */
-    case 1:                                         /* switch 2 */
-        temp_r6 = sp24->unkA;
-        temp_r4 = sp24->unkE;
-        sp8 = (u16) ((0xFFFFFC00 & sp8) | 2);
-        sp8.unk1 = (u8) ((3 & sp8.unk1) | (((u16) temp_r6 & 0x3F) * 4));
-        sp8.unk2 = (u16) ((0xFFFFFC00 & sp8.unk2) | ((u32) (temp_r6 << 0x10) >> 0x16));
-        sp8.unk3 = (u8) ((3 & sp8.unk3) | (((u16) temp_r4 & 0x3F) * 4));
-        sp8.unk4 = (u16) ((0xFFFFFC00 & sp8.unk4) | ((u32) (temp_r4 << 0x10) >> 0x16));
-        (*sp28)->unkD8(sp28, &sp8);
-        var_r6 = 1;
-block_72:
-        memcpy(&sp8, &gUnk_080F1496, 3);
-        if ((var_r6 != 3) && (func_080AB788(0xC8) < (u32) *(&sp8 + var_r6))) {
-            AddTaskExp__13HarvestSpriteQ213HarvestSprite4Taski(sp24->unk34, var_r6, 1);
-        }
-        return 1;
-    case 2:                                         /* switch 2 */
-        __12RucksackItem();
-        temp_r5_2 = sp24->unkA;
-        temp_r6_2 = sp24->unkE;
-        sp10 = (u16) ((0xFFFFFC00 & sp10) | 2);
-        sp10.unk1 = (u8) ((3 & sp10.unk1) | (((u16) temp_r5_2 & 0x3F) * 4));
-        sp10.unk2 = (u16) ((0xFFFFFC00 & sp10.unk2) | ((u32) (temp_r5_2 << 0x10) >> 0x16));
-        sp10.unk3 = (u8) ((3 & sp10.unk3) | (((u16) temp_r6_2 & 0x3F) * 4));
-        sp10.unk4 = (u16) ((0xFFFFFC00 & sp10.unk4) | ((u32) (temp_r6_2 << 0x10) >> 0x16));
-        (*sp28)->unkE0(sp28, &sp10, &sp8);
-        if ((IsEmpty__C12RucksackItem(&sp8) << 0x18) != 0) {
-        case 0:                                     /* switch 2 */
-block_71:
-            return 0;
-        }
-        temp_r0_4 = GetKind__C12RucksackItem(&sp8);
-        switch (temp_r0_4) {                        /* switch 3; irregular */
-        case 0:                                     /* switch 3 */
-            temp_r4_2 = *sp28 + 0x15C;
-            GetFood__C12RucksackItem(&sp10, &sp8);
-            __7ProductG4Food(&sp1C, (sp0.unk12 << 0x10) | ((sp0.unk11 << 8) | (u8) sp10));
-            *temp_r4_2(sp28, &sp1C);
-block_27:
-            var_r6 = 0;
-            goto block_72;
-        case 1:                                     /* switch 3 */
-            temp_r4_3 = *sp28 + 0x15C;
-            temp_r5_3 = &(GenObj *)((u8 *)sp0 + 0x1D);
-            __7ProductG7Article(temp_r5_3, GetArticle__C12RucksackItem(&sp8));
-            *temp_r4_3(sp28, temp_r5_3);
-            goto block_27;
-        }
-        break;
-    case 3:                                         /* switch 2 */
-        SubtractStoredBushels__4CoopUi(sp24->unk3C + 0x3FC, 1);
-        SetEntBushel__4CoopUi(sp24->unk3C + 0x3FC, sp0.unk1);
-        var_r1_2 = sp0.unk1;
-        var_r2 = (*sp28)->unkA0;
-block_31:
-        var_r2(sp28, var_r1_2);
-        var_r6 = 2;
-        goto block_72;
-    case 4:                                         /* switch 2 */
-        SubtractStoredBushels__4BarnUi(sp24->unk3C + 0x5DC, 1);
-        SetBushelForStall__4BarnUi(sp24->unk3C + 0x5DC, sp0.unk1);
-        var_r1_2 = sp0.unk1;
-        var_r2 = (*sp28)->unk9C;
-        goto block_31;
-    case 5:                                         /* switch 2 */
-        SubtractStoredBushels__4BarnUi(sp24->unk3C + 0x5DC, 1);
-        SetBushelForPregnancyStall__4BarnUi(sp24->unk3C + 0x5DC, sp0.unk1);
-        var_r1_2 = sp0.unk1 + 0x10;
-        var_r2 = (*sp28)->unk9C;
-        goto block_31;
-    case 6:                                         /* switch 2 */
-        temp_r0_5 = (*sp28)->unk40(sp28, sp0.unk1 + 0x36);
-        if (temp_r0_5 == 0) {
-            goto block_71;
-        }
-        if ((((void (*)(void *,...))(temp_r0_5->unk14->unk50))(temp_r0_5) << 0x18) != 0) {
-            ((void (*)(void *,...))(temp_r0_5->unk14->unk70))(temp_r0_5);
-        }
-        if ((((void (*)(void *,...))(temp_r0_5->unk14->unk54))(temp_r0_5) << 0x18) != 0) {
-            temp_r0_6 = ((void (*)(void *,...))(temp_r0_5->unk14->unk74))(temp_r0_5);
-            var_r1_3 = 0x1C;
-            switch (temp_r0_6) {                    /* switch 4 */
-            case 0:                                 /* switch 4 */
-                var_r1_3 = 0x1C;
-                break;
-            case 1:                                 /* switch 4 */
-                var_r1_3 = 0x1D;
-                break;
-            case 2:                                 /* switch 4 */
-                var_r1_3 = 0x1E;
-                break;
-            case 3:                                 /* switch 4 */
-                var_r1_3 = 0x1F;
-                break;
-            case 4:                                 /* switch 4 */
-                var_r1_3 = 0x20;
-                break;
-            case 5:                                 /* switch 4 */
-                var_r1_3 = 0x21;
-                break;
-            }
-            temp_r4_4 = *sp28 + 0x15C;
-            temp_r6_3 = &(GenObj *)((u8 *)sp0 + 0x1E);
-            __4FoodUi(&sp8, var_r1_3);
-            __7ProductG4Food(temp_r6_3, (sp0.unkA << 0x10) | ((sp0.unk9 << 8) | (u8) sp8));
-            *temp_r4_4(sp28, temp_r6_3);
-        }
-        if ((((void (*)(void *,...))(temp_r0_5->unk14->unk58))(temp_r0_5) << 0x18) != 0) {
-            temp_r0_7 = ((void (*)(void *,...))(temp_r0_5->unk14->unk78))(temp_r0_5);
-            var_r1_4 = 5;
-            switch (temp_r0_7) {                    /* switch 5 */
-            case 0:                                 /* switch 5 */
-                var_r1_4 = 5;
-                break;
-            case 1:                                 /* switch 5 */
-                var_r1_4 = 6;
-                break;
-            case 2:                                 /* switch 5 */
-                var_r1_4 = 7;
-                break;
-            case 3:                                 /* switch 5 */
-                var_r1_4 = 8;
-                break;
-            case 4:                                 /* switch 5 */
-                var_r1_4 = 9;
-                break;
-            case 5:                                 /* switch 5 */
-                var_r1_4 = 0xA;
-                break;
-            }
-            temp_r5_4 = *sp28 + 0x15C;
-            temp_r6_4 = &(GenObj *)((u8 *)sp0 + 0x1F);
-            __7ArticleUi(&sp20, var_r1_4);
-            __7ProductG7Article(temp_r6_4, sp20);
-            *temp_r5_4(sp28, temp_r6_4);
-        }
-        ((void (*)(void *,...))(temp_r0_5->unk14->unk88))(temp_r0_5, 0x3C);
-        var_r6 = 2;
-        goto block_72;
-    case 7:                                         /* switch 2 */
-        temp_r0_8 = (*sp28)->unk40(sp28, sp0.unk1 + 0x2E);
-        if (temp_r0_8 != 0) {
-            if ((((void (*)(void *,...))(temp_r0_8->unk14->unk50))(temp_r0_8) << 0x18) != 0) {
-                ((void (*)(void *,...))(temp_r0_8->unk14->unk70))(temp_r0_8);
-            }
-            ((void (*)(void *,...))(temp_r0_8->unk14->unk88))(temp_r0_8, 0x3C);
-            var_r6 = 2;
-            goto block_72;
-        }
-        goto block_71;
-    case 8:                                         /* switch 2 */
-        temp_r4_5 = sp0.unk1 + 0x4C;
-        temp_r0_9 = GetEgg__C4CoopUi(sp24->unk3C + 0x3FC);
-        if (temp_r0_9 != 0) {
-            temp_r0_10 = (u32) (temp_r0_9->unk6 << 0x1D) >> 0x1D;
-            var_r7 = 0xF;
-            switch (temp_r0_10) {                   /* switch 6 */
-            case 0:                                 /* switch 6 */
-                var_r7 = 0xF;
-                break;
-            case 1:                                 /* switch 6 */
-                var_r7 = 0x10;
-                break;
-            case 2:                                 /* switch 6 */
-                var_r7 = 0x11;
-                break;
-            case 3:                                 /* switch 6 */
-                var_r7 = 0x12;
-                break;
-            case 4:                                 /* switch 6 */
-                var_r7 = 0x13;
-                break;
-            case 5:                                 /* switch 6 */
-                var_r7 = 0x14;
-                break;
-            }
-            temp_r0_11 = sp24->unk0;
-            (*temp_r0_11)->unk3C(temp_r0_11, temp_r4_5);
-            method_0800C9B8__4CoopUi(sp24->unk3C + 0x3FC, sp0.unk1);
-            temp_r4_6 = *sp28 + 0x15C;
-            temp_r6_5 = &(GenObj *)((u8 *)sp0 + 0x21);
-            __4FoodUi(&sp8, var_r7);
-            __7ProductG4Food(temp_r6_5, (sp0.unkA << 0x10) | ((sp0.unk9 << 8) | (u8) sp8));
-            *temp_r4_6(sp28, temp_r6_5);
-            var_r6 = 2;
-            goto block_72;
-        }
-        goto block_71;
-    }
+// DECOMP-BYTES func_0803436C @ 0x0803436C (1491 byte)
+// parkir: uest for member `unk9' in something not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0803436C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x8B, 0xB0, 0x09, 0x90, 0x00, 0x68\n"
+        ".byte 0x0A, 0x90, 0x09, 0x9B, 0x30, 0x33, 0x19, 0x78, 0x09, 0x9A, 0x90, 0x6B, 0xC9, 0x00, 0x6A, 0x46\n"
+        ".byte 0x41, 0x18, 0x30, 0xC9, 0x30, 0xC2, 0x19, 0x78\n"
+        "bl func_0809E994\n"
+        ".byte 0x09, 0x98, 0xC1, 0x6B, 0x68, 0x46, 0x0A, 0x9A\n"
+        "bl func_08033584\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x00, 0xD1, 0xA6, 0xE2, 0x09, 0x99, 0x0D, 0x69, 0x00, 0x2D, 0x32, 0xD0\n"
+        ".byte 0xCA, 0x6B, 0x06, 0xAC, 0x20, 0x1C, 0x69, 0x46, 0x0A, 0x9B\n"
+        "bl func_08033830\n"
+        ".byte 0x68, 0x46, 0x00, 0x78, 0x00, 0x07, 0x00, 0x0F, 0x04, 0x28, 0x0A, 0xD0, 0x04, 0x28, 0x02, 0xDC\n"
+        ".byte 0x03, 0x28, 0x03, 0xD0, 0x15, 0xE0, 0x05, 0x28, 0x10, 0xD0, 0x12, 0xE0, 0x60, 0x88, 0x18, 0x38\n"
+        ".byte 0x0E, 0xE0, 0x02, 0x20, 0x22, 0x5E, 0x68, 0x46, 0x40, 0x78, 0x07, 0x21, 0x08, 0x40, 0x11, 0x1C\n"
+        ".byte 0x18, 0x31, 0x03, 0x28, 0x00, 0xD8, 0x38, 0x39, 0x61, 0x80, 0x02, 0xE0, 0x60, 0x88, 0x28, 0x38\n"
+        ".byte 0x60, 0x80, 0x09, 0x98, 0x30, 0x30, 0x01, 0x78, 0x00, 0x20, 0x22, 0x5E, 0x06, 0xA8, 0x02, 0x24\n"
+        ".byte 0x03, 0x5F, 0x28, 0x1C\n"
+        "bl func_08034BFC\n"
+        ".byte 0x68, 0x46, 0x00, 0x78, 0x00, 0x07, 0x00, 0x0F, 0x08, 0x28, 0x00, 0xD9, 0x68, 0xE2, 0x80, 0x00\n"
+        ".byte 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46, 0x00, 0x00\n"
+        ".4byte .L08034438\n"
+        ".L08034438:\n"
+        ".4byte .L080348FA\n"
+        ".4byte .L0803445C\n"
+        ".4byte .L080344E4\n"
+        ".4byte .L080345EA\n"
+        ".4byte .L08034616\n"
+        ".4byte .L08034644\n"
+        ".4byte .L08034680\n"
+        ".4byte .L080347EC\n"
+        ".4byte .L08034834\n"
+        ".L0803445C:\n"
+        ".byte 0x0A, 0x9D, 0x2D, 0x68, 0xA9, 0x46, 0xD8, 0x20, 0x81, 0x44, 0x09, 0x99, 0x0A, 0x22, 0x8E, 0x5E\n"
+        ".byte 0x0E, 0x25, 0x4C, 0x5F, 0xA0, 0x46, 0x02, 0xAC, 0x02, 0x22, 0x21, 0x88, 0x19, 0x4B, 0x18, 0x1C\n"
+        ".byte 0x08, 0x40, 0x10, 0x43, 0x20, 0x80, 0x36, 0x04, 0x31, 0x0C, 0x3F, 0x20, 0x82, 0x46, 0x01, 0x40\n"
+        ".byte 0x89, 0x00, 0x65, 0x78, 0x03, 0x22, 0x10, 0x1C, 0x28, 0x40, 0x08, 0x43, 0x60, 0x70, 0xB6, 0x0D\n"
+        ".byte 0x61, 0x88, 0x18, 0x1C, 0x08, 0x40, 0x30, 0x43, 0x60, 0x80, 0x41, 0x46, 0x09, 0x04, 0x88, 0x46\n"
+        ".byte 0x08, 0x0C, 0x55, 0x46, 0x28, 0x40, 0x80, 0x00, 0xE1, 0x78, 0x0A, 0x40, 0x02, 0x43, 0xE2, 0x70\n"
+        ".byte 0x40, 0x46, 0x80, 0x0D, 0x80, 0x46, 0xA0, 0x88, 0x03, 0x40, 0x41, 0x46, 0x0B, 0x43, 0xA3, 0x80\n"
+        ".byte 0x4D, 0x46, 0x2A, 0x68, 0x0A, 0x98, 0x21, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x01, 0x26, 0xA0, 0x46, 0x0F, 0xE2, 0x00, 0x00, 0x00, 0xFC, 0xFF, 0xFF\n"
+        ".L080344E4:\n"
+        ".byte 0x02, 0xA8, 0x81, 0x46\n"
+        "bl __12RucksackItem\n"
+        ".byte 0x0A, 0x99, 0x09, 0x68, 0x88, 0x46, 0xE0, 0x22, 0x90, 0x44, 0x09, 0x9C, 0x0A, 0x20, 0x25, 0x5E\n"
+        ".byte 0x0E, 0x21, 0x66, 0x5E, 0x04, 0xAF, 0x02, 0x22, 0x39, 0x88, 0x1E, 0x4B, 0x18, 0x1C, 0x08, 0x40\n"
+        ".byte 0x10, 0x43, 0x38, 0x80, 0x2D, 0x04, 0x29, 0x0C, 0x3F, 0x22, 0x92, 0x46, 0x11, 0x40, 0x89, 0x00\n"
+        ".byte 0x7C, 0x78, 0x03, 0x22, 0x10, 0x1C, 0x20, 0x40, 0x08, 0x43, 0x78, 0x70, 0xAD, 0x0D, 0x79, 0x88\n"
+        ".byte 0x18, 0x1C, 0x08, 0x40, 0x28, 0x43, 0x78, 0x80, 0x36, 0x04, 0x30, 0x0C, 0x54, 0x46, 0x20, 0x40\n"
+        ".byte 0x80, 0x00, 0xF9, 0x78, 0x0A, 0x40, 0x02, 0x43, 0xFA, 0x70, 0xB6, 0x0D, 0xB8, 0x88, 0x03, 0x40\n"
+        ".byte 0x33, 0x43, 0xBB, 0x80, 0x45, 0x46, 0x2B, 0x68, 0x0A, 0x98, 0x39, 0x1C, 0x4A, 0x46\n"
+        "bl _call_via_r3\n"
+        ".byte 0x48, 0x46\n"
+        "bl IsEmpty__C12RucksackItem\n"
+        ".byte 0x00, 0x06, 0xC8, 0x46, 0x00, 0x28, 0x00, 0xD0, 0xC5, 0xE1, 0x40, 0x46\n"
+        "bl GetKind__C12RucksackItem\n"
+        ".byte 0x00, 0x28, 0x05, 0xD0, 0x01, 0x28, 0x21, 0xD0, 0xBD, 0xE1, 0x00, 0x00, 0x00, 0xFC, 0xFF, 0xFF\n"
+        ".byte 0x0A, 0x98, 0x04, 0x68, 0xAE, 0x21, 0x49, 0x00, 0x64, 0x18, 0x07, 0xAD, 0x38, 0x1C, 0x41, 0x46\n"
+        "bl GetFood__C12RucksackItem\n"
+        ".byte 0x39, 0x78, 0x68, 0x46, 0x11, 0x30, 0x00, 0x78, 0x00, 0x02, 0x08, 0x43, 0x69, 0x46, 0x12, 0x31\n"
+        ".byte 0x09, 0x78, 0x09, 0x04, 0x01, 0x43, 0x28, 0x1C\n"
+        "bl __7ProductG4Food\n"
+        ".byte 0x22, 0x68, 0x0A, 0x98, 0x29, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x12, 0xE0, 0x0A, 0x9A, 0x14, 0x68, 0xAE, 0x25, 0x6D, 0x00, 0x64, 0x19, 0x6D, 0x46, 0x1D, 0x35\n"
+        ".byte 0x40, 0x46\n"
+        "bl GetArticle__C12RucksackItem\n"
+        ".byte 0x01, 0x1C, 0x28, 0x1C\n"
+        "bl __7ProductG7Article\n"
+        ".byte 0x22, 0x68, 0x0A, 0x98, 0x29, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x00, 0x26, 0x89, 0xE1\n"
+        ".L080345EA:\n"
+        ".byte 0x09, 0x99, 0xC8, 0x6B, 0xFF, 0x24, 0xA4, 0x00, 0x00, 0x19, 0x01, 0x21\n"
+        "bl SubtractStoredBushels__4CoopUi\n"
+        ".byte 0x09, 0x9A, 0xD0, 0x6B, 0x00, 0x19, 0x69, 0x46, 0x49, 0x78\n"
+        "bl SetEntBushel__4CoopUi\n"
+        ".byte 0x0A, 0x9C, 0x20, 0x68, 0xA0, 0x30, 0x69, 0x46, 0x49, 0x78, 0x02, 0x68, 0x2B, 0xE0\n"
+        ".L08034616:\n"
+        ".byte 0x09, 0x99, 0xC8, 0x6B, 0x09, 0x4C, 0x00, 0x19, 0x01, 0x21\n"
+        "bl SubtractStoredBushels__4BarnUi\n"
+        ".byte 0x09, 0x9A, 0xD0, 0x6B, 0x00, 0x19, 0x69, 0x46, 0x49, 0x78\n"
+        "bl SetBushelForStall__4BarnUi\n"
+        ".byte 0x0A, 0x9C, 0x20, 0x68, 0x9C, 0x30, 0x69, 0x46, 0x49, 0x78, 0x02, 0x68, 0x16, 0xE0, 0xDC, 0x05\n"
+        ".byte 0x00, 0x00\n"
+        ".L08034644:\n"
+        ".byte 0x09, 0x99, 0xC8, 0x6B, 0x0C, 0x4C, 0x00, 0x19, 0x01, 0x21\n"
+        "bl SubtractStoredBushels__4BarnUi\n"
+        ".byte 0x09, 0x9A, 0xD0, 0x6B, 0x00, 0x19, 0x69, 0x46, 0x49, 0x78\n"
+        "bl SetBushelForPregnancyStall__4BarnUi\n"
+        ".byte 0x0A, 0x9C, 0x22, 0x68, 0x9C, 0x32, 0x68, 0x46, 0x41, 0x78, 0x10, 0x31, 0x12, 0x68, 0x20, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x02, 0x26, 0x02, 0xAD, 0xA8, 0x46, 0x40, 0xE1, 0xDC, 0x05, 0x00, 0x00\n"
+        ".L08034680:\n"
+        ".byte 0x68, 0x46, 0x41, 0x78, 0x36, 0x31, 0x0A, 0x9A, 0x10, 0x68, 0x02, 0x6C, 0x0A, 0x98\n"
+        "bl _call_via_r2\n"
+        ".byte 0x07, 0x1C, 0x00, 0x2F, 0x00, 0xD1, 0x2F, 0xE1, 0x78, 0x69, 0x01, 0x6D, 0x38, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x04, 0xD0, 0x78, 0x69, 0x01, 0x6F, 0x38, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x78, 0x69, 0x41, 0x6D, 0x38, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x06, 0x02, 0xAC, 0xA0, 0x46, 0x00, 0x28, 0x45, 0xD0, 0x78, 0x69, 0x41, 0x6F, 0x38, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x1C, 0x21, 0x05, 0x28, 0x1E, 0xD8, 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".byte 0x00, 0x00\n"
+        ".4byte .L080346E8\n"
+        ".L080346E8:\n"
+        ".4byte .L08034700\n"
+        ".4byte .L08034704\n"
+        ".4byte .L08034708\n"
+        ".4byte .L0803470C\n"
+        ".4byte .L08034710\n"
+        ".4byte .L08034714\n"
+        ".L08034700:\n"
+        ".byte 0x1C, 0x21, 0x08, 0xE0\n"
+        ".L08034704:\n"
+        ".byte 0x1D, 0x21, 0x06, 0xE0\n"
+        ".L08034708:\n"
+        ".byte 0x1E, 0x21, 0x04, 0xE0\n"
+        ".L0803470C:\n"
+        ".byte 0x1F, 0x21, 0x02, 0xE0\n"
+        ".L08034710:\n"
+        ".byte 0x20, 0x21, 0x00, 0xE0\n"
+        ".L08034714:\n"
+        ".byte 0x21, 0x21, 0x0A, 0x9D, 0x2C, 0x68, 0xAE, 0x20, 0x40, 0x00, 0x24, 0x18, 0x6E, 0x46, 0x1E, 0x36\n"
+        ".byte 0x02, 0xAD, 0x28, 0x1C\n"
+        "bl __4FoodUi\n"
+        ".byte 0x29, 0x78, 0x68, 0x46, 0x09, 0x30, 0x00, 0x78, 0x00, 0x02, 0x08, 0x43, 0x69, 0x46, 0x0A, 0x31\n"
+        ".byte 0x09, 0x78, 0x09, 0x04, 0x01, 0x43, 0x30, 0x1C\n"
+        "bl __7ProductG4Food\n"
+        ".byte 0x22, 0x68, 0x0A, 0x98, 0x31, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0xA8, 0x46, 0x78, 0x69, 0x81, 0x6D, 0x38, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x3A, 0xD0, 0x78, 0x69, 0x81, 0x6F, 0x38, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x05, 0x21, 0x05, 0x28, 0x1E, 0xD8, 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".byte 0x00, 0x00\n"
+        ".4byte .L08034784\n"
+        ".L08034784:\n"
+        ".4byte .L0803479C\n"
+        ".4byte .L080347A0\n"
+        ".4byte .L080347A4\n"
+        ".4byte .L080347A8\n"
+        ".4byte .L080347AC\n"
+        ".4byte .L080347B0\n"
+        ".L0803479C:\n"
+        ".byte 0x05, 0x21, 0x08, 0xE0\n"
+        ".L080347A0:\n"
+        ".byte 0x06, 0x21, 0x06, 0xE0\n"
+        ".L080347A4:\n"
+        ".byte 0x07, 0x21, 0x04, 0xE0\n"
+        ".L080347A8:\n"
+        ".byte 0x08, 0x21, 0x02, 0xE0\n"
+        ".L080347AC:\n"
+        ".byte 0x09, 0x21, 0x00, 0xE0\n"
+        ".L080347B0:\n"
+        ".byte 0x0A, 0x21, 0x0A, 0x9A, 0x15, 0x68, 0xAE, 0x24, 0x64, 0x00, 0x2D, 0x19, 0x6E, 0x46, 0x1F, 0x36\n"
+        ".byte 0x08, 0xAC, 0x20, 0x1C\n"
+        "bl __7ArticleUi\n"
+        ".byte 0x21, 0x78, 0x30, 0x1C\n"
+        "bl __7ProductG7Article\n"
+        ".byte 0x2A, 0x68, 0x0A, 0x98, 0x31, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x78, 0x69, 0x88, 0x30, 0x02, 0x68, 0x38, 0x1C, 0x3C, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x02, 0x26, 0x88, 0xE0\n"
+        ".L080347EC:\n"
+        ".byte 0x68, 0x46, 0x41, 0x78, 0x2E, 0x31, 0x0A, 0x9D, 0x28, 0x68, 0x02, 0x6C, 0x28, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x04, 0x1C, 0x00, 0x2C, 0x7A, 0xD0, 0x60, 0x69, 0x01, 0x6D, 0x20, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x04, 0xD0, 0x60, 0x69, 0x01, 0x6F, 0x20, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x60, 0x69, 0x88, 0x30, 0x02, 0x68, 0x20, 0x1C, 0x3C, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x02, 0x26, 0x02, 0xA8, 0x80, 0x46, 0x64, 0xE0\n"
+        ".L08034834:\n"
+        ".byte 0x68, 0x46, 0x41, 0x78, 0x0C, 0x1C, 0x4C, 0x34, 0x09, 0x9A, 0xD0, 0x6B, 0xFF, 0x25, 0xAD, 0x00\n"
+        ".byte 0x40, 0x19\n"
+        "bl GetEgg__C4CoopUi\n"
+        ".byte 0x00, 0x28, 0x55, 0xD0, 0x80, 0x79, 0x40, 0x07, 0x40, 0x0F, 0x0F, 0x27, 0x05, 0x28, 0x1D, 0xD8\n"
+        ".byte 0x80, 0x00, 0x01, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L08034868\n"
+        ".L08034868:\n"
+        ".4byte .L08034880\n"
+        ".4byte .L08034884\n"
+        ".4byte .L08034888\n"
+        ".4byte .L0803488C\n"
+        ".4byte .L08034890\n"
+        ".4byte .L08034894\n"
+        ".L08034880:\n"
+        ".byte 0x0F, 0x27, 0x08, 0xE0\n"
+        ".L08034884:\n"
+        ".byte 0x10, 0x27, 0x06, 0xE0\n"
+        ".L08034888:\n"
+        ".byte 0x11, 0x27, 0x04, 0xE0\n"
+        ".L0803488C:\n"
+        ".byte 0x12, 0x27, 0x02, 0xE0\n"
+        ".L08034890:\n"
+        ".byte 0x13, 0x27, 0x00, 0xE0\n"
+        ".L08034894:\n"
+        ".byte 0x14, 0x27, 0x09, 0x99, 0x08, 0x68, 0x01, 0x68, 0xCA, 0x6B, 0x21, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x09, 0x9A, 0xD0, 0x6B, 0xFF, 0x24, 0xA4, 0x00, 0x00, 0x19, 0x69, 0x46, 0x49, 0x78\n"
+        "bl method_0800C9B8__4CoopUi\n"
+        ".byte 0x0A, 0x9D, 0x2C, 0x68, 0xAE, 0x20, 0x40, 0x00, 0x24, 0x18, 0x6E, 0x46, 0x21, 0x36, 0x02, 0xAD\n"
+        ".byte 0x28, 0x1C, 0x39, 0x1C\n"
+        "bl __4FoodUi\n"
+        ".byte 0x29, 0x78, 0x68, 0x46, 0x09, 0x30, 0x00, 0x78, 0x00, 0x02, 0x08, 0x43, 0x69, 0x46, 0x0A, 0x31\n"
+        ".byte 0x09, 0x78, 0x09, 0x04, 0x01, 0x43, 0x30, 0x1C\n"
+        "bl __7ProductG4Food\n"
+        ".byte 0x22, 0x68, 0x0A, 0x98, 0x31, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x02, 0x26, 0xA8, 0x46, 0x01, 0xE0\n"
+        ".L080348FA:\n"
+        ".byte 0x00, 0x20, 0x15, 0xE0, 0x0F, 0x49, 0x40, 0x46, 0x03, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0x03, 0x2E, 0x0D, 0xD0, 0xC8, 0x20\n"
+        "bl func_080AB788\n"
+        ".byte 0x42, 0x46, 0x91, 0x19, 0x09, 0x78, 0x88, 0x42, 0x05, 0xD2, 0x09, 0x9C, 0x60, 0x6B, 0x31, 0x1C\n"
+        ".byte 0x01, 0x22\n"
+        "bl AddTaskExp__13HarvestSpriteQ213HarvestSprite4Taski\n"
+        ".byte 0x01, 0x20, 0x0B, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47, 0x00, 0x00, 0x96, 0x14, 0x0F\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

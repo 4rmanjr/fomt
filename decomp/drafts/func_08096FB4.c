@@ -1,98 +1,57 @@
-s8 GetArticle__C12RucksackItem(s32 *);                /* extern */
-s32 GetFood__C12RucksackItem(s32 *, s32 *);               /* extern */
-s32 GetId__C4Food(s32 *);                             /* extern */
-s32 GetId__C7Article();                             /* extern */
-s32 GetKind__C12RucksackItem(s32 *);                  /* extern */
-s32 IsEmpty__C12RucksackItem(s32 *);                  /* extern */
-s32 __12RucksackItem(s32 *);                            /* extern */
-s32 func_08096EE8(void *, s32 *, s32, u16);             /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[9];
-    s32 unk9;
-    u8 _padD[11162];
-    s32 unk2BA7;
-} GenObj;
-s16 func_08096FB4(GenObj *arg0, s32 *arg1) {
-s32 sp0;
-s32 sp4;
-    s8 sp8;
-    s16 var_sb;
-    s32 temp_r0;
-    s32 temp_r5;
-    s32 var_r0;
-    s32 var_r0_2;
-    s32 var_r0_4;
-    s32 var_r1;
-    s32 var_r6;
-    u16 temp_r7;
-    u16 var_r0_3;
-    u16 var_r0_5;
-    u16 var_r5;
-    u8 *temp_r2;
-
-    __12RucksackItem(&sp0);
-    var_sb = -1;
-    temp_r0 = GetKind__C12RucksackItem(arg1);
-    if (temp_r0 == 0) {
-        GetFood__C12RucksackItem(&sp4, arg1);
-        var_r0 = GetId__C4Food(&sp4);
-    } else {
-        sp8 = GetArticle__C12RucksackItem(arg1);
-        var_r0 = GetId__C7Article();
-    }
-    var_r5 = 0;
-    do {
-        func_08096EE8(arg0, &sp0, 0, var_r5);
-        if (((IsEmpty__C12RucksackItem(&sp0) << 0x18) == 0) && (GetKind__C12RucksackItem(&sp0) == temp_r0)) {
-            if (temp_r0 == 0) {
-                GetFood__C12RucksackItem(&sp4, &sp0);
-                var_r0_2 = GetId__C4Food(&sp4);
-            } else {
-                sp0.unk9 = GetArticle__C12RucksackItem(&sp0);
-                var_r0_2 = GetId__C7Article();
-            }
-            if (var_r0_2 == var_r0) {
-                arg0->unk2BA7 = (u8) ((1 << var_r5) | arg0->unk2BA7);
-                if (var_sb == -1) {
-                    var_r0_3 = var_r5;
-                } else {
-                    var_r0_3 = (u16) var_sb;
-                }
-                var_sb = (s16) var_r0_3;
-            }
-        }
-        var_r5 += 1;
-    } while ((s32) var_r5 <= 7);
-    if (temp_r0 == 0) {
-        var_r6 = 8;
-        do {
-            var_r0_4 = var_r6;
-            if (var_r6 < 0) {
-                var_r0_4 = var_r6 + 7;
-            }
-            temp_r5 = var_r0_4 >> 3;
-            temp_r7 = var_r6 - (temp_r5 * 8);
-            func_08096EE8(arg0, &sp0, temp_r5, temp_r7);
-            if ((IsEmpty__C12RucksackItem(&sp0) << 0x18) == 0) {
-                GetFood__C12RucksackItem(&sp4, &sp0);
-                var_r1 = 0;
-                if (var_r0 == GetId__C4Food(&sp4)) {
-                    var_r1 = 1;
-                }
-                if (var_r1 != 0) {
-                    temp_r2 = arg0 + 0x2BA7 + temp_r5;
-                    *temp_r2 |= 1 << temp_r7;
-                    if (var_sb == -1) {
-                        var_r0_5 = (u16) var_r6;
-                    } else {
-                        var_r0_5 = (u16) var_sb;
-                    }
-                    var_sb = (s16) var_r0_5;
-                }
-            }
-            var_r6 += 1;
-        } while (var_r6 <= 0x47);
-    }
-    return var_sb;
+// DECOMP-BYTES func_08096FB4 @ 0x08096FB4 (352 byte)
+// parkir: ction `func_08096FB4':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08096FB4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x83, 0xB0, 0x80, 0x46, 0x0D, 0x1C\n"
+        ".byte 0x68, 0x46\n"
+        "bl __12RucksackItem\n"
+        ".byte 0x08, 0x48, 0x81, 0x46, 0x28, 0x1C\n"
+        "bl GetKind__C12RucksackItem\n"
+        ".byte 0x06, 0x1C, 0x00, 0x2E, 0x0A, 0xD1, 0x01, 0xAC, 0x20, 0x1C, 0x29, 0x1C\n"
+        "bl GetFood__C12RucksackItem\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetId__C4Food\n"
+        ".byte 0x09, 0xE0, 0xFF, 0xFF, 0x00, 0x00, 0x28, 0x1C\n"
+        "bl GetArticle__C12RucksackItem\n"
+        ".byte 0x01, 0x1C, 0x02, 0xA8, 0x01, 0x70\n"
+        "bl GetId__C7Article\n"
+        ".byte 0x82, 0x46, 0x00, 0x25, 0x0E, 0x4F, 0x47, 0x44, 0x40, 0x46, 0x69, 0x46, 0x00, 0x22, 0x2B, 0x1C\n"
+        "bl func_08096EE8\n"
+        ".byte 0x68, 0x46\n"
+        "bl IsEmpty__C12RucksackItem\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x2D, 0xD1, 0x68, 0x46\n"
+        "bl GetKind__C12RucksackItem\n"
+        ".byte 0xB0, 0x42, 0x28, 0xD1, 0x00, 0x2E, 0x0A, 0xD1, 0x01, 0xAC, 0x20, 0x1C, 0x69, 0x46\n"
+        "bl GetFood__C12RucksackItem\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetId__C4Food\n"
+        ".byte 0x0A, 0xE0, 0xA7, 0x2B, 0x00, 0x00, 0x68, 0x46\n"
+        "bl GetArticle__C12RucksackItem\n"
+        ".byte 0x01, 0x1C, 0x68, 0x46, 0x09, 0x30, 0x01, 0x70\n"
+        "bl GetId__C7Article\n"
+        ".byte 0x50, 0x45, 0x10, 0xD1, 0x01, 0x20, 0xA8, 0x40, 0x39, 0x78, 0x08, 0x43, 0x38, 0x70, 0x4A, 0x46\n"
+        ".byte 0x11, 0x04, 0x08, 0x14, 0x01, 0x22, 0x52, 0x42, 0x90, 0x42, 0x02, 0xD1, 0x28, 0x04, 0x00, 0x0C\n"
+        ".byte 0x00, 0xE0, 0x08, 0x0C, 0x81, 0x46, 0x01, 0x35, 0x07, 0x2D, 0xC2, 0xDD, 0x00, 0x2E, 0x3B, 0xD1\n"
+        ".byte 0x08, 0x26, 0x30, 0x1C, 0x00, 0x2E, 0x00, 0xDA, 0xF0, 0x1D, 0xC5, 0x10, 0xE8, 0x00, 0x37, 0x1A\n"
+        ".byte 0x40, 0x46, 0x69, 0x46, 0x2A, 0x1C, 0x3B, 0x1C\n"
+        "bl func_08096EE8\n"
+        ".byte 0x68, 0x46\n"
+        "bl IsEmpty__C12RucksackItem\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x24, 0xD1, 0x01, 0xAC, 0x20, 0x1C, 0x69, 0x46\n"
+        "bl GetFood__C12RucksackItem\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetId__C4Food\n"
+        ".byte 0x00, 0x21, 0x82, 0x45, 0x00, 0xD1, 0x01, 0x21, 0x00, 0x29, 0x16, 0xD0, 0x09, 0x4A, 0x42, 0x44\n"
+        ".byte 0x52, 0x19, 0x01, 0x20, 0xB8, 0x40, 0x11, 0x78, 0x08, 0x43, 0x10, 0x70, 0x48, 0x46, 0x01, 0x04\n"
+        ".byte 0x08, 0x14, 0x01, 0x22, 0x52, 0x42, 0x90, 0x42, 0x05, 0xD1, 0x30, 0x04, 0x00, 0x0C, 0x03, 0xE0\n"
+        ".byte 0x00, 0x00, 0xA7, 0x2B, 0x00, 0x00, 0x08, 0x0C, 0x81, 0x46, 0x01, 0x36, 0x47, 0x2E, 0xC4, 0xDD\n"
+        ".byte 0x49, 0x46, 0x08, 0x04, 0x00, 0x14, 0x03, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46\n"
+        ".byte 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

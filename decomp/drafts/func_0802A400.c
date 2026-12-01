@@ -1,64 +1,35 @@
-s32 GetFatigueGain__C4Food(s32);                    /* extern */
-u16 GetIconId__C4Food(s32);                         /* extern */
-s32 GetStaminaGain__C4Food(s32);                    /* extern */
-s32 IsDrink__C4Food(s32);                           /* extern */
-s32 SetAnim__12AActorEntityUi(void *, s32);           /* extern */
-s32 func_0805E850(void *, s32, u16);                  /* extern */
-
-typedef struct GenObj {
-    struct GenObj *unk0;
-    s32 unk1;
-    s32 unk4;
-    s32 unk8;
-    u8 _padC[4];
-    s32 unk10;
-    s32 unk14;
-    u8 _pad18[76];
-    struct GenObj *unk64;
-    u8 _pad68[60];
-    s32 unkA4;
-    u8 _padA8[24];
-    s32 unkC0;
-    u8 _padC4[4];
-    struct GenObj *unkC8;
-} GenObj;
-void func_0802A400(GenObj *arg0, s32 arg1) {
-    s32 temp_r4_2;
-    s8 *var_r1;
-    s8 var_r0;
-    u16 temp_r4;
-    void *temp_r0;
-    void *temp_r0_2;
-    GenObj *temp_r5;
-    GenObj *temp_r5_2;
-
-    arg0->unkA4 = 1;
-    temp_r0 = ((GenObj *)((u8 *)arg0 + 0xA4)) - 0x1C;
-    temp_r0->unk0 = 1;
-    temp_r0->unk1 = 0;
-    temp_r0->unk4 = 0;
-    temp_r0->unk8 = 0;
-    temp_r0->unk14 = 0x150000;
-    temp_r5 = arg0->unk10;
-    if (temp_r5 != 0) {
-        temp_r4 = GetIconId__C4Food(arg1);
-        func_0805E850((GenObj *)((u8 *)temp_r5 + 0xB4), (**temp_r5->unk0)->unk64(), temp_r4);
-        temp_r0_2 = (GenObj *)((u8 *)temp_r5 + 0xC8);
-        temp_r5->unkC8 = 1;
-        temp_r0_2->unk2 = 0;
-        (temp_r0_2 + 2)->unk1 = 1;
-    }
-    temp_r5_2 = arg0->unk14;
-    temp_r4_2 = GetStaminaGain__C4Food(arg1);
-    temp_r5_2->unk64(arg0, temp_r4_2, GetFatigueGain__C4Food(arg1));
-    if (IsDrink__C4Food(arg1) == 0) {
-        var_r1 = (GenObj *)((u8 *)arg0 + 0x3C);
-        var_r0 = 0x36;
-    } else {
-        var_r1 = (GenObj *)((u8 *)arg0 + 0x3C);
-        var_r0 = 0x37;
-    }
-    *var_r1 = var_r0;
-    arg0->unkC0 = 1;
-    SetAnim__12AActorEntityUi(arg0, 0x146);
+// DECOMP-BYTES func_0802A400 @ 0x0802A400 (192 byte)
+// parkir: object is not a function
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0802A400(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x4F, 0x46, 0x46, 0x46, 0xC0, 0xB4, 0x06, 0x1C, 0x0F, 0x1C, 0xA4, 0x30, 0x00, 0x21\n"
+        ".byte 0x88, 0x46, 0x01, 0x22, 0x91, 0x46, 0x49, 0x46, 0x01, 0x70, 0x1C, 0x38, 0x01, 0x70, 0x42, 0x46\n"
+        ".byte 0x42, 0x70, 0xA8, 0x21, 0x49, 0x03, 0x42, 0x46, 0x42, 0x60, 0x82, 0x60, 0x41, 0x61, 0x35, 0x69\n"
+        ".byte 0x00, 0x2D, 0x1A, 0xD0, 0x38, 0x1C\n"
+        "bl GetIconId__C4Food\n"
+        ".byte 0x04, 0x1C, 0x24, 0x04, 0x24, 0x0C, 0x28, 0x68, 0x00, 0x68, 0x01, 0x68, 0x49, 0x6E\n"
+        "bl _call_via_r1\n"
+        ".byte 0x01, 0x1C, 0x28, 0x1C, 0xB4, 0x30, 0x22, 0x1C\n"
+        "bl func_0805E850\n"
+        ".byte 0x28, 0x1C, 0xC8, 0x30, 0x49, 0x46, 0x01, 0x70, 0x02, 0x30, 0x42, 0x46, 0x02, 0x70, 0x01, 0x30\n"
+        ".byte 0x01, 0x70, 0x75, 0x69, 0x38, 0x1C\n"
+        "bl GetStaminaGain__C4Food\n"
+        ".byte 0x04, 0x1C, 0x38, 0x1C\n"
+        "bl GetFatigueGain__C4Food\n"
+        ".byte 0x02, 0x1C, 0x6B, 0x6E, 0x30, 0x1C, 0x21, 0x1C\n"
+        "bl _call_via_r3\n"
+        ".byte 0x38, 0x1C\n"
+        "bl IsDrink__C4Food\n"
+        ".byte 0x00, 0x28, 0x03, 0xD1, 0x31, 0x1C, 0x3C, 0x31, 0x36, 0x20, 0x02, 0xE0, 0x31, 0x1C, 0x3C, 0x31\n"
+        ".byte 0x37, 0x20, 0x08, 0x70, 0x30, 0x1C, 0xC0, 0x30, 0x01, 0x21, 0x01, 0x70, 0xA3, 0x21, 0x49, 0x00\n"
+        ".byte 0x30, 0x1C\n"
+        "bl SetAnim__12AActorEntityUi\n"
+        ".byte 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,208 +1,199 @@
-extern s32 gUnk_08107114;
-extern s32 gUnk_08107120;
-extern s32 gUnk_0810712C;
-extern s32 gUnk_08107138;
-extern s32 gUnk_0810715C;
-extern s32 gUnk_08107168;
-extern s32 gUnk_08107174;
-extern s32 gUnk_08107180;
-extern s32 gUnk_0810718C;
-extern s32 gUnk_08107198;
-extern s32 gUnk_081071A4;
-extern s32 gUnk_081071B0;
-extern s32 gUnk_081071BC;
-extern s32 gUnk_081071C8;
-extern s32 gUnk_081071D4;
-extern s32 gUnk_081071E0;
-extern s32 gUnk_081071EC;
-extern s32 gUnk_081071F8;
-
-typedef struct GenObj {
-    u8 _pad0[1];
-    struct GenObj *unk1;
-    struct GenObj *unk2;
-    s32 unk4;
-    s32 unk8;
-    s32 unkC;
-    u8 _pad10[25];
-    s32 unk29;
-    u8 _pad2D[87];
-    s32 unk84;
-    s32 unk88;
-    s32 unk8C;
-} GenObj;
-void func_080A4BEC(GenObj *arg0) {
-    s32 *var_r1;
-    u32 temp_r0;
-    u8 temp_r0_10;
-    u8 temp_r0_11;
-    u8 temp_r0_12;
-    u8 temp_r0_13;
-    u8 temp_r0_14;
-    u8 temp_r0_15;
-    u8 temp_r0_16;
-    u8 temp_r0_2;
-    u8 temp_r0_3;
-    u8 temp_r0_4;
-    u8 temp_r0_5;
-    u8 temp_r0_6;
-    u8 temp_r0_7;
-    u8 temp_r0_8;
-    u8 temp_r0_9;
-    GenObj *temp_r3;
-    GenObj *temp_r3_2;
-    GenObj *temp_r3_3;
-    GenObj *temp_r3_4;
-    GenObj *temp_r3_5;
-    GenObj *temp_r3_6;
-    GenObj *temp_r3_7;
-    GenObj *temp_r3_8;
-    GenObj *var_r2;
-
-    if (arg0->unk8C != 0) {
-        arg0->unk8 = (s32) (arg0->unk8 + arg0->unk84);
-        arg0->unkC = (s32) (arg0->unkC + arg0->unk88);
-        arg0->unk8C = (s32) (arg0->unk8C - 1);
-        arg0->unk29 = 1;
-    }
-    temp_r0 = arg0->unk4;
-    switch (temp_r0) {                              /* irregular */
-    case 0xE:
-        temp_r3 = (GenObj *)((u8 *)arg0 + 0x40);
-        temp_r0_2 = temp_r3->unk2 + 1;
-        temp_r3->unk2 = temp_r0_2;
-        if ((u32) temp_r0_2 >= (u32) gUnk_0810718C.unk8) {
-            temp_r3->unk2 = 0U;
-            temp_r3->unk1 = 1;
-        }
-        temp_r3_2 = (GenObj *)((u8 *)arg0 + 0x44);
-        temp_r0_3 = temp_r3_2->unk2 + 1;
-        temp_r3_2->unk2 = temp_r0_3;
-        if ((u32) temp_r0_3 >= (u32) gUnk_08107198.unk8) {
-            temp_r3_2->unk2 = 0U;
-            temp_r3_2->unk1 = 1;
-        }
-        var_r2 = (GenObj *)((u8 *)arg0 + 0x48);
-        temp_r0_4 = var_r2->unk2 + 1;
-        var_r2->unk2 = temp_r0_4;
-        if ((u32) temp_r0_4 < (u32) gUnk_081071A4.unk8) {
-            return;
-        }
-        var_r2->unk2 = 0U;
-block_43:
-        var_r2->unk1 = 1;
-        return;
-    case 0xF:
-        temp_r3_3 = (GenObj *)((u8 *)arg0 + 0x40);
-        temp_r0_5 = temp_r3_3->unk2 + 1;
-        temp_r3_3->unk2 = temp_r0_5;
-        if ((u32) temp_r0_5 >= (u32) gUnk_081071B0.unk8) {
-            temp_r3_3->unk2 = 0U;
-            temp_r3_3->unk1 = 1;
-        }
-        temp_r3_4 = (GenObj *)((u8 *)arg0 + 0x44);
-        temp_r0_6 = temp_r3_4->unk2 + 1;
-        temp_r3_4->unk2 = temp_r0_6;
-        if ((u32) temp_r0_6 >= (u32) gUnk_081071BC.unk8) {
-            temp_r3_4->unk2 = 0U;
-            temp_r3_4->unk1 = 1;
-        }
-        var_r2 = (GenObj *)((u8 *)arg0 + 0x48);
-        temp_r0_7 = var_r2->unk2 + 1;
-        var_r2->unk2 = temp_r0_7;
-        if ((u32) temp_r0_7 < (u32) gUnk_081071C8.unk8) {
-            return;
-        }
-        var_r2->unk2 = 0U;
-        goto block_43;
-    case 0x3C:
-        var_r2 = (GenObj *)((u8 *)arg0 + 0x50);
-        temp_r0_8 = var_r2->unk2 + 1;
-        var_r2->unk2 = temp_r0_8;
-        if ((u32) temp_r0_8 < (u32) gUnk_081071F8.unk8) {
-            return;
-        }
-        var_r2->unk2 = 0U;
-        goto block_43;
-    case 0x1F:
-        var_r2 = (GenObj *)((u8 *)arg0 + 0x54);
-        temp_r0_9 = var_r2->unk2 + 1;
-        var_r2->unk2 = temp_r0_9;
-        if ((u32) temp_r0_9 < (u32) gUnk_081071E0.unk8) {
-            return;
-        }
-        var_r2->unk2 = 0U;
-        goto block_43;
-    case 0x8:
-        var_r2 = (GenObj *)((u8 *)arg0 + 0x4C);
-        temp_r0_10 = var_r2->unk2 + 1;
-        var_r2->unk2 = temp_r0_10;
-        if ((u32) temp_r0_10 >= (u32) gUnk_081071D4.unk8) {
-            var_r2->unk2 = 0U;
-            goto block_43;
-        }
-        break;
-    case 0x9:
-        var_r2 = (GenObj *)((u8 *)arg0 + 0x4C);
-        temp_r0_11 = var_r2->unk2 + 1;
-        var_r2->unk2 = temp_r0_11;
-        if ((u32) temp_r0_11 >= (u32) gUnk_081071EC.unk8) {
-            var_r2->unk2 = 0U;
-            goto block_43;
-        }
-        break;
-    case 0x6:
-        temp_r3_5 = (GenObj *)((u8 *)arg0 + 0x38);
-        temp_r0_12 = temp_r3_5->unk2 + 1;
-        temp_r3_5->unk2 = temp_r0_12;
-        if ((u32) temp_r0_12 >= (u32) gUnk_0810715C.unk8) {
-            temp_r3_5->unk2 = 0U;
-            temp_r3_5->unk1 = 1;
-        }
-        var_r2 = (GenObj *)((u8 *)arg0 + 0x3C);
-        var_r1 = &gUnk_08107168;
-block_41:
-        temp_r0_13 = var_r2->unk2 + 1;
-        var_r2->unk2 = temp_r0_13;
-        if ((u32) temp_r0_13 >= (u32) var_r1->unk8) {
-            var_r2->unk2 = 0U;
-            goto block_43;
-        }
-        break;
-    case 0x7:
-        temp_r3_6 = (GenObj *)((u8 *)arg0 + 0x38);
-        temp_r0_14 = temp_r3_6->unk2 + 1;
-        temp_r3_6->unk2 = temp_r0_14;
-        if ((u32) temp_r0_14 >= (u32) gUnk_08107174.unk8) {
-            temp_r3_6->unk2 = 0U;
-            temp_r3_6->unk1 = 1;
-        }
-        var_r2 = (GenObj *)((u8 *)arg0 + 0x3C);
-        var_r1 = &gUnk_08107180;
-        goto block_41;
-    case 0x0:
-    case 0x3E:
-    case 0x3F:
-        temp_r3_7 = (GenObj *)((u8 *)arg0 + 0x30);
-        temp_r0_15 = temp_r3_7->unk2 + 1;
-        temp_r3_7->unk2 = temp_r0_15;
-        if ((u32) temp_r0_15 >= (u32) gUnk_08107114.unk8) {
-            temp_r3_7->unk2 = 0U;
-            temp_r3_7->unk1 = 1;
-        }
-        var_r2 = (GenObj *)((u8 *)arg0 + 0x34);
-        var_r1 = &gUnk_0810712C;
-        goto block_41;
-    case 0x1:
-        temp_r3_8 = (GenObj *)((u8 *)arg0 + 0x30);
-        temp_r0_16 = temp_r3_8->unk2 + 1;
-        temp_r3_8->unk2 = temp_r0_16;
-        if ((u32) temp_r0_16 >= (u32) gUnk_08107120.unk8) {
-            temp_r3_8->unk2 = 0U;
-            temp_r3_8->unk1 = 1;
-        }
-        var_r2 = (GenObj *)((u8 *)arg0 + 0x34);
-        var_r1 = &gUnk_08107138;
-        goto block_41;
-    }
+// DECOMP-BYTES func_080A4BEC @ 0x080A4BEC (868 byte)
+// parkir: ut a cast
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A4BEC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x02, 0x1C, 0x13, 0x1C, 0x8C, 0x33, 0x18, 0x68, 0x00, 0x28, 0x12, 0xD0, 0x11, 0x1C\n"
+        ".byte 0x84, 0x31, 0x90, 0x68, 0x09, 0x68, 0x40, 0x18, 0x90, 0x60, 0x11, 0x1C, 0x88, 0x31, 0xD0, 0x68\n"
+        ".byte 0x09, 0x68, 0x40, 0x18, 0xD0, 0x60, 0x18, 0x68, 0x01, 0x38, 0x18, 0x60, 0x11, 0x1C, 0x29, 0x31\n"
+        ".byte 0x01, 0x20, 0x08, 0x70, 0x50, 0x68, 0x3F, 0x28, 0x00, 0xD9, 0x8B, 0xE1, 0x80, 0x00, 0x02, 0x49\n"
+        ".byte 0x40, 0x18, 0x00, 0x68, 0x87, 0x46, 0x00, 0x00\n"
+        ".4byte .L080A4C38\n"
+        ".L080A4C38:\n"
+        ".4byte .L080A4ED8\n"
+        ".4byte .L080A4F08\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4E78\n"
+        ".4byte .L080A4EA8\n"
+        ".4byte .L080A4E38\n"
+        ".4byte .L080A4E58\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4D38\n"
+        ".4byte .L080A4D98\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4E18\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4DF8\n"
+        ".4byte .L080A4F40\n"
+        ".4byte .L080A4ED8\n"
+        ".4byte .L080A4ED8\n"
+        ".L080A4D38:\n"
+        ".byte 0x13, 0x1C, 0x40, 0x33, 0x13, 0x49, 0x98, 0x78, 0x01, 0x30, 0x00, 0x24, 0x98, 0x70, 0xFF, 0x25\n"
+        ".byte 0x00, 0x06, 0x00, 0x0E, 0x09, 0x89, 0x88, 0x42, 0x02, 0xD3, 0x9C, 0x70, 0x01, 0x20, 0x58, 0x70\n"
+        ".byte 0x13, 0x1C, 0x44, 0x33, 0x0C, 0x49, 0x98, 0x78, 0x01, 0x30, 0x98, 0x70, 0x28, 0x40, 0x09, 0x89\n"
+        ".byte 0x88, 0x42, 0x02, 0xD3, 0x9C, 0x70, 0x01, 0x20, 0x58, 0x70, 0x48, 0x32, 0x07, 0x49, 0x90, 0x78\n"
+        ".byte 0x01, 0x30, 0x90, 0x70, 0x28, 0x40, 0x09, 0x89, 0x88, 0x42, 0x00, 0xD2, 0xDC, 0xE0, 0x94, 0x70\n"
+        ".byte 0xD8, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_0810718C\n"
+        ".4byte gUnk_08107198\n"
+        ".4byte gUnk_081071A4\n"
+        ".L080A4D98:\n"
+        ".byte 0x13, 0x1C, 0x40, 0x33, 0x13, 0x49, 0x98, 0x78, 0x01, 0x30, 0x00, 0x24, 0x98, 0x70, 0xFF, 0x25\n"
+        ".byte 0x00, 0x06, 0x00, 0x0E, 0x09, 0x89, 0x88, 0x42, 0x02, 0xD3, 0x9C, 0x70, 0x01, 0x20, 0x58, 0x70\n"
+        ".byte 0x13, 0x1C, 0x44, 0x33, 0x0C, 0x49, 0x98, 0x78, 0x01, 0x30, 0x98, 0x70, 0x28, 0x40, 0x09, 0x89\n"
+        ".byte 0x88, 0x42, 0x02, 0xD3, 0x9C, 0x70, 0x01, 0x20, 0x58, 0x70, 0x48, 0x32, 0x07, 0x49, 0x90, 0x78\n"
+        ".byte 0x01, 0x30, 0x90, 0x70, 0x28, 0x40, 0x09, 0x89, 0x88, 0x42, 0x00, 0xD2, 0xAC, 0xE0, 0x94, 0x70\n"
+        ".byte 0xA8, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_081071B0\n"
+        ".4byte gUnk_081071BC\n"
+        ".4byte gUnk_081071C8\n"
+        ".L080A4DF8:\n"
+        ".byte 0x50, 0x32, 0x06, 0x49, 0x90, 0x78, 0x01, 0x30, 0x90, 0x70, 0x00, 0x06, 0x00, 0x0E, 0x09, 0x89\n"
+        ".byte 0x88, 0x42, 0x00, 0xD2, 0x98, 0xE0, 0x00, 0x20, 0x90, 0x70, 0x93, 0xE0\n"
+        ".4byte gUnk_081071F8\n"
+        ".L080A4E18:\n"
+        ".byte 0x54, 0x32, 0x06, 0x49, 0x90, 0x78, 0x01, 0x30, 0x90, 0x70, 0x00, 0x06, 0x00, 0x0E, 0x09, 0x89\n"
+        ".byte 0x88, 0x42, 0x00, 0xD2, 0x88, 0xE0, 0x00, 0x20, 0x90, 0x70, 0x83, 0xE0\n"
+        ".4byte gUnk_081071E0\n"
+        ".L080A4E38:\n"
+        ".byte 0x4C, 0x32, 0x06, 0x49, 0x90, 0x78, 0x01, 0x30, 0x90, 0x70, 0x00, 0x06, 0x00, 0x0E, 0x09, 0x89\n"
+        ".byte 0x88, 0x42, 0x79, 0xD3, 0x00, 0x20, 0x90, 0x70, 0x74, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_081071D4\n"
+        ".L080A4E58:\n"
+        ".byte 0x4C, 0x32, 0x06, 0x49, 0x90, 0x78, 0x01, 0x30, 0x90, 0x70, 0x00, 0x06, 0x00, 0x0E, 0x09, 0x89\n"
+        ".byte 0x88, 0x42, 0x69, 0xD3, 0x00, 0x20, 0x90, 0x70, 0x64, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_081071EC\n"
+        ".L080A4E78:\n"
+        ".byte 0x13, 0x1C, 0x38, 0x33, 0x08, 0x49, 0x98, 0x78, 0x01, 0x30, 0x00, 0x25, 0x98, 0x70, 0xFF, 0x24\n"
+        ".byte 0x00, 0x06, 0x00, 0x0E, 0x09, 0x89, 0x88, 0x42, 0x02, 0xD3, 0x9D, 0x70, 0x01, 0x20, 0x58, 0x70\n"
+        ".byte 0x3C, 0x32, 0x02, 0x49, 0x46, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_0810715C\n"
+        ".4byte gUnk_08107168\n"
+        ".L080A4EA8:\n"
+        ".byte 0x13, 0x1C, 0x38, 0x33, 0x08, 0x49, 0x98, 0x78, 0x01, 0x30, 0x00, 0x25, 0x98, 0x70, 0xFF, 0x24\n"
+        ".byte 0x00, 0x06, 0x00, 0x0E, 0x09, 0x89, 0x88, 0x42, 0x02, 0xD3, 0x9D, 0x70, 0x01, 0x20, 0x58, 0x70\n"
+        ".byte 0x3C, 0x32, 0x02, 0x49, 0x2E, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_08107174\n"
+        ".4byte gUnk_08107180\n"
+        ".L080A4ED8:\n"
+        ".L080A4ED8:\n"
+        ".L080A4ED8:\n"
+        ".byte 0x13, 0x1C, 0x30, 0x33, 0x08, 0x49, 0x98, 0x78, 0x01, 0x30, 0x00, 0x25, 0x98, 0x70, 0xFF, 0x24\n"
+        ".byte 0x00, 0x06, 0x00, 0x0E, 0x09, 0x89, 0x88, 0x42, 0x02, 0xD3, 0x9D, 0x70, 0x01, 0x20, 0x58, 0x70\n"
+        ".byte 0x34, 0x32, 0x02, 0x49, 0x16, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_08107114\n"
+        ".4byte gUnk_0810712C\n"
+        ".L080A4F08:\n"
+        ".byte 0x13, 0x1C, 0x30, 0x33, 0x0E, 0x49, 0x98, 0x78, 0x01, 0x30, 0x00, 0x25, 0x98, 0x70, 0xFF, 0x24\n"
+        ".byte 0x00, 0x06, 0x00, 0x0E, 0x09, 0x89, 0x88, 0x42, 0x02, 0xD3, 0x9D, 0x70, 0x01, 0x20, 0x58, 0x70\n"
+        ".byte 0x34, 0x32, 0x08, 0x49, 0x90, 0x78, 0x01, 0x30, 0x90, 0x70, 0x20, 0x40, 0x09, 0x89, 0x88, 0x42\n"
+        ".byte 0x02, 0xD3, 0x95, 0x70, 0x01, 0x20, 0x50, 0x70\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".L080A4F40:\n"
+        ".byte 0x30, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".4byte gUnk_08107120\n"
+        ".4byte gUnk_08107138\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

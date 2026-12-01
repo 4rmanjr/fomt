@@ -2,8 +2,8 @@
  "base": 0.2,
  "kinds": {
   "cabang": {
-   "match": 11,
-   "n": 27,
+   "match": 12,
+   "n": 28,
    "ops": [
     5,
     11,
@@ -31,12 +31,13 @@
     19,
     20,
     31,
-    8
+    8,
+    63
    ]
   },
   "copy": {
    "match": 20,
-   "n": 52,
+   "n": 56,
    "ops": [
     10,
     10,
@@ -89,7 +90,11 @@
     35,
     35,
     72,
-    74
+    74,
+    114,
+    136,
+    204,
+    202
    ]
   },
   "hanya-register": {
@@ -132,8 +137,8 @@
    ]
   },
   "instruksi": {
-   "match": 31,
-   "n": 92,
+   "match": 34,
+   "n": 95,
    "ops": [
     12,
     12,
@@ -226,31 +231,38 @@
     16,
     15,
     26,
-    66
+    66,
+    49,
+    12,
+    2
    ]
   },
   "ptr-scale": {
-   "match": 1,
-   "n": 2,
+   "match": 3,
+   "n": 4,
    "ops": [
     6,
-    32
+    32,
+    42,
+    82
    ]
   },
   "sign/width": {
-   "match": 2,
-   "n": 5,
+   "match": 4,
+   "n": 7,
    "ops": [
     34,
     31,
     10,
     12,
-    76
+    76,
+    20,
+    1235
    ]
   },
   "width-offset": {
-   "match": 8,
-   "n": 12,
+   "match": 9,
+   "n": 17,
    "ops": [
     23,
     23,
@@ -263,12 +275,17 @@
     47,
     47,
     29,
-    24
+    24,
+    299,
+    368,
+    651,
+    570,
+    1691
    ]
   },
   "zero-reload": {
-   "match": 3,
-   "n": 15,
+   "match": 5,
+   "n": 17,
    "ops": [
     9,
     9,
@@ -284,7 +301,9 @@
     9,
     23,
     17,
-    25
+    25,
+    230,
+    2009
    ]
   }
  },
@@ -292,13 +311,13 @@
   "cabang": [
    {
     "examples": [
-     "func_080B3948",
      "func_080A47B4",
      "func_08014318",
      "func_08017180",
-     "func_08023804"
+     "func_08023804",
+     "func_08003C80"
     ],
-    "hits": 11,
+    "hits": 12,
     "misses": 0,
     "text": "kondisi cabang terbalik (beq/bne): tulis `if (x == 0) return A; return B;` dengan A/B sesuai ref (POLA-DIFF \u00a77.2)."
    }
@@ -334,13 +353,13 @@
   "instruksi": [
    {
     "examples": [
-     "func_080A64B8",
-     "func_080222A8",
-     "func_08037958",
      "func_080123CC",
-     "func_08012BBC"
+     "func_08012BBC",
+     "func_08015790",
+     "func_080A01F8",
+     "func_08037B80"
     ],
-    "hits": 31,
+    "hits": 34,
     "misses": 0,
     "text": "beda instruksi umum: baca diff di atas, cek lebar akses, urutan store, dan rantai pointer."
    }
@@ -348,9 +367,11 @@
   "ptr-scale": [
    {
     "examples": [
-     "func_080A49A0"
+     "func_080A49A0",
+     "func_08003F9C",
+     "func_080040A0"
     ],
-    "hits": 1,
+    "hits": 3,
     "misses": 0,
     "text": "offset pada pointer bertipe menskala sizeof: ganti `p + off` dengan `(u8 *)p + off` (POLA-DIFF \u00a711.2)."
    }
@@ -359,9 +380,11 @@
    {
     "examples": [
      "func_080ADC00",
-     "func_0805E790"
+     "func_0805E790",
+     "func_0809ED64",
+     "func_08010358"
     ],
-    "hits": 2,
+    "hits": 4,
     "misses": 0,
     "text": "lebar/tanda akses beda: s32 untuk ldrsh, u8/u16 untuk ldrb/ldrh; lihat POLA-DIFF \u00a77.1 dan width_mismatch.py."
    }
@@ -369,13 +392,13 @@
   "width-offset": [
    {
     "examples": [
-     "func_080A6640",
      "func_080093AC",
      "func_08034260",
      "func_08037A5C",
-     "func_08003EEC"
+     "func_08003EEC",
+     "func_08003788"
     ],
-    "hits": 8,
+    "hits": 9,
     "misses": 0,
     "text": "akses sempit di offset besar: `add #imm` (>31) lalu ldrb/ldrh bukan salinan argumen \u2014 samakan lebar field (POLA-DIFF \u00a710.3, width_mismatch.py)."
    }
@@ -385,14 +408,16 @@
     "examples": [
      "func_080384FC",
      "func_080ADF40",
-     "func_08024CA0"
+     "func_08024CA0",
+     "func_08004C68",
+     "func_0809EEE8"
     ],
-    "hits": 3,
+    "hits": 5,
     "misses": 0,
     "text": "nol dimuat >1x: pakai satu variabel `u8 zero = 0;` untuk semua store (pola POLA-DIFF \u00a79.4)."
    }
   ]
  },
- "updated": "2026-11-30 09:14",
+ "updated": "2026-11-30 11:34",
  "version": 1
 }

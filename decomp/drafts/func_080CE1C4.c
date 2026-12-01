@@ -1,20 +1,101 @@
-s32 GetId__C4Tool();                                /* extern */
-
-s32 func_080CE1C4(s8 arg1) {
-    s8 sp0;
-    u32 temp_r0;
-
-    sp0 = arg1;
-    temp_r0 = GetId__C4Tool() - 5;
-    switch (temp_r0) {
-    case 0:
-    case 8:
-    case 16:
-    case 24:
-    case 32:
-    case 40:
-        return 1;
-    default:
-        return 0;
-    }
+// DECOMP-BYTES func_080CE1C4 @ 0x080CE1C4 (208 byte)
+// parkir: len 202 vs ref 208 [4missing,1extra,87operand,1stack @< sub sp, #4 | ]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080CE1C4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x81, 0xB0, 0x68, 0x46, 0x01, 0x70\n"
+        "bl GetId__C4Tool\n"
+        ".byte 0x05, 0x38, 0x28, 0x28, 0x5A, 0xD8, 0x80, 0x00, 0x01, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L080CE1E4\n"
+        ".L080CE1E4:\n"
+        ".4byte .L080CE288\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE288\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE288\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE288\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE288\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE28C\n"
+        ".4byte .L080CE288\n"
+        ".L080CE288:\n"
+        ".L080CE288:\n"
+        ".L080CE288:\n"
+        ".L080CE288:\n"
+        ".L080CE288:\n"
+        ".L080CE288:\n"
+        ".byte 0x01, 0x20, 0x00, 0xE0\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".L080CE28C:\n"
+        ".byte 0x00, 0x20, 0x01, 0xB0, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

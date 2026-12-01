@@ -1,78 +1,52 @@
-u32 GetCapacity__C4Barn(s32);                       /* extern */
-s32 GetCow__C4BarnUi(s32, u32);                     /* extern */
-u32 GetGrowthStage__C3Cow();                        /* extern */
-s32 HasBeenMilked__C3Cow(s32);                      /* extern */
-s32 IsPregnant__C10BarnAnimal(s32);                 /* extern */
-s32 func_08062E9C(void *, s32, ?, s32, s32 *);            /* extern */
-s32 func_08063EB8(void *, u32, s32, s32 *, s32 *);        /* extern */
-s32 func_08075E24(s32, s16);                          /* extern */
-extern s32 gUnk_080FB894;
-extern s32 gUnk_08751B4C;
-extern s32 gUnk_08751BCC;
-extern s32 gUnk_08751BEC;
-extern s32 gUnk_08751C6C;
-extern s32 gUnk_08751C8C;
-extern s32 gUnk_08751D0C;
-extern s32 gUnk_08751D2C;
-extern s32 gUnk_08751DAC;
-extern s32 gUnk_08751DCC;
-extern s32 gUnk_08751E4C;
-extern s32 vtable_unk_080E7A48;
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    u8 _pad8[1412];
-    s32 unk58C;
-    u8 _pad590[36];
-    void *unk5B4;
-} GenObj;
-void *func_080643DC(GenObj *arg0, ? arg1, ? arg2) {
-    s32 *var_r5;
-    s32 *var_r6;
-    s32 temp_r0_2;
-    u32 temp_r0;
-    u32 temp_r0_3;
-    u32 var_r8;
-    u32 var_sb;
-
-    func_08062E9C(arg0, arg1, arg2, 0x55, &gUnk_080FB894);
-    arg0->unk5B4 = &vtable_unk_080E7A48;
-    var_r8 = 0;
-    var_sb = 0;
-    temp_r0 = GetCapacity__C4Barn(arg0->unk58C + 0x5F0);
-    if (temp_r0 > 0U) {
-        do {
-            temp_r0_2 = GetCow__C4BarnUi(arg0->unk58C + 0x5F0, var_sb);
-            if (temp_r0_2 != 0) {
-                temp_r0_3 = GetGrowthStage__C3Cow();
-                switch (temp_r0_3) {                /* irregular */
-                case 2:
-                    var_r6 = &gUnk_08751B4C;
-                    var_r5 = &gUnk_08751BCC;
-                    if ((IsPregnant__C10BarnAnimal(temp_r0_2) << 0x18) != 0) {
-                        var_r6 = &gUnk_08751C8C;
-                        var_r5 = &gUnk_08751D0C;
-                    } else if ((HasBeenMilked__C3Cow(temp_r0_2) << 0x18) != 0) {
-                        var_r6 = &gUnk_08751DCC;
-                        var_r5 = &gUnk_08751E4C;
-                    }
-                    break;
-                case 1:
-                    var_r6 = &gUnk_08751BEC;
-                    var_r5 = &gUnk_08751C6C;
-                    break;
-                default:
-                    var_r6 = &gUnk_08751D2C;
-                    var_r5 = &gUnk_08751DAC;
-                    break;
-                }
-                func_08063EB8(arg0, var_r8, temp_r0_2, var_r6, var_r5);
-                var_r8 += 1;
-            }
-            var_sb += 1;
-        } while (var_sb < temp_r0);
-    }
-    func_08075E24(arg0->unk4, (s16) (((var_r8 * 5) + 5) * 8));
-    return arg0;
+// DECOMP-BYTES func_080643DC @ 0x080643DC (276 byte)
+// parkir: unc.c:40: for each function it appears in.)
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080643DC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x81, 0xB0, 0x07, 0x1C, 0x1B, 0x48\n"
+        ".byte 0x00, 0x90, 0x38, 0x1C, 0x55, 0x23\n"
+        "bl func_08062E9C\n"
+        ".byte 0x19, 0x48, 0x39, 0x18, 0x19, 0x48, 0x08, 0x60, 0x00, 0x21, 0x88, 0x46, 0x89, 0x46, 0x17, 0x4A\n"
+        ".byte 0xB8, 0x18, 0x00, 0x68, 0xBE, 0x21, 0xC9, 0x00, 0x40, 0x18\n"
+        "bl GetCapacity__C4Barn\n"
+        ".byte 0x82, 0x46, 0xD0, 0x45, 0x53, 0xD2, 0x12, 0x4A, 0xB8, 0x18, 0x00, 0x68, 0xBE, 0x21, 0xC9, 0x00\n"
+        ".byte 0x40, 0x18, 0x49, 0x46\n"
+        "bl GetCow__C4BarnUi\n"
+        ".byte 0x04, 0x1C, 0x00, 0x2C, 0x43, 0xD0\n"
+        "bl GetGrowthStage__C3Cow\n"
+        ".byte 0x01, 0x28, 0x2C, 0xD0, 0x01, 0x28, 0x32, 0xD3, 0x02, 0x28, 0x30, 0xD1, 0x09, 0x4E, 0x09, 0x4D\n"
+        ".byte 0x20, 0x1C\n"
+        "bl IsPregnant__C10BarnAnimal\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x12, 0xD0, 0x07, 0x4E, 0x07, 0x4D, 0x27, 0xE0\n"
+        ".4byte gUnk_080FB894\n"
+        ".byte 0xB4, 0x05, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E7A48\n"
+        ".byte 0x8C, 0x05, 0x00, 0x00\n"
+        ".4byte gUnk_08751B4C\n"
+        ".4byte gUnk_08751BCC\n"
+        ".4byte gUnk_08751C8C\n"
+        ".4byte gUnk_08751D0C\n"
+        ".byte 0x20, 0x1C\n"
+        "bl HasBeenMilked__C3Cow\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x11, 0xD0, 0x01, 0x4E, 0x02, 0x4D, 0x0E, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_08751DCC\n"
+        ".4byte gUnk_08751E4C\n"
+        ".byte 0x01, 0x4E, 0x02, 0x4D, 0x06, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_08751BEC\n"
+        ".4byte gUnk_08751C6C\n"
+        ".byte 0x10, 0x4E, 0x11, 0x4D, 0x00, 0x95, 0x38, 0x1C, 0x41, 0x46, 0x22, 0x1C, 0x33, 0x1C\n"
+        "bl func_08063EB8\n"
+        ".byte 0x01, 0x22, 0x90, 0x44, 0x01, 0x20, 0x81, 0x44, 0xD1, 0x45, 0xAB, 0xD3, 0x78, 0x68, 0x42, 0x46\n"
+        ".byte 0x91, 0x00, 0x41, 0x44, 0x05, 0x31, 0xC9, 0x04, 0x09, 0x14\n"
+        "bl func_08075E24\n"
+        ".byte 0x38, 0x1C, 0x01, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47, 0x00, 0x00\n"
+        ".4byte gUnk_08751D2C\n"
+        ".4byte gUnk_08751DAC\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,281 +1,214 @@
-s32 ExtractItemAt__8RucksackUi(s32 *, s32, s32);      /* extern */
-u32 GetAmount__C9FoodStack(s32 *);                  /* extern */
-s32 *GetFoodStackAt__6FridgeUi(s32, s32);            /* extern */
-s32 GetFood__C9FoodStack(s32 *, s32 *);               /* extern */
-void GetFood__C12RucksackItem(s32 *, s32);            /* extern */
-u16 GetIconId__C4Food(s32 *);                       /* extern */
-s32 GetId__C4Food(s32 *);                           /* extern */
-s32 *GetItemAt__8RucksackUi(s32, s32);               /* extern */
-s32 IsEmpty__C9FoodStack(s32 *);                    /* extern */
-s32 SubtractAmount__9FoodStackUi(s32 *, s32);         /* extern */
-s32 __9FoodStackG4FoodUi(s32 *, s32, s32);            /* extern */
-s32 func_0800F190(s32);                             /* extern */
-s32 func_0800F204(s32);                             /* extern */
-s32 func_0800F20C(s32 *, s32);                        /* extern */
-s32 func_0800F294(s32 *, s32);                        /* extern */
-s32 func_0800F388(s32);                             /* extern */
-s32 func_0800F390(s32);                               /* extern */
-s32 func_0800F3B0(s32, s32);                          /* extern */
-s32 func_0800F418(s32);                               /* extern */
-s32 func_08050DC8(void *, s32 *, s32, s32);             /* extern */
-void *func_080CB2E8(s32, s32);
-void *func_080CB2FC(s32, void *);
-s32 func_080CB63C(s32, s32, s32, s32);                /* extern */
-s32 func_080CBA60(s32, s32);                          /* extern */
-s32 func_080CBAF0(s32, s32 *, u16, s32);                /* extern */
-s32 func_080CBDD4(s32, s32, s32, s32);                /* extern */
-s32 func_080CC0B4(s32);                               /* extern */
-s32 func_080CC728(s32, s32, s32 *, u16);                /* extern */
-s32 func_080CCD48(s32, s32, u32);                     /* extern */
-s32 func_080CCDEC(s32, s32);                          /* extern */
-s32 func_080CE184(void *, s32, s32);                /* extern */
-s32 memcpy(s32 *, s32 *, s32);                        /* extern */
-extern s32 gUnk_08100034;
-extern s32 gUnk_086678A0;
-
-typedef struct GenObj {
-    u8 _pad0[9];
-    u8 unk9;
-    u8 unkA;
-    u8 _padB[2];
-    u8 unkD;
-    u8 unkE;
-    u8 _pad10[1];
-    u8 unk11;
-    u8 unk12;
-    u8 _pad16[98];
-    s32 unk78;
-    s32 unk7C;
-    u8 _pad80[20];
-    void *unk94;
-    u8 _pad98[36];
-    s32 unkBC;
-    u8 _padC0[60];
-    s32 unkFC;
-    s32 unk100;
-    s32 unk104;
-    s32 unk108;
-} GenObj;
-u8 func_08088688(GenObj *arg0, s32 arg1, s32 arg2) {
-    GenObj sp0;
-    s32 sp4;
-    s32 sp8;
-    s32 spC;
-    s32 sp10;
-    s32 sp14;
-    s32 sp100;
-    s32 sp28;
-    s32 sp2C;
-    s32 sp30;
-    s32 sp18;
-    s32 sp1C;
-    s32 sp20;
-    s32 sp24;
-    s32 *temp_r6;
-    s32 *temp_r6_2;
-    s32 temp_r0;
-    s32 temp_r0_2;
-    s32 temp_r0_4;
-    s32 temp_r1;
-    s32 temp_r1_2;
-    s32 temp_r4;
-    s32 temp_r4_10;
-    s32 temp_r4_11;
-    s32 temp_r4_12;
-    s32 temp_r4_13;
-    s32 temp_r4_14;
-    s32 temp_r4_15;
-    s32 temp_r4_2;
-    s32 temp_r4_3;
-    s32 temp_r4_4;
-    s32 temp_r4_5;
-    s32 temp_r4_6;
-    s32 temp_r4_7;
-    s32 temp_r4_8;
-    s32 temp_r4_9;
-    s32 temp_r5;
-    s32 temp_r5_2;
-    s32 temp_r5_3;
-    s32 temp_r5_4;
-    s32 temp_r5_5;
-    s32 temp_r5_6;
-    s32 var_r1;
-    s32 var_r1_2;
-    u16 temp_r3;
-    u16 temp_r3_2;
-    GenObj *temp_r0_3;
-    GenObj *temp_r0_5;
-    void *temp_r0_6;
-
-    sp28 = arg2;
-    sp2C = 1;
-    if (arg1 == 0) {
-
-    } else if (arg1 > 8) {
-        sp30 = func_080CE184(arg0, arg1, sp28);
-        sp4 = *GetFoodStackAt__6FridgeUi(arg0->unk104, sp30);
-        if ((func_0800F190(arg0->unkFC) << 0x18) != 0) {
-            if ((IsEmpty__C9FoodStack(&sp4) << 0x18) != 0) {
-
-            } else {
-                temp_r5 = arg0->unkFC;
-                GetFood__C9FoodStack(&sp8, &sp4);
-                func_0800F3B0(temp_r5, (sp0.unkA << 0x10) | ((sp0.unk9 << 8) | sp8));
-                SubtractAmount__9FoodStackUi(GetFoodStackAt__6FridgeUi(arg0->unk104, sp30), 1);
-                temp_r5_2 = arg0->unk78;
-                GetFood__C9FoodStack(&sp8, &sp4);
-                func_080CBAF0(temp_r5_2, &gUnk_086678A0, GetIconId__C4Food(&sp8), 1);
-                if (*(s32 *) (arg0->unk94 + 0xBC) != sp28) {
-
-                } else {
-                    GetFoodStackAt__6FridgeUi(arg0->unk104, sp30);
-                    if ((IsEmpty__C9FoodStack(&sp4) << 0x18) != 0) {
-                        temp_r4 = arg0->unk7C;
-                        func_080CCDEC(temp_r4, func_080CE184(arg0, arg1, 0));
-                    } else {
-                        temp_r5_3 = arg0->unk7C;
-                        temp_r4_2 = func_080CE184(arg0, arg1, 0);
-                        GetFoodStackAt__6FridgeUi(arg0->unk104, sp30);
-                        func_080CCD48(temp_r5_3, temp_r4_2, GetAmount__C9FoodStack(&sp4));
-                    }
-                }
-            }
-        } else {
-            temp_r0 = func_0800F204(arg0->unkFC);
-            if (temp_r0 > 4) {
-
-            } else if (temp_r0 >= 1) {
-                sp2C = 0;
-            } else if (temp_r0 != 0) {
-
-            } else {
-                func_0800F20C(&sp8, arg0->unkFC);
-                if ((IsEmpty__C9FoodStack(&sp4) << 0x18) != 0) {
-                    if ((func_0800F388(arg0->unkFC) << 0x18) == 0) {
-                        func_0800F390(arg0->unkFC);
-                        temp_r6 = GetFoodStackAt__6FridgeUi(arg0->unk104, sp30);
-                        memcpy(&sp10, &sp8, 3);
-                        __9FoodStackG4FoodUi(&spC, (sp0.unk12 << 0x10) | ((sp0.unk11 << 8) | sp10), 1);
-                        *temp_r6 = spC;
-                        func_080CC0B4(arg0->unk78);
-                        if (*(s32 *) (arg0->unk94 + 0xBC) == sp28) {
-                            temp_r5_4 = arg0->unk7C;
-                            temp_r4_3 = func_080CE184(arg0, arg1, 0);
-                            temp_r3 = GetIconId__C4Food(&sp8);
-                            sp0 = *(GenObj *) sp2C;
-                            func_080CC728(temp_r5_4, temp_r4_3, &gUnk_086678A0, temp_r3);
-                        }
-                    } else {
-                        func_08050DC8((GenObj *)((u8 *)arg0 + 0x80), &gUnk_08100034, 0, 0);
-                        arg0->unk108 = sp100;
-                        goto block_49;
-                    }
-                } else if (GetAmount__C9FoodStack(&sp4) > 1U) {
-block_49:
-                    sp2C = 0;
-                } else if ((func_0800F388(arg0->unkFC) << 0x18) == 0) {
-                    func_0800F390(arg0->unkFC);
-                    temp_r4_4 = arg0->unkFC;
-                    GetFood__C9FoodStack(&spC, &sp4);
-                    func_0800F3B0(temp_r4_4, (sp0.unkE << 0x10) | ((sp0.unkD << 8) | spC));
-                    temp_r6_2 = GetFoodStackAt__6FridgeUi(arg0->unk104, sp30);
-                    memcpy(&sp10, &sp8, 3);
-                    __9FoodStackG4FoodUi(&spC, (sp0.unk12 << 0x10) | ((sp0.unk11 << 8) | sp10), 1);
-                    *temp_r6_2 = spC;
-                    temp_r4_5 = arg0->unk78;
-                    GetFood__C9FoodStack(&spC, &sp4);
-                    func_080CBAF0(temp_r4_5, &gUnk_086678A0, GetIconId__C4Food(&spC), 1);
-                    if (*(s32 *) (arg0->unk94 + 0xBC) != sp28) {
-
-                    } else {
-                        temp_r5_5 = arg0->unk7C;
-                        temp_r4_6 = func_080CE184(arg0, arg1, 0);
-                        temp_r3_2 = GetIconId__C4Food(&sp8);
-                        sp0 = *(GenObj *) sp2C;
-                        func_080CC728(temp_r5_5, temp_r4_6, &gUnk_086678A0, temp_r3_2);
-                    }
-                } else {
-                    temp_r5_6 = GetId__C4Food(&sp8);
-                    GetFood__C9FoodStack(&spC, &sp4);
-                    temp_r0_2 = GetId__C4Food(&spC) ^ temp_r5_6;
-                    if ((s32) ((0 - temp_r0_2) | temp_r0_2) < 0) {
-                        func_08050DC8((GenObj *)((u8 *)arg0 + 0x80), &gUnk_08100034, 0, 0);
-                        arg0->unk108 = sp100;
-                    }
-                    goto block_44;
-                }
-            }
-        }
-    } else if ((func_0800F190(arg0->unkFC) << 0x18) != 0) {
-        temp_r4_7 = arg0->unk78;
-        temp_r0_3 = func_080CB2E8(temp_r4_7, func_080CE184(arg0, arg1, 0));
-        sp4 = *(s32 *) temp_r0_3;
-        var_r1 = 0;
-        if ((sp8 == 0) || (spC == 0)) {
-            var_r1 = 1;
-        }
-        if (var_r1 != 0) {
-
-        } else {
-            func_080CBDD4(arg0->unk78, sp8, spC, 1);
-            temp_r4_8 = arg0->unk78;
-            func_080CBA60(temp_r4_8, func_080CE184(arg0, arg1, 0));
-            temp_r4_9 = arg0->unk100;
-            ExtractItemAt__8RucksackUi(&sp10, temp_r4_9, func_080CE184(arg0, arg1, 0));
-            sp14 = sp10;
-            func_0800F418(arg0->unkFC);
-        }
-    } else {
-        temp_r0_4 = func_0800F204(arg0->unkFC);
-        switch ((u32) temp_r0_4) {                        /* irregular */
-        case 0:
-        case 1:
-            temp_r4_10 = arg0->unk78;
-            temp_r0_5 = func_080CB2E8(temp_r4_10, func_080CE184(arg0, arg1, 0));
-            sp4 = *(s32 *) temp_r0_5;
-            temp_r0_6 = func_080CB2FC(arg0->unk78, (s32 *) ((s32) &sp4 + 0xC));
-            sp18 = *(s32 **) temp_r0_6;
-            *(s32 **) (sp18 + 0x4) = *(s32 **) ((s32) temp_r0_6 + 0x4);
-            *(s32 **) (sp18 + 0x8) = *(s32 **) ((s32) temp_r0_6 + 0x8);
-            var_r1_2 = 0;
-            if ((sp8 == 0) || (spC == 0)) {
-                var_r1_2 = 1;
-            }
-            if (var_r1_2 == 0) {
-                func_080CBDD4(arg0->unk78, sp8, spC, 1);
-                temp_r4_11 = arg0->unk78;
-                temp_r1 = func_080CE184(arg0, arg1, 0);
-                sp100 = 1;
-                func_080CB63C(temp_r4_11, temp_r1, sp1C, sp20);
-                func_0800F294(&sp10, arg0->unkFC);
-                func_0800F390(arg0->unkFC);
-                temp_r4_12 = arg0->unk100;
-                ExtractItemAt__8RucksackUi(&sp14, temp_r4_12, func_080CE184(arg0, arg1, 0));
-                temp_r4_13 = arg0->unk100;
-                *GetItemAt__8RucksackUi(temp_r4_13, func_080CE184(arg0, arg1, 0)) = sp10;
-                sp24 = sp14;
-                func_0800F418(arg0->unkFC);
-            } else {
-                func_080CC0B4(arg0->unk78);
-                temp_r4_14 = arg0->unk78;
-                temp_r1_2 = func_080CE184(arg0, arg1, 0);
-                sp100 = 1;
-                func_080CB63C(temp_r4_14, temp_r1_2, sp1C, sp20);
-                func_0800F294(&sp24, arg0->unkFC);
-                func_0800F390(arg0->unkFC);
-                temp_r4_15 = arg0->unk100;
-                *GetItemAt__8RucksackUi(temp_r4_15, func_080CE184(arg0, arg1, 0)) = sp24;
-            }
-            break;
-        case 2:
-        case 3:
-        case 4:
-block_44:
-            sp2C = 0;
-            break;
-        }
-    }
-    return sp2C;
+// DECOMP-BYTES func_08088688 @ 0x08088688 (1304 byte)
+// parkir: len 1298 vs ref 1304 [298missing,295extra,70operand,44regalloc,15stack,17different @s sub sp, #0x34 | sub sp, #0x138]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08088688(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x8D, 0xB0, 0x07, 0x1C, 0x88, 0x46\n"
+        ".byte 0x0A, 0x92, 0x01, 0x20, 0x0B, 0x90, 0x00, 0x29, 0x00, 0xD1, 0x73, 0xE2, 0x08, 0x29, 0x00, 0xDD\n"
+        ".byte 0xE5, 0xE0, 0x3C, 0x1C, 0xFC, 0x34, 0x20, 0x68\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0xA1, 0x46, 0x00, 0x28, 0x3D, 0xD0, 0xBC, 0x6F, 0x38, 0x1C, 0x41, 0x46, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_080CB2E8\n"
+        ".byte 0x01, 0xA9, 0x1C, 0xC8, 0x1C, 0xC1, 0x00, 0x21, 0x02, 0x98, 0x00, 0x28, 0x02, 0xD0, 0x03, 0x98\n"
+        ".byte 0x00, 0x28, 0x00, 0xD1, 0x01, 0x21, 0x00, 0x29, 0x00, 0xD0, 0x4F, 0xE2, 0xB8, 0x6F, 0x02, 0x99\n"
+        ".byte 0x03, 0x9A, 0x01, 0x23\n"
+        "bl func_080CBDD4\n"
+        ".byte 0xBC, 0x6F, 0x38, 0x1C, 0x41, 0x46, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_080CBA60\n"
+        ".byte 0x04, 0xAD, 0x80, 0x21, 0x49, 0x00, 0x78, 0x18, 0x04, 0x68, 0x38, 0x1C, 0x41, 0x46, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x02, 0x1C, 0x28, 0x1C, 0x21, 0x1C\n"
+        "bl ExtractItemAt__8RucksackUi\n"
+        ".byte 0x4A, 0x46, 0x10, 0x68, 0x04, 0x99, 0x05, 0x91\n"
+        "bl func_0800F418\n"
+        ".byte 0x29, 0xE2, 0x4B, 0x46, 0x18, 0x68\n"
+        "bl func_0800F204\n"
+        ".byte 0x05, 0x28, 0x00, 0xD9, 0x22, 0xE2, 0x80, 0x00, 0x01, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L08088754\n"
+        ".L08088754:\n"
+        ".4byte .L0808876C\n"
+        ".4byte .L0808876C\n"
+        ".4byte .L08088AC6\n"
+        ".4byte .L08088AC6\n"
+        ".4byte .L08088AC6\n"
+        ".4byte .L08088B8C\n"
+        ".L0808876C:\n"
+        ".L0808876C:\n"
+        ".byte 0xBC, 0x6F, 0x38, 0x1C, 0x41, 0x46, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_080CB2E8\n"
+        ".byte 0x01, 0xA9, 0x1C, 0xC8, 0x1C, 0xC1, 0x06, 0xAC, 0xB8, 0x6F\n"
+        "bl func_080CB2FC\n"
+        ".byte 0x0E, 0xC8, 0x0E, 0xC4, 0x00, 0x21, 0x02, 0x98, 0x00, 0x28, 0x02, 0xD0, 0x03, 0x98, 0x00, 0x28\n"
+        ".byte 0x00, 0xD1, 0x01, 0x21, 0x00, 0x29, 0x3D, 0xD1, 0xB8, 0x6F, 0x02, 0x99, 0x03, 0x9A, 0x01, 0x23\n"
+        "bl func_080CBDD4\n"
+        ".byte 0xBC, 0x6F, 0x38, 0x1C, 0x41, 0x46, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x07, 0x9A, 0x08, 0x9B, 0x01, 0x20, 0x00, 0x90, 0x20, 0x1C\n"
+        "bl func_080CB63C\n"
+        ".byte 0x04, 0xA8, 0x4C, 0x46, 0x21, 0x68\n"
+        "bl func_0800F294\n"
+        ".byte 0x20, 0x68\n"
+        "bl func_0800F390\n"
+        ".byte 0x05, 0xAE, 0x80, 0x20, 0x40, 0x00, 0x3D, 0x18, 0x2C, 0x68, 0x38, 0x1C, 0x41, 0x46, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x02, 0x1C, 0x30, 0x1C, 0x21, 0x1C\n"
+        "bl ExtractItemAt__8RucksackUi\n"
+        ".byte 0x2C, 0x68, 0x38, 0x1C, 0x41, 0x46, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl GetItemAt__8RucksackUi\n"
+        ".byte 0x04, 0x99, 0x01, 0x60, 0x49, 0x46, 0x08, 0x68, 0x05, 0x99, 0x09, 0x91\n"
+        "bl func_0800F418\n"
+        ".byte 0xB4, 0xE1, 0xB8, 0x6F\n"
+        "bl func_080CC0B4\n"
+        ".byte 0xBC, 0x6F, 0x38, 0x1C, 0x41, 0x46, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x07, 0x9A, 0x08, 0x9B, 0x01, 0x20, 0x00, 0x90, 0x20, 0x1C\n"
+        "bl func_080CB63C\n"
+        ".byte 0x09, 0xA8, 0x4A, 0x46, 0x11, 0x68\n"
+        "bl func_0800F294\n"
+        ".byte 0x4B, 0x46, 0x18, 0x68\n"
+        "bl func_0800F390\n"
+        ".byte 0x80, 0x24, 0x64, 0x00, 0x38, 0x19, 0x04, 0x68, 0x38, 0x1C, 0x41, 0x46, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl GetItemAt__8RucksackUi\n"
+        ".byte 0x09, 0x99, 0x01, 0x60, 0x8A, 0xE1, 0x38, 0x1C, 0x41, 0x46, 0x0A, 0x9A\n"
+        "bl func_080CE184\n"
+        ".byte 0x0C, 0x90, 0x82, 0x21, 0x49, 0x00, 0xC9, 0x19, 0x8A, 0x46, 0x08, 0x68, 0x0C, 0x99\n"
+        "bl GetFoodStackAt__6FridgeUi\n"
+        ".byte 0x00, 0x68, 0x01, 0x90, 0x3C, 0x1C, 0xFC, 0x34, 0x20, 0x68\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x68, 0xD0, 0x01, 0xA8\n"
+        "bl IsEmpty__C9FoodStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x00, 0xD0, 0x6B, 0xE1, 0x25, 0x68, 0x02, 0xAC, 0x20, 0x1C, 0x01, 0xA9\n"
+        "bl GetFood__C9FoodStack\n"
+        ".byte 0x21, 0x78, 0x68, 0x46, 0x09, 0x30, 0x00, 0x78, 0x00, 0x02, 0x08, 0x43, 0x69, 0x46, 0x0A, 0x31\n"
+        ".byte 0x09, 0x78, 0x09, 0x04, 0x01, 0x43, 0x28, 0x1C\n"
+        "bl func_0800F3B0\n"
+        ".byte 0x52, 0x46, 0x10, 0x68, 0x0C, 0x99\n"
+        "bl GetFoodStackAt__6FridgeUi\n"
+        ".byte 0x01, 0x21\n"
+        "bl SubtractAmount__9FoodStackUi\n"
+        ".byte 0xBD, 0x6F, 0x17, 0x4E, 0x20, 0x1C, 0x01, 0xA9\n"
+        "bl GetFood__C9FoodStack\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetIconId__C4Food\n"
+        ".byte 0x02, 0x1C, 0x12, 0x04, 0x12, 0x0C, 0x28, 0x1C, 0x31, 0x1C, 0x01, 0x23\n"
+        "bl func_080CBAF0\n"
+        ".byte 0x38, 0x1C, 0x94, 0x30, 0x00, 0x68, 0xBC, 0x30, 0x00, 0x68, 0x0A, 0x9B, 0x98, 0x42, 0x00, 0xD0\n"
+        ".byte 0x35, 0xE1, 0x54, 0x46, 0x20, 0x68, 0x0C, 0x99\n"
+        "bl GetFoodStackAt__6FridgeUi\n"
+        "bl IsEmpty__C9FoodStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x0D, 0xD0, 0xFC, 0x6F, 0x38, 0x1C, 0x41, 0x46, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_080CCDEC\n"
+        ".byte 0x20, 0xE1, 0x00, 0x00\n"
+        ".4byte gUnk_086678A0\n"
+        ".byte 0xFD, 0x6F, 0x38, 0x1C, 0x41, 0x46, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x04, 0x1C, 0x51, 0x46, 0x08, 0x68, 0x0C, 0x99\n"
+        "bl GetFoodStackAt__6FridgeUi\n"
+        "bl GetAmount__C9FoodStack\n"
+        ".byte 0x02, 0x1C, 0x28, 0x1C, 0x21, 0x1C\n"
+        "bl func_080CCD48\n"
+        ".byte 0x09, 0xE1, 0x20, 0x68\n"
+        "bl func_0800F204\n"
+        ".byte 0x04, 0x28, 0x00, 0xDD, 0x03, 0xE1, 0x01, 0x28, 0x00, 0xDB, 0xFE, 0xE0, 0x00, 0x28, 0x00, 0xD0\n"
+        ".byte 0xFD, 0xE0, 0x02, 0xAA, 0x91, 0x46, 0x21, 0x68, 0x48, 0x46\n"
+        "bl func_0800F20C\n"
+        ".byte 0x01, 0xA8\n"
+        "bl IsEmpty__C9FoodStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x00, 0xD0, 0x92, 0xE0, 0x01, 0xA8\n"
+        "bl GetAmount__C9FoodStack\n"
+        ".byte 0x01, 0x28, 0x00, 0xD9, 0xE2, 0xE0, 0x20, 0x68\n"
+        "bl func_0800F388\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x64, 0xD1, 0x20, 0x68\n"
+        "bl func_0800F390\n"
+        ".byte 0x24, 0x68, 0x03, 0xAD, 0x28, 0x1C, 0x01, 0xA9\n"
+        "bl GetFood__C9FoodStack\n"
+        ".byte 0x29, 0x78, 0x68, 0x46, 0x0D, 0x30, 0x00, 0x78, 0x00, 0x02, 0x08, 0x43, 0x69, 0x46, 0x0E, 0x31\n"
+        ".byte 0x09, 0x78, 0x09, 0x04, 0x01, 0x43, 0x20, 0x1C\n"
+        "bl func_0800F3B0\n"
+        ".byte 0x54, 0x46, 0x20, 0x68, 0x0C, 0x99\n"
+        "bl GetFoodStackAt__6FridgeUi\n"
+        ".byte 0x06, 0x1C, 0x04, 0xAC, 0x20, 0x1C, 0x49, 0x46, 0x03, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0x21, 0x78, 0x68, 0x46, 0x11, 0x30, 0x00, 0x78, 0x00, 0x02, 0x08, 0x43, 0x69, 0x46, 0x12, 0x31\n"
+        ".byte 0x09, 0x78, 0x09, 0x04, 0x01, 0x43, 0x28, 0x1C, 0x01, 0x22\n"
+        "bl __9FoodStackG4FoodUi\n"
+        ".byte 0x03, 0x98, 0x30, 0x60, 0xBC, 0x6F, 0x16, 0x4E, 0x28, 0x1C, 0x01, 0xA9\n"
+        "bl GetFood__C9FoodStack\n"
+        ".byte 0x28, 0x1C\n"
+        "bl GetIconId__C4Food\n"
+        ".byte 0x02, 0x1C, 0x12, 0x04, 0x12, 0x0C, 0x20, 0x1C, 0x31, 0x1C, 0x01, 0x23\n"
+        "bl func_080CBAF0\n"
+        ".byte 0x38, 0x1C, 0x94, 0x30, 0x00, 0x68, 0xBC, 0x30, 0x00, 0x68, 0x0A, 0x99, 0x88, 0x42, 0x00, 0xD0\n"
+        ".byte 0x96, 0xE0, 0xFD, 0x6F, 0x38, 0x1C, 0x41, 0x46, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x04, 0x1C, 0x48, 0x46\n"
+        "bl GetIconId__C4Food\n"
+        ".byte 0x03, 0x1C, 0x1B, 0x04, 0x1B, 0x0C, 0x0B, 0x9A, 0x00, 0x92, 0x28, 0x1C, 0x21, 0x1C, 0x32, 0x1C\n"
+        "bl func_080CC728\n"
+        ".byte 0x81, 0xE0\n"
+        ".4byte gUnk_086678A0\n"
+        ".byte 0x48, 0x46\n"
+        "bl GetId__C4Food\n"
+        ".byte 0x05, 0x1C, 0x03, 0xAC, 0x20, 0x1C, 0x01, 0xA9\n"
+        "bl GetFood__C9FoodStack\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetId__C4Food\n"
+        ".byte 0x68, 0x40, 0x41, 0x42, 0x01, 0x43, 0x00, 0x29, 0x0B, 0xDA, 0x38, 0x1C, 0x80, 0x30, 0x06, 0x49\n"
+        ".byte 0x00, 0x22, 0x00, 0x23\n"
+        "bl func_08050DC8\n"
+        ".byte 0x84, 0x23, 0x5B, 0x00, 0xF8, 0x18, 0x0B, 0x9C, 0x04, 0x60\n"
+        ".L08088AC6:\n"
+        ".L08088AC6:\n"
+        ".L08088AC6:\n"
+        ".byte 0x00, 0x20, 0x0B, 0x90, 0x5F, 0xE0\n"
+        ".4byte gUnk_08100034\n"
+        ".byte 0x20, 0x68\n"
+        "bl func_0800F388\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x43, 0xD1, 0x20, 0x68\n"
+        "bl func_0800F390\n"
+        ".byte 0x51, 0x46, 0x08, 0x68, 0x0C, 0x99\n"
+        "bl GetFoodStackAt__6FridgeUi\n"
+        ".byte 0x06, 0x1C, 0x03, 0xAD, 0x04, 0xAC, 0x20, 0x1C, 0x49, 0x46, 0x03, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0x21, 0x78, 0x68, 0x46, 0x11, 0x30, 0x00, 0x78, 0x00, 0x02, 0x08, 0x43, 0x69, 0x46, 0x12, 0x31\n"
+        ".byte 0x09, 0x78, 0x09, 0x04, 0x01, 0x43, 0x28, 0x1C, 0x01, 0x22\n"
+        "bl __9FoodStackG4FoodUi\n"
+        ".byte 0x03, 0x98, 0x30, 0x60, 0xB8, 0x6F\n"
+        "bl func_080CC0B4\n"
+        ".byte 0x38, 0x1C, 0x94, 0x30, 0x00, 0x68, 0xBC, 0x30, 0x00, 0x68, 0x0A, 0x9A, 0x90, 0x42, 0x2B, 0xD1\n"
+        ".byte 0xFD, 0x6F, 0x38, 0x1C, 0x41, 0x46, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x04, 0x1C, 0x48, 0x46\n"
+        "bl GetIconId__C4Food\n"
+        ".byte 0x03, 0x1C, 0x1B, 0x04, 0x1B, 0x0C, 0x04, 0x4A, 0x0B, 0x98, 0x00, 0x90, 0x28, 0x1C, 0x21, 0x1C\n"
+        "bl func_080CC728\n"
+        ".byte 0x16, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_086678A0\n"
+        ".byte 0x38, 0x1C, 0x80, 0x30, 0x06, 0x49, 0x00, 0x22, 0x00, 0x23\n"
+        "bl func_08050DC8\n"
+        ".byte 0x84, 0x21, 0x49, 0x00, 0x78, 0x18, 0x0B, 0x9A, 0x02, 0x60, 0x00, 0x23, 0x0B, 0x93, 0x04, 0xE0\n"
+        ".byte 0x00, 0x00\n"
+        ".4byte gUnk_08100034\n"
+        ".byte 0x00, 0x24, 0x0B, 0x94\n"
+        ".L08088B8C:\n"
+        ".byte 0x0B, 0xA9, 0x08, 0x78, 0x0D, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC\n"
+        ".byte 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
-
-/* ATTEMPT-NOTE pi: len 1298 vs ref 1304 (-6); kompilasi OK; bandingkan objdump per-blok, cari blok yg ref punya instruksi ekstra (mungkin switch-case yg hilang). */

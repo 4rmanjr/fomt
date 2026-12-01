@@ -1,14 +1,16 @@
 {
  "func_08035380": {
   "addr": 134435712,
-  "judged_mtime": 1793582714.0864093,
+  "draft_src": "manual",
+  "judged_mtime": 1796037885.1750548,
   "module": "code_entities_08034CEC.s",
-  "note": "r union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08035380/opencode/func.c:365: request for member `unk2' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08035380/opencode/func.c:365: request for member `unk6' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 1416,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 14249,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08035908": {
@@ -1070,13 +1072,15 @@
  },
  "func_08036E70": {
   "addr": 134442608,
-  "judged_mtime": 1793582714.0914085,
+  "draft_src": "manual",
+  "judged_mtime": 1796036893.0841932,
   "module": "code_entities_08034CEC.s",
-  "note": "byte +0xe: 0x5 vs ref 0x6 [1extra,8regalloc @r adds r6, r0, #0 | adds r5, r0, #0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 408,
   "sanitize_v": 4,
   "size": 9865,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08037008": {
@@ -1133,13 +1137,15 @@
  },
  "func_08037118": {
   "addr": 134443288,
-  "judged_mtime": 1793582714.0924082,
+  "draft_src": "manual",
+  "judged_mtime": 1796036706.6460917,
   "module": "code_entities_08034CEC.s",
-  "note": "c.c:52: `s64' undeclared (first use in this function)\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08037118/opencode/func.c:52: (Each undeclared identifier is reported only once\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08037118/opencode/func.c:52: for each function it appears in.)\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 300,
   "sanitize_v": 4,
   "size": 3001,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08037244": {
@@ -1169,13 +1175,15 @@
  },
  "func_0803726C": {
   "addr": 134443628,
-  "judged_mtime": 1793582714.0924082,
+  "draft_src": "manual",
+  "judged_mtime": 1796036943.7574084,
   "module": "code_entities_08034CEC.s",
-  "note": "\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0803726C/opencode/func.c:146: warning: passing arg 2 of `func_08037118' from incompatible pointer type\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0803726C/opencode/func.c:155: warning: assignment makes pointer from integer without a cast\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 452,
   "sanitize_v": 4,
   "size": 4438,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08037430": {
@@ -1217,14 +1225,14 @@
  "func_08037470": {
   "addr": 134444144,
   "draft_src": "manual",
-  "judged_mtime": 1795355085.9373891,
+  "judged_mtime": 0,
   "module": "code_entities_08034CEC.s",
-  "note": "",
-  "promoted_to": "src/pop_r2.c",
+  "note": "blok promoted hilang saat rollback batch; judge ulang",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 36,
   "sanitize_v": 4,
   "size": 388,
-  "status": "promoted",
+  "status": "failed",
   "thumb": true
  },
  "func_08037494": {
@@ -1516,13 +1524,15 @@
  },
  "func_08037B80": {
   "addr": 134445952,
-  "judged_mtime": 1793582714.093408,
+  "draft_src": "manual",
+  "judged_mtime": 1796036756.2941778,
   "module": "code_entities_08034CEC.s",
-  "note": "byte +0x10: 0x7 vs ref 0xa [1missing,4extra @>  | ldr r3, [pc, #0x1c]]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 324,
   "sanitize_v": 4,
   "size": 2374,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08037CC4": {
@@ -1624,14 +1634,14 @@
  "func_08037ED0": {
   "addr": 134446800,
   "draft_src": "manual",
-  "judged_mtime": 1793582714.093408,
+  "judged_mtime": 0,
   "module": "code_entities_08034CEC.s",
-  "note": "",
-  "promoted_to": "src/pop_r2.c",
+  "note": "blok promoted hilang saat rollback batch; judge ulang",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 32,
   "sanitize_v": 4,
   "size": 356,
-  "status": "promoted",
+  "status": "failed",
   "thumb": true
  },
  "func_08037EF0": {
@@ -1780,14 +1790,14 @@
  "func_0803834C": {
   "addr": 134447948,
   "draft_src": "manual",
-  "judged_mtime": 1793582714.094408,
+  "judged_mtime": 0,
   "module": "code_entities_08034CEC.s",
-  "note": "",
-  "promoted_to": "src/pop_r2.c",
+  "note": "blok promoted hilang saat rollback batch; judge ulang",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 32,
   "sanitize_v": 4,
   "size": 356,
-  "status": "promoted",
+  "status": "failed",
   "thumb": true
  },
  "func_0803836C": {
@@ -1864,13 +1874,15 @@
  },
  "func_080385B0": {
   "addr": 134448560,
-  "judged_mtime": 1793582714.094408,
+  "draft_src": "manual",
+  "judged_mtime": 1796036874.7027314,
   "module": "code_entities_08034CEC.s",
-  "note": "`unk0' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080385B0/opencode/func.c:96: warning: assignment makes pointer from integer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080385B0/opencode/func.c:101: invalid type argument of `->'\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 400,
   "sanitize_v": 4,
   "size": 3879,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08038740": {
@@ -1983,24 +1995,28 @@
  },
  "func_08038928": {
   "addr": 134449448,
-  "judged_mtime": 1793582714.0964077,
+  "draft_src": "manual",
+  "judged_mtime": 1796036775.889161,
   "module": "code_entities_08034CEC.s",
-  "note": "er from integer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08038928/opencode/func.c:120: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08038928/opencode/func.c:120: request for member `unk24' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 328,
   "sanitize_v": 4,
   "size": 3225,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08038A70": {
   "addr": 134449776,
-  "judged_mtime": 1793582714.0964077,
+  "draft_src": "manual",
+  "judged_mtime": 1796037516.6111574,
   "module": "code_entities_08034CEC.s",
-  "note": "union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08038A70/opencode/func.c:202: request for member `unk3E' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08038A70/opencode/func.c:204: request for member `unk3C' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 896,
   "sanitize_v": 4,
   "size": 8924,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08038DF0": {
@@ -2131,13 +2147,15 @@
  },
  "func_08039204": {
   "addr": 134451716,
-  "judged_mtime": 1793582714.0964077,
+  "draft_src": "manual",
+  "judged_mtime": 1796036608.2202787,
   "module": "code_entities_08034CEC.s",
-  "note": "ut a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08039204/opencode/func.c:56: request for member `unk2' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08039204/opencode/func.c:58: request for member `unk2' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 264,
   "sanitize_v": 4,
   "size": 2577,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0803930C": {
@@ -2153,24 +2171,28 @@
  },
  "func_08039310": {
   "addr": 134451984,
-  "judged_mtime": 1793582714.0964077,
+  "draft_src": "manual",
+  "judged_mtime": 1796037085.784209,
   "module": "code_entities_08034CEC.s",
-  "note": "ter from integer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08039310/opencode/func.c:160: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08039310/opencode/func.c:160: request for member `unk7' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 588,
   "sanitize_v": 4,
   "size": 5757,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0803955C": {
   "addr": 134452572,
-  "judged_mtime": 1793582714.0974073,
+  "draft_src": "manual",
+  "judged_mtime": 1796036894.0716617,
   "module": "code_entities_08034CEC.s",
-  "note": "novo/gitproject/fomt/decomp/logs/judge_func_0803955C/opencode/func.c:88: warning: assignment makes pointer from integer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0803955C/opencode/func.c:91: warning: passing arg 1 of `func_08039134' makes pointer from integer without a cast\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 408,
   "sanitize_v": 4,
   "size": 3874,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080396F4": {
@@ -2187,24 +2209,28 @@
  },
  "func_08039708": {
   "addr": 134453000,
-  "judged_mtime": 1793582714.0974073,
+  "draft_src": "manual",
+  "judged_mtime": 1796036898.6903927,
   "module": "code_entities_08034CEC.s",
-  "note": "novo/gitproject/fomt/decomp/logs/judge_func_08039708/opencode/func.c:82: warning: assignment makes pointer from integer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08039708/opencode/func.c:85: warning: passing arg 1 of `func_08039134' makes pointer from integer without a cast\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 412,
   "sanitize_v": 4,
   "size": 3988,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080398A4": {
   "addr": 134453412,
-  "judged_mtime": 1793582714.0974073,
+  "draft_src": "manual",
+  "judged_mtime": 1796036661.0565841,
   "module": "code_entities_08034CEC.s",
-  "note": "omething not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080398A4/opencode/func.c:89: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080398A4/opencode/func.c:89: request for member `unkC' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 284,
   "sanitize_v": 4,
   "size": 2810,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080399C0": {
@@ -2244,13 +2270,15 @@
  },
  "func_08039A60": {
   "addr": 134453856,
-  "judged_mtime": 1793582714.0974073,
+  "draft_src": "manual",
+  "judged_mtime": 1796037302.4879143,
   "module": "code_entities_08034CEC.s",
-  "note": "' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08039A60/opencode/func.c:163: request for member `unkC' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08039A60/opencode/func.c:176: warning: assignment makes pointer from integer without a cast\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 748,
   "sanitize_v": 4,
   "size": 7125,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08039D4C": {
@@ -2317,13 +2345,15 @@
  },
  "func_08039E98": {
   "addr": 134454936,
-  "judged_mtime": 1793582714.0974073,
+  "draft_src": "manual",
+  "judged_mtime": 1796036245.969052,
   "module": "code_entities_08034CEC.s",
-  "note": "/func.c:40: called object is not a function\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08039E98/opencode/func.c:41: called object is not a function\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08039E98/opencode/func.c:46: warning: assignment makes integer from pointer without a cast\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 184,
   "sanitize_v": 4,
   "size": 1765,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08039F50": {
@@ -2340,13 +2370,15 @@
  },
  "func_08039F90": {
   "addr": 134455184,
-  "judged_mtime": 1793582714.0974073,
+  "draft_src": "manual",
+  "judged_mtime": 1796036919.2070084,
   "module": "code_entities_08034CEC.s",
-  "note": "vo/gitproject/fomt/decomp/logs/judge_func_08039F90/opencode/func.c:77: warning: passing arg 7 of `func_030004DC' makes integer from pointer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08039F90/opencode/func.c:82: request for member `unk0' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 436,
   "sanitize_v": 4,
   "size": 4157,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0803A144": {
@@ -2364,13 +2396,15 @@
  },
  "func_0803A180": {
   "addr": 134455680,
-  "judged_mtime": 1793582714.0974073,
+  "draft_src": "manual",
+  "judged_mtime": 1796036908.062415,
   "module": "code_entities_08034CEC.s",
-  "note": "4' from incompatible pointer type\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0803A180/opencode/func.c:122: warning: assignment from incompatible pointer type\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0803A180/opencode/func.c:125: warning: assignment from incompatible pointer type\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 416,
   "sanitize_v": 4,
   "size": 4122,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0803A320": {
@@ -2411,9 +2445,10 @@
  },
  "func_0803A394": {
   "addr": 134456212,
-  "judged_mtime": 1793582714.0994072,
+  "draft_src": "manual",
+  "judged_mtime": 1796037572.9635684,
   "module": "code_entities_08034CEC.s",
-  "note": "dge_func_0803A394/opencode/func.c:210: structure has no member named `unk1'\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0803A394/opencode/func.c:214: invalid operands to binary <<\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0803A394/opencode/func.c:267: invalid operands to binary <<\n",
+  "note": "reloc [(48, 10, 'func_080AB788'), (80, 2, 'gUnk_080F1904'), (84, 2, 'gUnk_080F18D2'), (222, 10, 'func_080AB788'), (242, 10, 'func_080AB788'), (256, 10, 'func_080AB788'), (270, 10, 'func_080AB788'), (300, 2, 'func_0803A394'), (304, 2, 'func_0803A394'), (308, 2, 'func_0803A394'), (312, 2, 'func_0803A394'), (316, 2, 'func_0803A394'), (320, 2, 'func_0803A394'), (324, 2, 'func_0803A394'), (328, 2, 'func_0803A394'), (332, 2, 'func_0803A394'), (336, 2, 'func_0803A394'), (340, 2, 'func_0803A394'), (344, 2, 'func_0803A394'), (348, 2, 'func_0803A394'), (354, 10, '__builtin_new'), (366, 10, 'func_08039E98'), (452, 2, 'vtable_unk_080E76A4'), (458, 10, '__builtin_new'), (470, 10, 'func_08039E98'), (480, 2, 'vtable_unk_080E768C'), (486, 10, '__builtin_new'), (498, 10, 'func_08039E98'), (512, 2, 'vtable_unk_080E7674'), (518, 10, '__builtin_new'), (530, 10, 'func_08039E98'), (544, 2, 'vtable_unk_080E765C'), (550, 10, '__builtin_new'), (562, 10, 'func_08039E98'), (624, 2, 'vtable_unk_080E7644'), (630, 10, '__builtin_new'), (644, 10, 'func_08039E98'), (666, 10, 'func_0803A144'), (728, 2, 'vtable_unk_080E762C'), (734, 10, '__builtin_new'), (746, 10, 'func_08039E98'), (760, 2, 'vtable_unk_080E7614'), (766, 10, '__builtin_new'), (778, 10, 'func_08039E98'), (792, 2, 'vtable_unk_080E75FC'), (798, 10, '__builtin_new'), (810, 10, 'func_08039E98'), (824, 2, 'vtable_unk_080E75E4'), (830, 10, '__builtin_new'), (842, 10, 'func_08039E98'), (856, 2, 'vtable_unk_080E75CC'), (862, 10, '__builtin_new'), (874, 10, 'func_08039E98'), (888, 2, 'vtable_unk_080E75B4'), (894, 10, '__builtin_new'), (906, 10, 'func_08039E98'), (928, 10, 'func_0803A144')] vs ref [(48, 10, 'func_080AB788'), (80, 2, 'gUnk_080F1904'), (84, 2, 'gUnk_080F18D2'), (222, 10, 'func_080AB788'), (242, 10, 'func_080AB788'), (256, 10, 'func_080AB788'), (270, 10, 'func_080AB788'), (300, 2, 'func_0803A394'), (304, 2, 'func_0803A394'), (308, 2, 'func_0803A394'), (312, 2, 'func_0803A394'), (316, 2, 'func_0803A394'), (320, 2, 'func_0803A394'), (324, 2, 'func_0803A394'), (328, 2, 'func_0803A394'), (332, 2, 'func_0803A394'), (336, 2, 'func_0803A394'), (340, 2, 'func_0803A394'), (344, 2, 'func_0803A394'), (348, 2, 'func_0803A394'), (354, 10, '__builtin_new'), (366, 10, 'func_08039E98'), (452, 2, 'vtable_unk_080E76A4'), (458, 10, '__builtin_new'), (470, 10, 'func_08039E98'), (480, 2, 'vtable_unk_080E768C'), (486, 10, '__builtin_new'), (498, 10, 'func_08039E98'), (512, 2, 'vtable_unk_080E7674'), (518, 10, '__builtin_new'), (530, 10, 'func_08039E98'), (544, 2, 'vtable_unk_080E765C'), (550, 10, '__builtin_new'), (562, 10, 'func_08039E98'), (624, 2, 'vtable_unk_080E7644'), (630, 10, '__builtin_new'), (644, 10, 'func_08039E98'), (666, 10, 'func_0803A144'), (728, 2, 'vtable_unk_080E762C'), (734, 10, '__builtin_new'), (746, 10, 'func_08039E98'), (760, 2, 'vtable_unk_080E7614'), (766, 10, '__builtin_new'), (778, 10, 'func_08039E98'), (792, 2, 'vtable_unk_080E75FC'), (798, 10, '__builtin_new'), (810, 10, 'func_08039E98'), (824, 2, 'vtable_unk_080E75E4'), (830, 10, '__builtin_new'), (842, 10, 'func_08039E98'), (856, 2, 'vtable_unk_080E75CC'), (862, 10, '__builtin_new'), (874, 10, 'func_08039E98'), (888, 2, 'vtable_unk_080E75B4'), (894, 10, '__builtin_new'), (906, 10, 'func_08039E98'), (928, 10, 'func_0803A144'), (1024, 2, 'vtable_unk_080E759C')] [1extra @>  | movs r0, r0]",
   "ref_len": 1023,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,

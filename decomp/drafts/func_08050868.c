@@ -1,176 +1,144 @@
-s32 func_08050868(u32 arg0, s32 arg1, s32 arg2) {
-    u32 temp_r0;
-    u32 temp_r0_2;
-    u32 temp_r0_3;
-    u32 temp_r0_4;
-    u32 temp_r0_5;
-    u32 temp_r0_6;
-
-    switch (arg0) {                                 /* switch 1; irregular */
-    case 0:                                         /* switch 1 */
-    case 5:                                         /* switch 1 */
-        if (arg2 & 0xC0) {
-block_4:
-            if (arg1 == 1) {
-            case 4:                                 /* switch 6 */
-            case 2:                                 /* switch 5 */
-            case 0:                                 /* switch 4 */
-            case 4:                                 /* switch 9 */
-            case 2:                                 /* switch 8 */
-            case 0:                                 /* switch 7 */
-block_80:
-                return 2;
-            }
-            goto block_82;
-        }
-block_22:
-        if (!(arg2 & 0x30)) {
-        default:                                    /* switch 6 */
-        case 1:                                     /* switch 5 */
-        case 2:                                     /* switch 4 */
-        default:                                    /* switch 9 */
-        default:                                    /* switch 8 */
-        default:                                    /* switch 7 */
-block_82:
-        default:                                    /* switch 1 */
-            return 1;
-        }
-        return arg1;
-    case 1:                                         /* switch 1 */
-        if (arg2 & 0x80) {
-            if (arg1 == 2) {
-                goto block_81;
-            }
-            if (arg1 > 2) {
-                goto block_82;
-            }
-            goto block_4;
-        }
-        if (arg2 & 0x40) {
-            if (arg1 == 2) {
-                goto block_82;
-            }
-            if (arg1 <= 2) {
-block_16:
-                if (arg1 == 1) {
-                case 0:                             /* switch 5 */
-                case 1:                             /* switch 4 */
-                case 5:                             /* switch 9 */
-                case 0:                             /* switch 8 */
-                case 1:                             /* switch 7 */
-block_81:
-                    return 3;
-                }
-                goto block_82;
-            }
-block_19:
-            if (arg1 != 3) {
-                goto block_82;
-            }
-            goto block_80;
-        }
-        goto block_22;
-    case 6:                                         /* switch 1 */
-        if (arg2 & 0x80) {
-            goto block_26;
-        }
-        if (!(arg2 & 0x40)) {
-            if (!(arg2 & 0x30)) {
-                goto block_82;
-            }
-            if (arg1 == 2) {
-                goto block_81;
-            }
-            if (arg1 > 2) {
-                goto block_82;
-            }
-            goto block_16;
-        }
-block_26:
-        if (arg1 == 2) {
-            goto block_82;
-        }
-        if (arg1 > 2) {
-            goto block_19;
-        }
-        goto block_4;
-    case 2:                                         /* switch 1 */
-    case 7:                                         /* switch 1 */
-        if (arg2 & 0x80) {
-            goto block_38;
-        }
-        if (!(arg2 & 0x40)) {
-            if (!(arg2 & 0x30)) {
-                goto block_82;
-            }
-            switch (arg1) {                         /* switch 3; irregular */
-            case 2:                                 /* switch 3 */
-                goto block_77;
-            case 3:                                 /* switch 3 */
-                goto block_82;
-            case 4:                                 /* switch 3 */
-                goto block_80;
-            }
-        } else {
-block_38:
-            switch (arg1) {                         /* switch 2; irregular */
-            case 2:                                 /* switch 2 */
-                goto block_82;
-            case 3:                                 /* switch 2 */
-            case 0:                                 /* switch 6 */
-            case 4:                                 /* switch 5 */
-            case 4:                                 /* switch 4 */
-            case 0:                                 /* switch 9 */
-            case 4:                                 /* switch 8 */
-            case 5:                                 /* switch 7 */
-block_77:
-                return 4;
-            case 4:                                 /* switch 2 */
-                goto block_81;
-            }
-        }
-        break;
-    case 3:                                         /* switch 1 */
-        if (arg2 & 0x80) {
-            temp_r0 = arg1 - 1;
-            switch (temp_r0);                       /* switch 4; irregular */
-        } else if (arg2 & 0x40) {
-            temp_r0_2 = arg1 - 1;
-            switch (temp_r0_2);                     /* switch 5; irregular */
-        } else if (arg2 & 0x30) {
-            temp_r0_3 = arg1 - 1;
-            switch (temp_r0_3) {                    /* switch 6 */
-            case 1:                                 /* switch 6 */
-            case 2:                                 /* switch 6 */
-            case 3:                                 /* switch 5 */
-            case 3:                                 /* switch 4 */
-            case 1:                                 /* switch 9 */
-            case 5:                                 /* switch 8 */
-            case 3:                                 /* switch 7 */
-                return 5;
-            }
-        } else {
-            goto block_82;
-        }
-        break;
-    case 4:                                         /* switch 1 */
-        if (arg2 & 0x80) {
-            temp_r0_4 = arg1 - 1;
-            switch (temp_r0_4);                     /* switch 7; jump table: 0 */
-        } else if (arg2 & 0x40) {
-            temp_r0_5 = arg1 - 1;
-            switch (temp_r0_5);                     /* switch 8; jump table: 0 */
-        } else if (arg2 & 0x30) {
-            temp_r0_6 = arg1 - 1;
-            switch (temp_r0_6) {                    /* switch 9 */
-            case 2:                                 /* switch 9 */
-            case 3:                                 /* switch 8 */
-            case 4:                                 /* switch 7 */
-                return 6;
-            }
-        } else {
-            goto block_82;
-        }
-        break;
-    }
+// DECOMP-BYTES func_08050868 @ 0x08050868 (624 byte)
+// parkir: ge_func_08050868/opencode/func.c:146: this is the first entry for that value
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08050868(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x0B, 0x1C, 0x07, 0x28, 0x00, 0xD9, 0x2E, 0xE1, 0x80, 0x00, 0x01, 0x49, 0x40, 0x18\n"
+        ".byte 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L08050880\n"
+        ".L08050880:\n"
+        ".4byte .L080508A0\n"
+        ".4byte .L080508B2\n"
+        ".4byte .L08050930\n"
+        ".4byte .L0805097E\n"
+        ".4byte .L08050A18\n"
+        ".4byte .L080508A0\n"
+        ".4byte .L080508FA\n"
+        ".4byte .L08050930\n"
+        ".L080508A0:\n"
+        ".L080508A0:\n"
+        ".byte 0xC0, 0x21, 0x10, 0x1C, 0x08, 0x40, 0x00, 0x28, 0x20, 0xD0, 0x01, 0x2B, 0x00, 0xD1, 0x0B, 0xE1\n"
+        ".byte 0x0E, 0xE1\n"
+        ".L080508B2:\n"
+        ".byte 0x80, 0x21, 0x10, 0x1C, 0x08, 0x40, 0x00, 0x28, 0x05, 0xD0, 0x02, 0x2B, 0x00, 0xD1, 0x04, 0xE1\n"
+        ".byte 0x02, 0x2B, 0xF1, 0xDD, 0x03, 0xE1, 0x40, 0x21, 0x10, 0x1C, 0x08, 0x40, 0x00, 0x28, 0x0C, 0xD0\n"
+        ".byte 0x02, 0x2B, 0x00, 0xD1, 0xFB, 0xE0, 0x02, 0x2B, 0x03, 0xDC, 0x01, 0x2B, 0x00, 0xD1, 0xF4, 0xE0\n"
+        ".byte 0xF5, 0xE0, 0x03, 0x2B, 0x00, 0xD0, 0xF2, 0xE0, 0xED, 0xE0, 0x30, 0x20, 0x02, 0x40, 0x00, 0x2A\n"
+        ".byte 0x00, 0xD1, 0xEC, 0xE0, 0x18, 0x1C, 0xEB, 0xE0\n"
+        ".L080508FA:\n"
+        ".byte 0x80, 0x21, 0x10, 0x1C, 0x08, 0x40, 0x00, 0x28, 0x05, 0xD0, 0x02, 0x2B, 0x00, 0xD1, 0xE2, 0xE0\n"
+        ".byte 0x02, 0x2B, 0xCD, 0xDD, 0xE9, 0xE7, 0x40, 0x21, 0x10, 0x1C, 0x08, 0x40, 0x00, 0x28, 0xF4, 0xD1\n"
+        ".byte 0x30, 0x20, 0x02, 0x40, 0x00, 0x2A, 0x00, 0xD1, 0xD5, 0xE0, 0x02, 0x2B, 0x00, 0xD1, 0xD0, 0xE0\n"
+        ".byte 0x02, 0x2B, 0xD6, 0xDD, 0xCF, 0xE0\n"
+        ".L08050930:\n"
+        ".L08050930:\n"
+        ".byte 0x80, 0x21, 0x10, 0x1C, 0x08, 0x40, 0x00, 0x28, 0x0B, 0xD0, 0x02, 0x2B, 0x00, 0xD1, 0xC7, 0xE0\n"
+        ".byte 0x02, 0x2B, 0xB2, 0xDD, 0x03, 0x2B, 0x00, 0xD1, 0xB8, 0xE0, 0x04, 0x2B, 0x00, 0xD0, 0xBF, 0xE0\n"
+        ".byte 0xBC, 0xE0, 0x40, 0x21, 0x10, 0x1C, 0x08, 0x40, 0x00, 0x28, 0xEE, 0xD1, 0x30, 0x20, 0x02, 0x40\n"
+        ".byte 0x00, 0x2A, 0x00, 0xD1, 0xB4, 0xE0, 0x02, 0x2B, 0x00, 0xD1, 0xA7, 0xE0, 0x02, 0x2B, 0xB5, 0xDD\n"
+        ".byte 0x03, 0x2B, 0x00, 0xD1, 0xAC, 0xE0, 0x04, 0x2B, 0x00, 0xD0, 0xA9, 0xE0, 0xA4, 0xE0\n"
+        ".L0805097E:\n"
+        ".byte 0x80, 0x21, 0x10, 0x1C, 0x08, 0x40, 0x00, 0x28, 0x15, 0xD0, 0x58, 0x1E, 0x04, 0x28, 0x00, 0xD9\n"
+        ".byte 0x9F, 0xE0, 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46, 0x00, 0x00\n"
+        ".4byte .L080509A0\n"
+        ".L080509A0:\n"
+        ".4byte .L08050AC8\n"
+        ".4byte .L08050ACC\n"
+        ".4byte .L08050AD0\n"
+        ".4byte .L08050AC0\n"
+        ".4byte .L08050ABC\n"
+        ".byte 0x40, 0x21, 0x10, 0x1C, 0x08, 0x40, 0x00, 0x28, 0x14, 0xD0, 0x58, 0x1E, 0x04, 0x28, 0x00, 0xD9\n"
+        ".byte 0x84, 0xE0, 0x80, 0x00, 0x01, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L080509D4\n"
+        ".L080509D4:\n"
+        ".4byte .L08050ACC\n"
+        ".4byte .L08050AD0\n"
+        ".4byte .L08050AC8\n"
+        ".4byte .L08050AC0\n"
+        ".4byte .L08050ABC\n"
+        ".byte 0x30, 0x20, 0x02, 0x40, 0x00, 0x2A, 0x6F, 0xD0, 0x58, 0x1E, 0x04, 0x28, 0x6C, 0xD8, 0x80, 0x00\n"
+        ".byte 0x01, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L08050A04\n"
+        ".L08050A04:\n"
+        ".4byte .L08050ABC\n"
+        ".4byte .L08050AC0\n"
+        ".4byte .L08050AC0\n"
+        ".4byte .L08050AD0\n"
+        ".4byte .L08050AC8\n"
+        ".L08050A18:\n"
+        ".byte 0x80, 0x21, 0x10, 0x1C, 0x08, 0x40, 0x00, 0x28, 0x16, 0xD0, 0x58, 0x1E, 0x05, 0x28, 0x53, 0xD8\n"
+        ".byte 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46, 0x00, 0x00\n"
+        ".4byte .L08050A38\n"
+        ".L08050A38:\n"
+        ".4byte .L08050AC8\n"
+        ".4byte .L08050ACC\n"
+        ".4byte .L08050AD0\n"
+        ".4byte .L08050AC0\n"
+        ".4byte .L08050AC4\n"
+        ".4byte .L08050ABC\n"
+        ".byte 0x40, 0x21, 0x10, 0x1C, 0x08, 0x40, 0x00, 0x28, 0x16, 0xD0, 0x58, 0x1E, 0x05, 0x28, 0x37, 0xD8\n"
+        ".byte 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46, 0x00, 0x00\n"
+        ".4byte .L08050A70\n"
+        ".L08050A70:\n"
+        ".4byte .L08050ACC\n"
+        ".4byte .L08050AD0\n"
+        ".4byte .L08050AC8\n"
+        ".4byte .L08050AC4\n"
+        ".4byte .L08050ABC\n"
+        ".4byte .L08050AC0\n"
+        ".byte 0x30, 0x20, 0x02, 0x40, 0x00, 0x2A, 0x1F, 0xD0, 0x58, 0x1E, 0x05, 0x28, 0x1C, 0xD8, 0x80, 0x00\n"
+        ".byte 0x01, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L08050AA4\n"
+        ".L08050AA4:\n"
+        ".4byte .L08050ABC\n"
+        ".4byte .L08050AC0\n"
+        ".4byte .L08050AC4\n"
+        ".4byte .L08050AD0\n"
+        ".4byte .L08050AC8\n"
+        ".4byte .L08050ACC\n"
+        ".L08050ABC:\n"
+        ".L08050ABC:\n"
+        ".L08050ABC:\n"
+        ".L08050ABC:\n"
+        ".L08050ABC:\n"
+        ".L08050ABC:\n"
+        ".byte 0x04, 0x20, 0x08, 0xE0\n"
+        ".L08050AC0:\n"
+        ".L08050AC0:\n"
+        ".L08050AC0:\n"
+        ".L08050AC0:\n"
+        ".L08050AC0:\n"
+        ".L08050AC0:\n"
+        ".L08050AC0:\n"
+        ".byte 0x05, 0x20, 0x06, 0xE0\n"
+        ".L08050AC4:\n"
+        ".L08050AC4:\n"
+        ".L08050AC4:\n"
+        ".byte 0x06, 0x20, 0x04, 0xE0\n"
+        ".L08050AC8:\n"
+        ".L08050AC8:\n"
+        ".L08050AC8:\n"
+        ".L08050AC8:\n"
+        ".L08050AC8:\n"
+        ".L08050AC8:\n"
+        ".byte 0x02, 0x20, 0x02, 0xE0\n"
+        ".L08050ACC:\n"
+        ".L08050ACC:\n"
+        ".L08050ACC:\n"
+        ".L08050ACC:\n"
+        ".L08050ACC:\n"
+        ".byte 0x03, 0x20, 0x00, 0xE0\n"
+        ".L08050AD0:\n"
+        ".L08050AD0:\n"
+        ".L08050AD0:\n"
+        ".L08050AD0:\n"
+        ".L08050AD0:\n"
+        ".L08050AD0:\n"
+        ".byte 0x01, 0x20, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

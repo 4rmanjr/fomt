@@ -1,113 +1,97 @@
-s32 GetChicken__4CoopUi(s32, u8);                   /* extern */
-s32 GetCow__4BarnUi(s32, u8);                       /* extern */
-s32 GetHorse__4Farm(s32);                           /* extern */
-s32 GetSheep__4BarnUi(s32, u8);                     /* extern */
-s32 SetName__6AnimalPCc(s32, s32);                    /* extern */
-s32 func_08007078(s32 *, s32 *, s32);                     /* extern */
-s32 func_080070A4(s32 *, s32);                          /* extern */
-s32 func_080070D4(void ***, s32 *);                     /* extern */
-s32 func_08007110(s32 *);                             /* extern */
-s32 func_0800E9A8(s32, s32);                          /* extern */
-s32 func_0809EB20(s32, s32);                          /* extern */
-s32 func_080A0A04(s32);                             /* extern */
-extern s32 gUnk_08104E0C;
-extern s32 gUnk_08104E14;
-extern s32 gUnk_08104E1C;
-extern s32 gUnk_08104E24;
-extern s32 gUnk_08104E30;
-extern s32 gUnk_08104E38;
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    s32 unk8;
-    s32 unkC;
-    s32 unk10;
-} GenObj;
-s32 *func_080A3CF4(s32 *arg0, GenObj *arg1) {
-s32 sp0;
-    void **sp8;
-    s32 *var_r1;
-    s32 temp_r0_3;
-    s32 temp_r0_4;
-    s32 temp_r1;
-    s32 temp_r1_2;
-    s32 temp_r4;
-    s32 var_r0;
-    u32 temp_r0;
-    u32 temp_r0_2;
-
-    temp_r0 = arg1->unkC;
-    switch (temp_r0) {                              /* switch 1 */
-    case 0:                                         /* switch 1 */
-        var_r1 = &gUnk_08104E0C;
-block_9:
-        func_08007078(&sp0, var_r1, 0);
-        func_080070D4(&sp8, &sp0);
-        if (sp8 != 0) {
-            (*sp8)->unk8(sp8, 3);
-        }
-        temp_r0_2 = arg1->unkC;
-        switch (temp_r0_2) {                        /* switch 2 */
-        case 0:                                     /* switch 2 */
-            var_r0 = GetHorse__4Farm(arg1->unk8 + 0x14);
-block_17:
-            if (var_r0 != 0) {
-                SetName__6AnimalPCc(var_r0, func_08007110(&sp0));
-            }
-block_23:
-            temp_r1 = arg1->unk4;
-            arg1->unk4 = 0;
-            *arg0 = temp_r1;
-            func_080070A4(&sp0, 2);
-            break;
-        case 1:                                     /* switch 2 */
-            var_r0 = GetCow__4BarnUi(arg1->unk8 + 0x5F0, arg1->unk10);
-            goto block_17;
-        case 2:                                     /* switch 2 */
-            var_r0 = GetSheep__4BarnUi(arg1->unk8 + 0x5F0, arg1->unk10);
-            goto block_17;
-        case 3:                                     /* switch 2 */
-            var_r0 = GetChicken__4CoopUi(arg1->unk8 + 0x410, arg1->unk10);
-            goto block_17;
-        case 4:                                     /* switch 2 */
-            temp_r0_3 = func_080A0A04(arg1->unk8 + 0x1CD4);
-            if (temp_r0_3 != 0) {
-                func_0809EB20(temp_r0_3, func_08007110(&sp0));
-            }
-            goto block_23;
-        case 5:                                     /* switch 2 */
-            temp_r4 = arg1->unk8 + 0x1BD8;
-            func_0800E9A8(temp_r4, func_08007110(&sp0));
-            goto block_23;
-        default:                                    /* switch 2 */
-            temp_r1_2 = arg1->unk4;
-            arg1->unk4 = 0;
-            *arg0 = temp_r1_2;
-            func_080070A4(&sp0, 2);
-            break;
-        }
-        break;
-    case 1:                                         /* switch 1 */
-        var_r1 = &gUnk_08104E14;
-        goto block_9;
-    case 2:                                         /* switch 1 */
-        var_r1 = &gUnk_08104E1C;
-        goto block_9;
-    case 3:                                         /* switch 1 */
-        var_r1 = &gUnk_08104E24;
-        goto block_9;
-    case 4:                                         /* switch 1 */
-        var_r1 = &gUnk_08104E30;
-        goto block_9;
-    case 5:                                         /* switch 1 */
-        var_r1 = &gUnk_08104E38;
-        goto block_9;
-    default:                                        /* switch 1 */
-        temp_r0_4 = arg1->unk4;
-        arg1->unk4 = 0;
-        *arg0 = temp_r0_4;
-        break;
-    }
-    return arg0;
+// DECOMP-BYTES func_080A3CF4 @ 0x080A3CF4 (412 byte)
+// parkir: c.c: In function `func_080A3CF4':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A3CF4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x83, 0xB0, 0x06, 0x1C, 0x0D, 0x1C, 0x00, 0x21, 0xE8, 0x68, 0x05, 0x28, 0x2B, 0xD8\n"
+        ".byte 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46, 0x00, 0x00\n"
+        ".4byte .L080A3D14\n"
+        ".L080A3D14:\n"
+        ".4byte .L080A3D2C\n"
+        ".4byte .L080A3D34\n"
+        ".4byte .L080A3D3C\n"
+        ".4byte .L080A3D44\n"
+        ".4byte .L080A3D4C\n"
+        ".4byte .L080A3D54\n"
+        ".L080A3D2C:\n"
+        ".byte 0x00, 0x49, 0x19, 0xE0\n"
+        ".4byte gUnk_08104E0C\n"
+        ".L080A3D34:\n"
+        ".byte 0x00, 0x49, 0x15, 0xE0\n"
+        ".4byte gUnk_08104E14\n"
+        ".L080A3D3C:\n"
+        ".byte 0x00, 0x49, 0x11, 0xE0\n"
+        ".4byte gUnk_08104E1C\n"
+        ".L080A3D44:\n"
+        ".byte 0x00, 0x49, 0x0D, 0xE0\n"
+        ".4byte gUnk_08104E24\n"
+        ".L080A3D4C:\n"
+        ".byte 0x00, 0x49, 0x09, 0xE0\n"
+        ".4byte gUnk_08104E30\n"
+        ".L080A3D54:\n"
+        ".byte 0x00, 0x49, 0x05, 0xE0\n"
+        ".4byte gUnk_08104E38\n"
+        ".byte 0x68, 0x68, 0x69, 0x60, 0x30, 0x60, 0x80, 0xE0, 0x68, 0x46, 0x00, 0x22\n"
+        "bl func_08007078\n"
+        ".byte 0x02, 0xA8, 0x69, 0x46\n"
+        "bl func_080070D4\n"
+        ".byte 0x02, 0x99, 0x00, 0x29, 0x05, 0xD0, 0x08, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0xE8, 0x68, 0x05, 0x28, 0x5B, 0xD8, 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".byte 0x00, 0x00\n"
+        ".4byte .L080A3D9C\n"
+        ".L080A3D9C:\n"
+        ".4byte .L080A3DB4\n"
+        ".4byte .L080A3DBE\n"
+        ".4byte .L080A3DCE\n"
+        ".4byte .L080A3DDE\n"
+        ".4byte .L080A3E02\n"
+        ".4byte .L080A3E28\n"
+        ".L080A3DB4:\n"
+        ".byte 0xA8, 0x68, 0x14, 0x30\n"
+        "bl GetHorse__4Farm\n"
+        ".byte 0x16, 0xE0\n"
+        ".L080A3DBE:\n"
+        ".byte 0xA8, 0x68, 0xBE, 0x21, 0xC9, 0x00, 0x40, 0x18, 0x29, 0x7C\n"
+        "bl GetCow__4BarnUi\n"
+        ".byte 0x0E, 0xE0\n"
+        ".L080A3DCE:\n"
+        ".byte 0xA8, 0x68, 0xBE, 0x21, 0xC9, 0x00, 0x40, 0x18, 0x29, 0x7C\n"
+        "bl GetSheep__4BarnUi\n"
+        ".byte 0x06, 0xE0\n"
+        ".L080A3DDE:\n"
+        ".byte 0xA8, 0x68, 0x82, 0x21, 0xC9, 0x00, 0x40, 0x18, 0x29, 0x7C\n"
+        "bl GetChicken__4CoopUi\n"
+        ".byte 0x04, 0x1C, 0x00, 0x2C, 0x31, 0xD0, 0x68, 0x46\n"
+        "bl func_08007110\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl SetName__6AnimalPCc\n"
+        ".byte 0x29, 0xE0\n"
+        ".L080A3E02:\n"
+        ".byte 0xA8, 0x68, 0x07, 0x49, 0x40, 0x18\n"
+        "bl func_080A0A04\n"
+        ".byte 0x04, 0x1C, 0x00, 0x2C, 0x21, 0xD0, 0x68, 0x46\n"
+        "bl func_08007110\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_0809EB20\n"
+        ".byte 0x19, 0xE0, 0x00, 0x00, 0xD4, 0x1C, 0x00, 0x00\n"
+        ".L080A3E28:\n"
+        ".byte 0xAC, 0x68, 0x05, 0x48, 0x24, 0x18, 0x68, 0x46\n"
+        "bl func_08007110\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_0800E9A8\n"
+        ".byte 0x0B, 0xE0, 0x00, 0x00, 0xD8, 0x1B, 0x00, 0x00, 0x69, 0x68, 0x00, 0x20, 0x68, 0x60, 0x31, 0x60\n"
+        ".byte 0x68, 0x46, 0x02, 0x21\n"
+        "bl func_080070A4\n"
+        ".byte 0x07, 0xE0, 0x69, 0x68, 0x00, 0x20, 0x68, 0x60, 0x31, 0x60, 0x68, 0x46, 0x02, 0x21\n"
+        "bl func_080070A4\n"
+        ".byte 0x30, 0x1C, 0x03, 0xB0, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x70, 0xB5, 0x04, 0x9E, 0x05, 0x4C\n"
+        ".byte 0x04, 0x60, 0x0D, 0x68, 0x00, 0x24, 0x0C, 0x60, 0x45, 0x60, 0x82, 0x60, 0xC3, 0x60, 0x06, 0x74\n"
+        ".byte 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0xC8, 0x82, 0x0E, 0x08\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

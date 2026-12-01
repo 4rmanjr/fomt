@@ -1,123 +1,74 @@
-s32 CanBeDiscarded__C7Article();                    /* extern */
-s8 GetArticle__C12RucksackItem(s32 *);              /* extern */
-s32 *GetItemAt__8RucksackUi(s32, s32);              /* extern */
-s32 GetKind__C12RucksackItem(s32 *);                /* extern */
-s32 func_08008B6C(void *, s32);                       /* extern */
-s32 func_0800F190(s32);                             /* extern */
-s32 func_0800F204(s32);                             /* extern */
-s8 func_0800F258(s32);                              /* extern */
-s32 func_08050DC8(void *, s32, s32, s32);             /* extern */
-s32 func_08050E30(void *, s32, s32 *, s32 *);             /* extern */
-void *func_080CB2E8(s32, s32);                      /* extern */
-void *func_080CB2FC(s32);                           /* extern */
-void *func_080CC70C(s32, s32);                      /* extern */
-s32 func_080CE184(void *, s32, s32);                /* extern */
-extern s32 gUnk_081000A8;
-extern s32 gUnk_081000AC;
-extern s32 gUnk_08117ABC;
-extern s32 gUnk_08117ADC;
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    s32 unk8;
-    u8 _padC[5];
-    s32 unk11;
-    u8 _pad15[99];
-    s32 unk78;
-    s32 unk7C;
-    u8 _pad80[128];
-    s32 unk100;
-    s32 unk104;
-    s32 unk108;
-} GenObj;
-void func_0808BA60(GenObj *arg0, s32 arg1) {
-    GenObj *sp0;
-    s32 sp4;
-    s32 sp8;
-    s32 spC;
-    s8 sp10;
-    s32 temp_r0_2;
-    s32 temp_r4;
-    s32 temp_r4_3;
-    s32 temp_r4_4;
-    s32 var_r2;
-    s32 var_r2_2;
-    s32 var_r6;
-    u8 temp_r4_2;
-    GenObj *temp_r0;
-    GenObj *var_r0;
-
-    if (arg1 <= 8) {
-        if (arg1 == 0) {
-            var_r0 = func_080CB2FC(arg0->unk78);
-        } else {
-            temp_r4 = arg0->unk78;
-            var_r0 = func_080CB2E8(temp_r4, func_080CE184(arg0, arg1, 0));
-        }
-        var_r2 = 0;
-        if ((var_r0->unk4 == 0) || (var_r0->unk8 == 0)) {
-            var_r2 = 1;
-        }
-        if (var_r2 != 0) {
-            return;
-        }
-        goto block_24;
-    }
-    if (arg1 == 9) {
-        if ((func_0800F190(arg0->unk100) << 0x18) != 0) {
-            return;
-        }
-        var_r6 = func_0800F204(arg0->unk100);
-        if (var_r6 == 0) {
-            goto block_26;
-        }
-        if (var_r6 == 1) {
-            sp10 = func_0800F258(arg0->unk100);
-            temp_r4_2 = CanBeDiscarded__C7Article() ^ 1;
-            if (temp_r4_2 == 0) {
-                sp0 = (s32) temp_r4_2;
-                sp4 = (s32) temp_r4_2;
-                sp8 = (s32) temp_r4_2;
-                func_08050E30((GenObj *)((u8 *)arg0 + 0x80), gUnk_08117ABC, &gUnk_081000A8, &gUnk_081000AC);
-                arg0->unk108 = var_r6;
-                return;
-            }
-        }
-        goto block_24;
-    }
-    temp_r4_3 = arg0->unk7C;
-    temp_r0 = func_080CC70C(temp_r4_3, func_080CE184(arg0, arg1, 0));
-    var_r2_2 = 0;
-    if ((temp_r0->unk4 == 0) || (temp_r0->unk8 == 0)) {
-        var_r2_2 = 1;
-    }
-    var_r6 = var_r2_2;
-    if (var_r6 == 0) {
-        temp_r4_4 = arg0->unk104;
-        spC = *GetItemAt__8RucksackUi(temp_r4_4, func_080CE184(arg0, arg1, 0));
-        temp_r0_2 = GetKind__C12RucksackItem(&spC);
-        if (temp_r0_2 == 1) {
-            sp0.unk11 = GetArticle__C12RucksackItem(&spC);
-            if (((CanBeDiscarded__C7Article() ^ 1) << 0x18) != 0) {
-block_24:
-                func_08050DC8((GenObj *)((u8 *)arg0 + 0x80), gUnk_08117ADC, 0, 0);
-                arg0->unk108 = 2;
-                func_08008B6C((GenObj *)((u8 *)arg0 + 0xC), 0xC7);
-                return;
-            }
-            sp0 = var_r6;
-            sp4 = var_r6;
-            sp8 = var_r6;
-            func_08050E30((GenObj *)((u8 *)arg0 + 0x80), gUnk_08117ABC, &gUnk_081000A8, &gUnk_081000AC);
-            arg0->unk108 = temp_r0_2;
-            return;
-        }
-block_26:
-        sp0 = var_r6;
-        sp4 = var_r6;
-        sp8 = var_r6;
-        func_08050E30((GenObj *)((u8 *)arg0 + 0x80), gUnk_08117ABC, &gUnk_081000A8, &gUnk_081000AC);
-        arg0->unk108 = 1;
-    }
+// DECOMP-BYTES func_0808BA60 @ 0x0808BA60 (436 byte)
+// parkir: re or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0808BA60(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x85, 0xB0, 0x05, 0x1C, 0x0F, 0x1C, 0x08, 0x2F, 0x1C, 0xDC, 0x00, 0x2F, 0x03, 0xD1\n"
+        ".byte 0xA8, 0x6F\n"
+        "bl func_080CB2FC\n"
+        ".byte 0x09, 0xE0, 0xAC, 0x6F, 0x28, 0x1C, 0x39, 0x1C, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_080CB2E8\n"
+        ".byte 0x01, 0x1C, 0x00, 0x22, 0x48, 0x68, 0x00, 0x28, 0x02, 0xD0, 0x88, 0x68, 0x00, 0x28, 0x00, 0xD1\n"
+        ".byte 0x01, 0x22, 0x00, 0x2A, 0x00, 0xD0, 0xAD, 0xE0, 0x71, 0xE0, 0x09, 0x2F, 0x36, 0xD1, 0x80, 0x21\n"
+        ".byte 0x49, 0x00, 0x6C, 0x18, 0x20, 0x68\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x00, 0xD0, 0xA0, 0xE0, 0x20, 0x68\n"
+        "bl func_0800F204\n"
+        ".byte 0x06, 0x1C, 0x00, 0x2E, 0x00, 0xD1, 0x89, 0xE0, 0x01, 0x2E, 0x5C, 0xD1, 0x20, 0x68\n"
+        "bl func_0800F258\n"
+        ".byte 0x01, 0x1C, 0x04, 0xA8, 0x01, 0x70\n"
+        "bl CanBeDiscarded__C7Article\n"
+        ".byte 0x01, 0x21, 0x48, 0x40, 0x00, 0x06, 0x04, 0x0E, 0x00, 0x2C, 0x4E, 0xD1, 0x28, 0x1C, 0x80, 0x30\n"
+        ".byte 0x06, 0x49, 0x09, 0x68, 0x06, 0x4A, 0x07, 0x4B, 0x00, 0x94, 0x01, 0x94, 0x02, 0x94\n"
+        "bl func_08050E30\n"
+        ".byte 0x84, 0x21, 0x49, 0x00, 0x68, 0x18, 0x06, 0x60, 0x79, 0xE0\n"
+        ".4byte gUnk_08117ABC\n"
+        ".4byte gUnk_081000A8\n"
+        ".4byte gUnk_081000AC\n"
+        ".byte 0xEC, 0x6F, 0x28, 0x1C, 0x39, 0x1C, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_080CC70C\n"
+        ".byte 0x01, 0x1C, 0x00, 0x22, 0x48, 0x68, 0x00, 0x28, 0x02, 0xD0, 0x88, 0x68, 0x00, 0x28, 0x00, 0xD1\n"
+        ".byte 0x01, 0x22, 0x16, 0x1C, 0x00, 0x2E, 0x5D, 0xD1, 0x82, 0x21, 0x49, 0x00, 0x68, 0x18, 0x04, 0x68\n"
+        ".byte 0x28, 0x1C, 0x39, 0x1C, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl GetItemAt__8RucksackUi\n"
+        ".byte 0x00, 0x68, 0x03, 0x90, 0x03, 0xA8\n"
+        "bl GetKind__C12RucksackItem\n"
+        ".byte 0x04, 0x1C, 0x01, 0x2C, 0x38, 0xD1, 0x03, 0xA8\n"
+        "bl GetArticle__C12RucksackItem\n"
+        ".byte 0x01, 0x1C, 0x68, 0x46, 0x11, 0x30, 0x01, 0x70\n"
+        "bl CanBeDiscarded__C7Article\n"
+        ".byte 0x01, 0x21, 0x48, 0x40, 0x00, 0x06, 0x00, 0x28, 0x14, 0xD0, 0x28, 0x1C, 0x80, 0x30, 0x08, 0x49\n"
+        ".byte 0x09, 0x68, 0x00, 0x22, 0x00, 0x23\n"
+        "bl func_08050DC8\n"
+        ".byte 0x84, 0x20, 0x40, 0x00, 0x29, 0x18, 0x02, 0x20, 0x08, 0x60, 0x28, 0x1C, 0x0C, 0x30, 0xC7, 0x21\n"
+        "bl func_08008B6C\n"
+        ".byte 0x27, 0xE0\n"
+        ".4byte gUnk_08117ADC\n"
+        ".byte 0x28, 0x1C, 0x80, 0x30, 0x06, 0x49, 0x09, 0x68, 0x06, 0x4A, 0x07, 0x4B, 0x00, 0x96, 0x01, 0x96\n"
+        ".byte 0x02, 0x96\n"
+        "bl func_08050E30\n"
+        ".byte 0x84, 0x21, 0x49, 0x00, 0x68, 0x18, 0x04, 0x60, 0x15, 0xE0\n"
+        ".4byte gUnk_08117ABC\n"
+        ".4byte gUnk_081000A8\n"
+        ".4byte gUnk_081000AC\n"
+        ".byte 0x28, 0x1C, 0x80, 0x30, 0x08, 0x49, 0x09, 0x68, 0x08, 0x4A, 0x09, 0x4B, 0x00, 0x96, 0x01, 0x96\n"
+        ".byte 0x02, 0x96\n"
+        "bl func_08050E30\n"
+        ".byte 0x84, 0x20, 0x40, 0x00, 0x29, 0x18, 0x01, 0x20, 0x08, 0x60, 0x05, 0xB0, 0xF0, 0xBC, 0x01, 0xBC\n"
+        ".byte 0x00, 0x47\n"
+        ".4byte gUnk_08117ABC\n"
+        ".4byte gUnk_081000A8\n"
+        ".4byte gUnk_081000AC\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

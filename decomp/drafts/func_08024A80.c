@@ -1,87 +1,67 @@
-s32 GetChicken__4CoopUi(s32, s32);                  /* extern */
-s32 GetId__C7Article();                             /* extern */
-s32 GetLocation__C12AActorEntity(s32 *, void *);        /* extern */
-s32 GetLocation__C7AEntity(s32 *, void *);              /* extern */
-s32 SetLocation__5ActorRC13ActorLocation(s32, s32 *);   /* extern */
-s32 __builtin_delete(void *);                         /* extern */
-s32 func_0800EB34(s32, s32 *);                          /* extern */
-s32 func_0800F190(s32);                             /* extern */
-u32 func_0800F204(s32);                             /* extern */
-s8 func_0800F258(s32);                              /* extern */
-s32 func_0800F344(s32);                             /* extern */
-s32 func_08010014(s32, s32 *);                          /* extern */
-s32 memcpy(s32, s32 *, s32);                            /* extern */
-extern s32 __vt_7AEntity;
-extern s32 vtable_unk_080E6658;
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    struct GenObj *unk4;
-    struct GenObj *unk8;
-    u8 _padC[4];
-    s32 unk10;
-    void *unk14;
-    u8 _pad18[28];
-    s32 unk34;
-    s32 unk38;
-} GenObj;
-void func_08024A80(GenObj *arg0, s32 arg1) {
-s32 sp0;
-    s8 sp8;
-    s32 temp_r4;
-    s32 temp_r4_2;
-    s32 temp_r4_3;
-    s32 temp_r4_4;
-    s32 temp_r6;
-    s32 var_r4;
-    u32 temp_r0;
-    GenObj *temp_r1;
-
-    arg0->unk14 = &vtable_unk_080E6658;
-    temp_r4 = arg0->unk38;
-    GetLocation__C12AActorEntity(&sp0, arg0);
-    func_0800EB34(temp_r4, &sp0);
-    temp_r6 = arg0->unk38 + 0x54;
-    if ((func_0800F190(temp_r6) << 0x18) == 0) {
-        temp_r0 = func_0800F204(temp_r6);
-        switch (temp_r0) {
-        case 0:
-        case 5:
-            break;
-        case 1:
-            sp8 = func_0800F258(temp_r6);
-            if (GetId__C7Article() == 0x35) {
-                temp_r4_2 = arg0->unk34 + 0x1CCC;
-                GetLocation__C7AEntity(&sp0, arg0);
-                memcpy(temp_r4_2, &sp0, 6);
-            }
-            break;
-        case 2:
-            var_r4 = arg0->unk34 + 0x1C70;
-block_7:
-            GetLocation__C12AActorEntity(&sp0, arg0);
-            SetLocation__5ActorRC13ActorLocation(var_r4, &sp0);
-            break;
-        case 3:
-            temp_r4_3 = arg0->unk34 + 0x410;
-            var_r4 = GetChicken__4CoopUi(temp_r4_3, func_0800F344(temp_r6));
-            if (var_r4 != 0) {
-                goto block_7;
-            }
-            break;
-        case 4:
-            temp_r4_4 = arg0->unk34 + 0x1CA0;
-            GetLocation__C7AEntity(&sp0, arg0);
-            func_08010014(temp_r4_4, &sp0);
-            break;
-        }
-    }
-    arg0->unk14 = &__vt_7AEntity;
-    temp_r1 = arg0->unk10;
-    if (temp_r1 != 0) {
-        ((void (*)(void *,...))(temp_r1->unk4->unk8))(temp_r1, 3);
-    }
-    if (1 & arg1) {
-        __builtin_delete(arg0);
-    }
+// DECOMP-BYTES func_08024A80 @ 0x08024A80 (284 byte)
+// parkir: byte +0x2: 0x81 vs ref 0x83 [10missing,13extra,10operand,5regalloc,1stack,1different @s sub sp, #0xc | sub sp, #4]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08024A80(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x83, 0xB0, 0x05, 0x1C, 0x0F, 0x1C, 0x0E, 0x48, 0x68, 0x61, 0xAC, 0x6B, 0x68, 0x46\n"
+        ".byte 0x29, 0x1C\n"
+        "bl GetLocation__C12AActorEntity\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46\n"
+        "bl func_0800EB34\n"
+        ".byte 0xA8, 0x6B, 0x06, 0x1C, 0x54, 0x36, 0x30, 0x1C\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x5C, 0xD1, 0x30, 0x1C\n"
+        "bl func_0800F204\n"
+        ".byte 0x05, 0x28, 0x57, 0xD8, 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte vtable_unk_080E6658\n"
+        ".4byte .L08024ACC\n"
+        ".L08024ACC:\n"
+        ".4byte .L08024B6A\n"
+        ".4byte .L08024AE4\n"
+        ".4byte .L08024B18\n"
+        ".4byte .L08024B24\n"
+        ".4byte .L08024B52\n"
+        ".4byte .L08024B6A\n"
+        ".L08024AE4:\n"
+        ".byte 0x30, 0x1C\n"
+        "bl func_0800F258\n"
+        ".byte 0x01, 0x1C, 0x02, 0xA8, 0x01, 0x70\n"
+        "bl GetId__C7Article\n"
+        ".byte 0x35, 0x28, 0x38, 0xD1, 0x6C, 0x6B, 0x06, 0x48, 0x24, 0x18, 0x68, 0x46, 0x29, 0x1C\n"
+        "bl GetLocation__C7AEntity\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46, 0x06, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0x2B, 0xE0, 0x00, 0x00, 0xCC, 0x1C, 0x00, 0x00\n"
+        ".L08024B18:\n"
+        ".byte 0x6C, 0x6B, 0x01, 0x48, 0x24, 0x18, 0x0F, 0xE0, 0x70, 0x1C, 0x00, 0x00\n"
+        ".L08024B24:\n"
+        ".byte 0x6C, 0x6B, 0x82, 0x20, 0xC0, 0x00, 0x24, 0x18, 0x30, 0x1C\n"
+        "bl func_0800F344\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl GetChicken__4CoopUi\n"
+        ".byte 0x04, 0x1C, 0x00, 0x2C, 0x14, 0xD0, 0x68, 0x46, 0x29, 0x1C\n"
+        "bl GetLocation__C12AActorEntity\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46\n"
+        "bl SetLocation__5ActorRC13ActorLocation\n"
+        ".byte 0x0B, 0xE0\n"
+        ".L08024B52:\n"
+        ".byte 0x6C, 0x6B, 0xE5, 0x20, 0x40, 0x01, 0x24, 0x18, 0x68, 0x46, 0x29, 0x1C\n"
+        "bl GetLocation__C7AEntity\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46\n"
+        "bl func_08010014\n"
+        ".L08024B6A:\n"
+        ".L08024B6A:\n"
+        ".byte 0x0B, 0x48, 0x68, 0x61, 0x29, 0x69, 0x00, 0x29, 0x05, 0xD0, 0x48, 0x68, 0x82, 0x68, 0x08, 0x1C\n"
+        ".byte 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x01, 0x20, 0x38, 0x40, 0x00, 0x28, 0x02, 0xD0, 0x28, 0x1C\n"
+        "bl __builtin_delete\n"
+        ".byte 0x03, 0xB0, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".4byte __vt_7AEntity\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

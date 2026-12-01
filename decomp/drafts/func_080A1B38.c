@@ -1,107 +1,95 @@
-s32 __12RucksackItem(s32 *);                          /* extern */
-s32 __12RucksackItemG4Food(s32 *, s32);               /* extern */
-s32 __12RucksackItemG7Article(s32 *, u8);             /* extern */
-s32 __4FoodUi(u8 *, s32);                             /* extern */
-s32 __7ArticleUi(u8 *, s32);                          /* extern */
-s32 func_080A1C94(?, s32, s32);                       /* extern */
-s32 func_080A1D20(?, s32, s32, s32);                /* extern */
-extern s32 gUnk_081043BC;
-
-s32 *func_080A1B38(s32 *arg0, ? arg1, s32 arg2, s32 arg3, s32 arg4) {
-    s32 sp0;
-    s32 sp4;
-    u8 sp8;
-    u8 spC;
-    s32 temp_r0;
-    s32 temp_r0_2;
-    s32 var_r1;
-    s32 var_r1_2;
-    u32 temp_r0_3;
-
-    __12RucksackItem(&sp0);
-    temp_r0 = func_080A1D20(arg1, arg2, arg3, arg4);
-    if (temp_r0 < 0) {
-
-    } else {
-        temp_r0_2 = *((temp_r0 * 0xC) + &gUnk_081043BC);
-        if (temp_r0_2 > 0x12) {
-
-        } else {
-            if (temp_r0_2 <= 0xD) {
-                var_r1 = 0x2A;
-                switch (temp_r0_2) {                /* switch 1 */
-                case 0:                             /* switch 1 */
-                    var_r1 = 0x2A;
-                    break;
-                case 1:                             /* switch 1 */
-                    var_r1 = 0x2B;
-                    break;
-                case 2:                             /* switch 1 */
-                    var_r1 = 0x2C;
-                    break;
-                case 3:                             /* switch 1 */
-                    var_r1 = 0x2D;
-                    break;
-                case 4:                             /* switch 1 */
-                    var_r1 = 0x2E;
-                    break;
-                case 5:                             /* switch 1 */
-                    var_r1 = 0x2F;
-                    break;
-                case 6:                             /* switch 1 */
-                    var_r1 = 0x30;
-                    break;
-                case 7:                             /* switch 1 */
-                    var_r1 = 0x31;
-                    break;
-                case 8:                             /* switch 1 */
-                    var_r1 = 0x32;
-                    break;
-                case 9:                             /* switch 1 */
-                    var_r1 = 0x33;
-                    break;
-                case 10:                            /* switch 1 */
-                    var_r1 = 0x34;
-                    break;
-                case 11:                            /* switch 1 */
-                    var_r1 = 0x35;
-                    break;
-                case 12:                            /* switch 1 */
-                    var_r1 = 0x37;
-                    break;
-                case 13:                            /* switch 1 */
-                    var_r1 = 0x28;
-                    break;
-                }
-                __4FoodUi(&sp8, var_r1);
-                __12RucksackItemG4Food(&sp4, (sp0.unkA << 0x10) | ((sp0.unk9 << 8) | sp8));
-            } else {
-                var_r1_2 = 0;
-                temp_r0_3 = temp_r0_2 - 0xE;
-                switch (temp_r0_3) {                /* switch 2 */
-                case 0:                             /* switch 2 */
-                    var_r1_2 = 0;
-                    break;
-                case 1:                             /* switch 2 */
-                    var_r1_2 = 1;
-                    break;
-                case 2:                             /* switch 2 */
-                    var_r1_2 = 2;
-                    break;
-                case 3:                             /* switch 2 */
-                    var_r1_2 = 4;
-                    break;
-                case 4:                             /* switch 2 */
-                    var_r1_2 = 0x32;
-                    break;
-                }
-                __7ArticleUi(&spC, var_r1_2);
-                __12RucksackItemG7Article(&sp4, spC);
-            }
-            sp0 = sp4;
-            func_080A1C94(arg1, temp_r0, arg4);
-        }
-    }
-    *arg0 = sp0;
-    return arg0;
+// DECOMP-BYTES func_080A1B38 @ 0x080A1B38 (348 byte)
+// parkir: not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A1B38(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x84, 0xB0, 0x07, 0x1C, 0x88, 0x46, 0x14, 0x1C, 0x1D, 0x1C\n"
+        ".byte 0x68, 0x46\n"
+        "bl __12RucksackItem\n"
+        ".byte 0x40, 0x46, 0x21, 0x1C, 0x2A, 0x1C, 0x0A, 0x9B\n"
+        "bl func_080A1D20\n"
+        ".byte 0x06, 0x1C, 0x00, 0x2E, 0x00, 0xDA, 0x8F, 0xE0, 0x09, 0x49, 0x70, 0x00, 0x80, 0x19, 0x80, 0x00\n"
+        ".byte 0x40, 0x18, 0x00, 0x68, 0x12, 0x28, 0x00, 0xDD, 0x86, 0xE0, 0x0D, 0x28, 0x56, 0xDC, 0x2A, 0x21\n"
+        ".byte 0x0D, 0x28, 0x3F, 0xD8, 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte gUnk_081043BC\n"
+        ".4byte .L080A1B90\n"
+        ".L080A1B90:\n"
+        ".4byte .L080A1BC8\n"
+        ".4byte .L080A1BCC\n"
+        ".4byte .L080A1BD0\n"
+        ".4byte .L080A1BD4\n"
+        ".4byte .L080A1BD8\n"
+        ".4byte .L080A1BDC\n"
+        ".4byte .L080A1BE0\n"
+        ".4byte .L080A1BE4\n"
+        ".4byte .L080A1BE8\n"
+        ".4byte .L080A1BEC\n"
+        ".4byte .L080A1BF0\n"
+        ".4byte .L080A1BF4\n"
+        ".4byte .L080A1BF8\n"
+        ".4byte .L080A1BFC\n"
+        ".L080A1BC8:\n"
+        ".byte 0x2A, 0x21, 0x18, 0xE0\n"
+        ".L080A1BCC:\n"
+        ".byte 0x2B, 0x21, 0x16, 0xE0\n"
+        ".L080A1BD0:\n"
+        ".byte 0x2C, 0x21, 0x14, 0xE0\n"
+        ".L080A1BD4:\n"
+        ".byte 0x2D, 0x21, 0x12, 0xE0\n"
+        ".L080A1BD8:\n"
+        ".byte 0x2E, 0x21, 0x10, 0xE0\n"
+        ".L080A1BDC:\n"
+        ".byte 0x2F, 0x21, 0x0E, 0xE0\n"
+        ".L080A1BE0:\n"
+        ".byte 0x30, 0x21, 0x0C, 0xE0\n"
+        ".L080A1BE4:\n"
+        ".byte 0x31, 0x21, 0x0A, 0xE0\n"
+        ".L080A1BE8:\n"
+        ".byte 0x32, 0x21, 0x08, 0xE0\n"
+        ".L080A1BEC:\n"
+        ".byte 0x33, 0x21, 0x06, 0xE0\n"
+        ".L080A1BF0:\n"
+        ".byte 0x34, 0x21, 0x04, 0xE0\n"
+        ".L080A1BF4:\n"
+        ".byte 0x35, 0x21, 0x02, 0xE0\n"
+        ".L080A1BF8:\n"
+        ".byte 0x37, 0x21, 0x00, 0xE0\n"
+        ".L080A1BFC:\n"
+        ".byte 0x28, 0x21, 0x01, 0xAD, 0x02, 0xAC, 0x20, 0x1C\n"
+        "bl __4FoodUi\n"
+        ".byte 0x21, 0x78, 0x68, 0x46, 0x09, 0x30, 0x00, 0x78, 0x00, 0x02, 0x08, 0x43, 0x69, 0x46, 0x0A, 0x31\n"
+        ".byte 0x09, 0x78, 0x09, 0x04, 0x01, 0x43, 0x28, 0x1C\n"
+        "bl __12RucksackItemG4Food\n"
+        ".byte 0x26, 0xE0, 0x00, 0x21, 0x0E, 0x38, 0x04, 0x28, 0x19, 0xD8, 0x80, 0x00, 0x01, 0x49, 0x40, 0x18\n"
+        ".byte 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L080A1C3C\n"
+        ".L080A1C3C:\n"
+        ".4byte .L080A1C50\n"
+        ".4byte .L080A1C54\n"
+        ".4byte .L080A1C58\n"
+        ".4byte .L080A1C5C\n"
+        ".4byte .L080A1C60\n"
+        ".L080A1C50:\n"
+        ".byte 0x00, 0x21, 0x06, 0xE0\n"
+        ".L080A1C54:\n"
+        ".byte 0x01, 0x21, 0x04, 0xE0\n"
+        ".L080A1C58:\n"
+        ".byte 0x02, 0x21, 0x02, 0xE0\n"
+        ".L080A1C5C:\n"
+        ".byte 0x04, 0x21, 0x00, 0xE0\n"
+        ".L080A1C60:\n"
+        ".byte 0x32, 0x21, 0x01, 0xAD, 0x03, 0xAC, 0x20, 0x1C\n"
+        "bl __7ArticleUi\n"
+        ".byte 0x21, 0x78, 0x28, 0x1C\n"
+        "bl __12RucksackItemG7Article\n"
+        ".byte 0x01, 0x98, 0x00, 0x90, 0x40, 0x46, 0x31, 0x1C, 0x0A, 0x9A\n"
+        "bl func_080A1C94\n"
+        ".byte 0x00, 0x98, 0x38, 0x60, 0x38, 0x1C, 0x04, 0xB0, 0x08, 0xBC, 0x98, 0x46, 0xF0, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

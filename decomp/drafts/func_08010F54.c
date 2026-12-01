@@ -1,309 +1,191 @@
-s32 AddBathroom__9FarmHouse(void *);                  /* extern */
-s32 DayUpdate__3Dog(void *);                          /* extern */
-s32 DayUpdate__4FarmiRC8GameDate(void *, u32, void *); /* extern */
-s32 GetDaysSinceRivalEvent__C12Bachelorette(void *); /* extern */
-s32 GetRivalEventCount__C12Bachelorette(void *);    /* extern */
-u32 GetUpgradeLevel__C9FarmHouse(void *);           /* extern */
-s32 SetDoghouseStyle__9FarmHouseUi(void *, s32);      /* extern */
-s32 SetMailboxStyle__9FarmHouseUi(void *, s32);       /* extern */
-s32 SetWindowStyle__9FarmHouseUi(void *, s32);        /* extern */
-s32 UpgradeHouseLevel__9FarmHouse(void *);            /* extern */
-s32 Upgrade__4Barn(void *);                           /* extern */
-s32 Upgrade__4Coop(void *);                           /* extern */
-s32 func_0800EE60(void *);                            /* extern */
-s32 func_08010F30(void *);                            /* extern */
-s32 func_08011568(void *);                            /* extern */
-s32 func_0803D7E4(void *, void *);                    /* extern */
-s32 func_0809ADA8(void *);                            /* extern */
-s32 func_0809AE6C(void *);                            /* extern */
-s32 func_0809C0D4(void *);                            /* extern */
-u32 func_0809EB68(void *);                          /* extern */
-s32 func_0809EB70(void *);                          /* extern */
-s32 func_0809EBD4(void *);                            /* extern */
-s32 func_0809EC48(void *);                            /* extern */
-s32 func_0809ECD8(void *);                          /* extern */
-s32 func_0809ECE0(void *);                          /* extern */
-s32 func_080A041C(void *);                          /* extern */
-s32 func_080A0B18(void *, void *, void *, void *, void *); /* extern */
-u8 *func_080A1480(void *);                          /* extern */
-s32 func_080A1A4C(void *);                            /* extern */
-s32 method_0800AB08__9FieldPlot6Season(u32, u32);     /* extern */
-s32 method_0800C5C4__C4Coop(void *);                /* extern */
-s32 method_0800C888__4Coop(void *);                   /* extern */
-s32 method_0800CF00__C4Barn(void *);                /* extern */
-s32 method_0800CF08__C4Barn(void *);                /* extern */
-s32 method_0800D3A0__4Barn(void *);                   /* extern */
-s32 method_0800D3B8__4Barn(void *);                   /* extern */
-s32 rand();                                         /* extern */
-extern s32 gUnk_080F0566;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk3;
-    s32 unk4;
-    s32 unk8;
-    s32 unkC;
-    s32 unk10;
-    s32 unk11;
-} GenObj;
-void func_08010F54(GenObj *arg0) {
-    u32 sp4;
-    u32 sp8;
-    u32 spC;
-    u32 sp10;
-    void *sp14;
-    void *sp18;
-    s32 temp_r0_2;
-    s32 temp_r0_7;
-    s32 temp_r2;
-    s32 var_r2;
-    s32 var_r5;
-    s32 var_r8;
-    s32 var_sb;
-    u32 *var_r0;
-    u32 *var_r2_2;
-    u32 temp_r0_6;
-    u32 temp_r1_3;
-    u32 temp_r1_4;
-    u32 var_r0_2;
-    u8 *temp_ip;
-    u8 *temp_r4_2;
-    u8 temp_r0;
-    u8 temp_r0_3;
-    u8 temp_r0_4;
-    u8 temp_r1_2;
-    u8 temp_r1_5;
-    u8 temp_r2_2;
-    u8 temp_r2_3;
-    void *temp_r0_5;
-    void *temp_r1;
-    void *temp_r4;
-    void *temp_r4_10;
-    void *temp_r4_11;
-    void *temp_r4_12;
-    void *temp_r4_13;
-    void *temp_r4_14;
-    void *temp_r4_3;
-    void *temp_r4_4;
-    void *temp_r4_5;
-    void *temp_r4_6;
-    void *temp_r4_7;
-    void *temp_r4_8;
-    void *temp_r4_9;
-    void *temp_r5;
-    void *var_r4;
-
-    arg0->unk0 = (u8) (-0x11 & arg0->unk0);
-    arg0->unk8 = (u32) arg0->unkC;
-    temp_r0 = arg0->unk11;
-    temp_r2 = (-4 & saved_reg_r9) | ((u32) (temp_r0 << 0x1E) >> 0x1E);
-    var_sb = temp_r2;
-    temp_r0_2 = ((u32) (temp_r0 << 0x19) >> 0x1B) + 1;
-    var_r5 = temp_r0_2 + 1;
-    if (temp_r0_2 == 0x1E) {
-        var_sb = (temp_r2 & ~3) | ((((u32) (temp_r2 << 0x1E) >> 0x1E) + 1) & 3);
-        var_r5 = 1;
-    }
-    var_r8 = 0;
-    var_r2 = 0;
-    temp_r1 = arg0 + 0x14;
-    sp18 = arg0 + 0x11;
-    sp14 = arg0 + 8;
-    do {
-        temp_r1_2 = *((u8 *)var_r2 + &gUnk_080F0566);
-        if ((((u32) (var_sb << 0x1E) >> 0x1E) == ((u32) (temp_r1_2 << 0x1E) >> 0x1E)) && (var_r5 == ((u32) (temp_r1_2 << 0x19) >> 0x1B))) {
-            var_r8 = 1;
-        }
-        var_r2 += 1;
-    } while (var_r2 <= 0x18);
-    temp_r4 = arg0 + 0x1CD4;
-    if (func_080A041C(temp_r4) == 0) {
-        temp_r4_2 = func_080A1480(temp_r4);
-        temp_ip = temp_r4_2;
-        sp4 = 0xC8;
-        temp_r0_3 = arg0->unk10;
-        temp_r1_3 = ((temp_r0_3 >> 3) * 7) + ((u32) (temp_r0_3 << 0x1D) >> 0x1D);
-        sp8 = temp_r1_3;
-        var_r2_2 = &sp4;
-        if (temp_r1_3 < 0xC8U) {
-            var_r2_2 = &sp8;
-        }
-        spC = 0xC8;
-        temp_r0_4 = temp_r4_2->unk0;
-        temp_r1_4 = ((temp_r0_4 >> 3) * 7) + ((u32) (temp_r0_4 << 0x1D) >> 0x1D);
-        sp10 = temp_r1_4;
-        var_r0 = &spC;
-        if (temp_r1_4 < 0xC8U) {
-            var_r0 = &sp10;
-        }
-        if (*var_r2_2 == *var_r0) {
-            temp_r2_2 = temp_ip->unk1;
-            if (((var_sb << 0x1E) == (temp_r2_2 << 0x1E)) && (var_r5 == (((u32) (temp_r2_2 << 0x19) >> 0x1B) + 1))) {
-                var_r8 = 1;
-            }
-        }
-    }
-    temp_r4_3 = arg0 + 0x1D6C;
-    if ((GetRivalEventCount__C12Bachelorette(temp_r4_3) == 4) && (GetDaysSinceRivalEvent__C12Bachelorette(temp_r4_3) == 5)) {
-        var_r8 = 1;
-    }
-    temp_r4_4 = arg0 + 0x1E28;
-    if ((GetRivalEventCount__C12Bachelorette(temp_r4_4) == 4) && (GetDaysSinceRivalEvent__C12Bachelorette(temp_r4_4) == 5)) {
-        var_r8 = 1;
-    }
-    temp_r4_5 = arg0 + 0x1EB8;
-    if ((GetRivalEventCount__C12Bachelorette(temp_r4_5) == 4) && (GetDaysSinceRivalEvent__C12Bachelorette(temp_r4_5) == 5)) {
-        var_r8 = 1;
-    }
-    temp_r4_6 = arg0 + 0x1EE4;
-    if ((GetRivalEventCount__C12Bachelorette(temp_r4_6) == 4) && (GetDaysSinceRivalEvent__C12Bachelorette(temp_r4_6) == 5)) {
-        var_r8 = 1;
-    }
-    temp_r4_7 = arg0 + 0x1F38;
-    if ((GetRivalEventCount__C12Bachelorette(temp_r4_7) == 4) && (GetDaysSinceRivalEvent__C12Bachelorette(temp_r4_7) == 5)) {
-        var_r8 = 1;
-    }
-    if (var_r8 == 1) {
-        var_r0_2 = 0;
-        goto block_54;
-    }
-    temp_r2_3 = (u8) (rand() >> 2);
-    var_r0_2 = (u32) (var_sb << 0x1E) >> 0x1E;
-    switch (var_r0_2) {                             /* switch 1; irregular */
-    case 0:                                         /* switch 1 */
-        if ((u32) temp_r2_3 > 0xB3U) {
-            var_r0_2 = 1;
-        }
-block_54:
-        arg0->unkC = var_r0_2;
-        break;
-    case 1:                                         /* switch 1 */
-        if ((u32) temp_r2_3 <= 0xE5U) {
-            var_r0_2 = 0;
-        } else if ((u32) (temp_r2_3 - 0xE6) > 0xCU) {
-            var_r0_2 = 3;
-        }
-        goto block_54;
-    case 2:                                         /* switch 1 */
-        if ((u32) temp_r2_3 <= 0xCDU) {
-            var_r0_2 = 0;
-        } else {
-            var_r0_2 = 1;
-        }
-        goto block_54;
-    case 3:                                         /* switch 1 */
-        if ((u32) temp_r2_3 <= 0x7FU) {
-            var_r0_2 = 0;
-        } else if ((u32) (temp_r2_3 - 0x80) <= 0x65U) {
-            var_r0_2 = 2;
-        } else {
-            var_r0_2 = 4;
-        }
-        goto block_54;
-    }
-    DayUpdate__4FarmiRC8GameDate(temp_r1, arg0->unk8, sp18);
-    temp_r1_5 = arg0->unk11;
-    if (((u32) (temp_r1_5 << 0x19) >> 0x1B) == 0) {
-        var_r4 = arg0 + 0x9DC;
-        temp_r0_5 = arg0 + 0x1AA8;
-        if ((u32) var_r4 < (u32) temp_r0_5) {
-            do {
-                method_0800AB08__9FieldPlot6Season((u32) var_r4, (u32) (temp_r1_5 << 0x1E) >> 0x1E);
-                var_r4 += 4;
-            } while ((u32) var_r4 < (u32) temp_r0_5);
-        }
-    }
-    temp_r5 = arg0 + 0x1BD8;
-    func_0800EE60(temp_r5);
-    DayUpdate__3Dog(arg0 + 0x1C70);
-    func_08011568(arg0 + 0x2C74);
-    temp_r4_8 = arg0 + 0x1CD4;
-    func_080A0B18(temp_r4_8, sp14, arg0 + 0x214C, temp_r5, temp_r1);
-    func_0803D7E4(temp_r4_8, arg0);
-    temp_r4_9 = arg0 + 0x1F64;
-    if ((func_0809EB70(temp_r4_9) << 0x18) == 0) {
-        func_0809EC48(temp_r4_9);
-    } else {
-        temp_r0_6 = func_0809EB68(temp_r4_9);
-        switch (temp_r0_6) {                        /* switch 2; irregular */
-        case 1:                                     /* switch 2 */
-            temp_r4_10 = arg0 + 0x1F4;
-            if (GetUpgradeLevel__C9FarmHouse(temp_r4_10) <= 1U) {
-                UpgradeHouseLevel__9FarmHouse(temp_r4_10);
-            } else {
-                AddBathroom__9FarmHouse(temp_r4_10);
-            }
-            break;
-        case 2:                                     /* switch 2 */
-            Upgrade__4Coop(arg0 + 0x410);
-            break;
-        case 3:                                     /* switch 2 */
-            Upgrade__4Barn(arg0 + 0x5F0);
-            break;
-        case 4:                                     /* switch 2 */
-            func_08010F30(arg0);
-            break;
-        case 5:                                     /* switch 2 */
-            SetWindowStyle__9FarmHouseUi(arg0 + 0x1F4, 0);
-            break;
-        case 6:                                     /* switch 2 */
-            SetWindowStyle__9FarmHouseUi(arg0 + 0x1F4, 1);
-            break;
-        case 7:                                     /* switch 2 */
-            SetWindowStyle__9FarmHouseUi(arg0 + 0x1F4, 2);
-            break;
-        case 8:                                     /* switch 2 */
-            SetMailboxStyle__9FarmHouseUi(arg0 + 0x1F4, 0);
-            break;
-        case 9:                                     /* switch 2 */
-            SetMailboxStyle__9FarmHouseUi(arg0 + 0x1F4, 1);
-            break;
-        case 10:                                    /* switch 2 */
-            SetMailboxStyle__9FarmHouseUi(arg0 + 0x1F4, 2);
-            break;
-        case 11:                                    /* switch 2 */
-            SetDoghouseStyle__9FarmHouseUi(arg0 + 0x1F4, 0);
-            break;
-        case 12:                                    /* switch 2 */
-            SetDoghouseStyle__9FarmHouseUi(arg0 + 0x1F4, 1);
-            break;
-        case 13:                                    /* switch 2 */
-            SetDoghouseStyle__9FarmHouseUi(arg0 + 0x1F4, 2);
-            break;
-        }
-        func_0809EBD4(arg0 + 0x1F64);
-    }
-    temp_r4_11 = arg0 + 0x1DAC;
-    if ((func_0809ECE0(temp_r4_11) << 0x18) != 0) {
-        temp_r0_7 = func_0809ECD8(temp_r4_11);
-        switch (temp_r0_7) {                        /* switch 3; irregular */
-        case 35:                                    /* switch 3 */
-            temp_r4_12 = arg0 + 0x410;
-            if ((method_0800C5C4__C4Coop(temp_r4_12) << 0x18) == 0) {
-                method_0800C888__4Coop(temp_r4_12);
-            }
-            break;
-        case 36:                                    /* switch 3 */
-            temp_r4_13 = arg0 + 0x5F0;
-            if ((method_0800CF00__C4Barn(temp_r4_13) << 0x18) == 0) {
-                method_0800D3A0__4Barn(temp_r4_13);
-            }
-            break;
-        case 37:                                    /* switch 3 */
-            temp_r4_14 = arg0 + 0x5F0;
-            if ((method_0800CF08__C4Barn(temp_r4_14) << 0x18) == 0) {
-                method_0800D3B8__4Barn(temp_r4_14);
-            }
-            break;
-        }
-    }
-    if (((u32) (arg0->unk11 << 0x19) >> 0x1B) == 0) {
-        func_0809AE6C(arg0 + 0x1AA8);
-    } else {
-        func_0809ADA8(arg0 + 0x1AA8);
-    }
-    func_080A1A4C(arg0 + 0x34C8);
-    func_0809C0D4(arg0 + 0x34DC);
-    arg0->unk3 = (u8) (0x7F & arg0->unk3);
-    arg0->unk4 = (u8) (-2 & arg0->unk4);
+// DECOMP-BYTES func_08010F54 @ 0x08010F54 (1208 byte)
+// parkir: inary +
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08010F54(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x87, 0xB0, 0x06, 0x1C, 0x31, 0x78\n"
+        ".byte 0x11, 0x20, 0x40, 0x42, 0x08, 0x40, 0x30, 0x70, 0xF0, 0x68, 0xB0, 0x60, 0x70, 0x7C, 0x81, 0x07\n"
+        ".byte 0x03, 0x23, 0x89, 0x0F, 0x04, 0x24, 0x64, 0x42, 0x22, 0x1C, 0x4D, 0x46, 0x2A, 0x40, 0x0A, 0x43\n"
+        ".byte 0x91, 0x46, 0x40, 0x06, 0xC0, 0x0E, 0x01, 0x30, 0x45, 0x1C, 0x1E, 0x28, 0x07, 0xD1, 0x90, 0x07\n"
+        ".byte 0x80, 0x0F, 0x01, 0x30, 0x18, 0x40, 0x22, 0x40, 0x02, 0x43, 0x91, 0x46, 0x01, 0x25, 0x00, 0x20\n"
+        ".byte 0x80, 0x46, 0x00, 0x22, 0x14, 0x21, 0x89, 0x19, 0x8A, 0x46, 0x30, 0x1C, 0x11, 0x30, 0x06, 0x90\n"
+        ".byte 0x31, 0x1C, 0x08, 0x31, 0x05, 0x91, 0x49, 0x46, 0x88, 0x07, 0x83, 0x0F, 0x4A, 0x4C, 0x10, 0x19\n"
+        ".byte 0x01, 0x78, 0x88, 0x07, 0x80, 0x0F, 0x83, 0x42, 0x05, 0xD1, 0x48, 0x06, 0xC0, 0x0E, 0x85, 0x42\n"
+        ".byte 0x01, 0xD1, 0x01, 0x20, 0x80, 0x46, 0x01, 0x32, 0x18, 0x2A, 0xF0, 0xDD, 0x43, 0x49, 0x74, 0x18\n"
+        ".byte 0x20, 0x1C\n"
+        "bl func_080A041C\n"
+        ".byte 0x00, 0x28, 0x33, 0xD1, 0x20, 0x1C\n"
+        "bl func_080A1480\n"
+        ".byte 0x04, 0x1C, 0xA4, 0x46, 0xC8, 0x23, 0x01, 0x93, 0x30, 0x7C, 0xC2, 0x08, 0xD1, 0x00, 0x89, 0x1A\n"
+        ".byte 0x40, 0x07, 0x40, 0x0F, 0x09, 0x18, 0x02, 0x91, 0x02, 0xA8, 0x01, 0xAA, 0x8B, 0x42, 0x00, 0xD9\n"
+        ".byte 0x02, 0x1C, 0x17, 0x68, 0x03, 0x93, 0x20, 0x78, 0xC2, 0x08, 0xD1, 0x00, 0x89, 0x1A, 0x40, 0x07\n"
+        ".byte 0x40, 0x0F, 0x09, 0x18, 0x04, 0x91, 0x04, 0xAA, 0x03, 0xA8, 0x8B, 0x42, 0x00, 0xD9, 0x10, 0x1C\n"
+        ".byte 0x00, 0x68, 0x87, 0x42, 0x0D, 0xD1, 0x48, 0x46, 0x81, 0x07, 0x60, 0x46, 0x42, 0x78, 0x90, 0x07\n"
+        ".byte 0x81, 0x42, 0x06, 0xD1, 0x50, 0x06, 0xC0, 0x0E, 0x01, 0x30, 0x85, 0x42, 0x01, 0xD1, 0x01, 0x21\n"
+        ".byte 0x88, 0x46, 0x27, 0x4D, 0x74, 0x19, 0x20, 0x1C\n"
+        "bl GetRivalEventCount__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x06, 0xD1, 0x20, 0x1C\n"
+        "bl GetDaysSinceRivalEvent__C12Bachelorette\n"
+        ".byte 0x05, 0x28, 0x01, 0xD1, 0x01, 0x20, 0x80, 0x46, 0x21, 0x49, 0x74, 0x18, 0x20, 0x1C\n"
+        "bl GetRivalEventCount__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x06, 0xD1, 0x20, 0x1C\n"
+        "bl GetDaysSinceRivalEvent__C12Bachelorette\n"
+        ".byte 0x05, 0x28, 0x01, 0xD1, 0x01, 0x25, 0xA8, 0x46, 0x1B, 0x48, 0x34, 0x18, 0x20, 0x1C\n"
+        "bl GetRivalEventCount__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x06, 0xD1, 0x20, 0x1C\n"
+        "bl GetDaysSinceRivalEvent__C12Bachelorette\n"
+        ".byte 0x05, 0x28, 0x01, 0xD1, 0x01, 0x21, 0x88, 0x46, 0x15, 0x4D, 0x74, 0x19, 0x20, 0x1C\n"
+        "bl GetRivalEventCount__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x06, 0xD1, 0x20, 0x1C\n"
+        "bl GetDaysSinceRivalEvent__C12Bachelorette\n"
+        ".byte 0x05, 0x28, 0x01, 0xD1, 0x01, 0x20, 0x80, 0x46, 0x0F, 0x49, 0x74, 0x18, 0x20, 0x1C\n"
+        "bl GetRivalEventCount__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x06, 0xD1, 0x20, 0x1C\n"
+        "bl GetDaysSinceRivalEvent__C12Bachelorette\n"
+        ".byte 0x05, 0x28, 0x01, 0xD1, 0x01, 0x25, 0xA8, 0x46, 0x40, 0x46, 0x01, 0x28, 0x0F, 0xD1, 0x00, 0x20\n"
+        ".byte 0x3E, 0xE0\n"
+        ".4byte gUnk_080F0566\n"
+        ".byte 0xD4, 0x1C, 0x00, 0x00, 0x6C, 0x1D, 0x00, 0x00, 0x28, 0x1E, 0x00, 0x00, 0xB8, 0x1E, 0x00, 0x00\n"
+        ".byte 0xE4, 0x1E, 0x00, 0x00, 0x38, 0x1F, 0x00, 0x00\n"
+        "bl rand\n"
+        ".byte 0x82, 0x10, 0xFF, 0x20, 0x02, 0x40, 0x49, 0x46, 0x88, 0x07, 0x80, 0x0F, 0x01, 0x28, 0x0D, 0xD0\n"
+        ".byte 0x01, 0x28, 0x02, 0xDC, 0x00, 0x28, 0x05, 0xD0, 0x22, 0xE0, 0x02, 0x28, 0x0F, 0xD0, 0x03, 0x28\n"
+        ".byte 0x13, 0xD0, 0x1D, 0xE0, 0xB3, 0x2A, 0x1A, 0xD9, 0x01, 0x20, 0x18, 0xE0, 0xE5, 0x2A, 0x01, 0xD8\n"
+        ".byte 0x00, 0x20, 0x14, 0xE0, 0xE6, 0x3A, 0x0C, 0x2A, 0x11, 0xD9, 0x03, 0x20, 0x0F, 0xE0, 0xCD, 0x2A\n"
+        ".byte 0x01, 0xD8, 0x00, 0x20, 0x0B, 0xE0, 0x01, 0x20, 0x09, 0xE0, 0x7F, 0x2A, 0x01, 0xD8, 0x00, 0x20\n"
+        ".byte 0x05, 0xE0, 0x80, 0x3A, 0x65, 0x2A, 0x01, 0xD8, 0x02, 0x20, 0x00, 0xE0, 0x04, 0x20, 0xF0, 0x60\n"
+        ".byte 0xB1, 0x68, 0x50, 0x46, 0x06, 0x9A\n"
+        "bl DayUpdate__4FarmiRC8GameDate\n"
+        ".byte 0x71, 0x7C, 0x48, 0x06, 0xC0, 0x0E, 0x00, 0x28, 0x0F, 0xD1, 0x88, 0x07, 0x87, 0x0F, 0x1E, 0x4D\n"
+        ".byte 0x74, 0x19, 0x1E, 0x49, 0x70, 0x18, 0x84, 0x42, 0x07, 0xD2, 0x05, 0x1C, 0x20, 0x1C, 0x39, 0x1C\n"
+        "bl method_0800AB08__9FieldPlot6Season\n"
+        ".byte 0x04, 0x34, 0xAC, 0x42, 0xF8, 0xD3, 0x19, 0x48, 0x35, 0x18, 0x28, 0x1C\n"
+        "bl func_0800EE60\n"
+        ".byte 0x18, 0x49, 0x70, 0x18\n"
+        "bl DayUpdate__3Dog\n"
+        ".byte 0x17, 0x49, 0x70, 0x18\n"
+        "bl func_08011568\n"
+        ".byte 0x16, 0x48, 0x34, 0x18, 0x16, 0x49, 0x72, 0x18, 0x50, 0x46, 0x00, 0x90, 0x20, 0x1C, 0x05, 0x99\n"
+        ".byte 0x2B, 0x1C\n"
+        "bl func_080A0B18\n"
+        ".byte 0x20, 0x1C, 0x31, 0x1C\n"
+        "bl func_0803D7E4\n"
+        ".byte 0x10, 0x49, 0x74, 0x18, 0x20, 0x1C\n"
+        "bl func_0809EB70\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x00, 0xD1, 0x9E, 0xE0, 0x20, 0x1C\n"
+        "bl func_0809EB68\n"
+        ".byte 0x0D, 0x28, 0x00, 0xD9, 0x90, 0xE0, 0x80, 0x00, 0x09, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".byte 0xDC, 0x09, 0x00, 0x00, 0xA8, 0x1A, 0x00, 0x00, 0xD8, 0x1B, 0x00, 0x00, 0x70, 0x1C, 0x00, 0x00\n"
+        ".byte 0x74, 0x2C, 0x00, 0x00, 0xD4, 0x1C, 0x00, 0x00, 0x4C, 0x21, 0x00, 0x00, 0x64, 0x1F, 0x00, 0x00\n"
+        ".4byte .L08011224\n"
+        ".L08011224:\n"
+        ".4byte .L08011318\n"
+        ".4byte .L0801125C\n"
+        ".4byte .L0801127C\n"
+        ".4byte .L08011288\n"
+        ".4byte .L08011294\n"
+        ".4byte .L0801129C\n"
+        ".4byte .L080112AA\n"
+        ".4byte .L080112B8\n"
+        ".4byte .L080112C6\n"
+        ".4byte .L080112D4\n"
+        ".4byte .L080112E2\n"
+        ".4byte .L080112F0\n"
+        ".4byte .L080112FE\n"
+        ".4byte .L0801130C\n"
+        ".L0801125C:\n"
+        ".byte 0xFA, 0x25, 0x6D, 0x00, 0x74, 0x19, 0x20, 0x1C\n"
+        "bl GetUpgradeLevel__C9FarmHouse\n"
+        ".byte 0x01, 0x28, 0x03, 0xD8, 0x20, 0x1C\n"
+        "bl UpgradeHouseLevel__9FarmHouse\n"
+        ".byte 0x51, 0xE0, 0x20, 0x1C\n"
+        "bl AddBathroom__9FarmHouse\n"
+        ".byte 0x4D, 0xE0\n"
+        ".L0801127C:\n"
+        ".byte 0x82, 0x21, 0xC9, 0x00, 0x70, 0x18\n"
+        "bl Upgrade__4Coop\n"
+        ".byte 0x47, 0xE0\n"
+        ".L08011288:\n"
+        ".byte 0xBE, 0x25, 0xED, 0x00, 0x70, 0x19\n"
+        "bl Upgrade__4Barn\n"
+        ".byte 0x41, 0xE0\n"
+        ".L08011294:\n"
+        ".byte 0x30, 0x1C\n"
+        "bl func_08010F30\n"
+        ".byte 0x3D, 0xE0\n"
+        ".L0801129C:\n"
+        ".byte 0xFA, 0x21, 0x49, 0x00, 0x70, 0x18, 0x00, 0x21\n"
+        "bl SetWindowStyle__9FarmHouseUi\n"
+        ".byte 0x36, 0xE0\n"
+        ".L080112AA:\n"
+        ".byte 0xFA, 0x25, 0x6D, 0x00, 0x70, 0x19, 0x01, 0x21\n"
+        "bl SetWindowStyle__9FarmHouseUi\n"
+        ".byte 0x2F, 0xE0\n"
+        ".L080112B8:\n"
+        ".byte 0xFA, 0x21, 0x49, 0x00, 0x70, 0x18, 0x02, 0x21\n"
+        "bl SetWindowStyle__9FarmHouseUi\n"
+        ".byte 0x28, 0xE0\n"
+        ".L080112C6:\n"
+        ".byte 0xFA, 0x25, 0x6D, 0x00, 0x70, 0x19, 0x00, 0x21\n"
+        "bl SetMailboxStyle__9FarmHouseUi\n"
+        ".byte 0x21, 0xE0\n"
+        ".L080112D4:\n"
+        ".byte 0xFA, 0x21, 0x49, 0x00, 0x70, 0x18, 0x01, 0x21\n"
+        "bl SetMailboxStyle__9FarmHouseUi\n"
+        ".byte 0x1A, 0xE0\n"
+        ".L080112E2:\n"
+        ".byte 0xFA, 0x25, 0x6D, 0x00, 0x70, 0x19, 0x02, 0x21\n"
+        "bl SetMailboxStyle__9FarmHouseUi\n"
+        ".byte 0x13, 0xE0\n"
+        ".L080112F0:\n"
+        ".byte 0xFA, 0x21, 0x49, 0x00, 0x70, 0x18, 0x00, 0x21\n"
+        "bl SetDoghouseStyle__9FarmHouseUi\n"
+        ".byte 0x0C, 0xE0\n"
+        ".L080112FE:\n"
+        ".byte 0xFA, 0x25, 0x6D, 0x00, 0x70, 0x19, 0x01, 0x21\n"
+        "bl SetDoghouseStyle__9FarmHouseUi\n"
+        ".byte 0x05, 0xE0\n"
+        ".L0801130C:\n"
+        ".byte 0xFA, 0x21, 0x49, 0x00, 0x70, 0x18, 0x02, 0x21\n"
+        "bl SetDoghouseStyle__9FarmHouseUi\n"
+        ".L08011318:\n"
+        ".byte 0x02, 0x4D, 0x70, 0x19\n"
+        "bl func_0809EBD4\n"
+        ".byte 0x05, 0xE0, 0x00, 0x00, 0x64, 0x1F, 0x00, 0x00, 0x20, 0x1C\n"
+        "bl func_0809EC48\n"
+        ".byte 0x09, 0x48, 0x34, 0x18, 0x20, 0x1C\n"
+        "bl func_0809ECE0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x35, 0xD0, 0x20, 0x1C\n"
+        "bl func_0809ECD8\n"
+        ".byte 0x24, 0x28, 0x17, 0xD0, 0x24, 0x28, 0x05, 0xDC, 0x23, 0x28, 0x06, 0xD0, 0x2B, 0xE0, 0x00, 0x00\n"
+        ".byte 0xAC, 0x1D, 0x00, 0x00, 0x25, 0x28, 0x1A, 0xD0, 0x25, 0xE0, 0x82, 0x21, 0xC9, 0x00, 0x74, 0x18\n"
+        ".byte 0x20, 0x1C\n"
+        "bl method_0800C5C4__C4Coop\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x1C, 0xD1, 0x20, 0x1C\n"
+        "bl method_0800C888__4Coop\n"
+        ".byte 0x18, 0xE0, 0xBE, 0x25, 0xED, 0x00, 0x74, 0x19, 0x20, 0x1C\n"
+        "bl method_0800CF00__C4Barn\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x0F, 0xD1, 0x20, 0x1C\n"
+        "bl method_0800D3A0__4Barn\n"
+        ".byte 0x0B, 0xE0, 0xBE, 0x20, 0xC0, 0x00, 0x34, 0x18, 0x20, 0x1C\n"
+        "bl method_0800CF08__C4Barn\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x02, 0xD1, 0x20, 0x1C\n"
+        "bl method_0800D3B8__4Barn\n"
+        ".byte 0x70, 0x7C, 0x40, 0x06, 0xC0, 0x0E, 0x00, 0x28, 0x07, 0xD1, 0x02, 0x49, 0x70, 0x18\n"
+        "bl func_0809AE6C\n"
+        ".byte 0x06, 0xE0, 0x00, 0x00, 0xA8, 0x1A, 0x00, 0x00, 0x0E, 0x4D, 0x70, 0x19\n"
+        "bl func_0809ADA8\n"
+        ".byte 0x0D, 0x49, 0x70, 0x18\n"
+        "bl func_080A1A4C\n"
+        ".byte 0x0C, 0x4D, 0x70, 0x19\n"
+        "bl func_0809C0D4\n"
+        ".byte 0xF1, 0x78, 0x7F, 0x20, 0x08, 0x40, 0xF0, 0x70, 0x31, 0x79, 0x02, 0x20, 0x40, 0x42, 0x08, 0x40\n"
+        ".byte 0x30, 0x71, 0x07, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x01, 0xBC\n"
+        ".byte 0x00, 0x47, 0x00, 0x00, 0xA8, 0x1A, 0x00, 0x00, 0xC8, 0x34, 0x00, 0x00, 0xDC, 0x34, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

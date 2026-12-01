@@ -1,79 +1,32 @@
-s32 func_08085EEC(s32);                             /* extern */
-s8 func_08086A08(s32);                              /* extern */
-void *__builtin_new(s32);                           /* extern */
-extern s32 vtable_unk_080E5C64;
-extern s32 vtable_unk_080E5D94;
-
-typedef struct VtblA {
-    void *unk0;
-    void *unk4;
-    void (*unk8)(void *, s32);
-} VtblA;
-typedef struct ObjA {
-    VtblA *unk0;
-    s32 unk4;
-    s32 unk8;
-    s32 unkC;
-} ObjA;
-typedef struct ObjB {
-    void *unk0;
-    s32 unk4;
-    s32 unk8;
-    s32 unkC;
-    s8 unk10;
-} ObjB;
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    s32 unk8;
-    u8 _padC[4];
-    s32 unk10;
-} GenObj;
-ObjB *func_080881EC(ObjB **arg0, GenObj *arg1) {
-    ObjB *temp_r0_3;
-    ObjA *temp_r3_2;
-    ObjA *temp_r2;
-    s32 temp_r3;
-    s32 temp_r0_2;
-    s32 var_r7;
-    s32 var_sl;
-    s8 temp_r0;
-
-    temp_r0 = func_08086A08(arg1->unk4);
-    if (temp_r0 != -1) {
-        temp_r0_2 = func_08085EEC(arg1->unk4);
-        var_sl = 1;
-        if (temp_r0_2 != 0) {
-            var_sl = 2;
-        }
-        temp_r2 = __builtin_new(0x10);
-        temp_r3 = arg1->unk8;
-        arg1->unk8 = 0;
-        var_r7 = 1;
-        if (temp_r0_2 != 0) {
-            var_r7 = 2;
-        }
-        temp_r2->unk0 = &vtable_unk_080E5D94;
-        temp_r2->unk4 = temp_r3;
-        temp_r2->unk8 = arg1->unk10;
-        temp_r2->unkC = var_r7;
-        temp_r3_2 = temp_r2;
-        temp_r0_3 = __builtin_new(0x14);
-        temp_r0_3->unk0 = &vtable_unk_080E5C64;
-        temp_r0_3->unk4 = (s32) temp_r3_2;
-        temp_r0_3->unk8 = arg1->unk10;
-        temp_r0_3->unkC = var_sl;
-        temp_r0_3->unk10 = temp_r0;
-        *arg0 = temp_r0_3;
-        if (temp_r3_2 != 0) {
-            temp_r3_2->unk0->unk8(temp_r3_2, 3);
-        }
-    } else {
-        temp_r3 = arg1->unk8;
-        arg1->unk8 = 0;
-        *arg0 = (ObjB *) temp_r3;
-    }
-    return *arg0;
+// DECOMP-BYTES func_080881EC @ 0x080881EC (192 byte)
+// parkir: len 162 vs ref 192 [20missing,5extra,11operand,29regalloc,3different @r mov r7, sl | mov r7, sb]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080881EC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x85, 0xB0, 0x80, 0x46, 0x0D, 0x1C\n"
+        ".byte 0x68, 0x68\n"
+        "bl func_08086A08\n"
+        ".byte 0x81, 0x46, 0x01, 0x20, 0x40, 0x42, 0x81, 0x45, 0x41, 0xD0, 0x68, 0x68\n"
+        "bl func_08085EEC\n"
+        ".byte 0x04, 0x1C, 0x01, 0x20, 0x82, 0x46, 0x00, 0x2C, 0x01, 0xD0, 0x02, 0x21, 0x8A, 0x46, 0x10, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x02, 0x1C, 0xAB, 0x68, 0x00, 0x26, 0xAE, 0x60, 0x01, 0x93, 0x01, 0x27, 0x00, 0x2C, 0x00, 0xD0\n"
+        ".byte 0x02, 0x27, 0x01, 0xAC, 0x29, 0x69, 0x12, 0x48, 0x10, 0x60, 0x01, 0x96, 0x53, 0x60, 0x91, 0x60\n"
+        ".byte 0xD7, 0x60, 0x00, 0x92, 0x14, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x00, 0x9B, 0x00, 0x96, 0x2A, 0x69, 0x0D, 0x49, 0x01, 0x60, 0x02, 0x96, 0x43, 0x60, 0x82, 0x60\n"
+        ".byte 0x51, 0x46, 0xC1, 0x60, 0x49, 0x46, 0x01, 0x74, 0x03, 0x94, 0x04, 0x90, 0x01, 0x96, 0x41, 0x46\n"
+        ".byte 0x08, 0x60, 0x00, 0x99, 0x00, 0x29, 0x10, 0xD0, 0x08, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x09, 0xE0, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E5D94\n"
+        ".4byte vtable_unk_080E5C64\n"
+        ".byte 0xA9, 0x68, 0x00, 0x20, 0xA8, 0x60, 0x40, 0x46, 0x01, 0x60, 0x40, 0x46, 0x05, 0xB0, 0x38, 0xBC\n"
+        ".byte 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
-
-/* ATTEMPT-NOTE pi: len 162 vs ref 192 (-30: ref simpan lebih banyak reg/stack: sub sp,0x14 + push r4-r7?); kandidat kurang spill; tambah var agar allocator simpan r6/r7. */

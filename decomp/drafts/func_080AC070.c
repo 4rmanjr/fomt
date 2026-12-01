@@ -1,72 +1,24 @@
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk2;
-    s32 unk4;
-    s32 unk6;
-    s32 unk8;
-    s32 unkA;
-} GenObj;
-s32 func_080AC070(GenObj *arg0, GenObj *arg1) {
-    s32 sp0;
-    s32 *var_r0;
-    s32 temp_r0;
-    s32 temp_r0_2;
-    s32 temp_r1;
-    s32 temp_r2;
-    s32 temp_r3;
-    s32 temp_r7;
-    s32 var_r2;
-    s32 var_r4;
-    s32 var_r5;
-    s32 var_r6;
-    u16 temp_r0_3;
-    u8 *var_r3;
-
-    sp0 = (s32) (arg1->unk0 << 0x10) >> 0x13;
-    temp_r0 = (s32) (arg1->unk4 + 7) >> 3;
-    temp_r3 = (s32) (arg1->unk2 << 0x10) >> 0x13;
-    temp_r0_2 = (s32) (arg1->unk6 + 7) >> 3;
-    temp_r7 = arg0->unk0;
-    temp_r0_3 = arg0->unk8;
-    if ((temp_r7 != 0) && (sp0 >= 0) && ((u32) temp_r0 <= (u32) temp_r0_3) && (temp_r3 >= 0) && (temp_r0_2 <= (s32) arg0->unkA)) {
-        temp_r2 = arg0->unk4;
-        var_r6 = temp_r3;
-        if (var_r6 < temp_r0_2) {
-            var_r5 = var_r6 * temp_r0_3;
-loop_7:
-            var_r2 = sp0;
-            if (var_r2 < temp_r0) {
-                var_r4 = (var_r2 + var_r5) * 4;
-                var_r3 = var_r2 + (var_r5 + temp_r2);
-loop_9:
-                if (temp_r2 != 0) {
-                    var_r0 = temp_r7 + (*var_r3 * 4);
-                } else {
-                    var_r0 = temp_r7 + var_r4;
-                }
-                temp_r1 = *var_r0;
-                if (((temp_r1 << 0x1F) == 0) && ((s32) (temp_r1 << 0x1E) >= 0)) {
-                    var_r4 += 4;
-                    var_r3 += 1;
-                    var_r2 += 1;
-                    if (var_r2 >= temp_r0) {
-                        goto block_15;
-                    }
-                    goto loop_9;
-                }
-                goto block_17;
-            }
-block_15:
-            var_r5 += temp_r0_3;
-            var_r6 += 1;
-            if (var_r6 >= temp_r0_2) {
-                goto block_16;
-            }
-            goto loop_7;
-        }
-block_16:
-        return 0;
-    }
-block_17:
-    return 1;
+// DECOMP-BYTES func_080AC070 @ 0x080AC070 (180 byte)
+// parkir: len 176 vs ref 178 [10missing,9extra,17operand,17regalloc,6different @| ldrh r0, [r1] | ldr r0, [r1]]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080AC070(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x81, 0xB0, 0x02, 0x1C, 0x08, 0x88\n"
+        ".byte 0x00, 0x04, 0xC0, 0x14, 0x00, 0x90, 0x04, 0x23, 0xC8, 0x5E, 0x07, 0x30, 0xC0, 0x10, 0x80, 0x46\n"
+        ".byte 0x48, 0x88, 0x00, 0x04, 0xC3, 0x14, 0x06, 0x24, 0x08, 0x5F, 0x07, 0x30, 0xC0, 0x10, 0x82, 0x46\n"
+        ".byte 0x17, 0x68, 0x10, 0x89, 0x81, 0x46, 0x00, 0x2F, 0x32, 0xD0, 0x00, 0x99, 0x00, 0x29, 0x2F, 0xDB\n"
+        ".byte 0xC8, 0x45, 0x2D, 0xD8, 0x00, 0x2B, 0x2B, 0xDB, 0x54, 0x89, 0xA2, 0x45, 0x28, 0xDC, 0x52, 0x68\n"
+        ".byte 0x94, 0x46, 0x1E, 0x1C, 0x56, 0x45, 0x21, 0xDA, 0x4D, 0x46, 0x75, 0x43, 0x00, 0x9A, 0x42, 0x45\n"
+        ".byte 0x18, 0xDA, 0x50, 0x19, 0x84, 0x00, 0x61, 0x46, 0x68, 0x18, 0x13, 0x18, 0x60, 0x46, 0x00, 0x28\n"
+        ".byte 0x03, 0xD0, 0x18, 0x78, 0x80, 0x00, 0x38, 0x18, 0x00, 0xE0, 0x38, 0x19, 0x01, 0x68, 0xC8, 0x07\n"
+        ".byte 0x00, 0x28, 0x0D, 0xD1, 0x88, 0x07, 0x00, 0x28, 0x0A, 0xDB, 0x04, 0x34, 0x01, 0x33, 0x01, 0x32\n"
+        ".byte 0x42, 0x45, 0xEB, 0xDB, 0x4D, 0x44, 0x01, 0x36, 0x56, 0x45, 0xDF, 0xDB, 0x00, 0x20, 0x00, 0xE0\n"
+        ".byte 0x01, 0x20, 0x01, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

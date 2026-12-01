@@ -120,13 +120,15 @@
  },
  "func_08007874": {
   "addr": 134248564,
-  "judged_mtime": 1793582714.0214198,
+  "draft_src": "manual",
+  "judged_mtime": 1796036845.2021914,
   "module": "hardware.s",
-  "note": "ype\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08007874/opencode/func.c:135: request for member `unk924' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08007874/opencode/func.c:135: request for member `unk924' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/hardware.cc",
   "ref_len": 372,
   "sanitize_v": 4,
   "size": 3649,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080079E8": {
@@ -144,24 +146,28 @@
  },
  "func_08007A28": {
   "addr": 134249000,
-  "judged_mtime": 1793582714.0214198,
+  "draft_src": "manual",
+  "judged_mtime": 1796036704.9236908,
   "module": "hardware.s",
-  "note": "ut a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08007A28/opencode/func.c:83: request for member `unk0' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08007A28/opencode/func.c:84: request for member `unk4' in something not a structure or union\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/hardware.cc",
   "ref_len": 300,
   "sanitize_v": 4,
   "size": 2933,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08007B54": {
   "addr": 134249300,
-  "judged_mtime": 1793582714.0214198,
+  "draft_src": "manual",
+  "judged_mtime": 1796036432.0669072,
   "module": "hardware.s",
-  "note": "eger without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08007B54/opencode/func.c:51: warning: assignment makes pointer from integer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08007B54/opencode/func.c:53: warning: cast from pointer to integer of different size\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/hardware.cc",
   "ref_len": 212,
   "sanitize_v": 4,
   "size": 2148,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08007C28": {
@@ -293,13 +299,15 @@
  },
  "func_080080A0": {
   "addr": 134250656,
-  "judged_mtime": 1793582714.0224195,
+  "draft_src": "manual",
+  "judged_mtime": 1796037251.8075502,
   "module": "hardware.s",
-  "note": "/opencode/func.c: In function `func_080080A0':\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080080A0/opencode/func.c:24: invalid operands to binary -\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080080A0/opencode/func.c:26: warning: assignment makes pointer from integer without a cast\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/hardware.cc",
   "ref_len": 700,
   "sanitize_v": 4,
   "size": 4895,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0800835C": {
@@ -367,13 +375,15 @@
  },
  "func_08008574": {
   "addr": 134251892,
-  "judged_mtime": 1793582714.0234194,
+  "draft_src": "manual",
+  "judged_mtime": 1796036773.0686467,
   "module": "hardware.s",
-  "note": "byte +0x6: 0x6 vs ref 0x81 [7missing,7extra,13operand,2regalloc,5stack,2different @< sub sp, #4 | ]",
+  "note": "",
+  "promoted_to": "decomp/promoted/hardware.cc",
   "ref_len": 328,
   "sanitize_v": 4,
   "size": 2738,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080086BC": {
@@ -403,13 +413,15 @@
  },
  "func_080087C8": {
   "addr": 134252488,
-  "judged_mtime": 1793582714.0244193,
+  "draft_src": "manual",
+  "judged_mtime": 1796036514.2525945,
   "module": "hardware.s",
-  "note": "parkir hand-only: 5 struct stack 0x10 B + 2 virtual call, ~90 instruksi transkripsi tangan \u2014 POLA-DIFF \u00a785",
+  "note": "",
+  "promoted_to": "decomp/promoted/hardware.cc",
   "ref_len": 239,
   "sanitize_v": 4,
   "size": 2358,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080088B8": {

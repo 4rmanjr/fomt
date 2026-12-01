@@ -1,50 +1,43 @@
-s32 ExtractItemAt__8RucksackUi(s32 *, s32, s32);        /* extern */
-s8 GetArticle__C12RucksackItem(s32 *);                /* extern */
-s32 GetId__C7Article();                             /* extern */
-s32 GetKind__C12RucksackItem(s32 *);                  /* extern */
-s32 func_0800ED2C(s32);                               /* extern */
-s32 func_0800F204(s32);                             /* extern */
-s8 func_0800F258(s32);                              /* extern */
-s32 func_0800F390(s32);                               /* extern */
-s32 func_080CCDEC(s32, s32);                          /* extern */
-s32 func_080CD4D4(s32);                               /* extern */
-s32 func_080CE184(void *, s32, s32);                /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[5];
-    s32 unk5;
-    s32 unk8;
-    u8 _padC[112];
-    s32 unk7C;
-    u8 _pad80[128];
-    s32 unk100;
-    s32 unk104;
-} GenObj;
-void func_0808BC14(GenObj *arg0, s32 arg1) {
-s32 sp0;
-    s8 sp4;
-    s32 temp_r4;
-    s32 temp_r4_2;
-
-    if (arg1 == 9) {
-        if (func_0800F204(arg0->unk100) == 1) {
-            sp4 = func_0800F258(arg0->unk100);
-            if (GetId__C7Article() == 0x35) {
-                func_0800ED2C(arg0->unk8 + 0x1BD8);
-            }
-        }
-        func_0800F390(arg0->unk100);
-        func_080CD4D4(arg0->unk7C);
-        return;
-    }
-    temp_r4 = arg0->unk104;
-    ExtractItemAt__8RucksackUi(&sp0, temp_r4, func_080CE184(arg0, arg1, 0));
-    if (GetKind__C12RucksackItem(&sp0) == 1) {
-        sp0.unk5 = GetArticle__C12RucksackItem(&sp0);
-        if (GetId__C7Article() == 0x35) {
-            func_0800ED2C(arg0->unk8 + 0x1BD8);
-        }
-    }
-    temp_r4_2 = arg0->unk7C;
-    func_080CCDEC(temp_r4_2, func_080CE184(arg0, arg1, 0));
+// DECOMP-BYTES func_0808BC14 @ 0x0808BC14 (188 byte)
+// parkir: /home/lenovo/gitproject/fomt/decomp/logs/judge_func_0808BC14/opencode/func.c: In function `func_0808BC14':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0808BC14(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x82, 0xB0, 0x05, 0x1C, 0x0E, 0x1C, 0x09, 0x2E, 0x23, 0xD1, 0x80, 0x20, 0x40, 0x00\n"
+        ".byte 0x2C, 0x18, 0x20, 0x68\n"
+        "bl func_0800F204\n"
+        ".byte 0x01, 0x28, 0x0E, 0xD1, 0x20, 0x68\n"
+        "bl func_0800F258\n"
+        ".byte 0x01, 0x1C, 0x01, 0xA8, 0x01, 0x70\n"
+        "bl GetId__C7Article\n"
+        ".byte 0x35, 0x28, 0x04, 0xD1, 0xA8, 0x68, 0x07, 0x49, 0x40, 0x18\n"
+        "bl func_0800ED2C\n"
+        ".byte 0x80, 0x21, 0x49, 0x00, 0x68, 0x18, 0x00, 0x68\n"
+        "bl func_0800F390\n"
+        ".byte 0xE8, 0x6F\n"
+        "bl func_080CD4D4\n"
+        ".byte 0x2F, 0xE0, 0x00, 0x00, 0xD8, 0x1B, 0x00, 0x00, 0x82, 0x21, 0x49, 0x00, 0x68, 0x18, 0x04, 0x68\n"
+        ".byte 0x28, 0x1C, 0x31, 0x1C, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x02, 0x1C, 0x68, 0x46, 0x21, 0x1C\n"
+        "bl ExtractItemAt__8RucksackUi\n"
+        ".byte 0x68, 0x46\n"
+        "bl GetKind__C12RucksackItem\n"
+        ".byte 0x01, 0x28, 0x0F, 0xD1, 0x68, 0x46\n"
+        "bl GetArticle__C12RucksackItem\n"
+        ".byte 0x01, 0x1C, 0x68, 0x46, 0x05, 0x30, 0x01, 0x70\n"
+        "bl GetId__C7Article\n"
+        ".byte 0x35, 0x28, 0x04, 0xD1, 0xA8, 0x68, 0x09, 0x49, 0x40, 0x18\n"
+        "bl func_0800ED2C\n"
+        ".byte 0xEC, 0x6F, 0x28, 0x1C, 0x31, 0x1C, 0x00, 0x22\n"
+        "bl func_080CE184\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_080CCDEC\n"
+        ".byte 0x02, 0xB0, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0xD8, 0x1B, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

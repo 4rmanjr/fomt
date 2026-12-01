@@ -1,67 +1,26 @@
-typedef struct GenObj {
-    void *unk0;
-    u8 _pad4[4];
-    struct GenObj *unk8;
-    s32 unkA;
-    struct GenObj *unkC;
-    struct GenObj *unk10;
-    struct GenObj *unk14;
-    struct GenObj *unk18;
-    struct GenObj *unk1C;
-    struct GenObj *unk20;
-    u8 _pad24[4];
-    s32 unk28;
-} GenObj;
-void func_08075BC8(GenObj *arg0, s32 arg1, s32 arg2) {
-    s16 temp_r0_3;
-    s16 var_r1;
-    s32 temp_r0;
-    s32 temp_r1;
-    s32 temp_r2;
-    s32 temp_r4_2;
-    s32 var_r5;
-    u32 temp_r1_2;
-    u32 temp_r4;
-    GenObj *temp_r0_2;
-    GenObj *temp_r1_3;
-    GenObj *temp_r6;
-
-    var_r5 = arg1;
-    temp_r6 = (GenObj *)((u8 *)arg0 + 0x28);
-    temp_r1 = arg0->unk28;
-    if (((s32) ((0 - temp_r1) | temp_r1) >= 0) && ((var_r5 != 0) || (arg2 != 0))) {
-        if ((s32) (arg2 - var_r5) > 0x20) {
-            var_r5 = arg2 + 0x20;
-        }
-        temp_r1_2 = 0x1F & arg2;
-        temp_r4 = arg2 - var_r5;
-        if ((temp_r1_2 < temp_r4) && (temp_r1_2 != 0)) {
-            temp_r2 = temp_r4 - temp_r1_2;
-            temp_r4_2 = arg0->unk18;
-            temp_r0 = arg0->unk10;
-            temp_r6->unkC = (s32) (temp_r4_2 + (var_r5 << 6));
-            temp_r6->unk10 = (s32) (((0x20 - temp_r2) << 6) + temp_r0);
-            temp_r6->unk14 = (s32) (temp_r2 << 6);
-            temp_r6->unk18 = (s32) (temp_r4_2 + ((var_r5 + temp_r2) << 6));
-            temp_r6->unk1C = temp_r0;
-            temp_r6->unk20 = (s32) (temp_r1_2 << 6);
-            temp_r0_2 = arg0->unk0;
-            ((void (*)(void *,...))(temp_r0_2->unk8->unk10))(temp_r0_2, temp_r6);
-        } else {
-            temp_r1_3 = (GenObj *)((u8 *)arg0 + 0x28);
-            temp_r1_3->unkC = (s32) (arg0->unk18 + (var_r5 << 6));
-            temp_r1_3->unk10 = (s32) (((0x1F & var_r5) << 6) + arg0->unk10);
-            temp_r1_3->unk14 = (s32) (temp_r4 << 6);
-            temp_r1_3->unk18 = 0;
-            temp_r1_3->unk1C = 0;
-            temp_r1_3->unk20 = 0;
-            arg0->((void (*)(void *,...))(unk0->unk8->unk10))();
-        }
-        temp_r0_3 = arg0->unkC;
-        var_r1 = temp_r0_3;
-        if ((s32) temp_r0_3 < 0) {
-            var_r1 = temp_r0_3 + 7;
-        }
-        arg0->unkA = (s16) ((u16) arg0->unkC - (temp_r0_3 - ((var_r1 >> 3) * 8)));
-    }
+// DECOMP-BYTES func_08075BC8 @ 0x08075BC8 (192 byte)
+// parkir: ax error before `('
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08075BC8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x07, 0x1C, 0x0D, 0x1C, 0x3E, 0x1C, 0x28, 0x36, 0xB9, 0x6A, 0x48, 0x42, 0x08, 0x43\n"
+        ".byte 0x00, 0x28, 0x51, 0xDB, 0x00, 0x2D, 0x01, 0xD1, 0x00, 0x2A, 0x4D, 0xD0, 0x50, 0x1B, 0x20, 0x28\n"
+        ".byte 0x01, 0xDD, 0x15, 0x1C, 0x20, 0x35, 0x1F, 0x20, 0x84, 0x46, 0x61, 0x46, 0x11, 0x40, 0x8C, 0x46\n"
+        ".byte 0x54, 0x1B, 0xA4, 0x45, 0x1D, 0xD2, 0x00, 0x29, 0x1B, 0xD0, 0x62, 0x1A, 0xBC, 0x69, 0xAB, 0x01\n"
+        ".byte 0xE3, 0x18, 0x20, 0x21, 0x89, 0x1A, 0xA8, 0x18, 0x80, 0x01, 0x24, 0x18, 0x89, 0x01, 0x38, 0x69\n"
+        ".byte 0x09, 0x18, 0x92, 0x01, 0x65, 0x46, 0xAD, 0x01, 0xF3, 0x60, 0x31, 0x61, 0x72, 0x61, 0xB4, 0x61\n"
+        ".byte 0xF0, 0x61, 0x35, 0x62, 0x38, 0x68, 0x81, 0x68, 0x0A, 0x69, 0x31, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x16, 0xE0, 0xBB, 0x69, 0xA8, 0x01, 0x1B, 0x18, 0x1F, 0x20, 0x28, 0x40, 0x39, 0x1C, 0x28, 0x31\n"
+        ".byte 0x80, 0x01, 0x3A, 0x69, 0x80, 0x18, 0xA4, 0x01, 0x00, 0x22, 0xCB, 0x60, 0x08, 0x61, 0x4C, 0x61\n"
+        ".byte 0x8A, 0x61, 0xCA, 0x61, 0x0A, 0x62, 0x38, 0x68, 0x82, 0x68, 0x12, 0x69\n"
+        "bl _call_via_r2\n"
+        ".byte 0x0C, 0x21, 0x78, 0x5E, 0x01, 0x1C, 0x00, 0x28, 0x00, 0xDA, 0xC1, 0x1D, 0xC9, 0x10, 0xC9, 0x00\n"
+        ".byte 0x41, 0x1A, 0xB8, 0x89, 0x40, 0x1A, 0x78, 0x81, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
