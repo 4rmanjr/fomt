@@ -36,8 +36,8 @@
    ]
   },
   "copy": {
-   "match": 21,
-   "n": 65,
+   "match": 22,
+   "n": 66,
    "ops": [
     10,
     10,
@@ -103,12 +103,13 @@
     20,
     74,
     204,
-    202
+    202,
+    17
    ]
   },
   "hanya-register": {
-   "match": 5,
-   "n": 21,
+   "match": 6,
+   "n": 22,
    "ops": [
     2,
     2,
@@ -130,7 +131,8 @@
     4,
     8,
     8,
-    11
+    11,
+    8
    ]
   },
   "identik": {
@@ -257,8 +259,8 @@
    ]
   },
   "sign/width": {
-   "match": 4,
-   "n": 7,
+   "match": 5,
+   "n": 8,
    "ops": [
     34,
     31,
@@ -266,12 +268,13 @@
     12,
     76,
     20,
-    1235
+    1235,
+    76
    ]
   },
   "width-offset": {
-   "match": 12,
-   "n": 24,
+   "match": 13,
+   "n": 25,
    "ops": [
     23,
     23,
@@ -296,7 +299,8 @@
     651,
     1691,
     570,
-    368
+    368,
+    33
    ]
   },
   "zero-reload": {
@@ -341,13 +345,13 @@
   "copy": [
    {
     "examples": [
-     "func_08070C24",
      "func_0801D8CC",
      "func_0807EF14",
      "func_08081B40",
-     "func_080A17A0"
+     "func_080A17A0",
+     "func_08032A30"
     ],
-    "hits": 21,
+    "hits": 22,
     "misses": 0,
     "text": "ada/tak ada `add rX, rY, #0` (salinan argumen atau pointer lokal): sesuaikan pemakaian variabel lokal (POLA-DIFF \u00a79.3)."
    }
@@ -355,13 +359,13 @@
   "hanya-register": [
    {
     "examples": [
-     "func_0800952C",
      "func_0800951C",
      "func_080126E4",
      "func_080CDD7C",
-     "free"
+     "free",
+     "func_080CDD7C"
     ],
-    "hits": 5,
+    "hits": 6,
     "misses": 0,
     "text": "wall regalloc: instruksi identik, hanya nomor register berbeda. Coba urutan deklarasi var, lalu parkir."
    }
@@ -398,9 +402,10 @@
      "func_080ADC00",
      "func_0805E790",
      "func_0809ED64",
-     "func_08010358"
+     "func_08010358",
+     "func_0805E790"
     ],
-    "hits": 4,
+    "hits": 5,
     "misses": 0,
     "text": "lebar/tanda akses beda: s32 untuk ldrsh, u8/u16 untuk ldrb/ldrh; lihat POLA-DIFF \u00a77.1 dan width_mismatch.py."
    }
@@ -408,13 +413,13 @@
   "width-offset": [
    {
     "examples": [
-     "func_08003EEC",
      "func_08003788",
      "func_08000FF8",
      "func_08000FF8",
-     "func_0803F8DC"
+     "func_0803F8DC",
+     "func_080080A0"
     ],
-    "hits": 12,
+    "hits": 13,
     "misses": 0,
     "text": "akses sempit di offset besar: `add #imm` (>31) lalu ldrb/ldrh bukan salinan argumen \u2014 samakan lebar field (POLA-DIFF \u00a710.3, width_mismatch.py)."
    }
@@ -434,6 +439,6 @@
    }
   ]
  },
- "updated": "2026-12-01 03:59",
+ "updated": "2026-12-01 04:26",
  "version": 1
 }

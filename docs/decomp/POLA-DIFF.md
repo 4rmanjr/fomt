@@ -6747,3 +6747,33 @@ MIGRASI" karena gate-nya lolos — kegagalannya di byte, bukan di tanda tangan):
 Jangan ulangi percobaan sisip untuk nama-nama ini tanpa memilah dulu (pilah
 ekor/pool). Beda dengan §145 (tanda tangan non-void) dan §9.5 (regalloc):
 di sini bloknya sudah byte-identik sendirian.
+
+### §146c. Taksonomi kegagalan sisip terukur (2026-12-01)
+
+85 blok promote-only yang gate-nya lolos (`migrate_audit` → BISA MIGRASI)
+dicoba satu per satu. Hasil akhir: **38 masuk `src/`** (marker terverifikasi),
+**47 tetap gagal**, dan sebabnya kini per kelas — bukan per sampel:
+
+| kelas | jumlah | gejala | bisa diperbaiki? |
+|---|---|---|---|
+| cek-sum sisip | 41 | `pindah: 0`, `MERAH … fomt.gba: FAILED`/`sha1sum 1 checksum did NOT match`, tanpa error kompilasi | tidak dengan jalur ini: byte fungsi di chunk asal tidak identik dengan hasil sisip; butuh pemilahan chunk/pool |
+| deklarasi diri bentrok | 3 | `previous declaration \`void <f>()' here` saat CP/CC | **sebagian ya** — 5 dari 8 kasus sembuh dengan menyelaraskan definisi blok naked ke extern `src/` (tanpa simbol baru, byte netral); sisa 3 (`malloc`, `rand`, `func_080175B4`) menabrak built-in/deklarasi lain |
+| `-Werror` di TU pendamping | 3 | `agbcp.x86: warnings being treated as errors` | tidak di jalur migrasi; kelas §30b |
+
+**Kasus perbaikan yang terbukti (pola §146c-a).** Blok byte-faithful menulis
+`__attribute__((naked)) void f(void) { … }` sementara `src/<stem>.cc` sudah
+punya `void f(void *arg0, i32 arg1);`. Untuk blok `naked` + string `.byte`,
+daftar parameter **tidak** mempengaruhi byte, jadi definisinya diselaraskan ke
+tanda tangan extern `src/` lalu `migrate.py` jalan. Pembukti: `func_080CFFC0`,
+`func_08034260`, `func_0800745C`, `func_08000D64`, `func_08005B68` — kelimanya
+`pindah: 1` + `fomt.gba: OK`.
+
+**Data-ekor (6 kasus) — kenapa tetap SKIP.** Enam fungsi dengan
+`data asing … menempel ekor` (`func_0805E790` 8 B, `func_08007E24` 28 B,
+`func_080CDD7C` 40 B, `func_08032A30` 348 B, `func_080080A0` 624 B,
+`func_08050EBC` 1084 B) berhasil di-judge MATCH **penuh** lewat draf
+`draft_bytes.py --tail N`. Tetapi menyisipkannya ke `src/` gagal di link:
+`undefined reference to <f>` dari pemanggil, karena byte ekor itu milik chunk
+yang sama dan `fomt.lds` tidak punya entri untuk alamat fungsi tsb sehingga
+section `src/` di-*garbage-collect*. Pemecahan chunk = simbol baru → di luar
+batas sesi ini. Jangan ulangi jalur sisip-manual untuk kelas ini.

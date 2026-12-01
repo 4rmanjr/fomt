@@ -302,7 +302,7 @@
   "code_0803EE94.s:func_0805E790": {
     "detail": "func_0805E790 data asing 8B menempel ekor (ref 148B, kode saja MATCH); pindah butuh pemilik data tsb (SKIP-PERMANEN by-design), dilewati",
     "status": "SKIP",
-    "when": "2026-11-30T09:58:00"
+    "when": "2026-12-01T04:26:31"
   },
   "code_0803EE94.s:func_0805E894": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75014: use of r13 is deprecated",

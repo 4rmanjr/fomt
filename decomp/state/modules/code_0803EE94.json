@@ -1091,7 +1091,7 @@
  "func_08050EBC": {
   "addr": 134549180,
   "draft_src": "manual",
-  "judged_mtime": 1796037656.471142,
+  "judged_mtime": 1796099211.802089,
   "module": "code_0803EE94.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_0803EE94.cc",
@@ -1949,7 +1949,7 @@
  "func_0805E790": {
   "addr": 134604688,
   "draft_src": "manual",
-  "judged_mtime": 1796029912.8343413,
+  "judged_mtime": 1796099183.1230936,
   "module": "code_0803EE94.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_0803EE94.cc",

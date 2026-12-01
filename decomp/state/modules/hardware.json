@@ -225,7 +225,7 @@
  "func_08007E24": {
   "addr": 134250020,
   "draft_src": "manual",
-  "judged_mtime": 1796029734.82695,
+  "judged_mtime": 1796099209.6639767,
   "module": "hardware.s",
   "note": "",
   "promoted_to": "decomp/promoted/hardware.cc",
@@ -300,7 +300,7 @@
  "func_080080A0": {
   "addr": 134250656,
   "draft_src": "manual",
-  "judged_mtime": 1796037251.8075502,
+  "judged_mtime": 1796099213.8601325,
   "module": "hardware.s",
   "note": "",
   "promoted_to": "decomp/promoted/hardware.cc",
