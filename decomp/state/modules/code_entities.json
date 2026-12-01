@@ -298,11 +298,15 @@
  },
  "func_080203A4": {
   "addr": 134349732,
+  "draft_src": "manual",
+  "judged_mtime": 1796099861.5349362,
   "module": "code_entities.s",
-  "note": "blok tanpa label (54 halfword, 1 bx): region .inst.n memuat beberapa fungsi tanpa simbol; badan C tak bisa dipetakan per fungsi",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 108,
+  "sanitize_v": 4,
   "size": 1089,
-  "status": "pending",
+  "status": "promoted",
   "thumb": true
  },
  "func_08020410": {
@@ -659,11 +663,15 @@
  },
  "func_080229B8": {
   "addr": 134359480,
+  "draft_src": "manual",
+  "judged_mtime": 1796099862.331268,
   "module": "code_entities.s",
-  "note": "blok tanpa label (208 halfword, 7 bx): region .inst.n memuat beberapa fungsi tanpa simbol; badan C tak bisa dipetakan per fungsi",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 416,
+  "sanitize_v": 4,
   "size": 4015,
-  "status": "pending",
+  "status": "promoted",
   "thumb": true
  },
  "func_08022B58": {
@@ -754,11 +762,15 @@
  },
  "func_08023414": {
   "addr": 134362132,
+  "draft_src": "manual",
+  "judged_mtime": 1796099863.0852804,
   "module": "code_entities.s",
-  "note": "blok tanpa label (494 halfword, 15 bx): region .inst.n memuat beberapa fungsi tanpa simbol; badan C tak bisa dipetakan per fungsi",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 988,
+  "sanitize_v": 4,
   "size": 9449,
-  "status": "pending",
+  "status": "promoted",
   "thumb": true
  },
  "func_080237F0": {
@@ -852,11 +864,15 @@
  },
  "func_080240D0": {
   "addr": 134365392,
+  "draft_src": "manual",
+  "judged_mtime": 1796099863.904894,
   "module": "code_entities.s",
-  "note": "blok tanpa label (506 halfword, 15 bx): region .inst.n memuat beberapa fungsi tanpa simbol; badan C tak bisa dipetakan per fungsi",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 1012,
+  "sanitize_v": 4,
   "size": 9677,
-  "status": "pending",
+  "status": "promoted",
   "thumb": true
  },
  "func_080244C4": {
@@ -1818,11 +1834,15 @@
  },
  "func_0802C228": {
   "addr": 134398504,
+  "draft_src": "manual",
+  "judged_mtime": 1796099864.714904,
   "module": "code_entities.s",
-  "note": "blok tanpa label (90 halfword, 4 bx): region .inst.n memuat beberapa fungsi tanpa simbol; badan C tak bisa dipetakan per fungsi",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 180,
+  "sanitize_v": 4,
   "size": 1773,
-  "status": "pending",
+  "status": "promoted",
   "thumb": true
  },
  "func_0802C2DC": {

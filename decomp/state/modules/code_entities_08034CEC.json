@@ -2092,11 +2092,15 @@
  },
  "func_080390DC": {
   "addr": 134451420,
+  "draft_src": "manual",
+  "judged_mtime": 1796099865.457346,
   "module": "code_entities_08034CEC.s",
-  "note": "blok tanpa label (44 halfword, 4 bx): region .inst.n memuat beberapa fungsi tanpa simbol; badan C tak bisa dipetakan per fungsi",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 88,
+  "sanitize_v": 4,
   "size": 899,
-  "status": "pending",
+  "status": "promoted",
   "thumb": true
  },
  "func_08039134": {

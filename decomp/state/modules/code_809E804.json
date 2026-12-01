@@ -1768,11 +1768,15 @@
  },
  "func_080A643C": {
   "addr": 134898748,
+  "draft_src": "manual",
+  "judged_mtime": 1796099859.2840714,
   "module": "code_809E804.s",
-  "note": "blok tanpa label (28 halfword, 5 bx): region .inst.n memuat beberapa fungsi tanpa simbol; badan C tak bisa dipetakan per fungsi",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_809E804.cc",
   "ref_len": 56,
+  "sanitize_v": 4,
   "size": 595,
-  "status": "pending",
+  "status": "promoted",
   "thumb": true
  },
  "func_080A6474": {
@@ -6408,10 +6412,14 @@
  },
  "func_080D0EC0": {
   "addr": 135073472,
+  "draft_src": "manual",
+  "judged_mtime": 1796099860.4592814,
   "module": "code_809E804.s",
+  "note": "byte +0x7: 0x0 vs ref 0x47 [1different @| bx r1 | movs r0, r1]",
   "ref_len": 7,
+  "sanitize_v": 4,
   "size": 264,
-  "status": "pending",
+  "status": "failed",
   "thumb": true
  },
  "func_080D100C": {

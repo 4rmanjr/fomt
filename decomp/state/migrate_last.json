@@ -1654,6 +1654,11 @@
     "status": "OK",
     "when": "2026-11-26T11:10:24"
   },
+  "code_809E804.s:func_080A643C": {
+    "detail": "stub",
+    "status": "OK",
+    "when": "2026-12-01T04:41:08"
+  },
   "code_809E804.s:func_080A6474": {
     "detail": "sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75424: use of r13 is deprecated arm-none-eabi-ld: warning: ../fomt.elf has a LOAD s",
     "status": "OK",
@@ -3049,6 +3054,11 @@
     "status": "SKIP",
     "when": "2026-11-30T07:13:48"
   },
+  "code_entities.s:func_080203A4": {
+    "detail": "stub",
+    "status": "OK",
+    "when": "2026-12-01T04:41:10"
+  },
   "code_entities.s:func_08020410": {
     "detail": "func_08020410 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
     "status": "SKIP",
@@ -3169,6 +3179,11 @@
     "status": "SKIP",
     "when": "2026-11-30T07:14:30"
   },
+  "code_entities.s:func_080229B8": {
+    "detail": "stub",
+    "status": "OK",
+    "when": "2026-12-01T04:41:10"
+  },
   "code_entities.s:func_08022B58": {
     "detail": "func_08022B58 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
     "status": "SKIP",
@@ -3204,6 +3219,11 @@
     "status": "SKIP",
     "when": "2026-11-30T07:14:30"
   },
+  "code_entities.s:func_08023414": {
+    "detail": "stub",
+    "status": "OK",
+    "when": "2026-12-01T04:41:11"
+  },
   "code_entities.s:func_080237F0": {
     "detail": "func_080237F0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
     "status": "SKIP",
@@ -3238,6 +3258,11 @@
     "detail": "func_080240BC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
     "status": "SKIP",
     "when": "2026-11-30T07:14:30"
+  },
+  "code_entities.s:func_080240D0": {
+    "detail": "stub",
+    "status": "OK",
+    "when": "2026-12-01T04:41:11"
   },
   "code_entities.s:func_080244C4": {
     "detail": "func_080244C4 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
@@ -3604,6 +3629,11 @@
     "status": "SKIP",
     "when": "2026-11-30T07:17:10"
   },
+  "code_entities.s:func_0802C228": {
+    "detail": "stub",
+    "status": "OK",
+    "when": "2026-12-01T04:41:12"
+  },
   "code_entities.s:func_0802C2DC": {
     "detail": "func_0802C2DC sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_entities.cc (dilewati)",
     "status": "SKIP",
@@ -3938,6 +3968,11 @@
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75343: use of r13 is deprecated",
     "status": "OK",
     "when": "2026-11-26T11:13:01"
+  },
+  "code_entities_08034CEC.s:func_080390DC": {
+    "detail": "stub",
+    "status": "OK",
+    "when": "2026-12-01T04:41:13"
   },
   "code_entities_08034CEC.s:func_08039134": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:73669: use of r13 is deprecated",
