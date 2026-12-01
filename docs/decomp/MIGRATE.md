@@ -1704,3 +1704,31 @@ grup utuh yang seluruh fungsinya sudah MATCH.
 SKIP keluar sebelum menulis apa pun bila ada anggota unit yang belum
 MATCH/promoted (pesannya menyebut nama anggotanya), atau bila unit = fungsi
 itu sendiri tetapi pemotongannya memisahkan rantai grup.
+
+## 7c. Rollout batch: rollback WAJIB per sub-batch (2026-12-01)
+
+Migrasi ratusan blok MATCH satu per satu memakan ~35–45 dtk/fungsi karena tiap
+`migrate_one()` menjalankan `make compare` sendiri. Cara yang dipakai sesi ini:
+panggil `migrate.migrate_one()` dengan `run_compare` di-stub `(True, ...)`,
+sisipkan N fungsi, lalu **satu** `make compare`; bila merah, bisect separuh.
+
+Jebakan yang TERBUKTI memakan hasil: rollback dengan `git checkout -- src
+fomt.lds decomp/promoted decomp/state` mengembalikan **seluruh** pohon ke HEAD,
+termasuk sub-batch yang sudah hijau. Gejalanya: laporan `pindah` menghitung 8,
+ tetapi `grep '// DECOMP-MATCHED'` di `src/` hanya menemukan 4 — fungsi yang
+"hijau" hilang tanpa error.
+
+Aturan:
+
+1. Snapshot **per sub-batch** (`src/`, `decomp/promoted/`, `decomp/state/`,
+   `fomt.lds`, `decomp/engine/knowledge.json`) sebelum sisip, restore snapshot
+   itu saat merah — jangan pernah memakai `git checkout` global di tengah jalan.
+2. Setelah compare hijau, verifikasi **nama per nama**: marker
+   `// DECOMP-MATCHED <func>` harus ada di `src/`. "ok" dari `migrate_one`
+   dengan compare di-stub bukan bukti.
+3. Baru commit setelah census marker cocok; commit per checkpoint membuat
+   rollback berikutnya murah.
+
+Hasil terukur (489 blok, K=8, satu mesin): 422 masuk `src/` terverifikasi,
+32 SKIP permanen (25 grup gabungan, 3 data asing ekor, 4 sudah-di-src),
+35 gagal sisip kelas §146. Waktu ~52 menit vs ~5 jam jalur per-fungsi.

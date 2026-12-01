@@ -6721,3 +6721,29 @@ dengan `--func` yang sama tanpa mengubah salah satu faktornya.
 
 Catatan: `use of r13 is deprecated` adalah peringatan assembler yang **juga ada di
 baseline hijau**; bukan penyebab kegagalan. Jangan mengejar peringatan itu.
+
+### §146b. Bukti terukur rollout 489 blok (2026-12-01)
+
+Dari 489 blok MATCH hasil sapuan pool `failed`, migrasi batch (MIGRATE §7c)
+memindahkan **422** ke `src/` dengan marker terverifikasi nama per nama.
+Sisanya:
+
+| hasil | jumlah | sebab |
+|---|---|---|
+| SKIP grup gabungan/tak-split | 25 | splitter tidak memisahkan grup 1-fungsi (§4 MIGRATE) |
+| SKIP data asing menempel ekor | 3 | byte ekor tak diklaim chunk data |
+| SKIP sudah ada di src | 4 | entri state basi; bukan migrasi |
+| GAGAL cek-sum sisip | 35 | `fomt.gba: FAILED` pasca-sisip; judge MATCH tapi byte modul bergeser |
+
+Contoh 35 gagal cek-sum (semua masih promote-only, audit menjawab "BISA
+MIGRASI" karena gate-nya lolos — kegagalannya di byte, bukan di tanda tangan):
+`func_0804EA94`, `func_0804EFAC`, `func_08069F14`, `func_080757E8`,
+`func_0807865C`, `func_080840F4`, `sub_08065B14`, `func_080A01F8`,
+`func_080A3CF4`, `func_080CD14C`, `func_080CFFC0`, `func_0802151C`,
+`func_080223A8`, `func_08022C18`, `func_080238A8`, `func_08025FC4`,
+`func_0802B46C`, `func_08033928`, `func_08036E70`, `func_08037B80`,
+`func_08039708`.
+
+Jangan ulangi percobaan sisip untuk nama-nama ini tanpa memilah dulu (pilah
+ekor/pool). Beda dengan §145 (tanda tangan non-void) dan §9.5 (regalloc):
+di sini bloknya sudah byte-identik sendirian.
