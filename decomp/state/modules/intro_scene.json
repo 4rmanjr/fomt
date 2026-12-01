@@ -53,14 +53,14 @@
  "func_08000FF8": {
   "addr": 134221816,
   "draft_src": "manual",
-  "judged_mtime": 0,
+  "judged_mtime": 1796091324.9678252,
   "module": "intro_scene.s",
-  "note": "blok promoted truncated (proses judge dibatalkan); perlu judge ulang",
+  "note": "",
   "promoted_to": "decomp/promoted/intro_scene.cc",
   "ref_len": 198,
   "sanitize_v": 4,
   "size": 1897,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080019D8": {

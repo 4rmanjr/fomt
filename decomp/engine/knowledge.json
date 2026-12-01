@@ -261,8 +261,8 @@
    ]
   },
   "width-offset": {
-   "match": 9,
-   "n": 17,
+   "match": 12,
+   "n": 20,
    "ops": [
     23,
     23,
@@ -280,7 +280,10 @@
     368,
     651,
     570,
-    1691
+    1691,
+    80,
+    80,
+    8753
    ]
   },
   "zero-reload": {
@@ -392,13 +395,13 @@
   "width-offset": [
    {
     "examples": [
-     "func_080093AC",
-     "func_08034260",
-     "func_08037A5C",
      "func_08003EEC",
-     "func_08003788"
+     "func_08003788",
+     "func_08000FF8",
+     "func_08000FF8",
+     "func_0803F8DC"
     ],
-    "hits": 9,
+    "hits": 12,
     "misses": 0,
     "text": "akses sempit di offset besar: `add #imm` (>31) lalu ldrb/ldrh bukan salinan argumen \u2014 samakan lebar field (POLA-DIFF \u00a710.3, width_mismatch.py)."
    }
@@ -418,6 +421,6 @@
    }
   ]
  },
- "updated": "2026-11-30 11:34",
+ "updated": "2026-12-01 02:19",
  "version": 1
 }

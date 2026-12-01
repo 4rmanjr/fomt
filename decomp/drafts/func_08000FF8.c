@@ -1,5 +1,4 @@
 // DECOMP-BYTES func_08000FF8 @ 0x08000FF8 (198 byte)
-// parkir: len 186 vs ref 198 [28missing,23extra,9operand,23regalloc,2stack,11different @i push {r4, r5, r6, r7, lr} | push {r4, r5
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

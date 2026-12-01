@@ -1,13 +1,15 @@
 {
  "func_0803F8DC": {
   "addr": 134478044,
-  "judged_mtime": 1793582714.107406,
+  "draft_src": "manual",
+  "judged_mtime": 1796091398.3114474,
   "module": "code_0803EE94.s",
-  "note": "alpha-7/func.c:5667: invalid lvalue in unary `&'\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0803F8DC/crouton-alpha-7/func.c:5668: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_0803F8DC/crouton-alpha-7/func.c:5668: invalid use of void expression\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 23720,
   "sanitize_v": 4,
   "size": 189028,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08045584": {
@@ -63,13 +65,15 @@
  },
  "func_08048FFC": {
   "addr": 134516732,
-  "judged_mtime": 1793582714.1094055,
+  "draft_src": "manual",
+  "judged_mtime": 1796091692.0346367,
   "module": "code_0803EE94.s",
-  "note": "unc_08048FFC/crouton-alpha-7/func.c:4404: warning: passing arg 1 of `func_0809C600' makes pointer from integer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08048FFC/crouton-alpha-7/func.c:4408: warning: passing arg 1 of `func_0809C644' makes pointer from integer without a cast\n",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_0803EE94.cc",
   "ref_len": 20732,
   "sanitize_v": 4,
   "size": 171219,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0804E0F8": {
