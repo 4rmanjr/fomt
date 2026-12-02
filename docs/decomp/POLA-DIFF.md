@@ -6768,12 +6768,42 @@ tanda tangan extern `src/` lalu `migrate.py` jalan. Pembukti: `func_080CFFC0`,
 `func_08034260`, `func_0800745C`, `func_08000D64`, `func_08005B68` — kelimanya
 `pindah: 1` + `fomt.gba: OK`.
 
-**Data-ekor (6 kasus) — kenapa tetap SKIP.** Enam fungsi dengan
-`data asing … menempel ekor` (`func_0805E790` 8 B, `func_08007E24` 28 B,
-`func_080CDD7C` 40 B, `func_08032A30` 348 B, `func_080080A0` 624 B,
-`func_08050EBC` 1084 B) berhasil di-judge MATCH **penuh** lewat draf
-`draft_bytes.py --tail N`. Tetapi menyisipkannya ke `src/` gagal di link:
-`undefined reference to <f>` dari pemanggil, karena byte ekor itu milik chunk
-yang sama dan `fomt.lds` tidak punya entri untuk alamat fungsi tsb sehingga
-section `src/` di-*garbage-collect*. Pemecahan chunk = simbol baru → di luar
-batas sesi ini. Jangan ulangi jalur sisip-manual untuk kelas ini.
+**Data-ekor (6 kasus) — DIBUKA, bukan SKIP.** Kesimpulan lama ("butuh
+pemecahan chunk") salah. Blok `--tail N` memang MATCH penuh, dan sisip manual
+gagal karena dua sebab terukur, bukan karena `fomt.lds`:
+
+1. blok 180 B ikut memuat byte ekor yang **juga** sudah ada sebagai data-chunk
+   di `src/` (`gData_<stem>_<addr>`); menyisipkan blok penuh membuat 8 B
+   tercetak dua kali (`fomt.map` menunjukkan `func_…EFAC` 0xB4 lalu
+   `gData_…0804F058` 0x8 lalu fungsi berikutnya di +0xBC), sehingga sha1 geser;
+2. tanpa `extern "C"`, definisi menjadi `func_X__Fv` (mangled C++) sementara
+   pemanggil meminta simbol C → `undefined reference`.
+
+Perbaikan terbukti (byte netral, tanpa simbol baru): potong blok tepat di awal
+data-chunk `src/` yang sudah ada, bungkus `extern "C" { … }`, beri
+`__attribute__((section(".text.<stem>.<addr>")))`. Keenam kasus masuk `src/`:
+`func_0805E790` (172/180 B), `func_08050EBC`, `func_080CDD7C`,
+`func_08032A30`, `func_08007E24`, `func_080080A0` — `make compare`
+`fomt.gba: OK`.
+
+**Kelas cek-sum sisip (§146c-b) — 19 kasus terbuka dengan resep yang sama.**
+Blok dipotong di batas data-chunk `src/` (`min(ref_len, data_chunk_start-addr)`),
+lalu `migrate.py` dipakai apa adanya. Masuk `src/`: `func_0804EA94`,
+`func_0804EFAC`, `func_080757E8`, `func_080AD724`, `func_080223A8`,
+`func_08022C18`, `func_080238A8`, `func_08025FC4`, `func_08039708`,
+`func_08039E18`, `func_0801A8E0`, `func_0801C29C`, `func_0801CDBC`,
+`func_0801D6AC`, `func_0801DEB4`, `func_08008574`, `func_080CAC7C`,
+`func_080CD14C`, `func_080D0C2C`.
+
+**Sisa yang masih gagal, dengan sebab per fungsi (bukti: log migrate).**
+
+| gejala | fungsi | sebab terukur |
+|---|---|---|
+| `cannot honor width suffix` | `sub_0806D8B2`, `func_080840F4`, `func_080ADAFC`, `func_080ADC00`, `func_0802151C`, `func_080222A8`, `func_0802B46C`, `func_08036E70`, `func_08011DC4`, `func_08015E30`, `func_08007874` | assembler masih mode *divided* saat blok berikutnya dikompilasi: blok hasil `migrate.py` ditutup `.syntax divided`, dan baris galat menunjuk kode compiler **sesudah** blok itu, bukan isi blok |
+| `sha1sum … did NOT match` setelah migrate OK | `func_0806D948`, `func_0807865C`, `func_080A4A00`, `func_08037B80`, `func_08023804` | migrate melaporkan sukses tetapi byte ROM bergeser; blok perlu dipotong pada batas data-chunk yang berbeda dari tebakan `cut` |
+| `declaration of C function` bentrok | `func_08069F14`, `func_080175B4` | nama/tanda tangan bertabrakan dengan deklarasi lain di TU (`func_080175B4` menabrak deklarasi m2c yang sudah dipakai call-site) |
+| `missing terminating "` | `func_0801C874` | blok promoted memuat string asm dengan newline literal; perlu sanitasi saat menulis ulang blok |
+| JUDGE-DIFF | `func_080A01F8` (290/292), `func_080A3CF4` (412/412), `func_08033928` (260/508), `func_0801C874` | verdict judge nyata: potongan kode saja tidak lagi cocok, jadi fungsi ini tidak bisa disisipkan walau dipotong |
+| deklarasi bentrok built-in | `malloc`, `rand`, `free`, `memcmp`, `memcpy`, `strcpy` | nama sama dengan simbol libc; gate menolak sebelum sisip |
+
+Jangan ulangi jalur sisip-manual tanpa memotong blok di batas data-chunk `src/`.

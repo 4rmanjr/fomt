@@ -2690,13 +2690,7 @@ __attribute__((naked)) void func_08037958(void) {
         : : : "memory");
 }
 
-// DECOMP-MATCHED func_08039E18 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
-// DECOMP-BYTES func_08039E18 @ 0x08039E18 (128 byte)
-// parkir: c.c: In function `func_08039E18':
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+// DECOMP-MATCHED func_08039E18 (byte-faithful 112B; ekor milik data-chunk src)
 __attribute__((naked)) void func_08039E18(void) {
     __asm__ volatile (
         ".syntax unified\n"
@@ -2713,10 +2707,10 @@ __attribute__((naked)) void func_08039E18(void) {
         ".byte 0x20, 0x1C, 0xAA, 0x21\n"
         "bl func_080200C4\n"
         ".byte 0x01, 0xB0, 0x10, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0x00, 0x00, 0xFF, 0xFF, 0xFF, 0xFF\n"
-        ".byte 0x80, 0xFF, 0xFF, 0xFF, 0xFF, 0x00, 0x02, 0x20, 0x70, 0x47, 0x41, 0x6B, 0xC9, 0x68, 0x89, 0x00\n"
-        ".byte 0x09, 0x18, 0x88, 0x6B, 0x70, 0x47\n"
-        ".syntax divided\n"
-        : : : "memory");
+        ".byte  0x80,  0xFF,  0xFF,  0xFF,  0xFF,  0x00
+"
+        ".syntax unified\n"
+    );
 }
 
 // DECOMP-MATCHED func_08039134 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
@@ -3396,13 +3390,7 @@ __attribute__((naked)) void func_0803955C(void) {
         : : : "memory");
 }
 
-// DECOMP-MATCHED func_08039708 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
-// DECOMP-BYTES func_08039708 @ 0x08039708 (412 byte)
-// parkir: novo/gitproject/fomt/decomp/logs/judge_func_08039708/opencode/func.c:82: warning: assignment makes pointer from integer 
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+// DECOMP-MATCHED func_08039708 (byte-faithful 408B; ekor milik data-chunk src)
 __attribute__((naked)) void func_08039708(void) {
     __asm__ volatile (
         ".syntax unified\n"
@@ -3447,9 +3435,10 @@ __attribute__((naked)) void func_08039708(void) {
         ".byte 0x05, 0x98, 0x08, 0x40, 0xB4, 0x21, 0x08, 0x43, 0x05, 0x90, 0x05, 0xA9, 0x20, 0x1C\n"
         "bl func_0809C0A0\n"
         ".byte 0x06, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
-        ".byte 0x00, 0x00, 0xFF, 0xFF, 0x02, 0x20, 0x70, 0x47\n"
-        ".syntax divided\n"
-        : : : "memory");
+        ".byte  0x00,  0x00,  0xFF,  0xFF
+"
+        ".syntax unified\n"
+    );
 }
 
 // DECOMP-MATCHED func_0803A180 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)

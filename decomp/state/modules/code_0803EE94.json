@@ -303,7 +303,7 @@
  "func_0804EA94": {
   "addr": 134539924,
   "draft_src": "manual",
-  "judged_mtime": 1796036999.5219657,
+  "judged_mtime": 1796180321.413837,
   "module": "code_0803EE94.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_0803EE94.cc",
@@ -484,7 +484,7 @@
  "func_0804EFAC": {
   "addr": 134541228,
   "draft_src": "manual",
-  "judged_mtime": 1796036234.932777,
+  "judged_mtime": 1796180347.8761742,
   "module": "code_0803EE94.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_0803EE94.cc",
@@ -3059,7 +3059,7 @@
  "func_080757E8": {
   "addr": 134698984,
   "draft_src": "manual",
-  "judged_mtime": 1796037321.323561,
+  "judged_mtime": 1796180437.185236,
   "module": "code_0803EE94.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_0803EE94.cc",

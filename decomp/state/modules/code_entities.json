@@ -589,7 +589,7 @@
  "func_080223A8": {
   "addr": 134357928,
   "draft_src": "manual",
-  "judged_mtime": 1796036742.2857456,
+  "judged_mtime": 1796180650.5243216,
   "module": "code_entities.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_entities.cc",
@@ -700,7 +700,7 @@
  "func_08022C18": {
   "addr": 134360088,
   "draft_src": "manual",
-  "judged_mtime": 1796037982.2521815,
+  "judged_mtime": 1796180664.9636257,
   "module": "code_entities.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_entities.cc",
@@ -801,7 +801,7 @@
  "func_080238A8": {
   "addr": 134363304,
   "draft_src": "manual",
-  "judged_mtime": 1796037988.667324,
+  "judged_mtime": 1796180708.5722501,
   "module": "code_entities.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_entities.cc",
@@ -1284,7 +1284,7 @@
  "func_08025FC4": {
   "addr": 134373316,
   "draft_src": "manual",
-  "judged_mtime": 1796036867.8667846,
+  "judged_mtime": 1796180723.4662359,
   "module": "code_entities.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_entities.cc",

@@ -376,7 +376,7 @@
  "func_08008574": {
   "addr": 134251892,
   "draft_src": "manual",
-  "judged_mtime": 1796036773.0686467,
+  "judged_mtime": 1796106403.309449,
   "module": "hardware.s",
   "note": "",
   "promoted_to": "decomp/promoted/hardware.cc",

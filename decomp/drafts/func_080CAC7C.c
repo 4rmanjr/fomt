@@ -1,9 +1,4 @@
-// DECOMP-BYTES func_080CAC7C @ 0x080CAC7C (148 byte)
-// parkir: unkC' in something not a structure or union
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+// DECOMP-MATCHED func_080CAC7C (byte-faithful 140B; ekor milik data-chunk src)
 __attribute__((naked)) void func_080CAC7C(void) {
     __asm__ volatile (
         ".syntax unified\n"
@@ -21,7 +16,6 @@ __attribute__((naked)) void func_080CAC7C(void) {
         ".byte 0x00, 0x90, 0x40, 0x46, 0x22, 0xB0, 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0x70, 0xBC, 0x02, 0xBC\n"
         ".byte 0x08, 0x47, 0x00, 0x00\n"
         ".4byte vtable_unk_080E5A28\n"
-        ".byte 0x41, 0x60, 0x82, 0x60, 0x03, 0x60, 0x70, 0x47\n"
-        ".syntax divided\n"
-        : : : "memory");
+        ".syntax unified\n"
+    );
 }

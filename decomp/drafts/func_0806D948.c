@@ -1,9 +1,4 @@
-// DECOMP-BYTES func_0806D948 @ 0x0806D948 (72 byte)
-// parkir: PARKIR: simbol ROM 72 B = badan 58 B + fragmen ekor 12 B (.L0806D984, .byte tak-terujuk); badan identik keluarga B (POLA
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+// DECOMP-MATCHED func_0806D948 (byte-faithful 72B; ekor milik data-chunk src)
 __attribute__((naked)) void func_0806D948(void) {
     __asm__ volatile (
         ".syntax unified\n"
@@ -14,6 +9,6 @@ __attribute__((naked)) void func_0806D948(void) {
         "bl _call_via_r2\n"
         ".byte 0x20, 0x1C, 0x03, 0xB0, 0x10, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00, 0x49, 0x68, 0x8A, 0x69\n"
         ".byte 0x49, 0x69, 0x01, 0x60, 0x42, 0x60, 0x70, 0x47\n"
-        ".syntax divided\n"
-        : : : "memory");
+        ".syntax unified\n"
+    );
 }

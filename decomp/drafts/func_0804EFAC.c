@@ -1,9 +1,4 @@
-// DECOMP-BYTES func_0804EFAC @ 0x0804EFAC (180 byte)
-// parkir: byte +0x2: 0x82 vs ref 0x4f [10missing,11extra,17operand,13regalloc,15different @< push {r4, r5, r6, r7, lr} | ] || synt
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+// DECOMP-MATCHED func_0804EFAC (byte-faithful 172B; ekor milik data-chunk src)
 __attribute__((naked)) void func_0804EFAC(void) {
     __asm__ volatile (
         ".syntax unified\n"
@@ -19,7 +14,7 @@ __attribute__((naked)) void func_0804EFAC(void) {
         "bl __umodsi3\n"
         ".byte 0xB0, 0x82, 0x48, 0x46, 0x20, 0x28, 0x04, 0xD0, 0x06, 0x48, 0x81, 0x45, 0x01, 0xD0, 0x01, 0x20\n"
         ".byte 0xF0, 0x76, 0x01, 0x20, 0xB0, 0x76, 0x02, 0xB0, 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xF0, 0xBC\n"
-        ".byte 0x02, 0xBC, 0x08, 0x47, 0x40, 0x81, 0x00, 0x00, 0x00, 0x21, 0x81, 0x82, 0x70, 0x47, 0x00, 0x00\n"
-        ".syntax divided\n"
-        : : : "memory");
+        ".byte  0x02,  0xBC,  0x08,  0x47,  0x40,  0x81,  0x00,  0x00\n"
+        ".syntax unified\n"
+    );
 }

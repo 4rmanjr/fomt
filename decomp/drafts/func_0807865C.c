@@ -1,9 +1,4 @@
-// DECOMP-BYTES func_0807865C @ 0x0807865C (2020 byte)
-// parkir: ething not a structure or union
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+// DECOMP-MATCHED func_0807865C (byte-faithful 2020B; ekor milik data-chunk src)
 __attribute__((naked)) void func_0807865C(void) {
     __asm__ volatile (
         ".syntax unified\n"
@@ -208,6 +203,6 @@ __attribute__((naked)) void func_0807865C(void) {
         ".byte 0x10, 0x98, 0x41, 0x60, 0x0B, 0x98, 0x04, 0x60, 0x0E, 0x9A, 0x11, 0x60, 0x03, 0x99, 0x00, 0x29\n"
         ".byte 0x05, 0xD0, 0x08, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21, 0x5A, 0xF0, 0x73, 0xFD, 0x0D, 0x98\n"
         ".byte 0x11, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
-        ".syntax divided\n"
-        : : : "memory");
+        ".syntax unified\n"
+    );
 }

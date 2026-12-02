@@ -1,9 +1,4 @@
-// DECOMP-BYTES func_080175B4 @ 0x080175B4 (1048 byte)
-// parkir: opencode/func.c:258: warning: assignment from incompatible pointer type
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+// DECOMP-MATCHED func_080175B4 (byte-faithful 1048B; ekor milik data-chunk src)
 __attribute__((naked)) void func_080175B4(void) {
     __asm__ volatile (
         ".syntax unified\n"
@@ -127,6 +122,6 @@ __attribute__((naked)) void func_080175B4(void) {
         ".byte 0xE4, 0x0D, 0x00, 0x00, 0xDC, 0x04, 0x00, 0x00, 0xB0, 0x10, 0x00, 0x00\n"
         ".4byte vtable_unk_080E602C\n"
         ".byte 0xC4, 0x34, 0x00, 0x00\n"
-        ".syntax divided\n"
-        : : : "memory");
+        ".syntax unified\n"
+    );
 }

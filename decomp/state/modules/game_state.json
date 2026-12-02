@@ -2722,7 +2722,7 @@
  "func_0801A8E0": {
   "addr": 134326496,
   "draft_src": "manual",
-  "judged_mtime": 1796038246.3306777,
+  "judged_mtime": 1796180829.2837918,
   "module": "game_state.s",
   "note": "",
   "promoted_to": "decomp/promoted/game_state.cc",
@@ -2761,7 +2761,7 @@
  "func_0801C29C": {
   "addr": 134333084,
   "draft_src": "manual",
-  "judged_mtime": 1796037653.1647165,
+  "judged_mtime": 1796180843.5519886,
   "module": "game_state.s",
   "note": "",
   "promoted_to": "decomp/promoted/game_state.cc",
@@ -2814,7 +2814,7 @@
  "func_0801CDBC": {
   "addr": 134335932,
   "draft_src": "manual",
-  "judged_mtime": 1796037449.1214933,
+  "judged_mtime": 1796106359.8890939,
   "module": "game_state.s",
   "note": "",
   "promoted_to": "decomp/promoted/game_state.cc",
@@ -2841,7 +2841,7 @@
  "func_0801D6AC": {
   "addr": 134338220,
   "draft_src": "manual",
-  "judged_mtime": 1796037056.8035605,
+  "judged_mtime": 1796106370.7147043,
   "module": "game_state.s",
   "note": "",
   "promoted_to": "decomp/promoted/game_state.cc",
@@ -3062,7 +3062,7 @@
  "func_0801DEB4": {
   "addr": 134340276,
   "draft_src": "manual",
-  "judged_mtime": 1796038028.6228592,
+  "judged_mtime": 1796106381.1273913,
   "module": "game_state.s",
   "note": "",
   "promoted_to": "decomp/promoted/game_state.cc",

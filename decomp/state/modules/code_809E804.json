@@ -2507,7 +2507,7 @@
  "func_080AD724": {
   "addr": 134928164,
   "draft_src": "manual",
-  "judged_mtime": 1796026471.1576147,
+  "judged_mtime": 1796180570.2148628,
   "module": "code_809E804.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_809E804.cc",
@@ -5013,7 +5013,7 @@
  "func_080CAC7C": {
   "addr": 135048316,
   "draft_src": "manual",
-  "judged_mtime": 1796029922.6504414,
+  "judged_mtime": 1796106096.90055,
   "module": "code_809E804.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_809E804.cc",
@@ -5455,7 +5455,7 @@
  "func_080CD14C": {
   "addr": 135057740,
   "draft_src": "manual",
-  "judged_mtime": 1796037533.154512,
+  "judged_mtime": 1796106109.4031444,
   "module": "code_809E804.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_809E804.cc",
@@ -6362,7 +6362,7 @@
  "func_080D0C2C": {
   "addr": 135072812,
   "draft_src": "manual",
-  "judged_mtime": 1796030027.602499,
+  "judged_mtime": 1796106121.5238898,
   "module": "code_809E804.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_809E804.cc",

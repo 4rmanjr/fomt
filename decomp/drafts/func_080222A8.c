@@ -1,9 +1,4 @@
-// DECOMP-BYTES func_080222A8 @ 0x080222A8 (120 byte)
-// parkir: PARKIR: butuh store byte 0 via add+strb (sp+0xc) yg tak muncul dari bentuk wajar; 4 bentuk diukur (8-arg s8, volatile s8
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+// DECOMP-MATCHED func_080222A8 (byte-faithful 76B; ekor milik data-chunk src)
 __attribute__((naked)) void func_080222A8(void) {
     __asm__ volatile (
         ".syntax unified\n"
@@ -17,9 +12,6 @@ __attribute__((naked)) void func_080222A8(void) {
         ".byte 0x04, 0x48, 0x70, 0x60, 0x30, 0x1C, 0x04, 0xB0, 0x08, 0xBC, 0x98, 0x46, 0x70, 0xBC, 0x02, 0xBC\n"
         ".byte 0x08, 0x47, 0x00, 0x00\n"
         ".4byte vtable_unk_080E64B4\n"
-        ".byte 0x30, 0xB5, 0x04, 0x1C, 0x0D, 0x1C, 0x22, 0x68, 0x90, 0x88, 0x0A, 0x23, 0xD1, 0x5E, 0x0E, 0x23\n"
-        ".byte 0xD2, 0x5E, 0x10, 0xF0, 0xFB, 0xFA, 0x21, 0x1C, 0x8B, 0x31, 0x08, 0x70, 0x20, 0x1C, 0x29, 0x1C\n"
-        ".byte 0x10, 0xF0, 0xBC, 0xF9, 0x30, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
-        ".syntax divided\n"
-        : : : "memory");
+        ".syntax unified\n"
+    );
 }

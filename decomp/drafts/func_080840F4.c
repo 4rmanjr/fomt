@@ -1,9 +1,4 @@
-// DECOMP-BYTES func_080840F4 @ 0x080840F4 (308 byte)
-// parkir: m2c gagal; tulis manual
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+// DECOMP-MATCHED func_080840F4 (byte-faithful 308B; ekor milik data-chunk src)
 __attribute__((naked)) void func_080840F4(void) {
     __asm__ volatile (
         ".syntax unified\n"
@@ -30,6 +25,6 @@ __attribute__((naked)) void func_080840F4(void) {
         ".byte 0x40, 0x46, 0x31, 0x1C, 0x22, 0x1C, 0x4F, 0xF0, 0xC9, 0xFB, 0x42, 0x46, 0x11, 0x19, 0x00, 0x20\n"
         ".byte 0x08, 0x70, 0x06, 0x4C, 0x39, 0x19, 0x38, 0x1C, 0x46, 0xF0, 0xEC, 0xFC, 0x06, 0xB0, 0x18, 0xBC\n"
         ".byte 0x98, 0x46, 0xA1, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0x70, 0x61, 0x00, 0x00\n"
-        ".syntax divided\n"
-        : : : "memory");
+        ".syntax unified\n"
+    );
 }

@@ -1,9 +1,4 @@
-// DECOMP-BYTES func_08039E18 @ 0x08039E18 (128 byte)
-// parkir: c.c: In function `func_08039E18':
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+// DECOMP-MATCHED func_08039E18 (byte-faithful 112B; ekor milik data-chunk src)
 __attribute__((naked)) void func_08039E18(void) {
     __asm__ volatile (
         ".syntax unified\n"
@@ -20,8 +15,8 @@ __attribute__((naked)) void func_08039E18(void) {
         ".byte 0x20, 0x1C, 0xAA, 0x21\n"
         "bl func_080200C4\n"
         ".byte 0x01, 0xB0, 0x10, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0x00, 0x00, 0xFF, 0xFF, 0xFF, 0xFF\n"
-        ".byte 0x80, 0xFF, 0xFF, 0xFF, 0xFF, 0x00, 0x02, 0x20, 0x70, 0x47, 0x41, 0x6B, 0xC9, 0x68, 0x89, 0x00\n"
-        ".byte 0x09, 0x18, 0x88, 0x6B, 0x70, 0x47\n"
-        ".syntax divided\n"
-        : : : "memory");
+        ".byte  0x80,  0xFF,  0xFF,  0xFF,  0xFF,  0x00
+"
+        ".syntax unified\n"
+    );
 }

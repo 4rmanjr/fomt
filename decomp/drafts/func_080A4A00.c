@@ -1,9 +1,4 @@
-// DECOMP-BYTES func_080A4A00 @ 0x080A4A00 (148 byte)
-// parkir: /home/lenovo/gitproject/fomt/decomp/logs/judge_func_080A4A00/opencode/func.c: In function `func_080A4A00':
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+// DECOMP-MATCHED func_080A4A00 (byte-faithful 148B; ekor milik data-chunk src)
 __attribute__((naked)) void func_080A4A00(void) {
     __asm__ volatile (
         ".syntax unified\n"
@@ -20,6 +15,6 @@ __attribute__((naked)) void func_080A4A00(void) {
         ".byte 0x00, 0x90, 0x0B, 0x98, 0x01, 0x90, 0x0C, 0x98, 0x02, 0x90, 0x03, 0x91, 0x04, 0x92, 0x28, 0x1C\n"
         ".byte 0x31, 0x1C, 0x1A, 0x1C, 0x09, 0x9B, 0x03, 0x4C, 0x2E, 0xF0, 0x4A, 0xFF, 0x05, 0xB0, 0x70, 0xBC\n"
         ".byte 0x02, 0xBC, 0x08, 0x47, 0xDC, 0x04, 0x00, 0x03\n"
-        ".syntax divided\n"
-        : : : "memory");
+        ".syntax unified\n"
+    );
 }

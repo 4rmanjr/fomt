@@ -230,14 +230,14 @@
  "func_08033928": {
   "addr": 134428968,
   "draft_src": "manual",
-  "judged_mtime": 1796037016.3889945,
+  "judged_mtime": 1796106234.989212,
   "module": "code_entities_080320DC.s",
-  "note": "",
+  "note": "len 480 vs ref 508 [12missing @< bx lr | ]",
   "promoted_to": "decomp/promoted/code_entities_080320DC.cc",
   "ref_len": 508,
   "sanitize_v": 4,
   "size": 4277,
-  "status": "promoted",
+  "status": "failed",
   "thumb": true
  },
  "func_08033B24": {

@@ -1,9 +1,4 @@
-// DECOMP-BYTES func_08039708 @ 0x08039708 (412 byte)
-// parkir: novo/gitproject/fomt/decomp/logs/judge_func_08039708/opencode/func.c:82: warning: assignment makes pointer from integer 
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+// DECOMP-MATCHED func_08039708 (byte-faithful 408B; ekor milik data-chunk src)
 __attribute__((naked)) void func_08039708(void) {
     __asm__ volatile (
         ".syntax unified\n"
@@ -48,7 +43,8 @@ __attribute__((naked)) void func_08039708(void) {
         ".byte 0x05, 0x98, 0x08, 0x40, 0xB4, 0x21, 0x08, 0x43, 0x05, 0x90, 0x05, 0xA9, 0x20, 0x1C\n"
         "bl func_0809C0A0\n"
         ".byte 0x06, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
-        ".byte 0x00, 0x00, 0xFF, 0xFF, 0x02, 0x20, 0x70, 0x47\n"
-        ".syntax divided\n"
-        : : : "memory");
+        ".byte  0x00,  0x00,  0xFF,  0xFF
+"
+        ".syntax unified\n"
+    );
 }

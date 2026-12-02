@@ -2214,7 +2214,7 @@
  "func_08039708": {
   "addr": 134453000,
   "draft_src": "manual",
-  "judged_mtime": 1796036898.6903927,
+  "judged_mtime": 1796106257.7122297,
   "module": "code_entities_08034CEC.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
@@ -2337,7 +2337,7 @@
  "func_08039E18": {
   "addr": 134454808,
   "draft_src": "manual",
-  "judged_mtime": 1796029715.259931,
+  "judged_mtime": 1796106268.1137278,
   "module": "code_entities_08034CEC.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
