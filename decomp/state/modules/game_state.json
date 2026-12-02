@@ -1425,9 +1425,9 @@
  "func_08013F88": {
   "addr": 134299528,
   "draft_src": "manual",
-  "judged_mtime": 1796196816.7323315,
+  "judged_mtime": 1796197886.74322,
   "module": "game_state.s",
-  "note": "len 172 vs ref 164 [4extra,4different @| and r0, r0, #<__builtin_new> | bl #0xfffec64c]",
+  "note": "len 172 vs ref 164 [4extra,3different @| and r0, r0, #<__builtin_new> | bl #0xfffec64c]",
   "ref_len": 164,
   "sanitize_v": 4,
   "size": 1721,
@@ -2520,7 +2520,7 @@
  "func_080171F8": {
   "addr": 134312440,
   "draft_src": "manual",
-  "judged_mtime": 1796196818.868636,
+  "judged_mtime": 1796197889.2237656,
   "module": "game_state.s",
   "note": "len 532 vs ref 524 [4extra,36different @| and r0, r0, #<GetMapData> | bl #0x8d4a0]",
   "ref_len": 524,
@@ -2571,9 +2571,9 @@
  "func_080179CC": {
   "addr": 134314444,
   "draft_src": "manual",
-  "judged_mtime": 1796196821.065951,
+  "judged_mtime": 1796197891.8597295,
   "module": "game_state.s",
-  "note": "len 564 vs ref 558 [3extra,21different @| and r0, r0, #<func_0800ED2C> | bl #0xffff7360]",
+  "note": "len 564 vs ref 558 [20missing,23extra,2operand,1regalloc,3stack,18different @| and r0, r0, #<func_0800ED2C> | bl #0xffff7360]",
   "ref_len": 560,
   "sanitize_v": 4,
   "size": 5527,

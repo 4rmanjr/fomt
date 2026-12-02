@@ -7114,3 +7114,83 @@ mencapai gate. Pola yang terbaca dari baris-baris itu:
 | `func_0809C510` | code_actor_0809BFE8 | 160 | None/ref | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x3c: 0xd4 vs ref 0x0 [1extra,8different @/ movs r0, r0 <gUnk_081036D4> / adds r6, #0xd4]` |
 | `func_08032A00` | code_entities_080320DC | 44 | None/ref | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x1a: 0xff vs ref 0x0 [1different @/ and r0, r0, #<func_080324BC> / bl #0xfffffabc]` |
 
+## §146g Audit 5 marker pass lalu + pengungkit relokasi cabang
+
+### Audit marker (objdump nyata, bukan tebakan)
+
+```text
+func_080202A0 ref_len=36  src .text.code_entities.080202A0             size 36  -> SAH
+func_08037470 ref_len=36  src .text.code_entities_08034CEC.08037470    size 36  -> SAH
+func_08037ED0 ref_len=32  src .text.code_entities_08034CEC.08037ED0    size 32  -> SAH
+func_0803834C ref_len=32  src .text.code_entities_08034CEC.0803834C    size 32  -> SAH
+func_080E0E80 ref_len=51  src .text.code_linkonce.b2.080E0E80          size 52  -> DICABUT
+```
+
+Empat marker pertama diverifikasi lewat `build/src/pop_r2.o` (TU khusus keluarga
+`pop {r2}`, MIGRATE §29) dan memenuhi `section == ref_len` persis. Marker
+`func_080E0E80` tidak memenuhi syarat: `ref_len` 51 sedangkan section Thumb 52.
+Blok `DECOMP-MATCHED`-nya dicabut dari `src/code_linkonce.cc` (749 byte), state
+kembali `failed`, dan entri ditulis blocked di
+`decomp/logs/blocked/func_080E0E80.md`. Tidak ada marker lain yang tersisa tanpa
+bukti `objdump`.
+
+### Pengungkit baru: relokasi cabang 2-byte + refpad
+
+Draf byte-faithful lama memetakan setiap relokasi non-`call` sebagai `.4byte`
+(4 byte). Untuk `sub_080D0F60` itu menolak dengan
+`reloc [(118, 2, 'sub_080D0FDC')] vs ref [(118, 103, 'sub_080D0FDC')]` karena
+asm mengemit `bne` 2 byte. Pemetaan baru membaca opcode ROM di offset relokasi:
+
+- `byte0 & 0xF0 == 0xD0` → `b<cond> sym` (cond dari `byte0 & 0x0F`, 2 byte);
+- `byte0 & 0xF8 == 0xE0` → `b sym` (2 byte);
+- selain itu tetap `.4byte`.
+
+Hasil nyata: `sub_080D0F60` bergeser dari selisih relokasi/panjang ke
+`byte +0x76: 0x1 vs ref 0x0 [1operand @ bne #<sub_080D0FDC> | bne #0x7c]` —
+opcode `bne` kini benar, tetapi addend cabang masih berbeda dari asm (asm
+menyelesaikan cabang lokal tanpa relokasi). Varian `refpad` (draf dipotong/
+dipad tepat `ref_len`) juga dicoba untuk kelas `len X vs ref Y`.
+
+### Sisa 34 entri (semua blocked dengan baris penolakan pass ini)
+
+Tiap nama juga punya catatan lengkap di `decomp/logs/blocked/<nama>.md`
+(chunk, section, `ref_len`, ukuran section, kombinasi yang dicoba, baris
+penolakan pass ini dan pass lalu).
+
+| fungsi | chunk/section | ref_len | section | pengungkit pass ini | baris penolakan |
+|---|---|---:|---:|---|---|
+| `__udivsi3` | `code_809E804` (-) | 116 | — | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x4: 0xf3 vs ref 0x0 [2operand @i bpl #<__divsi3> / bpl #0xffffffee]` |
+| `__umodsi3` | `code_809E804` (-) | 18 | — | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x4: 0xbd vs ref 0x0 [1extra,3operand @i bpl #<__modsi3> / bpl #0xffffff82]` |
+| `func_08013F88` | `game_state` (.text.game_state.08013F88) | 164 | 172 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x16: 0xec vs ref 0x0 [3different @/ and r0, r0, #<__builtin_new> / bl #0xfffec64c]` |
+| `func_080171F8` | `game_state` (.text.game_state.080171F8) | 524 | 532 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x1c: 0x8d vs ref 0x0 [24different @/ and r0, r0, #<GetMapData> / bl #0x8d4a0]` |
+| `func_080179CC` | `game_state` (.text.game_state.080179CC) | 560 | 564 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x24: 0xf7 vs ref 0x0 [20missing,21extra,2operand,1regalloc,3stack,18different @/ and r0, r0, #<func_0800ED2C> / bl #0xffff7360]` |
+| `func_08032A00` | `code_entities_080320DC` (-) | 44 | — | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x1a: 0xff vs ref 0x0 [1different @/ and r0, r0, #<func_080324BC> / bl #0xfffffabc]` |
+| `func_0803436C` | `code_entities_080320DC` (.text.code_entities_080320DC.0803436C) | 1491 | 1492 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `len 1492 vs ref 1486 [3extra,107different @/ and r0, r0, #<func_0809E994> / bl #0x6a628]` |
+| `func_08037EF0` | `code_entities_08034CEC` (.text.code_entities_08034CEC.08037EF0) | 104 | 112 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x14: 0x9b vs ref 0x0 [4different @/ and r0, r0, #<_call_via_r1> / bl #0x9ba20]` |
+| `func_0803A394` | `code_entities_08034CEC` (.text.code_entities_08034CEC.0803A394) | 1023 | 1028 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x50: 0x4 vs ref 0x0 [44missing,45extra,10operand,34different @/ movs r0, r0 <gUnk_080F1904> / adds r4, r0, r4]` |
+| `func_080507F8` | `code_0803EE94` (.text.code_0803EE94.080507F8) | 108 | 112 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x22: 0x80 vs ref 0x0 [1extra,2different @/ and r0, r0, #<__umodsi3> / bl #0x80756]` |
+| `func_08070DE4` | `code_0803EE94` (.text.code_0803EE94.08070DE4) | 1476 | 1480 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x18: 0xff vs ref 0x0 [1extra,32different @/ and r0, r0, #<func_08070C24> / bl #0xfffffe40]` |
+| `func_080713B8` | `code_0803EE94` (.text.code_0803EE94.080713B8) | 3860 | 3864 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x16: 0xff vs ref 0x0 [286missing,286extra,49operand,12regalloc,14stack,72different @/ and r0, r0, #<func_08070C24> / bl #0xfffff86c]` |
+| `func_08091280` | `code_0803EE94` (.text.code_0803EE94.08091280) | 300 | 304 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x36: 0x3c vs ref 0x0 [16different @/ and r0, r0, #<func_080CE184> / bl #0x3cf04]` |
+| `func_0809AE6C` | `code_0803EE94` (.text.code_0803EE94.0809AE6C) | 427 | 428 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `len 426 vs ref 428 [1different @/ bx r0 / movs r0, r0]` |
+| `func_0809C510` | `code_actor_0809BFE8` (-) | 160 | — | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x3c: 0xd4 vs ref 0x0 [1extra,8different @/ movs r0, r0 <gUnk_081036D4> / adds r6, #0xd4]` |
+| `func_0809D168` | `code_actor_0809BFE8` (.text.code_actor_0809BFE8.0809D168) | 684 | 688 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x16: 0x92 vs ref 0xf8 [1extra,15different @/ and r0, r0, #<func_0809D8A4> / bl #0x73c]` |
+| `func_0809D500` | `code_actor_0809BFE8` (.text.code_actor_0809BFE8.0809D500) | 664 | 668 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x16: 0xc6 vs ref 0xf8 [19different @/ and r0, r0, #<func_0809D8A4> / bl #0x3a4]` |
+| `func_0809FE74` | `code_809E804` (.text.code_809E804.0809FE74) | 440 | 444 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x40: 0xb8 vs ref 0x0 [37missing,43different @/ movs r0, r0 <func_0809FE74> / cdp2 p8, #0xb, c0, c8, c9, #0]` |
+| `func_080A5DFC` | `code_809E804` (.text.code_809E804.080A5DFC) | 160 | 164 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x66: 0x2d vs ref 0x0 [1different @/ and r0, r0, #<_call_via_r4> / bl #0x2db20]` |
+| `func_080D0EC0` | `code_809E804` (.text.code_809E804.080D0EC0) | 7 | 160 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x7: 0x0 vs ref 0x47 [1different @/ bx r1 / movs r0, r1]` |
+| `func_080D67C8` | `code_linkonce` (.text.code_linkonce.b0.080D67C8) | 131 | 132 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x8: 0x3d vs ref 0xf8 [2different @/ and r0, r0, #<__as__6AnimalRC6Animal> / bl #0x84]` |
+| `func_080D6C58` | `code_linkonce` (.text.code_linkonce.b1.080D6C58) | 304 | 308 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x18: 0x29 vs ref 0x0 [1extra,9different @/ and r0, r0, #<__builtin_new> / bl #0xfff2997c]` |
+| `func_080DE1B4` | `code_linkonce` (.text.code_linkonce.b2.080DE1B4) | 104 | 108 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x20: 0xd4 vs ref 0x0 [4different @/ movs r0, r0 <vtable_unk_080E76D4> / strb r4, [r2, #0x1b]]` |
+| `func_080E0908` | `code_linkonce` (.text.code_linkonce.b2.080E0908) | 156 | 168 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x24: 0xef vs ref 0x0 [7different @/ and r0, r0, #<free> / bl #0xfffef958]` |
+| `func_080E0C38` | `code_linkonce` (.text.code_linkonce.b2.080E0C38) | 276 | 280 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x38: 0xf2 vs ref 0x0 [1extra,15different @/ and r0, r0, #<_call_via_r2> / bl #0xffff2cdc]` |
+| `func_080E0E80` | `code_linkonce` (.text.code_linkonce.b2.080E0E80) | 51 | 52 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x33: 0x0 vs ref 0x47 [1different @/ bx r1 / movs r0, r1]` |
+| `func_080E105C` | `code_linkonce` (.text.code_linkonce.b3.080E105C) | 128 | 132 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x3c: 0x26 vs ref 0x0 [5different @/ and r0, r0, #<func_08007C28> / bl #0xfff26bcc]` |
+| `func_080E11EC` | `code_linkonce` (.text.code_linkonce.b3.080E11EC) | 676 | 684 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x36: 0x26 vs ref 0x0 [117missing,118extra,7operand,10regalloc,12different @/ and r0, r0, #<func_080073E0> / bl #0xfff261f4]` |
+| `func_080E15C0` | `code_linkonce` (.text.code_linkonce.b3.080E15C0) | 604 | 612 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x42: 0x25 vs ref 0x0 [108missing,108extra,9operand,2stack,12different @/ and r0, r0, #<func_080073E0> / bl #0xfff25e20]` |
+| `func_080E18A4` | `code_linkonce` (.text.code_linkonce.b3.080E18A4) | 184 | 192 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x18: 0x25 vs ref 0x0 [27missing,28extra,3operand,5different @/ and r0, r0, #<func_080073E0> / bl #0xfff25b3c]` |
+| `func_080E3504` | `code_linkonce` (.text.code_linkonce.b3.080E3504) | 212 | 216 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x26: 0x23 vs ref 0x0 [13different @/ and r0, r0, #<func_080073E0> / bl #0xfff23edc]` |
+| `func_080E3C3C` | `code_linkonce` (.text.code_linkonce.b3.080E3C3C) | 336 | 344 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x18: 0x23 vs ref 0x0 [54missing,55extra,4operand,1stack,7different @/ and r0, r0, #<func_08007C28> / bl #0xfff23fec]` |
+| `func_080E40A0` | `code_linkonce` (.text.code_linkonce.b3.080E40A0) | 232 | 240 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x1a: 0x23 vs ref 0x0 [27missing,28extra,6operand,8different @>  / bl #0xfff23340]` |
+| `sub_080D0F60` | `code_809E804` (.text.code_809E804.080D0F60) | 124 | 124 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x76: 0x1 vs ref 0x0 [1operand @i bne #<sub_080D0FDC> / bne #0x7c]` |
+

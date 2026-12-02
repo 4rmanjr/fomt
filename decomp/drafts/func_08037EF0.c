@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_08037EF0 @ 0x08037EF0 (112 byte)
-__attribute__((naked)) void func_08037EF0(void) {
+__attribute__((naked)) s32 func_08037EF0(s32 arg0, s32 arg1) {
     __asm__ volatile (
         ".syntax unified\n"
         ".byte 0xF0, 0xB5, 0x82, 0xB0, 0x07, 0x1C, 0x0C, 0x1C, 0x3C, 0x60, 0x17, 0x48, 0x78, 0x60, 0x20, 0x68\n"

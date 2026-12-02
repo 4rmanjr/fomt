@@ -103,7 +103,7 @@
  "func_08032A00": {
   "addr": 134425088,
   "draft_src": "manual",
-  "judged_mtime": 1796196836.866721,
+  "judged_mtime": 1796197911.445846,
   "module": "code_entities_080320DC.s",
   "note": "byte +0x1a: 0xff vs ref 0x0 [1different @| and r0, r0, #<func_080324BC> | bl #0xfffffabc]",
   "ref_len": 44,
@@ -331,9 +331,9 @@
  "func_0803436C": {
   "addr": 134431596,
   "draft_src": "manual",
-  "judged_mtime": 1796196774.9177148,
+  "judged_mtime": 1796197836.8290987,
   "module": "code_entities_080320DC.s",
-  "note": "len 1492 vs ref 1486 [3extra,111different @| and r0, r0, #<func_0809E994> | bl #0x6a628]",
+  "note": "len 1492 vs ref 1486 [3extra,107different @| and r0, r0, #<func_0809E994> | bl #0x6a628]",
   "ref_len": 1491,
   "sanitize_v": 4,
   "size": 14275,

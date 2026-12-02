@@ -205,7 +205,7 @@
  },
  "func_0809C510": {
   "addr": 134858000,
-  "judged_mtime": 1796196835.8366349,
+  "judged_mtime": 1796197910.3544457,
   "module": "code_actor_0809BFE8.s",
   "note": "byte +0x3c: 0xd4 vs ref 0x0 [1extra,10different @| movs r0, r0 <gUnk_081036D4> | adds r6, #0xd4]",
   "ref_len": 160,
@@ -453,9 +453,9 @@
  },
  "func_0809D168": {
   "addr": 134861160,
-  "judged_mtime": 1796196772.0109775,
+  "judged_mtime": 1796197833.1199734,
   "module": "code_actor_0809BFE8.s",
-  "note": "len 688 vs ref 682 [3extra,20different @| and r0, r0, #<func_0809D8A4> | bl #0x73c]",
+  "note": "len 688 vs ref 682 [3extra,19different @| and r0, r0, #<func_0809D8A4> | bl #0x73c]",
   "ref_len": 684,
   "sanitize_v": 4,
   "size": 6510,
@@ -488,9 +488,9 @@
  },
  "func_0809D500": {
   "addr": 134862080,
-  "judged_mtime": 1796196771.0601592,
+  "judged_mtime": 1796197832.117128,
   "module": "code_actor_0809BFE8.s",
-  "note": "len 668 vs ref 664 [2extra,20different @| and r0, r0, #<func_0809D8A4> | bl #0x3a4]",
+  "note": "len 668 vs ref 664 [2extra,19different @| and r0, r0, #<func_0809D8A4> | bl #0x3a4]",
   "ref_len": 664,
   "sanitize_v": 4,
   "size": 6365,
