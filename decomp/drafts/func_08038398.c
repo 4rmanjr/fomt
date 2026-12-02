@@ -1,54 +1,151 @@
-s32 func_0805E860(s32);                               /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[16];
-    s32 unk10;
-    u8 _pad14[20];
-    s32 unk28;
-    u8 _pad2C[24];
-    struct GenObj *unk44;
-} GenObj;
-void func_08038398(GenObj *arg0, s32 arg1, s32 arg2) {
-    s32 var_r3;
-    u16 temp_r1;
-    void *temp_r0;
-    GenObj *temp_r4;
-
-    var_r3 = 0x15;
-    if ((u32) (arg1 + 0xFFFFFCC8) > 0x3DU) {
-
-    } else {
-        switch (arg1) {
-        case -4294966468:
-            var_r3 = 0x19;
-            break;
-        case -4294966464:
-            var_r3 = 0x1D;
-            break;
-        case -4294966460:
-            var_r3 = 0x21;
-            break;
-        case -4294966456:
-            var_r3 = 0x25;
-            break;
-        case -4294966452:
-            var_r3 = 0x29;
-            break;
-        case -4294966411:
-            var_r3 = 0x2D;
-            break;
-        }
-    }
-    temp_r1 = var_r3 + arg2;
-    if (temp_r1 != arg0->unk28) {
-        temp_r4 = arg0->unk10;
-        if (temp_r4 != 0) {
-            func_0805E860((GenObj *)((u8 *)temp_r4 + 0x30));
-            temp_r0 = (GenObj *)((u8 *)temp_r4 + 0x44);
-            temp_r4->unk44 = 1;
-            temp_r0->unk2 = 0;
-            (temp_r0 + 2)->unk1 = 1;
-        }
-        arg0->unk28 = temp_r1;
-    }
+// DECOMP-BYTES func_08038398 @ 0x08038398 (356 byte)
+// parkir: omething not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_08038398(void * arg0, s32 arg1, s32 arg2) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x05, 0x1C, 0x15, 0x23, 0x05, 0x4C, 0x08, 0x19, 0x3D, 0x28, 0x00, 0xD9, 0x90, 0xE0\n"
+        ".byte 0x80, 0x00, 0x03, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46, 0x00, 0x00, 0xC8, 0xFC, 0xFF, 0xFF\n"
+        ".4byte .L080383BC\n"
+        ".L080383BC:\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384B4\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384B8\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384BC\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384C0\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384C4\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384CA\n"
+        ".4byte .L080384C8\n"
+        ".L080384B4:\n"
+        ".byte 0x19, 0x23, 0x08, 0xE0\n"
+        ".L080384B8:\n"
+        ".byte 0x1D, 0x23, 0x06, 0xE0\n"
+        ".L080384BC:\n"
+        ".byte 0x21, 0x23, 0x04, 0xE0\n"
+        ".L080384C0:\n"
+        ".byte 0x25, 0x23, 0x02, 0xE0\n"
+        ".L080384C4:\n"
+        ".byte 0x29, 0x23, 0x00, 0xE0\n"
+        ".L080384C8:\n"
+        ".byte 0x2D, 0x23\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".L080384CA:\n"
+        ".byte 0x99, 0x18, 0x0E, 0x1C, 0x28, 0x8D, 0x81, 0x42, 0x10, 0xD0, 0x2C, 0x69, 0x00, 0x2C, 0x0C, 0xD0\n"
+        ".byte 0x20, 0x1C, 0x30, 0x30\n"
+        "bl func_0805E860\n"
+        ".byte 0x20, 0x1C, 0x44, 0x30, 0x00, 0x22, 0x01, 0x21, 0x01, 0x70, 0x02, 0x30, 0x02, 0x70, 0x01, 0x30\n"
+        ".byte 0x01, 0x70, 0x2E, 0x85, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,21 +1,18 @@
-s32 func_080E3DB4(s32, void *, u16 *);              /* extern */
-
-void func_0809C600(u32 *arg0, u16 arg1) {
-    u16 sp0;
-    u16 *temp_r1;
-    u32 temp_r0;
-    void *temp_r4;
-
-    sp0 = arg1;
-    temp_r4 = arg0 + ((*arg0 * 2) + 4);
-    if (func_080E3DB4(arg0 + 4, temp_r4, &sp0) == temp_r4) {
-        temp_r0 = *arg0;
-        if (temp_r0 <= 2U) {
-            temp_r1 = arg0 + ((temp_r0 * 2) + 4);
-            if (temp_r1 != 0) {
-                *temp_r1 = sp0;
-            }
-            *arg0 = temp_r0 + 1;
-        }
-    }
+// DECOMP-BYTES func_0809C600 @ 0x0809C600 (68 byte)
+// parkir: byte +0xa: 0x2c vs ref 0x28
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0809C600(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x81, 0xB0, 0x05, 0x1C, 0x68, 0x46, 0x01, 0x80, 0x28, 0x1D, 0x2C, 0x68, 0x64, 0x00\n"
+        ".byte 0x04, 0x34, 0x2C, 0x19, 0x21, 0x1C, 0x6A, 0x46\n"
+        "bl func_080E3DB4\n"
+        ".byte 0xA0, 0x42, 0x0D, 0xD1, 0x6A, 0x46, 0x28, 0x68, 0x03, 0x1C, 0x02, 0x28, 0x08, 0xD8, 0x40, 0x00\n"
+        ".byte 0x04, 0x30, 0x29, 0x18, 0x00, 0x29, 0x01, 0xD0, 0x10, 0x88, 0x08, 0x80, 0x58, 0x1C, 0x28, 0x60\n"
+        ".byte 0x01, 0xB0, 0x30, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

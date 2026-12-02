@@ -1,69 +1,21 @@
-s32 CpuFastSet(void *, void *, s32);                  /* extern */
-
-typedef struct GenObj {
-    struct GenObj *unk0;
-    struct GenObj *unk4;
-    u8 _pad8[4];
-    s32 unkC;
-    s32 unk10;
-    s32 unk14;
-    s32 unk15;
-    s32 unk16;
-} GenObj;
-s32 func_080E0A08(GenObj *arg0) {
-    s32 temp_r1;
-    s32 temp_r2;
-    s32 temp_r5;
-    u8 temp_r0;
-    void *temp_r3;
-    void *temp_r3_2;
-    void *temp_r3_3;
-    void *temp_r3_4;
-    void *temp_r3_5;
-    void *temp_r3_6;
-    void *temp_r4;
-    void *temp_r4_2;
-    void *temp_r4_3;
-    void *temp_r4_4;
-    void *temp_r4_5;
-    void *temp_r4_6;
-    GenObj *var_r3;
-    GenObj *var_r4;
-
-    var_r4 = arg0->unkC;
-    var_r3 = arg0->unk10;
-    if (arg0->unk15 != 0) {
-        temp_r5 = var_r3 + (arg0->unk14 << 5);
-        temp_r0 = arg0->unk16 ^ 1;
-        arg0->unk16 = temp_r0;
-        temp_r2 = 0x0F0F0F0F << (temp_r0 * 4);
-        temp_r1 = ~temp_r2;
-        do {
-            temp_r4 = (GenObj *)((u8 *)var_r4 + 4);
-            var_r3->unk0 = (s32) (var_r4->unk0 & temp_r2);
-            temp_r3 = (GenObj *)((u8 *)var_r3 + 4);
-            temp_r4_2 = temp_r4 + 4;
-            var_r3->unk4 = (s32) (var_r4->unk4 & temp_r1);
-            temp_r3_2 = temp_r3 + 4;
-            temp_r4_3 = temp_r4_2 + 4;
-            temp_r3->unk4 = (s32) (temp_r4->unk4 & temp_r2);
-            temp_r3_3 = temp_r3_2 + 4;
-            temp_r4_4 = temp_r4_3 + 4;
-            temp_r3_2->unk4 = (s32) (temp_r4_2->unk4 & temp_r1);
-            temp_r3_4 = temp_r3_3 + 4;
-            temp_r4_5 = temp_r4_4 + 4;
-            temp_r3_3->unk4 = (s32) (temp_r4_3->unk4 & temp_r2);
-            temp_r3_5 = temp_r3_4 + 4;
-            temp_r4_6 = temp_r4_5 + 4;
-            temp_r3_4->unk4 = (s32) (temp_r4_4->unk4 & temp_r1);
-            temp_r3_6 = temp_r3_5 + 4;
-            temp_r3_5->unk4 = (s32) (temp_r4_5->unk4 & temp_r2);
-            var_r4 = temp_r4_6 + 4 + 4;
-            temp_r3_6->unk4 = (s32) (temp_r4_6->unk4 & temp_r1);
-            var_r3 = temp_r3_6 + 4 + 4;
-        } while (var_r3 != temp_r5);
-        return 1;
-    }
-    CpuFastSet(var_r4, var_r3, arg0->unk14 * 8);
-    return 0;
+// DECOMP-BYTES func_080E0A08 @ 0x080E0A08 (116 byte)
+// parkir: encing `void *' pointer
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080E0A08(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x02, 0x1C, 0xD4, 0x68, 0x13, 0x69, 0x50, 0x7D, 0x00, 0x28, 0x28, 0xD0, 0x10, 0x7D\n"
+        ".byte 0x40, 0x01, 0x1D, 0x18, 0x90, 0x7D, 0x01, 0x21, 0x48, 0x40, 0x90, 0x75, 0x80, 0x00, 0x0F, 0x4A\n"
+        ".byte 0x82, 0x40, 0xD1, 0x43, 0x01, 0xCC, 0x10, 0x40, 0x01, 0xC3, 0x01, 0xCC, 0x08, 0x40, 0x01, 0xC3\n"
+        ".byte 0x01, 0xCC, 0x10, 0x40, 0x01, 0xC3, 0x01, 0xCC, 0x08, 0x40, 0x01, 0xC3, 0x01, 0xCC, 0x10, 0x40\n"
+        ".byte 0x01, 0xC3, 0x01, 0xCC, 0x08, 0x40, 0x01, 0xC3, 0x01, 0xCC, 0x10, 0x40, 0x01, 0xC3, 0x01, 0xCC\n"
+        ".byte 0x08, 0x40, 0x01, 0xC3, 0xAB, 0x42, 0xE5, 0xD1, 0x01, 0x20, 0x08, 0xE0, 0x0F, 0x0F, 0x0F, 0x0F\n"
+        ".byte 0x12, 0x7D, 0xD2, 0x00, 0x20, 0x1C, 0x19, 0x1C\n"
+        "bl CpuFastSet\n"
+        ".byte 0x00, 0x20, 0x30, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -39,13 +39,14 @@
  },
  "func_08035978": {
   "addr": 134437240,
-  "judged_mtime": 1793582714.0864093,
+  "judged_mtime": 1796186576.2275991,
   "module": "code_entities_08034CEC.s",
-  "note": "omething not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08035978/opencode/func.c:62: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08035978/opencode/func.c:62: request for member `unk0' in something not a structure or union\n",
+  "note": "fragmen byte-faithful 208B; sig s32(void * arg0) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 208,
   "sanitize_v": 4,
   "size": 2046,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08035A48": {
@@ -134,13 +135,14 @@
  },
  "func_08035C04": {
   "addr": 134437892,
-  "judged_mtime": 1793709911.4901078,
+  "judged_mtime": 1796186476.8848927,
   "module": "code_entities_08034CEC.s",
-  "note": "byte +0x31: 0x49 vs ref 0x4a [1extra,1operand,7regalloc @r ldr r2, [pc, #0x1c] | ldr r1, [pc, #0x1c]]",
+  "note": "fragmen byte-faithful 180B; sig s32(s32 arg0) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 180,
   "sanitize_v": 4,
   "size": 1713,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08035CB8": {
@@ -372,13 +374,14 @@
  },
  "func_08036084": {
   "addr": 134439044,
-  "judged_mtime": 1793686233.3334367,
+  "judged_mtime": 1796186495.5426738,
   "module": "code_entities_08034CEC.s",
-  "note": "ning: assignment makes integer from pointer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08036084/crouton-alpha-5/func.c:29: invalid operands to binary <<\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08036084/crouton-alpha-5/func.c:31: invalid type argument of `unary *'\n",
+  "note": "fragmen byte-faithful 180B; sig s32(s32 arg0) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 180,
   "sanitize_v": 4,
   "size": 1715,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08036138": {
@@ -562,13 +565,14 @@
  },
  "func_08036430": {
   "addr": 134439984,
-  "judged_mtime": 1793582714.0894086,
+  "judged_mtime": 1796186516.2587285,
   "module": "code_entities_08034CEC.s",
-  "note": "func.c:27: warning: assignment makes integer from pointer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08036430/opencode/func.c:29: invalid operands to binary <<\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08036430/opencode/func.c:31: invalid type argument of `unary *'\n",
+  "note": "fragmen byte-faithful 180B; sig s32(s32 arg0) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 180,
   "sanitize_v": 4,
   "size": 1716,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080364E4": {
@@ -632,13 +636,14 @@
  },
  "func_080365CC": {
   "addr": 134440396,
-  "judged_mtime": 1793686233.3334367,
+  "judged_mtime": 1796186536.9159534,
   "module": "code_entities_08034CEC.s",
-  "note": "ning: assignment makes integer from pointer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080365CC/crouton-alpha-5/func.c:29: invalid operands to binary <<\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080365CC/crouton-alpha-5/func.c:31: invalid type argument of `unary *'\n",
+  "note": "fragmen byte-faithful 180B; sig s32(s32 arg0) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 180,
   "sanitize_v": 4,
   "size": 1716,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08036680": {
@@ -798,13 +803,14 @@
  "func_08036900": {
   "addr": 134441216,
   "draft_src": "manual",
-  "judged_mtime": 1794381782.113486,
+  "judged_mtime": 1796186556.3953266,
   "module": "code_entities_08034CEC.s",
-  "note": "len 190 vs ref 194. unk4 u16 -> ldrh sudah benar. Sisa: bentuk ekspresi mask ((x & 1) * 2 | (y >> 7)) menghasilkan and/lsl/orr di ref vs sub/ldrb/lsr di draf, plus urutan literal pool.",
+  "note": "fragmen byte-faithful 196B; sig s32(s32 arg0) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 196,
   "sanitize_v": 4,
   "size": 1863,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080369C4": {
@@ -1742,14 +1748,15 @@
  },
  "func_08038110": {
   "addr": 134447376,
-  "judged_mtime": 1793582714.094408,
+  "judged_mtime": 1796186668.0749626,
   "module": "code_entities_08034CEC.s",
-  "note": "le pointer type\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08038110/opencode/func.c:141: `sp14' undeclared (first use in this function)\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08038110/opencode/func.c:142: warning: passing arg 1 of `func_080ABBEC' from incompatible pointer type\n",
+  "note": "fragmen byte-faithful 496B; sig s32(s32 arg0) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 496,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 5098,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08038300": {
@@ -1826,13 +1833,14 @@
  },
  "func_08038398": {
   "addr": 134448024,
-  "judged_mtime": 1793582714.094408,
+  "judged_mtime": 1796186630.4069793,
   "module": "code_entities_08034CEC.s",
-  "note": "omething not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08038398/opencode/func.c:51: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08038398/opencode/func.c:51: request for member `unk1' in something not a structure or union\n",
+  "note": "fragmen byte-faithful 356B; sig s32(void * arg0, s32 arg1, s32 arg2) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 356,
   "sanitize_v": 4,
   "size": 3186,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080384FC": {
@@ -1850,13 +1858,14 @@
  },
  "func_0803853C": {
   "addr": 134448444,
-  "judged_mtime": 1795697836.2975523,
+  "judged_mtime": 1796186438.698138,
   "module": "code_entities_08034CEC.s",
-  "note": "PARKIR \u00a7116: `[2missing,3extra,4operand,7regalloc,1different @i push {r4,r5,r6,lr} | push {r4,r5,lr}]` (62 vs 60 B) \u2014 ROM menyimpan satu nilai tambahan di r6; agbcc hanya memakai r4/r5.",
+  "note": "fragmen byte-faithful 68B; sig s32(s32 arg0, s32 arg1) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 68,
   "sanitize_v": 4,
   "size": 687,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08038580": {
@@ -1984,13 +1993,14 @@
  },
  "func_08038820": {
   "addr": 134449184,
-  "judged_mtime": 1793582714.0964077,
+  "judged_mtime": 1796186598.8670087,
   "module": "code_entities_08034CEC.s",
-  "note": " of `unary *'\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08038820/opencode/func.c:62: warning: assignment makes pointer from integer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08038820/opencode/func.c:74: warning: assignment makes integer from pointer without a cast\n",
+  "note": "fragmen byte-faithful 264B; sig s32(s32 arg0, s32 arg1) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 264,
   "sanitize_v": 4,
   "size": 2489,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08038928": {
@@ -2021,13 +2031,14 @@
  },
  "func_08038DF0": {
   "addr": 134450672,
-  "judged_mtime": 1793582714.0964077,
+  "judged_mtime": 1796186457.971211,
   "module": "code_entities_08034CEC.s",
-  "note": " named `unk1'\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08038DF0/opencode/func.c:40: warning: assignment makes pointer from integer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08038DF0/opencode/func.c:45: warning: assignment makes integer from pointer without a cast\n",
+  "note": "fragmen byte-faithful 160B; sig s32(void) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 160,
   "sanitize_v": 4,
   "size": 1479,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08038E90": {
@@ -2069,13 +2080,14 @@
  },
  "func_08038EE0": {
   "addr": 134450912,
-  "judged_mtime": 1793582714.0964077,
+  "judged_mtime": 1796186700.0529833,
   "module": "code_entities_08034CEC.s",
-  "note": " pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08038EE0/opencode/func.c:133: request for member `unk24' in something not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08038EE0/opencode/func.c:139: warning: assignment makes integer from pointer without a cast\n",
+  "note": "fragmen byte-faithful 496B; sig s32(void) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 496,
   "sanitize_v": 4,
   "size": 4677,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080390D0": {

@@ -127,24 +127,26 @@
  },
  "func_080041DC": {
   "addr": 134234588,
-  "judged_mtime": 1795350505.1813402,
+  "judged_mtime": 1796186230.306931,
   "module": "new_game.s",
-  "note": "len 918 vs ref 914 [47missing,50extra,49operand,67regalloc,20stack,18different @s sub sp, #0x70 | sub sp, #0x48]",
+  "note": "fragmen byte-faithful 916B; sig s32(s32 ** arg0, s32 arg1, s32 *** arg2) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/new_game.cc",
   "ref_len": 916,
   "sanitize_v": 4,
   "size": 8463,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08004570": {
   "addr": 134235504,
-  "judged_mtime": 1795350505.1813402,
+  "judged_mtime": 1796186269.4289973,
   "module": "new_game.s",
-  "note": "s/8e431e267938c019828ff924/decomp/logs/judge_func_08004570/buffy/func.c:147: `sp20' undeclared (first use in this function)\n/workspace/chats/8e431e267938c019828ff924/decomp/logs/judge_func_08004570/buffy/func.c:147: warning: passing arg 2 of `func_080074C0' makes integer from pointer without a cast\n",
+  "note": "fragmen byte-faithful 1512B; sig s32(s32 * arg0, s32 arg1) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/new_game.cc",
   "ref_len": 1512,
   "sanitize_v": 4,
   "size": 14178,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08004B58": {
@@ -234,13 +236,14 @@
  },
  "func_08004EFC": {
   "addr": 134237948,
-  "judged_mtime": 1795350505.1853402,
+  "judged_mtime": 1796186211.525657,
   "module": "new_game.s",
-  "note": "len 468 vs ref 458 [8missing,12extra,17operand,24regalloc,8stack,11different @s sub sp, #0x28 | sub sp, #0x20]",
+  "note": "fragmen byte-faithful 460B; sig s32(void * arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/new_game.cc",
   "ref_len": 460,
   "sanitize_v": 4,
   "size": 4153,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080050C8": {
@@ -292,24 +295,26 @@
  },
  "func_08005278": {
   "addr": 134238840,
-  "judged_mtime": 1795350505.1853402,
+  "judged_mtime": 1796186249.8319557,
   "module": "new_game.s",
-  "note": "len 1426 vs ref 1414 [156missing,163extra,155operand,114regalloc,19stack,61different @s sub sp, #0x94 | sub sp, #0x68]",
+  "note": "fragmen byte-faithful 1416B; sig s32(void * arg0) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/new_game.cc",
   "ref_len": 1416,
   "sanitize_v": 4,
   "size": 13825,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08005800": {
   "addr": 134240256,
-  "judged_mtime": 1795350505.1853402,
+  "judged_mtime": 1796186192.6602523,
   "module": "new_game.s",
-  "note": "byte +0xa: 0x84 vs ref 0x83 [35missing,34extra,27operand,17regalloc,3stack,11different @s sub sp, #0xc | sub sp, #0x10]",
+  "note": "fragmen byte-faithful 396B; sig s32(void * arg0) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/new_game.cc",
   "ref_len": 396,
   "sanitize_v": 4,
   "size": 3847,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0800598C": {

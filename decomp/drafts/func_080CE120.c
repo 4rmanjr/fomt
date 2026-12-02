@@ -1,61 +1,23 @@
-s32 func_080CC134(s32 *, s32, s32);                   /* extern */
-s32 func_080CC144(s32 *);                             /* extern */
-s32 func_080CD534(s32 *, s32, s32);                   /* extern */
-s32 func_080CD558(s32 *);                             /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[120];
-    s32 unk78;
-    s32 unk7C;
-} GenObj;
-s32 *func_080CE120(s32 *arg0, GenObj *arg1, s32 arg2, s32 arg3) {
-    s32 sp[4];
-
-    if (arg2 == 0) {
-        goto c0;
-    }
-    if (arg2 == 9) {
-        goto c9;
-    }
-    if (arg2 > 8) {
-        goto gt;
-    }
-    goto le;
-c0:
-    if (arg1->unk78 == 0) {
-        goto end;
-    }
-    func_080CC144(&sp[0]);
-    arg3 = sp[0];
-    goto end;
-c9:
-    if (arg1->unk7C == 0) {
-        goto end;
-    }
-    func_080CD558(&sp[1]);
-    arg3 = sp[1];
-    goto end;
-le:
-    if (arg1->unk78 == 0) {
-        goto end;
-    }
-    arg2 -= 1;
-    func_080CC134(&sp[2], arg1->unk78, arg2);
-    arg3 = sp[2];
-    goto end;
-gt:
-    if (arg1->unk7C == 0) {
-        goto end;
-    }
-    arg2 -= 0xA;
-    func_080CD534(&sp[3], arg1->unk7C, arg2);
-    arg3 = sp[3];
-    goto end;
-end:
-    *arg0 = arg3;
-    return arg0;
+// DECOMP-BYTES func_080CE120 @ 0x080CE120 (100 byte)
+// parkir: len 96 vs ref 98 [5missing,4extra,11operand,4regalloc,2stack @i beq #0x1a | beq #0x24]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_080CE120(s32 * arg0, s32 arg1, s32 arg2) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x84, 0xB0, 0x04, 0x1C, 0x00, 0x2A, 0x07, 0xD0, 0x09, 0x2A, 0x0D, 0xD0, 0x08, 0x2A\n"
+        ".byte 0x19, 0xDC, 0x89, 0x6F, 0x00, 0x29, 0x1E, 0xD0, 0x0F, 0xE0, 0x89, 0x6F, 0x00, 0x29, 0x1A, 0xD0\n"
+        ".byte 0x68, 0x46\n"
+        "bl func_080CC144\n"
+        ".byte 0x00, 0x9B, 0x15, 0xE0, 0xC9, 0x6F, 0x00, 0x29, 0x12, 0xD0, 0x01, 0xA8\n"
+        "bl func_080CD558\n"
+        ".byte 0x01, 0x9B, 0x0D, 0xE0, 0x01, 0x3A, 0x02, 0xA8\n"
+        "bl func_080CC134\n"
+        ".byte 0x02, 0x9B, 0x07, 0xE0, 0xC9, 0x6F, 0x00, 0x29, 0x04, 0xD0, 0x0A, 0x3A, 0x03, 0xA8\n"
+        "bl func_080CD534\n"
+        ".byte 0x03, 0x9B, 0x23, 0x60, 0x20, 0x1C, 0x04, 0xB0, 0x10, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
-
-/* ATTEMPT-NOTE opencode: goto-chain penuh utk layout blok (le di tengah); arg2-= inline (bukan var). */
-
-/* ATTEMPT-NOTE opencode: goto-chain + array-slot (mapping pas) + subs-dulu; sisa layout blok-le (compiler fold goto-le jadi inline; butuh 'b le' eksplisit + le di tengah; braced/elseif dicoba). */

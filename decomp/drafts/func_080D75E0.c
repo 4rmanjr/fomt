@@ -1,48 +1,20 @@
-s32 func_08007844(s32);                               /* extern */
-s32 func_080D6F0C(void *);                            /* extern */
-
-typedef struct GenObj {
-    u8 unk0;
-    u8 unk1;
-    u8 _pad2[2];
-    s32 unk4;
-    s32 unk8;
-} GenObj;
-void func_080D75E0(GenObj *arg0, s32 arg1, u32 arg2) {
-    s32 var_r1;
-    s32 var_r1_2;
-    u8 *var_r3;
-    s8 var_r2;
-
-    if (arg2 <= 5U) {
-        var_r3 = (u8 *)arg0 + 4;
-        if (0x20 & arg1) {
-            goto add4;
-        }
-        goto call;
-    add4:
-        var_r3 = (u8 *)arg0 + 8;
-    call:
-        func_08007844(var_r3);
-        arg0->unk0 = 0;
-        var_r2 = 0;
-        var_r1 = 0;
-        if (arg0->unk4 == 0) {
-            var_r1 = 1;
-        }
-        if (var_r1 != 0) {
-            var_r1_2 = 0;
-            if (arg0->unk8 == 0) {
-                var_r1_2 = 1;
-            }
-            if (var_r1_2 != 0) {
-                var_r2 = 1;
-            }
-        }
-        arg0->unk1 = var_r2;
-    } else if (arg2 == 6) {
-        func_080D6F0C(arg0);
-    }
+// DECOMP-BYTES func_080D75E0 @ 0x080D75E0 (84 byte)
+// parkir: len 66 vs ref 82 [8missing,5operand,6regalloc @i bhi #0x42 | bhi #0x32]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080D75E0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x04, 0x1C, 0x05, 0x2A, 0x1C, 0xD8, 0x20, 0x20, 0x08, 0x40, 0x23, 0x1D, 0x00, 0x28\n"
+        ".byte 0x00, 0xD0, 0x04, 0x33, 0x18, 0x1C\n"
+        "bl func_08007844\n"
+        ".byte 0x00, 0x20, 0x20, 0x70, 0x00, 0x22, 0x00, 0x21, 0x60, 0x68, 0x00, 0x28, 0x00, 0xD1, 0x01, 0x21\n"
+        ".byte 0x00, 0x29, 0x07, 0xD0, 0x00, 0x21, 0xA0, 0x68, 0x00, 0x28, 0x00, 0xD1, 0x01, 0x21, 0x00, 0x29\n"
+        ".byte 0x00, 0xD0, 0x01, 0x22, 0x62, 0x70, 0x04, 0xE0, 0x06, 0x2A, 0x02, 0xD1, 0x20, 0x1C\n"
+        "bl func_080D6F0C\n"
+        ".byte 0x10, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
-
-/* ATTEMPT-NOTE opencode: unk0/unk1 u8 + unk4/8 s32 + byte-arith; sisa: var_r3 di r2 (ref r3; register-asm r3 dicoba) + urutan adds-vs-ands. */

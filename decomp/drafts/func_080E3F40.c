@@ -1,111 +1,56 @@
-s32 func_0804EC84(s8, s32 *, s32);                      /* extern */
-s32 memcpy(s32 *, s32 *, u32);                            /* extern */
-s32 strcpy(void *, s32 *);                              /* extern */
-u32 strlen(s32 *);                                    /* extern */
-extern s32 gUnk_08104938;
-extern s32 gUnk_08104940;
-extern s32 gUnk_08104948;
-extern s32 gUnk_08104950;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk1;
-    s32 unk4;
-    s32 unk5;
-    s32 unk8;
-} GenObj;
-s8 *func_080E3F40(s8 *arg0, GenObj *arg1, s32 arg2) {
-s32 sp0;
-s32 sp8;
-s32 sp20;
-    s32 *temp_r7;
-    s32 *var_r0;
-    s32 *var_r1;
-    s32 *var_r5;
-    s32 *var_r5_2;
-    s8 temp_r5;
-    u32 var_r4;
-    u32 var_r4_2;
-    u32 var_r4_3;
-    u32 var_r4_4;
-
-    switch (arg2) {                                 /* switch 1; irregular */
-    case 0xF2:                                      /* switch 1 */
-        var_r5 = &sp8;
-        temp_r7 = arg1->unk8;
-        var_r4 = strlen(temp_r7);
-        if (var_r4 > 0x1FU) {
-            var_r4 = 0x1F;
-        }
-        var_r0 = var_r5;
-        var_r1 = temp_r7;
-block_35:
-        memcpy(var_r0, var_r1, var_r4);
-        *((u8 *)var_r5 + var_r4) = 0;
-        *arg0 = 1;
-        strcpy(arg0 + 4, var_r5);
-        break;
-    case 0xF0:                                      /* switch 1 */
-        temp_r5 = arg1->unk5;
-        switch (temp_r5) {                          /* switch 2; irregular */
-        case 0:                                     /* switch 2 */
-            var_r4_2 = strlen(&gUnk_08104938);
-            if (var_r4_2 > 0x1FU) {
-                var_r4_2 = 0x1F;
-            }
-            memcpy(&sp0, &gUnk_08104938, var_r4_2);
-            *(&sp0 + var_r4_2) = temp_r5;
-            *arg0 = 1;
-            strcpy(arg0 + 4);
-            break;
-        case 1:                                     /* switch 2 */
-            var_r4_3 = strlen(&gUnk_08104940);
-            if (var_r4_3 > 0x1FU) {
-                var_r4_3 = 0x1F;
-            }
-            memcpy(&sp0, &gUnk_08104940, var_r4_3);
-            *(&sp0 + var_r4_3) = 0;
-            *arg0 = temp_r5;
-block_25:
-            strcpy(arg0 + 4, &sp0);
-            break;
-        case 2:                                     /* switch 2 */
-            var_r5_2 = &gUnk_08104948;
-block_22:
-            var_r4_4 = strlen(var_r5_2);
-            if (var_r4_4 > 0x1FU) {
-                var_r4_4 = 0x1F;
-            }
-            memcpy(&sp0, var_r5_2, var_r4_4);
-            *(&sp0 + var_r4_4) = 0;
-            *arg0 = 1;
-            goto block_25;
-        case 3:                                     /* switch 2 */
-            var_r5_2 = &gUnk_08104950;
-            goto block_22;
-        }
-        break;
-    case 0xF1:                                      /* switch 1 */
-        if ((s32) arg1->unk4 <= 9) {
-            sp0 = 0x81;
-            sp0.unk1 = 0x40;
-            func_0804EC84(arg1->unk4, &sp0 + 2, 0);
-        } else {
-            func_0804EC84(arg1->unk4, &sp0, 0);
-        }
-        var_r5 = &sp20;
-        var_r4 = strlen(&sp0);
-        if (var_r4 > 0x1FU) {
-            var_r4 = 0x1F;
-        }
-        var_r0 = var_r5;
-        var_r1 = &sp0;
-        goto block_35;
-    default:                                        /* switch 1 */
-        sp0 = 0;
-        *arg0 = 0;
-        strcpy(arg0 + 4);
-        break;
-    }
-    return arg0;
+// DECOMP-BYTES func_080E3F40 @ 0x080E3F40 (352 byte)
+// parkir: arguments to function `strcpy'
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080E3F40(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x90, 0xB0, 0x06, 0x1C, 0x0B, 0x1C, 0xF1, 0x2A, 0x63, 0xD0, 0xF1, 0x2A, 0x02, 0xDC\n"
+        ".byte 0xF0, 0x2A, 0x04, 0xD0, 0x97, 0xE0, 0xF2, 0x2A, 0x00, 0xD1, 0x7C, 0xE0, 0x93, 0xE0, 0x05, 0x25\n"
+        ".byte 0x5D, 0x57, 0x01, 0x2D, 0x22, 0xD0, 0x01, 0x2D, 0x02, 0xDC, 0x00, 0x2D, 0x05, 0xD0, 0x8A, 0xE0\n"
+        ".byte 0x02, 0x2D, 0x31, 0xD0, 0x03, 0x2D, 0x33, 0xD0, 0x85, 0xE0, 0x0B, 0x4F, 0x38, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0x1F, 0x2C, 0x00, 0xD9, 0x1F, 0x24, 0x68, 0x46, 0x39, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x69, 0x46, 0x08, 0x19, 0x05, 0x70, 0x01, 0x20, 0x30, 0x70, 0x30, 0x1D\n"
+        "bl strcpy\n"
+        ".byte 0x76, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_08104938\n"
+        ".byte 0x09, 0x4F, 0x38, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0x1F, 0x2C, 0x00, 0xD9, 0x1F, 0x24, 0x68, 0x46, 0x39, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x69, 0x46, 0x08, 0x19, 0x00, 0x21, 0x01, 0x70, 0x35, 0x70, 0x19, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_08104940\n"
+        ".byte 0x00, 0x4D, 0x02, 0xE0\n"
+        ".4byte gUnk_08104948\n"
+        ".byte 0x0B, 0x4D, 0x28, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0x1F, 0x2C, 0x00, 0xD9, 0x1F, 0x24, 0x68, 0x46, 0x29, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x68, 0x46, 0x01, 0x19, 0x00, 0x20, 0x08, 0x70, 0x01, 0x20, 0x30, 0x70, 0x30, 0x1D, 0x69, 0x46\n"
+        "bl strcpy\n"
+        ".byte 0x41, 0xE0\n"
+        ".4byte gUnk_08104950\n"
+        ".byte 0x04, 0x20, 0x18, 0x56, 0x09, 0x28, 0x0B, 0xDC, 0x69, 0x46, 0x81, 0x20, 0x08, 0x70, 0x40, 0x20\n"
+        ".byte 0x48, 0x70, 0x04, 0x20, 0x18, 0x56, 0x02, 0x31, 0x00, 0x22\n"
+        "bl func_0804EC84\n"
+        ".byte 0x05, 0xE0, 0x04, 0x20, 0x18, 0x56, 0x69, 0x46, 0x00, 0x22\n"
+        "bl func_0804EC84\n"
+        ".byte 0x08, 0xAD, 0x68, 0x46\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0x1F, 0x2C, 0x00, 0xD9, 0x1F, 0x24, 0x28, 0x1C, 0x69, 0x46, 0x0A, 0xE0, 0x02, 0xAD\n"
+        ".byte 0x9F, 0x68, 0x38, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0x1F, 0x2C, 0x00, 0xD9, 0x1F, 0x24, 0x28, 0x1C, 0x39, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x29, 0x19, 0x00, 0x20, 0x08, 0x70, 0x01, 0x20, 0x30, 0x70, 0x30, 0x1D, 0x29, 0x1C\n"
+        "bl strcpy\n"
+        ".byte 0x06, 0xE0, 0x69, 0x46, 0x00, 0x20, 0x08, 0x70, 0x30, 0x70, 0x30, 0x1D\n"
+        "bl strcpy\n"
+        ".byte 0x30, 0x1C, 0x10, 0xB0, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

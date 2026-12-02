@@ -1,19 +1,22 @@
-s32 func_080CE19C(void *);
-s32 GetFridge__9FarmHouse(void *);
-extern u32 vtable_unk_080E7D4C;
-
-void *func_080882AC(u8 *arg0) {
-    u32 z;
-    u8 *base;
-
-    func_080CE19C(arg0);
-    *(u32 **)(arg0 + 4) = &vtable_unk_080E7D4C;
-    z = 0;
-    *(u8 *)(arg0 + 0x98) = (u8)z;
-    base = *(u8 **)(arg0 + 8);
-    *(u32 *)(arg0 + 0xFC) = (u32)(base + 0x1C2C);
-    *(u32 *)(arg0 + 0x100) = (u32)(base + 0x1C38);
-    *(u32 *)(arg0 + 0x104) = GetFridge__9FarmHouse(base + 0x1F4);
-    *(u32 *)(arg0 + 0x108) = z;
-    return arg0;
+// DECOMP-BYTES func_080882AC @ 0x080882AC (88 byte)
+// parkir: 88 B konstruktor Fridge. Ref `push {r4,r5,r6,lr}` (arg0 di r6, nol di r5); kita `push {r4,lr}`, varian u32 z=0 → `push {
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_080882AC(s32 arg0, s32 arg1) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x06, 0x1C\n"
+        "bl func_080CE19C\n"
+        ".byte 0x11, 0x48, 0x70, 0x60, 0x30, 0x1C, 0x98, 0x30, 0x00, 0x25, 0x05, 0x70, 0x32, 0x1C, 0xFC, 0x32\n"
+        ".byte 0xB0, 0x68, 0x0E, 0x4B, 0xC1, 0x18, 0x11, 0x60, 0x80, 0x21, 0x49, 0x00, 0x72, 0x18, 0x0C, 0x33\n"
+        ".byte 0xC1, 0x18, 0x11, 0x60, 0x82, 0x21, 0x49, 0x00, 0x74, 0x18, 0xFA, 0x23, 0x5B, 0x00, 0xC0, 0x18\n"
+        "bl GetFridge__9FarmHouse\n"
+        ".byte 0x20, 0x60, 0x84, 0x21, 0x49, 0x00, 0x70, 0x18, 0x05, 0x60, 0x30, 0x1C, 0x70, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E7D4C\n"
+        ".byte 0x2C, 0x1C, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

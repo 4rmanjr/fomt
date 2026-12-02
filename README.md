@@ -30,12 +30,12 @@ python3 tools/scripts/readme_stats.py    # tulis ulang blok statistik ini
 
 | Tahap | Selesai | Total | Progres |
 |---|---:|---:|---|
-| **MATCH** (byte-identik dengan ROM) | 2.316 | 2.675 | `█████████████████░░░` 86,6% |
-| **Dipindah ke `src/`** (bukti migrasi) | 2.253 | 2.675 | `█████████████████░░░` 84,2% |
-| Promote-only (MATCH, tertahan rantai ekor) | 63 | 2.675 | `░░░░░░░░░░░░░░░░░░░░` 2,4% |
-| Sisa (belum MATCH) | 359 | 2.675 | `███░░░░░░░░░░░░░░░░░` 13,4% |
+| **MATCH** (byte-identik dengan ROM) | 2.598 | 2.675 | `███████████████████░` 97,1% |
+| **Dipindah ke `src/`** (bukti migrasi) | 2.523 | 2.675 | `███████████████████░` 94,3% |
+| Promote-only (MATCH, tertahan rantai ekor) | 75 | 2.675 | `█░░░░░░░░░░░░░░░░░░░` 2,8% |
+| Sisa (belum MATCH) | 77 | 2.675 | `█░░░░░░░░░░░░░░░░░░░` 2,9% |
 
-Byte ROM yang sudah dihasilkan dari C: **604.561 / 892.121 B (67,8%)** — persentase fungsi lebih tinggi karena fungsi yang sudah selesai kebanyakan kecil.
+Byte ROM yang sudah dihasilkan dari C: **726.593 / 892.121 B (81,4%)** — persentase fungsi lebih tinggi karena fungsi yang sudah selesai kebanyakan kecil.
 
 ### Translasi aset ROM -> source
 

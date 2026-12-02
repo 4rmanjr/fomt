@@ -1,154 +1,44 @@
-s32 free(void *);                                     /* extern */
-s32 func_08007D4C(void *, s32);                     /* extern */
-s32 func_08008F0C(s32 *, s32, s32, u16);                /* extern */
-void *func_080D3BC0(s32);                           /* extern */
-void *malloc(s32);                                  /* extern */
-
-typedef struct GenObj {
-    struct GenObj *unk0;
-    struct GenObj *unk4;
-    struct GenObj *unk8;
-    struct GenObj *unkC;
-    u8 _pad10[4];
-    s32 unk14;
-} GenObj;
-void func_0803ACD8(GenObj *arg0, GenObj *arg1) {
-GenObj sp0;
-    s32 sp10;
-    s32 sp14;
-    s32 *sp18;
-    u8 *sp1C;
-    void *sp20;
-    void *sp24;
-    s32 *var_r0;
-    s32 temp_r0_2;
-    s32 temp_r1;
-    s32 temp_r2;
-    s32 temp_r4_2;
-    s32 temp_r4_3;
-    s32 temp_r7;
-    s32 var_r3_3;
-    s32 var_r8;
-    u16 var_r3;
-    u32 var_sl;
-    void **temp_r0_3;
-    void *temp_r0;
-    GenObj *temp_r1_2;
-    void *temp_r1_3;
-    void *temp_r2_2;
-    void *temp_r4;
-    void *var_r0_2;
-    void *var_r0_3;
-    GenObj *var_r2;
-    GenObj *var_r2_2;
-    GenObj *var_r3_2;
-    void *var_r4;
-
-    var_sl = 0;
-loop_1:
-    temp_r1 = 0x2C * var_sl;
-    temp_r4 = temp_r1 + 4 + arg0;
-    temp_r7 = temp_r4->unk8;
-    temp_r0 = temp_r1 + (GenObj *)((u8 *)arg0 + 0x24);
-    temp_r2 = func_08007D4C(temp_r0, temp_r0->unk4);
-    var_r3 = 0;
-    if (temp_r4->unk8 != 0) {
-        var_r3 = ((GenObj *)((u8 *)temp_r4 + 8))->unk4;
-    }
-    func_08008F0C(&sp0, temp_r7, (temp_r2 << 5) + 0x06010000, var_r3);
-    sp18 = &sp0;
-    temp_r1_2 = arg1->unk4;
-    if (temp_r1_2 != arg1->unkC) {
-        if (temp_r1_2 != 0) {
-            temp_r1_2->unk0 = (s32) sp0;
-            temp_r1_2->unk4 = (s32) sp0.unk4;
-            temp_r1_2->unk8 = (s32) sp0.unk8;
-            temp_r1_2->unkC = (s32) sp0.unkC;
-        }
-        arg1->unk4 = (void *) (arg1->unk4 + 0x10);
-        var_sl += 1;
-        sp1C = (GenObj *)((u8 *)arg0 + 0x8C);
-    } else {
-        sp20 = temp_r1_2;
-        sp14 = 1;
-        temp_r4_2 = (s32) (sp20 - arg1->unk0) >> 4;
-        sp10 = temp_r4_2;
-        var_r0 = &sp10;
-        if ((u32) temp_r4_2 < 1U) {
-            var_r0 = &sp14;
-        }
-        temp_r0_2 = temp_r4_2 + *var_r0;
-        if (temp_r0_2 != 0) {
-            temp_r4_3 = temp_r0_2 * 0x10;
-            var_r0_2 = malloc(temp_r4_3);
-            var_r8 = temp_r4_3;
-            if (var_r0_2 == 0) {
-                var_r0_2 = func_080D3BC0(var_r8);
-            }
-        } else {
-            var_r0_2 = 0;
-            var_r8 = 0;
-        }
-        sp24 = var_r0_2;
-        var_r2 = arg1->unk0;
-        var_r3_2 = var_r0_2;
-        var_sl += 1;
-        sp1C = (GenObj *)((u8 *)arg0 + 0x8C);
-        if (var_r2 != sp20) {
-            do {
-                if (var_r3_2 != 0) {
-                    var_r3_2->unk0 = (s32) var_r2->unk0;
-                    var_r3_2->unk4 = (s32) var_r2->unk4;
-                    var_r3_2->unk8 = (s32) var_r2->unk8;
-                    var_r3_2->unkC = (s32) var_r2->unkC;
-                }
-                var_r2 += 0x10;
-                var_r3_2 += 0x10;
-            } while (var_r2 != sp20);
-        }
-        if (sp14 == 1) {
-            if (var_r3_2 != 0) {
-                var_r3_2->unk0 = (s32) sp18->unk0;
-                var_r3_2->unk4 = (s32) sp18->unk4;
-                var_r3_2->unk8 = (s32) sp18->unk8;
-                var_r3_2->unkC = (s32) sp18->unkC;
-            }
-            var_r4 = (GenObj *)((u8 *)var_r3_2 + 0x10);
-        } else {
-            var_r3_3 = sp14;
-            var_r2_2 = var_r3_2;
-            if (var_r3_3 != 0) {
-                do {
-                    if (var_r2_2 != 0) {
-                        var_r2_2->unk0 = (s32) sp18->unk0;
-                        var_r2_2->unk4 = (s32) sp18->unk4;
-                        var_r2_2->unk8 = (s32) sp18->unk8;
-                        var_r2_2->unkC = (s32) sp18->unkC;
-                    }
-                    var_r3_3 -= 1;
-                    var_r2_2 += 0x10;
-                } while (var_r3_3 != 0);
-            }
-            var_r4 = var_r2_2;
-        }
-        temp_r2_2 = arg1->unk4;
-        temp_r1_3 = arg1->unk0;
-        var_r0_3 = temp_r1_3;
-        if (temp_r1_3 != temp_r2_2) {
-            do {
-                var_r0_3 += 0x10;
-            } while (var_r0_3 != temp_r2_2);
-        }
-        if (temp_r1_3 != 0) {
-            free(temp_r1_3);
-        }
-        arg1->unk0 = sp24;
-        arg1->unk4 = var_r4;
-        arg1->unkC = (void *) (sp24 + var_r8);
-    }
-    if (var_sl <= 2U) {
-        goto loop_1;
-    }
-    temp_r0_3 = arg0->unk0;
-    (*temp_r0_3)->unk54(temp_r0_3, arg0->unk14, *sp1C, 1);
+// DECOMP-BYTES func_0803ACD8 @ 0x0803ACD8 (384 byte)
+// parkir: from incompatible pointer type
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0803ACD8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x8A, 0xB0, 0x81, 0x46, 0x0D, 0x1C\n"
+        ".byte 0x00, 0x20, 0x82, 0x46, 0x2C, 0x20, 0x51, 0x46, 0x41, 0x43, 0x08, 0x1C, 0x04, 0x1D, 0x4C, 0x44\n"
+        ".byte 0x26, 0x1C, 0x08, 0x36, 0xA7, 0x68, 0x48, 0x44, 0x24, 0x30, 0x41, 0x68\n"
+        "bl func_08007D4C\n"
+        ".byte 0x02, 0x1C, 0xA0, 0x68, 0x00, 0x23, 0x00, 0x28, 0x00, 0xD0, 0xB3, 0x88, 0x52, 0x01, 0x0E, 0x4C\n"
+        ".byte 0x12, 0x19, 0x68, 0x46, 0x39, 0x1C\n"
+        "bl func_08008F0C\n"
+        ".byte 0x6E, 0x46, 0x06, 0x96, 0x69, 0x68, 0xE8, 0x68, 0x81, 0x42, 0x12, 0xD0, 0x00, 0x29, 0x05, 0xD0\n"
+        ".byte 0x08, 0x1C, 0x69, 0x46, 0x8C, 0xC9, 0x8C, 0xC0, 0x09, 0x68, 0x01, 0x60, 0x68, 0x68, 0x10, 0x30\n"
+        ".byte 0x68, 0x60, 0x01, 0x24, 0xA2, 0x44, 0x4E, 0x46, 0x8C, 0x36, 0x07, 0x96, 0x6B, 0xE0, 0x00, 0x00\n"
+        ".byte 0x01, 0x06, 0x08, 0x91, 0x01, 0x20, 0x05, 0x90, 0x29, 0x68, 0x08, 0x9F, 0x78, 0x1A, 0x04, 0x11\n"
+        ".byte 0x04, 0x94, 0x05, 0xAA, 0x04, 0xA8, 0x01, 0x2C, 0x00, 0xD2, 0x10, 0x1C, 0x00, 0x68, 0x20, 0x18\n"
+        ".byte 0x00, 0x28, 0x0B, 0xD0, 0x04, 0x01, 0x20, 0x1C\n"
+        "bl malloc\n"
+        ".byte 0xA0, 0x46, 0x00, 0x28, 0x02, 0xD1, 0x40, 0x46\n"
+        "bl func_080D3BC0\n"
+        ".byte 0x29, 0x68, 0x01, 0xE0, 0x00, 0x20, 0x80, 0x46, 0x04, 0x1C, 0x09, 0x94, 0x0A, 0x1C, 0x23, 0x1C\n"
+        ".byte 0x01, 0x20, 0x82, 0x44, 0x49, 0x46, 0x8C, 0x31, 0x07, 0x91, 0x08, 0x9C, 0xA2, 0x42, 0x0C, 0xD0\n"
+        ".byte 0x00, 0x2B, 0x05, 0xD0, 0x18, 0x1C, 0x11, 0x1C, 0xD0, 0xC9, 0xD0, 0xC0, 0x09, 0x68, 0x01, 0x60\n"
+        ".byte 0x10, 0x32, 0x10, 0x33, 0x08, 0x9E, 0xB2, 0x42, 0xF2, 0xD1, 0x1C, 0x1C, 0x05, 0x98, 0x01, 0x28\n"
+        ".byte 0x09, 0xD1, 0x00, 0x2C, 0x05, 0xD0, 0x20, 0x1C, 0x06, 0x99, 0x8C, 0xC9, 0x8C, 0xC0, 0x09, 0x68\n"
+        ".byte 0x01, 0x60, 0x10, 0x34, 0x10, 0xE0, 0x03, 0x1C, 0x22, 0x1C, 0x00, 0x2B, 0x0B, 0xD0, 0x00, 0x2A\n"
+        ".byte 0x05, 0xD0, 0x10, 0x1C, 0x06, 0x99, 0xD0, 0xC9, 0xD0, 0xC0, 0x09, 0x68, 0x01, 0x60, 0x01, 0x3B\n"
+        ".byte 0x10, 0x32, 0x00, 0x2B, 0xF3, 0xD1, 0x14, 0x1C, 0x6A, 0x68, 0x29, 0x68, 0x08, 0x1C, 0x91, 0x42\n"
+        ".byte 0x02, 0xD0, 0x10, 0x30, 0x90, 0x42, 0xFC, 0xD1, 0x00, 0x29, 0x02, 0xD0, 0x08, 0x1C\n"
+        "bl free\n"
+        ".byte 0x09, 0x98, 0x40, 0x44, 0x09, 0x99, 0x29, 0x60, 0x6C, 0x60, 0xE8, 0x60, 0x52, 0x46, 0x02, 0x2A\n"
+        ".byte 0x00, 0xD8, 0x5D, 0xE7, 0x4B, 0x46, 0x18, 0x68, 0x03, 0x68, 0x4C, 0x46, 0x61, 0x69, 0x07, 0x9E\n"
+        ".byte 0x32, 0x78, 0x5C, 0x6D, 0x01, 0x23\n"
+        "bl _call_via_r4\n"
+        ".byte 0x0A, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".byte 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

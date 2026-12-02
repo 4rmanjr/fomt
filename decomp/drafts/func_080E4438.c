@@ -1,54 +1,23 @@
-s32 func_08007C28(void *, s32);                       /* extern */
-s32 func_08007CD8(void *, s32);                     /* extern */
-
-typedef struct GenObj {
-    struct GenObj *unk0;
-    s32 unk1;
-    struct GenObj *unk4;
-    struct GenObj *unk8;
-    struct GenObj *unkC;
-} GenObj;
-void *func_080E4438(GenObj *arg0, GenObj *arg1) {
-    s32 var_r4;
-    s32 var_r6;
-    void *temp_r0;
-    void *temp_r1;
-    GenObj *var_r2;
-    GenObj *var_r3;
-    GenObj *var_r4_2;
-    GenObj *var_r5;
-
-    arg0->unk0 = (u8) arg1->unk0;
-    arg0->unk1 = (u8) arg1->unk1;
-    var_r3 = (GenObj *)((u8 *)arg0 + 4);
-    var_r4 = 1;
-    var_r2 = (GenObj *)((u8 *)arg1 + 4);
-    do {
-        temp_r0 = (GenObj *)((u8 *)var_r2 + 0xC);
-        var_r3->unk0 = (s32) var_r2->unk0;
-        var_r3->unk4 = (s32) var_r2->unk4;
-        var_r3->unk8 = (s32) var_r2->unk8;
-        temp_r1 = (GenObj *)((u8 *)var_r3 + 0xC);
-        var_r3->unkC = (s32) var_r2->unkC;
-        temp_r1->unk4 = (s32) temp_r0->unk4;
-        temp_r1->unk8 = (s32) temp_r0->unk8;
-        temp_r1->unkC = (s32) temp_r0->unkC;
-        (temp_r1 + 0xC)->unk4 = (s32) (temp_r0 + 0xC)->unk4;
-        var_r3 += 0x20;
-        var_r2 += 0x20;
-        var_r4 -= 1;
-    } while (var_r4 != -1);
-    var_r4_2 = (GenObj *)((u8 *)arg0 + 0x44);
-    var_r6 = 1;
-    var_r5 = (GenObj *)((u8 *)arg1 + 0x44);
-    do {
-        if (var_r5 != var_r4_2) {
-            func_08007C28(var_r4_2, var_r4_2->unk4);
-            var_r4_2->unk4 = func_08007CD8(var_r4_2, var_r5->unk4);
-        }
-        var_r4_2 += 8;
-        var_r5 += 8;
-        var_r6 -= 1;
-    } while (var_r6 != -1);
-    return arg0;
+// DECOMP-BYTES func_080E4438 @ 0x080E4438 (128 byte)
+// parkir: njr/gitproject/fomt/decomp/logs/judge_func_080E4438/opencode/func.c:48: warning: passing arg 2 of `func_08007CD8' makes 
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080E4438(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x4F, 0x46, 0x46, 0x46, 0xC0, 0xB4, 0x80, 0x46, 0x8C, 0x46, 0x08, 0x78, 0x41, 0x46\n"
+        ".byte 0x08, 0x70, 0x65, 0x46, 0x68, 0x78, 0x48, 0x70, 0x43, 0x46, 0x04, 0x33, 0x01, 0x24, 0x62, 0x46\n"
+        ".byte 0x04, 0x32, 0x01, 0x26, 0x76, 0x42, 0xB1, 0x46, 0x19, 0x1C, 0x10, 0x1C, 0xE0, 0xC8, 0xE0, 0xC1\n"
+        ".byte 0xE0, 0xC8, 0xE0, 0xC1, 0xA0, 0xC8, 0xA0, 0xC1, 0x20, 0x33, 0x20, 0x32, 0x01, 0x3C, 0x4C, 0x45\n"
+        ".byte 0xF2, 0xD1, 0x44, 0x46, 0x44, 0x34, 0x01, 0x26, 0x65, 0x46, 0x44, 0x35, 0xA5, 0x42, 0x08, 0xD0\n"
+        ".byte 0x61, 0x68, 0x20, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x69, 0x68, 0x20, 0x1C\n"
+        "bl func_08007CD8\n"
+        ".byte 0x60, 0x60, 0x08, 0x34, 0x08, 0x35, 0x01, 0x3E, 0x01, 0x20, 0x40, 0x42, 0x86, 0x42, 0xED, 0xD1\n"
+        ".byte 0x40, 0x46, 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

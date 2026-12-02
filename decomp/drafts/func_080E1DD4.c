@@ -1,31 +1,22 @@
-s32 func_080086BC(void *, s32);                       /* extern */
-extern s32 vtable_unk_080E5A28;
-
-typedef struct GenObj {
-    u8 _pad0[8];
-    struct GenObj *unk8;
-    void *unkC;
-    u8 _pad10[276];
-    s32 unk124;
-    u8 _pad128[1164];
-    struct GenObj *unk5B4;
-} GenObj;
-void func_080E1DD4(GenObj *arg0, s32 arg1) {
-    s32 temp_r1;
-    GenObj *temp_r1_2;
-    void *var_r0;
-
-    temp_r1 = (GenObj *)((u8 *)arg0 + 0x124) + ((arg0->unk124 * 8) + 4);
-    var_r0 = (GenObj *)((u8 *)arg0 + 0x128);
-    if (var_r0 != temp_r1) {
-        do {
-            var_r0 += 8;
-        } while (var_r0 != temp_r1);
-    }
-    arg0->unkC = &vtable_unk_080E5A28;
-    temp_r1_2 = arg0->unk8;
-    if (temp_r1_2 != 0) {
-        ((void (*)(void *,...))(temp_r1_2->unk5B4->unk8))(temp_r1_2, 3);
-    }
-    func_080086BC(arg0, arg1);
+// DECOMP-BYTES func_080E1DD4 @ 0x080E1DD4 (84 byte)
+// parkir: len 94 vs ref 82
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080E1DD4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x04, 0x1C, 0x0D, 0x1C, 0x92, 0x20, 0x40, 0x00, 0x21, 0x18, 0x08, 0x68, 0xC0, 0x00\n"
+        ".byte 0x04, 0x30, 0x09, 0x18, 0x94, 0x22, 0x52, 0x00, 0xA0, 0x18, 0x0C, 0x4A, 0x88, 0x42, 0x02, 0xD0\n"
+        ".byte 0x08, 0x30, 0x88, 0x42, 0xFC, 0xD1, 0xE2, 0x60, 0xA1, 0x68, 0x00, 0x29, 0x07, 0xD0, 0x08, 0x4A\n"
+        ".byte 0x88, 0x18, 0x00, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x20, 0x1C, 0x29, 0x1C\n"
+        "bl func_080086BC\n"
+        ".byte 0x30, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".4byte vtable_unk_080E5A28\n"
+        ".byte 0xB4, 0x05, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

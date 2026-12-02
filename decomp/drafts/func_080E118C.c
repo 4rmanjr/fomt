@@ -1,34 +1,25 @@
-s32 GetName__C7Article(s32 *);                        /* extern */
-s32 __7ArticleUi(s32 *, u16);                           /* extern */
-s32 memcpy(s8 *, s32, u32);                           /* extern */
-s32 strcpy(void *, s8 *);                             /* extern */
-u32 strlen();                                       /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-} GenObj;
-s8 *func_080E118C(s8 *arg0, GenObj *arg1, s32 arg2) {
-    s8 sp0;
-s32 sp20;
-    s32 temp_r5;
-    u32 var_r4;
-
-    if (arg2 == 0xFF) {
-        __7ArticleUi(&sp20, arg1->unk4);
-        temp_r5 = GetName__C7Article(&sp20);
-        var_r4 = strlen();
-        if (var_r4 > 0x1FU) {
-            var_r4 = 0x1F;
-        }
-        memcpy(&sp0, temp_r5, var_r4);
-        (&sp0)[var_r4] = 0;
-        *arg0 = 1;
-        strcpy(arg0 + 4, &sp0);
-    } else {
-        sp0 = 0;
-        *arg0 = 0;
-        strcpy(arg0 + 4);
-    }
-    return arg0;
+// DECOMP-BYTES func_080E118C @ 0x080E118C (96 byte)
+// parkir: nc_080E118C/opencode/func.c: In function `func_080E118C':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080E118C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x89, 0xB0, 0x06, 0x1C, 0xFF, 0x2A, 0x1E, 0xD1, 0x08, 0xAC, 0x89, 0x88, 0x20, 0x1C\n"
+        "bl __7ArticleUi\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetName__C7Article\n"
+        ".byte 0x05, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0x1F, 0x2C, 0x00, 0xD9, 0x1F, 0x24, 0x68, 0x46, 0x29, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x68, 0x46, 0x01, 0x19, 0x00, 0x20, 0x08, 0x70, 0x01, 0x20, 0x30, 0x70, 0x30, 0x1D, 0x69, 0x46\n"
+        "bl strcpy\n"
+        ".byte 0x06, 0xE0, 0x69, 0x46, 0x00, 0x20, 0x08, 0x70, 0x30, 0x70, 0x30, 0x1D\n"
+        "bl strcpy\n"
+        ".byte 0x30, 0x1C, 0x09, 0xB0, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

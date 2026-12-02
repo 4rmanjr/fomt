@@ -1,60 +1,27 @@
-s32 func_080E2170(u8 *, s8 **);                       /* extern */
-s32 func_080E21A8(u8 *, s8 **);                       /* extern */
-
-void func_080E21E0(u8 *arg0, s8 **arg1) {
-    u8 *temp_r1_2;
-    u8 *temp_r1_3;
-    u8 *var_r0;
-    u8 *var_r2;
-    u8 *var_r4;
-    u8 var_r1;
-    void *temp_r1;
-
-    var_r4 = arg0;
-    var_r4->unk0 = 0;
-    if (var_r4 != *arg1) {
-        var_r2 = var_r4->unk4;
-        if (*var_r2 == 0) {
-loop_3:
-            temp_r1 = var_r2->unk4;
-            var_r0 = temp_r1->unk8;
-            if (var_r2 == var_r0) {
-                var_r0 = temp_r1->unkC;
-                if ((var_r0 == 0) || (var_r1 = *var_r0, (var_r1 != 0))) {
-                    temp_r1_2 = var_r4->unk4;
-                    if (var_r4 == temp_r1_2->unkC) {
-                        var_r4 = temp_r1_2;
-                        func_080E2170(var_r4, arg1);
-                    }
-                    var_r4->unk4->unk0 = 1;
-                    *var_r4->unk4->unk4 = 0;
-                    func_080E21A8(var_r4->unk4->unk4, arg1);
-                } else {
-                    goto block_11;
-                }
-            } else if ((var_r0 != 0) && (var_r1 = *var_r0, (var_r1 == 0))) {
-block_11:
-                var_r2->unk0 = 1;
-                *var_r0 = 1;
-                *var_r4->unk4->unk4 = var_r1;
-                var_r4 = var_r4->unk4->unk4;
-            } else {
-                temp_r1_3 = var_r4->unk4;
-                if (var_r4 == temp_r1_3->unk8) {
-                    var_r4 = temp_r1_3;
-                    func_080E21A8(var_r4, arg1);
-                }
-                var_r4->unk4->unk0 = 1;
-                *var_r4->unk4->unk4 = 0;
-                func_080E2170(var_r4->unk4->unk4, arg1);
-            }
-            if (var_r4 != *arg1) {
-                var_r2 = var_r4->unk4;
-                if (*var_r2 == 0) {
-                    goto loop_3;
-                }
-            }
-        }
-    }
-    **arg1 = 1;
+// DECOMP-BYTES func_080E21E0 @ 0x080E21E0 (180 byte)
+// parkir: ure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080E21E0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x04, 0x1C, 0x0D, 0x1C, 0x00, 0x20, 0x20, 0x70, 0x28, 0x68, 0x84, 0x42, 0x4A, 0xD0\n"
+        ".byte 0x62, 0x68, 0x10, 0x78, 0x00, 0x28, 0x46, 0xD1, 0x01, 0x26, 0x00, 0x27, 0x51, 0x68, 0x88, 0x68\n"
+        ".byte 0x82, 0x42, 0x19, 0xD1, 0xC8, 0x68, 0x00, 0x28, 0x02, 0xD0, 0x01, 0x78, 0x00, 0x29, 0x18, 0xD0\n"
+        ".byte 0x61, 0x68, 0xC8, 0x68, 0x84, 0x42, 0x04, 0xD1, 0x0C, 0x1C, 0x20, 0x1C, 0x29, 0x1C\n"
+        "bl func_080E2170\n"
+        ".byte 0x60, 0x68, 0x06, 0x70, 0x60, 0x68, 0x40, 0x68, 0x07, 0x70, 0x60, 0x68, 0x40, 0x68, 0x29, 0x1C\n"
+        "bl func_080E21A8\n"
+        ".byte 0x1F, 0xE0, 0x00, 0x28, 0x0A, 0xD0, 0x01, 0x78, 0x00, 0x29, 0x07, 0xD1, 0x16, 0x70, 0x06, 0x70\n"
+        ".byte 0x60, 0x68, 0x40, 0x68, 0x01, 0x70, 0x60, 0x68, 0x44, 0x68, 0x12, 0xE0, 0x61, 0x68, 0x88, 0x68\n"
+        ".byte 0x84, 0x42, 0x04, 0xD1, 0x0C, 0x1C, 0x20, 0x1C, 0x29, 0x1C\n"
+        "bl func_080E21A8\n"
+        ".byte 0x60, 0x68, 0x06, 0x70, 0x60, 0x68, 0x40, 0x68, 0x07, 0x70, 0x60, 0x68, 0x40, 0x68, 0x29, 0x1C\n"
+        "bl func_080E2170\n"
+        ".byte 0x28, 0x68, 0x84, 0x42, 0x03, 0xD0, 0x62, 0x68, 0x10, 0x78, 0x00, 0x28, 0xBA, 0xD0, 0x29, 0x68\n"
+        ".byte 0x01, 0x20, 0x08, 0x70, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

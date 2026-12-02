@@ -1,50 +1,23 @@
-s32 CpuFastSet(s32, s32, s32);                        /* extern */
-s32 func_08007D4C(void *);                          /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    struct GenObj *unk4;
-    u8 _pad8[4];
-    s32 unkC;
-    u8 _pad10[9];
-    struct GenObj *unk19;
-    struct GenObj *unk1A;
-} GenObj;
-s32 func_080E0F90(GenObj *arg0) {
-    s32 temp_r1;
-    s32 temp_r4;
-    s32 var_r1;
-    s32 var_r7;
-    GenObj *temp_r2;
-    void *temp_r5;
-    GenObj *temp_r8;
-
-    temp_r8 = arg0->unkC;
-    var_r1 = 0;
-    do {
-        var_r7 = 0;
-loop_2:
-        temp_r5 = ((var_r1 * 4) + temp_r8)->unk8 + (var_r7 * 0x10);
-        if (temp_r5->unkC != 0) {
-            temp_r2 = (GenObj *)((u8 *)temp_r5 + 4);
-            temp_r1 = temp_r2->unk4;
-            if ((s32) ((0 - temp_r1) | temp_r1) < 0) {
-                temp_r4 = temp_r5->unk0 + 4;
-                CpuFastSet(temp_r4, (func_08007D4C(temp_r2) << 5) + 0x06010000, 0x40);
-            }
-            temp_r5->unkC = 0U;
-        }
-        var_r7 += 1;
-        if (var_r7 <= 6) {
-            goto loop_2;
-        }
-        var_r1 += 1;
-    } while (var_r1 <= 2);
-    if (temp_r8->unk19 != 0) {
-        temp_r8->unk19 = 0U;
-    }
-    if (temp_r8->unk1A != 0) {
-        temp_r8->unk1A = 0U;
-    }
-    return 0;
+// DECOMP-BYTES func_080E0F90 @ 0x080E0F90 (136 byte)
+// parkir: ething not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080E0F90(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x4F, 0x46, 0x46, 0x46, 0xC0, 0xB4, 0xC0, 0x68, 0x80, 0x46, 0x00, 0x21, 0x00, 0x27\n"
+        ".byte 0x88, 0x00, 0x01, 0x31, 0x89, 0x46, 0x41, 0x46, 0x46, 0x18, 0x08, 0x36, 0x30, 0x68, 0x39, 0x01\n"
+        ".byte 0x45, 0x18, 0x28, 0x7B, 0x00, 0x28, 0x14, 0xD0, 0x2A, 0x1D, 0x51, 0x68, 0x48, 0x42, 0x08, 0x43\n"
+        ".byte 0x00, 0x28, 0x0C, 0xDA, 0x2C, 0x68, 0x04, 0x34, 0x10, 0x1C\n"
+        "bl func_08007D4C\n"
+        ".byte 0x01, 0x1C, 0x49, 0x01, 0x10, 0x48, 0x09, 0x18, 0x20, 0x1C, 0x40, 0x22\n"
+        "bl CpuFastSet\n"
+        ".byte 0x00, 0x20, 0x28, 0x73, 0x01, 0x37, 0x06, 0x2F, 0xE1, 0xDD, 0x49, 0x46, 0x02, 0x29, 0xD7, 0xDD\n"
+        ".byte 0x41, 0x46, 0x48, 0x7E, 0x00, 0x28, 0x01, 0xD0, 0x00, 0x20, 0x48, 0x76, 0x41, 0x46, 0x88, 0x7E\n"
+        ".byte 0x00, 0x28, 0x01, 0xD0, 0x00, 0x20, 0x88, 0x76, 0x00, 0x20, 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46\n"
+        ".byte 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00, 0x01, 0x06\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

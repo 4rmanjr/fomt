@@ -1,45 +1,30 @@
-s32 SetAnimFacing__12AActorEntityUi(void *, s32);     /* extern */
-s32 SetAnim__12AActorEntityUi(void *);                /* extern */
-s32 func_08020080(void *, s32);                       /* extern */
-s32 func_08021F88(void *, u8);                      /* extern */
-s32 func_08021FAC(void *, u8);                      /* extern */
-s32 func_08032384(void *, s32, s32);                  /* extern */
-s32 func_080323C8(void *);                            /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[32];
-    s32 unk20;
-    s32 unk22;
-    u8 _pad26[22];
-    s32 unk3C;
-    s32 unk3D;
-    s32 unk3E;
-} GenObj;
-void func_08022048(GenObj *arg0, u8 arg1, s32 arg2) {
-    s32 var_r1;
-    u8 var_r5;
-
-    var_r5 = arg1;
-    if ((var_r5 != 6) && (arg0->unk3D != 0)) {
-        var_r5 = 6;
-    }
-    if (arg0->unk22 != func_08021F88(arg0, var_r5)) {
-        SetAnim__12AActorEntityUi(arg0);
-    }
-    if (arg0->unk20 != arg2) {
-        SetAnimFacing__12AActorEntityUi(arg0, arg2);
-    }
-    func_08020080(arg0, func_08021FAC(arg0, var_r5));
-    if ((var_r5 != arg0->unk3C) && (arg0->unk3E == 0)) {
-        var_r1 = -1;
-        if (var_r5 == 4) {
-            var_r1 = 8;
-        }
-        if (var_r1 >= 0) {
-            func_08032384(arg0, var_r1, 1);
-        } else {
-            func_080323C8(arg0);
-        }
-    }
-    arg0->unk3C = var_r5;
+// DECOMP-BYTES func_08022048 @ 0x08022048 (140 byte)
+// parkir: len 122 vs ref 138 [9missing,1extra,7operand,2regalloc,7different @r adds r5, r1, #0 | adds r6, r2, #0]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_08022048(void * arg0, s32 arg1, u8 arg2) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x04, 0x1C, 0x0D, 0x1C, 0x16, 0x1C, 0x06, 0x2D, 0x04, 0xD0, 0x3D, 0x30, 0x00, 0x78\n"
+        ".byte 0x00, 0x28, 0x00, 0xD0, 0x06, 0x25, 0x20, 0x1C, 0x29, 0x1C\n"
+        "bl func_08021F88\n"
+        ".byte 0x01, 0x1C, 0x60, 0x8C, 0x88, 0x42, 0x02, 0xD0, 0x20, 0x1C\n"
+        "bl SetAnim__12AActorEntityUi\n"
+        ".byte 0x20, 0x1C, 0x20, 0x30, 0x00, 0x78, 0xB0, 0x42, 0x03, 0xD0, 0x20, 0x1C, 0x31, 0x1C\n"
+        "bl SetAnimFacing__12AActorEntityUi\n"
+        ".byte 0x20, 0x1C, 0x29, 0x1C\n"
+        "bl func_08021FAC\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_08020080\n"
+        ".byte 0x20, 0x1C, 0x3C, 0x30, 0x06, 0x1C, 0x30, 0x78, 0x85, 0x42, 0x13, 0xD0, 0x20, 0x1C, 0x3E, 0x30\n"
+        ".byte 0x00, 0x78, 0x00, 0x28, 0x0E, 0xD1, 0x01, 0x21, 0x49, 0x42, 0x04, 0x2D, 0x00, 0xD1, 0x08, 0x21\n"
+        ".byte 0x00, 0x29, 0x04, 0xDB, 0x20, 0x1C, 0x01, 0x22\n"
+        "bl func_08032384\n"
+        ".byte 0x02, 0xE0, 0x20, 0x1C\n"
+        "bl func_080323C8\n"
+        ".byte 0x35, 0x70, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

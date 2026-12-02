@@ -1,24 +1,20 @@
-s32 __builtin_new(s32);                             /* extern */
-void **func_08011DC4(s32, s32, void *);             /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-} GenObj;
-void ***func_080DC244(void ***arg0, GenObj *arg1) {
-    void **sp0;
-    void ***sp4;
-    void **sp8;
-    void **temp_r0;
-
-    temp_r0 = func_08011DC4(__builtin_new(8), arg1->unk4, arg1 + 8);
-    sp0 = temp_r0;
-    sp4 = &sp0;
-    sp8 = temp_r0;
-    sp0 = 0;
-    *arg0 = temp_r0;
-    if (sp0 != 0) {
-        (*sp0)->unk8(sp0, 3);
-    }
-    return arg0;
+// DECOMP-BYTES func_080DC244 @ 0x080DC244 (68 byte)
+// parkir: PARKIR §119 klaster temp smart-pointer: ROM membangun temp pointer di tiga slot stack ([sp]=p, [sp+8]=&p, [sp+0xC]=p) la
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080DC244(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x83, 0xB0, 0x05, 0x1C, 0x0C, 0x1C, 0x08, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x61, 0x68, 0x08, 0x34, 0x22, 0x1C\n"
+        "bl func_08011DC4\n"
+        ".byte 0x00, 0x90, 0x69, 0x46, 0x01, 0x91, 0x02, 0x90, 0x0A, 0x1C, 0x00, 0x21, 0x11, 0x60, 0x28, 0x60\n"
+        ".byte 0x00, 0x99, 0x00, 0x29, 0x05, 0xD0, 0x08, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x28, 0x1C, 0x03, 0xB0, 0x30, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

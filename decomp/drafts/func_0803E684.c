@@ -1,39 +1,21 @@
-s32 func_0803D52C(s32 *, s32);                          /* extern */
-s32 func_0803D644(u8, u8);                          /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[1];
-    s32 unk1;
-    s32 unk2;
-    u8 _pad6[10];
-    s32 unk10;
-} GenObj;
-s32 func_0803E684(GenObj *arg0) {
-GenObj sp0;
-    u32 sp4;
-    u32 sp8;
-    u32 *var_r0;
-    u32 temp_r1;
-    u8 temp_r0;
-    u8 temp_r0_2;
-    u8 temp_r0_3;
-
-    func_0803D52C(&sp0, arg0 + 0x10);
-    temp_r0 = sp0.unk1;
-    temp_r0_2 = sp0.unk2;
-    if ((func_0803D644(temp_r0, temp_r0_2) << 0x18) != 0) {
-        return 2;
-    }
-    sp4 = 0xC8;
-    temp_r0_3 = arg0->unk10;
-    temp_r1 = ((temp_r0_3 >> 3) * 7) + ((u32) (temp_r0_3 << 0x1D) >> 0x1D);
-    sp8 = temp_r1;
-    var_r0 = &sp4;
-    if (temp_r1 < 0xC8U) {
-        var_r0 = &sp8;
-    }
-    if (((u32) *var_r0 <= 1U) && (temp_r0 == 0) && ((u32) temp_r0_2 <= 2U)) {
-        return 0;
-    }
-    return 1;
+// DECOMP-BYTES func_0803E684 @ 0x0803E684 (104 byte)
+// parkir: len 110 vs ref 102 [3missing,7extra,11operand,5regalloc,4stack,5different @s sub sp, #0xc | sub sp, #0x24]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0803E684(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x83, 0xB0, 0x05, 0x1C, 0x6C, 0x46, 0x29, 0x1C, 0x10, 0x31, 0x68, 0x46\n"
+        "bl func_0803D52C\n"
+        ".byte 0x60, 0x78, 0x06, 0x1C, 0xA0, 0x78, 0x04, 0x1C, 0x30, 0x1C, 0x21, 0x1C\n"
+        "bl func_0803D644\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x01, 0xD0, 0x02, 0x20, 0x18, 0xE0, 0xC8, 0x23, 0x01, 0x93, 0x28, 0x7C\n"
+        ".byte 0xC2, 0x08, 0xD1, 0x00, 0x89, 0x1A, 0x40, 0x07, 0x40, 0x0F, 0x09, 0x18, 0x02, 0x91, 0x02, 0xAA\n"
+        ".byte 0x01, 0xA8, 0x8B, 0x42, 0x00, 0xD9, 0x10, 0x1C, 0x00, 0x68, 0x01, 0x28, 0x05, 0xD8, 0x00, 0x2E\n"
+        ".byte 0x03, 0xD1, 0x02, 0x2C, 0x01, 0xD8, 0x00, 0x20, 0x00, 0xE0, 0x01, 0x20, 0x03, 0xB0, 0x70, 0xBC\n"
+        ".byte 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

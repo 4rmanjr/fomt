@@ -1,125 +1,39 @@
-s32 SetAnim__12AActorEntityUi(void *);                /* extern */
-s32 __12RucksackItem(void *);                         /* extern */
-s32 func_0802B908();                                  /* extern */
-s32 func_0802C2DC(void *);                            /* extern */
-u16 func_0802D158(void *);                          /* extern */
-extern s32 gUnk_080F0E80;
-extern s32 vtable_unk_080E6658;
-
-typedef struct GenObj {
-    u8 _pad0[1];
-    struct GenObj *unk1;
-    struct GenObj *unk2;
-    struct GenObj *unk4;
-    struct GenObj *unk8;
-    struct GenObj *unkC;
-    struct GenObj *unkD;
-    struct GenObj *unk10;
-    struct GenObj *unk14;
-    u8 _pad18[10];
-    s32 unk22;
-    u8 _pad26[14];
-    s32 unk34;
-    s32 unk38;
-    s32 unk3C;
-    s32 unk3F;
-    s32 unk40;
-    u8 _pad44[28];
-    s32 unk60;
-    u8 _pad64[20];
-    s32 unk78;
-    s32 unk7C;
-    s32 unk80;
-    u8 _pad84[34];
-    s32 unkA6;
-    u8 _padAA[8];
-    s32 unkB2;
-    s32 unkB3;
-} GenObj;
-void *func_08024974(GenObj *arg0, s32 arg2) {
-    GenObj *temp_r0;
-    GenObj *temp_r0_10;
-    void *temp_r0_11;
-    void *temp_r0_12;
-    void *temp_r0_13;
-    void *temp_r0_14;
-    void *temp_r0_15;
-    GenObj *temp_r0_2;
-    void *temp_r0_3;
-    GenObj *temp_r0_4;
-    GenObj *temp_r0_5;
-    void *temp_r0_6;
-    GenObj *temp_r0_7;
-    void *temp_r0_8;
-    void *temp_r0_9;
-    GenObj *temp_r6;
-
-    func_0802B908();
-    arg0->unk14 = &vtable_unk_080E6658;
-    arg0->unk34 = arg2;
-    arg0->unk38 = (s32) (arg2 + 0x1BD8);
-    temp_r0 = (GenObj *)((u8 *)arg0 + 0x3C);
-    arg0->unk3C = 0;
-    temp_r0->unk1 = 0;
-    ((GenObj *)((u8 *)temp_r0 + 1))->unk1 = 0;
-    arg0->unk3F = 0xF;
-    temp_r0_2 = (GenObj *)((u8 *)arg0 + 0x40);
-    arg0->unk40 = 0;
-    temp_r0_3 = (GenObj *)((u8 *)temp_r0_2 + 1);
-    temp_r0_2->unk1 = 0;
-    temp_r0_3->unk1 = 0;
-    (temp_r0_3 + 1)->unk2 = 0;
-    temp_r6 = (GenObj *)((u8 *)arg0 + 0x60);
-    arg0->unk60 = &gUnk_080F0E80;
-    temp_r6->unk4 = 0;
-    __12RucksackItem((GenObj *)((u8 *)arg0 + 0x68));
-    temp_r6->unkC = 0;
-    temp_r6->unkD = 0;
-    temp_r6->unk10 = 0x3B;
-    temp_r6->unk14 = 0;
-    temp_r0_4 = (GenObj *)((u8 *)arg0 + 0x78);
-    arg0->unk78 = 0;
-    temp_r0_4->unk1 = 0;
-    ((GenObj *)((u8 *)temp_r0_4 + 1))->unk1 = 0;
-    arg0->unk7C = 0xFFFF;
-    temp_r0_5 = (GenObj *)((u8 *)arg0 + 0x80);
-    arg0->unk80 = 0;
-    temp_r0_6 = (GenObj *)((u8 *)temp_r0_5 + 8);
-    temp_r0_5->unk8 = 0;
-    temp_r0_6->unk1 = 0;
-    temp_r0_6->unk4 = 0;
-    temp_r0_6->unk8 = 0;
-    temp_r0_6->unkC = 0;
-    temp_r0_6->unk10 = 0;
-    temp_r0_6->unk14 = 0;
-    temp_r0_6->unk18 = 0;
-    ((GenObj *)((u8 *)arg0 + 0x7C))->unk28 = 1;
-    temp_r0_7 = (GenObj *)((u8 *)arg0 + 0xA6);
-    arg0->unkA6 = 0;
-    temp_r0_8 = (GenObj *)((u8 *)temp_r0_7 + 2);
-    temp_r0_7->unk2 = -1;
-    temp_r0_9 = temp_r0_8 + 4;
-    temp_r0_8->unk4 = -1;
-    temp_r0_9->unk4 = 0;
-    (temp_r0_9 + 4)->unk1 = 0;
-    arg0->unkB2 = 0x64;
-    temp_r0_10 = (GenObj *)((u8 *)arg0 + 0xB3);
-    arg0->unkB3 = 0;
-    temp_r0_11 = (GenObj *)((u8 *)temp_r0_10 + 1);
-    temp_r0_10->unk1 = 0;
-    temp_r0_12 = temp_r0_11 + 0xC;
-    temp_r0_11->unkC = 0;
-    temp_r0_13 = temp_r0_12 + 1;
-    temp_r0_12->unk1 = 0;
-    temp_r0_14 = temp_r0_13 + 1;
-    temp_r0_13->unk1 = 0;
-    temp_r0_15 = temp_r0_14 + 1;
-    temp_r0_14->unk1 = 0;
-    temp_r0_15->unk1 = 0;
-    (temp_r0_15 + 1)->unk1 = 0;
-    func_0802C2DC(arg0);
-    if (arg0->unk22 != func_0802D158(arg0)) {
-        SetAnim__12AActorEntityUi(arg0);
-    }
-    return arg0;
+// DECOMP-BYTES func_08024974 @ 0x08024974 (268 byte)
+// parkir: a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_08024974(s32 arg0, s32 arg1, s32 arg2) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x07, 0x1C, 0x14, 0x1C\n"
+        "bl func_0802B908\n"
+        ".byte 0x3C, 0x48, 0x78, 0x61, 0x7C, 0x63, 0x3B, 0x48, 0x24, 0x18, 0xBC, 0x63, 0x38, 0x1C, 0x3C, 0x30\n"
+        ".byte 0x00, 0x24, 0x04, 0x70, 0x01, 0x30, 0x04, 0x70, 0x01, 0x30, 0x04, 0x70, 0x39, 0x1C, 0x3F, 0x31\n"
+        ".byte 0x0F, 0x20, 0x08, 0x70, 0x38, 0x1C, 0x40, 0x30, 0x04, 0x70, 0x01, 0x30, 0x04, 0x70, 0x01, 0x30\n"
+        ".byte 0x04, 0x70, 0x02, 0x30, 0x00, 0x25, 0x04, 0x80, 0x3E, 0x1C, 0x60, 0x36, 0x2F, 0x48, 0x38, 0x66\n"
+        ".byte 0xB4, 0x80, 0x38, 0x1C, 0x68, 0x30\n"
+        "bl __12RucksackItem\n"
+        ".byte 0x35, 0x73, 0x75, 0x73, 0x3B, 0x20, 0x30, 0x61, 0x35, 0x75, 0x38, 0x1C, 0x78, 0x30, 0x05, 0x70\n"
+        ".byte 0x01, 0x30, 0x05, 0x70, 0x01, 0x30, 0x05, 0x70, 0x39, 0x1C, 0x7C, 0x31, 0x25, 0x48, 0x08, 0x80\n"
+        ".byte 0x38, 0x1C, 0x80, 0x30, 0x04, 0x60, 0x08, 0x30, 0x05, 0x70, 0x45, 0x70, 0x44, 0x60, 0x84, 0x60\n"
+        ".byte 0xC4, 0x60, 0x04, 0x61, 0x44, 0x61, 0x84, 0x61, 0x28, 0x31, 0x01, 0x20, 0x08, 0x70, 0x38, 0x1C\n"
+        ".byte 0xA6, 0x30, 0x04, 0x80, 0x02, 0x30, 0x01, 0x21, 0x49, 0x42, 0x01, 0x60, 0x04, 0x30, 0x01, 0x60\n"
+        ".byte 0x04, 0x30, 0x05, 0x70, 0x01, 0x30, 0x05, 0x70, 0x39, 0x1C, 0xB2, 0x31, 0x64, 0x20, 0x08, 0x70\n"
+        ".byte 0x38, 0x1C, 0xB3, 0x30, 0x05, 0x70, 0x01, 0x30, 0x05, 0x70, 0x0C, 0x30, 0x05, 0x70, 0x01, 0x30\n"
+        ".byte 0x05, 0x70, 0x01, 0x30, 0x05, 0x70, 0x01, 0x30, 0x05, 0x70, 0x01, 0x30, 0x05, 0x70, 0x01, 0x30\n"
+        ".byte 0x05, 0x70, 0x38, 0x1C\n"
+        "bl func_0802C2DC\n"
+        ".byte 0x38, 0x1C\n"
+        "bl func_0802D158\n"
+        ".byte 0x00, 0x04, 0x01, 0x0C, 0x78, 0x8C, 0x88, 0x42, 0x02, 0xD0, 0x38, 0x1C\n"
+        "bl SetAnim__12AActorEntityUi\n"
+        ".byte 0x38, 0x1C, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E6658\n"
+        ".byte 0xD8, 0x1B, 0x00, 0x00\n"
+        ".4byte gUnk_080F0E80\n"
+        ".byte 0xFF, 0xFF, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

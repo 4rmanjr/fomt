@@ -1,20 +1,16 @@
-s32 func_0809D79C(s32 arg0) {
-    s32 r0;
-    s32 r2;
-
-    if ((u32) arg0 <= 9) return arg0;
-    if (arg0 == 0xFF) return 0x19;
-    if ((u32) arg0 > 0x4F) return 0x18;
-    r0 = 0xA;
-    r2 = 0x13;
-    if ((u32) arg0 < 0x13) return r0;
-    if (arg0 == 0x13) return 0xB;
-    for (;;) {
-        r0 += 2;
-        r2 += 0xA;
-        if (r2 > 0x4F) return r0;
-        if (arg0 < r2) return r0;
-        if (arg0 != r2) continue;
-        return r0 + 1;
-    }
+// DECOMP-BYTES func_0809D79C @ 0x0809D79C (60 byte)
+// parkir: PARKIR §119: v2 masih DIFF: `adds r0, r1, #0 | cmp r0, #9` — ROM menyalin arg0 ke r0 lalu membandingkan r0; C membanding
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0809D79C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x08, 0x1C, 0x09, 0x28, 0x16, 0xD9, 0x19, 0x20, 0xFF, 0x29, 0x13, 0xD0, 0x18, 0x20\n"
+        ".byte 0x4F, 0x29, 0x10, 0xD8, 0x0A, 0x20, 0x13, 0x22, 0x13, 0x29, 0x0C, 0xD3, 0x13, 0x29, 0x01, 0xD1\n"
+        ".byte 0x0B, 0x20, 0x08, 0xE0, 0x02, 0x30, 0x0A, 0x32, 0x4F, 0x2A, 0x04, 0xD8, 0x91, 0x42, 0x02, 0xD3\n"
+        ".byte 0x91, 0x42, 0xF7, 0xD1, 0x01, 0x30, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

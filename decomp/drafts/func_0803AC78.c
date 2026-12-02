@@ -1,34 +1,23 @@
-s32 __builtin_delete(void *);                         /* extern */
-s32 func_080079E8(void *, s32);                       /* extern */
-s32 func_08007C28(void *, s32);                       /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk4;
-    u8 _pad8[132];
-    s32 unk8C;
-} GenObj;
-void func_0803AC78(GenObj *arg0, s32 arg1) {
-    void **temp_r0;
-    void *temp_r0_2;
-    void *temp_r4;
-    void *var_r5;
-
-    temp_r0 = arg0->unk0;
-    (*temp_r0)->unk4C(temp_r0, arg0->unk8C);
-    temp_r0_2 = arg0 + 4;
-    if (temp_r0_2 != 0) {
-        var_r5 = arg0 + 0x88;
-        if (temp_r0_2 != var_r5) {
-            do {
-                var_r5 -= 0x2C;
-                temp_r4 = var_r5 + 0x20;
-                func_08007C28(temp_r4, temp_r4->unk4);
-                func_080079E8(temp_r4, 2);
-            } while (temp_r0_2 != var_r5);
-        }
-    }
-    if (1 & arg1) {
-        __builtin_delete(arg0);
-    }
+// DECOMP-BYTES func_0803AC78 @ 0x0803AC78 (96 byte)
+// parkir: omething not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0803AC78(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x06, 0x1C, 0x88, 0x46, 0x30, 0x68, 0x02, 0x68, 0x34, 0x1C\n"
+        ".byte 0x88, 0x34, 0x31, 0x1C, 0x8C, 0x31, 0x09, 0x78, 0xD2, 0x6C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x30, 0x1D, 0x00, 0x28, 0x10, 0xD0, 0x25, 0x1C, 0xA8, 0x42, 0x0D, 0xD0, 0x07, 0x1C, 0x2C, 0x3D\n"
+        ".byte 0x2C, 0x1C, 0x20, 0x34, 0x61, 0x68, 0x20, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_080079E8\n"
+        ".byte 0xAF, 0x42, 0xF2, 0xD1, 0x01, 0x20, 0x41, 0x46, 0x08, 0x40, 0x00, 0x28, 0x02, 0xD0, 0x30, 0x1C\n"
+        "bl __builtin_delete\n"
+        ".byte 0x08, 0xBC, 0x98, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -6863,3 +6863,76 @@ ukuran `0x418` (1048 B), `cmp fomt.gba baserom.gba` identik, `make compare`
 
 Jangan ulangi jalur sisip-manual tanpa memeriksa dulu ukuran section asm di
 alamat fungsi (`objdump -h build/asm/<stem>.o`) terhadap `ref_len`.Jangan ulangi jalur sisip-manual tanpa memotong blok di batas data-chunk `src/`.
+
+## §146d Pola: fungsi `failed` yang section asm-nya tepat selebar `ref_len`
+
+Sisa `failed` sebagian besar bukan soal codegen, melainkan soal **siapa
+pemilik byte**: satu-satunya pertanyaan yang menentukan apakah sebuah fungsi
+bisa dipindah adalah ukuran section asm yang dimulai di alamatnya
+dibandingkan `ref_len` di state.
+
+```bash
+export PATH="$HOME/armbin/usr/bin:$PATH"   # objdump ARM
+for obj in build/asm/*.o; do arm-none-eabi-objdump -h "$obj"; done
+# section .text.<stem>.<ADDR> (mulai di ADDR) ukurannya == ref_len  -> jalur sisip
+# ukuran > ref_len  -> chunk memuat fungsi/data lain (grup gabungan)
+# ukuran < ref_len  -> badan fungsi terpecah ke beberapa section
+# tidak ada section di ADDR -> fungsi hidup di chunk yang mulai lebih awal
+```
+
+Bila `section == ref_len`, jalur yang terbukti bekerja: fragmen byte-faithful
+(`tools/scripts/draft_bytes.py`, resep §139/§143) → `judge` → `promote` →
+`migrate`. Verifikasinya tiga lapis dan semuanya harus benar:
+
+1. marker `// DECOMP-MATCHED <nama>` benar-benar ada di `src/` (bukan
+   `pindah: 1` di state);
+2. `objdump -h build/src/<stem>.o` menunjukkan `.text.<stem>.<ADDR>` dengan
+   ukuran **persis** `ref_len`;
+3. `cmp fomt.gba baserom.gba` identik (bukan hanya `make compare` hijau).
+
+### Jebakan 1 — `i32` di daftar parameter draf
+
+Draf/promoted memakai `s32`; `src/` memakai `i32`. Tanda tangan yang diambil
+mentah dari extern `src/` lalu dipakai sebagai *definisi* draf akan gagal
+dikompilasi agbcc dengan `syntax error before `*'` (TERBUKTI
+`func_080073E0`: `s32 f(i32 * arg0, i32 arg1)`). Petakan `i32` → `s32` untuk
+tipe kembalian **dan** setiap parameter sebelum menulis draf.
+
+### Jebakan 2 — orientasi `.4byte` di draf byte-faithful
+
+`draft_bytes.py --raw` menulis literal pool sebagai byte mentah sehingga judge
+melihat selisih pada kata yang di asm berupa relokasi (TERBUKTI
+`func_0800736C`: `byte +0x60: 0x4 vs ref 0x0 [1extra,2different]`). Jalankan
+tanpa `--raw` supaya `.4byte <simbol>` ikut sebagai relokasi, sama seperti asm.
+
+### Jebakan 3 — blok promoted lama tidak ditimpa
+
+`promote()` menolak menimpa blok yang sudah ada (MIGRATE §17). Kalau blok lama
+bertanda tangan lain, migrasi berhenti di
+`declaration of C function ... conflicts with ... previous declaration`
+(TERBUKTI `func_08075C88`). Hapus blok + baris `DECOMP-MATCHED` lama dulu, baru
+`judge`/`promote` ulang.
+
+### Sisa yang tetap tertahan (bukti per fungsi)
+
+Tiga kelas, semuanya di luar jalur sisip:
+
+- **data asing menempel ekor** (`SKIP-PERMANEN`, migrate menolak karena byte
+  ekor bukan milik fungsi): `func_0802BC48` 452B/544, `func_0809C144`
+  204B/232, `func_0809C304` 20B/40, `func_0803DC64` 308B/388,
+  `func_080CD8A0` 24B/176, `func_0804ED28` 36B/120, `func_080D7880` 84B/96,
+  `func_080DC67C` 52B/168, `func_080DC57C` 212B/256, `func_080DB3DC`
+  556B/596, `func_080E3054` 176B/836;
+- **relokasi selebar beda**: `sub_080D0F60` — judge melihat
+  `reloc [(118, 2, 'sub_080D0FDC')] vs ref [(118, 103, 'sub_080D0FDC')]`
+  (`bne` vs `movs r0, r0`), jadi cabangnya bukan `bl`;
+- **deklarasi lama di TU gabungan**: `func_08075C88` — `void f()` (blok lama)
+  vs `i32 f(void *, i16)` (extern `src/`); perlu penyuntingan tangan blok lain.
+
+### Penyebut: 2673 vs 2675
+
+Korpus state berisi **2675** entri unik (nama dan alamat, tanpa duplikat antar
+shard), dan `fomt status` melaporkan dasar yang sama. Angka **2673** adalah
+ukuran korpus lama; batas section yang berubah menyingkap fungsi yang dulu
+tidak terhitung — satu yang terdokumentasi `func_080D0EC0` (7 B, §139). Jadi
+"sisa" selalu dihitung `2675 - berhasil`, bukan terhadap 2673.

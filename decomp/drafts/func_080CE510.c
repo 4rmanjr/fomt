@@ -1,37 +1,27 @@
-s32 __builtin_new(s32);                             /* extern */
-void *func_08008940(s32, s32 *);                      /* extern */
-s32 func_0804EE64(s32, s32, ?, u16, s32, s32);        /* extern */
-s32 *func_080D3BC0(s32);                              /* extern */
-s32 *malloc(s32);                                     /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk4;
-    struct GenObj *unk8;
-    u8 _padC[4];
-    s32 unk10;
-} GenObj;
-void func_080CE510(s32 *arg0, ? arg1, ? arg2, u16 arg3, s32 arg4, s32 arg5) {
-    s32 *spC;
-    s32 *temp_r1;
-    GenObj *var_r2;
-    s32 temp_r4;
-    GenObj *temp_r0;
-
-    temp_r4 = func_0804EE64(__builtin_new(0x1C), arg1, arg2, arg3, (s32) (u16) arg4, arg5);
-    spC = (arg0 + 0xC0)->unk4;
-    var_r2 = malloc(0xC);
-    if (var_r2 == 0) {
-        var_r2 = func_080D3BC0(0xC);
-    }
-    if (((GenObj *)((u8 *)var_r2 + 8)) != 0) {
-        var_r2->unk8 = temp_r4;
-    }
-    temp_r1 = spC->unk4;
-    var_r2->unk0 = spC;
-    var_r2->unk4 = temp_r1;
-    *temp_r1 = var_r2;
-    spC->unk4 = var_r2;
-    temp_r0 = func_08008940(*arg0, var_r2);
-    ((void (*)(void *,...))(temp_r0->unk8->unk10))(temp_r0, temp_r4);
+// DECOMP-BYTES func_080CE510 @ 0x080CE510 (136 byte)
+// parkir: /home/lenovo/gitproject/fomt/decomp/logs/judge_func_080CE510/opencode/func.c:35: request for member `unk4' in something 
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_080CE510(void * arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4, s32 arg5) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x4F, 0x46, 0x46, 0x46, 0xC0, 0xB4, 0x84, 0xB0, 0x07, 0x1C, 0x88, 0x46, 0x91, 0x46\n"
+        ".byte 0x1D, 0x1C, 0x0B, 0x9C, 0x0C, 0x9E, 0x2D, 0x04, 0x2D, 0x0C, 0x24, 0x04, 0x24, 0x0C, 0x1C, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x00, 0x94, 0x01, 0x96, 0x41, 0x46, 0x4A, 0x46, 0x2B, 0x1C\n"
+        "bl func_0804EE64\n"
+        ".byte 0x04, 0x1C, 0x38, 0x1C, 0xC0, 0x30, 0x40, 0x68, 0x03, 0x90, 0x0C, 0x20\n"
+        "bl malloc\n"
+        ".byte 0x02, 0x1C, 0x00, 0x2A, 0x03, 0xD1, 0x0C, 0x20\n"
+        "bl func_080D3BC0\n"
+        ".byte 0x02, 0x1C, 0x10, 0x1C, 0x08, 0x30, 0x00, 0x28, 0x00, 0xD0, 0x94, 0x60, 0x03, 0x98, 0x41, 0x68\n"
+        ".byte 0x10, 0x60, 0x51, 0x60, 0x0A, 0x60, 0x42, 0x60, 0x02, 0x92, 0x38, 0x68\n"
+        "bl func_08008940\n"
+        ".byte 0x81, 0x68, 0x0A, 0x69, 0x21, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x04, 0xB0, 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

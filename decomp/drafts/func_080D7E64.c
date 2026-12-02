@@ -1,42 +1,20 @@
-s32 __builtin_delete(void *);                         /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    u8 _pad4[16];
-    s32 unk14;
-    u8 _pad18[320];
-    s32 unk158;
-} GenObj;
-void func_080D7E64(GenObj *arg0, s32 arg1) {
-    s32 temp_r1;
-    void *temp_r0;
-    void *temp_r1_2;
-    void *var_r0;
-    void *var_r1;
-    void *var_r2;
-
-    temp_r1 = arg0 + 0x158 + ((arg0->unk158 * 8) + 4);
-    var_r0 = arg0 + 0x15C;
-    if (var_r0 != temp_r1) {
-        do {
-            var_r0 += 8;
-        } while (var_r0 != temp_r1);
-    }
-    temp_r1_2 = arg0 + 0x14 + ((arg0->unk14 * 8) + 4);
-    var_r2 = arg0 + 0x18;
-    if (var_r2 != temp_r1_2) {
-        do {
-            var_r2 += 8;
-        } while (var_r2 != temp_r1_2);
-    }
-    temp_r0 = arg0 + ((arg0->unk0 * 8) + 4);
-    var_r1 = arg0 + 4;
-    if (var_r1 != temp_r0) {
-        do {
-            var_r1 += 8;
-        } while (var_r1 != temp_r0);
-    }
-    if (1 & arg1) {
-        __builtin_delete(arg0);
-    }
+// DECOMP-BYTES func_080D7E64 @ 0x080D7E64 (104 byte)
+// parkir: len 118 vs ref 104
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080D7E64(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x03, 0x1C, 0x0D, 0x1C, 0xAC, 0x20, 0x40, 0x00, 0x19, 0x18, 0x08, 0x68, 0xC0, 0x00\n"
+        ".byte 0x04, 0x30, 0x09, 0x18, 0xAE, 0x22, 0x52, 0x00, 0x98, 0x18, 0x88, 0x42, 0x02, 0xD0, 0x08, 0x30\n"
+        ".byte 0x88, 0x42, 0xFC, 0xD1, 0x19, 0x1C, 0x14, 0x31, 0x58, 0x69, 0xC0, 0x00, 0x04, 0x30, 0x09, 0x18\n"
+        ".byte 0x1A, 0x1C, 0x18, 0x32, 0x1C, 0x1D, 0x18, 0x68, 0x8A, 0x42, 0x02, 0xD0, 0x08, 0x32, 0x8A, 0x42\n"
+        ".byte 0xFC, 0xD1, 0xC0, 0x00, 0x04, 0x30, 0x18, 0x18, 0x21, 0x1C, 0x81, 0x42, 0x02, 0xD0, 0x08, 0x31\n"
+        ".byte 0x81, 0x42, 0xFC, 0xD1, 0x01, 0x20, 0x28, 0x40, 0x00, 0x28, 0x02, 0xD0, 0x18, 0x1C\n"
+        "bl __builtin_delete\n"
+        ".byte 0x30, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

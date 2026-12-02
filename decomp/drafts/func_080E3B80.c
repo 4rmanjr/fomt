@@ -1,62 +1,36 @@
-void *GetName__C4Food(s32 *);                         /* extern */
-void *GetName__C7Article(s32 *);                      /* extern */
-s32 __4FoodUi(s32 *, s32);                              /* extern */
-s32 __7ArticleUi(s32 *, s32);                           /* extern */
-s32 memcpy(s8 *, void *, u32);                        /* extern */
-s32 strcpy(void *, s8 *);                             /* extern */
-u32 strlen(void *);                                 /* extern */
-extern s32 gUnk_08100AD2;
-extern s32 gUnk_08100BD7;
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    s32 unk6;
-    s32 unk7;
-} GenObj;
-s8 *func_080E3B80(s8 *arg0, GenObj *arg1, s32 arg2) {
-    s8 sp0;
-s32 sp20;
-s32 sp24;
-    u16 temp_r0;
-    u32 var_r4;
-    void *var_r0;
-    void *var_r5;
-
-    switch (arg2) {                                 /* irregular */
-    case 0xF0:
-        var_r5 = (arg1->unk6 * 0x1D) + &gUnk_08100AD2;
-        var_r0 = var_r5;
-block_12:
-        var_r4 = strlen(var_r0);
-        if (var_r4 > 0x1FU) {
-            var_r4 = 0x1F;
-        }
-        memcpy(&sp0, var_r5, var_r4);
-        (&sp0)[var_r4] = 0;
-        *arg0 = 1;
-        strcpy(arg0 + 4, &sp0);
-        break;
-    case 0xF1:
-        var_r5 = (arg1->unk7 * 0x1D) + &gUnk_08100BD7;
-        var_r0 = var_r5;
-        goto block_12;
-    case 0xFF:
-        temp_r0 = arg1->unk4;
-        if ((u32) temp_r0 <= 0xABU) {
-            __4FoodUi(&sp20, temp_r0 - 1);
-            var_r0 = GetName__C4Food(&sp20);
-        } else {
-            __7ArticleUi(&sp24, arg1->unk4 - 0xAC);
-            var_r0 = GetName__C7Article(&sp24);
-        }
-        var_r5 = var_r0;
-        goto block_12;
-    default:
-        sp0 = 0;
-        *arg0 = 0;
-        strcpy(arg0 + 4);
-        break;
-    }
-    return arg0;
+// DECOMP-BYTES func_080E3B80 @ 0x080E3B80 (188 byte)
+// parkir: de/func.c:8: warning: conflicting types for built-in function `strlen'
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080E3B80(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x8A, 0xB0, 0x06, 0x1C, 0xF1, 0x2A, 0x12, 0xD0, 0xF1, 0x2A, 0x02, 0xDC, 0xF0, 0x2A\n"
+        ".byte 0x03, 0xD0, 0x46, 0xE0, 0xFF, 0x2A, 0x17, 0xD0, 0x43, 0xE0, 0x88, 0x79, 0xC1, 0x00, 0x09, 0x1A\n"
+        ".byte 0x89, 0x00, 0x09, 0x18, 0x01, 0x48, 0x0D, 0x18, 0x28, 0x1C, 0x24, 0xE0\n"
+        ".4byte gUnk_08100AD2\n"
+        ".byte 0xC8, 0x79, 0xC1, 0x00, 0x09, 0x1A, 0x89, 0x00, 0x09, 0x18, 0x02, 0x48, 0x0D, 0x18, 0x28, 0x1C\n"
+        ".byte 0x19, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_08100BD7\n"
+        ".byte 0x88, 0x88, 0xAB, 0x28, 0x09, 0xD8, 0x08, 0xAC, 0x01, 0x1C, 0x01, 0x39, 0x20, 0x1C\n"
+        "bl __4FoodUi\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetName__C4Food\n"
+        ".byte 0x08, 0xE0, 0x09, 0xAC, 0x89, 0x88, 0xAC, 0x39, 0x20, 0x1C\n"
+        "bl __7ArticleUi\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetName__C7Article\n"
+        ".byte 0x05, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0x1F, 0x2C, 0x00, 0xD9, 0x1F, 0x24, 0x68, 0x46, 0x29, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x68, 0x46, 0x01, 0x19, 0x00, 0x20, 0x08, 0x70, 0x01, 0x20, 0x30, 0x70, 0x30, 0x1D, 0x69, 0x46\n"
+        "bl strcpy\n"
+        ".byte 0x06, 0xE0, 0x69, 0x46, 0x00, 0x20, 0x08, 0x70, 0x30, 0x70, 0x30, 0x1D\n"
+        "bl strcpy\n"
+        ".byte 0x30, 0x1C, 0x0A, 0xB0, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

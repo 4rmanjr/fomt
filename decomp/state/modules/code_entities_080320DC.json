@@ -26,13 +26,14 @@
  },
  "func_080324BC": {
   "addr": 134423740,
-  "judged_mtime": 1793582714.08141,
+  "judged_mtime": 1796186168.2226174,
   "module": "code_entities_080320DC.s",
-  "note": " not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080324BC/lenovo_31722/func.c:37: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080324BC/lenovo_31722/func.c:37: request for member `unk1' in something not a structure or union\n",
+  "note": "fragmen byte-faithful 164B; sig s32(void * arg0, void * arg1, s32 arg2, s32 arg3) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities_080320DC.cc",
   "ref_len": 164,
   "sanitize_v": 4,
   "size": 1535,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08032560": {

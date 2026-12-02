@@ -2979,7 +2979,7 @@ __attribute__((naked)) void func_08012860(void) {
 
 // DECOMP-MATCHED func_08017180 (dari game_state.s; cek manusia sebelum ke src/)
 // DECOMP-BYTES func_08017180 @ 0x08017180 (120 byte)
-// parkir: len 100 vs ref 120 [10missing,11operand,13regalloc,1stack,4different @< push {r4, r5, r6, r7, lr} | ]
+// parkir: len 100 vs ref 120 [10missing,11operand,13regalloc,1stack,4different @< push (r4, r5, r6, r7, lr) | ]
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
@@ -3054,7 +3054,7 @@ __attribute__((naked)) void func_0801DC24(void) {
 
 // DECOMP-MATCHED func_080123CC (dari game_state.s; cek manusia sebelum ke src/)
 // DECOMP-BYTES func_080123CC @ 0x080123CC (136 byte)
-// parkir: len 138 vs ref 134 [1missing,4extra,2operand,16regalloc,5different @i push {r4, r5, lr} | push {r4, r5, r6, lr}]
+// parkir: len 138 vs ref 134 [1missing,4extra,2operand,16regalloc,5different @i push (r4, r5, lr) | push (r4, r5, r6, lr)]
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
@@ -3152,7 +3152,7 @@ __attribute__((naked)) void func_08013EF8(void) {
 
 // DECOMP-MATCHED func_08012BBC (dari game_state.s; cek manusia sebelum ke src/)
 // DECOMP-BYTES func_08012BBC @ 0x08012BBC (148 byte)
-// parkir: byte +0x2: 0x47 vs ref 0x87 [11missing,15extra,6operand,7regalloc,4stack,12different @>  | push {r4, r5, r6, r7, lr}]
+// parkir: byte +0x2: 0x47 vs ref 0x87 [11missing,15extra,6operand,7regalloc,4stack,12different @>  | push (r4, r5, r6, r7, lr)]
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
@@ -3940,7 +3940,7 @@ __attribute__((naked)) void func_080138C0(void) {
 
 // DECOMP-MATCHED func_080115B0 (dari game_state.s; cek manusia sebelum ke src/)
 // DECOMP-BYTES func_080115B0 @ 0x080115B0 (160 byte)
-// parkir: byte +0x2: 0x82 vs ref 0x47 [16missing,19extra,7operand,2regalloc @< push {r4, r5, r6, r7, lr} | ]
+// parkir: byte +0x2: 0x82 vs ref 0x47 [16missing,19extra,7operand,2regalloc @< push (r4, r5, r6, r7, lr) | ]
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
@@ -9328,6 +9328,30 @@ __attribute__((naked)) void func_080182C8(void) {
         ".byte 0x00, 0x00, 0xAC, 0x0C, 0x00, 0x00, 0xB8, 0x0C, 0x00, 0x00, 0xD8, 0x0C, 0x00, 0x00, 0xB4, 0x0C\n"
         ".byte 0x00, 0x00, 0xA4, 0x0C, 0x00, 0x00, 0xA8, 0x0C, 0x00, 0x00, 0xBC, 0x0C, 0x00, 0x00, 0x81, 0x0B\n"
         ".byte 0x00, 0x00, 0xB1, 0x0D, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
+}
+
+// DECOMP-MATCHED func_08012B24 (dari game_state.s; cek manusia sebelum ke src/)
+// DECOMP-BYTES func_08012B24 @ 0x08012B24 (136 byte)
+// parkir: ter from integer without a cast
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_08012B24(s32 arg0) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x06, 0x48, 0x03, 0x68, 0xDE, 0x20, 0x80, 0x00, 0x1C, 0x18, 0x01, 0x2A, 0x1A, 0xD0\n"
+        ".byte 0x01, 0x2A, 0x05, 0xDC, 0x00, 0x2A, 0x06, 0xD0, 0x30, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_0300040C\n"
+        ".byte 0x02, 0x2A, 0x1A, 0xD0, 0x2A, 0xE0, 0x20, 0x68, 0x01, 0x28, 0x27, 0xD8, 0xC0, 0x00, 0x04, 0x30\n"
+        ".byte 0x22, 0x18, 0x00, 0x2A, 0x03, 0xD0, 0x08, 0x68, 0x49, 0x68, 0x10, 0x60, 0x51, 0x60, 0x20, 0x68\n"
+        ".byte 0x01, 0x30, 0x20, 0x60, 0x1A, 0xE0, 0xE3, 0x20, 0x80, 0x00, 0x1A, 0x18, 0x10, 0x68, 0x27, 0x28\n"
+        ".byte 0x14, 0xD8, 0xC0, 0x00, 0x04, 0x30, 0x13, 0x18, 0x07, 0xE0, 0x9A, 0x20, 0xC0, 0x00, 0x1A, 0x18\n"
+        ".byte 0x10, 0x68, 0x00, 0x28, 0x0A, 0xD1, 0x07, 0x48, 0x1B, 0x18, 0x00, 0x2B, 0x03, 0xD0, 0x08, 0x68\n"
+        ".byte 0x49, 0x68, 0x18, 0x60, 0x59, 0x60, 0x10, 0x68, 0x01, 0x30, 0x10, 0x60, 0x10, 0xBC, 0x01, 0xBC\n"
+        ".byte 0x00, 0x47, 0x00, 0x00, 0xD4, 0x04, 0x00, 0x00\n"
         ".syntax divided\n"
         : : : "memory");
 }

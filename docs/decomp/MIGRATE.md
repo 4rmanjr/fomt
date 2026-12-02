@@ -1732,3 +1732,12 @@ Aturan:
 Hasil terukur (489 blok, K=8, satu mesin): 422 masuk `src/` terverifikasi,
 32 SKIP permanen (25 grup gabungan, 3 data asing ekor, 4 sudah-di-src),
 35 gagal sisip kelas §146. Waktu ~52 menit vs ~5 jam jalur per-fungsi.
+
+## Jebakan audit: `// parkir:` dengan kurung tak seimbang
+
+`audit_consistency.py` menghitung kurung `{`/`}` di blok promoted. Catatan
+`// parkir: ... push {r4, r5, r6, lr} | push {r4, r5, r6,` yang terpotong
+100 karakter meninggalkan `{` tanpa pasangan → "Blok kurung tidak seimbang
+(MASALAH)". Bila blok semacam itu ikut ter-`promote`, netralkan kurung di
+baris komentar itu (`{`→`(`, `}`→`)`); komentar tidak memengaruhi byte ROM,
+jadi `make compare` tetap hijau dan audit kembali 0.

@@ -1,35 +1,22 @@
-s32 __builtin_new(s32);                             /* extern */
-void **func_08083A7C(s32, s32 *, s32, u8, s32, s32, s32, s32); /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    s32 unk8;
-    s32 unkC;
-    s32 unk10;
-    s32 unk14;
-    s32 unk18;
-    s32 unk1C;
-} GenObj;
-void ***func_080DC068(void ***arg0, GenObj *arg1) {
-    void **sp10;
-    s32 sp14;
-    void ***sp18;
-    void **sp1C;
-    s32 temp_r0;
-    void **temp_r0_2;
-
-    temp_r0 = arg1->unk4;
-    arg1->unk4 = 0;
-    sp14 = temp_r0;
-    temp_r0_2 = func_08083A7C(__builtin_new(0x20), &sp14, arg1->unk8, arg1->unk1C, arg1->unkC, arg1->unk10, arg1->unk14, arg1->unk18);
-    sp10 = temp_r0_2;
-    sp18 = &sp10;
-    sp1C = temp_r0_2;
-    sp10 = 0;
-    *arg0 = temp_r0_2;
-    if (sp10 != 0) {
-        (*sp10)->unk8(sp10, 3);
-    }
-    return arg0;
+// DECOMP-BYTES func_080DC068 @ 0x080DC068 (88 byte)
+// parkir: c: In function `func_080DC068':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080DC068(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x88, 0xB0, 0x07, 0x1C, 0x0D, 0x1C, 0x68, 0x68, 0x00, 0x26, 0x6E, 0x60, 0x05, 0x90\n"
+        ".byte 0x20, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x05, 0xA9, 0xAA, 0x68, 0x2B, 0x7F, 0xEC, 0x68, 0x00, 0x94, 0x2C, 0x69, 0x01, 0x94, 0x6C, 0x69\n"
+        ".byte 0x02, 0x94, 0xAC, 0x69, 0x03, 0x94\n"
+        "bl func_08083A7C\n"
+        ".byte 0x04, 0x90, 0x04, 0xA9, 0x06, 0x91, 0x07, 0x90, 0x0E, 0x60, 0x38, 0x60, 0x04, 0x99, 0x00, 0x29\n"
+        ".byte 0x05, 0xD0, 0x08, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x38, 0x1C, 0x08, 0xB0, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

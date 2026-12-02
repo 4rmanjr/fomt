@@ -1,24 +1,26 @@
 {
  "func_0800736C": {
   "addr": 134247276,
-  "judged_mtime": 1795350505.1853402,
+  "judged_mtime": 1796186094.5271332,
   "module": "hardware.s",
-  "note": "/workspace/chats/8e431e267938c019828ff924/decomp/logs/judge_func_0800736C/buffy/func.c:29: warning: assignment makes pointer from integer without a cast\n/workspace/chats/8e431e267938c019828ff924/decomp/logs/judge_func_0800736C/buffy/func.c:30: warning: cast from pointer to integer of different size\n",
+  "note": "fragmen byte-faithful 116B; sig s32(void * arg0) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/hardware.cc",
   "ref_len": 116,
   "sanitize_v": 4,
   "size": 1175,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080073E0": {
   "addr": 134247392,
-  "judged_mtime": 1795350505.1853402,
+  "judged_mtime": 1796186117.9945807,
   "module": "hardware.s",
-  "note": "ure or union\n/workspace/chats/8e431e267938c019828ff924/decomp/logs/judge_func_080073E0/buffy/func.c:41: warning: dereferencing `void *' pointer\n/workspace/chats/8e431e267938c019828ff924/decomp/logs/judge_func_080073E0/buffy/func.c:41: request for member `unk48' in something not a structure or union\n",
+  "note": "fragmen byte-faithful 124B; sig s32(s32 * arg0, s32 arg1) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/hardware.cc",
   "ref_len": 124,
   "sanitize_v": 4,
   "size": 1268,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0800745C": {

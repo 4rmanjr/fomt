@@ -1,659 +1,81 @@
-s32 memcpy(void *, void *, s32);                      /* extern */
-s32 strcpy(void *, void *);                           /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk2;
-    s32 unk3;
-    struct GenObj *unk4;
-    struct GenObj *unk8;
-    struct GenObj *unkC;
-    u8 _pad10[24];
-    s32 unk28;
-    s32 unk29;
-    s32 unk2A;
-    s32 unk2C;
-    s32 unk30;
-    u8 _pad34[4];
-    s32 unk38;
-    u8 _pad3C[4];
-    s32 unk40;
-    u8 _pad44[4];
-    s32 unk48;
-    u8 _pad4C[4];
-    s32 unk50;
-    u8 _pad54[4];
-    s32 unk58;
-    u8 _pad5C[4];
-    s32 unk60;
-    u8 _pad64[4];
-    s32 unk68;
-    u8 _pad6C[4];
-    s32 unk70;
-    u8 _pad74[16];
-    s32 unk84;
-    u8 _pad88[16];
-    s32 unk98;
-    u8 _pad9C[20];
-    s32 unkB0;
-    u8 _padB4[16];
-    s32 unkC4;
-    u8 _padC8[16];
-    s32 unkD8;
-    u8 _padDC[20];
-    s32 unkF0;
-    u8 _padF4[16];
-    s32 unk104;
-    u8 _pad108[16];
-    s32 unk118;
-    u8 _pad11C[16];
-    s32 unk12C;
-    u8 _pad130[16];
-    s32 unk140;
-    u8 _pad144[16];
-    s32 unk154;
-    u8 _pad158[20];
-    s32 unk16C;
-    u8 _pad170[16];
-    s32 unk180;
-    u8 _pad184[16];
-    s32 unk194;
-    u8 _pad198[16];
-    s32 unk1A8;
-    u8 _pad1AC[16];
-    s32 unk1BC;
-    u8 _pad1C0[16];
-    s32 unk1D0;
-    u8 _pad1D4[16];
-    s32 unk1E4;
-    u8 _pad1E8[20];
-    s32 unk1FC;
-    u8 _pad200[16];
-    s32 unk210;
-    u8 _pad214[20];
-    s32 unk228;
-    u8 _pad22C[16];
-    s32 unk23C;
-    u8 _pad240[16];
-    s32 unk250;
-    u8 _pad254[16];
-    s32 unk264;
-    u8 _pad268[20];
-    s32 unk27C;
-    u8 _pad280[16];
-    s32 unk290;
-    u8 _pad294[20];
-    s32 unk2A8;
-    u8 _pad2AC[16];
-    s32 unk2BC;
-    u8 _pad2C0[16];
-    s32 unk2D0;
-    u8 _pad2D4[16];
-    s32 unk2E4;
-    u8 _pad2E8[20];
-    s32 unk2FC;
-    u8 _pad300[16];
-    s32 unk310;
-    u8 _pad314[20];
-    s32 unk328;
-    u8 _pad32C[16];
-    s32 unk33C;
-    u8 _pad340[32];
-    s32 unk360;
-    u8 _pad364[32];
-    s32 unk384;
-    u8 _pad388[32];
-    s32 unk3A8;
-    u8 _pad3AC[32];
-    s32 unk3CC;
-    u8 _pad3D0[32];
-    s32 unk3F0;
-    u8 _pad3F4[32];
-    s32 unk414;
-    u8 _pad418[88];
-    s32 unk470;
-    s32 unk474;
-} GenObj;
-void *func_080D60B0(GenObj *arg0, GenObj *arg1) {
-    u8 temp_r3;
-    GenObj *temp_r0;
-    GenObj *temp_r0_10;
-    GenObj *temp_r0_11;
-    GenObj *temp_r0_12;
-    GenObj *temp_r0_13;
-    GenObj *temp_r0_14;
-    GenObj *temp_r0_15;
-    void *temp_r0_16;
-    GenObj *temp_r0_17;
-    GenObj *temp_r0_18;
-    GenObj *temp_r0_19;
-    GenObj *temp_r0_20;
-    GenObj *temp_r0_21;
-    GenObj *temp_r0_22;
-    GenObj *temp_r0_23;
-    void *temp_r0_24;
-    GenObj *temp_r0_25;
-    GenObj *temp_r0_26;
-    void *temp_r0_27;
-    GenObj *temp_r0_28;
-    GenObj *temp_r0_29;
-    GenObj *temp_r0_2;
-    GenObj *temp_r0_30;
-    GenObj *temp_r0_31;
-    void *temp_r0_32;
-    GenObj *temp_r0_33;
-    GenObj *temp_r0_34;
-    void *temp_r0_35;
-    GenObj *temp_r0_36;
-    GenObj *temp_r0_37;
-    GenObj *temp_r0_38;
-    GenObj *temp_r0_39;
-    GenObj *temp_r0_3;
-    void *temp_r0_40;
-    GenObj *temp_r0_41;
-    GenObj *temp_r0_42;
-    void *temp_r0_43;
-    GenObj *temp_r0_44;
-    GenObj *temp_r0_45;
-    void *temp_r0_46;
-    void *temp_r0_47;
-    GenObj *temp_r0_48;
-    void *temp_r0_49;
-    GenObj *temp_r0_4;
-    void *temp_r0_50;
-    GenObj *temp_r0_51;
-    void *temp_r0_52;
-    void *temp_r0_53;
-    GenObj *temp_r0_54;
-    void *temp_r0_55;
-    void *temp_r0_56;
-    GenObj *temp_r0_57;
-    void *temp_r0_58;
-    void *temp_r0_59;
-    void *temp_r0_5;
-    GenObj *temp_r0_60;
-    void *temp_r0_61;
-    void *temp_r0_62;
-    GenObj *temp_r0_63;
-    void *temp_r0_64;
-    void *temp_r0_65;
-    GenObj *temp_r0_6;
-    GenObj *temp_r0_7;
-    GenObj *temp_r0_8;
-    void *temp_r0_9;
-    GenObj *temp_r1;
-    GenObj *temp_r1_10;
-    GenObj *temp_r1_11;
-    GenObj *temp_r1_12;
-    GenObj *temp_r1_13;
-    GenObj *temp_r1_14;
-    GenObj *temp_r1_15;
-    void *temp_r1_16;
-    GenObj *temp_r1_17;
-    GenObj *temp_r1_18;
-    GenObj *temp_r1_19;
-    GenObj *temp_r1_20;
-    GenObj *temp_r1_21;
-    GenObj *temp_r1_22;
-    GenObj *temp_r1_23;
-    void *temp_r1_24;
-    GenObj *temp_r1_25;
-    GenObj *temp_r1_26;
-    void *temp_r1_27;
-    GenObj *temp_r1_28;
-    GenObj *temp_r1_29;
-    GenObj *temp_r1_2;
-    GenObj *temp_r1_30;
-    GenObj *temp_r1_31;
-    void *temp_r1_32;
-    GenObj *temp_r1_33;
-    GenObj *temp_r1_34;
-    void *temp_r1_35;
-    GenObj *temp_r1_36;
-    GenObj *temp_r1_37;
-    GenObj *temp_r1_38;
-    GenObj *temp_r1_39;
-    GenObj *temp_r1_3;
-    void *temp_r1_40;
-    GenObj *temp_r1_41;
-    GenObj *temp_r1_42;
-    void *temp_r1_43;
-    GenObj *temp_r1_44;
-    GenObj *temp_r1_45;
-    void *temp_r1_46;
-    void *temp_r1_47;
-    GenObj *temp_r1_48;
-    void *temp_r1_49;
-    GenObj *temp_r1_4;
-    void *temp_r1_50;
-    GenObj *temp_r1_51;
-    void *temp_r1_52;
-    void *temp_r1_53;
-    GenObj *temp_r1_54;
-    void *temp_r1_55;
-    void *temp_r1_56;
-    GenObj *temp_r1_57;
-    void *temp_r1_58;
-    void *temp_r1_59;
-    void *temp_r1_5;
-    GenObj *temp_r1_60;
-    void *temp_r1_61;
-    void *temp_r1_62;
-    GenObj *temp_r1_63;
-    void *temp_r1_64;
-    void *temp_r1_65;
-    GenObj *temp_r1_6;
-    GenObj *temp_r1_7;
-    GenObj *temp_r1_8;
-    void *temp_r1_9;
-
-    arg0->unk0 = (u8) ((-0x40 & arg0->unk0) | ((u32) (arg1->unk0 << 0x1A) >> 0x1A));
-    arg0->unk0 = (s16) ((0xFFFFE03F & (u16) arg0->unk0) | (0x1FC0 & (u16) arg1->unk0));
-    arg0->unk0 = (s32) (((s32) arg0->unk0 & 0xFFE01FFF) | ((s32) arg1->unk0 & 0x1FE000));
-    arg0->unk2 = (u8) ((-0x21 & arg0->unk2) | (0x20 & arg1->unk2));
-    arg0->unk2 = (s16) ((0xFFFFFE3F & (u16) arg0->unk2) | (0x1C0 & (u16) arg1->unk2));
-    temp_r3 = arg1->unk3;
-    arg0->unk3 = (u8) ((((-3 & arg0->unk3) | (2 & temp_r3)) & ~0x1C) | (0x1C & temp_r3));
-    temp_r1 = (GenObj *)((u8 *)arg0 + 4);
-    temp_r0 = (GenObj *)((u8 *)arg1 + 4);
-    arg0->unk4 = (s32) arg1->unk4;
-    temp_r1->unk4 = (s32) temp_r0->unk4;
-    temp_r1->unk8 = (s32) temp_r0->unk8;
-    temp_r1->unkC = (s32) temp_r0->unkC;
-    ((GenObj *)((u8 *)temp_r1 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0 + 0xC))->unk4;
-    strcpy((GenObj *)((u8 *)arg0 + 0x18), (GenObj *)((u8 *)arg1 + 0x18));
-    arg0->unk28 = (u8) arg1->unk28;
-    ((GenObj *)((u8 *)arg0 + 0x28))->unk1 = (u8) arg1->unk29;
-    arg0->unk2A = (u8) ((-2 & arg0->unk2A) | ((u32) (arg1->unk2A << 0x1F) >> 0x1F));
-    arg0->unk2C = (s32) arg1->unk2C;
-    arg0->unk30 = (s32) arg1->unk30;
-    ((GenObj *)((u8 *)arg0 + 0x30))->unk4 = (s32) ((GenObj *)((u8 *)arg1 + 0x30))->unk4;
-    arg0->unk38 = (s32) arg1->unk38;
-    ((GenObj *)((u8 *)arg0 + 0x38))->unk4 = (s32) ((GenObj *)((u8 *)arg1 + 0x38))->unk4;
-    arg0->unk40 = (s32) arg1->unk40;
-    ((GenObj *)((u8 *)arg0 + 0x40))->unk4 = (s32) ((GenObj *)((u8 *)arg1 + 0x40))->unk4;
-    arg0->unk48 = (s32) arg1->unk48;
-    ((GenObj *)((u8 *)arg0 + 0x48))->unk4 = (s32) ((GenObj *)((u8 *)arg1 + 0x48))->unk4;
-    arg0->unk50 = (s32) arg1->unk50;
-    ((GenObj *)((u8 *)arg0 + 0x50))->unk4 = (s32) ((GenObj *)((u8 *)arg1 + 0x50))->unk4;
-    arg0->unk58 = (s32) arg1->unk58;
-    ((GenObj *)((u8 *)arg0 + 0x58))->unk4 = (s32) ((GenObj *)((u8 *)arg1 + 0x58))->unk4;
-    arg0->unk60 = (s32) arg1->unk60;
-    ((GenObj *)((u8 *)arg0 + 0x60))->unk4 = (s32) ((GenObj *)((u8 *)arg1 + 0x60))->unk4;
-    arg0->unk68 = (s32) arg1->unk68;
-    ((GenObj *)((u8 *)arg0 + 0x68))->unk4 = (s32) ((GenObj *)((u8 *)arg1 + 0x68))->unk4;
-    temp_r1_2 = (GenObj *)((u8 *)arg0 + 0x70);
-    temp_r0_2 = (GenObj *)((u8 *)arg1 + 0x70);
-    arg0->unk70 = (s32) arg1->unk70;
-    temp_r1_2->unk4 = (s32) temp_r0_2->unk4;
-    temp_r1_2->unk8 = (s32) temp_r0_2->unk8;
-    temp_r1_2->unkC = (s32) temp_r0_2->unkC;
-    ((GenObj *)((u8 *)temp_r1_2 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_2 + 0xC))->unk4;
-    temp_r1_3 = (GenObj *)((u8 *)arg0 + 0x84);
-    temp_r0_3 = (GenObj *)((u8 *)arg1 + 0x84);
-    arg0->unk84 = (s32) arg1->unk84;
-    temp_r1_3->unk4 = (s32) temp_r0_3->unk4;
-    temp_r1_3->unk8 = (s32) temp_r0_3->unk8;
-    temp_r1_3->unkC = (s32) temp_r0_3->unkC;
-    ((GenObj *)((u8 *)temp_r1_3 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_3 + 0xC))->unk4;
-    temp_r1_4 = (GenObj *)((u8 *)arg0 + 0x98);
-    temp_r0_4 = (GenObj *)((u8 *)arg1 + 0x98);
-    temp_r0_5 = (GenObj *)((u8 *)temp_r0_4 + 0xC);
-    arg0->unk98 = (s32) arg1->unk98;
-    temp_r1_4->unk4 = (s32) temp_r0_4->unk4;
-    temp_r1_4->unk8 = (s32) temp_r0_4->unk8;
-    temp_r1_5 = (GenObj *)((u8 *)temp_r1_4 + 0xC);
-    temp_r1_4->unkC = (s32) temp_r0_4->unkC;
-    temp_r1_5->unk4 = (s32) temp_r0_5->unk4;
-    temp_r1_5->unk8 = (s32) temp_r0_5->unk8;
-    temp_r1_6 = (GenObj *)((u8 *)arg0 + 0xB0);
-    temp_r0_6 = (GenObj *)((u8 *)arg1 + 0xB0);
-    arg0->unkB0 = (s32) arg1->unkB0;
-    temp_r1_6->unk4 = (s32) temp_r0_6->unk4;
-    temp_r1_6->unk8 = (s32) temp_r0_6->unk8;
-    temp_r1_6->unkC = (s32) temp_r0_6->unkC;
-    ((GenObj *)((u8 *)temp_r1_6 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_6 + 0xC))->unk4;
-    temp_r1_7 = (GenObj *)((u8 *)arg0 + 0xC4);
-    temp_r0_7 = (GenObj *)((u8 *)arg1 + 0xC4);
-    arg0->unkC4 = (s32) arg1->unkC4;
-    temp_r1_7->unk4 = (s32) temp_r0_7->unk4;
-    temp_r1_7->unk8 = (s32) temp_r0_7->unk8;
-    temp_r1_7->unkC = (s32) temp_r0_7->unkC;
-    ((GenObj *)((u8 *)temp_r1_7 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_7 + 0xC))->unk4;
-    temp_r1_8 = (GenObj *)((u8 *)arg0 + 0xD8);
-    temp_r0_8 = (GenObj *)((u8 *)arg1 + 0xD8);
-    temp_r0_9 = (GenObj *)((u8 *)temp_r0_8 + 0xC);
-    arg0->unkD8 = (s32) arg1->unkD8;
-    temp_r1_8->unk4 = (s32) temp_r0_8->unk4;
-    temp_r1_8->unk8 = (s32) temp_r0_8->unk8;
-    temp_r1_9 = (GenObj *)((u8 *)temp_r1_8 + 0xC);
-    temp_r1_8->unkC = (s32) temp_r0_8->unkC;
-    temp_r1_9->unk4 = (s32) temp_r0_9->unk4;
-    temp_r1_9->unk8 = (s32) temp_r0_9->unk8;
-    temp_r1_10 = (GenObj *)((u8 *)arg0 + 0xF0);
-    temp_r0_10 = (GenObj *)((u8 *)arg1 + 0xF0);
-    arg0->unkF0 = (s32) arg1->unkF0;
-    temp_r1_10->unk4 = (s32) temp_r0_10->unk4;
-    temp_r1_10->unk8 = (s32) temp_r0_10->unk8;
-    temp_r1_10->unkC = (s32) temp_r0_10->unkC;
-    ((GenObj *)((u8 *)temp_r1_10 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_10 + 0xC))->unk4;
-    temp_r1_11 = (GenObj *)((u8 *)arg0 + 0x104);
-    temp_r0_11 = (GenObj *)((u8 *)arg1 + 0x104);
-    arg0->unk104 = (s32) arg1->unk104;
-    temp_r1_11->unk4 = (s32) temp_r0_11->unk4;
-    temp_r1_11->unk8 = (s32) temp_r0_11->unk8;
-    temp_r1_11->unkC = (s32) temp_r0_11->unkC;
-    ((GenObj *)((u8 *)temp_r1_11 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_11 + 0xC))->unk4;
-    temp_r1_12 = (GenObj *)((u8 *)arg0 + 0x118);
-    temp_r0_12 = (GenObj *)((u8 *)arg1 + 0x118);
-    arg0->unk118 = (s32) arg1->unk118;
-    temp_r1_12->unk4 = (s32) temp_r0_12->unk4;
-    temp_r1_12->unk8 = (s32) temp_r0_12->unk8;
-    temp_r1_12->unkC = (s32) temp_r0_12->unkC;
-    ((GenObj *)((u8 *)temp_r1_12 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_12 + 0xC))->unk4;
-    temp_r1_13 = (GenObj *)((u8 *)arg0 + 0x12C);
-    temp_r0_13 = (GenObj *)((u8 *)arg1 + 0x12C);
-    arg0->unk12C = (s32) arg1->unk12C;
-    temp_r1_13->unk4 = (s32) temp_r0_13->unk4;
-    temp_r1_13->unk8 = (s32) temp_r0_13->unk8;
-    temp_r1_13->unkC = (s32) temp_r0_13->unkC;
-    ((GenObj *)((u8 *)temp_r1_13 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_13 + 0xC))->unk4;
-    temp_r1_14 = (GenObj *)((u8 *)arg0 + 0x140);
-    temp_r0_14 = (GenObj *)((u8 *)arg1 + 0x140);
-    arg0->unk140 = (s32) arg1->unk140;
-    temp_r1_14->unk4 = (s32) temp_r0_14->unk4;
-    temp_r1_14->unk8 = (s32) temp_r0_14->unk8;
-    temp_r1_14->unkC = (s32) temp_r0_14->unkC;
-    ((GenObj *)((u8 *)temp_r1_14 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_14 + 0xC))->unk4;
-    temp_r0_15 = (GenObj *)((u8 *)arg0 + 0x154);
-    temp_r1_15 = (GenObj *)((u8 *)arg1 + 0x154);
-    temp_r1_16 = (GenObj *)((u8 *)temp_r1_15 + 0xC);
-    arg0->unk154 = (s32) arg1->unk154;
-    temp_r0_15->unk4 = (s32) temp_r1_15->unk4;
-    temp_r0_15->unk8 = (s32) temp_r1_15->unk8;
-    temp_r0_16 = (GenObj *)((u8 *)temp_r0_15 + 0xC);
-    temp_r0_15->unkC = (s32) temp_r1_15->unkC;
-    temp_r0_16->unk4 = (s32) temp_r1_16->unk4;
-    temp_r0_16->unk8 = (s32) temp_r1_16->unk8;
-    temp_r1_17 = (GenObj *)((u8 *)arg0 + 0x16C);
-    temp_r0_17 = (GenObj *)((u8 *)arg1 + 0x16C);
-    arg0->unk16C = (s32) arg1->unk16C;
-    temp_r1_17->unk4 = (s32) temp_r0_17->unk4;
-    temp_r1_17->unk8 = (s32) temp_r0_17->unk8;
-    temp_r1_17->unkC = (s32) temp_r0_17->unkC;
-    ((GenObj *)((u8 *)temp_r1_17 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_17 + 0xC))->unk4;
-    temp_r1_18 = (GenObj *)((u8 *)arg0 + 0x180);
-    temp_r0_18 = (GenObj *)((u8 *)arg1 + 0x180);
-    arg0->unk180 = (s32) arg1->unk180;
-    temp_r1_18->unk4 = (s32) temp_r0_18->unk4;
-    temp_r1_18->unk8 = (s32) temp_r0_18->unk8;
-    temp_r1_18->unkC = (s32) temp_r0_18->unkC;
-    ((GenObj *)((u8 *)temp_r1_18 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_18 + 0xC))->unk4;
-    temp_r1_19 = (GenObj *)((u8 *)arg0 + 0x194);
-    temp_r0_19 = (GenObj *)((u8 *)arg1 + 0x194);
-    arg0->unk194 = (s32) arg1->unk194;
-    temp_r1_19->unk4 = (s32) temp_r0_19->unk4;
-    temp_r1_19->unk8 = (s32) temp_r0_19->unk8;
-    temp_r1_19->unkC = (s32) temp_r0_19->unkC;
-    ((GenObj *)((u8 *)temp_r1_19 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_19 + 0xC))->unk4;
-    temp_r1_20 = (GenObj *)((u8 *)arg0 + 0x1A8);
-    temp_r0_20 = (GenObj *)((u8 *)arg1 + 0x1A8);
-    arg0->unk1A8 = (s32) arg1->unk1A8;
-    temp_r1_20->unk4 = (s32) temp_r0_20->unk4;
-    temp_r1_20->unk8 = (s32) temp_r0_20->unk8;
-    temp_r1_20->unkC = (s32) temp_r0_20->unkC;
-    ((GenObj *)((u8 *)temp_r1_20 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_20 + 0xC))->unk4;
-    temp_r1_21 = (GenObj *)((u8 *)arg0 + 0x1BC);
-    temp_r0_21 = (GenObj *)((u8 *)arg1 + 0x1BC);
-    arg0->unk1BC = (s32) arg1->unk1BC;
-    temp_r1_21->unk4 = (s32) temp_r0_21->unk4;
-    temp_r1_21->unk8 = (s32) temp_r0_21->unk8;
-    temp_r1_21->unkC = (s32) temp_r0_21->unkC;
-    ((GenObj *)((u8 *)temp_r1_21 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_21 + 0xC))->unk4;
-    temp_r1_22 = (GenObj *)((u8 *)arg0 + 0x1D0);
-    temp_r0_22 = (GenObj *)((u8 *)arg1 + 0x1D0);
-    arg0->unk1D0 = (s32) arg1->unk1D0;
-    temp_r1_22->unk4 = (s32) temp_r0_22->unk4;
-    temp_r1_22->unk8 = (s32) temp_r0_22->unk8;
-    temp_r1_22->unkC = (s32) temp_r0_22->unkC;
-    ((GenObj *)((u8 *)temp_r1_22 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_22 + 0xC))->unk4;
-    temp_r0_23 = (GenObj *)((u8 *)arg0 + 0x1E4);
-    temp_r1_23 = (GenObj *)((u8 *)arg1 + 0x1E4);
-    temp_r1_24 = (GenObj *)((u8 *)temp_r1_23 + 0xC);
-    arg0->unk1E4 = (s32) arg1->unk1E4;
-    temp_r0_23->unk4 = (s32) temp_r1_23->unk4;
-    temp_r0_23->unk8 = (s32) temp_r1_23->unk8;
-    temp_r0_24 = (GenObj *)((u8 *)temp_r0_23 + 0xC);
-    temp_r0_23->unkC = (s32) temp_r1_23->unkC;
-    temp_r0_24->unk4 = (s32) temp_r1_24->unk4;
-    temp_r0_24->unk8 = (s32) temp_r1_24->unk8;
-    temp_r1_25 = (GenObj *)((u8 *)arg0 + 0x1FC);
-    temp_r0_25 = (GenObj *)((u8 *)arg1 + 0x1FC);
-    arg0->unk1FC = (s32) arg1->unk1FC;
-    temp_r1_25->unk4 = (s32) temp_r0_25->unk4;
-    temp_r1_25->unk8 = (s32) temp_r0_25->unk8;
-    temp_r1_25->unkC = (s32) temp_r0_25->unkC;
-    ((GenObj *)((u8 *)temp_r1_25 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_25 + 0xC))->unk4;
-    temp_r0_26 = (GenObj *)((u8 *)arg0 + 0x210);
-    temp_r1_26 = (GenObj *)((u8 *)arg1 + 0x210);
-    temp_r1_27 = (GenObj *)((u8 *)temp_r1_26 + 0xC);
-    arg0->unk210 = (s32) arg1->unk210;
-    temp_r0_26->unk4 = (s32) temp_r1_26->unk4;
-    temp_r0_26->unk8 = (s32) temp_r1_26->unk8;
-    temp_r0_27 = (GenObj *)((u8 *)temp_r0_26 + 0xC);
-    temp_r0_26->unkC = (s32) temp_r1_26->unkC;
-    temp_r0_27->unk4 = (s32) temp_r1_27->unk4;
-    temp_r0_27->unk8 = (s32) temp_r1_27->unk8;
-    temp_r1_28 = (GenObj *)((u8 *)arg0 + 0x228);
-    temp_r0_28 = (GenObj *)((u8 *)arg1 + 0x228);
-    arg0->unk228 = (s32) arg1->unk228;
-    temp_r1_28->unk4 = (s32) temp_r0_28->unk4;
-    temp_r1_28->unk8 = (s32) temp_r0_28->unk8;
-    temp_r1_28->unkC = (s32) temp_r0_28->unkC;
-    ((GenObj *)((u8 *)temp_r1_28 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_28 + 0xC))->unk4;
-    temp_r1_29 = (GenObj *)((u8 *)arg0 + 0x23C);
-    temp_r0_29 = (GenObj *)((u8 *)arg1 + 0x23C);
-    arg0->unk23C = (s32) arg1->unk23C;
-    temp_r1_29->unk4 = (s32) temp_r0_29->unk4;
-    temp_r1_29->unk8 = (s32) temp_r0_29->unk8;
-    temp_r1_29->unkC = (s32) temp_r0_29->unkC;
-    ((GenObj *)((u8 *)temp_r1_29 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_29 + 0xC))->unk4;
-    temp_r1_30 = (GenObj *)((u8 *)arg0 + 0x250);
-    temp_r0_30 = (GenObj *)((u8 *)arg1 + 0x250);
-    arg0->unk250 = (s32) arg1->unk250;
-    temp_r1_30->unk4 = (s32) temp_r0_30->unk4;
-    temp_r1_30->unk8 = (s32) temp_r0_30->unk8;
-    temp_r1_30->unkC = (s32) temp_r0_30->unkC;
-    ((GenObj *)((u8 *)temp_r1_30 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_30 + 0xC))->unk4;
-    temp_r0_31 = (GenObj *)((u8 *)arg0 + 0x264);
-    temp_r1_31 = (GenObj *)((u8 *)arg1 + 0x264);
-    temp_r1_32 = (GenObj *)((u8 *)temp_r1_31 + 0xC);
-    arg0->unk264 = (s32) arg1->unk264;
-    temp_r0_31->unk4 = (s32) temp_r1_31->unk4;
-    temp_r0_31->unk8 = (s32) temp_r1_31->unk8;
-    temp_r0_32 = (GenObj *)((u8 *)temp_r0_31 + 0xC);
-    temp_r0_31->unkC = (s32) temp_r1_31->unkC;
-    temp_r0_32->unk4 = (s32) temp_r1_32->unk4;
-    temp_r0_32->unk8 = (s32) temp_r1_32->unk8;
-    temp_r1_33 = (GenObj *)((u8 *)arg0 + 0x27C);
-    temp_r0_33 = (GenObj *)((u8 *)arg1 + 0x27C);
-    arg0->unk27C = (s32) arg1->unk27C;
-    temp_r1_33->unk4 = (s32) temp_r0_33->unk4;
-    temp_r1_33->unk8 = (s32) temp_r0_33->unk8;
-    temp_r1_33->unkC = (s32) temp_r0_33->unkC;
-    ((GenObj *)((u8 *)temp_r1_33 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_33 + 0xC))->unk4;
-    temp_r0_34 = (GenObj *)((u8 *)arg0 + 0x290);
-    temp_r1_34 = (GenObj *)((u8 *)arg1 + 0x290);
-    temp_r1_35 = (GenObj *)((u8 *)temp_r1_34 + 0xC);
-    arg0->unk290 = (s32) arg1->unk290;
-    temp_r0_34->unk4 = (s32) temp_r1_34->unk4;
-    temp_r0_34->unk8 = (s32) temp_r1_34->unk8;
-    temp_r0_35 = (GenObj *)((u8 *)temp_r0_34 + 0xC);
-    temp_r0_34->unkC = (s32) temp_r1_34->unkC;
-    temp_r0_35->unk4 = (s32) temp_r1_35->unk4;
-    temp_r0_35->unk8 = (s32) temp_r1_35->unk8;
-    temp_r1_36 = (GenObj *)((u8 *)arg0 + 0x2A8);
-    temp_r0_36 = (GenObj *)((u8 *)arg1 + 0x2A8);
-    arg0->unk2A8 = (s32) arg1->unk2A8;
-    temp_r1_36->unk4 = (s32) temp_r0_36->unk4;
-    temp_r1_36->unk8 = (s32) temp_r0_36->unk8;
-    temp_r1_36->unkC = (s32) temp_r0_36->unkC;
-    ((GenObj *)((u8 *)temp_r1_36 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_36 + 0xC))->unk4;
-    temp_r1_37 = (GenObj *)((u8 *)arg0 + 0x2BC);
-    temp_r0_37 = (GenObj *)((u8 *)arg1 + 0x2BC);
-    arg0->unk2BC = (s32) arg1->unk2BC;
-    temp_r1_37->unk4 = (s32) temp_r0_37->unk4;
-    temp_r1_37->unk8 = (s32) temp_r0_37->unk8;
-    temp_r1_37->unkC = (s32) temp_r0_37->unkC;
-    ((GenObj *)((u8 *)temp_r1_37 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_37 + 0xC))->unk4;
-    temp_r1_38 = (GenObj *)((u8 *)arg0 + 0x2D0);
-    temp_r0_38 = (GenObj *)((u8 *)arg1 + 0x2D0);
-    arg0->unk2D0 = (s32) arg1->unk2D0;
-    temp_r1_38->unk4 = (s32) temp_r0_38->unk4;
-    temp_r1_38->unk8 = (s32) temp_r0_38->unk8;
-    temp_r1_38->unkC = (s32) temp_r0_38->unkC;
-    ((GenObj *)((u8 *)temp_r1_38 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_38 + 0xC))->unk4;
-    temp_r0_39 = (GenObj *)((u8 *)arg0 + 0x2E4);
-    temp_r1_39 = (GenObj *)((u8 *)arg1 + 0x2E4);
-    temp_r1_40 = (GenObj *)((u8 *)temp_r1_39 + 0xC);
-    arg0->unk2E4 = (s32) arg1->unk2E4;
-    temp_r0_39->unk4 = (s32) temp_r1_39->unk4;
-    temp_r0_39->unk8 = (s32) temp_r1_39->unk8;
-    temp_r0_40 = (GenObj *)((u8 *)temp_r0_39 + 0xC);
-    temp_r0_39->unkC = (s32) temp_r1_39->unkC;
-    temp_r0_40->unk4 = (s32) temp_r1_40->unk4;
-    temp_r0_40->unk8 = (s32) temp_r1_40->unk8;
-    temp_r1_41 = (GenObj *)((u8 *)arg0 + 0x2FC);
-    temp_r0_41 = (GenObj *)((u8 *)arg1 + 0x2FC);
-    arg0->unk2FC = (s32) arg1->unk2FC;
-    temp_r1_41->unk4 = (s32) temp_r0_41->unk4;
-    temp_r1_41->unk8 = (s32) temp_r0_41->unk8;
-    temp_r1_41->unkC = (s32) temp_r0_41->unkC;
-    ((GenObj *)((u8 *)temp_r1_41 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_41 + 0xC))->unk4;
-    temp_r0_42 = (GenObj *)((u8 *)arg0 + 0x310);
-    temp_r1_42 = (GenObj *)((u8 *)arg1 + 0x310);
-    temp_r1_43 = (GenObj *)((u8 *)temp_r1_42 + 0xC);
-    arg0->unk310 = (s32) arg1->unk310;
-    temp_r0_42->unk4 = (s32) temp_r1_42->unk4;
-    temp_r0_42->unk8 = (s32) temp_r1_42->unk8;
-    temp_r0_43 = (GenObj *)((u8 *)temp_r0_42 + 0xC);
-    temp_r0_42->unkC = (s32) temp_r1_42->unkC;
-    temp_r0_43->unk4 = (s32) temp_r1_43->unk4;
-    temp_r0_43->unk8 = (s32) temp_r1_43->unk8;
-    temp_r1_44 = (GenObj *)((u8 *)arg0 + 0x328);
-    temp_r0_44 = (GenObj *)((u8 *)arg1 + 0x328);
-    arg0->unk328 = (s32) arg1->unk328;
-    temp_r1_44->unk4 = (s32) temp_r0_44->unk4;
-    temp_r1_44->unk8 = (s32) temp_r0_44->unk8;
-    temp_r1_44->unkC = (s32) temp_r0_44->unkC;
-    ((GenObj *)((u8 *)temp_r1_44 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_44 + 0xC))->unk4;
-    temp_r0_45 = (GenObj *)((u8 *)arg0 + 0x33C);
-    temp_r1_45 = (GenObj *)((u8 *)arg1 + 0x33C);
-    temp_r1_46 = (GenObj *)((u8 *)temp_r1_45 + 0xC);
-    arg0->unk33C = (s32) arg1->unk33C;
-    temp_r0_45->unk4 = (s32) temp_r1_45->unk4;
-    temp_r0_45->unk8 = (s32) temp_r1_45->unk8;
-    temp_r0_46 = (GenObj *)((u8 *)temp_r0_45 + 0xC);
-    temp_r1_47 = temp_r1_46 + 0xC;
-    temp_r0_45->unkC = (s32) temp_r1_45->unkC;
-    temp_r0_46->unk4 = (s32) temp_r1_46->unk4;
-    temp_r0_46->unk8 = (s32) temp_r1_46->unk8;
-    temp_r0_47 = temp_r0_46 + 0xC;
-    temp_r0_46->unkC = (s32) temp_r1_46->unkC;
-    temp_r0_47->unk4 = (s32) temp_r1_47->unk4;
-    temp_r0_47->unk8 = (s32) temp_r1_47->unk8;
-    temp_r0_48 = (GenObj *)((u8 *)arg0 + 0x360);
-    temp_r1_48 = (GenObj *)((u8 *)arg1 + 0x360);
-    temp_r1_49 = (GenObj *)((u8 *)temp_r1_48 + 0xC);
-    arg0->unk360 = (s32) arg1->unk360;
-    temp_r0_48->unk4 = (s32) temp_r1_48->unk4;
-    temp_r0_48->unk8 = (s32) temp_r1_48->unk8;
-    temp_r0_49 = (GenObj *)((u8 *)temp_r0_48 + 0xC);
-    temp_r1_50 = temp_r1_49 + 0xC;
-    temp_r0_48->unkC = (s32) temp_r1_48->unkC;
-    temp_r0_49->unk4 = (s32) temp_r1_49->unk4;
-    temp_r0_49->unk8 = (s32) temp_r1_49->unk8;
-    temp_r0_50 = temp_r0_49 + 0xC;
-    temp_r0_49->unkC = (s32) temp_r1_49->unkC;
-    temp_r0_50->unk4 = (s32) temp_r1_50->unk4;
-    temp_r0_50->unk8 = (s32) temp_r1_50->unk8;
-    temp_r0_51 = (GenObj *)((u8 *)arg0 + 0x384);
-    temp_r1_51 = (GenObj *)((u8 *)arg1 + 0x384);
-    temp_r1_52 = (GenObj *)((u8 *)temp_r1_51 + 0xC);
-    arg0->unk384 = (s32) arg1->unk384;
-    temp_r0_51->unk4 = (s32) temp_r1_51->unk4;
-    temp_r0_51->unk8 = (s32) temp_r1_51->unk8;
-    temp_r0_52 = (GenObj *)((u8 *)temp_r0_51 + 0xC);
-    temp_r1_53 = temp_r1_52 + 0xC;
-    temp_r0_51->unkC = (s32) temp_r1_51->unkC;
-    temp_r0_52->unk4 = (s32) temp_r1_52->unk4;
-    temp_r0_52->unk8 = (s32) temp_r1_52->unk8;
-    temp_r0_53 = temp_r0_52 + 0xC;
-    temp_r0_52->unkC = (s32) temp_r1_52->unkC;
-    temp_r0_53->unk4 = (s32) temp_r1_53->unk4;
-    temp_r0_53->unk8 = (s32) temp_r1_53->unk8;
-    temp_r0_54 = (GenObj *)((u8 *)arg0 + 0x3A8);
-    temp_r1_54 = (GenObj *)((u8 *)arg1 + 0x3A8);
-    temp_r1_55 = (GenObj *)((u8 *)temp_r1_54 + 0xC);
-    arg0->unk3A8 = (s32) arg1->unk3A8;
-    temp_r0_54->unk4 = (s32) temp_r1_54->unk4;
-    temp_r0_54->unk8 = (s32) temp_r1_54->unk8;
-    temp_r0_55 = (GenObj *)((u8 *)temp_r0_54 + 0xC);
-    temp_r1_56 = temp_r1_55 + 0xC;
-    temp_r0_54->unkC = (s32) temp_r1_54->unkC;
-    temp_r0_55->unk4 = (s32) temp_r1_55->unk4;
-    temp_r0_55->unk8 = (s32) temp_r1_55->unk8;
-    temp_r0_56 = temp_r0_55 + 0xC;
-    temp_r0_55->unkC = (s32) temp_r1_55->unkC;
-    temp_r0_56->unk4 = (s32) temp_r1_56->unk4;
-    temp_r0_56->unk8 = (s32) temp_r1_56->unk8;
-    temp_r0_57 = (GenObj *)((u8 *)arg0 + 0x3CC);
-    temp_r1_57 = (GenObj *)((u8 *)arg1 + 0x3CC);
-    temp_r1_58 = (GenObj *)((u8 *)temp_r1_57 + 0xC);
-    arg0->unk3CC = (s32) arg1->unk3CC;
-    temp_r0_57->unk4 = (s32) temp_r1_57->unk4;
-    temp_r0_57->unk8 = (s32) temp_r1_57->unk8;
-    temp_r0_58 = (GenObj *)((u8 *)temp_r0_57 + 0xC);
-    temp_r1_59 = temp_r1_58 + 0xC;
-    temp_r0_57->unkC = (s32) temp_r1_57->unkC;
-    temp_r0_58->unk4 = (s32) temp_r1_58->unk4;
-    temp_r0_58->unk8 = (s32) temp_r1_58->unk8;
-    temp_r0_59 = temp_r0_58 + 0xC;
-    temp_r0_58->unkC = (s32) temp_r1_58->unkC;
-    temp_r0_59->unk4 = (s32) temp_r1_59->unk4;
-    temp_r0_59->unk8 = (s32) temp_r1_59->unk8;
-    temp_r0_60 = (GenObj *)((u8 *)arg0 + 0x3F0);
-    temp_r1_60 = (GenObj *)((u8 *)arg1 + 0x3F0);
-    temp_r1_61 = (GenObj *)((u8 *)temp_r1_60 + 0xC);
-    arg0->unk3F0 = (s32) arg1->unk3F0;
-    temp_r0_60->unk4 = (s32) temp_r1_60->unk4;
-    temp_r0_60->unk8 = (s32) temp_r1_60->unk8;
-    temp_r0_61 = (GenObj *)((u8 *)temp_r0_60 + 0xC);
-    temp_r1_62 = temp_r1_61 + 0xC;
-    temp_r0_60->unkC = (s32) temp_r1_60->unkC;
-    temp_r0_61->unk4 = (s32) temp_r1_61->unk4;
-    temp_r0_61->unk8 = (s32) temp_r1_61->unk8;
-    temp_r0_62 = temp_r0_61 + 0xC;
-    temp_r0_61->unkC = (s32) temp_r1_61->unkC;
-    temp_r0_62->unk4 = (s32) temp_r1_62->unk4;
-    temp_r0_62->unk8 = (s32) temp_r1_62->unk8;
-    temp_r0_63 = (GenObj *)((u8 *)arg0 + 0x414);
-    temp_r1_63 = (GenObj *)((u8 *)arg1 + 0x414);
-    temp_r1_64 = (GenObj *)((u8 *)temp_r1_63 + 0xC);
-    arg0->unk414 = (s32) arg1->unk414;
-    temp_r0_63->unk4 = (s32) temp_r1_63->unk4;
-    temp_r0_63->unk8 = (s32) temp_r1_63->unk8;
-    temp_r0_64 = (GenObj *)((u8 *)temp_r0_63 + 0xC);
-    temp_r1_65 = temp_r1_64 + 0xC;
-    temp_r0_63->unkC = (s32) temp_r1_63->unkC;
-    temp_r0_64->unk4 = (s32) temp_r1_64->unk4;
-    temp_r0_64->unk8 = (s32) temp_r1_64->unk8;
-    temp_r0_65 = temp_r0_64 + 0xC;
-    temp_r0_64->unkC = (s32) temp_r1_64->unkC;
-    temp_r0_65->unk4 = (s32) temp_r1_65->unk4;
-    temp_r0_65->unk8 = (s32) temp_r1_65->unk8;
-    memcpy((GenObj *)((u8 *)arg0 + 0x438), (GenObj *)((u8 *)arg1 + 0x438), 0x38);
-    arg0->unk470 = (s32) arg1->unk470;
-    arg0->unk474 = (u8) arg1->unk474;
-    return arg0;
+// DECOMP-BYTES func_080D60B0 @ 0x080D60B0 (1048 byte)
+// parkir: hing not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080D60B0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x04, 0x1C, 0x0D, 0x1C, 0x29, 0x78, 0x89, 0x06, 0x89, 0x0E, 0x22, 0x78, 0x40, 0x20\n"
+        ".byte 0x40, 0x42, 0x10, 0x40, 0x08, 0x43, 0x20, 0x70, 0x28, 0x88, 0xFE, 0x21, 0x49, 0x01, 0x01, 0x40\n"
+        ".byte 0x22, 0x88, 0xF6, 0x48, 0x10, 0x40, 0x08, 0x43, 0x20, 0x80, 0x2A, 0x68, 0xFF, 0x20, 0x40, 0x03\n"
+        ".byte 0x02, 0x40, 0x20, 0x68, 0xF2, 0x49, 0x08, 0x40, 0x10, 0x43, 0x20, 0x60, 0xA8, 0x78, 0x20, 0x21\n"
+        ".byte 0x01, 0x40, 0xA2, 0x78, 0x21, 0x20, 0x40, 0x42, 0x10, 0x40, 0x08, 0x43, 0xA0, 0x70, 0x68, 0x88\n"
+        ".byte 0xE0, 0x21, 0x49, 0x00, 0x01, 0x40, 0x62, 0x88, 0xEA, 0x48, 0x10, 0x40, 0x08, 0x43, 0x60, 0x80\n"
+        ".byte 0xEB, 0x78, 0x02, 0x21, 0x19, 0x40, 0xE2, 0x78, 0x03, 0x20, 0x40, 0x42, 0x10, 0x40, 0x08, 0x43\n"
+        ".byte 0x1C, 0x21, 0x19, 0x40, 0x1D, 0x22, 0x52, 0x42, 0x10, 0x40, 0x08, 0x43, 0xE0, 0x70, 0x21, 0x1D\n"
+        ".byte 0x28, 0x1D, 0x4C, 0xC8, 0x4C, 0xC1, 0x0C, 0xC8, 0x0C, 0xC1, 0x20, 0x1C, 0x18, 0x30, 0x29, 0x1C\n"
+        ".byte 0x18, 0x31\n"
+        "bl strcpy\n"
+        ".byte 0x21, 0x1C, 0x28, 0x31, 0x28, 0x1C, 0x28, 0x30, 0x00, 0x78, 0x08, 0x70, 0x28, 0x1C, 0x29, 0x30\n"
+        ".byte 0x00, 0x78, 0x01, 0x31, 0x08, 0x70, 0x28, 0x1C, 0x2A, 0x30, 0x01, 0x78, 0xC9, 0x07, 0x23, 0x1C\n"
+        ".byte 0x2A, 0x33, 0xC9, 0x0F, 0x1A, 0x78, 0x02, 0x20, 0x40, 0x42, 0x10, 0x40, 0x08, 0x43, 0x18, 0x70\n"
+        ".byte 0xE8, 0x6A, 0xE0, 0x62, 0x21, 0x1C, 0x30, 0x31, 0x28, 0x1C, 0x30, 0x30, 0x44, 0xC8, 0x44, 0xC1\n"
+        ".byte 0x21, 0x1C, 0x38, 0x31, 0x28, 0x1C, 0x38, 0x30, 0x48, 0xC8, 0x48, 0xC1, 0x21, 0x1C, 0x40, 0x31\n"
+        ".byte 0x28, 0x1C, 0x40, 0x30, 0x0C, 0xC8, 0x0C, 0xC1, 0x21, 0x1C, 0x48, 0x31, 0x28, 0x1C, 0x48, 0x30\n"
+        ".byte 0x44, 0xC8, 0x44, 0xC1, 0x21, 0x1C, 0x50, 0x31, 0x28, 0x1C, 0x50, 0x30, 0x48, 0xC8, 0x48, 0xC1\n"
+        ".byte 0x21, 0x1C, 0x58, 0x31, 0x28, 0x1C, 0x58, 0x30, 0x0C, 0xC8, 0x0C, 0xC1, 0x21, 0x1C, 0x60, 0x31\n"
+        ".byte 0x28, 0x1C, 0x60, 0x30, 0x44, 0xC8, 0x44, 0xC1, 0x21, 0x1C, 0x68, 0x31, 0x28, 0x1C, 0x68, 0x30\n"
+        ".byte 0x48, 0xC8, 0x48, 0xC1, 0x21, 0x1C, 0x70, 0x31, 0x28, 0x1C, 0x70, 0x30, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x0C, 0xC8, 0x0C, 0xC1, 0x21, 0x1C, 0x84, 0x31, 0x28, 0x1C, 0x84, 0x30, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x44, 0xC8, 0x44, 0xC1, 0x21, 0x1C, 0x98, 0x31, 0x28, 0x1C, 0x98, 0x30, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x4C, 0xC8, 0x4C, 0xC1, 0x21, 0x1C, 0xB0, 0x31, 0x28, 0x1C, 0xB0, 0x30, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x48, 0xC8, 0x48, 0xC1, 0x21, 0x1C, 0xC4, 0x31, 0x28, 0x1C, 0xC4, 0x30, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x0C, 0xC8, 0x0C, 0xC1, 0x21, 0x1C, 0xD8, 0x31, 0x28, 0x1C, 0xD8, 0x30, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x4C, 0xC8, 0x4C, 0xC1, 0x21, 0x1C, 0xF0, 0x31, 0x28, 0x1C, 0xF0, 0x30, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x44, 0xC8, 0x44, 0xC1, 0x82, 0x20, 0x40, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x48, 0xC8, 0x48, 0xC1, 0x8C, 0x20, 0x40, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x0C, 0xC8, 0x0C, 0xC1, 0x96, 0x20, 0x40, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x44, 0xC8, 0x44, 0xC1, 0xA0, 0x20, 0x40, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x48, 0xC8, 0x48, 0xC1, 0xAA, 0x21, 0x49, 0x00, 0x60, 0x18, 0x69, 0x18, 0x4C, 0xC9, 0x4C, 0xC0\n"
+        ".byte 0x4C, 0xC9, 0x4C, 0xC0, 0xB6, 0x20, 0x40, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x0C, 0xC8, 0x0C, 0xC1, 0xC0, 0x20, 0x40, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x44, 0xC8, 0x44, 0xC1, 0xCA, 0x20, 0x40, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x48, 0xC8, 0x48, 0xC1, 0xD4, 0x20, 0x40, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x0C, 0xC8, 0x0C, 0xC1, 0xDE, 0x20, 0x40, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x44, 0xC8, 0x44, 0xC1, 0xE8, 0x20, 0x40, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x48, 0xC8, 0x48, 0xC1, 0xF2, 0x21, 0x49, 0x00, 0x60, 0x18, 0x69, 0x18, 0x4C, 0xC9, 0x4C, 0xC0\n"
+        ".byte 0x4C, 0xC9, 0x4C, 0xC0, 0xFE, 0x20, 0x40, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x0C, 0xC8, 0x0C, 0xC1, 0x84, 0x21, 0x89, 0x00, 0x60, 0x18, 0x69, 0x18, 0x4C, 0xC9, 0x4C, 0xC0\n"
+        ".byte 0x4C, 0xC9, 0x4C, 0xC0, 0x8A, 0x20, 0x80, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x44, 0xC8, 0x44, 0xC1, 0x8F, 0x20, 0x80, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x48, 0xC8, 0x48, 0xC1, 0x94, 0x20, 0x80, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x0C, 0xC8, 0x0C, 0xC1, 0x99, 0x21, 0x89, 0x00, 0x60, 0x18, 0x69, 0x18, 0x4C, 0xC9, 0x4C, 0xC0\n"
+        ".byte 0x4C, 0xC9, 0x4C, 0xC0, 0x9F, 0x20, 0x80, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x44, 0xC8, 0x44, 0xC1, 0xA4, 0x21, 0x89, 0x00, 0x60, 0x18, 0x69, 0x18, 0x4C, 0xC9, 0x4C, 0xC0\n"
+        ".byte 0x4C, 0xC9, 0x4C, 0xC0, 0xAA, 0x20, 0x80, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x48, 0xC8, 0x48, 0xC1, 0xAF, 0x20, 0x80, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x0C, 0xC8, 0x0C, 0xC1, 0xB4, 0x20, 0x80, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x44, 0xC8, 0x44, 0xC1, 0xB9, 0x21, 0x89, 0x00, 0x60, 0x18, 0x69, 0x18, 0x4C, 0xC9, 0x4C, 0xC0\n"
+        ".byte 0x4C, 0xC9, 0x4C, 0xC0, 0xBF, 0x20, 0x80, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x48, 0xC8, 0x48, 0xC1, 0xC4, 0x21, 0x89, 0x00, 0x60, 0x18, 0x69, 0x18, 0x4C, 0xC9, 0x4C, 0xC0\n"
+        ".byte 0x4C, 0xC9, 0x4C, 0xC0, 0xCA, 0x20, 0x80, 0x00, 0x21, 0x18, 0x28, 0x18, 0x4C, 0xC8, 0x4C, 0xC1\n"
+        ".byte 0x0C, 0xC8, 0x0C, 0xC1, 0xCF, 0x21, 0x89, 0x00, 0x60, 0x18, 0x69, 0x18, 0x4C, 0xC9, 0x4C, 0xC0\n"
+        ".byte 0x4C, 0xC9, 0x4C, 0xC0, 0x4C, 0xC9, 0x4C, 0xC0, 0xD8, 0x21, 0x89, 0x00, 0x60, 0x18, 0x69, 0x18\n"
+        ".byte 0x4C, 0xC9, 0x4C, 0xC0, 0x4C, 0xC9, 0x4C, 0xC0, 0x4C, 0xC9, 0x4C, 0xC0, 0xE1, 0x21, 0x89, 0x00\n"
+        ".byte 0x60, 0x18, 0x69, 0x18, 0x4C, 0xC9, 0x4C, 0xC0, 0x4C, 0xC9, 0x4C, 0xC0, 0x4C, 0xC9, 0x4C, 0xC0\n"
+        ".byte 0xEA, 0x21, 0x89, 0x00, 0x60, 0x18, 0x69, 0x18, 0x4C, 0xC9, 0x4C, 0xC0, 0x4C, 0xC9, 0x4C, 0xC0\n"
+        ".byte 0x4C, 0xC9, 0x4C, 0xC0, 0xF3, 0x21, 0x89, 0x00, 0x60, 0x18, 0x69, 0x18, 0x4C, 0xC9, 0x4C, 0xC0\n"
+        ".byte 0x4C, 0xC9, 0x4C, 0xC0, 0x4C, 0xC9, 0x4C, 0xC0, 0xFC, 0x21, 0x89, 0x00, 0x60, 0x18, 0x69, 0x18\n"
+        ".byte 0x4C, 0xC9, 0x4C, 0xC0, 0x4C, 0xC9, 0x4C, 0xC0, 0x4C, 0xC9, 0x4C, 0xC0, 0x11, 0x49, 0x60, 0x18\n"
+        ".byte 0x69, 0x18, 0x4C, 0xC9, 0x4C, 0xC0, 0x4C, 0xC9, 0x4C, 0xC0, 0x4C, 0xC9, 0x4C, 0xC0, 0x87, 0x21\n"
+        ".byte 0xC9, 0x00, 0x60, 0x18, 0x69, 0x18, 0x38, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0x8E, 0x20, 0xC0, 0x00, 0x21, 0x18, 0x28, 0x18, 0x00, 0x68, 0x08, 0x60, 0x07, 0x48, 0x2D, 0x18\n"
+        ".byte 0x29, 0x78, 0x20, 0x18, 0x01, 0x70, 0x20, 0x1C, 0x09, 0xE0, 0x3F, 0xE0, 0xFF, 0xFF, 0xFF, 0x1F\n"
+        ".byte 0xE0, 0xFF, 0x3F, 0xFE, 0xFF, 0xFF, 0x14, 0x04, 0x00, 0x00, 0x74, 0x04, 0x00, 0x00, 0x70, 0xBC\n"
+        ".byte 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

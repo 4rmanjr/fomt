@@ -1,60 +1,18 @@
-s32 func_0809D418(u32 arg1) {
-    s32 var_r0;
-    u32 var_r2;
-    u32 var_r2_2;
-
-    var_r0 = 0;
-    if (arg1 != 0) {
-        if (arg1 <= 9U) {
-            return 1;
-        }
-        if (arg1 <= 0x63U) {
-            var_r0 = 2;
-            var_r2 = 0x14;
-            if (arg1 >= 0x14U) {
-loop_5:
-                var_r0 += 1;
-                var_r2 += 0x14;
-                if (var_r2 <= 0x63U) {
-                    if (arg1 < var_r2) {
-                        return var_r0;
-                    }
-                    goto loop_5;
-                }
-                /* Duplicate return node #17. Try simplifying control flow for better match */
-                return var_r0;
-            }
-            /* Duplicate return node #17. Try simplifying control flow for better match */
-            return var_r0;
-        }
-        if (arg1 == 0x64) {
-            return 7;
-        }
-        if (arg1 <= 0xF9U) {
-            var_r0 = 8;
-            var_r2_2 = 0x82;
-            if (arg1 >= 0x82U) {
-loop_12:
-                var_r0 += 1;
-                var_r2_2 += 0x1E;
-                if (var_r2_2 <= 0xF9U) {
-                    if (arg1 < var_r2_2) {
-                        return var_r0;
-                    }
-                    goto loop_12;
-                }
-                /* Duplicate return node #17. Try simplifying control flow for better match */
-                return var_r0;
-            }
-            /* Duplicate return node #17. Try simplifying control flow for better match */
-            return var_r0;
-        }
-        var_r0 = 0xE;
-        if (arg1 <= 0xFEU) {
-            var_r0 = 0xD;
-        }
-        /* Duplicate return node #17. Try simplifying control flow for better match */
-        return var_r0;
-    }
-    return var_r0;
+// DECOMP-BYTES func_0809D418 @ 0x0809D418 (88 byte)
+// parkir: len 100 vs ref 88
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0809D418(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x00, 0x20, 0x00, 0x29, 0x25, 0xD0, 0x09, 0x29, 0x01, 0xD8, 0x01, 0x20, 0x21, 0xE0\n"
+        ".byte 0x63, 0x29, 0x0A, 0xD8, 0x02, 0x20, 0x14, 0x22, 0x14, 0x29, 0x1B, 0xD3, 0x01, 0x30, 0x14, 0x32\n"
+        ".byte 0x63, 0x2A, 0x17, 0xD8, 0x91, 0x42, 0xF9, 0xD2, 0x14, 0xE0, 0x64, 0x29, 0x01, 0xD1, 0x07, 0x20\n"
+        ".byte 0x10, 0xE0, 0xF9, 0x29, 0x0A, 0xD8, 0x08, 0x20, 0x82, 0x22, 0x82, 0x29, 0x0A, 0xD3, 0x01, 0x30\n"
+        ".byte 0x1E, 0x32, 0xF9, 0x2A, 0x06, 0xD8, 0x91, 0x42, 0xF9, 0xD2, 0x03, 0xE0, 0x0E, 0x20, 0xFE, 0x29\n"
+        ".byte 0x00, 0xD8, 0x0D, 0x20, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

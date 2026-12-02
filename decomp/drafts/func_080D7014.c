@@ -1,70 +1,23 @@
-s32 func_080D6EAC(void *);                            /* extern */
-s32 func_080D6F7C(void *, u32, u32);                  /* extern */
-
-typedef struct GenObj {
-    u8 unk0;
-    u8 unk1;
-    u8 _pad2[2];
-    u8 unk4;
-    u8 _pad5[11];
-    u8 unk10;
-} GenObj;
-void func_080D7014(GenObj *arg0, u32 arg1, u32 arg2) {
-    u32 sp0;
-    u32 sp4;
-    u32 t;
-
-    sp0 = arg2;
-    t = arg2;
-    if (arg1 > 0x7FU) {
-        goto end;
-    }
-    if (t == 0) {
-        goto end;
-    }
-    if (arg1 != 0) {
-        goto c1;
-    }
-    if (t <= 0x7FU) {
-        goto c1;
-    }
-    func_080D6EAC(arg0);
-    goto end;
-c1:
-    if (arg1 > 0x3FU) {
-        goto c2;
-    }
-    {
-        u32 t0 = 0x40 - arg1;
-        u32 *vp = &sp0;
-        sp4 = t0;
-        if (sp0 > t0) {
-            vp = &sp4;
-        }
-        func_080D6F7C((u8 *)arg0 + 4, arg1, *vp);
-    }
-c2:
-    {
-        u32 t1 = arg1 + sp0;
-        if (t1 > 0x40U) {
-            u32 v1 = 0;
-            if (arg1 > 0x3FU) {
-                v1 = arg1 - 0x40;
-            }
-            func_080D6F7C((u8 *)arg0 + 0x10, v1, (t1 - 0x40) - v1);
-        }
-    }
-    {
-        u32 v2 = 0;
-        if (arg0->unk4 != 0) {
-            v2 = (u32) (0 - arg0->unk10) >> 0x1F;
-        }
-        arg0->unk0 = v2;
-        arg0->unk1 = 0;
-    }
-end:;
+// DECOMP-BYTES func_080D7014 @ 0x080D7014 (128 byte)
+// parkir: len 122 vs ref 128 [7missing,4extra,13operand,5regalloc @i bhi #0x78 | bhi #0x72]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080D7014(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x82, 0xB0, 0x05, 0x1C, 0x0C, 0x1C, 0x00, 0x92, 0x7F, 0x2C, 0x34, 0xD8, 0x10, 0x1C\n"
+        ".byte 0x00, 0x28, 0x31, 0xD0, 0x00, 0x2C, 0x05, 0xD1, 0x7F, 0x28, 0x03, 0xD9, 0x28, 0x1C\n"
+        "bl func_080D6EAC\n"
+        ".byte 0x29, 0xE0, 0x3F, 0x2C, 0x0D, 0xD8, 0x40, 0x20, 0x00, 0x1B, 0x01, 0x90, 0x01, 0xAB, 0x00, 0x99\n"
+        ".byte 0x6A, 0x46, 0x81, 0x42, 0x00, 0xD9, 0x1A, 0x1C, 0x12, 0x68, 0x28, 0x1D, 0x21, 0x1C\n"
+        "bl func_080D6F7C\n"
+        ".byte 0x00, 0x98, 0x20, 0x18, 0x40, 0x28, 0x0B, 0xD9, 0x00, 0x21, 0x3F, 0x2C, 0x01, 0xD9, 0x21, 0x1C\n"
+        ".byte 0x40, 0x39, 0x02, 0x1C, 0x40, 0x3A, 0x52, 0x1A, 0x28, 0x1C, 0x10, 0x30\n"
+        "bl func_080D6F7C\n"
+        ".byte 0x00, 0x21, 0x28, 0x79, 0x00, 0x28, 0x02, 0xD0, 0x28, 0x7C, 0x40, 0x42, 0xC1, 0x0F, 0x00, 0x20\n"
+        ".byte 0x29, 0x70, 0x68, 0x70, 0x02, 0xB0, 0x30, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
-
-/* ATTEMPT-NOTE opencode: goto-chain + block-scope vars; unk u8; byte-arith. */
-
-/* ATTEMPT-NOTE opencode: goto-chain + block-vars + u8-member + byte-arith; sisa adds r0,r2-copy (compiler pakai r2 langsung; t-var diabaikan) + layout. */

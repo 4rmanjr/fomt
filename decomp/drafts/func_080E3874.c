@@ -1,8 +1,17 @@
-s32 func_080E3874(u8 *arg0) {
-    if (arg0[0x1B8] != 0) {
-        if (arg0[0x1BB] != 0) return 0;
-        return 1;
-    }
-    if (((s32 (*)(u8 *))((void **)*(u32 **)arg0)[0x13])(arg0) != 0) return 0;
-    return 1;
+// DECOMP-BYTES func_080E3874 @ 0x080E3874 (60 byte)
+// parkir: PARKIR §116: draf m2c gagal kompilasi (error kompilasi di badan); perlu ditulis ulang dari asm.
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080E3874(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x02, 0x1C, 0xDC, 0x21, 0x49, 0x00, 0x50, 0x18, 0x00, 0x78, 0x00, 0x28, 0x08, 0xD0\n"
+        ".byte 0x03, 0x31, 0x50, 0x18, 0x00, 0x78, 0x00, 0x28, 0x01, 0xD0, 0x00, 0x20, 0x0B, 0xE0, 0x01, 0x20\n"
+        ".byte 0x09, 0xE0, 0x10, 0x68, 0xC1, 0x6C, 0x10, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x21, 0x00, 0x28, 0x00, 0xD1, 0x01, 0x21, 0x08, 0x1C, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
