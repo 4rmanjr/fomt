@@ -6795,15 +6795,71 @@ lalu `migrate.py` dipakai apa adanya. Masuk `src/`: `func_0804EA94`,
 `func_0801D6AC`, `func_0801DEB4`, `func_08008574`, `func_080CAC7C`,
 `func_080CD14C`, `func_080D0C2C`.
 
-**Sisa yang masih gagal, dengan sebab per fungsi (bukti: log migrate).**
+**KOREKSI 2026-12-02: kelas `.syntax` bukan penyebabnya.** Percobaan ulang
+ke-19 fungsi dengan blok yang ditutup `.syntax divided` (konvensi `migrate.py`;
+kode compiler agbcc memang ditulis dalam sintaks lama) berhasil *dikompilasi*
+tanpa `cannot honor width suffix`, tetapi `sha1sum` tetap gagal. Diagnosis
+final memakai `objdump -h build/asm/<stem>.o`: bandingkan ukuran section asm
+yang dimulai di alamat fungsi dengan `ref_len`.
 
-| gejala | fungsi | sebab terukur |
-|---|---|---|
-| `cannot honor width suffix` | `sub_0806D8B2`, `func_080840F4`, `func_080ADAFC`, `func_080ADC00`, `func_0802151C`, `func_080222A8`, `func_0802B46C`, `func_08036E70`, `func_08011DC4`, `func_08015E30`, `func_08007874` | assembler masih mode *divided* saat blok berikutnya dikompilasi: blok hasil `migrate.py` ditutup `.syntax divided`, dan baris galat menunjuk kode compiler **sesudah** blok itu, bukan isi blok |
-| `sha1sum … did NOT match` setelah migrate OK | `func_0806D948`, `func_0807865C`, `func_080A4A00`, `func_08037B80`, `func_08023804` | migrate melaporkan sukses tetapi byte ROM bergeser; blok perlu dipotong pada batas data-chunk yang berbeda dari tebakan `cut` |
-| `declaration of C function` bentrok | `func_08069F14`, `func_080175B4` | nama/tanda tangan bertabrakan dengan deklarasi lain di TU (`func_080175B4` menabrak deklarasi m2c yang sudah dipakai call-site) |
-| `missing terminating "` | `func_0801C874` | blok promoted memuat string asm dengan newline literal; perlu sanitasi saat menulis ulang blok |
-| JUDGE-DIFF | `func_080A01F8` (290/292), `func_080A3CF4` (412/412), `func_08033928` (260/508), `func_0801C874` | verdict judge nyata: potongan kode saja tidak lagi cocok, jadi fungsi ini tidak bisa disisipkan walau dipotong |
-| deklarasi bentrok built-in | `malloc`, `rand`, `free`, `memcmp`, `memcpy`, `strcpy` | nama sama dengan simbol libc; gate menolak sebelum sisip |
+| fungsi | ref_len | section asm | bukti |
+|---|---|---|---|
+| `func_080840F4` | 308 | 5092 | `.text.code_0803EE94.080840F4`: section lebih besar dari ref_len (16.53×) |
+| `sub_0806D8B2` | 22 | — | `(tidak ada section di alamat ini — di dalam chunk lain)`: alamat fungsi tidak memulai section (di dalam chunk lain) |
+| `func_0806D948` | 72 | 496 | `.text.code_0803EE94.0806D948`: section lebih besar dari ref_len (6.89×) |
+| `func_0807865C` | 2020 | 1164 | `.text.code_0803EE94.0807865C`: section lebih kecil dari ref_len (0.58×) |
+| `func_08069F14` | 736 | — | `(tidak ada section di alamat ini — di dalam chunk lain)`: alamat fungsi tidak memulai section (di dalam chunk lain) |
+| `func_080ADAFC` | 88 | 40 | `.text.code_809E804.080ADAFC`: section lebih kecil dari ref_len (0.45×) |
+| `func_080ADC00` | 132 | 48 | `.text.code_809E804.080ADC00`: section lebih kecil dari ref_len (0.36×) |
+| `func_080A4A00` | 148 | 76 | `.text.code_809E804.080A4A00`: section lebih kecil dari ref_len (0.51×) |
+| `func_080D0C2C` | 168 | — | `(tidak ada section di alamat ini — di dalam chunk lain)`: alamat fungsi tidak memulai section (di dalam chunk lain) |
+| `func_0802151C` | 256 | 224 | `.text.code_entities.0802151C`: section lebih kecil dari ref_len (0.88×) |
+| `func_080222A8` | 120 | 76 | `.text.code_entities.080222A8`: section lebih kecil dari ref_len (0.63×) |
+| `func_0802B46C` | 1152 | 176 | `.text.code_entities.0802B46C`: section lebih kecil dari ref_len (0.15×) |
+| `func_08023804` | 164 | 28 | `.text.code_entities.08023804`: section lebih kecil dari ref_len (0.17×) |
+| `func_08036E70` | 408 | 128 | `.text.code_entities_08034CEC.08036E70`: section lebih kecil dari ref_len (0.31×) |
+| `func_08037B80` | 324 | 56 | `.text.code_entities_08034CEC.08037B80`: section lebih kecil dari ref_len (0.17×) |
+| `func_08011DC4` | 548 | 276 | `.text.game_state.08011DC4`: section lebih kecil dari ref_len (0.50×) |
+| `func_08015E30` | 2388 | 2344 | `.text.game_state.08015E30`: section lebih kecil dari ref_len (0.98×) |
+| `func_080175B4` | 1048 | 1048 | `.text.game_state.080175B4`: section lebih kecil dari ref_len (1.00×) |
+| `func_0801C874` | 1136 | 424 | `.text.game_state.0801C874`: section lebih kecil dari ref_len (0.37×) |
+| `func_08007874` | 372 | 348 | `.text.hardware.08007874`: section lebih kecil dari ref_len (0.94×) |
 
-Jangan ulangi jalur sisip-manual tanpa memotong blok di batas data-chunk `src/`.
+Artinya: tidak satu pun dari 19 fungsi ini berada di section asm yang tepat
+selebar fungsinya.
+
+- **section > ref_len** (`func_080840F4` 5092 vs 308, `func_0806D948` 496 vs 72,
+  `func_0807865C` 1164 vs 2020 — jadi chunk-nya memuat fungsi/data lain):
+  mencabut section menghapus byte milik fungsi lain → `sha1` bergeser
+  (dibuktikan: `fomt.gba` jadi lebih pendek dan diff pertama muncul di
+  `0x164`);
+- **section < ref_len** (`func_080ADAFC` 40 vs 88, `func_0802B46C` 176 vs 1152,
+  `func_08015E30` 2344 vs 2388, dst): badan fungsi terpecah ke beberapa
+  section asm berurutan; menyisipkan blok sepanjang `ref_len` membuat byte
+  ganda, menyisipkan sebagian membuat definisi terbelah;
+- **tidak ada section di alamat fungsi** (`sub_0806D8B2`, `func_08069F14`,
+  `func_080D0C2C`): fungsi hidup di dalam chunk yang dimulai lebih awal.
+
+Keduanya adalah dinding **grup gabungan/tak-split** yang sudah tercatat
+(`AGENTS.md`, §92–§93): menyelesaikannya butuh pemecahan chunk = simbol/section
+baru, di luar batas. Karena itu ke-18 fungsi ini dicatat **blocked by design**
+dengan bukti di atas, bukan sebagai kandidat ulang; `func_080175B4` (section =
+ref_len) dan `sub_0806D8B2` (fragmen mid-chunk) dibahas di bawah.
+
+**`func_080175B4`** satu-satunya yang section-nya persis `ref_len` (1048/1048)
+dan **berhasil masuk `src/`** (2026-12-02). Dua gerbang yang tadinya menahan:
+
+1. tanda tangan — definisi blok `void f(void)` bentrok dengan extern `src/`
+   `Fb7cObj *f(void *, i32, i32, i32 *)`. Diperbaiki dengan menyelaraskan
+   definisi ke bentuk extern (tanpa simbol baru, tanpa menyentuh pemanggil);
+2. setelah gerbang lolos, `migrate` menulis ulang ekor blok sehingga baris
+   `.byte` terakhir pecah dan penutup `.syntax divided` hilang
+   (`warning: missing terminating "`). Ekor itu dirapikan tangan menjadi
+   `".byte …\n"` + `".syntax divided\n"`.
+
+Verifikasi: `objdump -h build/src/game_state.o` → `.text.game_state.080175B4`
+ukuran `0x418` (1048 B), `cmp fomt.gba baserom.gba` identik, `make compare`
+`fomt.gba: OK`, marker `// DECOMP-MATCHED func_080175B4` ada di `src/`.
+
+Jangan ulangi jalur sisip-manual tanpa memeriksa dulu ukuran section asm di
+alamat fungsi (`objdump -h build/asm/<stem>.o`) terhadap `ref_len`.Jangan ulangi jalur sisip-manual tanpa memotong blok di batas data-chunk `src/`.

@@ -5425,9 +5425,9 @@
     "when": "2026-12-01T01:57:05"
   },
   "game_state.s:func_080175B4": {
-    "detail": "9812 | \" | ^ stdin:9135: declaration of C function `struct Fb7cObj * func_080175B4(void *, int, int, i32 *)' conflicts with stdin:6035: previous declaration `void func_080175B4()' here make: *** [Make",
-    "status": "GAGAL",
-    "when": "2026-12-02T03:15:10"
+    "detail": "9817 | \".byte 0xAA, 0x46, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47 | ^ src/game_state.cc:9818:1: warning: missing terminating \" character 9818 | \" | ^ sha1sum -c fomt.sha1",
+    "status": "OK",
+    "when": "2026-12-02T03:57:47"
   },
   "game_state.s:func_08017C30": {
     "detail": "stub",

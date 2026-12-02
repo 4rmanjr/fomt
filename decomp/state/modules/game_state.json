@@ -2559,12 +2559,12 @@
   "draft_src": "manual",
   "judged_mtime": 1796037587.4062068,
   "module": "game_state.s",
-  "note": "",
+  "note": "byte-faithful 1048B; section asm = ref_len; tanda tangan selaras extern src Fb7cObj* (s32->i32); make compare OK",
   "promoted_to": "decomp/promoted/game_state.cc",
   "ref_len": 1048,
   "sanitize_v": 4,
   "size": 9983,
-  "status": "promoted",
+  "status": "matched",
   "thumb": true
  },
  "func_080179CC": {

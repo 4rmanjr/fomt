@@ -6539,7 +6539,7 @@ __attribute__((naked)) void func_080146FC(void) {
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
 // Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
-__attribute__((naked)) void func_080175B4(void) {
+__attribute__((naked)) Fb7cObj *func_080175B4(void *, s32, s32, s32 *) {
     __asm__ volatile (
         ".syntax unified\n"
         ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x8C, 0xB0, 0x07, 0x1C, 0x06, 0x91\n"
