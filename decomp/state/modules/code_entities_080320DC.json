@@ -103,9 +103,9 @@
  "func_08032A00": {
   "addr": 134425088,
   "draft_src": "manual",
-  "judged_mtime": 1796194885.5048358,
+  "judged_mtime": 1796196836.866721,
   "module": "code_entities_080320DC.s",
-  "note": "reloc [(26, 10, 'func_080324BC')] vs ref [(26, 10, 'func_080324BC'), (44, 2, 'vtable_unk_080E6864')]",
+  "note": "byte +0x1a: 0xff vs ref 0x0 [1different @| and r0, r0, #<func_080324BC> | bl #0xfffffabc]",
   "ref_len": 44,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
@@ -331,9 +331,9 @@
  "func_0803436C": {
   "addr": 134431596,
   "draft_src": "manual",
-  "judged_mtime": 1796194937.001718,
+  "judged_mtime": 1796196774.9177148,
   "module": "code_entities_080320DC.s",
-  "note": "len 1492 vs ref 1486 [3extra @>  | movs r0, r0]",
+  "note": "len 1492 vs ref 1486 [3extra,111different @| and r0, r0, #<func_0809E994> | bl #0x6a628]",
   "ref_len": 1491,
   "sanitize_v": 4,
   "size": 14275,

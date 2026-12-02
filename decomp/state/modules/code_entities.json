@@ -64,14 +64,14 @@
  "func_080202A0": {
   "addr": 134349472,
   "draft_src": "manual",
-  "judged_mtime": 1796194803.0380673,
+  "judged_mtime": 1796196822.6521962,
   "module": "code_entities.s",
-  "note": "no ref symbol",
-  "promoted_to": "decomp/promoted/code_entities.cc",
+  "note": "sudah di src; state dipulihkan (marker + section dicek)",
+  "promoted_to": "src/pop_r2.c",
   "ref_len": 36,
   "sanitize_v": 4,
   "size": 388,
-  "status": "failed",
+  "status": "matched",
   "thumb": true
  },
  "func_080202C4": {

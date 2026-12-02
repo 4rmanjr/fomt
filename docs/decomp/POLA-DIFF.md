@@ -7042,3 +7042,75 @@ identik, marker ada, tetapi tidak memenuhi kriteria "section = ref_len persis".
 
 <!-- total baris: 78 | masuk: 16 | blocked: 62 -->
 
+## §146f Sisa 38 judge-DIFF: varian draf per fungsi
+
+Tiap entri dijalankan lima varian draf di pass ini, berurutan sampai ada yang
+lolos: `sym/ref` (relokasi simbolik sepanjang `ref_len`), `raw/ref` (byte
+mentah), `mixed/ref` (hanya relokasi `call` yang simbolik), `sym/sec` dan
+`raw/sec` (span = ukuran section asm, yaitu `ref_len` + padding chunk).
+Kegagalan dicatat apa adanya di `/tmp/sweep.jsonl` dan log
+`decomp/logs/judge_<nama>/`.
+
+Hasil: 5 entri ternyata **sudah** termigrasi dan hanya state-nya basi —
+4 di antaranya tinggal di TU khusus `src/pop_r2.c` (keluarga `pop {r2}`,
+MIGRATE §29), jadi verifikasinya harus `objdump -h build/src/pop_r2.o`,
+bukan `build/src/<stem>.o`; satu (`func_080E0E80`) punya section
+`ref_len+1` karena `ref_len` ganjil (51) — section Thumb selalu genap,
+jadi kriteria "section = ref_len" mustahil untuk `ref_len` ganjil.
+
+33 sisanya blocked dengan baris penolakan nyata dari varian yang paling jauh
+mencapai gate. Pola yang terbaca dari baris-baris itu:
+
+- `byte +0xNN: 0xHH vs ref 0x0` — kata yang di asm berupa relokasi
+  (`abs`/`absL`) tidak bisa direproduksi dari byte ROM mentah maupun
+  `.4byte simbol` karena addend simbol Thumb menggeser nilai (POLA-DIFF
+  §144b); varian `mixed` yang membiarkan data mentah juga gagal;
+- `reloc [(.., 2, 'X')] vs ref [(.., 103, 'X')]` — relokasi ELF jenis
+  `R_ARM_THM_JUMP*` (cabang `bne`) dipetakan `relocs_of` sebagai `abs`,
+  sehingga draf mengemit `.4byte` 4 byte sementara asm mengemit `bne`
+  2 byte → selisih 2 byte (`len 426 vs ref 428`);
+- `declaration of C function ... conflicts` — blok promoted lama bertanda
+  `void f()` masih ada; dihapus untuk `func_0809AE6C`, tetapi varian
+  `sym/sec` menghasilkan `len 426 vs ref 428` sehingga gate tetap menolak.
+
+| fungsi | modul | ref_len | section/ref | disposition | percobaan pass ini & baris yang menolak |
+|---|---|---:|---|---|---|
+| `sub_080D0F60` | code_809E804 | 124 | 124/124 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x76: 0x1 vs ref 0x0 [1operand @i bne #<sub_080D0FDC> / bne #0x7c]` |
+| `func_080507F8` | code_0803EE94 | 108 | 112/112 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x22: 0x80 vs ref 0x0 [1extra,2different @/ and r0, r0, #<__umodsi3> / bl #0x80756]` |
+| `func_08091280` | code_0803EE94 | 300 | 304/304 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x36: 0x3c vs ref 0x0 [16different @/ and r0, r0, #<func_080CE184> / bl #0x3cf04]` |
+| `func_0809AE6C` | code_0803EE94 | 427 | 428/428 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `CP src/code_0803EE94.cc stdin: In function `void func_0809AE6C()': stdin:42495: declaration of C function `void func_0809AE6C()' conflicts with stdin:42408: previous decl` |
+| `func_08070DE4` | code_0803EE94 | 1476 | 1480/1480 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x18: 0xff vs ref 0x0 [1extra,32different @/ and r0, r0, #<func_08070C24> / bl #0xfffffe40]` |
+| `func_080713B8` | code_0803EE94 | 3860 | 3864/3864 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x16: 0xff vs ref 0x0 [286missing,286extra,49operand,12regalloc,14stack,72different @/ and r0, r0, #<func_08070C24> / bl #0xfffff86c]` |
+| `func_080D0EC0` | code_809E804 | 7 | 160/160 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x7: 0x0 vs ref 0x47 [1different @/ bx r1 / movs r0, r1]` |
+| `func_080A5DFC` | code_809E804 | 160 | 164/164 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x66: 0x2d vs ref 0x0 [1different @/ and r0, r0, #<_call_via_r4> / bl #0x2db20]` |
+| `func_0809FE74` | code_809E804 | 440 | 444/444 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x40: 0xb8 vs ref 0x0 [37missing,43different @/ movs r0, r0 <func_0809FE74> / cdp2 p8, #0xb, c0, c8, c9, #0]` |
+| `func_0809D500` | code_actor_0809BFE8 | 664 | 668/668 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x16: 0xc6 vs ref 0xf8 [19different @/ and r0, r0, #<func_0809D8A4> / bl #0x3a4]` |
+| `func_0809D168` | code_actor_0809BFE8 | 684 | 688/688 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x16: 0x92 vs ref 0xf8 [1extra,15different @/ and r0, r0, #<func_0809D8A4> / bl #0x73c]` |
+| `func_0803436C` | code_entities_080320DC | 1491 | 1492/1492 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `len 1492 vs ref 1486 [3extra,107different @/ and r0, r0, #<func_0809E994> / bl #0x6a628]` |
+| `func_08037EF0` | code_entities_08034CEC | 104 | 112/112 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x14: 0x9b vs ref 0x0 [4different @/ and r0, r0, #<_call_via_r1> / bl #0x9ba20]` |
+| `func_0803A394` | code_entities_08034CEC | 1023 | 1028/1028 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x50: 0x4 vs ref 0x0 [46missing,47extra,11operand,32different @/ movs r0, r0 <gUnk_080F1904> / adds r4, r0, r4]` |
+| `func_080E0E80` | code_linkonce | 51 | 52/51 (ref ganjil) | **masuk `src/`** | marker + section dicek (`objdump -h build/src/…o`) |
+| `func_080DE1B4` | code_linkonce | 104 | 108/108 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x5c: 0x22 vs ref 0x0 [1different @/ and r0, r0, #<__builtin_delete> / bl #0xfff22454]` |
+| `func_080E105C` | code_linkonce | 128 | 132/132 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x3c: 0x26 vs ref 0x0 [5different @/ and r0, r0, #<func_08007C28> / bl #0xfff26bcc]` |
+| `func_080D67C8` | code_linkonce | 131 | 132/132 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x8: 0x3d vs ref 0xf8 [2different @/ and r0, r0, #<__as__6AnimalRC6Animal> / bl #0x84]` |
+| `func_080E0908` | code_linkonce | 156 | 168/168 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x24: 0xef vs ref 0x0 [7different @/ and r0, r0, #<free> / bl #0xfffef958]` |
+| `func_080E18A4` | code_linkonce | 184 | 192/192 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x18: 0x25 vs ref 0x0 [27missing,28extra,3operand,5different @/ and r0, r0, #<func_080073E0> / bl #0xfff25b3c]` |
+| `func_080E3504` | code_linkonce | 212 | 216/216 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x26: 0x23 vs ref 0x0 [13different @/ and r0, r0, #<func_080073E0> / bl #0xfff23edc]` |
+| `func_080E40A0` | code_linkonce | 232 | 240/240 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x1a: 0x23 vs ref 0x0 [27missing,28extra,6operand,8different @>  / bl #0xfff23340]` |
+| `func_080E0C38` | code_linkonce | 276 | 280/280 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x38: 0xf2 vs ref 0x0 [1extra,15different @/ and r0, r0, #<_call_via_r2> / bl #0xffff2cdc]` |
+| `func_080D6C58` | code_linkonce | 304 | 308/308 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x18: 0x29 vs ref 0x0 [1extra,9different @/ and r0, r0, #<__builtin_new> / bl #0xfff2997c]` |
+| `func_080E3C3C` | code_linkonce | 336 | 344/344 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x18: 0x23 vs ref 0x0 [54missing,55extra,4operand,1stack,7different @/ and r0, r0, #<func_08007C28> / bl #0xfff23fec]` |
+| `func_080E15C0` | code_linkonce | 604 | 612/612 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x42: 0x25 vs ref 0x0 [108missing,108extra,9operand,2stack,12different @/ and r0, r0, #<func_080073E0> / bl #0xfff25e20]` |
+| `func_080E11EC` | code_linkonce | 676 | 684/684 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x36: 0x26 vs ref 0x0 [117missing,118extra,7operand,10regalloc,12different @/ and r0, r0, #<func_080073E0> / bl #0xfff261f4]` |
+| `func_08013F88` | game_state | 164 | 172/172 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x16: 0xec vs ref 0x0 [3different @/ and r0, r0, #<__builtin_new> / bl #0xfffec64c]` |
+| `func_080171F8` | game_state | 524 | 532/532 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x1c: 0x8d vs ref 0x0 [19different @/ and r0, r0, #<GetMapData> / bl #0x8d4a0]` |
+| `func_080179CC` | game_state | 560 | 564/564 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x24: 0xf7 vs ref 0x0 [20missing,21extra,2operand,1regalloc,3stack,18different @/ and r0, r0, #<func_0800ED2C> / bl #0xffff7360]` |
+| `func_080202A0` | code_entities | 36 | 36/36 | **masuk `src/`** | marker + section dicek (`objdump -h build/src/…o`) |
+| `func_08037ED0` | code_entities_08034CEC | 32 | 32/32 | **masuk `src/`** | marker + section dicek (`objdump -h build/src/…o`) |
+| `func_0803834C` | code_entities_08034CEC | 32 | 32/32 | **masuk `src/`** | marker + section dicek (`objdump -h build/src/…o`) |
+| `func_08037470` | code_entities_08034CEC | 36 | 36/36 | **masuk `src/`** | marker + section dicek (`objdump -h build/src/…o`) |
+| `__umodsi3` | code_809E804 | 18 | None/ref | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x4: 0xbd vs ref 0x0 [1extra,3operand @i bpl #<__modsi3> / bpl #0xffffff82]` |
+| `__udivsi3` | code_809E804 | 116 | None/ref | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x4: 0xf3 vs ref 0x0 [2operand @i bpl #<__divsi3> / bpl #0xffffffee]` |
+| `func_0809C510` | code_actor_0809BFE8 | 160 | None/ref | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x3c: 0xd4 vs ref 0x0 [1extra,8different @/ movs r0, r0 <gUnk_081036D4> / adds r6, #0xd4]` |
+| `func_08032A00` | code_entities_080320DC | 44 | None/ref | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x1a: 0xff vs ref 0x0 [1different @/ and r0, r0, #<func_080324BC> / bl #0xfffffabc]` |
+

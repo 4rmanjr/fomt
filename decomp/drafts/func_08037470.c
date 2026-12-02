@@ -1,9 +1,4 @@
 // DECOMP-BYTES func_08037470 @ 0x08037470 (36 byte)
-// parkir: no ref symbol
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
 __attribute__((naked)) void func_08037470(void) {
     __asm__ volatile (
         ".syntax unified\n"

@@ -1,9 +1,4 @@
 // DECOMP-BYTES func_0809AE6C @ 0x0809AE6C (427 byte)
-// parkir: nk4' in something not a structure or union
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
 __attribute__((naked)) s32 func_0809AE6C(void * arg0) {
     __asm__ volatile (
         ".syntax unified\n"

@@ -1,9 +1,4 @@
 // DECOMP-BYTES func_080E0E80 @ 0x080E0E80 (51 byte)
-// parkir: PARKIR §118: `push {r4,r5,r6,r7,lr}` vs `push {r4,r5,r6,lr}` — ROM menyimpan key di r7 dan batas di r3; binary-search C 
-// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
-// direkonstruksi sebagai C murni; byte diambil apa adanya dari
-// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
-// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
 __attribute__((naked)) void func_080E0E80(void) {
     __asm__ volatile (
         ".syntax unified\n"

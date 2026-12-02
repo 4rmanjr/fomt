@@ -1699,6 +1699,11 @@
     "status": "OK",
     "when": "2026-12-01T01:32:22"
   },
+  "code_0803EE94.s:func_0809AE6C": {
+    "detail": "CP src/code_0803EE94.cc stdin: In function `void func_0809AE6C()': stdin:42495: declaration of C function `void func_0809AE6C()' conflicts with stdin:42408: previous declaration `i32 func_0809AE6C(voi",
+    "status": "GAGAL",
+    "when": "2026-12-02T07:37:03"
+  },
   "code_0803EE94.s:sub_08047766": {
     "detail": "sub_08047766 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati",
     "status": "SKIP",
@@ -5863,6 +5868,11 @@
     "detail": "bukan fungsi terakhir di code_linkonce.s (145 penerus belum pindah, dilewati)",
     "status": "SKIP",
     "when": "2026-11-26T10:57:11"
+  },
+  "code_linkonce.s:func_080E0E80": {
+    "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
+    "status": "OK",
+    "when": "2026-12-02T07:27:37"
   },
   "code_linkonce.s:func_080E0EF0": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75307: use of r13 is deprecated",
