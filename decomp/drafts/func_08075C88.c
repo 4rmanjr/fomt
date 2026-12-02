@@ -1,10 +1,10 @@
 // DECOMP-BYTES func_08075C88 @ 0x08075C88 (304 byte)
-// parkir: fragmen byte-faithful; sig = extern promoted (void*, s16)
+// parkir: fragmen byte-faithful; blok lama dihapus; sig extern src (void*, i16)
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
 // Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
-__attribute__((naked)) void func_08075C88(void) {
+__attribute__((naked)) s32 func_08075C88(void *arg0, s16 arg1) {
     __asm__ volatile (
         ".syntax unified\n"
         ".byte 0x30, 0xB5, 0x81, 0xB0, 0x04, 0x1C, 0x09, 0x04, 0x0B, 0x0C, 0x0A, 0x14, 0x11, 0x1C, 0xA0, 0x31\n"

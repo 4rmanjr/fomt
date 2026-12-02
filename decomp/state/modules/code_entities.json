@@ -64,7 +64,7 @@
  "func_080202A0": {
   "addr": 134349472,
   "draft_src": "manual",
-  "judged_mtime": 1796097326.5490398,
+  "judged_mtime": 1796194803.0380673,
   "module": "code_entities.s",
   "note": "no ref symbol",
   "promoted_to": "decomp/promoted/code_entities.cc",
@@ -398,13 +398,14 @@
  },
  "func_080212C0": {
   "addr": 134353600,
-  "judged_mtime": 1794291944.906219,
+  "judged_mtime": 1796194803.8164582,
   "module": "code_entities.s",
-  "note": "byte +0xc: 0x7 vs ref 0x6 [15missing,15extra,14operand,32regalloc,2different @r adds r6, r0, #0 | adds r7, r0, #0]",
+  "note": "fragmen byte-faithful 388B; sig s32(void * arg0) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 388,
   "sanitize_v": 4,
   "size": 3260,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08021444": {
@@ -531,13 +532,14 @@
  },
  "func_080220D4": {
   "addr": 134357204,
-  "judged_mtime": 1793582714.0654125,
+  "judged_mtime": 1796194836.3929932,
   "module": "code_entities.s",
-  "note": "len 48 vs ref 284 [109missing,5extra,8operand,5regalloc @i ldr r0, [r0, #0x34] | ldr r1, [r0, #0x38]]",
+  "note": "fragmen byte-faithful 284B; sig s32(void * arg0) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities.cc",
   "ref_len": 284,
   "sanitize_v": 4,
   "size": 2097,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080221F0": {

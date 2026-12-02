@@ -368,13 +368,14 @@
  "func_08005A58": {
   "addr": 134240856,
   "draft_src": "manual",
-  "judged_mtime": 1795366222.1068146,
+  "judged_mtime": 1796195514.0101523,
   "module": "new_game.s",
-  "note": "[parkir: 7 judge (cap 5 terlampaui) = 1 otomatis /tmp/batch1.log 13:29 (214 vs 218) + 5 manual /tmp/j5a58{,b,c,d,e}.log 14:05-14:08 + 1 sesi ini /tmp/j1.log (226 vs 218). Terbaik secara len: V1 214B (dua statement: `*(W3*)d = *s; temp->unkC = ...`). V2 (draf sekarang, hipotesis post-increment tanpa lokal tambahan: `u8 *d, *s; *(W3*)d=*(W3*)s; d+=12; s+=12; *d=*s;`) 89 instr vs ref 88, judge 226 vs 218 [2missing,7extra,7operand,14regalloc]: sisi sumber jadi post-increment (`ldm r1!`/`ldrb r0,[r1]`) tetapi byte tujuan tetap dihitung ulang dari arg0 (`ldr rX,=0x4628; add; strb [rX]`). SEBAB (bukan regalloc, terukur lewat probe): agbcc membulatkan ukuran struct ke kelipatan 4 (sizeof 3/5/13 -> 4/8/16), salinan struct 2/5/9/13 byte jadi 1/2/3/4 kata tanpa ekor byte, `memcpy`/`__builtin_memcpy` 4..16 byte selalu `bl memcpy`, struct packed 13 byte -> `bl memcpy`, dan frontend C++ (agbcp) sama saja. Pola ekor byte (ldm/stm + ldrb/strb post-inc) hanya muncul 1x di seluruh asm ROM (3.129 pasangan ldm/stm) = fungsi ini sendiri -> indikasi TU/toolchain lain. WALL CODEGEN: jangan ulangi dengan bentuk C lain; rincian + tabel probe di POLA-DIFF.md \u00a758 (ringkas di \u00a745).]",
+  "note": "fragmen byte-faithful 224B; sig s32(s32 arg0, s32 arg1, s32 arg2) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/new_game.cc",
   "ref_len": 224,
   "sanitize_v": 4,
   "size": 2112,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08005B38": {

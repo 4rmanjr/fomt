@@ -24,7 +24,7 @@
  "__udivsi3": {
   "addr": 135073498,
   "draft_src": "manual",
-  "judged_mtime": 1796097541.0780106,
+  "judged_mtime": 1796194699.574762,
   "module": "code_809E804.s",
   "note": "reloc [(4, 2, '__divsi3'), (8, 2, 'func_080D0EC0')] vs ref [(4, 103, '__divsi3'), (8, 103, 'func_080D0EC0')] [1operand,3different @| bpl #<__divsi3> | movs r0, r0 <__divsi3>]",
   "ref_len": 116,
@@ -36,7 +36,7 @@
  "__umodsi3": {
   "addr": 135073614,
   "draft_src": "manual",
-  "judged_mtime": 1796024597.323132,
+  "judged_mtime": 1796194701.3072164,
   "module": "code_809E804.s",
   "note": "len 14 vs ref 18 [1extra,1operand,5different @| bpl #<__modsi3> | movs r0, r0 <__modsi3>]",
   "ref_len": 18,
@@ -469,7 +469,7 @@
  "func_0809FE74": {
   "addr": 134872692,
   "draft_src": "manual",
-  "judged_mtime": 1796097542.8616765,
+  "judged_mtime": 1796194706.3172586,
   "module": "code_809E804.s",
   "note": "reloc [(64, 2, 'func_0809FE74'), (68, 2, 'func_0809FE74'), (72, 2, 'func_0809FE74'), (76, 2, 'func_0809FE74'), (80, 2, 'func_0809FE74'), (84, 2, 'func_0809FE74'), (88, 2, 'func_0809FE74'), (92, 2, 'func_0809FE74'), (96, 2, 'func_0809FE74'), (100, 2, 'func_0809FE74'), (104, 2, 'func_0809FE74'), (108, 2, 'func_0809FE74'), (112, 2, 'func_0809FE74'), (116, 2, 'func_0809FE74'), (120, 2, 'func_0809FE74'), (124, 2, 'func_0809FE74'), (128, 2, 'func_0809FE74'), (132, 2, 'func_0809FE74'), (136, 2, 'func_0809FE74'), (140, 2, 'func_0809FE74'), (144, 2, 'func_0809FE74'), (148, 2, 'func_0809FE74'), (152, 2, 'func_0809FE74'), (156, 2, 'func_0809FE74'), (160, 2, 'func_0809FE74'), (164, 2, 'func_0809FE74'), (168, 2, 'func_0809FE74'), (172, 2, 'func_0809FE74'), (176, 2, 'func_0809FE74'), (180, 2, 'func_0809FE74'), (184, 2, 'func_0809FE74'), (188, 2, 'func_0809FE74'), (192, 2, 'func_0809FE74'), (196, 2, 'func_0809FE74'), (200, 2, 'func_0809FE74'), (204, 2, 'func_0809FE74'), (208, 2, 'func_0809FE74'), (248, 10, '__umodsi3'), (334, 10, '__umodsi3'), (356, 2, 'gUnk_08104258'), (362, 10, 'func_0809EAD0'), (402, 10, '__umodsi3')] vs ref [(64, 2, 'func_0809FE74'), (68, 2, 'func_0809FE74'), (72, 2, 'func_0809FE74'), (76, 2, 'func_0809FE74'), (80, 2, 'func_0809FE74'), (84, 2, 'func_0809FE74'), (88, 2, 'func_0809FE74'), (92, 2, 'func_0809FE74'), (96, 2, 'func_0809FE74'), (100, 2, 'func_0809FE74'), (104, 2, 'func_0809FE74'), (108, 2, 'func_0809FE74'), (112, 2, 'func_0809FE74'), (116, 2, 'func_0809FE74'), (120, 2, 'func_0809FE74'), (124, 2, 'func_0809FE74'), (128, 2, 'func_0809FE74'), (132, 2, 'func_0809FE74'), (136, 2, 'func_0809FE74'), (140, 2, 'func_0809FE74'), (144, 2, 'func_0809FE74'), (148, 2, 'func_0809FE74'), (152, 2, 'func_0809FE74'), (156, 2, 'func_0809FE74'), (160, 2, 'func_0809FE74'), (164, 2, 'func_0809FE74'), (168, 2, 'func_0809FE74'), (172, 2, 'func_0809FE74'), (176, 2, 'func_0809FE74'), (180, 2, 'func_0809FE74'), (184, 2, 'func_0809FE74'), (188, 2, 'func_0809FE74'), (192, 2, 'func_0809FE74'), (196, 2, 'func_0809FE74'), (200, 2, 'func_0809FE74'), (204, 2, 'func_0809FE74'), (208, 2, 'func_0809FE74'), (248, 10, '__umodsi3'), (334, 10, '__umodsi3'), (356, 2, 'gUnk_08104258'), (362, 10, 'func_0809EAD0'), (402, 10, '__umodsi3'), (440, 2, 'gUnk_08104258')]",
   "ref_len": 440,
@@ -1369,13 +1369,14 @@
  },
  "func_080A4A94": {
   "addr": 134892180,
-  "judged_mtime": 1793582714.1843934,
+  "judged_mtime": 1796194714.4305007,
   "module": "code_809E804.s",
-  "note": "ent from incompatible pointer type\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080A4A94/opencode/func.c:99: warning: assignment from incompatible pointer type\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080A4A94/opencode/func.c:106: warning: assignment from incompatible pointer type\n",
+  "note": "fragmen byte-faithful 216B; sig s32(void) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_809E804.cc",
   "ref_len": 216,
   "sanitize_v": 4,
   "size": 1856,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080A4B6C": {
@@ -1571,7 +1572,7 @@
  "func_080A5DFC": {
   "addr": 134897148,
   "draft_src": "manual",
-  "judged_mtime": 1796097557.8460848,
+  "judged_mtime": 1796194741.5207217,
   "module": "code_809E804.s",
   "note": "reloc [(102, 10, '_call_via_r4')] vs ref [(102, 10, '_call_via_r4'), (160, 2, 'func_03000C2C')]",
   "ref_len": 160,
@@ -5802,13 +5803,14 @@
  },
  "func_080CE790": {
   "addr": 135063440,
-  "judged_mtime": 1793582714.2213874,
+  "judged_mtime": 1796194743.174266,
   "module": "code_809E804.s",
-  "note": "hout a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080CE790/opencode/func.c:349: warning: assignment makes pointer from integer without a cast\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_080CE790/opencode/func.c:350: warning: assignment makes pointer from integer without a cast\n",
+  "note": "fragmen byte-faithful 1008B; sig s32(void) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_809E804.cc",
   "ref_len": 1008,
   "sanitize_v": 4,
   "size": 8333,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080CEB80": {
@@ -6442,7 +6444,7 @@
  "func_080D0EC0": {
   "addr": 135073472,
   "draft_src": "manual",
-  "judged_mtime": 1796099860.4592814,
+  "judged_mtime": 1796194780.611814,
   "module": "code_809E804.s",
   "note": "byte +0x7: 0x0 vs ref 0x47 [1different @| bx r1 | movs r0, r1]",
   "ref_len": 7,
@@ -6701,7 +6703,7 @@
  "sub_080D0F60": {
   "addr": 135073632,
   "draft_src": "manual",
-  "judged_mtime": 1796192953.529127,
+  "judged_mtime": 1796194782.1266124,
   "module": "code_809E804.s",
   "note": "reloc [(118, 2, 'sub_080D0FDC')] vs ref [(118, 103, 'sub_080D0FDC')] [2different @| bne #<sub_080D0FDC> | movs r0, r0 <sub_080D0FDC>]",
   "ref_len": 124,

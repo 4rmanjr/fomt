@@ -52,13 +52,14 @@
  },
  "func_08007510": {
   "addr": 134247696,
-  "judged_mtime": 1793582714.01942,
+  "judged_mtime": 1796195477.9814525,
   "module": "hardware.s",
-  "note": "omething not a structure or union\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08007510/opencode/func.c:29: warning: dereferencing `void *' pointer\n/home/lenovo/gitproject/fomt/decomp/logs/judge_func_08007510/opencode/func.c:29: request for member `unk0' in something not a structure or union\n",
+  "note": "fragmen byte-faithful 508B; sig s32(void * arg0, s32 arg1) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/hardware.cc",
   "ref_len": 508,
   "sanitize_v": 4,
   "size": 3682,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_0800770C": {

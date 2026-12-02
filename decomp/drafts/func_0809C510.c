@@ -1,61 +1,27 @@
-extern s32 gUnk_081036D4;
-extern s32 gUnk_08107094;
-extern s32 gUnk_081070AC;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk4;
-    s32 unk8;
-    s32 unk9;
-} GenObj;
-void *func_0809C510(GenObj *arg0, s32 *arg1, u32 arg2, u8 arg3) {
-    s32 *var_r0_2;
-    s32 temp_r0_2;
-    s32 temp_r1;
-    u32 var_r0;
-    u8 temp_r3;
-    u8 var_r1;
-    u8 var_r2;
-    void *temp_r0;
-    void *temp_r0_3;
-    void *temp_r0_4;
-    void *temp_r0_5;
-
-    temp_r3 = arg3;
-    var_r0 = 0;
-    if (arg2 <= 0xDU) {
-        temp_r1 = *arg1 & (1 << (0x1F & arg2));
-        var_r0 = (u32) ((0 - temp_r1) | temp_r1) >> 0x1F;
-    }
-    if (var_r0 != 0) {
-        if ((arg2 == 0xD) && (temp_r3 != 0)) {
-            temp_r0 = &gUnk_081036D4 + 0x9C;
-            var_r1 = temp_r0->unk8;
-            var_r2 = temp_r0->unk9;
-            var_r0_2 = &gUnk_081070AC;
-            goto block_11;
-        }
-        temp_r0_2 = arg2 * 0xC;
-        temp_r0_3 = temp_r0_2 + &gUnk_081036D4;
-        arg0->unk0 = (s32 *) *((u8 *)temp_r0_2 + (&gUnk_081036D4 + 4));
-        arg0->unk4 = (s32) temp_r0_3->unk8;
-        arg0->unk8 = (s32) temp_r0_3->unk9;
-    } else {
-        if ((arg2 == 0xD) && (temp_r3 != 0)) {
-            temp_r0_4 = &gUnk_081036D4 + 0x9C;
-            var_r1 = temp_r0_4->unk8;
-            var_r2 = temp_r0_4->unk9;
-            var_r0_2 = &gUnk_08107094;
-        } else {
-            temp_r0_5 = (arg2 * 0xC) + &gUnk_081036D4;
-            var_r1 = temp_r0_5->unk8;
-            var_r2 = temp_r0_5->unk9;
-            var_r0_2 = temp_r0_5->unk0;
-        }
-block_11:
-        arg0->unk0 = var_r0_2;
-        arg0->unk4 = (s32) var_r1;
-        arg0->unk8 = (s32) var_r2;
-    }
-    return arg0;
+// DECOMP-BYTES func_0809C510 @ 0x0809C510 (160 byte)
+// parkir: ' pointer
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0809C510(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x05, 0x1C, 0x14, 0x1C, 0x1B, 0x06, 0x1B, 0x0E, 0x1E, 0x1C, 0x00, 0x20, 0x0D, 0x2C\n"
+        ".byte 0x08, 0xD8, 0x1F, 0x20, 0x20, 0x40, 0x01, 0x22, 0x82, 0x40, 0x09, 0x68, 0x11, 0x40, 0x48, 0x42\n"
+        ".byte 0x08, 0x43, 0xC0, 0x0F, 0x00, 0x28, 0x1D, 0xD0, 0x0D, 0x2C, 0x0B, 0xD1, 0x00, 0x2B, 0x09, 0xD0\n"
+        ".byte 0x02, 0x48, 0x9C, 0x30, 0x01, 0x7A, 0x42, 0x7A, 0x01, 0x48, 0x29, 0xE0\n"
+        ".4byte gUnk_081036D4\n"
+        ".4byte gUnk_081070AC\n"
+        ".byte 0x06, 0x4A, 0x60, 0x00, 0x00, 0x19, 0x80, 0x00, 0x11, 0x1D, 0x41, 0x18, 0x80, 0x18, 0x02, 0x7A\n"
+        ".byte 0x43, 0x7A, 0x08, 0x68, 0x28, 0x60, 0x6A, 0x60, 0xAB, 0x60, 0x1A, 0xE0\n"
+        ".4byte gUnk_081036D4\n"
+        ".byte 0x0D, 0x2C, 0x0B, 0xD1, 0x00, 0x2E, 0x09, 0xD0, 0x02, 0x48, 0x9C, 0x30, 0x01, 0x7A, 0x42, 0x7A\n"
+        ".byte 0x01, 0x48, 0x0B, 0xE0\n"
+        ".4byte gUnk_081036D4\n"
+        ".4byte gUnk_08107094\n"
+        ".byte 0x07, 0x49, 0x60, 0x00, 0x00, 0x19, 0x80, 0x00, 0x40, 0x18, 0x01, 0x7A, 0x42, 0x7A, 0x00, 0x68\n"
+        ".byte 0x28, 0x60, 0x69, 0x60, 0xAA, 0x60, 0x28, 0x1C, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

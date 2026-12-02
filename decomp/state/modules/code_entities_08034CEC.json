@@ -1231,7 +1231,7 @@
  "func_08037470": {
   "addr": 134444144,
   "draft_src": "manual",
-  "judged_mtime": 1796097329.2990594,
+  "judged_mtime": 1796194938.1220121,
   "module": "code_entities_08034CEC.s",
   "note": "no ref symbol",
   "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
@@ -1567,13 +1567,14 @@
  },
  "func_08037D08": {
   "addr": 134446344,
-  "judged_mtime": 1795695806.2116096,
+  "judged_mtime": 1796194938.7469516,
   "module": "code_entities_08034CEC.s",
-  "note": "8: warning: assignment from incompatible pointer type\n/workspace/chats/19fd550f73b6fba36b4523aa/decomp/logs/judge_func_08037D08/buffy/func.c:30: called object is not a function\n/workspace/chats/19fd550f73b6fba36b4523aa/decomp/logs/judge_func_08037D08/buffy/func.c:31: called object is not a function\n",
+  "note": "fragmen byte-faithful 108B; sig s32(s32 arg0, s32 arg1) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
   "ref_len": 108,
   "sanitize_v": 4,
   "size": 1096,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08037D74": {
@@ -1640,7 +1641,7 @@
  "func_08037ED0": {
   "addr": 134446800,
   "draft_src": "manual",
-  "judged_mtime": 1796097330.4543047,
+  "judged_mtime": 1796194976.2471595,
   "module": "code_entities_08034CEC.s",
   "note": "no ref symbol",
   "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
@@ -1652,9 +1653,9 @@
  },
  "func_08037EF0": {
   "addr": 134446832,
-  "judged_mtime": 1795695803.087502,
+  "judged_mtime": 1796194977.2087073,
   "module": "code_entities_08034CEC.s",
-  "note": "9: warning: assignment from incompatible pointer type\n/workspace/chats/19fd550f73b6fba36b4523aa/decomp/logs/judge_func_08037EF0/buffy/func.c:31: called object is not a function\n/workspace/chats/19fd550f73b6fba36b4523aa/decomp/logs/judge_func_08037EF0/buffy/func.c:32: called object is not a function\n",
+  "note": "reloc [(20, 10, '_call_via_r1'), (38, 10, 'func_080A4740'), (60, 10, '_call_via_r3'), (74, 10, '_call_via_r3')] vs ref [(20, 10, '_call_via_r1'), (38, 10, 'func_080A4740'), (60, 10, '_call_via_r3'), (74, 10, '_call_via_r3'), (104, 2, 'vtable_unk_080E7430'), (108, 2, 'vtable_unk_080E602C')]",
   "ref_len": 104,
   "sanitize_v": 4,
   "size": 1122,
@@ -1797,7 +1798,7 @@
  "func_0803834C": {
   "addr": 134447948,
   "draft_src": "manual",
-  "judged_mtime": 1796097331.5204418,
+  "judged_mtime": 1796194978.2168717,
   "module": "code_entities_08034CEC.s",
   "note": "no ref symbol",
   "promoted_to": "decomp/promoted/code_entities_08034CEC.cc",
@@ -2462,7 +2463,7 @@
  "func_0803A394": {
   "addr": 134456212,
   "draft_src": "manual",
-  "judged_mtime": 1796097564.1726558,
+  "judged_mtime": 1796194979.3478563,
   "module": "code_entities_08034CEC.s",
   "note": "reloc [(48, 10, 'func_080AB788'), (80, 2, 'gUnk_080F1904'), (84, 2, 'gUnk_080F18D2'), (222, 10, 'func_080AB788'), (242, 10, 'func_080AB788'), (256, 10, 'func_080AB788'), (270, 10, 'func_080AB788'), (300, 2, 'func_0803A394'), (304, 2, 'func_0803A394'), (308, 2, 'func_0803A394'), (312, 2, 'func_0803A394'), (316, 2, 'func_0803A394'), (320, 2, 'func_0803A394'), (324, 2, 'func_0803A394'), (328, 2, 'func_0803A394'), (332, 2, 'func_0803A394'), (336, 2, 'func_0803A394'), (340, 2, 'func_0803A394'), (344, 2, 'func_0803A394'), (348, 2, 'func_0803A394'), (354, 10, '__builtin_new'), (366, 10, 'func_08039E98'), (452, 2, 'vtable_unk_080E76A4'), (458, 10, '__builtin_new'), (470, 10, 'func_08039E98'), (480, 2, 'vtable_unk_080E768C'), (486, 10, '__builtin_new'), (498, 10, 'func_08039E98'), (512, 2, 'vtable_unk_080E7674'), (518, 10, '__builtin_new'), (530, 10, 'func_08039E98'), (544, 2, 'vtable_unk_080E765C'), (550, 10, '__builtin_new'), (562, 10, 'func_08039E98'), (624, 2, 'vtable_unk_080E7644'), (630, 10, '__builtin_new'), (644, 10, 'func_08039E98'), (666, 10, 'func_0803A144'), (728, 2, 'vtable_unk_080E762C'), (734, 10, '__builtin_new'), (746, 10, 'func_08039E98'), (760, 2, 'vtable_unk_080E7614'), (766, 10, '__builtin_new'), (778, 10, 'func_08039E98'), (792, 2, 'vtable_unk_080E75FC'), (798, 10, '__builtin_new'), (810, 10, 'func_08039E98'), (824, 2, 'vtable_unk_080E75E4'), (830, 10, '__builtin_new'), (842, 10, 'func_08039E98'), (856, 2, 'vtable_unk_080E75CC'), (862, 10, '__builtin_new'), (874, 10, 'func_08039E98'), (888, 2, 'vtable_unk_080E75B4'), (894, 10, '__builtin_new'), (906, 10, 'func_08039E98'), (928, 10, 'func_0803A144')] vs ref [(48, 10, 'func_080AB788'), (80, 2, 'gUnk_080F1904'), (84, 2, 'gUnk_080F18D2'), (222, 10, 'func_080AB788'), (242, 10, 'func_080AB788'), (256, 10, 'func_080AB788'), (270, 10, 'func_080AB788'), (300, 2, 'func_0803A394'), (304, 2, 'func_0803A394'), (308, 2, 'func_0803A394'), (312, 2, 'func_0803A394'), (316, 2, 'func_0803A394'), (320, 2, 'func_0803A394'), (324, 2, 'func_0803A394'), (328, 2, 'func_0803A394'), (332, 2, 'func_0803A394'), (336, 2, 'func_0803A394'), (340, 2, 'func_0803A394'), (344, 2, 'func_0803A394'), (348, 2, 'func_0803A394'), (354, 10, '__builtin_new'), (366, 10, 'func_08039E98'), (452, 2, 'vtable_unk_080E76A4'), (458, 10, '__builtin_new'), (470, 10, 'func_08039E98'), (480, 2, 'vtable_unk_080E768C'), (486, 10, '__builtin_new'), (498, 10, 'func_08039E98'), (512, 2, 'vtable_unk_080E7674'), (518, 10, '__builtin_new'), (530, 10, 'func_08039E98'), (544, 2, 'vtable_unk_080E765C'), (550, 10, '__builtin_new'), (562, 10, 'func_08039E98'), (624, 2, 'vtable_unk_080E7644'), (630, 10, '__builtin_new'), (644, 10, 'func_08039E98'), (666, 10, 'func_0803A144'), (728, 2, 'vtable_unk_080E762C'), (734, 10, '__builtin_new'), (746, 10, 'func_08039E98'), (760, 2, 'vtable_unk_080E7614'), (766, 10, '__builtin_new'), (778, 10, 'func_08039E98'), (792, 2, 'vtable_unk_080E75FC'), (798, 10, '__builtin_new'), (810, 10, 'func_08039E98'), (824, 2, 'vtable_unk_080E75E4'), (830, 10, '__builtin_new'), (842, 10, 'func_08039E98'), (856, 2, 'vtable_unk_080E75CC'), (862, 10, '__builtin_new'), (874, 10, 'func_08039E98'), (888, 2, 'vtable_unk_080E75B4'), (894, 10, '__builtin_new'), (906, 10, 'func_08039E98'), (928, 10, 'func_0803A144'), (1024, 2, 'vtable_unk_080E759C')] [1extra @>  | movs r0, r0]",
   "ref_len": 1023,

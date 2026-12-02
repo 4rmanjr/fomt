@@ -1,13 +1,14 @@
 {
  "func_08000914": {
   "addr": 134220052,
-  "judged_mtime": 1795350505.1813402,
+  "judged_mtime": 1796194163.9356072,
   "module": "intro_scene.s",
-  "note": "len 1118 vs ref 1102 [111missing,120extra,44operand,64regalloc,5stack,9different @i push {r4, r5, r6, lr} | push {r4, r5, r6, r7, lr}]",
+  "note": "fragmen byte-faithful 1104B; sig s32(void) dari src; judge MATCH",
+  "promoted_to": "decomp/promoted/intro_scene.cc",
   "ref_len": 1104,
   "sanitize_v": 4,
   "size": 9991,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08000D64": {

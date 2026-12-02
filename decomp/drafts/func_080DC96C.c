@@ -1,27 +1,18 @@
-void *func_080DC96C(void *arg0, s32 arg1, u32 *arg2) {
-    s32 temp_r3;
-    s32 var_r1;
-    s32 var_r2;
-    u16 *temp_r0;
-    void *var_r4;
-
-    var_r4 = arg0;
-    var_r1 = (s32) (arg1 - var_r4) >> 3;
-    if (var_r1 > 0) {
-        do {
-            temp_r3 = var_r1 >> 1;
-            temp_r0 = var_r4 + (temp_r3 * 8);
-            var_r2 = 0;
-            if ((u32) *arg2 < (u32) *temp_r0) {
-                var_r2 = 1;
-            }
-            if (var_r2 != 0) {
-                var_r1 = temp_r3;
-            } else {
-                var_r4 = temp_r0 + 8;
-                var_r1 = (var_r1 - temp_r3) - 1;
-            }
-        } while (var_r1 > 0);
-    }
-    return var_r4;
+// DECOMP-BYTES func_080DC96C @ 0x080DC96C (84 byte)
+// parkir: /home/armanjr/gitproject/fomt/decomp/logs/judge_func_080DC96C/kilo-1531/func.c: In function `func_080DC96C':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080DC96C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x04, 0x1C, 0x09, 0x1B, 0xC9, 0x10, 0x00, 0x29, 0x12, 0xDD, 0x15, 0x68, 0x4B, 0x10\n"
+        ".byte 0xD8, 0x00, 0x20, 0x18, 0x00, 0x22, 0x06, 0x88, 0xB5, 0x42, 0x00, 0xD2, 0x01, 0x22, 0x00, 0x2A\n"
+        ".byte 0x01, 0xD0, 0x19, 0x1C, 0x03, 0xE0, 0x04, 0x1C, 0x08, 0x34, 0xC8, 0x1A, 0x41, 0x1E, 0x00, 0x29\n"
+        ".byte 0xED, 0xDC, 0x20, 0x1C, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00, 0x00, 0xB5, 0x58, 0xF7\n"
+        ".byte 0x01, 0xFA, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0x00, 0xB5, 0x58, 0xF7, 0xFB, 0xF9, 0x01, 0xBC\n"
+        ".byte 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

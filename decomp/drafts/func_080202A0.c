@@ -1,5 +1,5 @@
 // DECOMP-BYTES func_080202A0 @ 0x080202A0 (36 byte)
-// parkir: blok promoted hilang saat rollback batch; judge ulang
+// parkir: no ref symbol
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
 // baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.

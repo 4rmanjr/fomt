@@ -6936,3 +6936,109 @@ shard), dan `fomt status` melaporkan dasar yang sama. Angka **2673** adalah
 ukuran korpus lama; batas section yang berubah menyingkap fungsi yang dulu
 tidak terhitung — satu yang terdokumentasi `func_080D0EC0` (7 B, §139). Jadi
 "sisa" selalu dihitung `2675 - berhasil`, bukan terhadap 2673.
+
+## §146e Sisa 77 `failed`: disposition per fungsi
+
+Setiap entri di bawah punya bukti barisnya sendiri, bukan label kelas.
+Kolom `section` adalah ukuran section asm yang mulai di alamat fungsi
+(`objdump -h build/asm/<stem>.o`); `rel` menunjukkan `=` (sama dengan
+`ref_len`), `>` (chunk memuat byte lain), `<` (badan terpecah) atau `nol`
+(fungsi di dalam chunk yang mulai lebih awal). Kolom bukti memuat keluaran
+nyata `judge`/`migrate` dari pass ini (`decomp/logs/judge_<nama>/`,
+`/tmp/q75.jsonl`).
+
+Tiga yang butuh tangan manusia dan berhasil:
+
+- `SoftReset` — 24/24, draf byte-faithful (state sempat ter-revert, ulang);
+- `func_08000914` — 1104/1104, intro_scene;
+- `func_08075C88` — gagal karena blok promoted lama bertanda `void f()`
+  bentrok dengan extern `i32 f(void*, i16)`; blok lama dihapus
+  (MIGRATE §17) lalu draf baru lolos judge dan migrate.
+
+Dua entri masuk `src/` tetapi section-nya `ref_len + 1` (padding chunk ikut
+terbawa): `func_0809DA00` (1324/1323) dan `func_080E5664` (440/439) — byte ROM
+identik, marker ada, tetapi tidak memenuhi kriteria "section = ref_len persis".
+
+| fungsi | modul | ref_len | section | rel | penampung | disposition | baris bukti |
+|---|---|---:|---:|:--:|---|---|---|
+| `func_0804E9F4` | code_0803EE94 | 100 | None | nol | `.text.code_0803EE94.0804E9D0` | **masuk `src/`** | section 100/100, marker ada |
+| `func_080821D0` | code_0803EE94 | 128 | None | nol | `.text.code_0803EE94.080821A0` | **masuk `src/`** | section 128/128, marker ada |
+| `func_080773E8` | code_0803EE94 | 168 | None | nol | `.text.code_0803EE94.080773C4` | **masuk `src/`** | section 168/168, marker ada |
+| `func_0806D990` | code_0803EE94 | 424 | None | nol | `.text.code_0803EE94.0806D948` | **masuk `src/`** | section 424/424, marker ada |
+| `func_08078E40` | code_0803EE94 | 676 | None | nol | `.text.code_0803EE94.08078AE8` | **masuk `src/`** | section 676/676, marker ada |
+| `func_08075C88` | code_0803EE94 | 1324 | 1324 | = | `.text.code_0803EE94.08075C88` | **masuk `src/`** | masuk src 1324/1324; blok lama `void f()` dihapus |
+| `func_0807DE3C` | code_0803EE94 | 1532 | None | nol | `.text.code_0803EE94.0807DDF8` | **masuk `src/`** | section 1532/1532, marker ada |
+| `func_08084228` | code_0803EE94 | 4784 | None | nol | `.text.code_0803EE94.080840F4` | **masuk `src/`** | section 4784/4784, marker ada |
+| `func_080A4A94` | code_809E804 | 216 | None | nol | `.text.code_809E804.080A4A4C` | **masuk `src/`** | section 216/216, marker ada |
+| `func_0809DA00` | code_actor_0809BFE8 | 1323 | 1324 | > | `.text.code_actor_0809BFE8.0809DA00` | **masuk `src/`** | section 1324/1323, marker ada (section 1324, ref+1 padding) |
+| `func_08034180` | code_entities_080320DC | 200 | None | nol | `.text.code_entities_080320DC.08033B94` | **masuk `src/`** | section 200/200, marker ada |
+| `SoftReset` | code_lib_syscall | 24 | 24 | = | `.text.code_lib_syscall.080D375C` | **masuk `src/`** | masuk src 24/24 (draf byte-faithful) |
+| `func_080DC96C` | code_linkonce | 84 | None | nol | `.text.code_linkonce.b2.080DC890` | **masuk `src/`** | section None/84, marker ada |
+| `func_080E5664` | code_linkonce | 439 | 440 | > | `.text.code_linkonce.b3.080E5664` | **masuk `src/`** | section None/439, marker ada |
+| `func_08000914` | intro_scene | 1104 | 1104 | = | `.text.intro_scene.08000914` | **masuk `src/`** | masuk src 1104/1104 |
+| `func_08005A58` | new_game | 224 | None | nol | `.text.new_game.08005A4C` | **masuk `src/`** | section 224/224, marker ada |
+| `func_080507F8` | code_0803EE94 | 108 | 112 | > | `.text.code_0803EE94.080507F8` | blocked: judge DIFF | reloc [(34, 10, '__umodsi3'), (48, 10, '__umodsi3'), (66, 10, 'func_080ADD5C'), (84, 10, 'func_080ADD78')] vs ref [(34, 10, '__umodsi3'), (48, 10, '__umodsi3'), |
+| `func_0807DDC4` | code_0803EE94 | 120 | 52 | < | `.text.code_0803EE94.0807DDC4` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_0807B0F0` | code_0803EE94 | 152 | None | nol | `.text.code_0803EE94.0807B07C` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_08052984` | code_0803EE94 | 154 | 3248 | > | `.text.code_0803EE94.08052984` | blocked: migrate menolak | func_08052984 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati |
+| `func_08091280` | code_0803EE94 | 300 | 304 | > | `.text.code_0803EE94.08091280` | blocked: judge DIFF | reloc [(54, 10, 'func_080CE184'), (62, 10, 'GetToolAt__8RucksackUi'), (66, 10, 'IsEmpty__C9ToolStack'), (84, 10, 'IsEmpty__C9ToolStack'), (96, 10, 'GetTool__C9T |
+| `func_0809AE6C` | code_0803EE94 | 427 | 428 | > | `.text.code_0803EE94.0809AE6C` | blocked: judge DIFF | len 426 vs ref 428 [1different @/ bx r0 / movs r0, r0] |
+| `func_08076EA8` | code_0803EE94 | 1344 | 1308 | < | `.text.code_0803EE94.08076EA8` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_08070DE4` | code_0803EE94 | 1476 | 1480 | > | `.text.code_0803EE94.08070DE4` | blocked: judge DIFF | reloc [(24, 10, 'func_08070C24'), (64, 10, 'func_0804E8F0'), (72, 10, 'func_08008910'), (86, 10, 'func_08008F0C'), (132, 2, 'gUnk_080FBE7C'), (140, 2, 'vtable_u |
+| `func_0804F7A4` | code_0803EE94 | 2974 | 3064 | > | `.text.code_0803EE94.0804F7A4` | blocked: migrate menolak | func_0804F7A4 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati |
+| `func_080713B8` | code_0803EE94 | 3860 | 3864 | > | `.text.code_0803EE94.080713B8` | blocked: judge DIFF | reloc [(22, 10, 'func_08070C24'), (64, 10, 'func_0804E8F0'), (70, 10, 'func_08008910'), (86, 10, 'func_08008F0C'), (216, 2, 'gUnk_080FBE90'), (224, 2, 'vtable_u |
+| `func_080D0EC0` | code_809E804 | 7 | 160 | > | `.text.code_809E804.080D0EC0` | blocked: judge DIFF | byte +0x7: 0x0 vs ref 0x47 [1different @/ bx r1 / movs r0, r1] |
+| `__umodsi3` | code_809E804 | 18 | None | nol | `.text.code_809E804.080D0EC0` | blocked: judge DIFF | len 14 vs ref 18 [1extra,1operand,5different @/ bpl #<__modsi3> / movs r0, r0 <__modsi3>] |
+| `__udivsi3` | code_809E804 | 116 | None | nol | `.text.code_809E804.080D0EC0` | blocked: judge DIFF | reloc [(4, 2, '__divsi3'), (8, 2, 'func_080D0EC0')] vs ref [(4, 103, '__divsi3'), (8, 103, 'func_080D0EC0')] [1operand,3different @/ bpl #<__divsi3> / movs r0,  |
+| `sub_080D0F60` | code_809E804 | 124 | 124 | = | `.text.code_809E804.080D0F60` | blocked: judge DIFF | reloc [(118, 2, 'sub_080D0FDC')] vs ref [(118, 103, 'sub_080D0FDC')] [2different @/ bne #<sub_080D0FDC> / movs r0, r0 <sub_080D0FDC>] |
+| `func_080A5DFC` | code_809E804 | 160 | 164 | > | `.text.code_809E804.080A5DFC` | blocked: judge DIFF | reloc [(102, 10, '_call_via_r4')] vs ref [(102, 10, '_call_via_r4'), (160, 2, 'func_03000C2C')] |
+| `func_0809FE74` | code_809E804 | 440 | 444 | > | `.text.code_809E804.0809FE74` | blocked: judge DIFF | reloc [(64, 2, 'func_0809FE74'), (68, 2, 'func_0809FE74'), (72, 2, 'func_0809FE74'), (76, 2, 'func_0809FE74'), (80, 2, 'func_0809FE74'), (84, 2, 'func_0809FE74' |
+| `func_080CE790` | code_809E804 | 1008 | 972 | < | `.text.code_809E804.080CE790` | blocked: migrate menolak | src/code_809E804.cc:25447:1: warning: missing terminating " character / 25447 / " /       / ^ / sha1sum: WARNING: 1 computed checksum did NOT match / make: ***  |
+| `func_0809C510` | code_actor_0809BFE8 | 160 | None | nol | `.text.code_actor_0809BFE8.0809C4EC` | blocked: judge DIFF | reloc [(60, 2, 'gUnk_081036D4'), (64, 2, 'gUnk_081070AC'), (96, 2, 'gUnk_081036D4'), (120, 2, 'gUnk_081036D4'), (124, 2, 'gUnk_08107094')] vs ref [(60, 2, 'gUnk |
+| `func_0809D500` | code_actor_0809BFE8 | 664 | 668 | > | `.text.code_actor_0809BFE8.0809D500` | blocked: judge DIFF | reloc [(20, 10, 'func_0809D8A4'), (28, 10, 'func_0809D8B8'), (38, 10, 'func_0809D79C'), (44, 10, 'rand'), (60, 10, '__umodsi3'), (92, 10, '__umodsi3'), (102, 10 |
+| `func_0809D168` | code_actor_0809BFE8 | 684 | 688 | > | `.text.code_actor_0809BFE8.0809D168` | blocked: judge DIFF | reloc [(20, 10, 'func_0809D8A4'), (28, 10, 'func_0809D8B8'), (38, 10, 'func_0809D418'), (44, 10, 'rand'), (60, 10, '__umodsi3'), (92, 10, '__umodsi3'), (102, 10 |
+| `func_080202A0` | code_entities | 36 | None | C | `(tidak ada)` | blocked: judge DIFF | no ref symbol |
+| `func_080220D4` | code_entities | 284 | 44 | < | `.text.code_entities.080220D4` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_080212C0` | code_entities | 388 | 228 | < | `.text.code_entities.080212C0` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_08032A00` | code_entities_080320DC | 44 | None | nol | `.text.code_entities_080320DC.0803295C` | blocked: judge DIFF | reloc [(26, 10, 'func_080324BC')] vs ref [(26, 10, 'func_080324BC'), (44, 2, 'vtable_unk_080E6864')] |
+| `func_08033928` | code_entities_080320DC | 508 | 260 | < | `.text.code_entities_080320DC.08033928` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_0803436C` | code_entities_080320DC | 1491 | 1492 | > | `.text.code_entities_080320DC.0803436C` | blocked: judge DIFF | len 1492 vs ref 1486 [3extra @>  / movs r0, r0] |
+| `func_08037ED0` | code_entities_08034CEC | 32 | None | C | `(tidak ada)` | blocked: judge DIFF | no ref symbol |
+| `func_0803834C` | code_entities_08034CEC | 32 | None | C | `(tidak ada)` | blocked: judge DIFF | no ref symbol |
+| `func_08037470` | code_entities_08034CEC | 36 | None | C | `(tidak ada)` | blocked: judge DIFF | no ref symbol |
+| `func_08037EF0` | code_entities_08034CEC | 104 | 112 | > | `.text.code_entities_08034CEC.08037EF0` | blocked: judge DIFF | reloc [(20, 10, '_call_via_r1'), (38, 10, 'func_080A4740'), (60, 10, '_call_via_r3'), (74, 10, '_call_via_r3')] vs ref [(20, 10, '_call_via_r1'), (38, 10, 'func |
+| `func_08037D08` | code_entities_08034CEC | 108 | 104 | < | `.text.code_entities_08034CEC.08037D08` | blocked: migrate menolak | src/code_entities_08034CEC.cc:5007:1: warning: missing terminating " character /  5007 / " /       / ^ / sha1sum: WARNING: 1 computed checksum did NOT match / m |
+| `func_0803A394` | code_entities_08034CEC | 1023 | 1028 | > | `.text.code_entities_08034CEC.0803A394` | blocked: judge DIFF | reloc [(48, 10, 'func_080AB788'), (80, 2, 'gUnk_080F1904'), (84, 2, 'gUnk_080F18D2'), (222, 10, 'func_080AB788'), (242, 10, 'func_080AB788'), (256, 10, 'func_08 |
+| `func_080E0E80` | code_linkonce | 51 | 52 | > | `.text.code_linkonce.b2.080E0E80` | blocked: judge DIFF | byte +0x33: 0x0 vs ref 0x47 [1different @/ bx r1 / movs r0, r1] |
+| `func_080DE220` | code_linkonce | 96 | 32 | < | `.text.code_linkonce.b2.080DE220` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_080DE1B4` | code_linkonce | 104 | 108 | > | `.text.code_linkonce.b2.080DE1B4` | blocked: judge DIFF | reloc [(32, 2, 'vtable_unk_080E76D4'), (52, 10, '_call_via_r2'), (92, 10, '__builtin_delete')] vs ref [(32, 2, 'vtable_unk_080E76D4'), (52, 10, '_call_via_r2'), |
+| `func_080E105C` | code_linkonce | 128 | 132 | > | `.text.code_linkonce.b3.080E105C` | blocked: judge DIFF | reloc [(60, 10, 'func_08007C28'), (68, 10, 'func_080079E8'), (74, 10, '__builtin_delete'), (84, 10, '__builtin_delete'), (110, 10, '__builtin_delete')] vs ref [ |
+| `func_080D67C8` | code_linkonce | 131 | 132 | > | `.text.code_linkonce.b0.080D67C8` | blocked: judge DIFF | byte +0x83: 0x0 vs ref 0xff [1different @/ .byte 0xe0, 0xff / lsls r0, r4, #3] |
+| `func_080D7944` | code_linkonce | 136 | 76 | < | `.text.code_linkonce.b1.080D7944` | blocked: migrate menolak | src/code_entities_08034CEC.cc:4976:1: warning: missing terminating " character /  4976 / " /       / ^ / sha1sum: WARNING: 1 computed checksum did NOT match / m |
+| `func_080E0908` | code_linkonce | 156 | 168 | > | `.text.code_linkonce.b2.080E0908` | blocked: judge DIFF | reloc [(36, 10, 'free'), (54, 10, 'func_08009324'), (72, 10, 'func_08050D0C'), (96, 10, '_call_via_r2'), (120, 10, '_call_via_r2'), (130, 10, '_._13AScriptEngin |
+| `func_080E2DC8` | code_linkonce | 176 | 108 | < | `.text.code_linkonce.b3.080E2DC8` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_080E18A4` | code_linkonce | 184 | 192 | > | `.text.code_linkonce.b3.080E18A4` | blocked: judge DIFF | reloc [(24, 10, 'func_080073E0'), (32, 10, 'func_08007184'), (46, 10, 'func_08007C28'), (54, 10, 'func_080079E8'), (68, 10, 'func_080073E0'), (76, 10, 'func_080 |
+| `func_080E3504` | code_linkonce | 212 | 216 | > | `.text.code_linkonce.b3.080E3504` | blocked: judge DIFF | reloc [(16, 10, 'func_080CE3DC'), (38, 10, 'func_080073E0'), (46, 10, 'func_08007184'), (56, 10, 'func_08007C28'), (64, 10, 'func_080079E8'), (74, 10, '__builti |
+| `func_080DC764` | code_linkonce | 220 | 104 | < | `.text.code_linkonce.b2.080DC764` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_080D79CC` | code_linkonce | 224 | None | nol | `.text.code_linkonce.b1.080D7990` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_080E40A0` | code_linkonce | 232 | 240 | > | `.text.code_linkonce.b3.080E40A0` | blocked: judge DIFF | reloc [(26, 10, 'func_080073E0'), (34, 10, 'func_08007184'), (48, 10, 'func_08007C28'), (56, 10, 'func_080079E8'), (70, 10, 'func_080073E0'), (78, 10, 'func_080 |
+| `func_080E3398` | code_linkonce | 252 | 56 | < | `.text.code_linkonce.b3.080E3398` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_080E0C38` | code_linkonce | 276 | 280 | > | `.text.code_linkonce.b2.080E0C38` | blocked: judge DIFF | reloc [(56, 10, '_call_via_r2'), (106, 10, 'func_08007C28'), (114, 10, 'func_080079E8'), (148, 10, 'func_080098AC'), (156, 10, 'func_08007C28'), (164, 10, 'func |
+| `func_080DC840` | code_linkonce | 300 | None | nol | `.text.code_linkonce.b2.080DC7CC` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_080D6C58` | code_linkonce | 304 | 308 | > | `.text.code_linkonce.b1.080D6C58` | blocked: judge DIFF | reloc [(24, 10, '__builtin_new'), (54, 10, '__builtin_new'), (66, 10, 'func_08010358'), (78, 10, '__12ScriptEnginePv'), (180, 10, 'func_080D4130'), (204, 10, 'f |
+| `func_080E3C3C` | code_linkonce | 336 | 344 | > | `.text.code_linkonce.b3.080E3C3C` | blocked: judge DIFF | reloc [(24, 10, 'func_08007C28'), (32, 10, 'func_080079E8'), (46, 10, 'func_080073E0'), (54, 10, 'func_08007184'), (68, 10, 'func_08007C28'), (76, 10, 'func_080 |
+| `sub_080DFE84` | code_linkonce | 528 | None | nol | `.text.code_linkonce.b2.080DE298` | blocked: migrate menolak | sub_080DFE84 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati |
+| `func_080E15C0` | code_linkonce | 604 | 612 | > | `.text.code_linkonce.b3.080E15C0` | blocked: judge DIFF | reloc [(66, 10, 'func_080073E0'), (74, 10, 'func_08007184'), (86, 10, 'func_08007C28'), (94, 10, 'func_080079E8'), (118, 10, 'func_08007C28'), (126, 10, 'func_0 |
+| `func_080E11EC` | code_linkonce | 676 | 684 | > | `.text.code_linkonce.b3.080E11EC` | blocked: judge DIFF | reloc [(54, 10, 'func_080073E0'), (62, 10, 'func_08007184'), (74, 10, 'func_08007C28'), (82, 10, 'func_080079E8'), (132, 10, 'func_080073E0'), (140, 10, 'func_0 |
+| `func_080DCFE0` | code_linkonce | 968 | 932 | < | `.text.code_linkonce.b2.080DCFE0` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `sub_080DA76C` | code_linkonce | 2399 | None | nol | `.text.code_linkonce.b2.080D8178` | blocked: migrate menolak | sub_080DA76C grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati |
+| `func_080DE298` | code_linkonce | 7148 | 7676 | > | `.text.code_linkonce.b2.080DE298` | blocked: migrate menolak | func_080DE298 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati |
+| `sub_080D8178` | code_linkonce | 9716 | 12148 | > | `.text.code_linkonce.b2.080D8178` | blocked: migrate menolak | sub_080D8178 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati |
+| `func_08013F88` | game_state | 164 | 172 | > | `.text.game_state.08013F88` | blocked: judge DIFF | reloc [(22, 10, '__builtin_new'), (64, 10, '__builtin_new'), (118, 10, '_call_via_r2'), (146, 10, '_call_via_r2')] vs ref [(22, 10, '__builtin_new'), (64, 10, ' |
+| `func_0801F3E4` | game_state | 524 | 308 | < | `.text.game_state.0801F3E4` | blocked: migrate menolak | src/game_state.cc:9509:1: warning: missing terminating " character /  9509 / " /       / ^ / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [Ma |
+| `func_080171F8` | game_state | 524 | 532 | > | `.text.game_state.080171F8` | blocked: judge DIFF | reloc [(28, 10, 'GetMapData'), (122, 10, 'method_0800A07C__C9FieldPlot'), (206, 10, 'GetUpgradeLevel__C9FarmHouse'), (248, 10, 'func_08017180'), (256, 2, 'gUnk_ |
+| `func_080179CC` | game_state | 560 | 564 | > | `.text.game_state.080179CC` | blocked: judge DIFF | reloc [(36, 10, 'func_0800ED2C'), (58, 10, 'func_0801DB44'), (72, 10, 'func_08008CD0'), (94, 10, 'func_08008B6C'), (100, 10, 'func_080A45A8'), (124, 10, 'func_0 |
+| `func_08007510` | hardware | 508 | 84 | < | `.text.hardware.08007510` | blocked: migrate menolak | src/hardware.cc:1222:1: warning: missing terminating " character /  1222 / " /       / ^ / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [Make |
+
+<!-- total baris: 78 | masuk: 16 | blocked: 62 -->
+

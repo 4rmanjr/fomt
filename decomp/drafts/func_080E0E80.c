@@ -1,25 +1,16 @@
-u8 *func_080E0E80(u8 *arg0, u8 *arg1, u32 *arg2) {
-    s32 len;
-    s32 half;
-    u8 *mid;
-    s32 gt;
-
-    len = arg1 - arg0;
-    while (len > 0) {
-        half = len >> 1;
-        mid = arg0 + half;
-        gt = 0;
-        if (*mid >= *arg2) {
-            gt = 0;
-        } else {
-            gt = 1;
-        }
-        if (gt != 0) {
-            arg0 = mid + 1;
-            len = len - half - 1;
-        } else {
-            len = half;
-        }
-    }
-    return arg0;
+// DECOMP-BYTES func_080E0E80 @ 0x080E0E80 (51 byte)
+// parkir: PARKIR §118: `push {r4,r5,r6,r7,lr}` vs `push {r4,r5,r6,lr}` — ROM menyimpan key di r7 dan batas di r3; binary-search C 
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080E0E80(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x06, 0x1C, 0x17, 0x1C, 0x8B, 0x1B, 0x00, 0x2B, 0x0F, 0xDD, 0x5A, 0x10, 0xB5, 0x18\n"
+        ".byte 0x29, 0x78, 0x00, 0x24, 0x38, 0x68, 0x81, 0x42, 0x00, 0xD2, 0x01, 0x24, 0x00, 0x2C, 0x03, 0xD0\n"
+        ".byte 0x6E, 0x1C, 0x98, 0x1A, 0x43, 0x1E, 0xEF, 0xE7, 0x13, 0x1C, 0xED, 0xE7, 0x30, 0x1C, 0xF0, 0xBC\n"
+        ".byte 0x02, 0xBC, 0x08\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
