@@ -7376,3 +7376,86 @@ fomt.gba` untuk kegagalan sha1; baris sebenarnya (`fomt.gba: FAILED`) ada di
 detail yang sama, tetapi label perintahnya menyesatkan. Dicatat sebagai
 keterbatasan diagnostik (bukan diperbaiki di pass ini).
 
+## §146k Pass 5: span dipotong di unit `src/` — 28 blok baru pindah
+
+Akar kelas `fomt.gba: FAILED` (38 blok) bukan relokasi, melainkan **span blok
+memuat ekor yang sudah dimigrasikan sebagai unit lain**. Bukti terukur
+`func_0807DDC4`: asm section `.text.code_0803EE94.0807DDC4` = **52 B**,
+state `ref_len` **120 B**; 68 B sisanya = `gData_code_0803EE94_0807DDF8`
+(section `.0807DDF8`). Menyisipkan 120 B menduplikasi 68 B → simbol sesudah
+bergeser +0x44 (`nm`: `func_080C7F58` 0x080C7F9C vs ROM 0x080C7F58), `cmp`
+beda di offset 8 dan 44.
+
+Perbaikan di `decomp/migrate.py`: `src_section_addrs()` + `first_owned_offset()`
+memotong badan byte-faithful di offset unit `src/` pertama
+(`truncate_faithful_body`), menolak potongan yang jatuh di tengah baris
+relokasi. Regresi ber-byte-check: `tools/tests/test_migrate_span_cut.py`
+(8 test; membandingkan byte hasil potongan dgn byte ROM, bukan boolean).
+
+### Blok yang pindah (marker `// DECOMP-MATCHED` terbaca di `src/`)
+
+| blok | chunk | section B | `ref_len` | terpotong di |
+|---|---|---|---|---|
+| `free` | `code_809E804.s` | 88 | 108 | 88 |
+| `func_08007510` | `hardware.s` | 84 | 508 | 84 |
+| `func_08007874` | `hardware.s` | 348 | 372 | 348 |
+| `func_08011DC4` | `game_state.s` | 276 | 548 | 276 |
+| `func_08015E30` | `game_state.s` | 2344 | 2388 | 2344 |
+| `func_0801C874` | `game_state.s` | 424 | 1136 | 424 |
+| `func_0801F3E4` | `game_state.s` | 308 | 524 | 308 |
+| `func_080212C0` | `code_entities.s` | 228 | 388 | 228 |
+| `func_0802151C` | `code_entities.s` | 224 | 256 | 224 |
+| `func_080220D4` | `code_entities.s` | 44 | 284 | 44 |
+| `func_080222A8` | `code_entities.s` | 76 | 120 | 76 |
+| `func_08023804` | `code_entities.s` | 28 | 164 | 28 |
+| `func_0802B46C` | `code_entities.s` | 176 | 1152 | 176 |
+| `func_08033928` | `code_entities_080320DC.s` | 260 | 508 | 260 |
+| `func_08036E70` | `code_entities_08034CEC.s` | 128 | 408 | 128 |
+| `func_08037B80` | `code_entities_08034CEC.s` | 56 | 324 | 56 |
+| `func_08037D08` | `code_entities_08034CEC.s` | 104 | 108 | 104 |
+| `func_08069F14` | `code_0803EE94.s` | 736 | 736 | — |
+| `func_08076EA8` | `code_0803EE94.s` | 1308 | 1344 | 1308 |
+| `func_0807865C` | `code_0803EE94.s` | 1164 | 2020 | 1164 |
+| `func_0807B0F0` | `code_0803EE94.s` | 132 | 152 | 132 |
+| `func_0807DDC4` | `code_0803EE94.s` | 52 | 120 | 52 |
+| `func_080A01F8` | `code_809E804.s` | 184 | 292 | 184 |
+| `func_080A3CF4` | `code_809E804.s` | 380 | 412 | 380 |
+| `func_080A4A00` | `code_809E804.s` | 76 | 148 | 76 |
+| `func_080ADAFC` | `code_809E804.s` | 40 | 88 | 40 |
+| `func_080ADC00` | `code_809E804.s` | 48 | 132 | 48 |
+| `func_080CE790` | `code_809E804.s` | 972 | 1008 | 972 |
+| `malloc` | `code_809E804.s` | 104 | 104 | — |
+
+`section B` = ukuran section objek. Bila `terpotong di` terisi, sisa
+`ref_len - cut` byte sudah disediakan unit `src/` lain (mis. `gData_*`), jadi
+section = `cut` dan total byte kedua unit = `ref_len`. Semua blok: `make
+compare` HIJAU + `cmp fomt.gba baserom.gba` identik.
+
+### Sisa penolakan (15 blok) dengan angka nyata
+
+> `section B` = ukuran section di objek **asm** (`build/asm/<mod>.o`); `cut` =
+> offset unit src pertama di dalam span (0 = tak ada).
+
+| blok | chunk | section B | `ref_len` | cut | baris asli |
+|---|---|---|---|---|---|
+| `sub_0806D8B2` | `code_0803EE94.s` | — | 22 | 0 | `fomt.gba: FAILED` |
+| `func_0806D948` | `code_0803EE94.s` | 72 | 72 | 0 | `fomt.gba: FAILED` |
+| `func_080840F4` | `code_0803EE94.s` | 308 | 308 | 0 | `fomt.gba: FAILED` |
+| `rand` | `code_809E804.s` | — | 32 | 0 | `stdin:25991: declaration of C function `i32 rand(...)' conflicts with` |
+| `func_080D7944` | `code_linkonce.s` | — | 136 | 0 | `sha1sum: WARNING: 1 computed checksum did NOT match` |
+| `func_080D79CC` | `code_linkonce.s` | — | 224 | 0 | `fomt.gba: FAILED` |
+| `func_080DC764` | `code_linkonce.s` | — | 220 | 0 | `fomt.gba: FAILED` |
+| `func_080DC840` | `code_linkonce.s` | — | 300 | 0 | `fomt.gba: FAILED` |
+| `func_080DCFE0` | `code_linkonce.s` | — | 968 | 0 | `fomt.gba: FAILED` |
+| `func_080DE220` | `code_linkonce.s` | — | 96 | 0 | `fomt.gba: FAILED` |
+| `func_080E2DC8` | `code_linkonce.s` | — | 176 | 0 | `fomt.gba: FAILED` |
+| `func_080E3398` | `code_linkonce.s` | — | 252 | 0 | `fomt.gba: FAILED` |
+| `memcmp` | `code_libc_string.s` | 76 | 76 | 0 | `[GAGAL] agbcp.x86: warnings being treated as errors` |
+| `memcpy` | `code_libc_string.s` | 100 | 100 | 0 | `[GAGAL] agbcp.x86: warnings being treated as errors` |
+| `strcpy` | `code_libc_string.s` | 80 | 80 | 0 | `[GAGAL] agbcp.x86: warnings being treated as errors` |
+
+`func_0806D948` (asm section 72 = `ref_len` 72, cut 0) diukur
+terpisah: hanya **1 byte** berbeda di offset **+46** (hasil 0xD4 vs ROM 0xCE),
+yaitu displacement branch selisih 6 B — bukan kelas span, bukan pergeseran
+image. `func_080840F4` sama kelasnya (asm = ref, cut 0).
+

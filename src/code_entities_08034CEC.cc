@@ -2426,6 +2426,38 @@ void *func_08036E2C(GenObj__func_08036E2C *arg0, void *a, void *b, u32 c) {
     return arg0;
 }
 }
+// DECOMP-MATCHED func_08036E70 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
+extern "C" {
+// DECOMP-BYTES func_08036E70 @ 0x08036E70 (408 byte)
+// parkir: byte +0xe: 0x5 vs ref 0x6 [1extra,8regalloc @r adds r6, r0, #0 | adds r5, r0, #0]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((section(".text.code_entities_08034CEC.08036E70")))
+__attribute__((naked)) void func_08036E70(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x04, 0x1C, 0x60, 0x6B, 0x0A, 0x49, 0x40, 0x18\n"
+        "bl func_080A0384\n"
+        ".byte 0x06, 0x1C, 0x00, 0x28, 0x2D, 0xD0, 0x07, 0x4D, 0x08, 0x4F\n"
+        "bl func_0809EAD8\n"
+        ".byte 0x3B, 0x28, 0x0D, 0xD8, 0x20, 0x1C\n"
+        "bl func_08035AE0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x19, 0xD0, 0x0C, 0x25, 0x17, 0xE0, 0xD4, 0x1C, 0x00, 0x00, 0x67, 0x02\n"
+        ".byte 0x00, 0x00, 0x6F, 0x02, 0x00, 0x00, 0x20, 0x1C\n"
+        "bl func_08035AE0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x03, 0xD0, 0x00, 0x4D, 0x09, 0xE0, 0x77, 0x02, 0x00, 0x00, 0x30, 0x1C\n"
+        "bl func_0809EAE0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x01, 0xD1, 0x06, 0x4D, 0x07, 0x4F, 0x20, 0x1C, 0x29, 0x1C\n"
+        "bl func_08035908\n"
+        ".byte 0x20, 0x1C, 0x39, 0x1C\n"
+        "bl func_08035940\n"
+        ".byte 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0x6B, 0x02, 0x00, 0x00, 0x73, 0x02, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
+}
+}
 
 // DECOMP-MATCHED gData_code_entities_08034CEC_08036EF0.data.08036EF0
 extern "C" {
@@ -3199,6 +3231,30 @@ __attribute__((naked)) void func_08037B48(void) {
         ".syntax divided\n"
         : : : "memory");
 }
+// DECOMP-MATCHED func_08037B80 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
+extern "C" {
+// DECOMP-BYTES func_08037B80 @ 0x08037B80 (324 byte)
+// parkir: byte +0x10: 0x7 vs ref 0xa [1missing,4extra @>  | ldr r3, [pc, #0x1c]]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((section(".text.code_entities_08034CEC.08037B80")))
+__attribute__((naked)) void func_08037B80(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x81, 0xB0, 0x05, 0x1C, 0x0E, 0x1C, 0x44, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x04, 0x1C, 0x0A, 0x20, 0x00, 0x90, 0x20, 0x1C, 0x29, 0x1C, 0x32, 0x1C, 0x05, 0x4B\n"
+        "bl func_08037008\n"
+        ".byte 0x04, 0x48, 0x60, 0x61, 0x20, 0x1C, 0x01, 0xB0, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".byte 0x07, 0x02, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E7218\n"
+        ".syntax divided\n"
+        : : : "memory");
+}
+}
+
 }
 
 // DECOMP-MATCHED func_08037CF0 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
@@ -3211,6 +3267,37 @@ i32 func_08037CF0(i32 arg0) {
     return func_08037D08((i32)(__builtin_new(0x54)), arg0);
 }
 }
+// DECOMP-MATCHED func_08037D08 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
+extern "C" {
+// DECOMP-BYTES func_08037D08 @ 0x08037D08 (108 byte)
+// parkir: 8: warning: assignment from incompatible pointer type
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((section(".text.code_entities_08034CEC.08037D08")))
+__attribute__((naked)) i32 func_08037D08(i32 arg0, i32 arg1) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x82, 0xB0, 0x07, 0x1C, 0x0C, 0x1C, 0x3C, 0x60, 0x15, 0x48, 0x78, 0x60, 0x20, 0x68\n"
+        ".byte 0x01, 0x68, 0x49, 0x6E\n"
+        "bl _call_via_r1\n"
+        ".byte 0x05, 0x1C, 0x21, 0x68, 0x3C, 0x1C, 0x08, 0x34, 0x20, 0x1C, 0x02, 0x22, 0x0A, 0x23\n"
+        "bl func_080A4740\n"
+        ".byte 0x0E, 0x48, 0x60, 0x62, 0x3E, 0x1C, 0x30, 0x36, 0x2C, 0x68, 0x68, 0x46, 0xE3, 0x68, 0x29, 0x1C\n"
+        ".byte 0x7D, 0x22\n"
+        "bl _call_via_r3\n"
+        ".byte 0x00, 0x98, 0x02, 0x88, 0x30, 0x1C, 0x23, 0x69, 0x29, 0x1C\n"
+        "bl _call_via_r3\n"
+        ".byte 0x39, 0x1C, 0x50, 0x31, 0x01, 0x20, 0x08, 0x70, 0x38, 0x1C, 0x02, 0xB0, 0xF0, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47\n"
+        ".4byte vtable_unk_080E7478\n"
+        ".4byte vtable_unk_080E602C\n"
+        ".syntax divided\n"
+        : : : "memory");
+}
+}
+
 
 // DECOMP-MATCHED gData_code_entities_08034CEC_08037D70.data.08037D70
 extern "C" {
@@ -4304,7 +4391,6 @@ __attribute__((naked)) i32 func_08038EE0(void) {
         : : : "memory");
 }
 }
-
 
 // DECOMP-MATCHED func_080390D0 (dari code_entities_08034CEC.s; cek manusia sebelum ke src/)
 extern "C" {

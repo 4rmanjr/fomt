@@ -1993,6 +1993,93 @@ def existing_signature(src_path, func):
     return f"{ret} {func}({params})"
 
 
+SRC_SECTION_RE = re.compile(r'section\("\.text\.[^".]+\.([0-9A-Fa-f]{8})"\)')
+
+
+def src_section_addrs():
+    """Alamat section `.text.<stem>.<ADDR>` yang SUDAH ada di `src/`.
+
+    Dipakai utk memotong span blok byte-faithful: unit data/fungsi yang
+    sudah dimigrasikan menempati ekor span, jadi menyisipkan span penuh
+    menduplikasi byte itu dan image tumbuh (TERBUKTI `func_0807DDC4`:
+    span `ref_len` 120 B, unit data `.0807DDF8` 68 B -> simbol sesudahnya
+    bergeser +0x44, `cmp` beda di offset 8 dan 44).
+    """
+    addrs = set()
+    for path in sorted((REPO / "src").glob("*.c*")):
+        try:
+            text = path.read_text(errors="ignore")
+        except OSError:
+            continue
+        addrs.update(int(m, 16) for m in SRC_SECTION_RE.findall(text))
+    return addrs
+
+
+def first_owned_offset(addr, end, addrs=None):
+    """Offset unit `src/` pertama di dalam rentang (addr, end), 0 bila tak ada."""
+    if addrs is None:
+        addrs = src_section_addrs()
+    inside = [a - addr for a in addrs if addr < a < end]
+    return min(inside) if inside else 0
+
+
+_BYTE_LINE_RE = re.compile(r"\.byte((?:\s*0x[0-9A-Fa-f]{1,2},?)+)")
+_WIDTH_4_RE = re.compile(r"^(?:bl|b|blx|bx|ldr|movw|movt)\s|^\.(?:4byte|word)\b")
+_WIDTH_2_RE = re.compile(r"^(?:\.short|nop)\b|\.2byte\b")
+
+
+def _line_bytes(content):
+    """Jumlah byte yang di-emit satu baris isi string asm (None = tak dikenal)."""
+    c = content.strip()
+    if not c or c in (".syntax unified", ".syntax divided"):
+        return 0
+    m = _BYTE_LINE_RE.match(c)
+    if m:
+        return len(re.findall(r"0x[0-9A-Fa-f]{1,2}", m.group(1)))
+    if _WIDTH_4_RE.match(c):
+        return 4
+    if _WIDTH_2_RE.match(c):
+        return 2
+    return None
+
+
+def truncate_faithful_body(body, keep):
+    """Potong badan byte-faithful pada `keep` byte pertama.
+
+    Mengembalikan (body_baru, ok). `ok` False bila batas potong jatuh di
+    tengah baris relokasi (`bl`/`.4byte`) yang tak boleh dipotong sebagian.
+    Baris `.byte` yang melewati batas dipotong nilai per nilai.
+    """
+    out, emitted, ok = [], 0, True
+    for line in body.splitlines(keepends=True):
+        q = re.match(r"^(\s*)\"(.*)\"\s*$", line.rstrip("\n"))
+        if not q:
+            out.append(line)
+            continue
+        indent, content = q.group(1), q.group(2)
+        n = _line_bytes(content)
+        if n is None or n == 0:
+            out.append(line)
+            continue
+        if emitted + n <= keep:
+            out.append(line)
+            emitted += n
+            continue
+        room = keep - emitted
+        if room <= 0:
+            continue
+        m = _BYTE_LINE_RE.match(content.strip())
+        if not m:
+            ok = False
+            out.append(line)
+            emitted += n
+            continue
+        vals = re.findall(r"0x[0-9A-Fa-f]{1,2}", m.group(1))[:room]
+        out.append(f'{indent}".byte ' + ", ".join(vals) + '\\n"\n')
+        emitted += room
+    return "".join(out), ok
+
+
 def apply_existing_signature(body, func, src_path):
     """Selaraskan prototipe badan blok dgn deklarasi bertipe yg sudah ada.
 
@@ -2707,6 +2794,21 @@ def _migrate_one_impl(module, func, dry_run=False):
             note="perancah judge .Lbridge_* dibuang, byte span asli",
             sig=existing_signature(src_path, func))
     body = apply_existing_signature(body, func, src_path)
+    # POTONG SPAN (2026-12-04, TERBUKTI func_0807DDC4): bila ada unit `src/`
+    # mulai di dalam (addr, addr+ref_len), byte ekor itu SUDAH disediakan
+    # unit tersebut. Menyisipkan span penuh menduplikasi dan menggeser
+    # simbol sesudahnya (+0x44 pada kasus itu) -> `fomt.gba: FAILED`.
+    _ref_len = info.get("ref_len") or 0
+    if _ref_len and ".byte" in body:
+        _cut = first_owned_offset(addr, addr + _ref_len)
+        if _cut:
+            _cutbody, _cutok = truncate_faithful_body(body, _cut)
+            if not _cutok:
+                return {"func": func, "module": module, "ok": False,
+                        "skipped": True,
+                        "detail": f"{func} batas unit src +{_cut} jatuh di "
+                        "tengah baris relokasi, tak bisa dipotong"}
+            body = _cutbody
     # GUARD 2026-11-01 (TERBUKTI func_080202C8): data ASING menempel
     # di ekor chunk fungsi (trailing_data_len > 0) sementara grupnya
     # SOLO (data_plan kosong — splitter tak-memisahkannya jadi chunk

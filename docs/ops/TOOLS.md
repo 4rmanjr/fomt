@@ -751,6 +751,9 @@ bukan state yatim, termasuk untuk shard agregat), `test_draft_bytes.py`
 (`existing_signature`/`apply_existing_signature`: blok byte-faithful memakai
 prototipe bertipe yang sudah ada di TU, sehingga agbcc tidak menolak
 `declaration of C function ... conflicts with previous declaration`).
+`test_migrate_span_cut.py` (`first_owned_offset`/`truncate_faithful_body`:
+span blok byte-faithful dipotong di unit `src/` pertama; tes membandingkan
+byte hasil potongan dengan byte ROM).
 `check_docs.py` menolak skrip `tools/**/*.py` yang belum disebut di berkas ini
 (folder vendored dikecualikan), jadi tes baru tanpa entri menggagalkan gate.
 
