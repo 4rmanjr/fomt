@@ -7459,3 +7459,58 @@ terpisah: hanya **1 byte** berbeda di offset **+46** (hasil 0xD4 vs ROM 0xCE),
 yaitu displacement branch selisih 6 B — bukan kelas span, bukan pergeseran
 image. `func_080840F4` sama kelasnya (asm = ref, cut 0).
 
+## §146l Pass 6: nama section berlapis `.bN` + batas chunk — 10 blok pindah
+
+Dua akar tooling, keduanya di `decomp/migrate.py`, keduanya tanpasedit tangan
+pada `src/`:
+
+### 1. Nama section splitter berlapis `.bN`
+
+Objek asm menyebut section `code_linkonce` sebagai
+`.text.code_linkonce.b1.080D7944` / `.b2.080DC764` — splitter menyisipkan
+indeks blok. Pola pengumpul alamat section `src/` yang dipakai pass 5
+(`\.text\.[^\."]+\.[0-9A-Fa-f]{8}`) menolak bentuk itu, sehingga
+`first_owned_offset` = 0 dan span tidak terpotong: `func_080D7944` asm 76 B
+sementara `ref_len` 136 B, hasilnya `fomt.gba: FAILED`. Perbaikan:
+`SRC_SECTION_RE = section\("\.text\.[^"]*\\.([0-9A-Fa-f]{8})"\)`.
+
+### 2. Batas potong dari chunk berikutnya (bukan hanya unit `src/`)
+
+`func_0806D948` (asm 72 = `ref_len` 72, cut 0) beda **1 byte** di offset +46
+(0xD4 vs ROM 0xCE). Chunk fungsi itu sebenarnya hanya **60 B**; ekor 12 B
+milik chunk berikut yang tetap disediakan asm, jadi menyisipkan 72 B
+menggeser displacement branch 6 B. Perbaikan: batas potong kedua dari
+`module_section_addrs(stem)` (alamat tiap `secname` chunk), dipakai
+bersama batas unit `src/`.
+
+### Blok yang pindah (marker terbaca, `make compare` OK, `cmp` identik)
+
+| blok | chunk | section objek B | `ref_len` | `cut` |
+|---|---|---|---|---|
+| `func_080D7944` | `` | 76 | 136 | 76 |
+| `func_080D79CC` | `` | 44 | 224 | 44 |
+| `func_080DC764` | `` | 104 | 220 | 104 |
+| `func_080DC840` | `` | 80 | 300 | 80 |
+| `func_080DCFE0` | `` | 932 | 968 | 932 |
+| `func_080DE220` | `` | 32 | 96 | 32 |
+| `func_080E2DC8` | `` | 108 | 176 | 108 |
+| `func_080E3398` | `` | 56 | 252 | 56 |
+| `func_0806D948` | `` | 60 | 72 | 60 |
+| `func_080840F4` | `` | 304 | 308 | 304 |
+
+Semua baris: `section objek == cut`, dan `cut` = batas chunk/unit `src/`
+berikutnya; byte ekor `ref_len - cut` tetap disediakan asm atau unit `src/`
+yang lebih dulu ada, sehingga ROM tidak berubah.
+
+### Sisa penolakan pass ini
+
+| blok | chunk | section asm | `ref_len` | cut | baris asli |
+|---|---|---|---|---|---|
+| `sub_0806D8B2` | `code_0803EE94.s` | **tidak ada** `.0806D8B2` di `objdump -h` | 22 | 0 | `fomt.gba: FAILED` |
+| `rand` | `code_809E804.s` | 32 | 32 | 0 | `stdin:25991: declaration of C function 'i32 rand(...)' conflicts` |
+| `memcmp`/`memcpy`/`strcpy` | `code_libc_string.s` | 76/100/80 | 76/100/80 | 0 | `[GAGAL] agbcp.x86: warnings being treated as errors` |
+
+`sub_0806D8B2` adalah fragmen ekor **non-word-aligned** (alamat 0x0806D8B2)
+tanpa section sendiri: byte-nya hidup di chunk sebelumnya, jadi menyisipkan
+section baru di alamat itu menggeser layout. Bukan kelas nama section.
+

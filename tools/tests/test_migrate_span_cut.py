@@ -118,6 +118,53 @@ class TruncateFaithfulBodyTest(unittest.TestCase):
         self.assertIn(" func_00000000", out)
 
 
+class SectionNamingTest(unittest.TestCase):
+    """Nama section splitter bisa berlapis `.bN` (modul linkonce).
+
+    Regresi: pola lama `\\.text\\.[^\".]+\\.([0-9A-F]{8})` tidak cocok dengan
+    `.text.code_linkonce.b1.080D7944`, sehingga `first_owned_offset` = 0 dan
+    span tak terpotong (asm 76 B vs `ref_len` 136 B -> `fomt.gba: FAILED`).
+    """
+
+    def test_addr_dari_nama_berlapis(self):
+        for name, addr in (
+            ('.text.code_linkonce.b1.080D7944', 0x080D7944),
+            ('.text.code_linkonce.b2.080DC764', 0x080DC764),
+            ('.text.code_0803EE94.0807DDC4', 0x0807DDC4),
+        ):
+            m = migrate.SRC_SECTION_RE.search(f'section("{name}")')
+            self.assertIsNotNone(m, name)
+            self.assertEqual(int(m.group(1), 16), addr)
+
+    def test_nama_tanpa_addr_ditolak(self):
+        self.assertIsNone(
+            migrate.SRC_SECTION_RE.search('section(".text.code_linkonce.b1")')
+        )
+
+
+class ChunkBoundaryTest(unittest.TestCase):
+    """Batas potong kedua: chunk section berikutnya (asm tetap menyediakan byte).
+
+    Kasus nyata `func_0806D948`: chunk sendiri 60 B, `ref_len` 72 B. Dulu
+    72 B disisipkan -> displacement branch di +46 beda 6 B (0xD4 vs ROM
+    0xCE) karena ekor 12 B milik chunk berikut ikut terhitung.
+    """
+
+    def test_cut_di_batas_chunk(self):
+        body = byte_body(rom_bytes(0x0806D948, 72))
+        out, ok = migrate.truncate_faithful_body(body, 60)
+        self.assertTrue(ok)
+        self.assertEqual(body_bytes(out), rom_bytes(0x0806D948, 60))
+
+    def test_addr_chunk_modul_memuat_batas(self):
+        addrs = migrate.module_section_addrs("code_linkonce")
+        self.assertIn(0x080D7944, addrs)
+        self.assertIn(0x080D7990, addrs)
+        self.assertEqual(
+            migrate.first_owned_offset(0x080D7944, 0x080D7944 + 136, addrs), 76
+        )
+
+
 class FirstOwnedOffsetTest(unittest.TestCase):
     def test_unit_src_di_dalam_span(self):
         addrs = {0x0807DDF8}

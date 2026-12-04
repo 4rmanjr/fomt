@@ -1993,7 +1993,11 @@ def existing_signature(src_path, func):
     return f"{ret} {func}({params})"
 
 
-SRC_SECTION_RE = re.compile(r'section\("\.text\.[^".]+\.([0-9A-Fa-f]{8})"\)')
+# Nama section src bisa berlapis: `.text.code_linkonce.b1.080D7944` (splitter
+# menyisipkan indeks blok `.bN`). Pola lama `[^".]+` menolak bentuk itu,
+# sehingga `first_owned_offset` mengembalikan 0 utk modul linkonce dan span
+# tak terpotong (func_080D7944: asm 76 B vs ref_len 136 B -> FAILED).
+SRC_SECTION_RE = re.compile(r'section\("\.text\.[^"]*\.([0-9A-Fa-f]{8})"\)')
 
 
 def src_section_addrs():
@@ -2012,6 +2016,23 @@ def src_section_addrs():
         except OSError:
             continue
         addrs.update(int(m, 16) for m in SRC_SECTION_RE.findall(text))
+    return addrs
+
+
+def module_section_addrs(stem):
+    """Alamat awal tiap chunk section modul, dari `secname` chunk.
+
+    Nama section splitter menyisipkan indeks blok (`.b1.080D7944`), jadi
+    alamat diambil dari 8 digit hex terakhir. Dipakai sebagai batas potong
+    kedua: span `ref_len` bisa melewati chunk berikutnya (asm section-nya
+    tetap ada, jadi byte ekor itu tidak boleh ikut disisipkan).
+    """
+    addrs = set()
+    for chs in _analyze_stem(stem):
+        for c in chs:
+            m = re.search(r"\.([0-9A-Fa-f]{8})$", c.get("secname") or "")
+            if m:
+                addrs.add(int(m.group(1), 16))
     return addrs
 
 
@@ -2800,7 +2821,10 @@ def _migrate_one_impl(module, func, dry_run=False):
     # simbol sesudahnya (+0x44 pada kasus itu) -> `fomt.gba: FAILED`.
     _ref_len = info.get("ref_len") or 0
     if _ref_len and ".byte" in body:
-        _cut = first_owned_offset(addr, addr + _ref_len)
+        _cuts = [first_owned_offset(addr, addr + _ref_len),
+                 first_owned_offset(addr, addr + _ref_len,
+                                    module_section_addrs(stem))]
+        _cut = min([c for c in _cuts if c] or [0])
         if _cut:
             _cutbody, _cutok = truncate_faithful_body(body, _cut)
             if not _cutok:
