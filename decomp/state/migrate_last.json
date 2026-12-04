@@ -814,6 +814,16 @@
     "status": "OK",
     "when": "2026-12-02T05:18:12"
   },
+  "code_0803EE94.s:func_08070DE4": {
+    "detail": "CP src/code_0803EE94.cc build/src/code_0803EE94.s: Assembler messages: build/src/code_0803EE94.s:11485: Warning: end of file not at end of a line; newline inserted make: *** [Makefile:193: build/src/c",
+    "status": "GAGAL",
+    "when": "2026-12-04T13:10:45"
+  },
+  "code_0803EE94.s:func_080713B8": {
+    "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
+    "status": "OK",
+    "when": "2026-12-04T13:11:12"
+  },
   "code_0803EE94.s:func_080722DC": {
     "detail": "stub",
     "status": "OK",
@@ -1424,6 +1434,11 @@
     "status": "OK",
     "when": "2026-12-01T01:30:37"
   },
+  "code_0803EE94.s:func_08091280": {
+    "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
+    "status": "GAGAL",
+    "when": "2026-12-04T13:11:43"
+  },
   "code_0803EE94.s:func_0809152C": {
     "detail": "CP src/code_0803EE94.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
     "status": "OK",
@@ -1864,6 +1879,11 @@
     "status": "OK",
     "when": "2026-12-01T01:33:42"
   },
+  "code_809E804.s:func_0809FE74": {
+    "detail": "src/code_809E804.cc:25824:1: warning: missing terminating \" character 25824 | \" | ^ sha1sum: WARNING: 1 computed checksum did NOT match make: *** [Makefile:102: compare] Error 1 sha1sum -c fomt.sha1 f",
+    "status": "GAGAL",
+    "when": "2026-12-04T13:12:23"
+  },
   "code_809E804.s:func_080A01F8": {
     "detail": "25532 | \".byte 0x00, 0xFF, 0xFF, 0xFF, 0x80, 0xF0, 0x00, 0x06, 0x82, 0xF0, 0x00, 0x06 | ^ src/code_809E804.cc:25533:1: warning: missing terminating \" character 25533 | \" | ^ sha1sum -c fomt.sha1",
     "status": "OK",
@@ -2143,6 +2163,11 @@
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:73019: use of r13 is deprecated",
     "status": "OK",
     "when": "2026-11-30T10:23:26"
+  },
+  "code_809E804.s:func_080A5DFC": {
+    "detail": "/workspace/chats/19fd550f73b6fba36b4523aa/stdin:35822:(.text.code_0803EE94.0808EDB8+0x6): undefined reference to `func_080E3504' arm-none-eabi-ld: src/code_0803EE94.o: in function `func_08090F58': /wo",
+    "status": "GAGAL",
+    "when": "2026-12-04T13:12:48"
   },
   "code_809E804.s:func_080A5EB8": {
     "detail": "stub",
@@ -3494,6 +3519,11 @@
     "status": "OK",
     "when": "2026-11-26T13:09:12"
   },
+  "code_actor_0809BFE8.s:func_0809C510": {
+    "detail": "build/src/code_809E804.s: Assembler messages: build/src/code_809E804.s:49950: Warning: end of file not at end of a line; newline inserted build/src/code_actor_0809BFE8.s: Assembler messages: build/src",
+    "status": "GAGAL",
+    "when": "2026-12-04T13:13:07"
+  },
   "code_actor_0809BFE8.s:func_0809C5B4": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75307: use of r13 is deprecated",
     "status": "OK",
@@ -3594,6 +3624,11 @@
     "status": "OK",
     "when": "2026-12-02T04:50:34"
   },
+  "code_actor_0809BFE8.s:func_0809D168": {
+    "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/src/code_linkonce.s: Assembler messages: build/src/code_linkonce.s:2812: Warning: end of file not at end of a ",
+    "status": "OK",
+    "when": "2026-12-04T13:13:27"
+  },
   "code_actor_0809BFE8.s:func_0809D418": {
     "detail": "CP src/code_actor_0809BFE8.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o",
     "status": "OK",
@@ -3603,6 +3638,11 @@
     "detail": "CP src/code_actor_0809BFE8.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o",
     "status": "OK",
     "when": "2026-12-02T04:49:06"
+  },
+  "code_actor_0809BFE8.s:func_0809D500": {
+    "detail": "9917 | \".byte 0xFF, 0x03, 0x00, 0x00 | ^ src/game_state.cc:9918:1: warning: missing terminating \" character 9918 | \" | ^ sha1sum -c fomt.sha1",
+    "status": "OK",
+    "when": "2026-12-04T13:13:46"
   },
   "code_actor_0809BFE8.s:func_0809D79C": {
     "detail": "CP src/code_actor_0809BFE8.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o",
@@ -4749,6 +4789,11 @@
     "status": "OK",
     "when": "2026-11-30T10:21:39"
   },
+  "code_entities_08034CEC.s:func_08037EF0": {
+    "detail": "build/src/code_entities_08034CEC.s:37347: Error: can't resolve .LFE141 - .LFB141 build/src/code_entities_08034CEC.s:37349: Error: can't resolve .LFE142 - .LFB142 build/src/code_entities_08034CEC.s:373",
+    "status": "GAGAL",
+    "when": "2026-12-04T13:14:06"
+  },
   "code_entities_08034CEC.s:func_08037F7C": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:72741: use of r13 is deprecated",
     "status": "OK",
@@ -4888,6 +4933,11 @@
     "detail": "sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75459: use of r13 is deprecated arm-none-eabi-ld: warning: ../fomt.elf has a LOAD s",
     "status": "OK",
     "when": "2026-11-23T11:09:48"
+  },
+  "code_entities_08034CEC.s:func_0803A394": {
+    "detail": "9838 | \".byte 0xFF, 0x03, 0x00, 0x00 | ^ src/game_state.cc:9839:1: warning: missing terminating \" character 9839 | \" | ^ sha1sum -c fomt.sha1",
+    "status": "OK",
+    "when": "2026-12-04T13:14:22"
   },
   "code_lib_syscall.s:ArcTan2": {
     "detail": "ArcTan2 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_lib_syscall.cc (dilewati)",
@@ -5083,6 +5133,11 @@
     "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
     "status": "OK",
     "when": "2026-12-02T05:49:26"
+  },
+  "code_linkonce.s:func_080D6C58": {
+    "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
+    "status": "OK",
+    "when": "2026-12-04T13:14:38"
   },
   "code_linkonce.s:func_080D6D8C": {
     "detail": "func_080D6D8C sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_linkonce.cc (dilewati)",
@@ -5814,6 +5869,11 @@
     "status": "OK",
     "when": "2026-11-26T13:30:34"
   },
+  "code_linkonce.s:func_080DE1B4": {
+    "detail": "func_080DE1B4 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_linkonce.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-12-04T13:14:39"
+  },
   "code_linkonce.s:func_080DE220": {
     "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
     "status": "OK",
@@ -5838,6 +5898,11 @@
     "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
     "status": "OK",
     "when": "2026-12-02T06:27:02"
+  },
+  "code_linkonce.s:func_080E0908": {
+    "detail": "func_080E0908 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_linkonce.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-12-04T13:14:39"
   },
   "code_linkonce.s:func_080E09B0": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75307: use of r13 is deprecated",
@@ -5868,6 +5933,11 @@
     "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
     "status": "OK",
     "when": "2026-12-02T06:18:52"
+  },
+  "code_linkonce.s:func_080E0C38": {
+    "detail": "func_080E0C38 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_linkonce.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-12-04T13:14:40"
   },
   "code_linkonce.s:func_080E0D50": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75307: use of r13 is deprecated",
@@ -5929,6 +5999,11 @@
     "status": "SKIP",
     "when": "2026-11-26T10:57:11"
   },
+  "code_linkonce.s:func_080E105C": {
+    "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
+    "status": "OK",
+    "when": "2026-12-04T13:14:55"
+  },
   "code_linkonce.s:func_080E10E0": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75307: use of r13 is deprecated",
     "status": "OK",
@@ -5954,6 +6029,11 @@
     "status": "OK",
     "when": "2026-12-02T05:56:57"
   },
+  "code_linkonce.s:func_080E11EC": {
+    "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
+    "status": "OK",
+    "when": "2026-12-04T13:15:11"
+  },
   "code_linkonce.s:func_080E1498": {
     "detail": "bukan fungsi terakhir di code_linkonce.s (127 penerus belum pindah, dilewati)",
     "status": "SKIP",
@@ -5964,6 +6044,11 @@
     "status": "OK",
     "when": "2026-12-02T06:16:12"
   },
+  "code_linkonce.s:func_080E15C0": {
+    "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
+    "status": "OK",
+    "when": "2026-12-04T13:15:26"
+  },
   "code_linkonce.s:func_080E1824": {
     "detail": "bukan fungsi terakhir di code_linkonce.s (124 penerus belum pindah, dilewati)",
     "status": "SKIP",
@@ -5973,6 +6058,11 @@
     "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
     "status": "OK",
     "when": "2026-12-02T05:57:19"
+  },
+  "code_linkonce.s:func_080E18A4": {
+    "detail": "func_080E18A4 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_linkonce.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-12-04T13:15:27"
   },
   "code_linkonce.s:func_080E1964": {
     "detail": "bukan fungsi terakhir di code_linkonce.s (121 penerus belum pindah, dilewati)",
@@ -6199,6 +6289,11 @@
     "status": "OK",
     "when": "2026-12-04T12:40:08"
   },
+  "code_linkonce.s:func_080E3504": {
+    "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
+    "status": "OK",
+    "when": "2026-12-04T13:15:43"
+  },
   "code_linkonce.s:func_080E35DC": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75307: use of r13 is deprecated",
     "status": "OK",
@@ -6364,6 +6459,11 @@
     "status": "OK",
     "when": "2026-12-02T06:10:36"
   },
+  "code_linkonce.s:func_080E3C3C": {
+    "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
+    "status": "OK",
+    "when": "2026-12-04T13:16:00"
+  },
   "code_linkonce.s:func_080E3D94": {
     "detail": "bukan fungsi terakhir di code_linkonce.s (34 penerus belum pindah, dilewati)",
     "status": "SKIP",
@@ -6388,6 +6488,11 @@
     "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
     "status": "OK",
     "when": "2026-12-02T06:17:38"
+  },
+  "code_linkonce.s:func_080E40A0": {
+    "detail": "func_080E40A0 sudah ada di /workspace/chats/19fd550f73b6fba36b4523aa/src/code_linkonce.cc (dilewati)",
+    "status": "SKIP",
+    "when": "2026-12-04T13:16:01"
   },
   "code_linkonce.s:func_080E4190": {
     "detail": "bukan fungsi terakhir di code_linkonce.s (28 penerus belum pindah, dilewati)",
@@ -6869,6 +6974,11 @@
     "status": "OK",
     "when": "2026-11-30T09:36:40"
   },
+  "game_state.s:func_08013F88": {
+    "detail": "tidak ada kandidat: status di shard bukan promoted (butuh MATCH dulu)",
+    "status": "TOLAK",
+    "when": "2026-12-04T13:10:08"
+  },
   "game_state.s:func_08014318": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:74553: use of r13 is deprecated",
     "status": "OK",
@@ -6989,6 +7099,11 @@
     "status": "OK",
     "when": "2026-12-01T03:53:43"
   },
+  "game_state.s:func_080171F8": {
+    "detail": "9917 | \".byte 0xFF, 0x03, 0x00, 0x00 | ^ src/game_state.cc:9918:1: warning: missing terminating \" character 9918 | \" | ^ sha1sum -c fomt.sha1",
+    "status": "OK",
+    "when": "2026-12-04T13:16:17"
+  },
   "game_state.s:func_080174C8": {
     "detail": "stub",
     "status": "OK",
@@ -6998,6 +7113,11 @@
     "detail": "9817 | \".byte 0xAA, 0x46, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47 | ^ src/game_state.cc:9818:1: warning: missing terminating \" character 9818 | \" | ^ sha1sum -c fomt.sha1",
     "status": "OK",
     "when": "2026-12-02T03:57:47"
+  },
+  "game_state.s:func_080179CC": {
+    "detail": "9997 | \".byte 0xFF, 0x03, 0x00, 0x00 | ^ src/game_state.cc:9998:1: warning: missing terminating \" character 9998 | \" | ^ sha1sum -c fomt.sha1",
+    "status": "OK",
+    "when": "2026-12-04T13:16:33"
   },
   "game_state.s:func_08017C30": {
     "detail": "stub",

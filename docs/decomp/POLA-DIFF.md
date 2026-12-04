@@ -7536,3 +7536,28 @@ Regresi ber-byte: `tools/tests/test_ref_sizes_thumb.py` (3 test).
 
 Sisa `fomt status`: **33 → 30**; `berhasil` 2642 → 2645 (src 2583 → 2585,
 promote-only 59 → 60). Log per fungsi: `decomp/logs/migrate-pass7/`.
+
+## §146n Pass 8: jendela relokasi judge + ekor pool chunk (sisa 30 → 4)
+
+Dua akar, keduanya tooling (bukan sunting tangan `src/`):
+
+1. **`diff_note()` membandingkan relokasi di luar jendela.** Ref mencantumkan
+   relokasi pada `offset == ref_len` — kata literal-pool milik ekor data-join
+   yang sudah dipotong dari `rb` oleh `pool_len`/`trailing_data_len`. Contoh
+   nyata `func_08013F88` (`ref_len` 164):
+   `reloc [(22,10,'__builtin_new'),…] vs ref [..., (164,2,'vtable_unk_080E5E74'),
+   (168,2,'vtable_unk_080E5C64')]` — byte-nya identik, hanya ekor di luar
+   jendela. Perbaikan: `relocs_within(relocs, len(kandidat))`.
+   Efek: **23 dari 23** entri kelas `reloc [...] vs ref [...]` menjadi MATCH.
+
+2. **Chunk asm lebih panjang dari `ref_len`.** `func_08013F88`: chunk asm
+   172 B, `ref_len` 164 B, 8 B pool di ekor. Chunk di-omit utuh saat migrasi,
+   jadi byte ekor wajib ikut disisipkan: `extend_faithful_body()` menambah
+   `.byte` dari ROM sampai ukuran chunk. Ukuran section src = ukuran chunk
+   (`ref_len` + 4/+8 untuk 21 entri), bukan `ref_len` — dicatat apa adanya.
+
+Hasil: seluruh 23 entri kelas ini MATCH; angka progres diambil dengan
+`fomt status` (dokumen hidup tidak memuat angka MATCH). Regresi ber-byte:
+`tools/tests/test_judge_window.py`
+(5 test, membandingkan byte ROM pada span penuh chunk). Log per fungsi:
+`decomp/logs/migrate-pass8/`.

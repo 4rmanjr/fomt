@@ -2101,6 +2101,57 @@ def truncate_faithful_body(body, keep):
     return "".join(out), ok
 
 
+def body_byte_len(body):
+    """Jumlah byte yang di-emit badan asm (`.byte` + relokasi 4/2 B)."""
+    n = 0
+    for line in body.splitlines():
+        m = re.match(r'^\s*"(.*)"\s*$', line)
+        if not m:
+            continue
+        k = _line_bytes(m.group(1))
+        if k:
+            n += k
+    return n
+
+
+def extend_faithful_body(body, extra):
+    """Tambahkan byte ekor (pool) ke badan byte-faithful sebelum penutup.
+
+    Chunk asm bisa lebih panjang dari `ref_len`: kata literal-pool terakhir
+    berada SESUDAH simbol fungsi (TERBUKTI func_08013F88: chunk 172 B,
+    `ref_len` 164 B, ref mencatat relok `(164, 2, 'vtable_080E5E74')` dan
+    `(168, 2, ...)`). Chunk itu di-omit utuh dari asm, jadi byte ekornya
+    harus ikut disisipkan agar ROM tetap identik. Byte diambil dari ROM
+    (pool = alamat absolut tetap, bukan relokasi).
+    """
+    if not extra:
+        return body
+    lines = [', '.join(f'0x{b:02X}' for b in extra[i:i + 16])
+             for i in range(0, len(extra), 16)]
+    add = ''.join(f'        ".byte {ln}\\n"\n' for ln in lines)
+    for tail in ('        ".syntax divided\\n"\n',):
+        if tail in body:
+            return body.replace(tail, add + tail, 1)
+    return body
+
+
+def asm_chunk_size(stem, func):
+    """Ukuran section chunk fungsi di objek asm hasil build (0 bila tak ada)."""
+    sec = asm_section_of(stem, func)
+    path = REPO / "build" / "asm" / f"{stem}.o"
+    if not sec or not path.exists():
+        return 0
+    try:
+        from elftools.elf.elffile import ELFFile
+        with path.open("rb") as fh:
+            for s in ELFFile(fh).iter_sections():
+                if s.name == sec:
+                    return s.data_size
+    except Exception:
+        return 0
+    return 0
+
+
 def apply_existing_signature(body, func, src_path):
     """Selaraskan prototipe badan blok dgn deklarasi bertipe yg sudah ada.
 
@@ -2833,6 +2884,16 @@ def _migrate_one_impl(module, func, dry_run=False):
                         "detail": f"{func} batas unit src +{_cut} jatuh di "
                         "tengah baris relokasi, tak bisa dipotong"}
             body = _cutbody
+    # Chunk asm bisa lebih panjang dari `ref_len` (kata pool terakhir SESUDAH
+    # simbol). Chunk di-omit utuh, jadi byte ekor itu harus ikut agar ROM
+    # identik; ukuran section src = ukuran chunk.
+    if ".byte" in body:
+        _chunk = asm_chunk_size(stem, func)
+        _have = body_byte_len(body)
+        if _chunk and _have < _chunk:
+            _rom = (REPO / "baserom.gba").read_bytes()
+            _o = addr - 0x08000000
+            body = extend_faithful_body(body, _rom[_o + _have:_o + _chunk])
     # GUARD 2026-11-01 (TERBUKTI func_080202C8): data ASING menempel
     # di ekor chunk fungsi (trailing_data_len > 0) sementara grupnya
     # SOLO (data_plan kosong — splitter tak-memisahkannya jadi chunk

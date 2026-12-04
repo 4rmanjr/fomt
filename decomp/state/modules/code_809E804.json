@@ -472,11 +472,12 @@
   "draft_src": "manual",
   "judged_mtime": 1796380161.296634,
   "module": "code_809E804.s",
-  "note": "reloc [(64, 2, 'func_0809FE74'), (68, 2, 'func_0809FE74'), (72, 2, 'func_0809FE74'), (76, 2, 'func_0809FE74'), (80, 2, 'func_0809FE74'), (84, 2, 'func_0809FE74'), (88, 2, 'func_0809FE74'), (92, 2, 'func_0809FE74'), (96, 2, 'func_0809FE74'), (100, 2, 'func_0809FE74'), (104, 2, 'func_0809FE74'), (108, 2, 'func_0809FE74'), (112, 2, 'func_0809FE74'), (116, 2, 'func_0809FE74'), (120, 2, 'func_0809FE74'), (124, 2, 'func_0809FE74'), (128, 2, 'func_0809FE74'), (132, 2, 'func_0809FE74'), (136, 2, 'func_0809FE74'), (140, 2, 'func_0809FE74'), (144, 2, 'func_0809FE74'), (148, 2, 'func_0809FE74'), (152, 2, 'func_0809FE74'), (156, 2, 'func_0809FE74'), (160, 2, 'func_0809FE74'), (164, 2, 'func_0809FE74'), (168, 2, 'func_0809FE74'), (172, 2, 'func_0809FE74'), (176, 2, 'func_0809FE74'), (180, 2, 'func_0809FE74'), (184, 2, 'func_0809FE74'), (188, 2, 'func_0809FE74'), (192, 2, 'func_0809FE74'), (196, 2, 'func_0809FE74'), (200, 2, 'func_0809FE74'), (204, 2, 'func_0809FE74'), (208, 2, 'func_0809FE74'), (248, 10, '__umodsi3'), (334, 10, '__umodsi3'), (356, 2, 'gUnk_08104258'), (362, 10, 'func_0809EAD0'), (402, 10, '__umodsi3')] vs ref [(64, 2, 'func_0809FE74'), (68, 2, 'func_0809FE74'), (72, 2, 'func_0809FE74'), (76, 2, 'func_0809FE74'), (80, 2, 'func_0809FE74'), (84, 2, 'func_0809FE74'), (88, 2, 'func_0809FE74'), (92, 2, 'func_0809FE74'), (96, 2, 'func_0809FE74'), (100, 2, 'func_0809FE74'), (104, 2, 'func_0809FE74'), (108, 2, 'func_0809FE74'), (112, 2, 'func_0809FE74'), (116, 2, 'func_0809FE74'), (120, 2, 'func_0809FE74'), (124, 2, 'func_0809FE74'), (128, 2, 'func_0809FE74'), (132, 2, 'func_0809FE74'), (136, 2, 'func_0809FE74'), (140, 2, 'func_0809FE74'), (144, 2, 'func_0809FE74'), (148, 2, 'func_0809FE74'), (152, 2, 'func_0809FE74'), (156, 2, 'func_0809FE74'), (160, 2, 'func_0809FE74'), (164, 2, 'func_0809FE74'), (168, 2, 'func_0809FE74'), (172, 2, 'func_0809FE74'), (176, 2, 'func_0809FE74'), (180, 2, 'func_0809FE74'), (184, 2, 'func_0809FE74'), (188, 2, 'func_0809FE74'), (192, 2, 'func_0809FE74'), (196, 2, 'func_0809FE74'), (200, 2, 'func_0809FE74'), (204, 2, 'func_0809FE74'), (208, 2, 'func_0809FE74'), (248, 10, '__umodsi3'), (334, 10, '__umodsi3'), (356, 2, 'gUnk_08104258'), (362, 10, 'func_0809EAD0'), (402, 10, '__umodsi3'), (440, 2, 'gUnk_08104258')]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_809E804.cc",
   "ref_len": 440,
   "sanitize_v": 4,
   "size": 3615,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080A0030": {
@@ -1575,11 +1576,12 @@
   "draft_src": "manual",
   "judged_mtime": 1796380166.7882102,
   "module": "code_809E804.s",
-  "note": "reloc [(102, 10, '_call_via_r4')] vs ref [(102, 10, '_call_via_r4'), (160, 2, 'func_03000C2C')]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_809E804.cc",
   "ref_len": 160,
   "sanitize_v": 4,
   "size": 1384,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080A5EA0": {

@@ -624,6 +624,17 @@ def _mask_for_compare(f, code: bytes) -> bytes:
     return bytes(buf)
 
 
+def relocs_within(relocs, n: int):
+    """Relokasi yang jatuh di dalam jendela byte yang dibandingkan.
+
+    Relokasi `offset >= n` adalah kata pool milik ekor data-join di luar
+    jendela; membandingkannya membuat entri byte-identik selalu DIFF
+    (TERBUKTI func_08013F88: ref mencantumkan `(164, 2, 'vtable_...')`
+    padahal `ref_len` 164).
+    """
+    return [(r.offset, r.type, r.symbol) for r in relocs if r.offset < n]
+
+
 def diff_note(cand, ref, module: str, name: str, ref_len: int) -> str:
     """Selisih pertama u/ log: beda panjang, offset byte, atau daftar reloc.
     ref_len = panjang aktual fungsi ref (batas simbol berikut); literal pool
@@ -674,8 +685,15 @@ def diff_note(cand, ref, module: str, name: str, ref_len: int) -> str:
         if x != y:
             tag = _score_tag(cand, ref, rb)
             return f"byte +{i:#x}: {x:#x} vs ref {y:#x}{tag}"
-    cr = [(r.offset, r.type, r.symbol) for r in cand.relocs]
-    rr = [(r.offset, r.type, r.symbol) for r in ref.relocs]
+    # Relokasi di luar jendela byte yang dibandingkan (offset >= panjang
+    # kandidat) adalah kata literal-pool milik ekor data-join: ref.o mencatat
+    # `(ref_len, 2, 'vtable_...')` dst, sedangkan `rb` sudah dipotong ke
+    # `len(a)` di atas. Membandingkannya membuat 26 entri byte-identik selalu
+    # DIFF `reloc [...] vs ref [..., (164, 2, 'vtable_unk_080E5E74')]`
+    # (TERBUKTI func_08013F88, func_08032A00, func_080507F8).
+    _w = len(a)
+    cr = relocs_within(cand.relocs, _w)
+    rr = relocs_within(ref.relocs, _w)
     if cr != rr:
         tag = _score_tag(cand, ref, rb)
         return f"reloc {cr} vs ref {rr}{tag}"

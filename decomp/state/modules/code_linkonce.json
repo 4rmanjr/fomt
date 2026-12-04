@@ -328,11 +328,12 @@
   "addr": 135097432,
   "judged_mtime": 1796380169.0302012,
   "module": "code_linkonce.s",
-  "note": "reloc [(24, 10, '__builtin_new'), (54, 10, '__builtin_new'), (66, 10, 'func_08010358'), (78, 10, '__12ScriptEnginePv'), (180, 10, 'func_080D4130'), (204, 10, 'func_080D40CC'), (258, 10, '_call_via_r2'), (284, 2, 'vtable_unk_080E5BF8')] vs ref [(24, 10, '__builtin_new'), (54, 10, '__builtin_new'), (66, 10, 'func_08010358'), (78, 10, '__12ScriptEnginePv'), (180, 10, 'func_080D4130'), (204, 10, 'func_080D40CC'), (258, 10, '_call_via_r2'), (284, 2, 'vtable_unk_080E5BF8'), (304, 2, 'gUnk_0300040C')] [1extra @>  | movs r0, r0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_linkonce.cc",
   "ref_len": 304,
   "sanitize_v": 4,
   "size": 2533,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080D6D8C": {
@@ -3158,11 +3159,12 @@
   "addr": 135127476,
   "judged_mtime": 1796380169.566199,
   "module": "code_linkonce.s",
-  "note": "reloc [(32, 2, 'vtable_unk_080E76D4'), (52, 10, '_call_via_r2'), (92, 10, '__builtin_delete')] vs ref [(32, 2, 'vtable_unk_080E76D4'), (52, 10, '_call_via_r2'), (92, 10, '__builtin_delete'), (104, 2, 'vtable_unk_080E65E0')]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_linkonce.cc",
   "ref_len": 104,
   "sanitize_v": 4,
   "size": 1018,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080DE220": {
@@ -3227,11 +3229,12 @@
   "addr": 135137544,
   "judged_mtime": 1796380170.1289093,
   "module": "code_linkonce.s",
-  "note": "reloc [(36, 10, 'free'), (54, 10, 'func_08009324'), (72, 10, 'func_08050D0C'), (96, 10, '_call_via_r2'), (120, 10, '_call_via_r2'), (130, 10, '_._13AScriptEngine'), (138, 10, 'func_080086BC'), (146, 10, 'func_080007EC')] vs ref [(36, 10, 'free'), (54, 10, 'func_08009324'), (72, 10, 'func_08050D0C'), (96, 10, '_call_via_r2'), (120, 10, '_call_via_r2'), (130, 10, '_._13AScriptEngine'), (138, 10, 'func_080086BC'), (146, 10, 'func_080007EC'), (156, 2, 'vtable_unk_080E7708'), (160, 2, 'vtable_unk_080E7714'), (164, 2, 'vtable_unk_080E7728')]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_linkonce.cc",
   "ref_len": 156,
   "sanitize_v": 4,
   "size": 1417,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080E09B0": {
@@ -3319,11 +3322,12 @@
   "addr": 135138360,
   "judged_mtime": 1796380170.6721947,
   "module": "code_linkonce.s",
-  "note": "reloc [(56, 10, '_call_via_r2'), (106, 10, 'func_08007C28'), (114, 10, 'func_080079E8'), (148, 10, 'func_080098AC'), (156, 10, 'func_08007C28'), (164, 10, 'func_080079E8'), (170, 10, '__builtin_delete'), (188, 10, 'func_080098AC'), (196, 10, 'func_08007C28'), (204, 10, 'func_080079E8'), (210, 10, '__builtin_delete'), (218, 10, 'func_080098AC'), (226, 10, 'func_080073E0'), (234, 10, 'func_08007184'), (254, 10, '__builtin_delete')] vs ref [(56, 10, '_call_via_r2'), (106, 10, 'func_08007C28'), (114, 10, 'func_080079E8'), (148, 10, 'func_080098AC'), (156, 10, 'func_08007C28'), (164, 10, 'func_080079E8'), (170, 10, '__builtin_delete'), (188, 10, 'func_080098AC'), (196, 10, 'func_08007C28'), (204, 10, 'func_080079E8'), (210, 10, '__builtin_delete'), (218, 10, 'func_080098AC'), (226, 10, 'func_080073E0'), (234, 10, 'func_08007184'), (254, 10, '__builtin_delete'), (276, 2, 'vtable_unk_080E5A28')] [1extra @>  | movs r0, r0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_linkonce.cc",
   "ref_len": 276,
   "sanitize_v": 4,
   "size": 2117,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080E0D50": {
@@ -3469,11 +3473,12 @@
   "addr": 135139420,
   "judged_mtime": 1796380171.7709773,
   "module": "code_linkonce.s",
-  "note": "reloc [(60, 10, 'func_08007C28'), (68, 10, 'func_080079E8'), (74, 10, '__builtin_delete'), (84, 10, '__builtin_delete'), (110, 10, '__builtin_delete')] vs ref [(60, 10, 'func_08007C28'), (68, 10, 'func_080079E8'), (74, 10, '__builtin_delete'), (84, 10, '__builtin_delete'), (110, 10, '__builtin_delete'), (128, 2, 'vtable_unk_080E7908')]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_linkonce.cc",
   "ref_len": 128,
   "sanitize_v": 4,
   "size": 1082,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080E10E0": {
@@ -3551,12 +3556,13 @@
   "addr": 135139820,
   "judged_mtime": 1796380172.3206189,
   "module": "code_linkonce.s",
-  "note": "reloc [(54, 10, 'func_080073E0'), (62, 10, 'func_08007184'), (74, 10, 'func_08007C28'), (82, 10, 'func_080079E8'), (132, 10, 'func_080073E0'), (140, 10, 'func_08007184'), (148, 10, 'func_08007C28'), (156, 10, 'func_080079E8'), (180, 10, 'func_080073E0'), (188, 10, 'func_08007184'), (202, 10, 'func_08007C28'), (210, 10, 'func_080079E8'), (224, 10, 'func_080073E0'), (232, 10, 'func_08007184'), (246, 10, 'func_08007C28'), (254, 10, 'func_080079E8'), (268, 10, 'func_080073E0'), (276, 10, 'func_08007184'), (290, 10, 'func_08007C28'), (298, 10, 'func_080079E8'), (312, 10, 'func_08007C28'), (320, 10, 'func_080079E8'), (334, 10, 'func_080073E0'), (342, 10, 'func_08007184'), (356, 10, 'func_08007C28'), (364, 10, 'func_080079E8'), (378, 10, 'func_080073E0'), (386, 10, 'func_08007184'), (400, 10, 'func_08007C28'), (408, 10, 'func_080079E8'), (422, 10, 'func_080073E0'), (430, 10, 'func_08007184'), (444, 10, 'func_08007C28'), (452, 10, 'func_080079E8'), (466, 10, 'func_080073E0'), (474, 10, 'func_08007184'), (488, 10, 'func_08007C28'), (496, 10, 'func_080079E8'), (510, 10, 'func_080073E0'), (518, 10, 'func_08007184'), (532, 10, 'func_08007C28'), (540, 10, 'func_080079E8'), (554, 10, 'func_080073E0'), (562, 10, 'func_08007184'), (576, 10, 'func_08007C28'), (584, 10, 'func_080079E8'), (644, 10, 'func_08050D0C'), (652, 10, 'func_080086BC')] vs ref [(54, 10, 'func_080073E0'), (62, 10, 'func_08007184'), (74, 10, 'func_08007C28'), (82, 10, 'func_080079E8'), (132, 10, 'func_080073E0'), (140, 10, 'func_08007184'), (148, 10, 'func_08007C28'), (156, 10, 'func_080079E8'), (180, 10, 'func_080073E0'), (188, 10, 'func_08007184'), (202, 10, 'func_08007C28'), (210, 10, 'func_080079E8'), (224, 10, 'func_080073E0'), (232, 10, 'func_08007184'), (246, 10, 'func_08007C28'), (254, 10, 'func_080079E8'), (268, 10, 'func_080073E0'), (276, 10, 'func_08007184'), (290, 10, 'func_08007C28'), (298, 10, 'func_080079E8'), (312, 10, 'func_08007C28'), (320, 10, 'func_080079E8'), (334, 10, 'func_080073E0'), (342, 10, 'func_08007184'), (356, 10, 'func_08007C28'), (364, 10, 'func_080079E8'), (378, 10, 'func_080073E0'), (386, 10, 'func_08007184'), (400, 10, 'func_08007C28'), (408, 10, 'func_080079E8'), (422, 10, 'func_080073E0'), (430, 10, 'func_08007184'), (444, 10, 'func_08007C28'), (452, 10, 'func_080079E8'), (466, 10, 'func_080073E0'), (474, 10, 'func_08007184'), (488, 10, 'func_08007C28'), (496, 10, 'func_080079E8'), (510, 10, 'func_080073E0'), (518, 10, 'func_08007184'), (532, 10, 'func_08007C28'), (540, 10, 'func_080079E8'), (554, 10, 'func_080073E0'), (562, 10, 'func_08007184'), (576, 10, 'func_08007C28'), (584, 10, 'func_080079E8'), (644, 10, 'func_08050D0C'), (652, 10, 'func_080086BC'), (676, 2, 'vtable_unk_080E76F8'), (680, 2, 'vtable_unk_080E5A28')] [1extra @>  | movs r0, r0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_linkonce.cc",
   "ref_len": 676,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 5007,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080E1498": {
@@ -3587,12 +3593,13 @@
   "addr": 135140800,
   "judged_mtime": 1796380172.9175262,
   "module": "code_linkonce.s",
-  "note": "reloc [(66, 10, 'func_080073E0'), (74, 10, 'func_08007184'), (86, 10, 'func_08007C28'), (94, 10, 'func_080079E8'), (118, 10, 'func_08007C28'), (126, 10, 'func_080079E8'), (140, 10, 'func_080073E0'), (148, 10, 'func_08007184'), (162, 10, 'func_08007C28'), (170, 10, 'func_080079E8'), (184, 10, 'func_080073E0'), (192, 10, 'func_08007184'), (206, 10, 'func_08007C28'), (214, 10, 'func_080079E8'), (228, 10, 'func_08007C28'), (236, 10, 'func_080079E8'), (250, 10, 'func_080073E0'), (258, 10, 'func_08007184'), (272, 10, 'func_080073E0'), (280, 10, 'func_08007184'), (294, 10, 'func_08007C28'), (302, 10, 'func_080079E8'), (316, 10, 'func_080073E0'), (324, 10, 'func_08007184'), (338, 10, 'func_08007C28'), (346, 10, 'func_080079E8'), (360, 10, 'func_080073E0'), (368, 10, 'func_08007184'), (382, 10, 'func_08007C28'), (390, 10, 'func_080079E8'), (404, 10, 'func_080073E0'), (412, 10, 'func_08007184'), (426, 10, 'func_08007C28'), (434, 10, 'func_080079E8'), (448, 10, 'func_080073E0'), (456, 10, 'func_08007184'), (470, 10, 'func_08007C28'), (478, 10, 'func_080079E8'), (492, 10, 'func_080073E0'), (500, 10, 'func_08007184'), (514, 10, 'func_08007C28'), (522, 10, 'func_080079E8'), (582, 10, 'func_08050D0C'), (590, 10, 'func_080086BC')] vs ref [(66, 10, 'func_080073E0'), (74, 10, 'func_08007184'), (86, 10, 'func_08007C28'), (94, 10, 'func_080079E8'), (118, 10, 'func_08007C28'), (126, 10, 'func_080079E8'), (140, 10, 'func_080073E0'), (148, 10, 'func_08007184'), (162, 10, 'func_08007C28'), (170, 10, 'func_080079E8'), (184, 10, 'func_080073E0'), (192, 10, 'func_08007184'), (206, 10, 'func_08007C28'), (214, 10, 'func_080079E8'), (228, 10, 'func_08007C28'), (236, 10, 'func_080079E8'), (250, 10, 'func_080073E0'), (258, 10, 'func_08007184'), (272, 10, 'func_080073E0'), (280, 10, 'func_08007184'), (294, 10, 'func_08007C28'), (302, 10, 'func_080079E8'), (316, 10, 'func_080073E0'), (324, 10, 'func_08007184'), (338, 10, 'func_08007C28'), (346, 10, 'func_080079E8'), (360, 10, 'func_080073E0'), (368, 10, 'func_08007184'), (382, 10, 'func_08007C28'), (390, 10, 'func_080079E8'), (404, 10, 'func_080073E0'), (412, 10, 'func_08007184'), (426, 10, 'func_08007C28'), (434, 10, 'func_080079E8'), (448, 10, 'func_080073E0'), (456, 10, 'func_08007184'), (470, 10, 'func_08007C28'), (478, 10, 'func_080079E8'), (492, 10, 'func_080073E0'), (500, 10, 'func_08007184'), (514, 10, 'func_08007C28'), (522, 10, 'func_080079E8'), (582, 10, 'func_08050D0C'), (590, 10, 'func_080086BC'), (604, 2, 'vtable_unk_080E76F8'), (608, 2, 'vtable_unk_080E5A28')]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_linkonce.cc",
   "ref_len": 604,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 4498,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080E1824": {
@@ -3623,11 +3630,12 @@
   "addr": 135141540,
   "judged_mtime": 1796380173.5113447,
   "module": "code_linkonce.s",
-  "note": "reloc [(24, 10, 'func_080073E0'), (32, 10, 'func_08007184'), (46, 10, 'func_08007C28'), (54, 10, 'func_080079E8'), (68, 10, 'func_080073E0'), (76, 10, 'func_08007184'), (90, 10, 'func_08007C28'), (98, 10, 'func_080079E8'), (112, 10, 'func_080073E0'), (120, 10, 'func_08007184'), (134, 10, 'func_08007C28'), (142, 10, 'func_080079E8'), (160, 10, 'func_08050D0C'), (168, 10, 'func_080086BC')] vs ref [(24, 10, 'func_080073E0'), (32, 10, 'func_08007184'), (46, 10, 'func_08007C28'), (54, 10, 'func_080079E8'), (68, 10, 'func_080073E0'), (76, 10, 'func_08007184'), (90, 10, 'func_08007C28'), (98, 10, 'func_080079E8'), (112, 10, 'func_080073E0'), (120, 10, 'func_08007184'), (134, 10, 'func_08007C28'), (142, 10, 'func_080079E8'), (160, 10, 'func_08050D0C'), (168, 10, 'func_080086BC'), (184, 2, 'vtable_unk_080E76F8'), (188, 2, 'vtable_unk_080E5A28')] [1extra @>  | movs r0, r0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_linkonce.cc",
   "ref_len": 184,
   "sanitize_v": 4,
   "size": 1517,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080E1964": {
@@ -4227,11 +4235,12 @@
   "addr": 135148804,
   "judged_mtime": 1796380174.1071808,
   "module": "code_linkonce.s",
-  "note": "reloc [(16, 10, 'func_080CE3DC'), (38, 10, 'func_080073E0'), (46, 10, 'func_08007184'), (56, 10, 'func_08007C28'), (64, 10, 'func_080079E8'), (74, 10, '__builtin_delete'), (100, 10, 'func_080073E0'), (108, 10, 'func_08007184'), (118, 10, 'func_08007C28'), (126, 10, 'func_080079E8'), (132, 10, '__builtin_delete'), (142, 10, 'func_08050D0C'), (166, 10, '_call_via_r2'), (190, 10, '_call_via_r2'), (202, 10, 'func_080086BC')] vs ref [(16, 10, 'func_080CE3DC'), (38, 10, 'func_080073E0'), (46, 10, 'func_08007184'), (56, 10, 'func_08007C28'), (64, 10, 'func_080079E8'), (74, 10, '__builtin_delete'), (100, 10, 'func_080073E0'), (108, 10, 'func_08007184'), (118, 10, 'func_08007C28'), (126, 10, 'func_080079E8'), (132, 10, '__builtin_delete'), (142, 10, 'func_08050D0C'), (166, 10, '_call_via_r2'), (190, 10, '_call_via_r2'), (202, 10, 'func_080086BC'), (212, 2, 'vtable_unk_080E5A28')]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_linkonce.cc",
   "ref_len": 212,
   "sanitize_v": 4,
   "size": 1745,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080E35DC": {
@@ -4647,11 +4656,12 @@
   "addr": 135150652,
   "judged_mtime": 1796380174.7081785,
   "module": "code_linkonce.s",
-  "note": "reloc [(24, 10, 'func_08007C28'), (32, 10, 'func_080079E8'), (46, 10, 'func_080073E0'), (54, 10, 'func_08007184'), (68, 10, 'func_08007C28'), (76, 10, 'func_080079E8'), (90, 10, 'func_08007C28'), (98, 10, 'func_080079E8'), (112, 10, 'func_080073E0'), (120, 10, 'func_08007184'), (134, 10, 'func_08007C28'), (142, 10, 'func_080079E8'), (156, 10, 'func_080073E0'), (164, 10, 'func_08007184'), (178, 10, 'func_08007C28'), (186, 10, 'func_080079E8'), (200, 10, 'func_080073E0'), (208, 10, 'func_08007184'), (222, 10, 'func_08007C28'), (230, 10, 'func_080079E8'), (262, 10, 'func_08050D0C'), (286, 10, '_call_via_r2'), (310, 10, '_call_via_r2'), (320, 10, 'func_080086BC')] vs ref [(24, 10, 'func_08007C28'), (32, 10, 'func_080079E8'), (46, 10, 'func_080073E0'), (54, 10, 'func_08007184'), (68, 10, 'func_08007C28'), (76, 10, 'func_080079E8'), (90, 10, 'func_08007C28'), (98, 10, 'func_080079E8'), (112, 10, 'func_080073E0'), (120, 10, 'func_08007184'), (134, 10, 'func_08007C28'), (142, 10, 'func_080079E8'), (156, 10, 'func_080073E0'), (164, 10, 'func_08007184'), (178, 10, 'func_08007C28'), (186, 10, 'func_080079E8'), (200, 10, 'func_080073E0'), (208, 10, 'func_08007184'), (222, 10, 'func_08007C28'), (230, 10, 'func_080079E8'), (262, 10, 'func_08050D0C'), (286, 10, '_call_via_r2'), (310, 10, '_call_via_r2'), (320, 10, 'func_080086BC'), (336, 2, 'vtable_unk_080E76F8'), (340, 2, 'vtable_unk_080E5A28')] [1extra @>  | movs r0, r0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_linkonce.cc",
   "ref_len": 336,
   "sanitize_v": 4,
   "size": 2606,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080E3D94": {
@@ -4718,11 +4728,12 @@
   "addr": 135151776,
   "judged_mtime": 1796380175.3231184,
   "module": "code_linkonce.s",
-  "note": "reloc [(26, 10, 'func_080073E0'), (34, 10, 'func_08007184'), (48, 10, 'func_08007C28'), (56, 10, 'func_080079E8'), (70, 10, 'func_080073E0'), (78, 10, 'func_08007184'), (92, 10, 'func_08007C28'), (100, 10, 'func_080079E8'), (114, 10, 'func_080073E0'), (122, 10, 'func_08007184'), (136, 10, 'func_080073E0'), (144, 10, 'func_08007184'), (158, 10, 'func_080073E0'), (166, 10, 'func_08007184'), (180, 10, 'func_08007C28'), (188, 10, 'func_080079E8'), (212, 10, 'func_08050D0C'), (220, 10, 'func_080086BC')] vs ref [(26, 10, 'func_080073E0'), (34, 10, 'func_08007184'), (48, 10, 'func_08007C28'), (56, 10, 'func_080079E8'), (70, 10, 'func_080073E0'), (78, 10, 'func_08007184'), (92, 10, 'func_08007C28'), (100, 10, 'func_080079E8'), (114, 10, 'func_080073E0'), (122, 10, 'func_08007184'), (136, 10, 'func_080073E0'), (144, 10, 'func_08007184'), (158, 10, 'func_080073E0'), (166, 10, 'func_08007184'), (180, 10, 'func_08007C28'), (188, 10, 'func_080079E8'), (212, 10, 'func_08050D0C'), (220, 10, 'func_080086BC'), (232, 2, 'vtable_unk_080E76F8'), (236, 2, 'vtable_unk_080E5A28')] [1extra @>  | movs r0, r0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_linkonce.cc",
   "ref_len": 232,
   "sanitize_v": 4,
   "size": 1835,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080E4190": {

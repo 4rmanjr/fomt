@@ -757,6 +757,9 @@ byte hasil potongan dengan byte ROM).
 `test_ref_sizes_thumb.py` (`ref_sizes`: ukuran fungsi Thumb tidak kurang 1
 byte karena `st_size` GAS dihitung terhadap `st_value` bertanda; tes
 memeriksa byte ROM pada span yang dilaporkan).
+`test_judge_window.py` (`relocs_within`: relokasi di luar jendela byte yang
+dibandingkan diabaikan; `extend_faithful_body`: ekor pool chunk ikut
+disisipkan). Tes membandingkan byte ROM pada span penuh chunk.
 `check_docs.py` menolak skrip `tools/**/*.py` yang belum disebut di berkas ini
 (folder vendored dikecualikan), jadi tes baru tanpa entri menggagalkan gate.
 
