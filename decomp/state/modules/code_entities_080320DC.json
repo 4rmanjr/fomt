@@ -331,13 +331,14 @@
  "func_0803436C": {
   "addr": 134431596,
   "draft_src": "manual",
-  "judged_mtime": 1796380147.7789297,
+  "judged_mtime": 1796390960.0660384,
   "module": "code_entities_080320DC.s",
-  "note": "len 1492 vs ref 1486 [3extra @>  | movs r0, r0]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_entities_080320DC.cc",
   "ref_len": 1492,
   "sanitize_v": 4,
   "size": 14275,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_08034940": {

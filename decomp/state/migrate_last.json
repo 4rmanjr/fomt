@@ -1715,9 +1715,9 @@
     "when": "2026-12-01T01:32:22"
   },
   "code_0803EE94.s:func_0809AE6C": {
-    "detail": "CP src/code_0803EE94.cc stdin: In function `void func_0809AE6C()': stdin:42495: declaration of C function `void func_0809AE6C()' conflicts with stdin:42408: previous declaration `i32 func_0809AE6C(voi",
-    "status": "GAGAL",
-    "when": "2026-12-02T07:37:03"
+    "detail": "CP src/code_0803EE94.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
+    "status": "OK",
+    "when": "2026-12-04T13:29:49"
   },
   "code_0803EE94.s:sub_08047766": {
     "detail": "sub_08047766 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati",
@@ -4643,6 +4643,11 @@
     "detail": "CP src/code_entities_080320DC.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtua",
     "status": "OK",
     "when": "2026-12-01T04:25:26"
+  },
+  "code_entities_080320DC.s:func_0803436C": {
+    "detail": "CP src/code_entities_080320DC.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtua",
+    "status": "OK",
+    "when": "2026-12-04T13:30:02"
   },
   "code_entities_08034CEC.s:func_08035380": {
     "detail": "stub",

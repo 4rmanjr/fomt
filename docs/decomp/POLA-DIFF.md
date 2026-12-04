@@ -7561,3 +7561,18 @@ Hasil: seluruh 23 entri kelas ini MATCH; angka progres diambil dengan
 `tools/tests/test_judge_window.py`
 (5 test, membandingkan byte ROM pada span penuh chunk). Log per fungsi:
 `decomp/logs/migrate-pass8/`.
+
+## §146o Pass 9: dua entri selisih panjang terakhir
+
+| entri | chunk | section | `ref_len` | judge SEBELUM | akar | judge SESUDAH |
+|---|---|---|---|---|---|---|
+| `func_0809AE6C` | `code_0803EE94.s` | `.0809AE6C` = 428 | 428 | `len 426 vs ref 428 [1different @\| bx r0 \| movs r0, r0]` | draf basi 426 B (dibuat sebelum koreksi `ref_sizes` Thumb), ekor `08 47` terpotong | **MATCH** |
+| `func_0803436C` | `code_entities_080320DC.s` | `.0803436C` = 1492 | 1492 → **1486** | `len 1492 vs ref 1486 [3extra @> \| movs r0, r0]` | `ref_len` memuat 6 B ekor chunk berikut; judge memakai batas simbol berikut | **MATCH** |
+
+Tidak ada cacat badan C pada keduanya: keduanya fragmen byte-faithful, byte
+0..panjang-1 identik. Yang diperbaiki adalah `ref_len`/draf (data turunan),
+bukan tooling baru — `relocs_within()`/`extend_faithful_body()` dari pass
+sebelumnya sudah menangani sisa migrasinya (`func_0803436C`: `extend` menambah
+6 B ekor pool dari ROM, section src = 1492 = ukuran chunk).
+
+Bukti per entri: `decomp/logs/migrate-pass9/`.

@@ -1,4 +1,4 @@
-// DECOMP-BYTES func_0803436C @ 0x0803436C (1491 byte)
+// DECOMP-BYTES func_0803436C @ 0x0803436C (1486 byte)
 // parkir: len 1492 vs ref 1486 [3extra @>  | movs r0, r0]
 // Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
 // direkonstruksi sebagai C murni; byte diambil apa adanya dari
@@ -231,7 +231,7 @@ __attribute__((naked)) void func_0803436C(void) {
         ".byte 0x01, 0x22\n"
         "bl AddTaskExp__13HarvestSpriteQ213HarvestSprite4Taski\n"
         ".byte 0x01, 0x20, 0x0B, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x02, 0xBC\n"
-        ".byte 0x08, 0x47, 0x00, 0x00, 0x96, 0x14, 0x0F\n"
+        ".byte 0x08, 0x47\n"
         ".syntax divided\n"
         : : : "memory");
 }
