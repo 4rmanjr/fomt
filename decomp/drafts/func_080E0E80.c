@@ -1,4 +1,9 @@
 // DECOMP-BYTES func_080E0E80 @ 0x080E0E80 (51 byte)
+// parkir: byte +0x33: 0x0 vs ref 0x47 [1different @| bx r1 | movs r0, r1]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
 __attribute__((naked)) void func_080E0E80(void) {
     __asm__ volatile (
         ".syntax unified\n"

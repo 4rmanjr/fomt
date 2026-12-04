@@ -99,7 +99,12 @@ def relocs_of(module, name):
                 continue
             sym = symtab.get_symbol(rel["r_info_sym"])
             t = rel["r_info_type"]
-            kind = "call" if t in (10, 30) else "abs"   # THM_CALL / CALL
+            # THM_CALL(10)/CALL(30) = `bl` 4 byte; THM_JUMP11(102)/
+            # THM_JUMP8(103) = cabang bersyarat 2 byte. Tanpa pemetaan
+            # khusus, cabang 2 byte ditulis `.4byte sym` (R_ARM_ABS32) dan
+            # judge menolak `reloc [(o, 2, sym)] vs ref [(o, 103, sym)]`.
+            kind = ("call" if t in (10, 30)
+                    else "branch2" if t in (102, 103) else "abs")
             is_sec = sym["st_info"]["type"] == "STT_SECTION"
             name = sym.name
             if is_sec:
@@ -117,8 +122,9 @@ def relocs_of(module, name):
                 secdata = elf.get_section(sym["st_shndx"]).data()
                 if rel["r_offset"] + 4 > len(secdata):
                     continue
-                target = int.from_bytes(
-                    secdata[rel["r_offset"]:rel["r_offset"] + 4], "little")
+                # Addend = alamat target yang tertulis di kata ROM itu sendiri
+                # (bukan tebakan dari offset relokasi).
+                target = rom_word_target(secdata, rel["r_offset"])
                 rel_off = target - off
                 if 0 <= rel_off < size:
                     named = _EO.symbol_at(symtab, sym["st_shndx"], target)
@@ -143,6 +149,19 @@ def relocs_of(module, name):
     return sorted(out), data, dict(sec_idx=sec_idx, off=off, size=size)
 
 
+def rom_word_target(data: bytes, offset: int) -> int:
+    """Nilai kata 32-bit di `offset` — sumber addend relokasi ABS32.
+
+    Dipakai untuk relokasi ke SIMBOL SECTION: GAS menyimpan alamat target
+    sebagai isi kata, jadi addend harus dihitung dari byte ROM (objek ref),
+    bukan ditebak dari nomor offset.
+    """
+    word = data[offset:offset + 4]
+    if len(word) != 4:
+        raise ValueError(f"kata di offset {offset} terpotong ({len(word)} byte)")
+    return int.from_bytes(word, "little")
+
+
 def render(name, addr, data, note="", relocs=None, sig="void", params="void"):
     """Teks draf C untuk satu fungsi (naked + .byte per PER_LINE byte).
 
@@ -165,13 +184,20 @@ def render(name, addr, data, note="", relocs=None, sig="void", params="void"):
 
 
     dirs, labels, labs = {}, {}, set()
+    # mnemonic cabang bersyarat Thumb dari opcode ROM (0xD0|cond, imm8).
+    _BC = ["beq", "bne", "bhs", "blo", "bmi", "bpl", "bvs", "bvc",
+           "bhi", "bls", "bge", "blt", "bgt", "ble", "bal", None]
     for (o, kind, sym, sec) in (relocs or []):
-        if kind == "call" and not sec and sym and not sym.startswith(".L"):
-            dirs[o] = f'        "bl {sym}\\n"'
+        if kind == "branch2" and not sec and sym and not sym.startswith(".L"):
+            cond = (data[o] & 0x0F) if o < len(data) else 0
+            mn = _BC[cond] or "b"
+            dirs[o] = (f'        "{mn} {sym}\\n"', 2)
+        elif kind == "call" and not sec and sym and not sym.startswith(".L"):
+            dirs[o] = (f'        "bl {sym}\\n"', 4)
         elif kind == "absL":
             lab = f".L{addr + int(sec):08X}"
             labels.setdefault(int(sec), []).append(lab)
-            dirs[o] = f'        ".4byte {lab}\\n"'
+            dirs[o] = (f'        ".4byte {lab}\\n"', 4)
         elif kind == "abs" and not sec and sym:
             # Tabel jump/pool yang menunjuk alamat di fungsi LAIN. Bentuk
             # `fungsi+offset` adalah SATU-SATUNYA bentuk yang lolos gate
@@ -179,10 +205,10 @@ def render(name, addr, data, note="", relocs=None, sig="void", params="void"):
             # alamat interior tak bisa ditulis GENAP: GAS menggeser addend
             # untuk simbol Thumb dan ld menambahkan bit-0, jadi kata di ROM
             # keluar ganjil (...13/...15 vs ...14). Lihat POLA-DIFF §144b.
-            dirs[o] = '        ".4byte %s\\n"' % sym
+            dirs[o] = ('        ".4byte %s\\n"' % sym, 4)
 
     bounds = sorted({0, len(data)} | set(dirs) | set(labels)
-                    | {o + 4 for o in dirs})
+                    | {o + dirs[o][1] for o in dirs})
     pos = 0
     for b in bounds:
         if b < pos:
@@ -190,8 +216,9 @@ def render(name, addr, data, note="", relocs=None, sig="void", params="void"):
         for lab in labels.get(pos, []):
             out.append(f'        "{lab}:\\n"')
         if pos in dirs:
-            out.append(dirs[pos])
-            pos += 4
+            txt, size = dirs[pos]
+            out.append(txt)
+            pos += size
             continue
         if b > pos:
             for i in range(pos, b, PER_LINE):

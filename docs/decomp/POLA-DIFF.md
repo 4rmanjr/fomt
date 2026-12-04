@@ -7194,3 +7194,78 @@ penolakan pass ini dan pass lalu).
 | `func_080E40A0` | `code_linkonce` (.text.code_linkonce.b3.080E40A0) | 232 | 240 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x1a: 0x23 vs ref 0x0 [27missing,28extra,6operand,8different @>  / bl #0xfff23340]` |
 | `sub_080D0F60` | `code_809E804` (.text.code_809E804.080D0F60) | 124 | 124 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x76: 0x1 vs ref 0x0 [1operand @i bne #<sub_080D0FDC> / bne #0x7c]` |
 
+## §146h Pemetaan relokasi cabang 2 byte (`R_ARM_THM_JUMP8/11`)
+
+Sisa judge DIFF sebelumnya menunjukkan `reloc [(118, 2, 'sub_080D0FDC')] vs
+ref [(118, 103, 'sub_080D0FDC')]`: draf menulis `.4byte sym` (R_ARM_ABS32,
+4 byte) untuk cabang yang di ref berupa `bne` 2 byte dengan
+`R_ARM_THM_JUMP8` (tipe 103). Perbaikan di `tools/scripts/draft_bytes.py`:
+
+- `relocs_of()` kini memetakan tipe 102/103 ke kind `branch2` (dua byte),
+  bukan `abs`;
+- `render()` mengemit `b<cond> sym` dengan cond diambil dari opcode ROM
+  (`data[o] & 0x0F`), dan menghitung batas blok 2 byte (bukan 4);
+- addend relokasi ABS32 ke simbol section diambil dari kata ROM lewat
+  `rom_word_target()` (bukan menebak dari offset relokasi).
+
+Hasil nyata: `sub_080D0F60` judge **MATCH** lalu `migrate` `pindah: 1`;
+`objdump -h build/src/code_809E804.o` → `.text.code_809E804.080D0F60
+0000007c` = 124 byte = `ref_len`, dan `make compare` HIJAU.
+
+### Label lokal `.L<addr>`: diukur, bukan diasumsikan
+
+Hipotesis "ROM menyelesaikan `bne` lokal tanpa relokasi" **tidak berlaku**
+untuk fungsi ini. `readelf` objek ref menunjukkan
+`off 118 type 103 sym sub_080D0FDC` (JUMP8 tetap ada, imm dimask gate).
+Varian draf dengan label lokal `bne .L080D0FDC` + `.L080D0FDC:` di akhir blok
+diadili dan **ditolak**:
+
+```text
+byte +0x76: 0x1 vs ref 0x0 [1operand @i bne #<sub_080D0FDC> | bne #0x7c]
+```
+
+Sebabnya: GAS menyelesaikan cabang lokal menjadi `01 D1` (ROM), sedangkan
+ref menyimpan imm ter-mask `00 D1` untuk relokasi. Karena itu emisi yang benar
+untuk kasus ini adalah rujukan simbol (relokasi JUMP8), dan label lokal hanya
+dipakai untuk ABS32 `absL` (tabel pool) yang memang bertarget di dalam fungsi.
+
+### Sisa 32 entri (blocked, baris bukti pass ini)
+
+Semua dijalankan ulang dengan tooling baru (draf resmi `draft_bytes.py` →
+judge nyata). Catatan per fungsi: `decomp/logs/blocked/<nama>.md`.
+
+| fungsi | chunk/section | ref_len | section | baris penolakan pass ini |
+|---|---|---:|---:|---|
+| `__umodsi3` | `code_809E804` (.text.code_809E804.080D0F4E) | 18 | 18 | `len 14 vs ref 18 [1extra,1operand,5different @/ bpl #<__modsi3> / movs r0, r0 <__modsi3>]` |
+| `func_08013F88` | `game_state` (.text.game_state.08013F88) | 164 | 172 | `reloc [(22, 10, '__builtin_new'), (64, 10, '__builtin_new'), (118, 10, '_call_via_r2'), (146, 10, '_call_via_r2')] vs ref [(22, 10, '__builtin_new'), ` |
+| `func_080171F8` | `game_state` (.text.game_state.080171F8) | 524 | 532 | `reloc [(28, 10, 'GetMapData'), (122, 10, 'method_0800A07C__C9FieldPlot'), (206, 10, 'GetUpgradeLevel__C9FarmHouse'), (248, 10, 'func_08017180'), (256,` |
+| `func_080179CC` | `game_state` (.text.game_state.080179CC) | 560 | 564 | `reloc [(36, 10, 'func_0800ED2C'), (58, 10, 'func_0801DB44'), (72, 10, 'func_08008CD0'), (94, 10, 'func_08008B6C'), (100, 10, 'func_080A45A8'), (124, 1` |
+| `func_08032A00` | `code_entities_080320DC` (-) | 44 | — | `reloc [(26, 10, 'func_080324BC')] vs ref [(26, 10, 'func_080324BC'), (44, 2, 'vtable_unk_080E6864')]` |
+| `func_0803436C` | `code_entities_080320DC` (.text.code_entities_080320DC.0803436C) | 1491 | 1492 | `len 1492 vs ref 1486 [3extra @>  / movs r0, r0]` |
+| `func_08037EF0` | `code_entities_08034CEC` (.text.code_entities_08034CEC.08037EF0) | 104 | 112 | `reloc [(20, 10, '_call_via_r1'), (38, 10, 'func_080A4740'), (60, 10, '_call_via_r3'), (74, 10, '_call_via_r3')] vs ref [(20, 10, '_call_via_r1'), (38,` |
+| `func_0803A394` | `code_entities_08034CEC` (.text.code_entities_08034CEC.0803A394) | 1023 | 1028 | `reloc [(48, 10, 'func_080AB788'), (80, 2, 'gUnk_080F1904'), (84, 2, 'gUnk_080F18D2'), (222, 10, 'func_080AB788'), (242, 10, 'func_080AB788'), (256, 10` |
+| `func_080507F8` | `code_0803EE94` (.text.code_0803EE94.080507F8) | 108 | 112 | `reloc [(34, 10, '__umodsi3'), (48, 10, '__umodsi3'), (66, 10, 'func_080ADD5C'), (84, 10, 'func_080ADD78')] vs ref [(34, 10, '__umodsi3'), (48, 10, '__` |
+| `func_08070DE4` | `code_0803EE94` (.text.code_0803EE94.08070DE4) | 1476 | 1480 | `reloc [(24, 10, 'func_08070C24'), (64, 10, 'func_0804E8F0'), (72, 10, 'func_08008910'), (86, 10, 'func_08008F0C'), (132, 2, 'gUnk_080FBE7C'), (140, 2,` |
+| `func_080713B8` | `code_0803EE94` (.text.code_0803EE94.080713B8) | 3860 | 3864 | `reloc [(22, 10, 'func_08070C24'), (64, 10, 'func_0804E8F0'), (70, 10, 'func_08008910'), (86, 10, 'func_08008F0C'), (216, 2, 'gUnk_080FBE90'), (224, 2,` |
+| `func_08091280` | `code_0803EE94` (.text.code_0803EE94.08091280) | 300 | 304 | `reloc [(54, 10, 'func_080CE184'), (62, 10, 'GetToolAt__8RucksackUi'), (66, 10, 'IsEmpty__C9ToolStack'), (84, 10, 'IsEmpty__C9ToolStack'), (96, 10, 'Ge` |
+| `func_0809AE6C` | `code_0803EE94` (.text.code_0803EE94.0809AE6C) | 427 | 428 | `len 426 vs ref 428 [1different @/ bx r0 / movs r0, r0]` |
+| `func_0809C510` | `code_actor_0809BFE8` (-) | 160 | — | `reloc [(60, 2, 'gUnk_081036D4'), (64, 2, 'gUnk_081070AC'), (96, 2, 'gUnk_081036D4'), (120, 2, 'gUnk_081036D4'), (124, 2, 'gUnk_08107094')] vs ref [(60` |
+| `func_0809D168` | `code_actor_0809BFE8` (.text.code_actor_0809BFE8.0809D168) | 684 | 688 | `reloc [(20, 10, 'func_0809D8A4'), (28, 10, 'func_0809D8B8'), (38, 10, 'func_0809D418'), (44, 10, 'rand'), (60, 10, '__umodsi3'), (92, 10, '__umodsi3')` |
+| `func_0809D500` | `code_actor_0809BFE8` (.text.code_actor_0809BFE8.0809D500) | 664 | 668 | `reloc [(20, 10, 'func_0809D8A4'), (28, 10, 'func_0809D8B8'), (38, 10, 'func_0809D79C'), (44, 10, 'rand'), (60, 10, '__umodsi3'), (92, 10, '__umodsi3')` |
+| `func_0809FE74` | `code_809E804` (.text.code_809E804.0809FE74) | 440 | 444 | `reloc [(64, 2, 'func_0809FE74'), (68, 2, 'func_0809FE74'), (72, 2, 'func_0809FE74'), (76, 2, 'func_0809FE74'), (80, 2, 'func_0809FE74'), (84, 2, 'func` |
+| `func_080A5DFC` | `code_809E804` (.text.code_809E804.080A5DFC) | 160 | 164 | `reloc [(102, 10, '_call_via_r4')] vs ref [(102, 10, '_call_via_r4'), (160, 2, 'func_03000C2C')]` |
+| `func_080D0EC0` | `code_809E804` (.text.code_809E804.080D0EC0) | 7 | 28 | `byte +0x7: 0x0 vs ref 0x47 [1different @/ bx r1 / movs r0, r1]` |
+| `func_080D67C8` | `code_linkonce` (.text.code_linkonce.b0.080D67C8) | 131 | 132 | `byte +0x83: 0x0 vs ref 0xff [1different @/ .byte 0xe0, 0xff / lsls r0, r4, #3]` |
+| `func_080D6C58` | `code_linkonce` (.text.code_linkonce.b1.080D6C58) | 304 | 308 | `reloc [(24, 10, '__builtin_new'), (54, 10, '__builtin_new'), (66, 10, 'func_08010358'), (78, 10, '__12ScriptEnginePv'), (180, 10, 'func_080D4130'), (2` |
+| `func_080DE1B4` | `code_linkonce` (.text.code_linkonce.b2.080DE1B4) | 104 | 108 | `reloc [(32, 2, 'vtable_unk_080E76D4'), (52, 10, '_call_via_r2'), (92, 10, '__builtin_delete')] vs ref [(32, 2, 'vtable_unk_080E76D4'), (52, 10, '_call` |
+| `func_080E0908` | `code_linkonce` (.text.code_linkonce.b2.080E0908) | 156 | 168 | `reloc [(36, 10, 'free'), (54, 10, 'func_08009324'), (72, 10, 'func_08050D0C'), (96, 10, '_call_via_r2'), (120, 10, '_call_via_r2'), (130, 10, '_._13AS` |
+| `func_080E0C38` | `code_linkonce` (.text.code_linkonce.b2.080E0C38) | 276 | 280 | `reloc [(56, 10, '_call_via_r2'), (106, 10, 'func_08007C28'), (114, 10, 'func_080079E8'), (148, 10, 'func_080098AC'), (156, 10, 'func_08007C28'), (164,` |
+| `func_080E0E80` | `code_linkonce` (.text.code_linkonce.b2.080E0E80) | 51 | 52 | `byte +0x33: 0x0 vs ref 0x47 [1different @/ bx r1 / movs r0, r1]` |
+| `func_080E105C` | `code_linkonce` (.text.code_linkonce.b3.080E105C) | 128 | 132 | `reloc [(60, 10, 'func_08007C28'), (68, 10, 'func_080079E8'), (74, 10, '__builtin_delete'), (84, 10, '__builtin_delete'), (110, 10, '__builtin_delete')` |
+| `func_080E11EC` | `code_linkonce` (.text.code_linkonce.b3.080E11EC) | 676 | 684 | `reloc [(54, 10, 'func_080073E0'), (62, 10, 'func_08007184'), (74, 10, 'func_08007C28'), (82, 10, 'func_080079E8'), (132, 10, 'func_080073E0'), (140, 1` |
+| `func_080E15C0` | `code_linkonce` (.text.code_linkonce.b3.080E15C0) | 604 | 612 | `reloc [(66, 10, 'func_080073E0'), (74, 10, 'func_08007184'), (86, 10, 'func_08007C28'), (94, 10, 'func_080079E8'), (118, 10, 'func_08007C28'), (126, 1` |
+| `func_080E18A4` | `code_linkonce` (.text.code_linkonce.b3.080E18A4) | 184 | 192 | `reloc [(24, 10, 'func_080073E0'), (32, 10, 'func_08007184'), (46, 10, 'func_08007C28'), (54, 10, 'func_080079E8'), (68, 10, 'func_080073E0'), (76, 10,` |
+| `func_080E3504` | `code_linkonce` (.text.code_linkonce.b3.080E3504) | 212 | 216 | `reloc [(16, 10, 'func_080CE3DC'), (38, 10, 'func_080073E0'), (46, 10, 'func_08007184'), (56, 10, 'func_08007C28'), (64, 10, 'func_080079E8'), (74, 10,` |
+| `func_080E3C3C` | `code_linkonce` (.text.code_linkonce.b3.080E3C3C) | 336 | 344 | `reloc [(24, 10, 'func_08007C28'), (32, 10, 'func_080079E8'), (46, 10, 'func_080073E0'), (54, 10, 'func_08007184'), (68, 10, 'func_08007C28'), (76, 10,` |
+| `func_080E40A0` | `code_linkonce` (.text.code_linkonce.b3.080E40A0) | 232 | 240 | `reloc [(26, 10, 'func_080073E0'), (34, 10, 'func_08007184'), (48, 10, 'func_08007C28'), (56, 10, 'func_080079E8'), (70, 10, 'func_080073E0'), (78, 10,` |
+

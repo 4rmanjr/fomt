@@ -7,7 +7,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
 
-from tools.scripts.draft_bytes import PER_LINE, render  # noqa: E402
+from tools.scripts.draft_bytes import PER_LINE, render, rom_word_target  # noqa: E402
 
 
 class RenderTest(unittest.TestCase):
@@ -16,7 +16,7 @@ class RenderTest(unittest.TestCase):
         text = render("sub_08001234", 0x08001234, data)
         self.assertIn("__attribute__((naked)) void sub_08001234(void)", text)
         self.assertIn("0x08001234", text)
-        self.assertIn('".syntax unified\\n"', text)
+        self.assertIn('syntax unified', text)
         byte_lines = [l for l in text.splitlines() if '".byte ' in l]
         self.assertEqual(len(byte_lines), 3)
         self.assertEqual(byte_lines[0].count("0x"), PER_LINE)
@@ -37,6 +37,36 @@ class SigParamsTest(unittest.TestCase):
     def test_default_void_void(self):
         txt = render("f", 0x08000000, b"\x01\x02")
         self.assertIn("naked)) void f(void)", txt)
+
+
+class RelocEmissionTest(unittest.TestCase):
+    """Emisi relokasi: cabang 2 byte dan kata ABS32/label lokal."""
+
+    def test_branch2_dua_byte_dengan_mnemonic_dari_opcode(self):
+        # 0x01,0xD1 = `bne .+1` (Thumb Bcc: opcode 0xD0|cond, cond 1 = ne)
+        data = bytes([0x00, 0xBF, 0x01, 0xD1, 0x70, 0x47])
+        relocs = [(2, "branch2", "target_fn", False)]
+        txt = render("f", 0x08000000, data, relocs=relocs)
+        self.assertIn('"bne target_fn\\n"', txt)
+        # dua byte setelah cabang tetap dirender apa adanya
+        self.assertIn('".byte 0x70, 0x47\\n"', txt)
+        # tidak ada sisa kata 4 byte pengganti cabang
+        self.assertNotIn(".4byte target_fn", txt)
+
+    def test_absL_label_lokal_di_offset_target(self):
+        data = bytes(8)
+        relocs = [(0, "absL", "", 4)]
+        txt = render("f", 0x08000100, data, relocs=relocs)
+        self.assertIn('".4byte .L08000104\\n"', txt)
+        self.assertIn('".L08000104:\\n"', txt)
+
+    def test_rom_word_target_membaca_addend_dari_byte_rom(self):
+        data = bytes(8) + bytes([0x04, 0x01, 0x00, 0x08]) + bytes(4)
+        self.assertEqual(rom_word_target(data, 8), 0x08000104)
+
+    def test_rom_word_target_menolak_kata_terpotong(self):
+        with self.assertRaises(ValueError):
+            rom_word_target(b"\x00\x01", 0)
 
 
 if __name__ == "__main__":

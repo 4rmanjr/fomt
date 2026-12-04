@@ -1,5 +1,10 @@
 // DECOMP-BYTES func_0809AE6C @ 0x0809AE6C (427 byte)
-__attribute__((naked)) s32 func_0809AE6C(void * arg0) {
+// parkir: len 426 vs ref 428 [1different @| bx r0 | movs r0, r0]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0809AE6C(void) {
     __asm__ volatile (
         ".syntax unified\n"
         ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x84, 0xB0, 0x84, 0x46, 0x63, 0x46\n"
