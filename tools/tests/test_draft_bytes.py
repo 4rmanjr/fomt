@@ -43,7 +43,8 @@ class RelocEmissionTest(unittest.TestCase):
     """Emisi relokasi: cabang 2 byte dan kata ABS32/label lokal."""
 
     def test_branch2_dua_byte_dengan_mnemonic_dari_opcode(self):
-        # 0x01,0xD1 = `bne .+1` (Thumb Bcc: opcode 0xD0|cond, cond 1 = ne)
+        # Thumb Bcc: byte0 = imm8, byte1 = 0xD0|cond (little-endian).
+        # `01 D1` = bne .+1 (cond 1), `F3 D5` = bpl .+3 (cond 5).
         data = bytes([0x00, 0xBF, 0x01, 0xD1, 0x70, 0x47])
         relocs = [(2, "branch2", "target_fn", False)]
         txt = render("f", 0x08000000, data, relocs=relocs)
@@ -52,6 +53,13 @@ class RelocEmissionTest(unittest.TestCase):
         self.assertIn('".byte 0x70, 0x47\\n"', txt)
         # tidak ada sisa kata 4 byte pengganti cabang
         self.assertNotIn(".4byte target_fn", txt)
+
+    def test_branch2_kondisi_dibaca_dari_byte_kedua(self):
+        # Regresi: decoding byte0 membuat `bpl` (cond 5) teremit `blo` (cond 3).
+        data = bytes([0xF3, 0xD5, 0x70, 0x47])
+        txt = render("f", 0x08000000, data, relocs=[(0, "branch2", "__divsi3", False)])
+        self.assertIn('"bpl __divsi3\\n"', txt)
+        self.assertNotIn('"blo __divsi3', txt)
 
     def test_absL_label_lokal_di_offset_target(self):
         data = bytes(8)

@@ -8,11 +8,11 @@ __attribute__((naked)) void __umodsi3(void) {
     __asm__ volatile (
         ".syntax unified\n"
         ".byte 0x03, 0x1C, 0x0B, 0x43\n"
-        "ble __modsi3\n"
+        "bpl __modsi3\n"
         ".byte 0x00, 0x29\n"
-        "blo func_080D0EC0\n"
+        "beq func_080D0EC0\n"
         ".byte 0x01, 0x23, 0x88, 0x42\n"
-        "beq sub_080D0F60\n"
+        "bhs sub_080D0F60\n"
         ".byte 0x70, 0x47\n"
         ".syntax divided\n"
         : : : "memory");

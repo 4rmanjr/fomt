@@ -189,7 +189,12 @@ def render(name, addr, data, note="", relocs=None, sig="void", params="void"):
            "bhi", "bls", "bge", "blt", "bgt", "ble", "bal", None]
     for (o, kind, sym, sec) in (relocs or []):
         if kind == "branch2" and not sec and sym and not sym.startswith(".L"):
-            cond = (data[o] & 0x0F) if o < len(data) else 0
+            # Thumb B<cond>: halfword = 0xD000 | cond<<8 | imm8, little-endian
+            # -> byte0 = imm8, byte1 = 0xD0|cond. Kondisi WAJIB dari byte1;
+            # membaca byte0 mengambil digit imm dan salah mnemonic (mis. ROM
+            # `F3 D5` = bpl terbaca blo) sehingga relokasi/link menggeser byte.
+            hi = data[o + 1] if o + 1 < len(data) else 0
+            cond = hi & 0x0F
             mn = _BC[cond] or "b"
             dirs[o] = (f'        "{mn} {sym}\\n"', 2)
         elif kind == "call" and not sec and sym and not sym.startswith(".L"):

@@ -7269,3 +7269,42 @@ judge nyata). Catatan per fungsi: `decomp/logs/blocked/<nama>.md`.
 | `func_080E3C3C` | `code_linkonce` (.text.code_linkonce.b3.080E3C3C) | 336 | 344 | `reloc [(24, 10, 'func_08007C28'), (32, 10, 'func_080079E8'), (46, 10, 'func_080073E0'), (54, 10, 'func_08007184'), (68, 10, 'func_08007C28'), (76, 10,` |
 | `func_080E40A0` | `code_linkonce` (.text.code_linkonce.b3.080E40A0) | 232 | 240 | `reloc [(26, 10, 'func_080073E0'), (34, 10, 'func_08007184'), (48, 10, 'func_08007C28'), (56, 10, 'func_080079E8'), (70, 10, 'func_080073E0'), (78, 10,` |
 
+## §146i Dua bug tooling yang menahan migrasi (terukur) + ledakan libgcc
+
+### 1. Kondisi cabang 2 byte dibaca dari nibble yang salah
+
+`render()` versi §146h mengambil `cond = data[o] & 0x0F`, padahal Thumb
+`B<cond>` menyimpan imm8 di byte0 dan `0xD0|cond` di byte1. Akibatnya cabang
+`bpl` (ref `F3 D5`) teremit `blo`, dan pada `__udivsi3` byte hasil build
+menjadi `0xFE,0xD3` vs ROM `0xF3,0xD5` (diff di offset 4 dan 8, terukur lewat
+perbandingan section objek vs `baserom.gba`). Perbaikan: `cond = byte1 & 0x0F`;
+regresi `test_branch2_kondisi_dibaca_dari_byte_kedua` (9 test HIJAU).
+
+### 2. `wrap_block()` tidak menerjemahkan `s32` → `i32`
+
+Cetakan blok memakai `s32` (bahasa judge), sedangkan `src/*.cc` hanya mengenal
+`i32`. Jalur emit yang mengekstrak ulang blok melewati `translate_types()` di
+`migrate_one()`, sehingga `s32` mendarat di `src/` dan `agbcp` gagal:
+
+```text
+stdin:25091: syntax error before `('
+```
+
+Perbaikan: terjemahan dipindah ke `wrap_block()` (semua jalur sisip). Setelah
+perbaikan, blok `__udivsi3` **kompilasi bersih** di TU `src/code_809E804.cc`.
+
+### 3. `__udivsi3` / `__umodsi3` bukan kode modul: tidak bisa dipindah
+
+Keduanya simbol **libgcc**: `asm/code_809E804.s` tidak mendefinisikannya (hanya
+`bl __udivsi3`). Memindahkan definisinya ke `src/` membuat simbol terdefinisi
+dua kali; terukur `fomt.gba` menjadi **8388612** byte (dari 8388608) dengan
+diff pertama di **0x08000164**, lalu langkah itu **direvert** dan state
+dikembalikan `failed`. Bukti per fungsi:
+`decomp/logs/blocked/__udivsi3.md`, `decomp/logs/blocked/__umodsi3.md`.
+
+### 4. Jalur `.L<addr>`: settled
+
+Sudah diukur di §146h dan **tidak diuji ulang**: objek referensi menyimpan
+relokasi `JUMP8` ke simbol global; label lokal menghasilkan
+`byte +0x76: 0x1 vs ref 0x0`.
+

@@ -2064,7 +2064,15 @@ def wrap_block(marker_line, body, secname=None, func=None, extern_c=True):
     """Bungkus blok C: extern "C" + atribut section opsional.
 
     extern_c=False utk file .c pendamping (agbcc mode C menolak sintaks
-    extern "C"; simbol C memang unmangled)."""
+    extern "C"; simbol C memang unmangled).
+
+    Terjemahan tipe (`s32`->`i32`) dilakukan DI SINI, bukan hanya di
+    migrate_one(): jalur emit yang mengekstrak ulang blok (DECOMP-BYTES /
+    bridge / data-block) melewati terjemahan awal, sehingga `s32` mentah
+    mendarat di src/*.cc -- agbcp tidak mengenal `s32` dan gagal dengan
+    `syntax error before '('` (gejala nyata __udivsi3).
+    """
+    body = translate_types(body)
     if secname is not None:
         body = apply_section_attr(body, secname, func)
     if extern_c:
