@@ -2141,7 +2141,7 @@
   "module": "code_entities.s",
   "note": "SKIP-PERMANEN: data asing 316B menempel ekor",
   "promoted_to": "decomp/promoted/code_entities.cc",
-  "ref_len": 593,
+  "ref_len": 594,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 4879,

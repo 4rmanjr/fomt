@@ -563,7 +563,7 @@
   "module": "new_game.s",
   "note": "",
   "promoted_to": "decomp/promoted/new_game.cc",
-  "ref_len": 415,
+  "ref_len": 416,
   "sanitize_v": 4,
   "size": 4064,
   "status": "promoted",

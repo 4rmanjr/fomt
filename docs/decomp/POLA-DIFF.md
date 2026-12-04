@@ -7514,3 +7514,25 @@ yang lebih dulu ada, sehingga ROM tidak berubah.
 tanpa section sendiri: byte-nya hidup di chunk sebelumnya, jadi menyisipkan
 section baru di alamat itu menggeser layout. Bukan kelas nama section.
 
+## §146m Pass 7: `ref_len` fungsi Thumb kurang 1 byte (sisa 33 → 30)
+
+`ref_sizes()` memakai `st_size` GAS apa adanya. Untuk simbol Thumb
+(`st_value` ganjil — bit0 penanda) ukuran dihitung terhadap nilai bertanda,
+sehingga fungsi yang diikuti simbol NON-Thumb/akhir section kehilangan 1 byte
+dan ekor `bx rX` (`08 47`) terpotong. Judge lalu mencatat
+`byte +0xN: 0x0 vs ref 0x47`, draf 1 byte lebih pendek dari ref, dan entri
+tak pernah MATCH walau seluruh byte lain identik.
+
+| fungsi | chunk | asm section | `ref_len` lama | benar | hasil |
+|---|---|---|---|---|---|
+| `func_080D0EC0` | `code_809E804.s` | `.080D0EC0` = 160 (grup) | 7 | **8** | judge MATCH; migrate `[SKIP] grup gabungan/tak-split` → promote-only |
+| `func_080E0E80` | `code_linkonce.s` | `.b2.080E0E80` = 52 | 51 | **52** | pindah, section src **52 B** = `ref_len` |
+| `func_080D67C8` | `code_linkonce.s` | `.b0.080D67C8` = 132 | 131 | **132** | pindah, section src **132 B** = `ref_len` |
+
+Perbaikan: ukuran = batas simbol berikut (alamat `& ~1`) − awal, hanya dipakai
+bila selisih 0/1 byte; lonjakan lebih besar = data-join → tetap `st_size`.
+Cache `/tmp/opencode/fomt_refcache` dihapus agar nilai baru dipakai.
+Regresi ber-byte: `tools/tests/test_ref_sizes_thumb.py` (3 test).
+
+Sisa `fomt status`: **33 → 30**; `berhasil` 2642 → 2645 (src 2583 → 2585,
+promote-only 59 → 60). Log per fungsi: `decomp/logs/migrate-pass7/`.

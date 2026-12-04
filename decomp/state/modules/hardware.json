@@ -421,7 +421,7 @@
   "module": "hardware.s",
   "note": "",
   "promoted_to": "decomp/promoted/hardware.cc",
-  "ref_len": 239,
+  "ref_len": 240,
   "sanitize_v": 4,
   "size": 2358,
   "status": "promoted",

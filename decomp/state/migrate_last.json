@@ -3299,6 +3299,11 @@
     "status": "OK",
     "when": "2026-11-27T08:00:55"
   },
+  "code_809E804.s:func_080D0EC0": {
+    "detail": "func_080D0EC0 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati",
+    "status": "SKIP",
+    "when": "2026-12-04T12:55:04"
+  },
   "code_809E804.s:func_080D10F0": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75208: use of r13 is deprecated",
     "status": "OK",
@@ -5049,6 +5054,11 @@
     "status": "OK",
     "when": "2026-12-02T06:16:56"
   },
+  "code_linkonce.s:func_080D67C8": {
+    "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
+    "status": "OK",
+    "when": "2026-12-04T12:54:54"
+  },
   "code_linkonce.s:func_080D68C0": {
     "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
     "status": "OK",
@@ -5877,7 +5887,7 @@
   "code_linkonce.s:func_080E0E80": {
     "detail": "CP src/code_linkonce.cc LD fomt.lds src/code_0803A8A4_c.o src/code_0803EE94_c.o src/code_809E804_c.o src/code_809E804_v.o src/code_entities_08034CEC_c.o src/m4a.o src/pop_r2.o src/pure_virtual.o src/a",
     "status": "OK",
-    "when": "2026-12-02T07:27:37"
+    "when": "2026-12-04T12:54:38"
   },
   "code_linkonce.s:func_080E0EF0": {
     "detail": "arm-none-eabi-objcopy -O binary fomt.elf fomt.gba sha1sum -c fomt.sha1 fomt.gba: OK build/asm/code_809E804.split.s: Assembler messages: build/asm/code_809E804.split.s:75307: use of r13 is deprecated",

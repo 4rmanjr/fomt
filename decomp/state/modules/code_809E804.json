@@ -6445,13 +6445,14 @@
  "func_080D0EC0": {
   "addr": 135073472,
   "draft_src": "manual",
-  "judged_mtime": 1796380167.7242064,
+  "judged_mtime": 1796388840.2515986,
   "module": "code_809E804.s",
-  "note": "byte +0x7: 0x0 vs ref 0x47 [1different @| bx r1 | movs r0, r1]",
-  "ref_len": 7,
+  "note": "",
+  "promoted_to": "decomp/promoted/code_809E804.cc",
+  "ref_len": 8,
   "sanitize_v": 4,
   "size": 264,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "func_080D100C": {
@@ -6566,7 +6567,7 @@
   "module": "code_809E804.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_809E804.cc",
-  "ref_len": 47,
+  "ref_len": 48,
   "sanitize_v": 4,
   "size": 440,
   "status": "promoted",

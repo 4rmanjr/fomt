@@ -86,7 +86,7 @@
   "module": "code_libc_string.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_libc_string.cc",
-  "ref_len": 71,
+  "ref_len": 72,
   "sanitize_v": 4,
   "size": 664,
   "status": "promoted",

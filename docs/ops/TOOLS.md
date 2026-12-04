@@ -754,6 +754,9 @@ prototipe bertipe yang sudah ada di TU, sehingga agbcc tidak menolak
 `test_migrate_span_cut.py` (`first_owned_offset`/`truncate_faithful_body`:
 span blok byte-faithful dipotong di unit `src/` pertama; tes membandingkan
 byte hasil potongan dengan byte ROM).
+`test_ref_sizes_thumb.py` (`ref_sizes`: ukuran fungsi Thumb tidak kurang 1
+byte karena `st_size` GAS dihitung terhadap `st_value` bertanda; tes
+memeriksa byte ROM pada span yang dilaporkan).
 `check_docs.py` menolak skrip `tools/**/*.py` yang belum disebut di berkas ini
 (folder vendored dikecualikan), jadi tes baru tanpa entri menggagalkan gate.
 

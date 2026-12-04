@@ -17,7 +17,7 @@
   "module": "code_lib_sram.s",
   "note": "",
   "promoted_to": "decomp/promoted/code_lib_sram.cc",
-  "ref_len": 99,
+  "ref_len": 100,
   "sanitize_v": 4,
   "size": 934,
   "status": "promoted",

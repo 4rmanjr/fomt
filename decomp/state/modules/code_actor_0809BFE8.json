@@ -598,7 +598,7 @@
   "module": "code_actor_0809BFE8.s",
   "note": "fragmen byte-faithful 1323B; sig void(void) dari src; judge MATCH",
   "promoted_to": "decomp/promoted/code_actor_0809BFE8.cc",
-  "ref_len": 1323,
+  "ref_len": 1324,
   "sanitize_v": 4,
   "size": 13039,
   "status": "promoted",

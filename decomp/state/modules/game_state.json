@@ -3222,7 +3222,7 @@
   "module": "game_state.s",
   "note": "",
   "promoted_to": "decomp/promoted/game_state.cc",
-  "ref_len": 15,
+  "ref_len": 16,
   "sanitize_checked_v": 4,
   "sanitize_v": 4,
   "size": 179,

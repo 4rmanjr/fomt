@@ -448,8 +448,25 @@ def ref_sizes(module: str) -> dict[str, int]:
             return {}
         sys.path.insert(0, str(DECOMP_SRC))
         from decompnet.elfobj import _function_symbols as _fs
-        d = _fs(_EF(_BIO(Path(op).read_bytes())))
-        out = {k: v[2] for k, v in d.items()}
+        _elf = _EF(_BIO(Path(op).read_bytes()))
+        d = _fs(_elf)
+        # st_value bit0 = penanda Thumb. st_size dari GAS dihitung thd nilai
+        # BERTANDA itu, jadi fungsi yang diikuti simbol NON-Thumb (atau akhir
+        # section) kehilangan 1 byte: func_080D0EC0 7 vs 8, func_080E0E80
+        # 51 vs 52, func_080D67C8 131 vs 132 (ekor `bx rX` 2 B terpotong).
+        # Ukuran sejati = batas simbol berikut (alamat dibersihkan) - awal.
+        _secs: dict[int, list[int]] = {}
+        for _k, (_sx, _off, _sz) in d.items():
+            _secs.setdefault(_sx, []).append(_off & ~1)
+        out = {}
+        for _k, (_sx, _off, _sz) in d.items():
+            _o = _off & ~1
+            _nxt = min([_x for _x in _secs[_sx] if _x > _o],
+                       default=len(_elf.get_section(_sx).data()))
+            _span = _nxt - _o
+            # Hanya koreksi selisih 1 byte (bit Thumb). Lonjakan lebih besar
+            # = data-join/grup (ekor data milik chunk lain) -> pakai st_size.
+            out[_k] = _span if _span in (_sz, _sz + 1) else _sz
         try:
             cf.write_text(json.dumps({"key": list(key), "sizes": out}))
         except OSError:
