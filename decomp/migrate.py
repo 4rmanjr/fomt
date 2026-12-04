@@ -26,6 +26,7 @@ import fcntl
 import functools
 import json
 import os
+import pathlib
 import re
 import subprocess
 import sys
@@ -1967,7 +1968,50 @@ def has_bridge_scaffold(body):
     return False
 
 
-def faithful_span_body(func, addr, span, rom=None, note=""):
+def existing_signature(src_path, func):
+    """Prototipe bertipe yang SUDAH ada di src utk `func` ("" bila tak ada).
+
+    Blok byte-faithful dicetak `void <func>(void)`; bila TU yang sama sudah
+    mendeklarasikan `<func>` dengan tipe lain (mis. `void *f(void*, void**)`),
+    agbcc menolak: `declaration of C function ... conflicts with previous
+    declaration`. Memakai prototipe yang sudah ada menghapus konflik tanpa
+    mengubah satu byte pun (badan blok naked tak menyentuh argumen).
+    Terbukti pada func_08069F14 (code_0803EE94.s): compare HIJAU.
+    """
+    try:
+        text = pathlib.Path(src_path).read_text(errors="ignore")
+    except OSError:
+        return ""
+    pat = (rf"^\s*([A-Za-z_][\w \t\*]*?)\s*\b{re.escape(func)}\s*\(([^;{{}}]*)\)"
+           rf"\s*;\s*(?:/\*\s*extern\s*\*/)?\s*$")
+    m = re.search(pat, text, re.M)
+    if not m:
+        return ""
+    ret, params = m.group(1).strip(), m.group(2).strip()
+    if not params or params == "void" or not ret:
+        return ""
+    return f"{ret} {func}({params})"
+
+
+def apply_existing_signature(body, func, src_path):
+    """Selaraskan prototipe badan blok dgn deklarasi bertipe yg sudah ada.
+
+    Blok byte-faithful dari draf ditulis `void <func>(void)`. Bila TU yang
+    sama sudah punya `<func>` bertipe (mis. `void *f(void*, void**)`), agbcc
+    menolak: `declaration of C function ... conflicts with previous
+    declaration`. Mengganti prototipe definisi (badan naked tak memakai
+    argumen) menghapus konflik tanpa mengubah byte. Terbukti func_08069F14.
+    """
+    sig = existing_signature(src_path, func)
+    if not sig:
+        return body
+    old = f"void {func}(void)"
+    if old in body:
+        return body.replace(old, sig, 1)
+    return body
+
+
+def faithful_span_body(func, addr, span, rom=None, note="", sig=""):
     """Blok naked byte-faithful sepanjang `span` byte dari ROM.
 
     Dipakai di tahap emit untuk draf yang membawa perancah judge: yang
@@ -1990,8 +2034,9 @@ def faithful_span_body(func, addr, span, rom=None, note=""):
     esc = "\n".join(lines)
     head = (f"// byte-faithful ROM {addr:#010x}..{addr + span:#010x}"
             + (f" — {note}" if note else "") + "\n")
+    decl = sig or f"void {func}(void)"
     return (head
-            + f"__attribute__((naked)) void {func}(void) {{\n"
+            + f"__attribute__((naked)) {decl} {{\n"
             + "    __asm__ volatile (\n"
             + '        ".syntax unified\\n"\n'
             + "".join(f'        "{ln}"\n' for ln in esc.splitlines())
@@ -2659,7 +2704,9 @@ def _migrate_one_impl(module, func, dry_run=False):
                     "terakhir modul), dilewati"}
         body = faithful_span_body(
             func, addr, _span,
-            note="perancah judge .Lbridge_* dibuang, byte span asli")
+            note="perancah judge .Lbridge_* dibuang, byte span asli",
+            sig=existing_signature(src_path, func))
+    body = apply_existing_signature(body, func, src_path)
     # GUARD 2026-11-01 (TERBUKTI func_080202C8): data ASING menempel
     # di ekor chunk fungsi (trailing_data_len > 0) sementara grupnya
     # SOLO (data_plan kosong — splitter tak-memisahkannya jadi chunk

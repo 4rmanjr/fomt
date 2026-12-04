@@ -7308,3 +7308,71 @@ Sudah diukur di §146h dan **tidak diuji ulang**: objek referensi menyimpan
 relokasi `JUMP8` ke simbol global; label lokal menghasilkan
 `byte +0x76: 0x1 vs ref 0x0`.
 
+## §146j Pass 4: 44 blok promote-only dicoba; satu mendarat (prototipe bertipe)
+
+Semua blok promote-only-MATCH yang lolos gerbang `migrate --dry-run` dijalankan
+`migrate` nyata (`--no-baseline`, gate `make compare` baru HIJAU dingin).
+Hasil dari disk: **44 dicoba, 1 pindah (`func_08069F14`), 43 blocked**.
+
+### Kelas A — image tumbuh karena chunk asm yang dicabut lebih pendek (38 blok)
+
+Baris asli: `fomt.gba: FAILED` / `sha1sum: WARNING: 1 computed checksum did
+NOT match`. Bukti terukur pada `func_0807DDC4` (code_0803EE94.s, `ref_len`
+120):
+
+```text
+$ arm-none-eabi-nm fomt.elf | grep -E ' (func_080C7F58|vtable_unk_080E7C08)$'
+080c7f9c T func_080C7F58     <- ROM: 0x080C7F58   (+0x44)
+080e7c4c T vtable_unk_080E7C08 <- ROM: 0x080E7C08 (+0x44)
+```
+
+Simbol sesudah fungsi bergeser **+0x44** (68 byte) sehingga `bl` di offset 8
+dan kata ABS32 di offset 44 menunjuk alamat yang salah — hanya 2 byte berbeda
+di dalam fungsi, sisanya identik. Artinya blok 120 B disisipkan tetapi chunk
+asm yang dicabut 52 B, jadi `.text` tumbuh 68 B dan seluruh simbol sesudahnya
+bergeser. Ini bukan cacat render/relokasi melainkan ketidaksesuaian batas
+chunk yang dicabut vs `ref_len`; memperbaikinya berarti mengubah pembagian
+section asm (penomoran simbol), di luar izin pass ini, jadi 38 blok dicatat
+blocked dengan bukti di atas + log per fungsi di
+`decomp/logs/migrate-pass4/<nama>.md`.
+
+### Kelas B — prototipe blok bertabrakan dgn deklarasi bertipe (1 pindah)
+
+`func_08069F14` gagal `stdin:20247: declaration of C function 'void *
+func_08069F14(void *, void **, void *, void *)' conflicts with previous
+declaration 'void func_08069F14()'`. Draf mencetak `__attribute__((naked))
+void func_08069F14(void)`, sedangkan TU yang sama sudah mendeklarasikannya
+bertipe. Perbaikan tooling: `existing_signature()` +
+`apply_existing_signature()` di `decomp/migrate.py` memakai prototipe yang
+sudah ada untuk definisi blok (badan naked tak memakai argumen, jadi byte
+tidak berubah).
+
+Hasil terverifikasi: marker `// DECOMP-MATCHED func_08069F14` di
+`src/code_0803EE94.cc`, section `.text.code_0803EE94.08069F14` = **736 B =
+ref_len 736**, `make compare` HIJAU, `cmp fomt.gba baserom.gba` identik.
+Regresi: `tools/tests/test_migrate_signature.py` (4 test, OK).
+
+### Kelas C — simbol bernama libc (6 blok)
+
+`memcmp`, `memcpy`, `strcpy` (code_libc_string.s): `[GAGAL] agbcp.x86:
+warnings being treated as errors` lalu `declaration of C function ... conflicts
+with previous declaration` — nama itu sudah dideklarasikan header libc agbcc,
+jadi blok `void <nama>(void)` tak bisa hidup di TU yang sama.
+
+`rand`: `stdin:8024: previous declaration 'i32 rand(...)' here` /
+`stdin:25642: declaration of C function 'i32 rand(...)' conflicts with previous
+declaration 'void rand()' here`.
+
+`malloc`/`free` (code_809E804.s): selain konflik prototipe, TU itu memuat
+literal cacat di `src/code_809E804.cc:25447` (`".byte ... 0x06` lalu newline
+mentah lalu `"`). Memperbaiki literal itu **menggeser ROM** (`cmp` beda di
+byte 357), jadi perbaikan di-revert pada langkah yang sama — literal itu
+load-bearing untuk byte-identik dan tidak boleh disentuh.
+
+### Catatan gate
+
+`migrate` melaporkan `[GAGAL] arm-none-eabi-objcopy -O binary fomt.elf
+fomt.gba` untuk kegagalan sha1; baris sebenarnya (`fomt.gba: FAILED`) ada di
+detail yang sama, tetapi label perintahnya menyesatkan. Dicatat sebagai
+keterbatasan diagnostik (bukan diperbaiki di pass ini).
+

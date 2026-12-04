@@ -747,7 +747,10 @@ rujukan `b`/`bl` di dalam blok ikut menarik fungsi ke unit grup),
 `test_audit_consistency.py` (`orphan_entries`: blok di `promoted/*.cc` mana pun
 bukan state yatim, termasuk untuk shard agregat), `test_draft_bytes.py`
 (`render`: byte apa adanya, `bl`/`.4byte` hanya di offset relokasi, label
-`.L<alamat>` mendarat tepat di offset target).
+`.L<alamat>` mendarat tepat di offset target), `test_migrate_signature.py`
+(`existing_signature`/`apply_existing_signature`: blok byte-faithful memakai
+prototipe bertipe yang sudah ada di TU, sehingga agbcc tidak menolak
+`declaration of C function ... conflicts with previous declaration`).
 `check_docs.py` menolak skrip `tools/**/*.py` yang belum disebut di berkas ini
 (folder vendored dikecualikan), jadi tes baru tanpa entri menggagalkan gate.
 
