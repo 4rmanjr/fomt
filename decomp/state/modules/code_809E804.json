@@ -24,26 +24,27 @@
  "__udivsi3": {
   "addr": 135073498,
   "draft_src": "manual",
-  "judged_mtime": 1796381157.19243,
+  "judged_mtime": 1796381546.0,
   "module": "code_809E804.s",
-  "note": "libgcc symbol: definisi tidak ada di asm/code_809E804.s (hanya `bl __udivsi3`); masuk src/ menggandakan simbol -> fomt.gba 8388612 vs 8388608, diff pertama 0x08000164",
+  "note": "",
   "promoted_to": "decomp/promoted/code_809E804.cc",
   "ref_len": 116,
   "sanitize_v": 4,
   "size": 1036,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "__umodsi3": {
   "addr": 135073614,
   "draft_src": "manual",
-  "judged_mtime": 1796381641.2751288,
+  "judged_mtime": 1796381641.0,
   "module": "code_809E804.s",
-  "note": "len 14 vs ref 18 [1extra,1operand,5different @| bpl #<__modsi3> | movs r0, r0 <__modsi3>]",
+  "note": "",
+  "promoted_to": "decomp/promoted/code_809E804.cc",
   "ref_len": 18,
   "sanitize_v": 4,
   "size": 195,
-  "status": "failed",
+  "status": "promoted",
   "thumb": true
  },
  "free": {

@@ -612,15 +612,28 @@ def trailing_data_len(module: str, name: str) -> int:
 
 def _mask_for_compare(f, code: bytes) -> bytes:
     """Mask reloc fields dengan aturan yang SAMA untuk kandidat dan ref.
-    R_ARM_THM_CALL (type 10) dimask byte-wise; tipe lain pakai mask decompnet."""
+    R_ARM_THM_CALL (type 10) dimask byte-wise; tipe lain pakai mask decompnet.
+
+    R_ARM_THM_JUMP8 (103) / JUMP11 (102) hanya menaruh imm di bit 0..7 /
+    0..10. Mask default decompnet (4 byte) menghapus 3 byte BERIKUTNYA juga,
+    termasuk `bx lr` di ekor; `depad()` lalu memotong nol ekor sehingga ref
+    18 B terbaca 14 B. Terbukti pada `__umodsi3` (0x080D0F4E).
+    """
     from decompnet.elfobj import mask_relocs
-    buf = bytearray(mask_relocs(code, [r for r in f.relocs if r.type != 10],
+    thumb_branch = {102: 0x07FF, 103: 0x00FF}  # rtype -> bitmask imm (16-bit LE)
+    buf = bytearray(mask_relocs(code, [r for r in f.relocs
+                                       if r.type != 10 and r.type not in thumb_branch],
                                 f.arch, f.big_endian))
     for r in f.relocs:
         if r.type == 10:
             for j, m in enumerate((0xFF, 0x07, 0x07, 0xFF)):
                 if r.offset + j < len(buf):
                     buf[r.offset + j] &= 0xFF ^ m
+        elif r.type in thumb_branch and 0 <= r.offset and r.offset + 2 <= len(buf):
+            order = "big" if f.big_endian else "little"
+            val = int.from_bytes(buf[r.offset:r.offset + 2], order)
+            buf[r.offset:r.offset + 2] = (
+                val & ~thumb_branch[r.type] & 0xFFFF).to_bytes(2, order)
     return bytes(buf)
 
 

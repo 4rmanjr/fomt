@@ -29473,3 +29473,49 @@ __attribute__((naked)) void func_080A5DFC(void) {
         ".syntax divided\n"
         : : : "memory");
 }
+
+// DECOMP-MATCHED __udivsi3 (dari code_809E804.s; cek manusia sebelum ke src/)
+// DECOMP-BYTES __udivsi3 @ 0x080D0EDA (116 byte)
+// parkir: branch2 cond dari byte1
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 __udivsi3(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x03, 0x1C, 0x0B, 0x43\n"
+        "bpl __divsi3\n"
+        ".byte 0x00, 0x29\n"
+        "beq func_080D0EC0\n"
+        ".byte 0x01, 0x23, 0x00, 0x22, 0x10, 0xB4, 0x88, 0x42, 0x2C, 0xD3, 0x01, 0x24, 0x24, 0x07, 0xA1, 0x42\n"
+        ".byte 0x04, 0xD2, 0x81, 0x42, 0x02, 0xD2, 0x09, 0x01, 0x1B, 0x01, 0xF8, 0xE7, 0xE4, 0x00, 0xA1, 0x42\n"
+        ".byte 0x04, 0xD2, 0x81, 0x42, 0x02, 0xD2, 0x49, 0x00, 0x5B, 0x00, 0xF8, 0xE7, 0x88, 0x42, 0x01, 0xD3\n"
+        ".byte 0x40, 0x1A, 0x1A, 0x43, 0x4C, 0x08, 0xA0, 0x42, 0x02, 0xD3, 0x00, 0x1B, 0x5C, 0x08, 0x22, 0x43\n"
+        ".byte 0x8C, 0x08, 0xA0, 0x42, 0x02, 0xD3, 0x00, 0x1B, 0x9C, 0x08, 0x22, 0x43, 0xCC, 0x08, 0xA0, 0x42\n"
+        ".byte 0x02, 0xD3, 0x00, 0x1B, 0xDC, 0x08, 0x22, 0x43, 0x00, 0x28, 0x03, 0xD0, 0x1B, 0x09, 0x01, 0xD0\n"
+        ".byte 0x09, 0x09, 0xE3, 0xE7, 0x10, 0x1C, 0x10, 0xBC, 0x70, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
+}
+
+// DECOMP-MATCHED __umodsi3 (dari code_809E804.s; cek manusia sebelum ke src/)
+// DECOMP-BYTES __umodsi3 @ 0x080D0F4E (18 byte)
+// parkir: len 14 vs ref 18 [1extra,1operand,5different @| bpl #<__modsi3> | movs r0, r0 <__modsi3>]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void __umodsi3(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x03, 0x1C, 0x0B, 0x43\n"
+        "bpl __modsi3\n"
+        ".byte 0x00, 0x29\n"
+        "beq func_080D0EC0\n"
+        ".byte 0x01, 0x23, 0x88, 0x42\n"
+        "bhs sub_080D0F60\n"
+        ".byte 0x70, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
+}

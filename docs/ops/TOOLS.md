@@ -760,6 +760,10 @@ memeriksa byte ROM pada span yang dilaporkan).
 `test_judge_window.py` (`relocs_within`: relokasi di luar jendela byte yang
 dibandingkan diabaikan; `extend_faithful_body`: ekor pool chunk ikut
 disisipkan). Tes membandingkan byte ROM pada span penuh chunk.
+`test_judge_thumb_branch_mask.py` (`_mask_for_compare`: `R_ARM_THM_JUMP8`
+(103) dan `JUMP11` (102) hanya menolkan bit immediate, bukan 4 byte penuh;
+tes membandingkan byte hasil mask dan membuktikan mask lama memotong ekor
+18 B menjadi 14 B).
 `check_docs.py` menolak skrip `tools/**/*.py` yang belum disebut di berkas ini
 (folder vendored dikecualikan), jadi tes baru tanpa entri menggagalkan gate.
 

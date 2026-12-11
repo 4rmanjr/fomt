@@ -7293,13 +7293,20 @@ stdin:25091: syntax error before `('
 Perbaikan: terjemahan dipindah ke `wrap_block()` (semua jalur sisip). Setelah
 perbaikan, blok `__udivsi3` **kompilasi bersih** di TU `src/code_809E804.cc`.
 
-### 3. `__udivsi3` / `__umodsi3` bukan kode modul: tidak bisa dipindah
+### 3. `__udivsi3` / `__umodsi3`: satu chunk dengan `func_080D0EC0`
 
-Keduanya simbol **libgcc**: `asm/code_809E804.s` tidak mendefinisikannya (hanya
-`bl __udivsi3`). Memindahkan definisinya ke `src/` membuat simbol terdefinisi
-dua kali; terukur `fomt.gba` menjadi **8388612** byte (dari 8388608) dengan
-diff pertama di **0x08000164**, lalu langkah itu **direvert** dan state
-dikembalikan `failed`. Bukti per fungsi:
+> Koreksi (lihat §146p): klaim lama "libgcc, tidak didefinisikan di asm"
+> **tidak benar**. Keduanya punya label `non_word_aligned_thumb_func_start`
+> di `asm/code_809E804.s` (sudah ada sejak `4b77e1b4`) dan berbagi satu
+> section `.text.code_809E804.080D0EC0` (0xA0 B) dengan `func_080D0EC0`,
+> `__divsi3`, `__modsi3`.
+
+Percobaan lama menambah definisi `src/` tanpa mencabut byte asm (section
+"nol": tidak ada chunk milik simbol itu sendiri), jadi ROM tumbuh: terukur
+`fomt.gba` **8388612** byte (dari 8388608) dengan diff pertama di
+**0x08000164**, lalu langkah itu **direvert** dan state dikembalikan `failed`.
+Penyebab sebenarnya: chunk gabungan tak-split, sama seperti `func_080D0EC0`
+(`[SKIP] grup gabungan/tak-split`). Bukti per fungsi:
 `decomp/logs/blocked/__udivsi3.md`, `decomp/logs/blocked/__umodsi3.md`.
 
 ### 4. Jalur `.L<addr>`: settled
@@ -7576,3 +7583,42 @@ sebelumnya sudah menangani sisa migrasinya (`func_0803436C`: `extend` menambah
 6 B ekor pool dari ROM, section src = 1492 = ukuran chunk).
 
 Bukti per entri: `decomp/logs/migrate-pass9/`.
+
+## §146p Penutup: mask cabang Thumb 2 byte (`__umodsi3`)
+
+| entri | chunk | `ref_len` | judge SEBELUM | akar | judge SESUDAH |
+|---|---|---|---|---|---|
+| `__udivsi3` | `code_809E804.s` `.080D0EC0` | 116 | (tidak diulang) | — | **MATCH** |
+| `__umodsi3` | `code_809E804.s` `.080D0EC0` | 18 | `len 14 vs ref 18 [1extra,1operand,5different @\| bpl #<__modsi3> \| movs r0, r0 <__modsi3>]` | mask relokasi cabang 4 byte | **MATCH** |
+
+`_mask_for_compare()` menyerahkan `R_ARM_THM_JUMP8` (103) dan
+`R_ARM_THM_JUMP11` (102) ke mask default decompnet: **4 byte** dari
+`r_offset`. Padahal kedua tipe hanya menaruh immediate di bit 0..7 / 0..10.
+Pada `__umodsi3` (0x080D0F4E) tiga cabang JUMP8 di offset 4/8/14 menolkan
+byte 4..7, 8..11, 14..17 — termasuk `70 47` (`bx lr`) di ekor. `depad()`
+lalu memotong nol ekor, sehingga ref 18 B terbaca 14 B.
+
+Byte ROM:
+
+```text
+03 1c 0b 43 bd d5 00 29 b3 d0 01 23 88 42 00 d2 70 47
+```
+
+Mask yang benar hanya menolkan byte immediate; opcode (`d5`/`d0`/`d2`) dan
+ekor tetap:
+
+```text
+03 1c 0b 43 00 d5 00 29 00 d0 01 23 88 42 00 d2 70 47
+```
+
+Hasilnya sama dengan ref termask, dan daftar relokasi sama:
+`(4,103,'__modsi3'), (8,103,'func_080D0EC0'), (14,103,'sub_080D0F60')`.
+Perbaikan: type 102 dimask `(0,2,0x07FF)`, type 103 `(0,2,0x00FF)` di
+`_mask_for_compare()` (`decomp/run.py`), terpisah dari `mask_relocs()`
+bawaan. Regresi ber-byte: `tools/tests/test_judge_thumb_branch_mask.py`
+(3 test; termasuk pembuktian perilaku lama menghasilkan 14 B).
+
+Keduanya tinggal **promote-only**: section asm-nya gabungan tak-split
+(`[SKIP] grup gabungan/tak-split`, sama dengan `func_080D0EC0`), jadi
+`decomp/promoted/code_809E804.cc` yang memuat bloknya. Seluruh entri kini
+berstatus selesai; angka diambil dengan `fomt status`.
