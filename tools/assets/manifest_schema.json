@@ -46,6 +46,7 @@
        "compressed_bank",
        "stream_bank",
        "script_bank",
+       "text_pool",
        "table"
       ]
      },

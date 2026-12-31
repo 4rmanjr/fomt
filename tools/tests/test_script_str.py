@@ -117,5 +117,37 @@ class BankPenuh(unittest.TestCase):
         self.assertEqual(words[1:], expected_syms)
 
 
+class PoolT2(unittest.TestCase):
+    """T2: pool_new_game.inc (kind text_pool) == slice ROM 0xE8620..0xE95CC."""
+
+    META = REPO / "assets" / "text" / "pool_new_game.meta.json"
+    INC = REPO / "assets" / "text" / "pool_new_game.inc"
+    START, END = 0xE8620, 0xE95CC
+
+    @classmethod
+    def setUpClass(cls):
+        if not ROM:
+            raise unittest.SkipTest("baserom.gba tidak ada")
+
+    def test_encode_pool_sama_slice_rom(self):
+        encoded = script_str.encode_source(self.META)
+        expected = ROM[self.START:self.END]
+        self.assertEqual(encoded, expected)
+
+    def test_decode_pool_roundtrip_dan_asm(self):
+        import json
+        meta = json.loads(self.META.read_text())
+        charmap = script_str.load_charmap(REPO / "assets" / "text" / "charmap.txt")
+        again = script_str.decode_pool(ROM, meta, charmap)
+        self.assertEqual(again, self.INC.read_text())
+        repo_asm = (REPO / "assets" / "text" / "asm" / "pool_new_game.inc").read_text()
+        self.assertEqual(repo_asm, script_str.pool_asm(meta))
+        syms = [b.get("symbol") for b in meta["source"]["blobs"]
+                if b.get("symbol")]
+        globals_ = [ln.split()[1] for ln in repo_asm.splitlines()
+                    if ln.strip().startswith(".global ")]
+        self.assertEqual(globals_, syms)
+
+
 if __name__ == "__main__":
     unittest.main()

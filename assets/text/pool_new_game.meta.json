@@ -1,0 +1,317 @@
+{
+ "kind": "text_pool",
+ "id": "text/pool_new_game",
+ "encoder": {
+  "tool": "script_str.py",
+  "version": 1
+ },
+ "status": "rom-exact",
+ "rom": {
+  "offset": "0xE8620",
+  "size": 4012,
+  "sha256": "7976d6b648ffeb71af261c5c2e9a9c31dd66ada57586f3cb4fdd42523ac1db98",
+  "end": "0xE95CC"
+ },
+ "source": {
+  "format": "inc+charmap",
+  "file": "assets/text/pool_new_game.inc",
+  "charmap": "assets/text/charmap.txt",
+  "blobs": [
+   {
+    "symbol": null,
+    "offset": "0xE8620",
+    "size": 12,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E862C",
+    "offset": "0xE862C",
+    "size": 88,
+    "text": true,
+    "hex_prefix": 32
+   },
+   {
+    "symbol": "gUnk_080E8684",
+    "offset": "0xE8684",
+    "size": 60,
+    "text": true,
+    "hex_prefix": 16
+   },
+   {
+    "symbol": "gUnk_080E86C0",
+    "offset": "0xE86C0",
+    "size": 44,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E86EC",
+    "offset": "0xE86EC",
+    "size": 4,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E86F0",
+    "offset": "0xE86F0",
+    "size": 20,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8704",
+    "offset": "0xE8704",
+    "size": 72,
+    "text": false
+   },
+   {
+    "symbol": "gUnk_080E874C",
+    "offset": "0xE874C",
+    "size": 8,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8754",
+    "offset": "0xE8754",
+    "size": 4,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8758",
+    "offset": "0xE8758",
+    "size": 8,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8760",
+    "offset": "0xE8760",
+    "size": 4,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8764",
+    "offset": "0xE8764",
+    "size": 4,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8768",
+    "offset": "0xE8768",
+    "size": 8,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8770",
+    "offset": "0xE8770",
+    "size": 12,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E877C",
+    "offset": "0xE877C",
+    "size": 16,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E878C",
+    "offset": "0xE878C",
+    "size": 24,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E87A4",
+    "offset": "0xE87A4",
+    "size": 88,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E87FC",
+    "offset": "0xE87FC",
+    "size": 44,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8828",
+    "offset": "0xE8828",
+    "size": 80,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8878",
+    "offset": "0xE8878",
+    "size": 80,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E88C8",
+    "offset": "0xE88C8",
+    "size": 16,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E88D8",
+    "offset": "0xE88D8",
+    "size": 52,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E890C",
+    "offset": "0xE890C",
+    "size": 8,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8914",
+    "offset": "0xE8914",
+    "size": 32,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8934",
+    "offset": "0xE8934",
+    "size": 8,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E893C",
+    "offset": "0xE893C",
+    "size": 8,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8944",
+    "offset": "0xE8944",
+    "size": 20,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8958",
+    "offset": "0xE8958",
+    "size": 16,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8968",
+    "offset": "0xE8968",
+    "size": 16,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8978",
+    "offset": "0xE8978",
+    "size": 16,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8988",
+    "offset": "0xE8988",
+    "size": 15,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8997",
+    "offset": "0xE8997",
+    "size": 1,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8998",
+    "offset": "0xE8998",
+    "size": 12,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E89A4",
+    "offset": "0xE89A4",
+    "size": 4,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E89A8",
+    "offset": "0xE89A8",
+    "size": 14,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E89B6",
+    "offset": "0xE89B6",
+    "size": 558,
+    "text": false
+   },
+   {
+    "symbol": "gUnk_080E8BE4",
+    "offset": "0xE8BE4",
+    "size": 16,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8BF4",
+    "offset": "0xE8BF4",
+    "size": 8,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8BFC",
+    "offset": "0xE8BFC",
+    "size": 24,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8C14",
+    "offset": "0xE8C14",
+    "size": 24,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8C2C",
+    "offset": "0xE8C2C",
+    "size": 24,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8C44",
+    "offset": "0xE8C44",
+    "size": 4,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8C48",
+    "offset": "0xE8C48",
+    "size": 124,
+    "text": true
+   },
+   {
+    "symbol": "gUnk_080E8CC4",
+    "offset": "0xE8CC4",
+    "size": 64,
+    "text": false
+   },
+   {
+    "symbol": "gUnk_080E8D04",
+    "offset": "0xE8D04",
+    "size": 8,
+    "text": false
+   },
+   {
+    "symbol": "gUnk_080E8D0C",
+    "offset": "0xE8D0C",
+    "size": 8,
+    "text": false
+   },
+   {
+    "symbol": "gUnk_080E8D14",
+    "offset": "0xE8D14",
+    "size": 1764,
+    "text": false
+   },
+   {
+    "symbol": "gUnk_080E93F8",
+    "offset": "0xE93F8",
+    "size": 468,
+    "text": false
+   }
+  ]
+ },
+ "note": "Pool teks new-game/save (T2 tracker EKSTRAKSI-TEKS-EN): rentang 0xE8620..0xE95CC campuran string null-terminated + segmen biner hex verbatim. init_array 16B di asm BUKAN bagian pool. Pembacanya: func_08003EEC (asm/new_game.s) -> func_08050DC8 (asm/code_0803EE94.s:33168) -> func_08050424 -> func_080ADD5C (asm/code_809E804.s:31179) renderer func_080ADD78. bad_alloc = string filler ROM (151x di ROM).",
+ "evidence": "docs/decomp/EKSTRAKSI-TEKS-EN.md T2; asm/code_0803EE94.s:31902/33168; asm/code_809E804.s:31179; src/new_game.cc pemakai .4byte",
+ "symbol": "gTextPool080E8610",
+ "semantics": "proven",
+ "meta": "assets/text/pool_new_game.meta.json"
+}

@@ -11223,6 +11223,26 @@
    "evidence": "assets/0x70/manifest.json entri gUnk_0875822C: 1 stream, 8492 B; stream_audit.py membuktikan encoder lz70 byte-identik untuk semua stream (reencode ok)."
   },
   {
+   "id": "text/pool_new_game",
+   "symbol": "gTextPool080E8610",
+   "kind": "text_pool",
+   "semantics": "proven",
+   "status": "rom-exact",
+   "rom": {
+    "offset": "0xE8620",
+    "size": 4012,
+    "sha256": "7976d6b648ffeb71af261c5c2e9a9c31dd66ada57586f3cb4fdd42523ac1db98"
+   },
+   "source": {
+    "json": "assets/text/pool_new_game.meta.json"
+   },
+   "encoder": {
+    "tool": "script_str.py",
+    "version": 1
+   },
+   "evidence": "docs/decomp/EKSTRAKSI-TEKS-EN.md T2; asm/code_0803EE94.s:31902/33168; asm/code_809E804.s:31179; src/new_game.cc pemakai .4byte"
+  },
+  {
    "id": "text/script_bank",
    "symbol": "gUnk_0813B288_scripts",
    "kind": "script_bank",

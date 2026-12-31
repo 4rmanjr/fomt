@@ -59,6 +59,7 @@ ENCODERS = {
     "compressed_bank": "compressed_bank.py",
     "stream_bank": "stream_bank.py",
     "script_bank": "script_str.py",
+    "text_pool": "script_str.py",
     "table": "table.py",
 }
 

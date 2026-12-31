@@ -62,6 +62,11 @@ def collect(asset_dirs=None):
             for stream in meta.get("streams") or ():
                 if stream.get("bin"):
                     deps.append(REPO / stream["bin"])
+            # text_pool: tambah .inc pool ke deps supaya edit teks rebuild.
+            src_pool = meta.get("source") or {}
+            if kind_pool := (meta.get("kind") == TEXT_POOL_ASM):
+                if src_pool.get("file"):
+                    deps.append(REPO / src_pool["file"])
             # Bank teks (script_bank): byte hasil ditentukan seluruh
             # berkas sumber .inc + charmap; edit teks wajib rebuild.
             src = meta.get("source") or {}
@@ -91,6 +96,7 @@ def collect(asset_dirs=None):
 
 
 SCRIPT_BANK_ASM = "script_bank"
+TEXT_POOL_ASM = "text_pool"
 
 
 def script_bank_rows(meta):
@@ -130,17 +136,24 @@ def render(rows):
            "",
            "ASSET_BINS := \\"]
     script_targets = []
+    pool_targets = []
     for row in rows:
         if row.get("kind") == SCRIPT_BANK_ASM:
             targets, _lines = script_bank_rows(row["_meta"])
             script_targets.extend(targets)
+        if row.get("kind") == TEXT_POOL_ASM:
+            pool_targets.append(f"$(BUILD_DIR)/assets/{row['symbol']}.bin")
     bins = [f"$(BUILD_DIR)/assets/{row['symbol']}.bin" for row in rows
-            if row.get("kind") != SCRIPT_BANK_ASM]
+            if row.get("kind") not in (SCRIPT_BANK_ASM,)]
     out.append(" \\\n".join(f"  {b}" for b in bins))
     out.append("")
     if script_targets:
         out.append("SCRIPT_BINS := \\")
         out.append(" \\\n".join(f"  {b}" for b in script_targets))
+        out.append("")
+    if pool_targets:
+        out.append("TEXT_POOL_BINS := \\")
+        out.append(" \\\n".join(f"  {b}" for b in pool_targets))
         out.append("")
     for row in rows:
         if row.get("kind") == SCRIPT_BANK_ASM:

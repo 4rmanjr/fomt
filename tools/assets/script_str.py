@@ -390,6 +390,8 @@ def encode_source(meta_path):
     """
     meta_path = Path(meta_path)
     meta = json.loads(meta_path.read_text())
+    if meta.get("kind") == "text_pool":
+        return encode_pool_source(meta_path)
     source = meta.get("source") or {}
     bank_dir = source.get("dir")
     if not bank_dir:
@@ -417,6 +419,193 @@ def encode_source(meta_path):
         raise SystemExit(
             f"{meta_path}: hasil encode {len(blob)} B != rom.size {size} B")
     return bytes(blob)
+
+
+
+# ---------------------------------------------------------------------
+# Pool teks lepas (T2, tracker EKSTRAKSI-TEKS-EN.md): rentang ROM
+# campuran segmen biner (tabel pointer/struct/header SRAM/char-map)
+# dan string null-terminated yang dibaca renderer func_080ADD78
+# lewat func_08050DC8 -> func_08050424 -> func_080ADD5C
+# (asm/code_0803EE94.s:31902,33168; asm/code_809E804.s:31179).
+# 0x05/0x0D pada renderer itu = kasus jump-table 5/13 yang berakhir
+# di panggilan virtual pemilik; escape \p/\n dipakai apa adanya
+# (round-trip byte yang mengunci, bukan klaim semantik baru).
+#
+# Format .inc pool (satu berkas per rentang, meta kind=text_pool):
+#   @ blob <simbol|-> off=0x<ROM> size=<n>   pembatas blob (divalidasi)
+#   @ hex: <hex>                             segmen biner verbatim
+#        (termasuk NUL terminator-nya bila memang ada di ROM)
+#   .string "..."                            isi string + NUL implisit;
+#        .string "" berturut-turut = padding NUL (byte-identik)
+# Blob `text=false` di meta (pointer/struct/char-map) selalu satu
+# segmen @ hex: utuh. Blob campuran dipecah per NUL: segmen yang
+# round-trip lewat charmap jadi .string, sisanya @ hex:.
+
+
+def _text_safe(raw, charmap, rev):
+    """True bila raw teks manusia: ASCII/escape terbukti, atau
+    pasangan SJIS 2-byte yang ada di charmap. Byte >= 0x80 tunggal
+    (katakana setengah-lebar/garbage pointer) ditolak -> @ hex:.
+    Tetap wajib round-trip identik."""
+    i = 0
+    while i < len(raw):
+        b = raw[i]
+        if b in (0x05, 0x09) or 0x20 <= b < 0x7F:
+            i += 1
+            continue
+        if b == 0x0D and i + 1 < len(raw) and raw[i + 1] == 0x0A:
+            i += 2
+            continue
+        if b == 0x0A:
+            i += 1
+            continue
+        if raw[i:i + 2] in rev and len(raw[i:i + 2]) == 2:
+            i += 2
+            continue
+        return False
+    try:
+        return text_to_bytes(bytes_to_text(raw, rev), charmap) == raw
+    except ScriptError:
+        return False
+
+
+def decode_pool_blob(blob, charmap, text=True, hex_prefix=0):
+    """Satu blob pool -> daftar baris .inc (tanpa header @ blob)."""
+    blob = bytes(blob)
+    rev = {v: k for k, v in charmap.items()}
+    if not text:
+        return ["@ hex: " + blob.hex().upper()] if blob else []
+    lines = []
+    pos = 0
+    if hex_prefix:
+        lines.append("@ hex: " + blob[:hex_prefix].hex().upper())
+        pos = hex_prefix
+    while pos < len(blob):
+        nul = blob.find(b"\x00", pos)
+        if nul < 0:
+            # ekor tanpa NUL: tak bisa jadi .string (akan menambah NUL)
+            lines.append("@ hex: " + blob[pos:].hex().upper())
+            break
+        raw = blob[pos:nul]
+        if _text_safe(raw, charmap, rev):
+            lines.append('\t.string "' + bytes_to_text(raw, rev) + '"')
+        else:
+            lines.append("@ hex: " + blob[pos:nul + 1].hex().upper())
+        pos = nul + 1
+    return lines
+
+
+def decode_pool(rom, meta, charmap):
+    """ROM + meta (source.blobs) -> teks .inc pool penuh."""
+    lines = ["@ Pool teks hasil generate `script_str.py decode-pool` "
+             "-- jangan sunting header @ blob (ukuran divalidasi encoder).",
+             "@ rom: 0x%X size %d sha256:%s"
+             % (int(str(meta["rom"]["offset"]), 0), int(meta["rom"]["size"]),
+                meta["rom"]["sha256"])]
+    for blob in meta["source"]["blobs"]:
+        off = int(str(blob["offset"]), 0)
+        size = int(blob["size"])
+        raw = rom[off:off + size]
+        if len(raw) != size:
+            raise ScriptError(f"blob {blob.get('symbol')} melewati ROM")
+        lines.append("@ blob %s off=0x%X size=%d"
+                     % (blob.get("symbol") or "-", off, size))
+        if blob.get("symbol"):
+            lines.append(f"{blob['symbol']}::")
+        lines.extend(decode_pool_blob(
+            raw, charmap, text=bool(blob.get("text", True)),
+            hex_prefix=int(blob.get("hex_prefix", 0))))
+    return "\n".join(lines) + "\n"
+
+
+def encode_pool_inc(text, charmap=None):
+    """Teks .inc pool -> byte rentang (semua blob berurutan)."""
+    if charmap is None:
+        charmap = load_charmap(REPO / "assets" / "text" / "charmap.txt")
+    out = bytearray()
+    blob_size = None
+    blob_start = 0
+    for line in text.splitlines():
+        s = line.strip()
+        if not s:
+            continue
+        if s.startswith("@ blob "):
+            if blob_size is not None and len(out) - blob_start != blob_size:
+                raise ScriptError(
+                    f"ukuran blob terakhir {len(out) - blob_start} != "
+                    f"@ blob size {blob_size}")
+            m = re.match(r"@ blob \S+ off=0x[0-9A-Fa-f]+ size=(\d+)$", s)
+            if not m:
+                raise ScriptError(f"header @ blob tak dikenal: {s!r}")
+            blob_size = int(m.group(1))
+            blob_start = len(out)
+            continue
+        if s.startswith("@"):
+            m = re.match(r"@ hex:\s*([0-9A-Fa-f]*)$", s)
+            if m:
+                out += bytes.fromhex(m.group(1))
+                continue
+            continue  # komentar lain (kepala berkas) diabaikan
+        if s.endswith("::"):
+            continue
+        m = re.match(r'\.string\s+"(.*)"\s*$', s)
+        if m:
+            out += text_to_bytes(m.group(1), charmap) + b"\x00"
+            continue
+        raise ScriptError(f"baris .inc pool tak dikenal: {s!r}")
+    if blob_size is not None and len(out) - blob_start != blob_size:
+        raise ScriptError(
+            f"ukuran blob terakhir {len(out) - blob_start} != "
+            f"@ blob size {blob_size}")
+    return bytes(out)
+
+
+def encode_pool_source(meta_path):
+    """Kontrak encoder manifest untuk kind text_pool (satu .inc)."""
+    meta_path = Path(meta_path)
+    meta = json.loads(meta_path.read_text())
+    rel = (meta.get("source") or {}).get("file")
+    if not rel:
+        raise SystemExit(f"{meta_path}: source.file tidak ada (text_pool)")
+    path = REPO / rel
+    if not path.exists():
+        path = meta_path.parent / rel
+    charmap = load_charmap(REPO / "assets" / "text" / "charmap.txt")
+    blob = encode_pool_inc(path.read_text(), charmap=charmap)
+    size = int(str(meta.get("rom", {}).get("size", 0)))
+    if size and len(blob) != size:
+        raise SystemExit(
+            f"{meta_path}: hasil encode pool {len(blob)} B != rom.size {size} B")
+    return blob
+
+
+def pool_asm(meta):
+    """Fragmen asm hasil generate: label per blob + .incbin irisan bin.
+
+    Bin pool adalah satu berkas build/assets/<symbol>.bin; .incbin
+    dengan skip/count mengambil irisan tiap blob, jadi label tetap
+    menunjuk byte yang sama persis.
+    """
+    binname = "build/assets/%s.bin" % meta["symbol"]
+    lines = ["\t@ Dihasilkan `script_str.py gen-pool-asm` -- jangan sunting tangan.",
+             "\t@ Satu .incbin irisan per blob dari bin pool %s;" % binname,
+             "\t@ urutan & ukuran sama dengan .incbin baserom lama."]
+    off_start = None
+    for blob in meta["source"]["blobs"]:
+        off = int(str(blob["offset"]), 0)
+        if off_start is None:
+            off_start = off
+        skip = off - off_start
+        sym = blob.get("symbol")
+        if sym:
+            lines.append(f"\t.global {sym}")
+            lines.append(f"{sym}:")
+        lines.append("\t@ blob %s (0x%X, %d B) skip 0x%X"
+                     % (sym or "-", off, int(blob["size"]), skip))
+        lines.append('\t.incbin "%s", 0x%X, 0x%X'
+                     % (binname, skip, int(blob["size"])))
+    return "\n".join(lines) + "\n"
 
 
 def _parse_inc(text):
@@ -497,6 +686,17 @@ def main(argv=None):
                    help="berkas .inc, atau metadata bank (source.dir)")
     e.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
     e.add_argument("--out", required=True)
+    dp = sub.add_parser("decode-pool",
+                         help="decode rentang text_pool (meta) -> .inc")
+    dp.add_argument("--rom", default="baserom.gba")
+    dp.add_argument("--meta", required=True)
+    dp.add_argument("--out", required=True)
+    dp.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
+    ga = sub.add_parser("gen-pool-asm",
+                        help="generate fragmen asm text_pool dari meta")
+    ga.add_argument("--meta", required=True)
+    ga.add_argument("--out", required=True)
+    ga.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
     g = sub.add_parser("gen-bank-asm",
                        help="generate bank.inc/table.inc (Task 8, label per-script)")
     g.add_argument("--rom", default="baserom.gba")
@@ -511,6 +711,21 @@ def main(argv=None):
     args = ap.parse_args(argv)
     charmap = load_charmap(args.charmap)
     try:
+        if args.cmd == "decode-pool":
+            rom = Path(args.rom).read_bytes()
+            meta = json.loads(Path(args.meta).read_text())
+            text = decode_pool(rom, meta, charmap)
+            Path(args.out).write_text(text)
+            ok = encode_pool_inc(text, charmap=charmap) == rom[
+                int(str(meta["rom"]["offset"]), 0):
+                int(str(meta["rom"]["offset"]), 0) + int(meta["rom"]["size"])]
+            print(f"decode-pool: {'MATCH' if ok else 'MISMATCH'} -> {args.out}")
+            return 0 if ok else 1
+        if args.cmd == "gen-pool-asm":
+            meta = json.loads(Path(args.meta).read_text())
+            Path(args.out).write_text(pool_asm(meta))
+            print(f"gen-pool-asm: -> {args.out}")
+            return 0
         if args.cmd == "gen-bank-asm":
             valid, _detail = verify_bank(REPO / "assets" / "text" / "scripts", Path(args.rom).read_bytes(), charmap)
             if not valid:

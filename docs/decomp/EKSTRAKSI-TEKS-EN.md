@@ -24,8 +24,7 @@ di sini sebagai klaim hidup.
 | Bank dialog RIFF/SCR — 1.328 script / 8.368 string | SELESAI (Task 0-8) | verify --bank MATCH 2.412.572 B; make compare OK; assets-check 285/285 |
 | Teks di src/ yang sudah C (musim/hari dsb.) | SELESAI (bukan asm) | definisi char-array di src/code_0800E2E4.cc |
 | T1 data_080F9EB8 — teks kontes anjing, nama, UI | BELUM | — |
-| T2 data_080E8610 — nama item + label UI | BELUM | — |
-| T3 data_080F0348 — menu/musim (sisa di luar src/) | BELUM | — |
+| T2 data_080E8610 (pool new-game/save) | SELESAI | decode-pool MATCH 4012 B; assets-check 286/286; make compare OK |\n| T3 data_080F0348 — menu/musim (sisa di luar src/) | BELUM | — |
 | T4 data_080F1A80 selain tabel — tabel jadwal biner | BUKAN TEKS (skip) | 0 string manusia; 31/31 simbol sudah di src/ |
 | T5 gap pra-bank data_0813B288 | BUKAN DIALOG (skip) | domain aset lain, bukan teks |
 
@@ -64,20 +63,28 @@ didefinisikan di `src/` (**jangan disentuh dari asm**).
 - [ ] `make assets-check` + `make compare` hijau, lalu commit terpisah
 - Bukti: _(isi output perintah sesi pengerjaannya di sini)_
 
-## T2 — asm/data/data_080E8610.s: nama item + label UI — BELUM
+## T2 — asm/data/data_080E8610.s: nama item + label UI — SELESAI
 
 Permukaan terkecil, cocok jadi pilot pola baru sebelum T1. 47
 simbol: 31 teks ASCII penuh, 8 campuran, 8 biner; 6 simbol sudah
 di src/. Isinya antara lain nama item (Blessed Hoe, Broken Tool)
 dan label UI (Data 1, Buttons).
 
-- [ ] Klasifikasi per-blob seperti T1 (teks murni / campuran / biner)
-- [ ] Buktikan pemakai tiap blob teks; simbol yang sudah di src/ dibiarkan
-- [ ] Buktikan framing renderer-nya sebelum memberi nama escape apa pun
-- [ ] Encode dengan pola `.inc` + charmap + encoder yang sama
-- [ ] Manifest rom-exact + gfx_rules.mk regenerate
-- [ ] `make assets-check` + `make compare` hijau, lalu commit terpisah
-- Bukti: _(isi output perintah sesi pengerjaannya di sini)_
+- [x] Klasifikasi per-blob seperti T1 (teks murni / campuran / biner)
+- [x] Buktikan pemakai tiap blob teks; simbol yang sudah di src/ dibiarkan
+- [x] Buktikan framing renderer-nya sebelum memberi nama escape apa pun
+- [x] Encode dengan pola `.inc` + charmap + encoder yang sama
+- [x] Manifest rom-exact + gfx_rules.mk regenerate
+- [x] `make assets-check` + `make compare` hijau, lalu commit terpisah
+- Bukti: klasifikasi 48 blob (41 text/campuran dipecah per NUL,
+  7 biner penuh: 8704 tabel pointer, 89B6 char-map, 8CC4/8D04/
+  8D0C/8D14/93F8 struct field.cc); pemakai src/new_game.cc
+  `.4byte` + asm/new_game.s func_08003EEC -> func_08050DC8 ->
+  func_08050424 -> func_080ADD5C/74 -> renderer func_080ADD78
+  (case 0 = NUL akhir, 5 = virtual +0x10, 10/12/13 = +0x14/+0x18,
+  \x05/\x0D/\x0A hanya escape round-trip); decode-pool MATCH
+  4012 B sha256 7976d6b6...; aset 286/286 rom-exact;
+  `make compare` HIJAU (fomt.gba: OK); tes PoolT2 hijau.
 
 ## T3 — asm/data/data_080F0348.s: menu/musim (sisa) — BELUM
 

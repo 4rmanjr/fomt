@@ -286,7 +286,8 @@ ASSET_BINS := \
   $(BUILD_DIR)/assets/gUnk_0874EFEC.bin \
   $(BUILD_DIR)/assets/gUnk_0874F050.bin \
   $(BUILD_DIR)/assets/gUnk_08755848.bin \
-  $(BUILD_DIR)/assets/gUnk_0875822C.bin
+  $(BUILD_DIR)/assets/gUnk_0875822C.bin \
+  $(BUILD_DIR)/assets/gTextPool080E8610.bin
 
 SCRIPT_BINS := \
   $(BUILD_DIR)/assets/script_0001.bin \
@@ -1617,6 +1618,9 @@ SCRIPT_BINS := \
   $(BUILD_DIR)/assets/script_1326.bin \
   $(BUILD_DIR)/assets/script_1327.bin \
   $(BUILD_DIR)/assets/script_1328.bin
+
+TEXT_POOL_BINS := \
+  $(BUILD_DIR)/assets/gTextPool080E8610.bin
 
 $(BUILD_DIR)/assets/gUnk_0875A440.bin: \
     assets/gfx/fonts/clock.json \
@@ -3809,6 +3813,14 @@ $(BUILD_DIR)/assets/gUnk_0875822C.bin: \
     tools/assets/stream_bank.py
 	@echo "ASSET $@"
 	@python3 tools/assets/stream_bank.py encode --json assets/gfx/streams/gunk_0875822c.json --out $@
+
+$(BUILD_DIR)/assets/gTextPool080E8610.bin: \
+    assets/text/pool_new_game.meta.json \
+    assets/text/pool_new_game.inc \
+    assets/text/charmap.txt \
+    tools/assets/script_str.py
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/pool_new_game.meta.json --out $@
 
 $(BUILD_DIR)/assets/script_0001.bin: assets/text/scripts/script_0001.inc assets/text/charmap.txt tools/assets/script_str.py
 	@mkdir -p $(dir $@)
