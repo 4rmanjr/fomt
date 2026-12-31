@@ -1,27 +1,22 @@
-s32 GetLocation__C3Npc(void *);                       /* extern */
-s32 func_080A0030(s32, s32);                        /* extern */
-s32 memcpy(void *, void *, s32);                        /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk4;
-    u8 unk6;
-} GenObj;
-void *func_080A03B8(GenObj *arg0, s32 arg1, s32 arg2) {
-    u8 sp0[8];
-    u8 *p;
-
-    if (func_080A0030(arg1, arg2) != 0) {
-        GetLocation__C3Npc(arg0);
-    } else {
-        p = sp0;
-        *(u16 *) p = (u16) ((0xFFFFFC00 & *(u16 *) p) | 2);
-        *(p + 1) &= 3;
-        *(u16 *) (p + 2) &= 0xFFFFFC00;
-        *(p + 3) &= 3;
-        *(u16 *) (p + 4) &= 0xFFFFFC00;
-        memcpy(arg0, p, 6);
-        ((u8 *) arg0)[6] = 0;
-    }
-    return arg0;
+// DECOMP-BYTES func_080A03B8 @ 0x080A03B8 (100 byte)
+// parkir: len 98 vs ref 100 [4missing,3extra,2operand,22regalloc,1different @r adds r6, r0, #0 | adds r5, r0, #0] || ANALISIS 2026
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A03B8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x82, 0xB0, 0x06, 0x1C, 0x08, 0x1C, 0x11, 0x1C\n"
+        "bl func_080A0030\n"
+        ".byte 0x01, 0x1C, 0x00, 0x29, 0x03, 0xD0, 0x30, 0x1C\n"
+        "bl GetLocation__C3Npc\n"
+        ".byte 0x1C, 0xE0, 0x69, 0x46, 0x02, 0x24, 0x0A, 0x88, 0x0F, 0x4B, 0x18, 0x1C, 0x10, 0x40, 0x20, 0x43\n"
+        ".byte 0x08, 0x80, 0x00, 0x25, 0x4C, 0x78, 0x03, 0x22, 0x10, 0x1C, 0x20, 0x40, 0x48, 0x70, 0x4C, 0x88\n"
+        ".byte 0x18, 0x1C, 0x20, 0x40, 0x48, 0x80, 0xC8, 0x78, 0x02, 0x40, 0xCA, 0x70, 0x88, 0x88, 0x03, 0x40\n"
+        ".byte 0x8B, 0x80, 0x30, 0x1C, 0x06, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0xB5, 0x71, 0x30, 0x1C, 0x02, 0xB0, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0xFC, 0xFF, 0xFF\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

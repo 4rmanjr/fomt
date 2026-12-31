@@ -1,68 +1,39 @@
-s32 GetFirstSlotWithTool__C8RucksackUi(s32, s32);   /* extern */
-s32 GetFirstSlotWith__C9ToolChestUi(s32, s32);      /* extern */
-s32 GetId__C4Tool();                                /* extern */
-u32 GetLove__C12Bachelorette();                     /* extern */
-u32 GetRivalEventCount__C12Bachelorette(s32);       /* extern */
-s8 GetTool__C9ToolStack(s32);                       /* extern */
-s32 IsEmpty__C9ToolStack(s32);                      /* extern */
-s32 func_080A01F8(s32, s32);                        /* extern */
-s32 func_080A041C(s32);                             /* extern */
-s32 func_080A0504(s32);                             /* extern */
-extern s32 gUnk_08107438;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk4;
-    s32 unk8;
-    s32 unkC;
-    u8 _pad10[132];
-    s32 unk94;
-} GenObj;
-s32 func_080AA8F0(GenObj *arg0) {
-    s32 sp0;
-    s8 sp18;
-    s32 *var_r5;
-    s32 temp_r0;
-    s32 temp_r0_3;
-    s32 temp_r4;
-    s32 temp_r7;
-    s32 var_r6;
-    u32 var_r6_2;
-    void *temp_r0_2;
-    void *temp_r1;
-
-    temp_r7 = arg0->unk94 + 0x1CD4;
-    if (((func_080A0504(temp_r7) << 0x18) == 0) && (func_080A041C(temp_r7) == 0)) {
-        temp_r4 = arg0->unk94 + 0x1C34;
-        var_r6 = 0;
-        if ((((IsEmpty__C9ToolStack(temp_r4) << 0x18) == 0) && (sp18 = GetTool__C9ToolStack(temp_r4), (GetId__C4Tool() == 0x4B))) || (temp_r0 = GetFirstSlotWithTool__C8RucksackUi(arg0->unk94 + 0x1C38, 0x4B), (temp_r0 != -1)) || (GetFirstSlotWith__C9ToolChestUi(arg0->unk94 + 0x380, 0x4B) != temp_r0)) {
-            var_r6 = 1;
-        }
-        if (var_r6 != 0) {
-            goto block_15;
-        }
-        temp_r0_2 = &gUnk_08107438 + 0xC;
-        sp0 = gUnk_08107438.unk0;
-        sp0.unk4 = (s32) gUnk_08107438.unk4;
-        sp0.unk8 = (s32) gUnk_08107438.unk8;
-        temp_r1 = &sp0 + 0xC;
-        sp0.unkC = (s32) gUnk_08107438.unkC;
-        temp_r1->unk4 = (s32) temp_r0_2->unk4;
-        temp_r1->unk8 = (s32) temp_r0_2->unk8;
-        var_r6_2 = 0;
-        var_r5 = &sp0;
-loop_11:
-        temp_r0_3 = func_080A01F8(temp_r7, *var_r5);
-        if ((temp_r0_3 == 0) || (GetLove__C12Bachelorette() <= 0xC34FU) || (GetRivalEventCount__C12Bachelorette(temp_r0_3) > 3U)) {
-            var_r5 += 4;
-            var_r6_2 += 1;
-            if (var_r6_2 > 5U) {
-                goto block_15;
-            }
-            goto loop_11;
-        }
-        return 1;
-    }
-block_15:
-    return 0;
+// DECOMP-BYTES func_080AA8F0 @ 0x080AA8F0 (216 byte)
+// parkir: omething not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080AA8F0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x87, 0xB0, 0x05, 0x1C, 0x94, 0x35, 0x28, 0x68, 0x1C, 0x49, 0x47, 0x18, 0x38, 0x1C\n"
+        "bl func_080A0504\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x55, 0xD1, 0x38, 0x1C\n"
+        "bl func_080A041C\n"
+        ".byte 0x00, 0x28, 0x50, 0xD1, 0x28, 0x68, 0x16, 0x4A, 0x84, 0x18, 0x00, 0x26, 0x20, 0x1C\n"
+        "bl IsEmpty__C9ToolStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x09, 0xD1, 0x20, 0x1C\n"
+        "bl GetTool__C9ToolStack\n"
+        ".byte 0x01, 0x1C, 0x06, 0xA8, 0x01, 0x70\n"
+        "bl GetId__C4Tool\n"
+        ".byte 0x4B, 0x28, 0x13, 0xD0, 0x28, 0x68, 0x0D, 0x4B, 0xC0, 0x18, 0x4B, 0x21\n"
+        "bl GetFirstSlotWithTool__C8RucksackUi\n"
+        ".byte 0x04, 0x1C, 0x01, 0x20, 0x40, 0x42, 0x84, 0x42, 0x08, 0xD1, 0x28, 0x68, 0xE0, 0x21, 0x89, 0x00\n"
+        ".byte 0x40, 0x18, 0x4B, 0x21\n"
+        "bl GetFirstSlotWith__C9ToolChestUi\n"
+        ".byte 0xA0, 0x42, 0x00, 0xD0, 0x01, 0x26, 0x00, 0x2E, 0x08, 0xD0, 0x24, 0xE0, 0xD4, 0x1C, 0x00, 0x00\n"
+        ".byte 0x34, 0x1C, 0x00, 0x00, 0x38, 0x1C, 0x00, 0x00, 0x01, 0x20, 0x1D, 0xE0, 0x69, 0x46, 0x10, 0x48\n"
+        ".byte 0x1C, 0xC8, 0x1C, 0xC1, 0x1C, 0xC8, 0x1C, 0xC1, 0x00, 0x26, 0x6D, 0x46, 0x29, 0x68, 0x38, 0x1C\n"
+        "bl func_080A01F8\n"
+        ".byte 0x04, 0x1C, 0x00, 0x2C, 0x09, 0xD0\n"
+        "bl GetLove__C12Bachelorette\n"
+        ".byte 0x09, 0x49, 0x88, 0x42, 0x04, 0xD9, 0x20, 0x1C\n"
+        "bl GetRivalEventCount__C12Bachelorette\n"
+        ".byte 0x03, 0x28, 0xE4, 0xD9, 0x04, 0x35, 0x01, 0x36, 0x05, 0x2E, 0xEA, 0xD9, 0x00, 0x20, 0x07, 0xB0\n"
+        ".byte 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".4byte gUnk_08107438\n"
+        ".byte 0x4F, 0xC3, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

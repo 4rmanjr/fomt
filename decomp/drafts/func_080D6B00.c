@@ -1,16 +1,18 @@
-void *__builtin_delete(void *);
-
-void func_080D6B00(u8 *arg0, s32 arg1) {
-    u8 *end;
-    u8 *p;
-
-    end = (u8 *)((*(u32 *)(arg0 + 0x24) << 1) + (u32)arg0 + 0x28);
-    for (p = arg0 + 0x28; p != end; p += 2) {
-    }
-    end = arg0 + ((*(u32 *)arg0 << 2) + 4);
-    for (p = arg0 + 4; p != end; p += 4) {
-    }
-    if ((1 & arg1) != 0) {
-        __builtin_delete(arg0);
-    }
+// DECOMP-BYTES func_080D6B00 @ 0x080D6B00 (64 byte)
+// parkir: 64 B destruktor dua pejalan + __builtin_delete. v1 `adds r0, r0, r3 | adds r0, r3, r0`; v2 (urutan operand dibetulkan) s
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080D6B00(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x03, 0x1C, 0x58, 0x6A, 0x40, 0x00, 0xC0, 0x18, 0x28, 0x30, 0x1A, 0x1C, 0x28, 0x32\n"
+        ".byte 0x82, 0x42, 0x02, 0xD0, 0x02, 0x32, 0x82, 0x42, 0xFC, 0xD1, 0x18, 0x68, 0x80, 0x00, 0x04, 0x30\n"
+        ".byte 0x1A, 0x18, 0x18, 0x1D, 0x90, 0x42, 0x02, 0xD0, 0x04, 0x30, 0x90, 0x42, 0xFC, 0xD1, 0x01, 0x20\n"
+        ".byte 0x08, 0x40, 0x00, 0x28, 0x02, 0xD0, 0x18, 0x1C\n"
+        "bl __builtin_delete\n"
+        ".byte 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

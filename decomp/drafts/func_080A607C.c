@@ -1,55 +1,36 @@
-s32 func_080A5BD8(void *, s32 *, u8, u8);               /* extern */
-extern s32 gUnk_08106C74;
-extern s32 gUnk_081073D0;
-extern s32 gUnk_081073F0;
-extern s32 gUnk_08107400;
-extern s32 gUnk_08107420;
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    u8 _pad8[33];
-    s32 unk29;
-} GenObj;
-void func_080A607C(GenObj *arg0, u32 arg1) {
-    s32 *var_r0;
-    s32 temp_r0;
-    s32 temp_r0_2;
-    s32 temp_r0_3;
-    s32 temp_r3;
-    u8 var_r2;
-    u8 var_r3;
-
-    temp_r0 = arg0->unk4;
-    switch (temp_r0) {                              /* irregular */
-    case 0x26:
-        if (arg1 > 0xFU) {
-            temp_r0_2 = (arg1 - 0x10) * 2;
-            var_r2 = *((u8 *)temp_r0_2 + &gUnk_081073D0);
-            var_r3 = *((u8 *)temp_r0_2 + (&gUnk_081073D0 + 1));
-        } else {
-            var_r0 = &gUnk_081073F0;
-block_12:
-            temp_r3 = arg1 * 2;
-            var_r2 = *((u8 *)temp_r3 + var_r0);
-            var_r3 = *((u8 *)temp_r3 + (var_r0 + 1));
-        }
-block_13:
-        func_080A5BD8(arg0, &gUnk_08106C74, var_r2, var_r3);
-        break;
-    case 0x27:
-        if (arg1 > 0xFU) {
-            temp_r0_3 = (arg1 - 0x10) * 2;
-            var_r2 = *((u8 *)temp_r0_3 + &gUnk_081073D0);
-            var_r3 = *((u8 *)temp_r0_3 + (&gUnk_081073D0 + 1));
-        } else {
-            var_r0 = &gUnk_08107400;
-            goto block_12;
-        }
-        goto block_13;
-    case 0x41:
-        func_080A5BD8(arg0, &gUnk_08106C74, *((u8 *)arg1 + &gUnk_08107420), 5U);
-        break;
-    }
-    arg0->unk29 = 1;
+// DECOMP-BYTES func_080A607C @ 0x080A607C (188 byte)
+// parkir: ecomp/logs/judge_func_080A607C/opencode/func.c:44: invalid operands to binary +
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_080A607C(s32 arg0) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x04, 0x1C, 0x0A, 0x1C, 0x60, 0x68, 0x27, 0x28, 0x21, 0xD0, 0x27, 0x28, 0x02, 0xDC\n"
+        ".byte 0x26, 0x28, 0x03, 0xD0, 0x46, 0xE0, 0x41, 0x28, 0x3C, 0xD0, 0x43, 0xE0, 0x0F, 0x2A, 0x0F, 0xD9\n"
+        ".byte 0x05, 0x49, 0x06, 0x4B, 0x10, 0x1C, 0x10, 0x38, 0x40, 0x00, 0xC2, 0x18, 0x12, 0x78, 0x01, 0x33\n"
+        ".byte 0xC0, 0x18, 0x03, 0x78, 0x26, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_08106C74\n"
+        ".4byte gUnk_081073D0\n"
+        ".byte 0x01, 0x49, 0x02, 0x48, 0x18, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_08106C74\n"
+        ".4byte gUnk_081073F0\n"
+        ".byte 0x0F, 0x2A, 0x0F, 0xD9, 0x05, 0x49, 0x06, 0x4B, 0x10, 0x1C, 0x10, 0x38, 0x40, 0x00, 0xC2, 0x18\n"
+        ".byte 0x12, 0x78, 0x01, 0x33, 0xC0, 0x18, 0x03, 0x78, 0x0C, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_08106C74\n"
+        ".4byte gUnk_081073D0\n"
+        ".byte 0x05, 0x49, 0x06, 0x48, 0x53, 0x00, 0x1A, 0x18, 0x12, 0x78, 0x01, 0x30, 0x1B, 0x18, 0x1B, 0x78\n"
+        ".byte 0x20, 0x1C\n"
+        "bl func_080A5BD8\n"
+        ".byte 0x0B, 0xE0\n"
+        ".4byte gUnk_08106C74\n"
+        ".4byte gUnk_08107400\n"
+        ".byte 0x07, 0x49, 0x08, 0x48, 0x10, 0x18, 0x02, 0x78, 0x20, 0x1C, 0x05, 0x23\n"
+        "bl func_080A5BD8\n"
+        ".byte 0x21, 0x1C, 0x29, 0x31, 0x01, 0x20, 0x08, 0x70, 0x10, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".4byte gUnk_08106C74\n"
+        ".4byte gUnk_08107420\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

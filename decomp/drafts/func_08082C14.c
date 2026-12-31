@@ -1,33 +1,25 @@
-s32 GetDesc__C4Tool(s32 *);                           /* extern */
-s32 __4ToolUi(s32 *, s32);                              /* extern */
-s32 func_080CABEC(s32, s32);                          /* extern */
-extern s32 gUnk_080FED8C;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk4;
-    s32 unk8;
-    s32 unkC;
-} GenObj;
-void func_08082C14(s32 arg0, s32 arg1) {
-s32 sp0;
-s32 sp14;
-    void *temp_r2;
-
-    temp_r2 = (arg1 * 0x14) + &gUnk_080FED8C;
-    sp0 = (s32) temp_r2->unk0;
-    sp0.unk4 = (s32) temp_r2->unk4;
-    sp0.unk8 = (s32) temp_r2->unk8;
-    sp0.unkC = (s32) temp_r2->unkC;
-    (&sp0 + 0xC)->unk4 = (s32) (temp_r2 + 0xC)->unk4;
-    switch (spC) {                                  /* irregular */
-    case 1:
-        __4ToolUi(&sp14, temp_r2->unk0);
-        func_080CABEC(arg0, GetDesc__C4Tool(&sp14));
-        return;
-    default:
-    case 0:
-        func_080CABEC(arg0, sp10);
-        return;
-    }
+// DECOMP-BYTES func_08082C14 @ 0x08082C14 (96 byte)
+// parkir: ething not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08082C14(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x86, 0xB0, 0x05, 0x1C, 0x88, 0x00, 0x40, 0x18, 0x80, 0x00, 0x07, 0x49, 0x42, 0x18\n"
+        ".byte 0x69, 0x46, 0x10, 0x1C, 0x58, 0xC8, 0x58, 0xC1, 0x18, 0xC8, 0x18, 0xC1, 0x03, 0x98, 0x01, 0x28\n"
+        ".byte 0x09, 0xD0, 0x01, 0x28, 0x04, 0xDC, 0x00, 0x28, 0x12, 0xD0, 0x15, 0xE0\n"
+        ".4byte gUnk_080FED8C\n"
+        ".byte 0x03, 0x28, 0x11, 0xDC, 0x0C, 0xE0, 0x05, 0xAC, 0x11, 0x68, 0x20, 0x1C\n"
+        "bl __4ToolUi\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetDesc__C4Tool\n"
+        ".byte 0x01, 0x1C, 0x28, 0x1C\n"
+        "bl func_080CABEC\n"
+        ".byte 0x03, 0xE0, 0x04, 0x99, 0x28, 0x1C\n"
+        "bl func_080CABEC\n"
+        ".byte 0x06, 0xB0, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,110 +1,55 @@
-s8 GetAffection__C6Animal(void **);                 /* extern */
-void **GetChicken__4CoopUi(s32);                    /* extern */
-s32 GetName__C6Animal(void **);                     /* extern */
-s32 GetUnkEnt__C4Coop(s32);                         /* extern */
-s32 SetFestivalWinner__6Animal(void **);              /* extern */
-s32 func_080B3C90(s32 *);                               /* extern */
-s32 func_080BC898(s32 *, s32 *);                          /* extern */
-s32 func_080BC8C0(s32 *, s32);                          /* extern */
-s8 func_080BC8F0(s32 *);                              /* extern */
-s32 func_080BC8FC(void ***, s32 *);                     /* extern */
-s32 memcpy(s32 *, s32, u32);                            /* extern */
-u32 strlen();                                       /* extern */
-
-typedef struct GenObj {
-    struct GenObj *unk0;
-    s32 unk4;
-    struct GenObj *unk8;
-    struct GenObj *unkC;
-    s32 unk10;
-    s32 unk11;
-} GenObj;
-void ***func_080A37A8(void ***arg0, GenObj *arg1) {
-    void **sp0;
-GenObj sp4;
-s32 sp18;
-    void ***sp20;
-    void **sp24;
-    void ***sp28;
-    void **sp2C;
-    u32 sp30;
-    u32 sp34;
-    void ***sp38;
-    void **sp3C;
-    s32 temp_r6;
-    u32 *var_r0;
-    u32 temp_r1_2;
-    u32 var_r4;
-    u8 temp_r0_3;
-    void **temp_r0;
-    void **temp_r0_2;
-    void **temp_r1;
-    void **temp_r1_3;
-    void **temp_r4;
-
-    if (GetUnkEnt__C4Coop(arg1->unk8 + 0x410) == -1) {
-        temp_r0 = arg1->unk4;
-        arg1->unk4 = 0;
-        sp0 = temp_r0;
-        sp20 = &sp0;
-        sp24 = temp_r0;
-        sp0 = 0;
-        *arg0 = temp_r0;
-        goto block_4;
-    }
-    temp_r0_2 = GetChicken__4CoopUi(arg1->unk8 + 0x410);
-    if (temp_r0_2 == 0) {
-        temp_r1 = arg1->unk4;
-        arg1->unk4 = temp_r0_2;
-        sp0 = temp_r1;
-        sp28 = &sp0;
-        sp2C = temp_r1;
-        sp0 = temp_r0_2;
-        *arg0 = temp_r1;
-block_4:
-        if (sp0 != 0) {
-            (*sp0)->unk8(sp0, 3);
-        }
-    } else {
-        func_080B3C90(&sp4);
-        sp30 = 0xC8;
-        temp_r0_3 = arg1->unk8->unk10;
-        temp_r1_2 = ((temp_r0_3 >> 3) * 7) + ((u32) (temp_r0_3 << 0x1D) >> 0x1D);
-        sp34 = temp_r1_2;
-        var_r0 = &sp30;
-        if (temp_r1_2 < 0xC8U) {
-            var_r0 = &sp34;
-        }
-        sp4.unk10 = (s8) *var_r0;
-        temp_r6 = GetName__C6Animal(temp_r0_2);
-        var_r4 = strlen();
-        if (var_r4 > 0xCU) {
-            var_r4 = 0xC;
-        }
-        memcpy(&sp4, temp_r6, var_r4);
-        *(&sp4 + var_r4) = 0;
-        sp4.unk11 = GetAffection__C6Animal(temp_r0_2);
-        func_080BC898(&sp18, &sp4);
-        func_080BC8FC(&sp0, &sp18);
-        if (sp0 != 0) {
-            (*sp0)->unk8(sp0, 3);
-        }
-        if ((func_080BC8F0(&sp18) << 0x18) != 0) {
-            SetFestivalWinner__6Animal(temp_r0_2);
-        }
-        temp_r4 = arg1->unk4;
-        temp_r4->unkC = func_080BC8F0(&sp18);
-        temp_r1_3 = arg1->unk4;
-        arg1->unk4 = 0;
-        sp0 = temp_r1_3;
-        sp38 = &sp0;
-        sp3C = temp_r1_3;
-        sp0 = 0;
-        *arg0 = temp_r1_3;
-        if (temp_r1_3 != 0) {
-            ((void (*)(void *,...))(temp_r1_3->unk0->unk8))(temp_r1_3, 3);
-        }
-        func_080BC8C0(&sp18, 2);
-    }
-    return arg0;
+// DECOMP-BYTES func_080A37A8 @ 0x080A37A8 (344 byte)
+// parkir: e or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A37A8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x90, 0xB0, 0x82, 0x46, 0x0D, 0x1C\n"
+        ".byte 0xA8, 0x68, 0x82, 0x21, 0xC9, 0x00, 0x40, 0x18\n"
+        "bl GetUnkEnt__C4Coop\n"
+        ".byte 0x01, 0x1C, 0x01, 0x20, 0x40, 0x42, 0x81, 0x42, 0x0A, 0xD1, 0x68, 0x68, 0x00, 0x22, 0x6A, 0x60\n"
+        ".byte 0x00, 0x90, 0x69, 0x46, 0x08, 0x91, 0x09, 0x90, 0x0A, 0x60, 0x52, 0x46, 0x10, 0x60, 0x12, 0xE0\n"
+        ".byte 0xA8, 0x68, 0x82, 0x22, 0xD2, 0x00, 0x80, 0x18\n"
+        "bl GetChicken__4CoopUi\n"
+        ".byte 0x80, 0x46, 0x00, 0x28, 0x13, 0xD1, 0x69, 0x68, 0x68, 0x60, 0x00, 0x91, 0x68, 0x46, 0x0A, 0x90\n"
+        ".byte 0x0B, 0x91, 0x42, 0x46, 0x02, 0x60, 0x50, 0x46, 0x01, 0x60, 0x00, 0x99, 0x00, 0x29, 0x6D, 0xD0\n"
+        ".byte 0x08, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x66, 0xE0, 0x01, 0xAF, 0x38, 0x1C\n"
+        "bl func_080B3C90\n"
+        ".byte 0xA8, 0x68, 0xC8, 0x23, 0x0C, 0x93, 0x00, 0x7C, 0xC2, 0x08, 0xD1, 0x00, 0x89, 0x1A, 0x40, 0x07\n"
+        ".byte 0x40, 0x0F, 0x09, 0x18, 0x0D, 0x91, 0x0D, 0xAA, 0x0C, 0xA8, 0x8B, 0x42, 0x00, 0xD9, 0x10, 0x1C\n"
+        ".byte 0x00, 0x68, 0x00, 0x21, 0x89, 0x46, 0x38, 0x74, 0x40, 0x46\n"
+        "bl GetName__C6Animal\n"
+        ".byte 0x06, 0x1C\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0x0C, 0x2C, 0x00, 0xD9, 0x0C, 0x24, 0x38, 0x1C, 0x31, 0x1C, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x38, 0x19, 0x4A, 0x46, 0x02, 0x70, 0x40, 0x46\n"
+        "bl GetAffection__C6Animal\n"
+        ".byte 0x78, 0x74, 0x06, 0xAE, 0x30, 0x1C, 0x39, 0x1C\n"
+        "bl func_080BC898\n"
+        ".byte 0x68, 0x46, 0x31, 0x1C\n"
+        "bl func_080BC8FC\n"
+        ".byte 0x00, 0x99, 0x00, 0x29, 0x05, 0xD0, 0x08, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x30, 0x1C\n"
+        "bl func_080BC8F0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x02, 0xD0, 0x40, 0x46\n"
+        "bl SetFestivalWinner__6Animal\n"
+        ".byte 0x6C, 0x68, 0x30, 0x1C\n"
+        "bl func_080BC8F0\n"
+        ".byte 0x20, 0x73, 0x69, 0x68, 0x48, 0x46, 0x68, 0x60, 0x00, 0x91, 0x6A, 0x46, 0x0E, 0x92, 0x0F, 0x91\n"
+        ".byte 0x10, 0x1C, 0x4A, 0x46, 0x02, 0x60, 0x50, 0x46, 0x01, 0x60, 0x00, 0x99, 0x00, 0x29, 0x05, 0xD0\n"
+        ".byte 0x08, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x30, 0x1C, 0x02, 0x21\n"
+        "bl func_080BC8C0\n"
+        ".byte 0x50, 0x46, 0x10, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

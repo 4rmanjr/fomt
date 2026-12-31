@@ -448,8 +448,25 @@ def ref_sizes(module: str) -> dict[str, int]:
             return {}
         sys.path.insert(0, str(DECOMP_SRC))
         from decompnet.elfobj import _function_symbols as _fs
-        d = _fs(_EF(_BIO(Path(op).read_bytes())))
-        out = {k: v[2] for k, v in d.items()}
+        _elf = _EF(_BIO(Path(op).read_bytes()))
+        d = _fs(_elf)
+        # st_value bit0 = penanda Thumb. st_size dari GAS dihitung thd nilai
+        # BERTANDA itu, jadi fungsi yang diikuti simbol NON-Thumb (atau akhir
+        # section) kehilangan 1 byte: func_080D0EC0 7 vs 8, func_080E0E80
+        # 51 vs 52, func_080D67C8 131 vs 132 (ekor `bx rX` 2 B terpotong).
+        # Ukuran sejati = batas simbol berikut (alamat dibersihkan) - awal.
+        _secs: dict[int, list[int]] = {}
+        for _k, (_sx, _off, _sz) in d.items():
+            _secs.setdefault(_sx, []).append(_off & ~1)
+        out = {}
+        for _k, (_sx, _off, _sz) in d.items():
+            _o = _off & ~1
+            _nxt = min([_x for _x in _secs[_sx] if _x > _o],
+                       default=len(_elf.get_section(_sx).data()))
+            _span = _nxt - _o
+            # Hanya koreksi selisih 1 byte (bit Thumb). Lonjakan lebih besar
+            # = data-join/grup (ekor data milik chunk lain) -> pakai st_size.
+            out[_k] = _span if _span in (_sz, _sz + 1) else _sz
         try:
             cf.write_text(json.dumps({"key": list(key), "sizes": out}))
         except OSError:
@@ -595,16 +612,40 @@ def trailing_data_len(module: str, name: str) -> int:
 
 def _mask_for_compare(f, code: bytes) -> bytes:
     """Mask reloc fields dengan aturan yang SAMA untuk kandidat dan ref.
-    R_ARM_THM_CALL (type 10) dimask byte-wise; tipe lain pakai mask decompnet."""
+    R_ARM_THM_CALL (type 10) dimask byte-wise; tipe lain pakai mask decompnet.
+
+    R_ARM_THM_JUMP8 (103) / JUMP11 (102) hanya menaruh imm di bit 0..7 /
+    0..10. Mask default decompnet (4 byte) menghapus 3 byte BERIKUTNYA juga,
+    termasuk `bx lr` di ekor; `depad()` lalu memotong nol ekor sehingga ref
+    18 B terbaca 14 B. Terbukti pada `__umodsi3` (0x080D0F4E).
+    """
     from decompnet.elfobj import mask_relocs
-    buf = bytearray(mask_relocs(code, [r for r in f.relocs if r.type != 10],
+    thumb_branch = {102: 0x07FF, 103: 0x00FF}  # rtype -> bitmask imm (16-bit LE)
+    buf = bytearray(mask_relocs(code, [r for r in f.relocs
+                                       if r.type != 10 and r.type not in thumb_branch],
                                 f.arch, f.big_endian))
     for r in f.relocs:
         if r.type == 10:
             for j, m in enumerate((0xFF, 0x07, 0x07, 0xFF)):
                 if r.offset + j < len(buf):
                     buf[r.offset + j] &= 0xFF ^ m
+        elif r.type in thumb_branch and 0 <= r.offset and r.offset + 2 <= len(buf):
+            order = "big" if f.big_endian else "little"
+            val = int.from_bytes(buf[r.offset:r.offset + 2], order)
+            buf[r.offset:r.offset + 2] = (
+                val & ~thumb_branch[r.type] & 0xFFFF).to_bytes(2, order)
     return bytes(buf)
+
+
+def relocs_within(relocs, n: int):
+    """Relokasi yang jatuh di dalam jendela byte yang dibandingkan.
+
+    Relokasi `offset >= n` adalah kata pool milik ekor data-join di luar
+    jendela; membandingkannya membuat entri byte-identik selalu DIFF
+    (TERBUKTI func_08013F88: ref mencantumkan `(164, 2, 'vtable_...')`
+    padahal `ref_len` 164).
+    """
+    return [(r.offset, r.type, r.symbol) for r in relocs if r.offset < n]
 
 
 def diff_note(cand, ref, module: str, name: str, ref_len: int) -> str:
@@ -657,8 +698,15 @@ def diff_note(cand, ref, module: str, name: str, ref_len: int) -> str:
         if x != y:
             tag = _score_tag(cand, ref, rb)
             return f"byte +{i:#x}: {x:#x} vs ref {y:#x}{tag}"
-    cr = [(r.offset, r.type, r.symbol) for r in cand.relocs]
-    rr = [(r.offset, r.type, r.symbol) for r in ref.relocs]
+    # Relokasi di luar jendela byte yang dibandingkan (offset >= panjang
+    # kandidat) adalah kata literal-pool milik ekor data-join: ref.o mencatat
+    # `(ref_len, 2, 'vtable_...')` dst, sedangkan `rb` sudah dipotong ke
+    # `len(a)` di atas. Membandingkannya membuat 26 entri byte-identik selalu
+    # DIFF `reloc [...] vs ref [..., (164, 2, 'vtable_unk_080E5E74')]`
+    # (TERBUKTI func_08013F88, func_08032A00, func_080507F8).
+    _w = len(a)
+    cr = relocs_within(cand.relocs, _w)
+    rr = relocs_within(ref.relocs, _w)
     if cr != rr:
         tag = _score_tag(cand, ref, rb)
         return f"reloc {cr} vs ref {rr}{tag}"

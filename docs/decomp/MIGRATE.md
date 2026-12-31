@@ -178,6 +178,38 @@ membaca direktori repo — sudah ditambal dengan `is_file()`).
 jadi `"migrated"` menghilangkan fungsi dari statistik sekaligus dari
 verify. Status yang benar untuk “selesai & ada di src” adalah `promoted`.
 
+## 7b. Batch modul berhenti `[GAGAL] blok DECOMP-MATCHED tidak ditemukan` pada TU alternatif
+
+Gejala: `python3 decomp/migrate.py --module <stem>.s` berhenti di fungsi pertama
+dengan
+
+```text
+   [GAGAL] blok DECOMP-MATCHED tidak ditemukan di decomp/promoted/<stem>.cc
+  MERAH <func> (<stem>.s): ... -> direvert, berhenti.
+```
+
+padahal fungsi itu sudah dipindah, hanya **bukan** ke `src/<stem>.cc`:
+keluarga `pop {r2}` pindah ke `src/pop_r2.c` (§29) dan shard-nya mencatat
+`promoted_to: src/pop_r2.c`. `_already_in_src()` dulu hanya memeriksa
+`src/<stem>{,_c,_v,_migrated}.{cc,c}`, jadi bukti pindah di TU lain tidak
+terlihat dan GAGAL itu menghentikan **seluruh batch modul** — semua fungsi
+sesudahnya tidak pernah dicoba (gejala: `pindah: 0` berulang sesi demi sesi).
+
+Perbaikan (2026-11-30, `decomp/migrate.py:_already_in_src`): sebelum memindai
+varian nama file, baca shard `decomp/state/modules/<stem>.json`; bila
+`promoted_to` bukan `decomp/promoted/...` dan berkas itu ada serta memuat
+marker `// DECOMP-MATCHED <func>`, jawab SKIP dengan path tersebut.
+
+Efek terukur: batch `code_entities.s` yang sebelumnya selalu berhenti di
+`func_080202A0` (di `src/pop_r2.c`) kini berjalan penuh dan memindahkan 17
+unit promote-only dalam satu compare (`pindah: 17`, semuanya `HIJAU`).
+
+Cek cepat sebelum menyalahkan draf:
+
+```bash
+python3 decomp/migrate.py --module <stem>.s --dry-run | grep -E 'GAGAL|SKIP'
+```
+
 ## 8. Verifikasi
 
 - `migrate.py` sudah menjalankan `make compare` (baseline + target);
@@ -1672,3 +1704,40 @@ grup utuh yang seluruh fungsinya sudah MATCH.
 SKIP keluar sebelum menulis apa pun bila ada anggota unit yang belum
 MATCH/promoted (pesannya menyebut nama anggotanya), atau bila unit = fungsi
 itu sendiri tetapi pemotongannya memisahkan rantai grup.
+
+## 7c. Rollout batch: rollback WAJIB per sub-batch (2026-12-01)
+
+Migrasi ratusan blok MATCH satu per satu memakan ~35–45 dtk/fungsi karena tiap
+`migrate_one()` menjalankan `make compare` sendiri. Cara yang dipakai sesi ini:
+panggil `migrate.migrate_one()` dengan `run_compare` di-stub `(True, ...)`,
+sisipkan N fungsi, lalu **satu** `make compare`; bila merah, bisect separuh.
+
+Jebakan yang TERBUKTI memakan hasil: rollback dengan `git checkout -- src
+fomt.lds decomp/promoted decomp/state` mengembalikan **seluruh** pohon ke HEAD,
+termasuk sub-batch yang sudah hijau. Gejalanya: laporan `pindah` menghitung 8,
+ tetapi `grep '// DECOMP-MATCHED'` di `src/` hanya menemukan 4 — fungsi yang
+"hijau" hilang tanpa error.
+
+Aturan:
+
+1. Snapshot **per sub-batch** (`src/`, `decomp/promoted/`, `decomp/state/`,
+   `fomt.lds`, `decomp/engine/knowledge.json`) sebelum sisip, restore snapshot
+   itu saat merah — jangan pernah memakai `git checkout` global di tengah jalan.
+2. Setelah compare hijau, verifikasi **nama per nama**: marker
+   `// DECOMP-MATCHED <func>` harus ada di `src/`. "ok" dari `migrate_one`
+   dengan compare di-stub bukan bukti.
+3. Baru commit setelah census marker cocok; commit per checkpoint membuat
+   rollback berikutnya murah.
+
+Hasil terukur (489 blok, K=8, satu mesin): 422 masuk `src/` terverifikasi,
+32 SKIP permanen (25 grup gabungan, 3 data asing ekor, 4 sudah-di-src),
+35 gagal sisip kelas §146. Waktu ~52 menit vs ~5 jam jalur per-fungsi.
+
+## Jebakan audit: `// parkir:` dengan kurung tak seimbang
+
+`audit_consistency.py` menghitung kurung `{`/`}` di blok promoted. Catatan
+`// parkir: ... push {r4, r5, r6, lr} | push {r4, r5, r6,` yang terpotong
+100 karakter meninggalkan `{` tanpa pasangan → "Blok kurung tidak seimbang
+(MASALAH)". Bila blok semacam itu ikut ter-`promote`, netralkan kurung di
+baris komentar itu (`{`→`(`, `}`→`)`); komentar tidak memengaruhi byte ROM,
+jadi `make compare` tetap hijau dan audit kembali 0.

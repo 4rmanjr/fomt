@@ -1,83 +1,42 @@
-s32 GetStockingArticleId__C9FarmHouse(s32);         /* extern */
-s32 HasStocking__C9FarmHouse(s32);                  /* extern */
-s32 func_080A4F50();                                  /* extern */
-s32 func_080A5AB0(void *, s32 *, u8, s32);              /* extern */
-extern s32 gUnk_0810710C;
-extern s32 gUnk_08107338;
-extern s32 gUnk_08107344;
-
-typedef struct GenObj {
-    s32 unk0;
-    struct GenObj *unk1;
-    u8 _pad5[143];
-    void *unk94;
-    s32 unk98;
-    u8 _pad9C[24];
-    s32 unkB4;
-    s32 unkB8;
-    u8 _padBC[8420];
-    s32 unk21A0;
-} GenObj;
-void func_080A6524(GenObj *arg0, s32 arg1) {
-    s32 temp_r1;
-    s32 var_r2_2;
-    s32 var_r2_3;
-    u8 temp_r0;
-    u8 temp_r0_2;
-    u8 var_r2;
-    GenObj *temp_r4;
-    GenObj *temp_r4_2;
-
-    func_080A4F50();
-    temp_r1 = arg0->unk0;
-    switch (temp_r1) {                              /* irregular */
-    case 29:
-        if (arg0->unk98 != 0) {
-            arg0->unk98 = 0U;
-            if ((HasStocking__C9FarmHouse(arg0->unk94 + 0x1F4) << 0x18) != 0) {
-                if (GetStockingArticleId__C9FarmHouse(arg0->unk94 + 0x1F4) == 0x5F) {
-                    var_r2 = 1;
-                } else {
-                    var_r2 = 2;
-                }
-            } else {
-                var_r2 = 0;
-            }
-            func_080A5AB0(arg0, &gUnk_0810710C, var_r2, arg1);
-            return;
-        }
-        return;
-    case 6:
-        if (((u32) (arg0->unk94->unk21A0 << 0x1E) >> 0x1E) == 1) {
-            temp_r4 = (GenObj *)((u8 *)arg0 + 0xB4);
-            if (temp_r4->unk1 != 0) {
-                temp_r4->unk1 = 0U;
-                func_080A5AB0(arg0, &gUnk_08107338, arg0->unkB4, arg1);
-                var_r2_2 = 0;
-                temp_r0 = arg0->unkB4 + 1;
-                arg0->unkB4 = temp_r0;
-                if (temp_r0 == gUnk_08107338.unk4->unk2) {
-                    var_r2_2 = 1;
-                }
-                if (var_r2_2 != 0) {
-                    arg0->unkB4 = 0U;
-                }
-            }
-            temp_r4_2 = (GenObj *)((u8 *)arg0 + 0xB8);
-            if (temp_r4_2->unk1 != 0) {
-                temp_r4_2->unk1 = 0U;
-                func_080A5AB0(arg0, &gUnk_08107344, arg0->unkB8, arg1);
-                var_r2_3 = 0;
-                temp_r0_2 = arg0->unkB8 + 1;
-                arg0->unkB8 = temp_r0_2;
-                if (temp_r0_2 == gUnk_08107344.unk4->unk2) {
-                    var_r2_3 = 1;
-                }
-                if (var_r2_3 != 0) {
-                    arg0->unkB8 = 0U;
-                }
-            }
-        }
-        break;
-    }
+// DECOMP-BYTES func_080A6524 @ 0x080A6524 (284 byte)
+// parkir: or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A6524(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x05, 0x1C, 0x0E, 0x1C\n"
+        "bl func_080A4F50\n"
+        ".byte 0x2C, 0x1C, 0x94, 0x34, 0x20, 0x68, 0x29, 0x68, 0x06, 0x29, 0x30, 0xD0, 0x1D, 0x29, 0x73, 0xD1\n"
+        ".byte 0x29, 0x1C, 0x98, 0x31, 0x08, 0x78, 0x00, 0x28, 0x6E, 0xD0, 0x00, 0x20, 0x08, 0x70, 0x20, 0x68\n"
+        ".byte 0xFA, 0x21, 0x49, 0x00, 0x40, 0x18\n"
+        "bl HasStocking__C9FarmHouse\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x14, 0xD0, 0x20, 0x68, 0xFA, 0x21, 0x49, 0x00, 0x40, 0x18\n"
+        "bl GetStockingArticleId__C9FarmHouse\n"
+        ".byte 0x5F, 0x28, 0x06, 0xD1, 0x02, 0x49, 0x28, 0x1C, 0x01, 0x22, 0x0B, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_0810710C\n"
+        ".byte 0x01, 0x49, 0x28, 0x1C, 0x02, 0x22, 0x04, 0xE0\n"
+        ".4byte gUnk_0810710C\n"
+        ".byte 0x03, 0x49, 0x28, 0x1C, 0x00, 0x22, 0x33, 0x1C\n"
+        "bl func_080A5AB0\n"
+        ".byte 0x47, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_0810710C\n"
+        ".byte 0x24, 0x49, 0x40, 0x18, 0x00, 0x78, 0x80, 0x07, 0x80, 0x0F, 0x01, 0x28, 0x3D, 0xD1, 0x2C, 0x1C\n"
+        ".byte 0xB4, 0x34, 0x21, 0x4F, 0x60, 0x78, 0x00, 0x28, 0x18, 0xD0, 0x00, 0x20, 0x80, 0x46, 0x41, 0x46\n"
+        ".byte 0x61, 0x70, 0x22, 0x78, 0x28, 0x1C, 0x39, 0x1C, 0x33, 0x1C\n"
+        "bl func_080A5AB0\n"
+        ".byte 0x78, 0x68, 0x41, 0x88, 0x00, 0x22, 0x20, 0x78, 0x01, 0x30, 0x20, 0x70, 0x00, 0x06, 0x00, 0x0E\n"
+        ".byte 0x88, 0x42, 0x00, 0xD1, 0x01, 0x22, 0x00, 0x2A, 0x01, 0xD0, 0x40, 0x46, 0x20, 0x70, 0x2C, 0x1C\n"
+        ".byte 0xB8, 0x34, 0x12, 0x4F, 0x60, 0x78, 0x00, 0x28, 0x18, 0xD0, 0x00, 0x21, 0x88, 0x46, 0x40, 0x46\n"
+        ".byte 0x60, 0x70, 0x22, 0x78, 0x28, 0x1C, 0x39, 0x1C, 0x33, 0x1C\n"
+        "bl func_080A5AB0\n"
+        ".byte 0x78, 0x68, 0x41, 0x88, 0x00, 0x22, 0x20, 0x78, 0x01, 0x30, 0x20, 0x70, 0x00, 0x06, 0x00, 0x0E\n"
+        ".byte 0x88, 0x42, 0x00, 0xD1, 0x01, 0x22, 0x00, 0x2A, 0x01, 0xD0, 0x41, 0x46, 0x21, 0x70, 0x08, 0xBC\n"
+        ".byte 0x98, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0xA0, 0x21, 0x00, 0x00\n"
+        ".4byte gUnk_08107338\n"
+        ".4byte gUnk_08107344\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

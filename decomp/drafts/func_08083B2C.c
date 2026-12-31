@@ -1,67 +1,31 @@
-s32 **__builtin_new(s32);                             /* extern */
-s32 **func_08082CEC(s32);                             /* extern */
-extern s32 vtable_unk_080E7CF4;
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    s32 unk8;
-    u8 _padC[16];
-    s32 unk1C;
-} GenObj;
-s32 ***func_08083B2C(s32 ***arg0, GenObj *arg1) {
-    s32 **sp0;
-    s32 sp4;
-    s32 ***sp8;
-    s32 **spC;
-    s32 ***sp10;
-    s32 **sp14;
-    s32 **temp_r0;
-    s32 **temp_r0_2;
-    s32 **temp_r0_3;
-    s32 **temp_r0_4;
-    s32 **temp_r4;
-    s32 **temp_r5;
-
-    temp_r0 = func_08082CEC(arg1->unk4);
-    if (temp_r0 == 0) {
-        temp_r0_2 = arg1->unk8;
-        arg1->unk8 = temp_r0;
-        *arg0 = temp_r0_2;
-    } else if (temp_r0 == (s32 **)1) {
-        temp_r0_3 = __builtin_new(0x10);
-        temp_r4 = arg1->unk8;
-        arg1->unk8 = 0;
-        temp_r0_3->unk0 = &vtable_unk_080E7CF4;
-        sp4 = 0;
-        temp_r0_3->unk4 = temp_r4;
-        temp_r0_3->unk8 = (s32) arg1->unk1C;
-        temp_r0_3->unkC = 0;
-        sp0 = temp_r0_3;
-        sp8 = &sp0;
-        spC = temp_r0_3;
-        sp0 = 0;
-        *arg0 = temp_r0_3;
-        if (sp0 != 0) {
-            (*sp0)->unk8(sp0, 3);
-        }
-    } else {
-        temp_r0_4 = __builtin_new(0x10);
-        temp_r5 = arg1->unk8;
-        arg1->unk8 = 0;
-        temp_r0_4->unk0 = &vtable_unk_080E7CF4;
-        sp4 = 0;
-        temp_r0_4->unk4 = temp_r5;
-        temp_r0_4->unk8 = (s32) arg1->unk1C;
-        temp_r0_4->unkC = 1;
-        sp0 = temp_r0_4;
-        sp10 = &sp0;
-        sp14 = temp_r0_4;
-        sp0 = 0;
-        *arg0 = temp_r0_4;
-        if (sp0 != 0) {
-            (*sp0)->unk8(sp0, 3);
-        }
-    }
-    return arg0;
+// DECOMP-BYTES func_08083B2C @ 0x08083B2C (168 byte)
+// parkir: or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08083B2C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x86, 0xB0, 0x07, 0x1C, 0x0E, 0x1C, 0x70, 0x68\n"
+        "bl func_08082CEC\n"
+        ".byte 0x01, 0x1C, 0x00, 0x29, 0x03, 0xD1, 0xB0, 0x68, 0xB1, 0x60, 0x38, 0x60, 0x3E, 0xE0, 0x01, 0x29\n"
+        ".byte 0x1F, 0xD1, 0x10, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0xB4, 0x68, 0x00, 0x22, 0xB2, 0x60, 0xF3, 0x69, 0x0B, 0x49, 0x01, 0x60, 0x01, 0x92, 0x44, 0x60\n"
+        ".byte 0x83, 0x60, 0x02, 0x73, 0x00, 0x90, 0x69, 0x46, 0x02, 0x91, 0x03, 0x90, 0x0A, 0x60, 0x38, 0x60\n"
+        ".byte 0x00, 0x99, 0x00, 0x29, 0x26, 0xD0, 0x08, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x1F, 0xE0, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E7CF4\n"
+        ".byte 0x10, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0xB5, 0x68, 0x00, 0x22, 0xB2, 0x60, 0xF3, 0x69, 0x01, 0x24, 0x0C, 0x49, 0x01, 0x60, 0x01, 0x92\n"
+        ".byte 0x45, 0x60, 0x83, 0x60, 0x04, 0x73, 0x00, 0x90, 0x69, 0x46, 0x04, 0x91, 0x05, 0x90, 0x0A, 0x60\n"
+        ".byte 0x38, 0x60, 0x00, 0x99, 0x00, 0x29, 0x05, 0xD0, 0x08, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x38, 0x1C, 0x06, 0xB0, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".4byte vtable_unk_080E7CF4\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

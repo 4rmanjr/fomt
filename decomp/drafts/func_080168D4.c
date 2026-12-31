@@ -1,128 +1,89 @@
-s32 GetUnkEnt__C4Coop(s32);                         /* extern */
-s32 SetLocation__7AEntityUiii(void *, s32, s16, s16); /* extern */
-s32 method_0800C6F0__C4CoopUi(s32 *, s32, s32);         /* extern */
-s32 method_0800CBC0__4Coop(s32);                      /* extern */
-s32 method_0800D058__C4Barn(s32);                   /* extern */
-s32 method_0800D074__C4BarnUi(s32 *, s32, s32);         /* extern */
-s32 method_0800D858__4Barn(s32);                      /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk2;
-    s32 unk4;
-    u8 _pad8[12];
-    struct GenObj *unk14;
-    u8 _pad18[8];
-    s32 unk20;
-    u8 _pad24[4];
-    s32 unk28;
-    u8 _pad2C[96];
-    struct GenObj *unk8C;
-    u8 _pad90[24];
-    struct GenObj *unkA8;
-} GenObj;
-void func_080168D4(GenObj *arg0, u32 arg1, ? arg3) {
-s32 sp0;
-s32 sp4;
-    s32 temp_r0_5;
-    s32 temp_r0_9;
-    s32 temp_r5;
-    s32 temp_r5_2;
-    void **temp_r0;
-    void **temp_r0_10;
-    void **temp_r0_11;
-    void **temp_r0_13;
-    void **temp_r0_14;
-    void **temp_r0_15;
-    void **temp_r0_2;
-    void **temp_r0_3;
-    void **temp_r0_6;
-    void **temp_r0_7;
-    void *temp_r0_12;
-    void *temp_r0_16;
-    void *temp_r0_4;
-    void *temp_r0_8;
-    void *temp_r4;
-    void *temp_r4_2;
-    GenObj *temp_r6;
-
-    temp_r6 = arg0->unk4;
-    switch (arg1) {                                 /* irregular */
-    case 0:
-        temp_r0 = temp_r6->unkA8;
-        if ((*temp_r0)->unk40(temp_r0, 0x2C) != 0) {
-            return;
-        }
-        temp_r0_2 = temp_r6->unkA8;
-        (*temp_r0_2)->unk38(temp_r0_2, 0x2C);
-        temp_r0_3 = temp_r6->unkA8;
-        temp_r0_4 = (*temp_r0_3)->unk40(temp_r0_3, 0x2C);
-        if ((temp_r0_4 != 0) && ((((void (*)(void *,...))(temp_r0_4->unk14->unk28))(temp_r0_4) << 0x18) == 0)) {
-            ((void (*)(void *,...))(temp_r0_4->unk14->unk20))(temp_r0_4);
-        }
-        if (temp_r0_4 == 0) {
-            return;
-        }
-        SetLocation__7AEntityUiii(temp_r0_4, 2, 0x2F0, 0x84);
-        return;
-    case 1:
-    case 2:
-        temp_r4 = (GenObj *)((u8 *)temp_r6 + 0x8C);
-        temp_r0_5 = method_0800D058__C4Barn(temp_r6->unk8C + 0x5F0);
-        if (temp_r0_5 == -1) {
-            return;
-        }
-        method_0800D858__4Barn(temp_r6->unk8C + 0x5F0);
-        temp_r5 = temp_r0_5 + 0x36;
-        temp_r0_6 = temp_r4->unk1C;
-        (*temp_r0_6)->unk38(temp_r0_6, temp_r5);
-        temp_r0_7 = temp_r4->unk1C;
-        temp_r0_8 = (*temp_r0_7)->unk40(temp_r0_7, temp_r5);
-        if ((temp_r0_8 != 0) && ((((void (*)(void *,...))(temp_r0_8->unk14->unk28))(temp_r0_8) << 0x18) == 0)) {
-            ((void (*)(void *,...))(temp_r0_8->unk14->unk20))(temp_r0_8);
-        }
-        method_0800D074__C4BarnUi(&sp0, temp_r6->unk8C + 0x5F0, temp_r0_5);
-        if (temp_r0_8 == 0) {
-            return;
-        }
-        SetLocation__7AEntityUiii(temp_r0_8, 0x25, sp0, sp0.unk2);
-        return;
-    case 3:
-        temp_r4_2 = (GenObj *)((u8 *)temp_r6 + 0x8C);
-        temp_r0_9 = GetUnkEnt__C4Coop(temp_r6->unk8C + 0x410);
-        if (temp_r0_9 != -1) {
-            method_0800CBC0__4Coop(temp_r6->unk8C + 0x410);
-            temp_r5_2 = temp_r0_9 + 0x2E;
-            temp_r0_10 = temp_r4_2->unk1C;
-            (*temp_r0_10)->unk38(temp_r0_10, temp_r5_2);
-            temp_r0_11 = temp_r4_2->unk1C;
-            temp_r0_12 = (*temp_r0_11)->unk40(temp_r0_11, temp_r5_2);
-            if ((temp_r0_12 != 0) && ((((void (*)(void *,...))(temp_r0_12->unk14->unk28))(temp_r0_12) << 0x18) == 0)) {
-                ((void (*)(void *,...))(temp_r0_12->unk14->unk20))(temp_r0_12);
-            }
-            method_0800C6F0__C4CoopUi(&sp4, temp_r6->unk8C + 0x410, temp_r0_9);
-            if (temp_r0_12 != 0) {
-                SetLocation__7AEntityUiii(temp_r0_12, 0x11, sp4, sp4.unk2);
-                return;
-            }
-        } else {
-            return;
-        }
-        break;
-    case 4:
-        temp_r0_13 = temp_r6->unkA8;
-        if ((*temp_r0_13)->unk40(temp_r0_13, 0x2B) == 0) {
-            temp_r0_14 = temp_r6->unkA8;
-            (*temp_r0_14)->unk38(temp_r0_14, 0x2B);
-            temp_r0_15 = temp_r6->unkA8;
-            temp_r0_16 = (*temp_r0_15)->unk40(temp_r0_15, 0x2B);
-            if ((temp_r0_16 != 0) && ((((void (*)(void *,...))(temp_r0_16->unk14->unk28))(temp_r0_16) << 0x18) == 0)) {
-                ((void (*)(void *,...))(temp_r0_16->unk14->unk20))(temp_r0_16);
-            }
-            if (temp_r0_16 != 0) {
-                SetLocation__7AEntityUiii(temp_r0_16, 2, 0x17E, 0x52);
-            }
-        }
-        break;
-    }
+// DECOMP-BYTES func_080168D4 @ 0x080168D4 (552 byte)
+// parkir: d *' pointer
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080168D4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x82, 0xB0, 0x46, 0x68, 0x04, 0x29, 0x00, 0xD9, 0x05, 0xE1\n"
+        ".byte 0x88, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46, 0x00, 0x00\n"
+        ".4byte .L080168F4\n"
+        ".L080168F4:\n"
+        ".4byte .L08016908\n"
+        ".4byte .L0801696C\n"
+        ".4byte .L0801696C\n"
+        ".4byte .L08016A02\n"
+        ".4byte .L08016A92\n"
+        ".L08016908:\n"
+        ".byte 0x34, 0x1C, 0xA8, 0x34, 0x20, 0x68, 0x01, 0x68, 0x0A, 0x6C, 0x2C, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x00, 0x28, 0x00, 0xD0, 0xE8, 0xE0, 0x20, 0x68, 0x01, 0x68, 0x8A, 0x6B, 0x2C, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x20, 0x68, 0x01, 0x68, 0x0A, 0x6C, 0x2C, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x04, 0x1C, 0x00, 0x2C, 0x0C, 0xD0, 0x60, 0x69, 0x81, 0x6A, 0x20, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x04, 0xD1, 0x60, 0x69, 0x01, 0x6A, 0x20, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x2C, 0x00, 0xD1, 0xC9, 0xE0, 0x20, 0x1C, 0x02, 0x21, 0xBC, 0x22, 0x92, 0x00, 0x84, 0x23\n"
+        "bl SetLocation__7AEntityUiii\n"
+        ".byte 0xC1, 0xE0\n"
+        ".L0801696C:\n"
+        ".L0801696C:\n"
+        ".byte 0x34, 0x1C, 0x8C, 0x34, 0x20, 0x68, 0xBE, 0x21, 0xC9, 0x00, 0x40, 0x18\n"
+        "bl method_0800D058__C4Barn\n"
+        ".byte 0x07, 0x1C, 0x01, 0x20, 0x40, 0x42, 0xA0, 0x46, 0x87, 0x42, 0x00, 0xD1, 0xB2, 0xE0, 0x20, 0x68\n"
+        ".byte 0xBE, 0x21, 0xC9, 0x00, 0x40, 0x18\n"
+        "bl method_0800D858__4Barn\n"
+        ".byte 0x3D, 0x1C, 0x36, 0x35, 0x1C, 0x34, 0x20, 0x68, 0x01, 0x68, 0x8A, 0x6B, 0x29, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x20, 0x68, 0x01, 0x68, 0x0A, 0x6C, 0x29, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x05, 0x1C, 0x00, 0x2D, 0x0C, 0xD0, 0x68, 0x69, 0x81, 0x6A, 0x28, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x04, 0xD1, 0x68, 0x69, 0x01, 0x6A, 0x28, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x40, 0x46, 0x01, 0x68, 0xBE, 0x20, 0xC0, 0x00, 0x09, 0x18, 0x6C, 0x46, 0x68, 0x46, 0x3A, 0x1C\n"
+        "bl method_0800D074__C4BarnUi\n"
+        ".byte 0x00, 0x2D, 0x00, 0xD1, 0x80, 0xE0, 0x68, 0x46, 0x00, 0x21, 0x42, 0x5E, 0x02, 0x20, 0x23, 0x5E\n"
+        ".byte 0x28, 0x1C, 0x25, 0x21\n"
+        "bl SetLocation__7AEntityUiii\n"
+        ".byte 0x76, 0xE0\n"
+        ".L08016A02:\n"
+        ".byte 0x34, 0x1C, 0x8C, 0x34, 0x20, 0x68, 0x82, 0x21, 0xC9, 0x00, 0x40, 0x18\n"
+        "bl GetUnkEnt__C4Coop\n"
+        ".byte 0x07, 0x1C, 0x01, 0x20, 0x40, 0x42, 0xA0, 0x46, 0x87, 0x42, 0x68, 0xD0, 0x20, 0x68, 0x82, 0x21\n"
+        ".byte 0xC9, 0x00, 0x40, 0x18\n"
+        "bl method_0800CBC0__4Coop\n"
+        ".byte 0x3D, 0x1C, 0x2E, 0x35, 0x1C, 0x34, 0x20, 0x68, 0x01, 0x68, 0x8A, 0x6B, 0x29, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x20, 0x68, 0x01, 0x68, 0x0A, 0x6C, 0x29, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x04, 0x1C, 0x00, 0x2C, 0x0C, 0xD0, 0x60, 0x69, 0x81, 0x6A, 0x20, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x04, 0xD1, 0x60, 0x69, 0x01, 0x6A, 0x20, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x40, 0x46, 0x01, 0x68, 0x82, 0x20, 0xC0, 0x00, 0x09, 0x18, 0x01, 0xAD, 0x28, 0x1C, 0x3A, 0x1C\n"
+        "bl method_0800C6F0__C4CoopUi\n"
+        ".byte 0x00, 0x2C, 0x37, 0xD0, 0x00, 0x21, 0x6A, 0x5E, 0x02, 0x20, 0x2B, 0x5E, 0x20, 0x1C, 0x11, 0x21\n"
+        "bl SetLocation__7AEntityUiii\n"
+        ".byte 0x2E, 0xE0\n"
+        ".L08016A92:\n"
+        ".byte 0x34, 0x1C, 0xA8, 0x34, 0x20, 0x68, 0x01, 0x68, 0x0A, 0x6C, 0x2B, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x00, 0x28, 0x24, 0xD1, 0x20, 0x68, 0x01, 0x68, 0x8A, 0x6B, 0x2B, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x20, 0x68, 0x01, 0x68, 0x0A, 0x6C, 0x2B, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x04, 0x1C, 0x00, 0x2C, 0x0C, 0xD0, 0x60, 0x69, 0x81, 0x6A, 0x20, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x04, 0xD1, 0x60, 0x69, 0x01, 0x6A, 0x20, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x2C, 0x06, 0xD0, 0x20, 0x1C, 0x02, 0x21, 0xBF, 0x22, 0x52, 0x00, 0x52, 0x23\n"
+        "bl SetLocation__7AEntityUiii\n"
+        ".byte 0x02, 0xB0, 0x08, 0xBC, 0x98, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

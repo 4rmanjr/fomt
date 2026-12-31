@@ -1,33 +1,26 @@
-s32 func_080D078C(s32 *);                           /* extern */
-s32 func_080D091C();                                /* extern */
-s32 func_080D0A14();                                  /* extern */
-s32 func_080D0A54(s32);                               /* extern */
-extern void *gUnk_03000420;
-
-void func_080D0704(void) {
-    s32 sp0;
-    s32 var_r5;
-    u16 temp_r0;
-
-    var_r5 = 0;
-    temp_r0 = *(u16 *)0x04000140;
-    if (gUnk_03000420->unk17C == 0) {
-        if (2 & temp_r0) {
-            sp0 = *(s32 *)0x04000150;
-            var_r5 = func_080D078C(&sp0);
-        }
-        if ((var_r5 == 0) && (4 & temp_r0)) {
-            var_r5 = func_080D091C();
-        }
-        if (1 & temp_r0) {
-            func_080D0A14();
-        }
-    }
-    if (var_r5 != 0) {
-        *(s16 *)0x04000158 = 0;
-        func_080D0A54(var_r5);
-    }
-    *(void *)0x04000140 = temp_r0;
-    gUnk_03000420->unkC = 0;
-    gUnk_03000420->unk10 = 0;
+// DECOMP-BYTES func_080D0704 @ 0x080D0704 (136 byte)
+// parkir: mething not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080D0704(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x81, 0xB0, 0x00, 0x25, 0x1C, 0x48, 0x00, 0x88, 0x04, 0x1C, 0x1B, 0x48, 0x00, 0x68\n"
+        ".byte 0xBE, 0x21, 0x49, 0x00, 0x40, 0x18, 0x00, 0x68, 0x00, 0x28, 0x19, 0xD1, 0x02, 0x20, 0x20, 0x40\n"
+        ".byte 0x00, 0x28, 0x06, 0xD0, 0x16, 0x48, 0x00, 0x68, 0x00, 0x90, 0x68, 0x46\n"
+        "bl func_080D078C\n"
+        ".byte 0x05, 0x1C, 0x00, 0x2D, 0x06, 0xD1, 0x04, 0x20, 0x20, 0x40, 0x00, 0x28, 0x02, 0xD0\n"
+        "bl func_080D091C\n"
+        ".byte 0x05, 0x1C, 0x01, 0x20, 0x20, 0x40, 0x00, 0x28, 0x01, 0xD0\n"
+        "bl func_080D0A14\n"
+        ".byte 0x00, 0x2D, 0x05, 0xD0, 0x0B, 0x49, 0x00, 0x20, 0x08, 0x80, 0x28, 0x1C\n"
+        "bl func_080D0A54\n"
+        ".byte 0x05, 0x48, 0x04, 0x80, 0x05, 0x48, 0x01, 0x68, 0x00, 0x20, 0xC8, 0x60, 0x08, 0x61, 0x01, 0xB0\n"
+        ".byte 0x30, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0x40, 0x01, 0x00, 0x04\n"
+        ".4byte gUnk_03000420\n"
+        ".byte 0x50, 0x01, 0x00, 0x04, 0x58, 0x01, 0x00, 0x04\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

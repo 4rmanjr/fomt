@@ -1,73 +1,105 @@
-s32 GetUpgradeLevel__C9FarmHouse(s32);              /* extern */
-u8 IsFireplaceLighted__C9FarmHouse(s32);            /* extern */
-s32 __builtin_new(s32);                             /* extern */
-s32 func_0800E324(void *);                          /* extern */
-void *func_080A4A00(s32, s32, u32, void *, s32, s32); /* extern */
-
-typedef struct GenObj {
-    struct GenObj *unk0;
-    s32 unk3;
-    s32 unk4;
-    struct GenObj *unk8;
-    u8 _padC[8];
-    s32 unk14;
-    u8 _pad18[12];
-    struct GenObj *unk24;
-    u8 _pad28[56];
-    s32 unk60;
-    u8 _pad64[4052];
-    void *unk1038;
-    u8 _pad103C[32];
-    s32 unk105C;
-    s32 unk1060;
-} GenObj;
-void func_0801F14C(GenObj *arg0) {
-    s8 sp8;
-    s32 temp_r1_2;
-    s32 temp_r4;
-    u32 temp_r0;
-    u32 var_r5;
-    u8 temp_r0_2;
-    void *temp_r0_3;
-    GenObj *temp_r1;
-    GenObj *temp_r1_3;
-
-    arg0->unk1060 = 0;
-    temp_r1 = arg0->unk105C;
-    if ((temp_r1 != 0) && (temp_r1 != 0)) {
-        ((void (*)(void *,...))(temp_r1->unk24->unk8))(temp_r1, 3);
-    }
-    arg0->unk105C = 0;
-    temp_r0 = ((void (*)(void *,...))(arg0->unk0->unk14))(arg0) - 0xA;
-    switch (temp_r0) {                              /* irregular */
-    case 19:
-        if (GetUpgradeLevel__C9FarmHouse(arg0->unk1038 + 0x1F4) == 2) {
-            temp_r0_2 = IsFireplaceLighted__C9FarmHouse(arg0->unk1038 + 0x1F4);
-            var_r5 = (u32) ((0 - temp_r0_2) | temp_r0_2) >> 0x1F;
-block_12:
-            temp_r4 = __builtin_new(0x40);
-            temp_r1_2 = ((void (*)(void *,...))(arg0->unk0->unk60))(arg0);
-            sp8 = 0;
-            temp_r0_3 = func_080A4A00(temp_r4, temp_r1_2, var_r5, arg0, 2, 0x1B);
-            temp_r1_3 = arg0->unk105C;
-            if ((temp_r0_3 != temp_r1_3) && (temp_r1_3 != 0)) {
-                ((void (*)(void *,...))(temp_r1_3->unk24->unk8))(temp_r1_3, 3);
-            }
-            arg0->unk105C = temp_r0_3;
-        }
-        return;
-    case 8:
-        var_r5 = (u8) arg0->unk1038->unk3 >> 7;
-        goto block_12;
-    case 29:
-        var_r5 = (u32) (arg0->unk1038->unk4 << 0x1F) >> 0x1F;
-        goto block_12;
-    case 0:
-    case 17:
-        var_r5 = 0;
-        if (func_0800E324(arg0->unk1038 + 0x10) == 3) {
-            var_r5 = 1;
-        }
-        goto block_12;
-    }
+// DECOMP-BYTES func_0801F14C @ 0x0801F14C (400 byte)
+// parkir: omething not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0801F14C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x83, 0xB0, 0x06, 0x1C, 0x83, 0x20, 0x40, 0x01, 0x31, 0x18, 0x00, 0x20, 0x08, 0x70\n"
+        ".byte 0x0E, 0x49, 0x74, 0x18, 0x00, 0x25, 0x21, 0x68, 0x8D, 0x42, 0x07, 0xD0, 0x00, 0x29, 0x05, 0xD0\n"
+        ".byte 0x48, 0x6A, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x25, 0x60, 0x30, 0x68, 0x41, 0x69, 0x30, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x0A, 0x38, 0x1D, 0x28, 0x00, 0xD9, 0x9E, 0xE0, 0x80, 0x00, 0x03, 0x49, 0x40, 0x18, 0x00, 0x68\n"
+        ".byte 0x87, 0x46, 0x00, 0x00, 0x5C, 0x10, 0x00, 0x00\n"
+        ".4byte .L0801F1A0\n"
+        ".L0801F1A0:\n"
+        ".4byte .L0801F26C\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F248\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F26C\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F218\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F2CA\n"
+        ".4byte .L0801F258\n"
+        ".L0801F218:\n"
+        ".byte 0x0A, 0x48, 0x34, 0x18, 0x20, 0x68, 0xFA, 0x21, 0x49, 0x00, 0x40, 0x18\n"
+        "bl GetUpgradeLevel__C9FarmHouse\n"
+        ".byte 0x02, 0x28, 0x4E, 0xD1, 0x20, 0x68, 0xFA, 0x21, 0x49, 0x00, 0x40, 0x18\n"
+        "bl IsFireplaceLighted__C9FarmHouse\n"
+        ".byte 0x00, 0x06, 0x00, 0x0E, 0x41, 0x42, 0x01, 0x43, 0xCD, 0x0F, 0x1D, 0xE0, 0x38, 0x10, 0x00, 0x00\n"
+        ".L0801F248:\n"
+        ".byte 0x02, 0x49, 0x70, 0x18, 0x00, 0x68, 0xC0, 0x78, 0xC5, 0x09, 0x15, 0xE0, 0x38, 0x10, 0x00, 0x00\n"
+        ".L0801F258:\n"
+        ".byte 0x03, 0x49, 0x70, 0x18, 0x00, 0x68, 0x00, 0x79, 0xC0, 0x07, 0xC5, 0x0F, 0x0C, 0xE0, 0x00, 0x00\n"
+        ".byte 0x38, 0x10, 0x00, 0x00\n"
+        ".L0801F26C:\n"
+        ".L0801F26C:\n"
+        ".byte 0x19, 0x49, 0x70, 0x18, 0x00, 0x68, 0x10, 0x30\n"
+        "bl func_0800E324\n"
+        ".byte 0x00, 0x25, 0x03, 0x28, 0x00, 0xD1, 0x01, 0x25, 0x40, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x04, 0x1C, 0x30, 0x68, 0x01, 0x6E, 0x30, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x01, 0x1C, 0x02, 0x20, 0x00, 0x90, 0x1B, 0x20, 0x01, 0x90, 0x02, 0xAA, 0x00, 0x20, 0x10, 0x70\n"
+        ".byte 0x20, 0x1C, 0x2A, 0x1C, 0x33, 0x1C\n"
+        "bl func_080A4A00\n"
+        ".byte 0x0A, 0x49, 0x75, 0x18, 0x04, 0x1C, 0x29, 0x68, 0x8C, 0x42, 0x07, 0xD0, 0x00, 0x29, 0x05, 0xD0\n"
+        ".byte 0x48, 0x6A, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x2C, 0x60\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".L0801F2CA:\n"
+        ".byte 0x03, 0xB0, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0x38, 0x10, 0x00, 0x00, 0x5C, 0x10\n"
+        ".byte 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

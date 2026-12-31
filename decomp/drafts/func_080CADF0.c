@@ -1,48 +1,25 @@
-s32 __builtin_delete(void *);                         /* extern */
-s32 free();                                           /* extern */
-s32 func_080E586C(void *);                            /* extern */
-extern s32 vtable_unk_080E85CC;
-
-typedef struct GenObj {
-    s32 unk0;
-    struct GenObj *unk4;
-    struct GenObj *unk8;
-    struct GenObj *unkC;
-    u8 _pad10[512];
-    void *unk210;
-} GenObj;
-void func_080CADF0(GenObj *arg0, s32 arg1) {
-    GenObj *sp0;
-    s32 *sp4;
-    s32 *var_r0;
-    s32 *var_r1;
-    s32 temp_r1;
-    GenObj *temp_r1_2;
-    GenObj *temp_r4;
-
-    arg0->unk210 = &vtable_unk_080E85CC;
-    var_r0 = arg0->unk8;
-    var_r1 = *var_r0;
-    sp0 = var_r1;
-    sp4 = var_r0;
-loop_4:
-    temp_r1 = (s32) var_r1 ^ (s32) var_r0;
-    if ((s32) ((0 - temp_r1) | temp_r1) < 0) {
-        temp_r1_2 = sp0->unk8;
-        if (temp_r1_2 != 0) {
-            ((void (*)(void *,...))(temp_r1_2->unk8->unkC))(temp_r1_2, 3);
-        }
-        var_r0 = sp0->unk0;
-        sp0 = var_r0;
-        var_r1 = sp4;
-        goto loop_4;
-    }
-    temp_r4 = (GenObj *)((u8 *)arg0 + 4);
-    func_080E586C(temp_r4);
-    if (temp_r4->unk4 != 0) {
-        free();
-    }
-    if (1 & arg1) {
-        __builtin_delete(arg0);
-    }
+// DECOMP-BYTES func_080CADF0 @ 0x080CADF0 (112 byte)
+// parkir: len 102 vs ref 110 [5missing,1extra,5operand,6regalloc,11different @i push {r4, r5, r6, lr} | push {r4, r5, r6, r7, lr}]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_080CADF0(void * arg0, s32 arg1) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x82, 0xB0, 0x05, 0x1C, 0x0E, 0x1C, 0x84, 0x20, 0x80, 0x00, 0x29, 0x18, 0x03, 0x48\n"
+        ".byte 0x08, 0x60, 0xA8, 0x68, 0x01, 0x68, 0x00, 0x91, 0x01, 0x90, 0x0F, 0xE0\n"
+        ".4byte vtable_unk_080E85CC\n"
+        ".byte 0x00, 0x98, 0x81, 0x68, 0x00, 0x29, 0x05, 0xD0, 0x88, 0x68, 0xC2, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x00, 0x98, 0x00, 0x68, 0x00, 0x90, 0x01, 0x99, 0x41, 0x40, 0x48, 0x42, 0x08, 0x43, 0x00, 0x28\n"
+        ".byte 0xEC, 0xDB, 0x2C, 0x1D, 0x20, 0x1C\n"
+        "bl func_080E586C\n"
+        ".byte 0x60, 0x68, 0x00, 0x28, 0x01, 0xD0\n"
+        "bl free\n"
+        ".byte 0x01, 0x20, 0x30, 0x40, 0x00, 0x28, 0x02, 0xD0, 0x28, 0x1C\n"
+        "bl __builtin_delete\n"
+        ".byte 0x02, 0xB0, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

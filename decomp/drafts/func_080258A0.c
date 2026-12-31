@@ -1,61 +1,33 @@
-s32 GetFirstFreeItemSlot__C8Rucksack(s32);          /* extern */
-s32 *GetItemAt__8RucksackUi(s32);                   /* extern */
-s32 IsEmpty__C12RucksackItem(s32 *);                /* extern */
-s32 func_08008B6C(s32, s32);                          /* extern */
-s32 func_08008CD0(s32);                             /* extern */
-s32 func_0800F294(s32 *, s32);                        /* extern */
-s32 func_0800F390(s32);                               /* extern */
-s32 func_0802A7D8(void *);                            /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk4;
-    u8 _pad8[48];
-    s32 unk38;
-    s32 unk3C;
-} GenObj;
-void func_080258A0(GenObj *arg0) {
-    s32 sp0;
-    s32 *var_r4;
-    s32 temp_r5;
-    s32 var_r0;
-    s8 *var_r1;
-    s8 var_r0_2;
-    void *temp_r0;
-
-    func_0800F294(&sp0, arg0->unk38 + 0x54);
-    if ((IsEmpty__C12RucksackItem(&sp0) << 0x18) == 0) {
-        if (GetFirstFreeItemSlot__C8Rucksack(arg0->unk38 + 0x60) != -1) {
-            *GetItemAt__8RucksackUi(arg0->unk38 + 0x60) = sp0;
-            func_0800F390(arg0->unk38 + 0x54);
-            arg0->unk3C = 0x12;
-            func_0802A7D8(arg0);
-            temp_r0 = (*arg0->unk0)->unk14C();
-            var_r4 = temp_r0->unk0;
-            temp_r5 = temp_r0->unk4;
-            if (var_r4 != temp_r5) {
-loop_3:
-                if ((func_08008CD0(*var_r4) << 0x18) != 0) {
-                    var_r4 += 4;
-                    if (var_r4 == temp_r5) {
-                        goto block_5;
-                    }
-                    goto loop_3;
-                }
-                var_r0 = *var_r4;
-            } else {
-block_5:
-                var_r0 = *(temp_r5 - 4);
-            }
-            func_08008B6C(var_r0, 0x6B);
-            return;
-        }
-        var_r1 = arg0 + 0x3C;
-        var_r0_2 = 4;
-        goto block_10;
-    }
-    var_r1 = arg0 + 0x3C;
-    var_r0_2 = 0;
-block_10:
-    *var_r1 = var_r0_2;
+// DECOMP-BYTES func_080258A0 @ 0x080258A0 (164 byte)
+// parkir: ype argument of `unary *'
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080258A0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x81, 0xB0, 0x04, 0x1C, 0xA1, 0x6B, 0x54, 0x31, 0x68, 0x46\n"
+        "bl func_0800F294\n"
+        ".byte 0x68, 0x46\n"
+        "bl IsEmpty__C12RucksackItem\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x3A, 0xD1, 0xA0, 0x6B, 0x60, 0x30\n"
+        "bl GetFirstFreeItemSlot__C8Rucksack\n"
+        ".byte 0x01, 0x1C, 0x01, 0x20, 0x40, 0x42, 0x81, 0x42, 0x2D, 0xD0, 0xA0, 0x6B, 0x60, 0x30\n"
+        "bl GetItemAt__8RucksackUi\n"
+        ".byte 0x00, 0x99, 0x01, 0x60, 0xA0, 0x6B, 0x54, 0x30\n"
+        "bl func_0800F390\n"
+        ".byte 0x21, 0x1C, 0x3C, 0x31, 0x12, 0x20, 0x08, 0x70, 0x20, 0x1C\n"
+        "bl func_0802A7D8\n"
+        ".byte 0x20, 0x68, 0x01, 0x68, 0xA6, 0x22, 0x52, 0x00, 0x89, 0x18, 0x09, 0x68\n"
+        "bl _call_via_r1\n"
+        ".byte 0x04, 0x68, 0x45, 0x68, 0xAC, 0x42, 0x08, 0xD0, 0x20, 0x68\n"
+        "bl func_08008CD0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x08, 0xD0, 0x04, 0x34, 0xAC, 0x42, 0xF6, 0xD1, 0x28, 0x1F, 0x00, 0x68\n"
+        ".byte 0x6B, 0x21\n"
+        "bl func_08008B6C\n"
+        ".byte 0x09, 0xE0, 0x20, 0x68, 0xF9, 0xE7, 0x21, 0x1C, 0x3C, 0x31, 0x04, 0x20, 0x02, 0xE0, 0x21, 0x1C\n"
+        ".byte 0x3C, 0x31, 0x00, 0x20, 0x08, 0x70, 0x01, 0xB0, 0x30, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

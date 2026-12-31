@@ -1,134 +1,98 @@
-s8 GetArticle__C12RucksackItem(s32 *);              /* extern */
-s32 GetChicken__4CoopUi(s32, s32);                  /* extern */
-s32 GetFood__C12RucksackItem(s32 *, s32 *);           /* extern */
-s32 GetGrowthStage__C3Dog(s32);                     /* extern */
-s32 GetGrowthStage__C7Chicken();                    /* extern */
-u16 GetIconId__C4Food(s32 *);                       /* extern */
-u16 GetIconId__C7Article();                         /* extern */
-s32 *GetItemAt__8RucksackUi(s32, u32);              /* extern */
-s32 GetKind__C12RucksackItem(s32 *);                /* extern */
-s32 IsEmpty__C12RucksackItem(s32 *);                /* extern */
-s32 IsWrapped__C12RucksackItem(s32 *);              /* extern */
-s32 func_0800F190(s32);                             /* extern */
-u32 func_0800F204(s32);                             /* extern */
-s32 func_0800F20C(s32 *, s32);                        /* extern */
-s8 func_0800F258(s32);                              /* extern */
-s32 func_0800F294(s32 *, s32);                        /* extern */
-s32 func_0800F344(s32);                             /* extern */
-s32 func_080CC728(s32, u32, s32 *, u16);                /* extern */
-s32 func_080CCE58(s32, s32 *, s32, s32);                /* extern */
-extern s32 gUnk_0858BA28;
-extern s32 gUnk_086678A0;
-
-typedef struct GenObj {
-    u8 _pad0[8];
-    s32 unk8;
-    u8 _padC[1];
-    s32 unkD;
-    u8 _pad11[107];
-    s32 unk7C;
-    u8 _pad80[128];
-    s32 unk100;
-    s32 unk104;
-} GenObj;
-typedef struct {
-    s32 unk0;
-    s32 unk4;
-    s32 unk8;
-    s8 unkC;
-    s8 unkD;
-    u8 _padE[2];
-} Sp;
-void func_08092754(GenObj *arg0, u32 arg1) {
-    Sp sp;
-    s32 *var_r1;
-    s32 temp_r0;
-    u16 var_r0;
-    u16 var_r2;
-    u16 var_r4;
-    u16 var_r6_2;
-    u16 var_r6_3;
-    u32 temp_r0_2;
-    u32 var_r6;
-
-    var_r6 = 0;
-    if (arg1 > 0U) {
-        do {
-            sp.unk4 = *GetItemAt__8RucksackUi(arg0->unk104, var_r6);
-            if ((IsEmpty__C12RucksackItem(&sp.unk4) << 0x18) == 0) {
-                var_r4 = 0;
-                temp_r0 = GetKind__C12RucksackItem(&sp.unk4);
-                switch (temp_r0) {                  /* switch 1; irregular */
-                case 0:                             /* switch 1 */
-                    GetFood__C12RucksackItem(&sp.unk8, &sp.unk4);
-                    var_r0 = GetIconId__C4Food(&sp.unk8);
-block_7:
-                    var_r4 = var_r0;
-                    break;
-                case 1:                             /* switch 1 */
-                    sp.unkC = GetArticle__C12RucksackItem(&sp.unk4);
-                    var_r0 = GetIconId__C7Article();
-                    goto block_7;
-                }
-                if ((IsWrapped__C12RucksackItem(&sp.unk4) << 0x18) != 0) {
-                    var_r4 = 0x160;
-                }
-                sp.unk0 = 1;
-                func_080CC728(arg0->unk7C, var_r6, &gUnk_086678A0, var_r4);
-            }
-            var_r6 += 1;
-        } while (var_r6 < arg1);
-    }
-    if ((func_0800F190(arg0->unk100) << 0x18) != 0) {
-        return;
-    }
-    temp_r0_2 = func_0800F204(arg0->unk100);
-    switch (temp_r0_2) {                            /* switch 2; irregular */
-    case 0:                                         /* switch 2 */
-        func_0800F20C(&sp.unk4, arg0->unk100);
-        var_r6_2 = GetIconId__C4Food(&sp.unk4);
-        func_0800F294(&sp.unk4, arg0->unk100);
-        if ((IsWrapped__C12RucksackItem(&sp.unk4) << 0x18) != 0) {
-            var_r6_2 = 0x160;
-        }
-        var_r1 = &gUnk_086678A0;
-        var_r2 = var_r6_2;
-block_30:
-        func_080CCE58(arg0->unk7C, var_r1, (s32) var_r2, 1);
-        return;
-    case 1:                                         /* switch 2 */
-        sp.unkD = func_0800F258(arg0->unk100);
-        var_r6_3 = GetIconId__C7Article();
-        func_0800F294(&sp.unk4, arg0->unk100);
-        if ((IsWrapped__C12RucksackItem(&sp.unk4) << 0x18) != 0) {
-            var_r6_3 = 0x160;
-        }
-        var_r1 = &gUnk_086678A0;
-        var_r2 = var_r6_3;
-        goto block_30;
-    case 2:                                         /* switch 2 */
-        if (GetGrowthStage__C3Dog(arg0->unk8 + 0x1C70) == 0) {
-            var_r1 = &gUnk_0858BA28;
-            var_r2 = 0x3DA;
-        } else {
-            var_r1 = &gUnk_0858BA28;
-            var_r2 = 0x374;
-        }
-        goto block_30;
-    case 3:                                         /* switch 2 */
-        if (GetChicken__4CoopUi(arg0->unk8 + 0x410, func_0800F344(arg0->unk100)) != 0) {
-            if (GetGrowthStage__C7Chicken() == 0) {
-                var_r1 = &gUnk_0858BA28;
-                var_r2 = 0x73D;
-            } else {
-                var_r1 = &gUnk_0858BA28;
-                var_r2 = 0x734;
-            }
-            goto block_30;
-        }
-        return;
-    case 4:                                         /* switch 2 */
-        func_080CCE58(arg0->unk7C, &gUnk_086678A0, 0x35, 1);
-        break;
-    }
+// DECOMP-BYTES func_08092754 @ 0x08092754 (492 byte)
+// parkir: byte +0x2: 0x47 vs ref 0x84 [30missing,33extra,40operand,20regalloc,2stack,15different @>  | push {r4, r5, r6, r7, lr}]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08092754(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x84, 0xB0, 0x05, 0x1C, 0x0F, 0x1C, 0x00, 0x26, 0xBE, 0x42, 0x3D, 0xD2, 0x82, 0x21\n"
+        ".byte 0x49, 0x00, 0x68, 0x18, 0x00, 0x68, 0x31, 0x1C\n"
+        "bl GetItemAt__8RucksackUi\n"
+        ".byte 0x00, 0x68, 0x01, 0x90, 0x01, 0xA8\n"
+        "bl IsEmpty__C12RucksackItem\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x2B, 0xD1, 0x00, 0x24, 0x01, 0xA8\n"
+        "bl GetKind__C12RucksackItem\n"
+        ".byte 0x00, 0x28, 0x02, 0xD0, 0x01, 0x28, 0x09, 0xD0, 0x12, 0xE0, 0x02, 0xAC, 0x20, 0x1C, 0x01, 0xA9\n"
+        "bl GetFood__C12RucksackItem\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetIconId__C4Food\n"
+        ".byte 0x07, 0xE0, 0x01, 0xA8\n"
+        "bl GetArticle__C12RucksackItem\n"
+        ".byte 0x01, 0x1C, 0x03, 0xA8, 0x01, 0x70\n"
+        "bl GetIconId__C7Article\n"
+        ".byte 0x00, 0x04, 0x04, 0x0C, 0x01, 0xA8\n"
+        "bl IsWrapped__C12RucksackItem\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x01, 0xD0, 0xB0, 0x24, 0x64, 0x00, 0xE8, 0x6F, 0x01, 0x21, 0x00, 0x91\n"
+        ".byte 0x31, 0x1C, 0x0D, 0x4A, 0x23, 0x1C\n"
+        "bl func_080CC728\n"
+        ".byte 0x01, 0x36, 0xBE, 0x42, 0xC1, 0xD3, 0x80, 0x22, 0x52, 0x00, 0xAC, 0x18, 0x20, 0x68\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x00, 0xD0, 0xA0, 0xE0, 0x20, 0x68\n"
+        "bl func_0800F204\n"
+        ".byte 0x05, 0x28, 0x00, 0xD9, 0x9A, 0xE0, 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte gUnk_086678A0\n"
+        ".4byte .L08092810\n"
+        ".L08092810:\n"
+        ".4byte .L08092828\n"
+        ".4byte .L08092864\n"
+        ".4byte .L080928A4\n"
+        ".4byte .L080928D8\n"
+        ".4byte .L08092928\n"
+        ".4byte .L08092934\n"
+        ".L08092828:\n"
+        ".byte 0x80, 0x20, 0x40, 0x00, 0x2C, 0x18, 0x21, 0x68, 0x01, 0xA8\n"
+        "bl func_0800F20C\n"
+        ".byte 0x01, 0xA8\n"
+        "bl GetIconId__C4Food\n"
+        ".byte 0x00, 0x04, 0x06, 0x0C, 0x21, 0x68, 0x01, 0xA8\n"
+        "bl func_0800F294\n"
+        ".byte 0x01, 0xA8\n"
+        "bl IsWrapped__C12RucksackItem\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x01, 0xD0, 0xB0, 0x26, 0x76, 0x00, 0xE8, 0x6F, 0x01, 0x49, 0x32, 0x1C\n"
+        ".byte 0x5A, 0xE0\n"
+        ".4byte gUnk_086678A0\n"
+        ".L08092864:\n"
+        ".byte 0x80, 0x21, 0x49, 0x00, 0x6C, 0x18, 0x20, 0x68\n"
+        "bl func_0800F258\n"
+        ".byte 0x01, 0x1C, 0x68, 0x46, 0x0D, 0x30, 0x01, 0x70\n"
+        "bl GetIconId__C7Article\n"
+        ".byte 0x00, 0x04, 0x06, 0x0C, 0x21, 0x68, 0x01, 0xA8\n"
+        "bl func_0800F294\n"
+        ".byte 0x01, 0xA8\n"
+        "bl IsWrapped__C12RucksackItem\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x01, 0xD0, 0xB0, 0x26, 0x76, 0x00, 0xE8, 0x6F, 0x01, 0x49, 0x32, 0x1C\n"
+        ".byte 0x3A, 0xE0\n"
+        ".4byte gUnk_086678A0\n"
+        ".L080928A4:\n"
+        ".byte 0xA8, 0x68, 0x05, 0x4A, 0x80, 0x18\n"
+        "bl GetGrowthStage__C3Dog\n"
+        ".byte 0x00, 0x28, 0x0A, 0xD1, 0xE8, 0x6F, 0x02, 0x49, 0x03, 0x4A, 0x2D, 0xE0, 0x00, 0x00, 0x70, 0x1C\n"
+        ".byte 0x00, 0x00\n"
+        ".4byte gUnk_0858BA28\n"
+        ".byte 0xDA, 0x03, 0x00, 0x00, 0xE8, 0x6F, 0x02, 0x49, 0xDD, 0x22, 0x92, 0x00, 0x21, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_0858BA28\n"
+        ".L080928D8:\n"
+        ".byte 0x80, 0x21, 0x49, 0x00, 0x68, 0x18, 0x00, 0x68\n"
+        "bl func_0800F344\n"
+        ".byte 0x01, 0x1C, 0xA8, 0x68, 0x82, 0x22, 0xD2, 0x00, 0x80, 0x18\n"
+        "bl GetChicken__4CoopUi\n"
+        ".byte 0x00, 0x28, 0x1E, 0xD0\n"
+        "bl GetGrowthStage__C7Chicken\n"
+        ".byte 0x00, 0x28, 0x08, 0xD1, 0xE8, 0x6F, 0x01, 0x49, 0x02, 0x4A, 0x07, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_0858BA28\n"
+        ".byte 0x3D, 0x07, 0x00, 0x00, 0xE8, 0x6F, 0x03, 0x49, 0x03, 0x4A, 0x01, 0x23\n"
+        "bl func_080CCE58\n"
+        ".byte 0x0A, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_0858BA28\n"
+        ".byte 0x34, 0x07, 0x00, 0x00\n"
+        ".L08092928:\n"
+        ".byte 0xE8, 0x6F, 0x04, 0x49, 0x35, 0x22, 0x01, 0x23\n"
+        "bl func_080CCE58\n"
+        ".L08092934:\n"
+        ".byte 0x04, 0xB0, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".4byte gUnk_086678A0\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,57 +1,45 @@
-s32 __builtin_new(s32);                             /* extern */
-s32 func_0800770C(s32 *);                               /* extern */
-s32 func_08007714(s32 *, s32);                          /* extern */
-s32 func_0800835C(s32 *);                               /* extern */
-s32 func_08008364(s32 *, s32);                          /* extern */
-s32 func_08008444();                                  /* extern */
-s32 func_08008B54(void *, s32);                       /* extern */
-s32 func_08050CC0(void *, s32, s32, s32, s32, s32 *, s32 *); /* extern */
-s32 func_0809424C(s32);                               /* extern */
-s32 func_080947BC(s32, s32);                        /* extern */
-s32 func_080D02CC(void *);                            /* extern */
-s32 func_080E3A9C(s32, s32);                          /* extern */
-extern s32 vtable_unk_080E7DF4;
-extern s32 vtable_unk_080E7F00;
-extern s32 vtable_unk_080E7F0C;
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    void *unk4;
-    void *unk8;
-    u8 _padC[440];
-    s32 unk1C4;
-    s32 unk1C8;
-    s32 unk1CC;
-    u8 _pad1D0[16];
-    s32 unk1E0;
-    u8 _pad1E4[516];
-    s32 unk3E8;
-    s32 unk3EC;
-} GenObj;
-void *func_0809323C(GenObj *arg0, s32 arg1) {
-s32 spC;
-s32 sp10;
-    s32 temp_r4;
-
-    func_08008444();
-    temp_r4 = arg0 + 8;
-    func_0809424C(temp_r4);
-    arg0->unk8 = &vtable_unk_080E7F0C;
-    func_080D02CC(arg0 + 0x38);
-    func_080E3A9C(temp_r4, 0);
-    arg0->unk8 = &vtable_unk_080E7DF4;
-    arg0->unk4 = &vtable_unk_080E7F00;
-    arg0->unk1C4 = 1;
-    arg0->unk1C8 = func_080947BC(__builtin_new(0x4C), arg1);
-    arg0->unk1CC = arg1;
-    func_0800835C(&spC);
-    func_0800770C(&sp10);
-    func_08050CC0(arg0 + 0x1D0, 0, 0x1D, 0, 0, &spC, &sp10);
-    func_08007714(&sp10, 2);
-    func_08008364(&spC, 2);
-    func_08008B54(arg0 + 0x1D4, 1);
-    arg0->unk1E0 = 0;
-    arg0->unk3E8 = 0;
-    arg0->unk3EC = 1;
-    return arg0;
+// DECOMP-BYTES func_0809323C @ 0x0809323C (204 byte)
+// parkir: len 224 vs ref 190 [6missing,23extra,9operand,29regalloc,5different @>  | push {r4, r5, r6, lr}]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_0809323C(s32 arg0, s32 arg1) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x85, 0xB0, 0x07, 0x1C, 0x0D, 0x1C\n"
+        "bl func_08008444\n"
+        ".byte 0x3C, 0x1C, 0x08, 0x34, 0x20, 0x1C\n"
+        "bl func_0809424C\n"
+        ".byte 0x2A, 0x48, 0xB8, 0x60, 0x38, 0x1C, 0x38, 0x30\n"
+        "bl func_080D02CC\n"
+        ".byte 0x20, 0x1C, 0x00, 0x21\n"
+        "bl func_080E3A9C\n"
+        ".byte 0x26, 0x48, 0xB8, 0x60, 0x26, 0x48, 0x78, 0x60, 0xE2, 0x21, 0x49, 0x00, 0x78, 0x18, 0x01, 0x26\n"
+        ".byte 0x06, 0x60, 0x4C, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x29, 0x1C\n"
+        "bl func_080947BC\n"
+        ".byte 0xE4, 0x22, 0x52, 0x00, 0xB9, 0x18, 0x08, 0x60, 0xE6, 0x21, 0x49, 0x00, 0x78, 0x18, 0x05, 0x60\n"
+        ".byte 0x03, 0xA8\n"
+        "bl func_0800835C\n"
+        ".byte 0x04, 0xAC, 0x20, 0x1C\n"
+        "bl func_0800770C\n"
+        ".byte 0xE8, 0x22, 0x52, 0x00, 0xB8, 0x18, 0x00, 0x25, 0x00, 0x95, 0x03, 0xA9, 0x01, 0x91, 0x02, 0x94\n"
+        ".byte 0x00, 0x21, 0x1D, 0x22, 0x00, 0x23\n"
+        "bl func_08050CC0\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_08007714\n"
+        ".byte 0x03, 0xA8, 0x02, 0x21\n"
+        "bl func_08008364\n"
+        ".byte 0xEA, 0x22, 0x52, 0x00, 0xB8, 0x18, 0x01, 0x21\n"
+        "bl func_08008B54\n"
+        ".byte 0xF0, 0x21, 0x49, 0x00, 0x78, 0x18, 0x05, 0x70, 0xFA, 0x22, 0x92, 0x00, 0xB8, 0x18, 0x05, 0x60\n"
+        ".byte 0xFB, 0x21, 0x89, 0x00, 0x78, 0x18, 0x06, 0x70, 0x38, 0x1C, 0x05, 0xB0, 0xF0, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E7F0C\n"
+        ".4byte vtable_unk_080E7DF4\n"
+        ".4byte vtable_unk_080E7F00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

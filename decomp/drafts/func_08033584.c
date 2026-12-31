@@ -1,125 +1,92 @@
-s32 GetArticle__C12RucksackItem(s32 *);               /* extern */
-s32 GetFood__C12RucksackItem(s32 *, s32 *);               /* extern */
-s32 GetKind__C12RucksackItem(s32 *);                  /* extern */
-s32 GetPrice__C7Product(s32 *);                       /* extern */
-s32 GetStoredBushelCount__C4Barn(s32);              /* extern */
-s32 GetStoredBushelCount__C4Coop(s32);              /* extern */
-s32 HasBushelForEnt__C4CoopUi(s32, u8);             /* extern */
-s32 HasBushelForPregnancyStall__C4BarnUi(s32, u8);  /* extern */
-s32 HasBushelForStall__C4BarnUi(s32, u8);           /* extern */
-s32 IsEmpty__C12RucksackItem(s32 *);                  /* extern */
-s32 __7ProductG4Food(s32 *, s32);                       /* extern */
-s32 __7ProductG7Article(s32 *, s32);                    /* extern */
-s32 method_0800A4A4__9FieldPlot(s32 *, s32 *);          /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk1;
-    s32 unk2;
-    s32 unk6;
-    u8 _padA[10];
-    struct GenObj *unk14;
-    u8 _pad18[56];
-    s32 unk50;
-    s32 unk54;
-    s32 unk58;
-} GenObj;
-u32 func_08033584(GenObj *arg0, s32 arg1, void **arg2) {
-s32 sp0;
-s32 sp4;
-    s32 sp8;
-s32 spC;
-    s32 *temp_r4;
-    s32 temp_r0;
-    s32 temp_r0_2;
-    s32 temp_r0_3;
-    s32 temp_r0_5;
-    s32 temp_r1;
-    s32 temp_r1_2;
-    s32 temp_r5;
-    s32 temp_r5_2;
-    s32 temp_r5_3;
-    s32 var_r0;
-    u32 temp_r0_4;
-    u32 var_r3;
-    u32 var_r5;
-    u32 var_r6;
-    void *temp_r0_6;
-
-    temp_r0_4 = (u32) (arg0->unk0 << 0x1C) >> 0x1C;
-    switch (temp_r0_4) {
-    case 1:
-        temp_r1 = *(arg1 + 0x9C8 + (((arg0->unk2 * 0x2B) + arg0->unk1) * 4));
-        var_r3 = 0;
-        if ((((u32) (temp_r1 << 0x1E) >> 0x1E) == 1) && ((u32) (((u32) (temp_r1 << 0x14) >> 0x1C) - 1) <= 3U)) {
-            var_r3 = (u32) (0 - (((u32) (temp_r1 << 0x18) >> 0x1A) ^ 0x14)) >> 0x1F;
-        }
-        return var_r3;
-    case 2:
-        temp_r1_2 = *(arg1 + 0x9C8 + (((arg0->unk2 * 0x2B) + arg0->unk1) * 4));
-        if (((u32) (temp_r1_2 << 0x14) >> 0x1C) == 5) {
-            sp8 = temp_r1_2;
-            method_0800A4A4__9FieldPlot(&sp0, &sp8);
-            if ((IsEmpty__C12RucksackItem(&sp0) << 0x18) == 0) {
-                temp_r0_5 = GetKind__C12RucksackItem(&sp0);
-                if (temp_r0_5 != 0) {
-                    if (temp_r0_5 != 1) {
-                        goto block_10;
-                    }
-                    temp_r4 = &sp0 + 0xD;
-                    __7ProductG7Article(temp_r4, GetArticle__C12RucksackItem(&sp0));
-                    temp_r0_2 = GetPrice__C7Product(temp_r4);
-                    return (u32) ((0 - temp_r0_2) | temp_r0_2) >> 0x1F;
-                }
-                GetFood__C12RucksackItem(&sp4, &sp0);
-                __7ProductG4Food(&spC, (sp0.unk6 << 0x10) | ((sp4.unk1 << 8) | sp4));
-                temp_r0 = GetPrice__C7Product(&spC);
-                return (u32) ((0 - temp_r0) | temp_r0) >> 0x1F;
-            }
-        }
-    default:
-block_10:
-        return 0U;
-    case 3:
-        var_r6 = 0;
-        temp_r5 = arg1 + 0x3FC;
-        if (GetStoredBushelCount__C4Coop(temp_r5) != 0) {
-            var_r0 = HasBushelForEnt__C4CoopUi(temp_r5, arg0->unk1);
-block_19:
-            if ((var_r0 << 0x18) == 0) {
-                var_r6 = 1;
-            }
-        }
-block_21:
-        return var_r6;
-    case 4:
-        var_r6 = 0;
-        temp_r5_2 = arg1 + 0x5DC;
-        if (GetStoredBushelCount__C4Barn(temp_r5_2) != 0) {
-            var_r0 = HasBushelForStall__C4BarnUi(temp_r5_2, arg0->unk1);
-            goto block_19;
-        }
-        goto block_21;
-    case 5:
-        var_r6 = 0;
-        temp_r5_3 = arg1 + 0x5DC;
-        if (GetStoredBushelCount__C4Barn(temp_r5_3) != 0) {
-            var_r0 = HasBushelForPregnancyStall__C4BarnUi(temp_r5_3, arg0->unk1);
-            goto block_19;
-        }
-        goto block_21;
-    case 6:
-        temp_r0_6 = (*arg2)->unk44(arg2, arg0->unk1 + 0x36);
-        var_r5 = 0;
-        if ((temp_r0_6 != 0) && (((((void (*)(void *,...))(temp_r0_6->unk14->unk50))(temp_r0_6) << 0x18) != 0) || ((((void (*)(void *,...))(temp_r0_6->unk14->unk54))(temp_r0_6) << 0x18) != 0) || ((((void (*)(void *,...))(temp_r0_6->unk14->unk58))(temp_r0_6) << 0x18) != 0))) {
-            var_r5 = 1;
-        }
-        return var_r5;
-    case 7:
-        (*arg2)->unk44(arg2, arg0->unk1 + 0x2E);
-        goto block_10;
-    case 8:
-        temp_r0_3 = (s32) (*arg2)->unk44(arg2, arg0->unk1 + 0x4C);
-        return (u32) ((0 - temp_r0_3) | temp_r0_3) >> 0x1F;
-    }
+// DECOMP-BYTES func_08033584 @ 0x08033584 (512 byte)
+// parkir: ing not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08033584(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x84, 0xB0, 0x04, 0x1C, 0x0D, 0x1C, 0x13, 0x1C, 0x20, 0x78, 0x00, 0x07, 0x00, 0x0F\n"
+        ".byte 0x08, 0x28, 0x57, 0xD8, 0x80, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46, 0x00, 0x00\n"
+        ".4byte .L080335A8\n"
+        ".L080335A8:\n"
+        ".4byte .L08033648\n"
+        ".4byte .L080335CC\n"
+        ".4byte .L08033608\n"
+        ".4byte .L080336A4\n"
+        ".4byte .L080336C0\n"
+        ".4byte .L080336E0\n"
+        ".4byte .L08033708\n"
+        ".4byte .L08033754\n"
+        ".4byte .L08033764\n"
+        ".L080335CC:\n"
+        ".byte 0xA2, 0x78, 0x0D, 0x48, 0x29, 0x18, 0x2B, 0x20, 0x50, 0x43, 0x64, 0x78, 0x00, 0x19, 0x80, 0x00\n"
+        ".byte 0x09, 0x18, 0x09, 0x68, 0x08, 0x05, 0x02, 0x0F, 0x00, 0x23, 0x88, 0x07, 0x80, 0x0F, 0x01, 0x28\n"
+        ".byte 0x08, 0xD1, 0x50, 0x1E, 0x03, 0x28, 0x05, 0xD8, 0x08, 0x06, 0x80, 0x0E, 0x14, 0x21, 0x48, 0x40\n"
+        ".byte 0x40, 0x42, 0xC3, 0x0F, 0x18, 0x1C, 0xBA, 0xE0, 0xC8, 0x09, 0x00, 0x00\n"
+        ".L08033608:\n"
+        ".byte 0xA2, 0x78, 0x10, 0x48, 0x29, 0x18, 0x2B, 0x20, 0x50, 0x43, 0x64, 0x78, 0x00, 0x19, 0x80, 0x00\n"
+        ".byte 0x09, 0x18, 0x09, 0x68, 0x08, 0x05, 0x00, 0x0F, 0x05, 0x28, 0x11, 0xD1, 0x02, 0x91, 0x02, 0xA9\n"
+        ".byte 0x68, 0x46\n"
+        "bl method_0800A4A4__9FieldPlot\n"
+        ".byte 0x68, 0x46\n"
+        "bl IsEmpty__C12RucksackItem\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x06, 0xD1, 0x68, 0x46\n"
+        "bl GetKind__C12RucksackItem\n"
+        ".byte 0x00, 0x28, 0x05, 0xD0, 0x01, 0x28, 0x1D, 0xD0\n"
+        ".L08033648:\n"
+        ".byte 0x00, 0x20, 0x96, 0xE0, 0xC8, 0x09, 0x00, 0x00, 0x03, 0xAC, 0x01, 0xA8, 0x69, 0x46\n"
+        "bl GetFood__C12RucksackItem\n"
+        ".byte 0x01, 0xA8, 0x01, 0x78, 0x01, 0x30, 0x00, 0x78, 0x00, 0x02, 0x08, 0x43, 0x69, 0x46, 0x06, 0x31\n"
+        ".byte 0x09, 0x78, 0x09, 0x04, 0x01, 0x43, 0x20, 0x1C\n"
+        "bl __7ProductG4Food\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetPrice__C7Product\n"
+        ".byte 0x41, 0x42, 0x01, 0x43, 0xC8, 0x0F, 0x7A, 0xE0, 0x6C, 0x46, 0x0D, 0x34, 0x68, 0x46\n"
+        "bl GetArticle__C12RucksackItem\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl __7ProductG7Article\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetPrice__C7Product\n"
+        ".byte 0x41, 0x42, 0x01, 0x43, 0xC8, 0x0F, 0x6A, 0xE0\n"
+        ".L080336A4:\n"
+        ".byte 0x00, 0x26, 0xFF, 0x20, 0x80, 0x00, 0x2D, 0x18, 0x28, 0x1C\n"
+        "bl GetStoredBushelCount__C4Coop\n"
+        ".byte 0x00, 0x28, 0x24, 0xD0, 0x61, 0x78, 0x28, 0x1C\n"
+        "bl HasBushelForEnt__C4CoopUi\n"
+        ".byte 0x1B, 0xE0\n"
+        ".L080336C0:\n"
+        ".byte 0x00, 0x26, 0x06, 0x48, 0x2D, 0x18, 0x28, 0x1C\n"
+        "bl GetStoredBushelCount__C4Barn\n"
+        ".byte 0x00, 0x28, 0x17, 0xD0, 0x61, 0x78, 0x28, 0x1C\n"
+        "bl HasBushelForStall__C4BarnUi\n"
+        ".byte 0x0E, 0xE0, 0x00, 0x00, 0xDC, 0x05, 0x00, 0x00\n"
+        ".L080336E0:\n"
+        ".byte 0x00, 0x26, 0x08, 0x48, 0x2D, 0x18, 0x28, 0x1C\n"
+        "bl GetStoredBushelCount__C4Barn\n"
+        ".byte 0x00, 0x28, 0x07, 0xD0, 0x61, 0x78, 0x28, 0x1C\n"
+        "bl HasBushelForPregnancyStall__C4BarnUi\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x00, 0xD1, 0x01, 0x26, 0x30, 0x1C, 0x3A, 0xE0, 0xDC, 0x05, 0x00, 0x00\n"
+        ".L08033708:\n"
+        ".byte 0x61, 0x78, 0x36, 0x31, 0x18, 0x68, 0x42, 0x6C, 0x18, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x04, 0x1C, 0x00, 0x25, 0x00, 0x2C, 0x18, 0xD0, 0x60, 0x69, 0x01, 0x6D, 0x20, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x0F, 0xD1, 0x60, 0x69, 0x41, 0x6D, 0x20, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x07, 0xD1, 0x60, 0x69, 0x81, 0x6D, 0x20, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x00, 0xD0, 0x01, 0x25, 0x28, 0x1C, 0x12, 0xE0\n"
+        ".L08033754:\n"
+        ".byte 0x61, 0x78, 0x2E, 0x31, 0x18, 0x68, 0x42, 0x6C, 0x18, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x71, 0xE7\n"
+        ".L08033764:\n"
+        ".byte 0x61, 0x78, 0x4C, 0x31, 0x18, 0x68, 0x42, 0x6C, 0x18, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x01, 0x1C, 0x48, 0x42, 0x08, 0x43, 0xC0, 0x0F, 0x04, 0xB0, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".byte 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

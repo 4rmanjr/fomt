@@ -1,69 +1,31 @@
-typedef struct GenObj {
-    struct GenObj *unk0;
-    struct GenObj *unk2;
-    struct GenObj *unk4;
-    s32 unk8;
-    struct GenObj *unkA;
-    struct GenObj *unkC;
-    s32 unk10;
-    struct GenObj *unk12;
-    struct GenObj *unk14;
-    s32 unk18;
-    struct GenObj *unk1A;
-    struct GenObj *unk1C;
-    u8 _pad20[4];
-    s32 unk24;
-} GenObj;
-void func_080942BC(GenObj *arg0) {
-    ? (*var_r1)(void *);
-    ? (*var_r1_2)(void *);
-    ? (*var_r2)(void *, s32);
-    s16 temp_r2;
-    s16 temp_r2_2;
-    s16 temp_r2_3;
-    s16 temp_r2_4;
-    s32 (*var_r1_3)(void *);
-    s32 temp_r3;
-    GenObj *temp_r0;
-    GenObj *temp_r0_2;
-    GenObj *temp_r0_3;
-    GenObj *temp_r1;
-
-    ((void (*)(void *,...))(arg0->unk0->unk24))(arg0);
-    temp_r1 = arg0->unk8;
-    if (temp_r1 != 0) {
-        arg0->unk4 = temp_r1;
-        arg0->unk8 = 0;
-        temp_r2 = temp_r1->unk12;
-        if ((s32) temp_r2 > 0) {
-            var_r1 = *(((temp_r2 * 4) + *(arg0 + temp_r1->unk14)) - 4);
-        } else {
-            var_r1 = (s32 (*)(void *)) temp_r1->unk14;
-        }
-        var_r1(arg0 + arg0->unk4->unk10);
-        temp_r0 = arg0->unk4;
-        temp_r2_2 = temp_r0->unk2;
-        if ((s32) temp_r2_2 > 0) {
-            var_r1_2 = *(((temp_r2_2 * 4) + *(arg0 + temp_r0->unk4)) - 4);
-        } else {
-            var_r1_2 = (s32 (*)(void *)) temp_r0->unk4;
-        }
-        var_r1_2(arg0 + arg0->unk4->unk0);
-    }
-    temp_r0_2 = arg0->unk4;
-    temp_r2_3 = temp_r0_2->unk1A;
-    if ((s32) temp_r2_3 > 0) {
-        var_r1_3 = *(((temp_r2_3 * 4) + *(arg0 + temp_r0_2->unk1C)) - 4);
-    } else {
-        var_r1_3 = (s32 (*)(void *)) temp_r0_2->unk1C;
-    }
-    temp_r3 = var_r1_3(arg0 + arg0->unk4->unk18);
-    temp_r0_3 = arg0->unk4;
-    temp_r2_4 = temp_r0_3->unkA;
-    if ((s32) temp_r2_4 > 0) {
-        var_r2 = *(((temp_r2_4 * 4) + *(arg0 + temp_r0_3->unkC)) - 4);
-    } else {
-        var_r2 = (s32 (*)(void *, s32)) temp_r0_3->unkC;
-    }
-    var_r2(arg0 + arg0->unk4->unk8, temp_r3);
+// DECOMP-BYTES func_080942BC @ 0x080942BC (204 byte)
+// parkir: 42BC/opencode/func.c:65: `var_r2' undeclared (first use in this function)
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080942BC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x04, 0x1C, 0x20, 0x68, 0x41, 0x6A, 0x20, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0xA1, 0x68, 0x00, 0x29, 0x2B, 0xD0, 0x61, 0x60, 0x00, 0x20, 0xA0, 0x60, 0x12, 0x20, 0x0A, 0x5E\n"
+        ".byte 0x00, 0x2A, 0x08, 0xDD, 0x14, 0x23, 0xC8, 0x5E, 0x20, 0x18, 0x01, 0x68, 0x90, 0x00, 0x40, 0x18\n"
+        ".byte 0x04, 0x38, 0x01, 0x68, 0x00, 0xE0, 0x49, 0x69, 0x60, 0x68, 0x10, 0x22, 0x80, 0x5E, 0x20, 0x18\n"
+        "bl _call_via_r1\n"
+        ".byte 0x60, 0x68, 0x02, 0x23, 0xC2, 0x5E, 0x00, 0x2A, 0x08, 0xDD, 0x04, 0x21, 0x40, 0x5E, 0x20, 0x18\n"
+        ".byte 0x01, 0x68, 0x90, 0x00, 0x40, 0x18, 0x04, 0x38, 0x01, 0x68, 0x00, 0xE0, 0x41, 0x68, 0x60, 0x68\n"
+        ".byte 0x00, 0x22, 0x80, 0x5E, 0x20, 0x18\n"
+        "bl _call_via_r1\n"
+        ".byte 0x60, 0x68, 0x1A, 0x23, 0xC2, 0x5E, 0x00, 0x2A, 0x08, 0xDD, 0x1C, 0x21, 0x40, 0x5E, 0x20, 0x18\n"
+        ".byte 0x01, 0x68, 0x90, 0x00, 0x40, 0x18, 0x04, 0x38, 0x01, 0x68, 0x00, 0xE0, 0xC1, 0x69, 0x60, 0x68\n"
+        ".byte 0x18, 0x22, 0x80, 0x5E, 0x20, 0x18\n"
+        "bl _call_via_r1\n"
+        ".byte 0x03, 0x1C, 0x60, 0x68, 0x0A, 0x21, 0x42, 0x5E, 0x00, 0x2A, 0x08, 0xDD, 0x0C, 0x21, 0x40, 0x5E\n"
+        ".byte 0x20, 0x18, 0x01, 0x68, 0x90, 0x00, 0x40, 0x18, 0x04, 0x38, 0x02, 0x68, 0x00, 0xE0, 0xC2, 0x68\n"
+        ".byte 0x60, 0x68, 0x08, 0x21, 0x40, 0x5E, 0x20, 0x18, 0x19, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x10, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

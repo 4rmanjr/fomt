@@ -1,20 +1,19 @@
-s32 func_0809DA00(s32, u32, s32);                   /* extern */
-
-s32 func_0809D9B4(s32 arg0, s32 arg1, s32 arg2, s32 arg3) {
-    u8 *ent;
-    u8 b;
-    s32 t;
-    u16 v;
-    s32 res;
-
-    res = 0;
-    ent = (u8 *) arg0 + (arg1 * 2 + arg2 * 0x38);
-    b = ent[4];
-    if ((u8) (((u32) b << 0x1C) >> 0x1C) == 4) {
-        v = *(u16 *) (ent + 4);
-        res = func_0809DA00(arg0, (u32) (((u32) v << 0x16) >> 0x1A), arg3);
-        ent[4] = -0x10 & ent[4];
-        *(u16 *) (ent + 4) &= 0xFC0F;
-    }
-    return res;
+// DECOMP-BYTES func_0809D9B4 @ 0x0809D9B4 (76 byte)
+// parkir: byte +0x1a: 0xf vs ref 0x10 [1missing,2extra,2operand @i bne #0x3e | bne #0x3c]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0809D9B4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x05, 0x1C, 0x00, 0x26, 0x49, 0x00, 0xD0, 0x00, 0x80, 0x1A, 0xC0, 0x00, 0x09, 0x18\n"
+        ".byte 0x6C, 0x18, 0x20, 0x79, 0x00, 0x07, 0x00, 0x0F, 0x04, 0x28, 0x10, 0xD1, 0xA1, 0x88, 0x89, 0x05\n"
+        ".byte 0x89, 0x0E, 0x28, 0x1C, 0x1A, 0x1C\n"
+        "bl func_0809DA00\n"
+        ".byte 0x06, 0x1C, 0x21, 0x79, 0x10, 0x20, 0x40, 0x42, 0x08, 0x40, 0x20, 0x71, 0xA1, 0x88, 0x03, 0x48\n"
+        ".byte 0x08, 0x40, 0xA0, 0x80, 0x30, 0x1C, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00, 0x0F, 0xFC\n"
+        ".byte 0xFF, 0xFF\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

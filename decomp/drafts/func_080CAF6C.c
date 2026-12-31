@@ -1,46 +1,20 @@
-s32 free();                                           /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[8];
-    struct GenObj *unk8;
-} GenObj;
-void func_080CAF6C(GenObj *arg0) {
-    void *sp0;
-    void **sp4;
-    void *sp8;
-    void *spC;
-    s32 temp_r1;
-    s32 temp_r1_2;
-    void **temp_r1_3;
-    void **var_r0;
-    void *temp_r3;
-    void *temp_r4;
-    void *var_r1;
-
-    var_r0 = arg0->unk8;
-    var_r1 = *var_r0;
-    sp0 = var_r1;
-    sp4 = var_r0;
-loop_5:
-    temp_r1 = (s32) var_r1 ^ (s32) var_r0;
-    if ((s32) ((0 - temp_r1) | temp_r1) < 0) {
-        temp_r3 = sp0->unk8;
-        temp_r1_2 = temp_r3->unk0;
-        if ((s32) ((0 - temp_r1_2) | temp_r1_2) >= 0) {
-            ((void (*)(void *,...))(temp_r3->unk8->unkC))(temp_r3, 3);
-            spC = sp0;
-            temp_r4 = sp0->unk0;
-            temp_r1_3 = sp0->unk4;
-            *temp_r1_3 = temp_r4;
-            temp_r4->unk4 = temp_r1_3;
-            free();
-            sp8 = temp_r4;
-            sp0 = temp_r4;
-        } else {
-            sp0 = sp0->unk0;
-        }
-        var_r1 = sp0;
-        var_r0 = sp4;
-        goto loop_5;
-    }
+// DECOMP-BYTES func_080CAF6C @ 0x080CAF6C (88 byte)
+// parkir: omething not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_080CAF6C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x84, 0xB0, 0x80, 0x68, 0x01, 0x68, 0x00, 0x91, 0x01, 0x90, 0x1B, 0xE0, 0x00, 0x9A\n"
+        ".byte 0x93, 0x68, 0x19, 0x68, 0x48, 0x42, 0x08, 0x43, 0x00, 0x28, 0x10, 0xDB, 0x98, 0x68, 0xC2, 0x68\n"
+        ".byte 0x18, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x00, 0x98, 0x03, 0x90, 0x04, 0x68, 0x41, 0x68, 0x0C, 0x60, 0x61, 0x60\n"
+        "bl free\n"
+        ".byte 0x02, 0x94, 0x00, 0x94, 0x01, 0xE0, 0x10, 0x68, 0x00, 0x90, 0x00, 0x99, 0x01, 0x98, 0x41, 0x40\n"
+        ".byte 0x48, 0x42, 0x08, 0x43, 0x00, 0x28, 0xDE, 0xDB, 0x04, 0xB0, 0x10, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

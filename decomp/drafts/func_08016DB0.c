@@ -1,61 +1,42 @@
-s32 AddBonuses__4FoodScSc(s32 *, s8, s8);               /* extern */
-s32 __4FoodUi(s32 *, s32);                              /* extern */
-s32 func_0809AAD4(s32);                             /* extern */
-s32 func_0809AB08(s32 *, s32, s32);                     /* extern */
-s32 memcpy(s32 *, s32 *, s32);                            /* extern */
-u32 rand();                                         /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk2;
-    s32 unk4;
-    u8 _pad8[12];
-    s32 unk14;
-    u8 _pad18[64];
-    struct GenObj *unk58;
-    u8 _pad5C[48];
-    struct GenObj *unk8C;
-    u8 _pad90[12];
-    struct GenObj *unk9C;
-    u8 _padA0[8];
-    struct GenObj *unkA8;
-} GenObj;
-void func_08016DB0(GenObj *arg0) {
-s32 sp0;
-GenObj sp4;
-s32 sp18;
-    u16 temp_r0_3;
-    u32 temp_r0_2;
-    u32 temp_r4;
-    void **temp_r0;
-    GenObj *temp_r6;
-    void *temp_r7;
-    GenObj *temp_r8;
-
-    temp_r6 = arg0->unk4;
-    temp_r0 = temp_r6->unkA8;
-    temp_r7 = (*temp_r0)->unk40(temp_r0, 0);
-    temp_r8 = temp_r7->unk14;
-    temp_r4 = func_0809AAD4(temp_r6->unk8C + 0x2214) + 2;
-    temp_r0_2 = rand() % temp_r4;
-    if (temp_r0_2 != 0) {
-        if (temp_r0_2 != 1) {
-            func_0809AB08(&sp4, temp_r6->unk8C + 0x2214, temp_r0_2 - 2);
-            temp_r0_3 = sp4;
-            if (temp_r0_3 != 0) {
-                __4FoodUi(&sp18, temp_r0_3 - 1);
-                AddBonuses__4FoodScSc(&sp18, (s8) sp4.unk2, sp4.unk4);
-                memcpy(&sp0, &sp18, 3);
-            } else {
-                __4FoodUi(&sp0, 0x40);
-            }
-        } else {
-            __4FoodUi(&sp0, 0x40);
-        }
-    } else {
-        __4FoodUi(&sp0, 0x3F);
-    }
-    memcpy(&sp0, &sp0, 3);
-    temp_r8->unk58(temp_r7, &sp0);
-    temp_r6->unk9C = 0x19;
+// DECOMP-BYTES func_08016DB0 @ 0x08016DB0 (204 byte)
+// parkir: func.c:45: incompatible types in assignment
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08016DB0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x87, 0xB0, 0x46, 0x68, 0x30, 0x1C, 0xA8, 0x30, 0x00, 0x68\n"
+        ".byte 0x01, 0x68, 0x0A, 0x6C, 0x00, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x07, 0x1C, 0x78, 0x69, 0x80, 0x46, 0x35, 0x1C, 0x8C, 0x35, 0x28, 0x68, 0x16, 0x49, 0x40, 0x18\n"
+        "bl func_0809AAD4\n"
+        ".byte 0x04, 0x1C, 0x02, 0x34\n"
+        "bl rand\n"
+        ".byte 0x21, 0x1C\n"
+        "bl __umodsi3\n"
+        ".byte 0x00, 0x28, 0x21, 0xD0, 0x01, 0x28, 0x24, 0xD0, 0x82, 0x1E, 0x29, 0x68, 0x0D, 0x48, 0x09, 0x18\n"
+        ".byte 0x01, 0xA8\n"
+        "bl func_0809AB08\n"
+        ".byte 0x01, 0xAC, 0x20, 0x88, 0x00, 0x28, 0x1E, 0xD0, 0x01, 0x1C, 0x01, 0x39, 0x06, 0xA8\n"
+        "bl __4FoodUi\n"
+        ".byte 0x61, 0x88, 0x09, 0x06, 0x09, 0x16, 0x04, 0x22, 0xA2, 0x56, 0x06, 0xA8\n"
+        "bl AddBonuses__4FoodScSc\n"
+        ".byte 0x68, 0x46, 0x06, 0xA9, 0x03, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0x0F, 0xE0, 0x14, 0x22, 0x00, 0x00, 0x68, 0x46, 0x3F, 0x21\n"
+        "bl __4FoodUi\n"
+        ".byte 0x08, 0xE0, 0x68, 0x46, 0x40, 0x21\n"
+        "bl __4FoodUi\n"
+        ".byte 0x03, 0xE0, 0x68, 0x46, 0x40, 0x21\n"
+        "bl __4FoodUi\n"
+        ".byte 0x68, 0x46, 0x69, 0x46, 0x03, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0x41, 0x46, 0x8A, 0x6D, 0x38, 0x1C, 0x69, 0x46\n"
+        "bl _call_via_r2\n"
+        ".byte 0x31, 0x1C, 0x9C, 0x31, 0x19, 0x20, 0x08, 0x60, 0x07, 0xB0, 0x08, 0xBC, 0x98, 0x46, 0xF0, 0xBC\n"
+        ".byte 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

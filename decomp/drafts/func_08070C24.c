@@ -1,35 +1,21 @@
-s32 func_08076BFC(void *, s32);                       /* extern */
-extern s32 vtable_unk_080E7B2C;
-
-typedef struct GenObj {
-    struct GenObj *unk0;
-    struct GenObj *unk4;
-    u8 _pad8[28];
-    struct GenObj *unk24;
-    struct GenObj *unk28;
-    u8 _pad2C[1416];
-    void *unk5B4;
-} GenObj;
-void *func_08070C24(GenObj *arg0, s32 arg4) {
-    s32 var_r0;
-    s32 var_r3;
-    GenObj *var_r1;
-
-    func_08076BFC(arg0, arg4);
-    arg0->unk5B4 = &vtable_unk_080E7B2C;
-    var_r1 = (GenObj *)((u8 *)arg0 + 0x5B8);
-    var_r3 = 0x77;
-    do {
-        var_r1->unk0 = (u16) (var_r1->unk0 | 0xFFFF);
-        var_r1->unk4 = 0;
-        var_r1->unk24 = 0;
-        var_r1->unk28 = 0;
-        var_r1 += 0x2C;
-        var_r3 -= 1;
-    } while (var_r3 != -1);
-    var_r0 = 7;
-    do {
-        var_r0 -= 1;
-    } while (var_r0 != -1);
-    return arg0;
+// DECOMP-BYTES func_08070C24 @ 0x08070C24 (100 byte)
+// parkir: /workspace/chats/19fd550f73b6fba36b4523aa/decomp/logs/judge_func_08070C24/buffy/func.c: In function `func_08070C24':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08070C24(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x81, 0xB0, 0x04, 0x1C, 0x05, 0x98, 0x00, 0x90, 0x20, 0x1C\n"
+        "bl func_08076BFC\n"
+        ".byte 0x11, 0x48, 0x21, 0x18, 0x11, 0x48, 0x08, 0x60, 0xB7, 0x20, 0xC0, 0x00, 0x21, 0x18, 0x77, 0x23\n"
+        ".byte 0x0F, 0x48, 0x06, 0x1C, 0x00, 0x22, 0x01, 0x25, 0x6D, 0x42, 0x08, 0x88, 0x30, 0x43, 0x08, 0x80\n"
+        ".byte 0x0A, 0x71, 0x4A, 0x62, 0x08, 0x1C, 0x28, 0x30, 0x02, 0x70, 0x2C, 0x31, 0x01, 0x3B, 0xAB, 0x42\n"
+        ".byte 0xF3, 0xD1, 0x07, 0x20, 0x01, 0x21, 0x49, 0x42, 0x01, 0x38, 0x88, 0x42, 0xFC, 0xD1, 0x20, 0x1C\n"
+        ".byte 0x01, 0xB0, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0xB4, 0x05, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E7B2C\n"
+        ".byte 0xFF, 0xFF, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

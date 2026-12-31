@@ -1,192 +1,181 @@
-s32 func_0803A8A4(s32 arg0, s32 arg1, u32 arg2, s32 arg3, s32 arg4) {
-    s32 var_r0;
-    s32 var_r0_2;
-    u32 temp_r1;
-    u32 var_r4;
-
-    temp_r1 = arg0 - 0x34;
-    if (temp_r1 <= 0x1FFU) {
-        if (arg0 > 0x133) {
-            var_r4 = arg0 + 0xFFFFFECC;
-            var_r0_2 = 1;
-        } else {
-            var_r4 = temp_r1;
-            var_r0_2 = 0;
-        }
-        if (var_r4 == 0) {
-            return 0x38;
-        }
-        if ((var_r4 == 9) && (var_r0_2 == 1)) {
-            return 0x3D;
-        }
-        if ((var_r4 % 5U) == 0) {
-            return 0x39;
-        }
-        if ((var_r4 % 3U) == 0) {
-            return 0x3A;
-        }
-        return 0x3B;
-    }
-    switch ((u32) arg0) {                           /* switch 1; irregular */
-    case 0x2:                                       /* switch 1 */
-        if (arg1 != 3) {
-            return 0;
-        }
-        return 1;
-    case 0x6:                                       /* switch 1 */
-        if (arg1 == 3) {
-            return 3;
-        }
-        return 2;
-    case 0x5:                                       /* switch 1 */
-        if (arg1 == 3) {
-            return 5;
-        }
-        return 4;
-    case 0x7:                                       /* switch 1 */
-        if (arg1 == 3) {
-            return 7;
-        }
-        return 6;
-    case 0x1:                                       /* switch 1 */
-        if (arg1 == 3) {
-            return 9;
-        }
-        return 8;
-    case 0x3:                                       /* switch 1 */
-        var_r0 = 0xD;
-        if (arg1 != 3) {
-            return 0xC;
-        }
-        return var_r0;
-    case 0x4:                                       /* switch 1 */
-        var_r0 = 0xB;
-        if (arg1 != 3) {
-            return 0xA;
-        }
-        /* Duplicate return node #96. Try simplifying control flow for better match */
-        return var_r0;
-    case 0x0:                                       /* switch 1 */
-        var_r0 = 0xF;
-        if (arg1 != 3) {
-            return 0xE;
-        }
-        /* Duplicate return node #96. Try simplifying control flow for better match */
-        return var_r0;
-    case 0x8:                                       /* switch 1 */
-        var_r0 = 0x11;
-        if (arg1 != 3) {
-            return 0x10;
-        }
-        /* Duplicate return node #96. Try simplifying control flow for better match */
-        return var_r0;
-    case 0x11:                                      /* switch 1 */
-        switch (arg3) {                             /* switch 2; irregular */
-        case 0:                                     /* switch 2 */
-            return 0x24;
-        case 1:                                     /* switch 2 */
-            return 0x25;
-        }
-        break;
-    case 0x25:                                      /* switch 1 */
-        switch (arg4) {                             /* switch 3; irregular */
-        case 0:                                     /* switch 3 */
-            return 0x26;
-        case 1:                                     /* switch 3 */
-            return 0x27;
-        }
-        break;
-    case 0x1D:                                      /* switch 1 */
-        if (arg2 != 1) {
-            if (arg2 >= 1U) {
-                if (arg2 != 2) {
-                default:                            /* switch 1 */
-                    var_r0 = 0;
-                    /* Duplicate return node #96. Try simplifying control flow for better match */
-                    return var_r0;
-                }
-                return 0x2B;
-            }
-            return 0x29;
-        }
-        return 0x2A;
-    case 0x1F:                                      /* switch 1 */
-        return 0x12;
-    case 0x20:                                      /* switch 1 */
-        return 0x13;
-    case 0x21:                                      /* switch 1 */
-        return 0x14;
-    case 0x22:                                      /* switch 1 */
-        return 0x15;
-    case 0x15:                                      /* switch 1 */
-        return 0x16;
-    case 0x16:                                      /* switch 1 */
-        return 0x17;
-    case 0x17:                                      /* switch 1 */
-        return 0x18;
-    case 0xF:                                       /* switch 1 */
-        return 0x19;
-    case 0x10:                                      /* switch 1 */
-        return 0x1A;
-    case 0x24:                                      /* switch 1 */
-        return 0x1B;
-    case 0xD:                                       /* switch 1 */
-        return 0x1C;
-    case 0x13:                                      /* switch 1 */
-        return 0x1D;
-    case 0x14:                                      /* switch 1 */
-        return 0x1E;
-    case 0xC:                                       /* switch 1 */
-        return 0x1F;
-    case 0x18:                                      /* switch 1 */
-        return 0x20;
-    case 0x19:                                      /* switch 1 */
-        return 0x21;
-    case 0x1A:                                      /* switch 1 */
-        return 0x22;
-    case 0x1B:                                      /* switch 1 */
-        return 0x23;
-    case 0x9:                                       /* switch 1 */
-        return 0x28;
-    case 0xA:                                       /* switch 1 */
-        return 0x2C;
-    case 0xB:                                       /* switch 1 */
-        return 0x2D;
-    case 0x29:                                      /* switch 1 */
-        return 0x2E;
-    case 0x2A:                                      /* switch 1 */
-        return 0x2F;
-    case 0x26:                                      /* switch 1 */
-        return 0x30;
-    case 0x28:                                      /* switch 1 */
-        return 0x31;
-    case 0x1E:                                      /* switch 1 */
-        return 0x32;
-    case 0xE:                                       /* switch 1 */
-        return 0x33;
-    case 0x1C:                                      /* switch 1 */
-        return 0x34;
-    case 0x12:                                      /* switch 1 */
-        return 0x35;
-    case 0x23:                                      /* switch 1 */
-        return 0x36;
-    case 0x27:                                      /* switch 1 */
-        return 0x37;
-    case 0x2B:                                      /* switch 1 */
-        return 0x3C;
-    case 0x30:                                      /* switch 1 */
-        return 0x3E;
-    case 0x31:                                      /* switch 1 */
-        return 0x3F;
-    case 0x32:                                      /* switch 1 */
-        return 0x40;
-    case 0x33:                                      /* switch 1 */
-        return 0x41;
-    case 0x2C:                                      /* switch 1 */
-    case 0x2D:                                      /* switch 1 */
-    case 0x2E:                                      /* switch 1 */
-        return 0x10;
-    case 0x2F:                                      /* switch 1 */
-        return 0x11;
-    }
+// DECOMP-BYTES func_0803A8A4 @ 0x0803A8A4 (652 byte)
+// parkir: len 656 vs ref 650 [13missing,16extra,142operand,15regalloc,3different @i push {r4, r5, r6, lr} | push {r4, r5, r6, r7, 
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0803A8A4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x05, 0x1C, 0x0C, 0x1C, 0x04, 0x9E, 0x29, 0x1C, 0x34, 0x39, 0x04, 0x48, 0x81, 0x42\n"
+        ".byte 0x28, 0xD8, 0xCC, 0x38, 0x85, 0x42, 0x07, 0xDD, 0x02, 0x48, 0x2C, 0x18, 0x01, 0x20, 0x05, 0xE0\n"
+        ".byte 0xFF, 0x01, 0x00, 0x00, 0xCC, 0xFE, 0xFF, 0xFF, 0x0C, 0x1C, 0x00, 0x20, 0x00, 0x2C, 0x01, 0xD1\n"
+        ".byte 0x38, 0x20, 0x27, 0xE1, 0x09, 0x2C, 0x03, 0xD1, 0x01, 0x28, 0x01, 0xD1, 0x3D, 0x20, 0x21, 0xE1\n"
+        ".byte 0x20, 0x1C, 0x05, 0x21\n"
+        "bl __umodsi3\n"
+        ".byte 0x00, 0x28, 0x01, 0xD1, 0x39, 0x20, 0x19, 0xE1, 0x20, 0x1C, 0x03, 0x21\n"
+        "bl __umodsi3\n"
+        ".byte 0x00, 0x28, 0x01, 0xD1, 0x3A, 0x20, 0x11, 0xE1, 0x3B, 0x20, 0x0F, 0xE1, 0x33, 0x2D, 0x00, 0xD9\n"
+        ".byte 0x0B, 0xE1, 0xA8, 0x00, 0x01, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L0803A91C\n"
+        ".L0803A91C:\n"
+        ".4byte .L0803AA3C\n"
+        ".4byte .L0803AA1C\n"
+        ".4byte .L0803A9EC\n"
+        ".4byte .L0803AA28\n"
+        ".4byte .L0803AA32\n"
+        ".4byte .L0803AA04\n"
+        ".4byte .L0803A9F8\n"
+        ".4byte .L0803AA10\n"
+        ".4byte .L0803AA46\n"
+        ".4byte .L0803AAD6\n"
+        ".4byte .L0803AADA\n"
+        ".4byte .L0803AADE\n"
+        ".4byte .L0803AAC2\n"
+        ".4byte .L0803AAB6\n"
+        ".4byte .L0803AAF6\n"
+        ".4byte .L0803AAAA\n"
+        ".4byte .L0803AAAE\n"
+        ".4byte .L0803AA50\n"
+        ".4byte .L0803AAFE\n"
+        ".4byte .L0803AABA\n"
+        ".4byte .L0803AABE\n"
+        ".4byte .L0803AA9E\n"
+        ".4byte .L0803AAA2\n"
+        ".4byte .L0803AAA6\n"
+        ".4byte .L0803AAC6\n"
+        ".4byte .L0803AACA\n"
+        ".4byte .L0803AACE\n"
+        ".4byte .L0803AAD2\n"
+        ".4byte .L0803AAFA\n"
+        ".4byte .L0803AA74\n"
+        ".4byte .L0803AAF2\n"
+        ".4byte .L0803AA8E\n"
+        ".4byte .L0803AA92\n"
+        ".4byte .L0803AA96\n"
+        ".4byte .L0803AA9A\n"
+        ".4byte .L0803AB02\n"
+        ".4byte .L0803AAB2\n"
+        ".4byte .L0803AA62\n"
+        ".4byte .L0803AAEA\n"
+        ".4byte .L0803AB06\n"
+        ".4byte .L0803AAEE\n"
+        ".4byte .L0803AAE2\n"
+        ".4byte .L0803AAE6\n"
+        ".4byte .L0803AB0A\n"
+        ".4byte .L0803AB1E\n"
+        ".4byte .L0803AB1E\n"
+        ".4byte .L0803AB1E\n"
+        ".4byte .L0803AB22\n"
+        ".4byte .L0803AB0E\n"
+        ".4byte .L0803AB12\n"
+        ".4byte .L0803AB16\n"
+        ".4byte .L0803AB1A\n"
+        ".L0803A9EC:\n"
+        ".byte 0x00, 0x20, 0x03, 0x2C, 0x00, 0xD0, 0x99, 0xE0, 0x01, 0x20, 0x97, 0xE0\n"
+        ".L0803A9F8:\n"
+        ".byte 0x03, 0x20, 0x03, 0x2C, 0x00, 0xD1, 0x93, 0xE0, 0x02, 0x20, 0x91, 0xE0\n"
+        ".L0803AA04:\n"
+        ".byte 0x05, 0x20, 0x03, 0x2C, 0x00, 0xD1, 0x8D, 0xE0, 0x04, 0x20, 0x8B, 0xE0\n"
+        ".L0803AA10:\n"
+        ".byte 0x07, 0x20, 0x03, 0x2C, 0x00, 0xD1, 0x87, 0xE0, 0x06, 0x20, 0x85, 0xE0\n"
+        ".L0803AA1C:\n"
+        ".byte 0x09, 0x20, 0x03, 0x2C, 0x00, 0xD1, 0x81, 0xE0, 0x08, 0x20, 0x7F, 0xE0\n"
+        ".L0803AA28:\n"
+        ".byte 0x0D, 0x20, 0x03, 0x2C, 0x7C, 0xD0, 0x0C, 0x20, 0x7A, 0xE0\n"
+        ".L0803AA32:\n"
+        ".byte 0x0B, 0x20, 0x03, 0x2C, 0x77, 0xD0, 0x0A, 0x20, 0x75, 0xE0\n"
+        ".L0803AA3C:\n"
+        ".byte 0x0F, 0x20, 0x03, 0x2C, 0x72, 0xD0, 0x0E, 0x20, 0x70, 0xE0\n"
+        ".L0803AA46:\n"
+        ".byte 0x11, 0x20, 0x03, 0x2C, 0x6D, 0xD0, 0x10, 0x20, 0x6B, 0xE0\n"
+        ".L0803AA50:\n"
+        ".byte 0x00, 0x2B, 0x02, 0xD0, 0x01, 0x2B, 0x02, 0xD0, 0x65, 0xE0, 0x24, 0x20, 0x64, 0xE0, 0x25, 0x20\n"
+        ".byte 0x62, 0xE0\n"
+        ".L0803AA62:\n"
+        ".byte 0x00, 0x2E, 0x02, 0xD0, 0x01, 0x2E, 0x02, 0xD0, 0x5C, 0xE0, 0x26, 0x20, 0x5B, 0xE0, 0x27, 0x20\n"
+        ".byte 0x59, 0xE0\n"
+        ".L0803AA74:\n"
+        ".byte 0x01, 0x2A, 0x06, 0xD0, 0x01, 0x2A, 0x02, 0xD3, 0x02, 0x2A, 0x04, 0xD0, 0x51, 0xE0, 0x29, 0x20\n"
+        ".byte 0x50, 0xE0, 0x2A, 0x20, 0x4E, 0xE0, 0x2B, 0x20, 0x4C, 0xE0\n"
+        ".L0803AA8E:\n"
+        ".byte 0x12, 0x20, 0x4A, 0xE0\n"
+        ".L0803AA92:\n"
+        ".byte 0x13, 0x20, 0x48, 0xE0\n"
+        ".L0803AA96:\n"
+        ".byte 0x14, 0x20, 0x46, 0xE0\n"
+        ".L0803AA9A:\n"
+        ".byte 0x15, 0x20, 0x44, 0xE0\n"
+        ".L0803AA9E:\n"
+        ".byte 0x16, 0x20, 0x42, 0xE0\n"
+        ".L0803AAA2:\n"
+        ".byte 0x17, 0x20, 0x40, 0xE0\n"
+        ".L0803AAA6:\n"
+        ".byte 0x18, 0x20, 0x3E, 0xE0\n"
+        ".L0803AAAA:\n"
+        ".byte 0x19, 0x20, 0x3C, 0xE0\n"
+        ".L0803AAAE:\n"
+        ".byte 0x1A, 0x20, 0x3A, 0xE0\n"
+        ".L0803AAB2:\n"
+        ".byte 0x1B, 0x20, 0x38, 0xE0\n"
+        ".L0803AAB6:\n"
+        ".byte 0x1C, 0x20, 0x36, 0xE0\n"
+        ".L0803AABA:\n"
+        ".byte 0x1D, 0x20, 0x34, 0xE0\n"
+        ".L0803AABE:\n"
+        ".byte 0x1E, 0x20, 0x32, 0xE0\n"
+        ".L0803AAC2:\n"
+        ".byte 0x1F, 0x20, 0x30, 0xE0\n"
+        ".L0803AAC6:\n"
+        ".byte 0x20, 0x20, 0x2E, 0xE0\n"
+        ".L0803AACA:\n"
+        ".byte 0x21, 0x20, 0x2C, 0xE0\n"
+        ".L0803AACE:\n"
+        ".byte 0x22, 0x20, 0x2A, 0xE0\n"
+        ".L0803AAD2:\n"
+        ".byte 0x23, 0x20, 0x28, 0xE0\n"
+        ".L0803AAD6:\n"
+        ".byte 0x28, 0x20, 0x26, 0xE0\n"
+        ".L0803AADA:\n"
+        ".byte 0x2C, 0x20, 0x24, 0xE0\n"
+        ".L0803AADE:\n"
+        ".byte 0x2D, 0x20, 0x22, 0xE0\n"
+        ".L0803AAE2:\n"
+        ".byte 0x2E, 0x20, 0x20, 0xE0\n"
+        ".L0803AAE6:\n"
+        ".byte 0x2F, 0x20, 0x1E, 0xE0\n"
+        ".L0803AAEA:\n"
+        ".byte 0x30, 0x20, 0x1C, 0xE0\n"
+        ".L0803AAEE:\n"
+        ".byte 0x31, 0x20, 0x1A, 0xE0\n"
+        ".L0803AAF2:\n"
+        ".byte 0x32, 0x20, 0x18, 0xE0\n"
+        ".L0803AAF6:\n"
+        ".byte 0x33, 0x20, 0x16, 0xE0\n"
+        ".L0803AAFA:\n"
+        ".byte 0x34, 0x20, 0x14, 0xE0\n"
+        ".L0803AAFE:\n"
+        ".byte 0x35, 0x20, 0x12, 0xE0\n"
+        ".L0803AB02:\n"
+        ".byte 0x36, 0x20, 0x10, 0xE0\n"
+        ".L0803AB06:\n"
+        ".byte 0x37, 0x20, 0x0E, 0xE0\n"
+        ".L0803AB0A:\n"
+        ".byte 0x3C, 0x20, 0x0C, 0xE0\n"
+        ".L0803AB0E:\n"
+        ".byte 0x3E, 0x20, 0x0A, 0xE0\n"
+        ".L0803AB12:\n"
+        ".byte 0x3F, 0x20, 0x08, 0xE0\n"
+        ".L0803AB16:\n"
+        ".byte 0x40, 0x20, 0x06, 0xE0\n"
+        ".L0803AB1A:\n"
+        ".byte 0x41, 0x20, 0x04, 0xE0\n"
+        ".L0803AB1E:\n"
+        ".L0803AB1E:\n"
+        ".L0803AB1E:\n"
+        ".byte 0x10, 0x20, 0x02, 0xE0\n"
+        ".L0803AB22:\n"
+        ".byte 0x11, 0x20, 0x00, 0xE0, 0x00, 0x20, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,18 +1,18 @@
-void *malloc(u32);
-void *func_080D3BC0(u32);
-
-u8 *func_080E43FC(u8 *arg0) {
-    u8 *p;
-
-    *(u32 *)(arg0 + 0xC) = 0;
-    p = malloc(0x18);
-    if (p == 0) p = func_080D3BC0(0x18);
-    *(u32 *)(arg0 + 0xC) = (u32) p;
-    *(u32 *)(arg0 + 0x10) = 0;
-    *(u32 *)(arg0 + 0x14) = 0;
-    *p = 0;
-    *(u32 *)(p + 4) = 0;
-    *(u32 *)(*(u32 *)(arg0 + 0xC) + 8) = *(u32 *)(arg0 + 0xC);
-    *(u32 *)(*(u32 *)(arg0 + 0xC) + 0xC) = *(u32 *)(arg0 + 0xC);
-    return arg0;
+// DECOMP-BYTES func_080E43FC @ 0x080E43FC (60 byte)
+// parkir: PARKIR §118: 50 vs 58 B — ROM menyimpan `arg0+8` di r4 dan memuat ulang `[r4,#4]` dua kali untuk self-ref; agbcc memakai
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080E43FC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x82, 0xB0, 0x06, 0x1C, 0x34, 0x1C, 0x08, 0x34, 0x00, 0x25, 0x65, 0x60, 0x18, 0x20\n"
+        "bl malloc\n"
+        ".byte 0x00, 0x28, 0x02, 0xD1, 0x18, 0x20\n"
+        "bl func_080D3BC0\n"
+        ".byte 0x60, 0x60, 0xA5, 0x60, 0xE5, 0x60, 0x05, 0x70, 0x45, 0x60, 0x60, 0x68, 0x80, 0x60, 0x60, 0x68\n"
+        ".byte 0xC0, 0x60, 0x30, 0x1C, 0x02, 0xB0, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

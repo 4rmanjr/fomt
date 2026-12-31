@@ -1,79 +1,31 @@
-s32 SetAnimFacing__12AActorEntityUi(void *, s32);     /* extern */
-s32 SetAnim__12AActorEntityUi(void *);                /* extern */
-s32 func_08032384(void *, s32, s32);                  /* extern */
-s32 func_080323C8(void *);                            /* extern */
-s32 func_08034248();                                /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[24];
-    s32 unk18;
-    s32 unk1C;
-    s32 unk20;
-    s32 unk22;
-    u8 _pad26[26];
-    s32 unk40;
-    s32 unk42;
-} GenObj;
-void func_08034180(GenObj *arg0, s32 arg1, s32 arg2, s32 arg3) {
-    s32 var_r0;
-    s32 var_r1;
-
-    if (arg0->unk22 != func_08034248()) {
-        SetAnim__12AActorEntityUi(arg0);
-    }
-    if (arg0->unk20 != arg2) {
-        SetAnimFacing__12AActorEntityUi(arg0, arg2);
-    }
-    arg0->unk42 = 0;
-    switch (arg1) {                                 /* switch 1; irregular */
-    default:                                        /* switch 1 */
-    case 0:                                         /* switch 1 */
-        arg0->unk18 = 0;
-        arg0->unk1C = 0;
-        break;
-    case 1:                                         /* switch 1 */
-        var_r0 = arg3;
-        if (arg3 < 0) {
-            var_r0 = 0 - arg3;
-        }
-        switch (arg2) {                             /* switch 2; irregular */
-        case 0:                                     /* switch 2 */
-            arg0->unk1C = var_r0;
-            arg0->unk18 = 0;
-            break;
-        case 1:                                     /* switch 2 */
-            arg0->unk1C = (s32) (0 - var_r0);
-            arg0->unk18 = 0;
-            break;
-        case 2:                                     /* switch 2 */
-            arg0->unk18 = (s32) (0 - var_r0);
-block_23:
-            arg0->unk1C = 0;
-            break;
-        case 3:                                     /* switch 2 */
-            arg0->unk18 = var_r0;
-            goto block_23;
-        }
-        break;
-    }
-    if (arg1 != arg0->unk40) {
-        var_r1 = -1;
-        switch (arg1) {                             /* switch 3; irregular */
-        case 2:                                     /* switch 3 */
-            var_r1 = 8;
-block_31:
-            func_08032384(arg0, var_r1, 1);
-            break;
-        case 3:                                     /* switch 3 */
-            var_r1 = 5;
-            /* fallthrough */
-        default:                                    /* switch 3 */
-            if (var_r1 >= 0) {
-                goto block_31;
-            }
-            func_080323C8(arg0);
-            break;
-        }
-    }
-    arg0->unk40 = (u8) arg1;
+// DECOMP-BYTES func_08034180 @ 0x08034180 (200 byte)
+// parkir: len 174 vs ref 198
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_08034180(void * arg0, s32 arg1, s32 arg2, s32 arg3) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x04, 0x1C, 0x0F, 0x1C, 0x15, 0x1C, 0x1E, 0x1C\n"
+        "bl func_08034248\n"
+        ".byte 0x01, 0x1C, 0x60, 0x8C, 0x88, 0x42, 0x02, 0xD0, 0x20, 0x1C\n"
+        "bl SetAnim__12AActorEntityUi\n"
+        ".byte 0x20, 0x1C, 0x20, 0x30, 0x00, 0x78, 0xA8, 0x42, 0x03, 0xD0, 0x20, 0x1C, 0x29, 0x1C\n"
+        "bl SetAnimFacing__12AActorEntityUi\n"
+        ".byte 0x20, 0x1C, 0x42, 0x30, 0x00, 0x21, 0x01, 0x70, 0x01, 0x2F, 0x0A, 0xD0, 0x01, 0x2F, 0x02, 0xDC\n"
+        ".byte 0x00, 0x2F, 0x02, 0xD0, 0x22, 0xE0, 0x04, 0x2F, 0x20, 0xDC, 0x00, 0x20, 0xA0, 0x61, 0xE0, 0x61\n"
+        ".byte 0x1C, 0xE0, 0x30, 0x1C, 0x00, 0x2E, 0x00, 0xDA, 0x70, 0x42, 0x06, 0x1C, 0x01, 0x2D, 0x0C, 0xD0\n"
+        ".byte 0x01, 0x2D, 0x02, 0xDC, 0x00, 0x2D, 0x05, 0xD0, 0x10, 0xE0, 0x02, 0x2D, 0x09, 0xD0, 0x03, 0x2D\n"
+        ".byte 0x0A, 0xD0, 0x0B, 0xE0, 0xE6, 0x61, 0xA1, 0x61, 0x08, 0xE0, 0x70, 0x42, 0xE0, 0x61, 0xA1, 0x61\n"
+        ".byte 0x04, 0xE0, 0x70, 0x42, 0xA0, 0x61, 0x00, 0xE0, 0xA6, 0x61, 0xE1, 0x61, 0x20, 0x1C, 0x40, 0x30\n"
+        ".byte 0x05, 0x1C, 0x28, 0x78, 0x87, 0x42, 0x13, 0xD0, 0x01, 0x21, 0x49, 0x42, 0x02, 0x2F, 0x02, 0xD0\n"
+        ".byte 0x03, 0x2F, 0x02, 0xD0, 0x02, 0xE0, 0x08, 0x21, 0x02, 0xE0, 0x05, 0x21, 0x00, 0x29, 0x04, 0xDB\n"
+        ".byte 0x20, 0x1C, 0x01, 0x22\n"
+        "bl func_08032384\n"
+        ".byte 0x02, 0xE0, 0x20, 0x1C\n"
+        "bl func_080323C8\n"
+        ".byte 0x2F, 0x70, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

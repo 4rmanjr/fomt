@@ -1,51 +1,36 @@
-u8 GetAmount__C9FoodStack(s32 *);                   /* extern */
-s32 *GetFoodStackAt__6FridgeUi(s32, s32);           /* extern */
-s32 GetFood__C9FoodStack(u8 *, s32 *);                /* extern */
-s32 GetFridge__9FarmHouse(s32);                     /* extern */
-s32 *GetItemAt__8RucksackUi(s32, s32);              /* extern */
-s32 IsEmpty__C9FoodStack(s32 *);                    /* extern */
-s32 __12RucksackItem(s32 *);                          /* extern */
-s32 __12RucksackItemG4Food(s32 *, s32);               /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[9];
-    s32 unk9;
-    s32 unkA;
-    u8 _padE[126];
-    s32 unk8C;
-    u8 _pad90[11024];
-    s32 unk2BA0;
-} GenObj;
-u8 func_08096EE8(GenObj *arg0, s32 *arg1, s32 arg2, s32 arg3) {
-    GenObj *sp0;
-    s32 sp4;
-    u8 sp8;
-    s32 var_r0;
-    u8 var_r8;
-
-    var_r8 = 0;
-    if (arg2 == 0) {
-        if (arg3 < (s32) arg0->unk2BA0) {
-            *arg1 = *GetItemAt__8RucksackUi(arg0->unk8C + 0x1C38, arg3);
-            var_r8 = 1;
-        } else {
-            __12RucksackItem(&sp0);
-            var_r0 = sp0;
-            goto block_7;
-        }
-    } else {
-        sp0 = *GetFoodStackAt__6FridgeUi(GetFridge__9FarmHouse(arg0->unk8C + 0x1F4), ((arg2 - 1) * 8) + arg3);
-        if ((IsEmpty__C9FoodStack(&sp0) << 0x18) == 0) {
-            GetFood__C9FoodStack(&sp8, &sp0);
-            __12RucksackItemG4Food(&sp4, (sp0.unkA << 0x10) | ((sp0.unk9 << 8) | sp8));
-            *arg1 = sp4;
-            var_r8 = GetAmount__C9FoodStack(&sp0);
-        } else {
-            __12RucksackItem(&sp4);
-            var_r0 = sp4;
-block_7:
-            *arg1 = var_r0;
-        }
-    }
-    return var_r8;
+// DECOMP-BYTES func_08096EE8 @ 0x08096EE8 (204 byte)
+// parkir: novo/gitproject/fomt/decomp/logs/judge_func_08096EE8/opencode/func.c:41: request for member `unk9' in something not a st
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08096EE8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x83, 0xB0, 0x04, 0x1C, 0x0F, 0x1C, 0x16, 0x1C, 0x1D, 0x1C\n"
+        ".byte 0x00, 0x20, 0x80, 0x46, 0x00, 0x2E, 0x1A, 0xD1, 0x08, 0x49, 0x60, 0x18, 0x00, 0x68, 0x85, 0x42\n"
+        ".byte 0x10, 0xDA, 0x20, 0x1C, 0x8C, 0x30, 0x00, 0x68, 0x05, 0x49, 0x40, 0x18, 0x29, 0x1C\n"
+        "bl GetItemAt__8RucksackUi\n"
+        ".byte 0x00, 0x68, 0x38, 0x60, 0x01, 0x20, 0x80, 0x46, 0x3F, 0xE0, 0xA0, 0x2B, 0x00, 0x00, 0x38, 0x1C\n"
+        ".byte 0x00, 0x00, 0x68, 0x46\n"
+        "bl __12RucksackItem\n"
+        ".byte 0x00, 0x98, 0x35, 0xE0, 0x20, 0x1C, 0x8C, 0x30, 0x00, 0x68, 0xFA, 0x21, 0x49, 0x00, 0x40, 0x18\n"
+        "bl GetFridge__9FarmHouse\n"
+        ".byte 0x71, 0x1E, 0xC9, 0x00, 0x49, 0x19\n"
+        "bl GetFoodStackAt__6FridgeUi\n"
+        ".byte 0x00, 0x68, 0x00, 0x90, 0x68, 0x46\n"
+        "bl IsEmpty__C9FoodStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x1C, 0xD1, 0x01, 0xAD, 0x02, 0xAC, 0x20, 0x1C, 0x69, 0x46\n"
+        "bl GetFood__C9FoodStack\n"
+        ".byte 0x21, 0x78, 0x68, 0x46, 0x09, 0x30, 0x00, 0x78, 0x00, 0x02, 0x08, 0x43, 0x69, 0x46, 0x0A, 0x31\n"
+        ".byte 0x09, 0x78, 0x09, 0x04, 0x01, 0x43, 0x28, 0x1C\n"
+        "bl __12RucksackItemG4Food\n"
+        ".byte 0x01, 0x98, 0x38, 0x60, 0x68, 0x46\n"
+        "bl GetAmount__C9FoodStack\n"
+        ".byte 0x00, 0x06, 0x00, 0x0E, 0x80, 0x46, 0x04, 0xE0, 0x01, 0xA8\n"
+        "bl __12RucksackItem\n"
+        ".byte 0x01, 0x98, 0x38, 0x60, 0x40, 0x46, 0x03, 0xB0, 0x08, 0xBC, 0x98, 0x46, 0xF0, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

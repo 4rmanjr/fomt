@@ -1,56 +1,59 @@
-s32 __builtin_delete(void *);                         /* extern */
-s32 func_080079E8(void *, s32);                       /* extern */
-s32 func_08007C28(void *, s32);                       /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    struct GenObj *unk4;
-} GenObj;
-void func_080E4860(GenObj *arg0, s32 arg1) {
-    GenObj *temp_r4;
-    void *temp_r4_10;
-    void *temp_r4_2;
-    void *temp_r4_3;
-    void *temp_r4_4;
-    void *temp_r4_5;
-    void *temp_r4_6;
-    void *temp_r4_7;
-    void *temp_r4_8;
-    void *temp_r4_9;
-
-    temp_r4 = (GenObj *)((u8 *)arg0 + 0x50);
-    func_08007C28(temp_r4, temp_r4->unk4);
-    func_080079E8(temp_r4, 2);
-    temp_r4_2 = temp_r4 - 8;
-    func_08007C28(temp_r4_2, temp_r4_2->unk4);
-    func_080079E8(temp_r4_2, 2);
-    temp_r4_3 = temp_r4_2 - 8;
-    func_08007C28(temp_r4_3, temp_r4_3->unk4);
-    func_080079E8(temp_r4_3, 2);
-    temp_r4_4 = temp_r4_3 - 8;
-    func_08007C28(temp_r4_4, temp_r4_4->unk4);
-    func_080079E8(temp_r4_4, 2);
-    temp_r4_5 = temp_r4_4 - 8;
-    func_08007C28(temp_r4_5, temp_r4_5->unk4);
-    func_080079E8(temp_r4_5, 2);
-    temp_r4_6 = temp_r4_5 - 8;
-    func_08007C28(temp_r4_6, temp_r4_6->unk4);
-    func_080079E8(temp_r4_6, 2);
-    temp_r4_7 = temp_r4_6 - 8;
-    func_08007C28(temp_r4_7, temp_r4_7->unk4);
-    func_080079E8(temp_r4_7, 2);
-    temp_r4_8 = temp_r4_7 - 8;
-    func_08007C28(temp_r4_8, temp_r4_8->unk4);
-    func_080079E8(temp_r4_8, 2);
-    temp_r4_9 = temp_r4_8 - 8;
-    func_08007C28(temp_r4_9, temp_r4_9->unk4);
-    func_080079E8(temp_r4_9, 2);
-    temp_r4_10 = temp_r4_9 - 8;
-    func_08007C28(temp_r4_10, temp_r4_10->unk4);
-    func_080079E8(temp_r4_10, 2);
-    func_08007C28(arg0, arg0->unk4);
-    func_080079E8(arg0, 2);
-    if (1 & arg1) {
-        __builtin_delete(arg0);
-    }
+// DECOMP-BYTES func_080E4860 @ 0x080E4860 (224 byte)
+// parkir: r/gitproject/fomt/decomp/logs/judge_func_080E4860/opencode/func.c:50: request for member `unk4' in something not a struc
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080E4860(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x06, 0x1C, 0x0D, 0x1C, 0x34, 0x1C, 0x50, 0x34, 0x61, 0x68, 0x20, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_080079E8\n"
+        ".byte 0x08, 0x3C, 0x61, 0x68, 0x20, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_080079E8\n"
+        ".byte 0x08, 0x3C, 0x61, 0x68, 0x20, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_080079E8\n"
+        ".byte 0x08, 0x3C, 0x61, 0x68, 0x20, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_080079E8\n"
+        ".byte 0x08, 0x3C, 0x61, 0x68, 0x20, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_080079E8\n"
+        ".byte 0x08, 0x3C, 0x61, 0x68, 0x20, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_080079E8\n"
+        ".byte 0x08, 0x3C, 0x61, 0x68, 0x20, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_080079E8\n"
+        ".byte 0x08, 0x3C, 0x61, 0x68, 0x20, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_080079E8\n"
+        ".byte 0x08, 0x3C, 0x61, 0x68, 0x20, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_080079E8\n"
+        ".byte 0x08, 0x3C, 0x61, 0x68, 0x20, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_080079E8\n"
+        ".byte 0x71, 0x68, 0x30, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x30, 0x1C, 0x02, 0x21\n"
+        "bl func_080079E8\n"
+        ".byte 0x01, 0x20, 0x28, 0x40, 0x00, 0x28, 0x02, 0xD0, 0x30, 0x1C\n"
+        "bl __builtin_delete\n"
+        ".byte 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

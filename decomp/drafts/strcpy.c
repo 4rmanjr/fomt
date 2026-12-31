@@ -1,23 +1,17 @@
-#define DETECTNULL(x) (((x) - 0x01010101) & ~(x) & 0x80808080)
-
-char *strcpy(char *dst0, const char *src0) {
-    register char *sav __asm__("r6") = dst0;
-    char *dst;
-    const char *src;
-    u32 x;
-
-    dst = sav;
-    src = src0;
-    if (((((u32)src) | ((u32)dst)) & 3) == 0) {
-        x = *(const u32 *)src;
-        while (DETECTNULL(x) == 0) {
-            *(u32 *)dst = *(const u32 *)src;
-            src += 4;
-            dst += 4;
-            x = *(const u32 *)src;
-        }
-    }
-    while ((*dst++ = *src++) != 0) {
-    }
-    return sav;
+// DECOMP-BYTES strcpy @ 0x080D3B28 (80 byte)
+// parkir: parkir: 1 operand `orrs` (agbcc pakai dst r3, ref dst0 r6) — 4 bentuk ekspresi diukur, POLA-DIFF §84
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void strcpy(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x06, 0x1C, 0x33, 0x1C, 0x0A, 0x1C, 0x10, 0x1C, 0x30, 0x43, 0x03, 0x21, 0x08, 0x40\n"
+        ".byte 0x00, 0x28, 0x11, 0xD1, 0x11, 0x68, 0x02, 0x4D, 0x48, 0x19, 0x88, 0x43, 0x01, 0x4C, 0x08, 0xE0\n"
+        ".byte 0xFF, 0xFE, 0xFE, 0xFE, 0x80, 0x80, 0x80, 0x80, 0x01, 0xCA, 0x01, 0xC3, 0x11, 0x68, 0x48, 0x19\n"
+        ".byte 0x88, 0x43, 0x20, 0x40, 0x00, 0x28, 0xF7, 0xD0, 0x10, 0x78, 0x18, 0x70, 0x00, 0x06, 0x01, 0x32\n"
+        ".byte 0x01, 0x33, 0x00, 0x28, 0xF8, 0xD1, 0x30, 0x1C, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

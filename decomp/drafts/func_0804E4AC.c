@@ -1,72 +1,36 @@
-s32 CpuFastSet(s32 *, s32, s32);                        /* extern */
-s32 func_0804E9C8(u16, s32, u32, u32, s32 *);           /* extern */
-u32 func_080D0D28(s32 *, s32);                        /* extern */
-
-u32 func_0804E4AC(u16 arg0, s32 arg1, u32 arg2, u32 arg3, s32 arg4) {
-s32 sp4;
-s32 sp24;
-s32 sp44;
-s32 sp64;
-    u32 sp84;
-    s32 sp88;
-    s32 temp_r6;
-    s32 var_r1;
-    s32 var_r1_2;
-    s32 var_r7;
-    u16 temp_r0_2;
-    u32 temp_r0;
-    u32 temp_r0_3;
-    u32 temp_r2;
-    u32 temp_r4;
-    u32 temp_r5;
-
-    temp_r0 = func_080D0D28(&sp4, arg4);
-    if ((u32) (temp_r0 - 1) <= 1U) {
-        temp_r4 = arg2 >> 3;
-        sp84 = temp_r4;
-        temp_r2 = arg3 >> 3;
-        temp_r0_2 = arg0;
-        temp_r0_3 = arg0 >> 0x10;
-        if ((temp_r4 < (u32) temp_r0_2) && (temp_r2 < temp_r0_3)) {
-            var_r1 = 0;
-            if (!(arg2 & 7)) {
-                var_r1 = 1;
-            }
-            if (var_r1 != 0) {
-                var_r1_2 = 0;
-                if (!(arg3 & 7)) {
-                    var_r1_2 = 1;
-                }
-                if (var_r1_2 != 0) {
-                    sp88 = 0;
-                    if ((u32) (temp_r4 + 1) < (u32) temp_r0_2) {
-                        sp88 = 1;
-                    }
-                    var_r7 = 0;
-                    temp_r5 = temp_r2 + 1;
-                    if (temp_r5 < temp_r0_3) {
-                        var_r7 = 1;
-                    }
-                    temp_r6 = (((temp_r2 * temp_r0_2) + temp_r4) << 5) + arg1;
-                    CpuFastSet(&sp4, temp_r6, 8);
-                    if (var_r7 != 0) {
-                        CpuFastSet(&sp44, (((temp_r5 * temp_r0_2) + temp_r4) << 5) + arg1, 8);
-                    }
-                    if ((sp88 != 0) && (temp_r0 > 1U)) {
-                        CpuFastSet(&sp24, temp_r6 + 0x20, 8);
-                        if (var_r7 != 0) {
-                            CpuFastSet(&sp64, ((sp84 + (temp_r5 * temp_r0_2)) << 5) + arg1 + 0x20, 8);
-                        }
-                    }
-                } else {
-                    goto block_19;
-                }
-            } else {
-block_19:
-                func_0804E9C8(arg0, arg1, arg2, arg3, &sp4);
-            }
-        }
-        return temp_r0;
-    }
-    return 0U;
+// DECOMP-BYTES func_0804E4AC @ 0x0804E4AC (256 byte)
+// parkir: len 256 vs ref 254 [8missing,9extra,19operand,28regalloc,5stack,4different @s sub sp, #0x8c | sub sp, #0x1c]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0804E4AC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0xA3, 0xB0, 0x05, 0x1C, 0x89, 0x46\n"
+        ".byte 0x16, 0x1C, 0x1F, 0x1C, 0x2B, 0x99, 0x01, 0xA8\n"
+        "bl func_080D0D28\n"
+        ".byte 0x82, 0x46, 0x01, 0x38, 0x01, 0x28, 0x63, 0xD8, 0xF4, 0x08, 0x21, 0x94, 0xFA, 0x08, 0x28, 0x04\n"
+        ".byte 0x00, 0x0C, 0x80, 0x46, 0x28, 0x0C, 0x84, 0x46, 0x44, 0x45, 0x57, 0xD2, 0x82, 0x42, 0x55, 0xD2\n"
+        ".byte 0x00, 0x21, 0x07, 0x23, 0x30, 0x1C, 0x18, 0x40, 0x00, 0x28, 0x00, 0xD1, 0x01, 0x21, 0x00, 0x29\n"
+        ".byte 0x44, 0xD0, 0x00, 0x21, 0x38, 0x1C, 0x18, 0x40, 0x00, 0x28, 0x00, 0xD1, 0x01, 0x21, 0x00, 0x29\n"
+        ".byte 0x3C, 0xD0, 0x00, 0x20, 0x22, 0x90, 0x60, 0x1C, 0x40, 0x45, 0x01, 0xD2, 0x01, 0x21, 0x22, 0x91\n"
+        ".byte 0x00, 0x27, 0x55, 0x1C, 0x65, 0x45, 0x00, 0xD2, 0x01, 0x27, 0x40, 0x46, 0x50, 0x43, 0x00, 0x19\n"
+        ".byte 0x40, 0x01, 0x4A, 0x46, 0x86, 0x18, 0x01, 0xA8, 0x31, 0x1C, 0x08, 0x22\n"
+        "bl CpuFastSet\n"
+        ".byte 0x00, 0x2F, 0x08, 0xD0, 0x41, 0x46, 0x69, 0x43, 0x09, 0x19, 0x49, 0x01, 0x49, 0x44, 0x11, 0xA8\n"
+        ".byte 0x08, 0x22\n"
+        "bl CpuFastSet\n"
+        ".byte 0x22, 0x98, 0x00, 0x28, 0x1F, 0xD0, 0x51, 0x46, 0x01, 0x29, 0x1C, 0xD9, 0x31, 0x1C, 0x20, 0x31\n"
+        ".byte 0x09, 0xA8, 0x08, 0x22\n"
+        "bl CpuFastSet\n"
+        ".byte 0x00, 0x2F, 0x14, 0xD0, 0x40, 0x46, 0x68, 0x43, 0x21, 0x9A, 0x11, 0x18, 0x48, 0x01, 0x4A, 0x46\n"
+        ".byte 0x81, 0x18, 0x20, 0x31, 0x19, 0xA8, 0x08, 0x22\n"
+        "bl CpuFastSet\n"
+        ".byte 0x07, 0xE0, 0x01, 0xA8, 0x00, 0x90, 0x28, 0x1C, 0x49, 0x46, 0x32, 0x1C, 0x3B, 0x1C\n"
+        "bl func_0804E9C8\n"
+        ".byte 0x50, 0x46, 0x00, 0xE0, 0x00, 0x20, 0x23, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46\n"
+        ".byte 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

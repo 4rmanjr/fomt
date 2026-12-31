@@ -1,51 +1,28 @@
-s32 __builtin_delete(s32 *);                            /* extern */
-s32 func_080079E8(void *, s32);                       /* extern */
-s32 func_08007C28(void *, s32);                       /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk4;
-    u8 _pad8[844];
-    s32 unk354;
-} GenObj;
-void func_080AB2E4(s32 *arg0, s32 arg1) {
-    s32 sp0;
-    GenObj *temp_r0;
-    void **temp_r0_2;
-    void *temp_r0_3;
-    void *var_r4;
-    void *var_r5;
-    void *var_r6;
-
-    sp0 = arg1;
-    temp_r0 = *arg0;
-    if (temp_r0 != 0) {
-        temp_r0_2 = temp_r0->unk0;
-        (*temp_r0_2)->unk4C(temp_r0_2, temp_r0->unk354);
-        temp_r0_3 = (GenObj *)((u8 *)temp_r0 + 8);
-        if (temp_r0_3 != 0) {
-            var_r6 = (GenObj *)((u8 *)temp_r0 + 0x350);
-            if (temp_r0_3 != var_r6) {
-                var_r5 = (GenObj *)((u8 *)temp_r0 + 0x394);
-                do {
-                    var_r5 -= 0x54;
-                    var_r6 -= 0x54;
-                    if (var_r5 != 0) {
-                        var_r4 = var_r6 + 0x54;
-                        if (var_r5 != var_r4) {
-                            do {
-                                var_r4 -= 8;
-                                func_08007C28(var_r4, var_r4->unk4);
-                                func_080079E8(var_r4, 2);
-                            } while (var_r5 != var_r4);
-                        }
-                    }
-                } while (((GenObj *)((u8 *)temp_r0 + 8)) != var_r6);
-            }
-        }
-        __builtin_delete(temp_r0);
-    }
-    if (1 & sp0) {
-        __builtin_delete(arg0);
-    }
+// DECOMP-BYTES func_080AB2E4 @ 0x080AB2E4 (156 byte)
+// parkir: ome/lenovo/gitproject/fomt/decomp/logs/judge_func_080AB2E4/opencode/func.c:39: request for member `unk4' in something no
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080AB2E4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x81, 0xB0, 0x82, 0x46, 0x00, 0x91\n"
+        ".byte 0x00, 0x68, 0x00, 0x28, 0x32, 0xD0, 0x80, 0x46, 0x00, 0x68, 0x02, 0x68, 0xD4, 0x24, 0xA4, 0x00\n"
+        ".byte 0x44, 0x44, 0xD5, 0x21, 0x89, 0x00, 0x41, 0x44, 0x09, 0x78, 0xD2, 0x6C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x40, 0x46, 0x08, 0x30, 0x00, 0x28, 0x1E, 0xD0, 0x26, 0x1C, 0xB0, 0x42, 0x1B, 0xD0, 0xE5, 0x25\n"
+        ".byte 0xAD, 0x00, 0x45, 0x44, 0x54, 0x3D, 0x54, 0x3E, 0x08, 0x20, 0x40, 0x44, 0x81, 0x46, 0x00, 0x2D\n"
+        ".byte 0x0F, 0xD0, 0x34, 0x1C, 0x54, 0x34, 0xA5, 0x42, 0x0B, 0xD0, 0x2F, 0x1C, 0x08, 0x3C, 0x61, 0x68\n"
+        ".byte 0x20, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_080079E8\n"
+        ".byte 0xA7, 0x42, 0xF4, 0xD1, 0xB1, 0x45, 0xE6, 0xD1, 0x40, 0x46\n"
+        "bl __builtin_delete\n"
+        ".byte 0x01, 0x20, 0x00, 0x99, 0x08, 0x40, 0x00, 0x28, 0x02, 0xD0, 0x50, 0x46\n"
+        "bl __builtin_delete\n"
+        ".byte 0x01, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

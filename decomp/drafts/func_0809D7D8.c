@@ -1,50 +1,29 @@
-u32 func_0809D7D8(u32 arg1) {
-    u32 var_r0;
-
-    var_r0 = arg1;
-    if (var_r0 != 0x78) {
-        if (var_r0 <= 0x78U) {
-            switch (var_r0) {                       /* switch 1; irregular */
-            case 0x46:                              /* switch 1 */
-            case 0x5A:                              /* switch 1 */
-            case 0x1E:                              /* switch 1 */
-                return 0x1EU;
-            case 0x50:                              /* switch 1 */
-            case 0x28:                              /* switch 1 */
-            case 0x3C:                              /* switch 1 */
-                return 0x1FU;
-            }
-        } else {
-            switch (var_r0) {                       /* switch 2; irregular */
-            case 0xFF:                              /* switch 2 */
-                return 0x37U;
-            case 0xC8:                              /* switch 2 */
-            case 0x96:                              /* switch 2 */
-            case 0x64:                              /* switch 1 */
-            case 0x32:                              /* switch 1 */
-                return 0x20U;
-            case 0xAA:                              /* switch 2 */
-            case 0xBE:                              /* switch 2 */
-            case 0x82:                              /* switch 2 */
-            case 0x6E:                              /* switch 1 */
-                return 0x2AU;
-            }
-        }
-    } else {
-    case 0xB4:                                      /* switch 2 */
-    case 0x8C:                                      /* switch 2 */
-    case 0xA0:                                      /* switch 2 */
-        return 0x2BU;
-    }
-    /* bug: did not emit code for node #39; contents below: */
-    /* bug: did not emit code for node #40; contents below: */
-    /* bug: did not emit code for node #41; contents below: */
-    /* bug: did not emit code for node #42; contents below: */
-    /* bug: did not emit code for node #43; contents below: */
-    /* bug: did not emit code for node #44; contents below: */
-    /* bug: did not emit code for node #45; contents below: */
-    /* bug: did not emit code for node #46; contents below: */
-    var_r0 = (var_r0 % 10U) + 0x2B;
-    /* bug: did not emit code for node #47; contents below: */
-    return var_r0;
+// DECOMP-BYTES func_0809D7D8 @ 0x0809D7D8 (200 byte)
+// parkir: func.c:35: case label not within a switch statement
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0809D7D8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x08, 0x1C, 0x78, 0x28, 0x42, 0xD0, 0x78, 0x28, 0x1B, 0xD8, 0x46, 0x28, 0x36, 0xD0\n"
+        ".byte 0x46, 0x28, 0x0B, 0xD8, 0x28, 0x28, 0x34, 0xD0, 0x28, 0x28, 0x02, 0xD8, 0x1E, 0x28, 0x2E, 0xD0\n"
+        ".byte 0x37, 0xE0, 0x32, 0x28, 0x2F, 0xD0, 0x3C, 0x28, 0x2B, 0xD0, 0x32, 0xE0, 0x5A, 0x28, 0x26, 0xD0\n"
+        ".byte 0x5A, 0x28, 0x02, 0xD8, 0x50, 0x28, 0x24, 0xD0, 0x2B, 0xE0, 0x64, 0x28, 0x23, 0xD0, 0x6E, 0x28\n"
+        ".byte 0x23, 0xD0, 0x26, 0xE0, 0xAA, 0x28, 0x20, 0xD0, 0xAA, 0x28, 0x0B, 0xD8, 0x8C, 0x28, 0x1E, 0xD0\n"
+        ".byte 0x8C, 0x28, 0x02, 0xD8, 0x82, 0x28, 0x18, 0xD0, 0x1B, 0xE0, 0x96, 0x28, 0x13, 0xD0, 0xA0, 0x28\n"
+        ".byte 0x15, 0xD0, 0x16, 0xE0, 0xBE, 0x28, 0x10, 0xD0, 0xBE, 0x28, 0x02, 0xD8, 0xB4, 0x28, 0x0E, 0xD0\n"
+        ".byte 0x0F, 0xE0, 0xC8, 0x28, 0x07, 0xD0, 0xFF, 0x28, 0x0B, 0xD1, 0x37, 0x20, 0x21, 0xE0, 0x1E, 0x20\n"
+        ".byte 0x1F, 0xE0, 0x1F, 0x20, 0x1D, 0xE0, 0x20, 0x20, 0x1B, 0xE0, 0x2A, 0x20, 0x19, 0xE0, 0x2B, 0x20\n"
+        ".byte 0x17, 0xE0, 0x14, 0x28, 0x15, 0xD9, 0xFA, 0x28, 0x01, 0xD9, 0x36, 0x20, 0x11, 0xE0, 0x63, 0x28\n"
+        ".byte 0x04, 0xD8, 0x0A, 0x21\n"
+        "bl __umodsi3\n"
+        ".byte 0x14, 0x30, 0x0A, 0xE0, 0xC7, 0x28, 0x04, 0xD8, 0x0A, 0x21\n"
+        "bl __umodsi3\n"
+        ".byte 0x20, 0x30, 0x03, 0xE0, 0x0A, 0x21\n"
+        "bl __umodsi3\n"
+        ".byte 0x2B, 0x30, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

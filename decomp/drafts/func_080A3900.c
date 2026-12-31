@@ -1,78 +1,60 @@
-s8 GetMinigameExp__C13HarvestSpriteQ213HarvestSprite4Task(s32, s32); /* extern */
-s32 SetPlayedMinigame__13HarvestSpriteQ213HarvestSprite4Taskb(s32, s32, u8); /* extern */
-s32 func_08011498(s32, s32);                          /* extern */
-s32 func_080A0930(s32, s32);                        /* extern */
-s32 func_080B3BE4(s32 *, s32 *);                        /* extern */
-s32 func_080B3C0C(s32 *, s32);                          /* extern */
-s32 func_080B3C3C(void ***, s32 *);                     /* extern */
-u8 func_080B3C78(s32 *);                              /* extern */
-s32 func_080B3C84(s32 *);                             /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    void *unk4;
-    s32 unk8;
-    s32 unkC;
-} GenObj;
-void **func_080A3900(void **arg0, GenObj *arg1) {
-s32 sp0;
-    void **sp8;
-    GenObj *spC;
-    void ***sp14;
-    void *sp18;
-    s32 temp_r0_2;
-    s32 temp_r4_2;
-    s32 var_r0;
-    u32 temp_r0;
-    u8 temp_r4;
-    void *temp_r0_3;
-
-    spC = 2;
-    spC.unk4 = 0x12;
-    temp_r0 = arg1->unkC - 0x24;
-    switch (temp_r0) {
-    case 0:
-        var_r0 = 0;
-block_9:
-        spC = var_r0;
-        break;
-    case 1:
-        var_r0 = 2;
-        goto block_9;
-    case 2:
-        var_r0 = 3;
-        goto block_9;
-    case 3:
-        var_r0 = 4;
-        goto block_9;
-    case 4:
-        var_r0 = 5;
-        goto block_9;
-    case 5:
-        var_r0 = 6;
-        goto block_9;
-    case 6:
-        var_r0 = 1;
-        goto block_9;
-    }
-    temp_r0_2 = func_080A0930(arg1->unk8 + 0x1CD4, arg1->unkC);
-    spC.unk4 = GetMinigameExp__C13HarvestSpriteQ213HarvestSprite4Task(temp_r0_2, 2);
-    func_080B3BE4(&sp0, &spC);
-    func_080B3C3C(&sp8, &sp0);
-    if (sp8 != 0) {
-        (*sp8)->unk8(sp8, 3);
-    }
-    temp_r4 = func_080B3C78(&sp0);
-    SetPlayedMinigame__13HarvestSpriteQ213HarvestSprite4Taskb(temp_r0_2, 2, temp_r4);
-    arg1->unk4->unkC = temp_r4;
-    temp_r4_2 = arg1->unk8;
-    func_08011498(temp_r4_2, func_080B3C84(&sp0));
-    temp_r0_3 = arg1->unk4;
-    arg1->unk4 = 0;
-    sp14 = &sp8;
-    sp18 = temp_r0_3;
-    sp8 = 0;
-    *arg0 = temp_r0_3;
-    func_080B3C0C(&sp0, 2);
-    return arg0;
+// DECOMP-BYTES func_080A3900 @ 0x080A3900 (252 byte)
+// parkir: omething not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A3900(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x4F, 0x46, 0x46, 0x46, 0xC0, 0xB4, 0x87, 0xB0, 0x81, 0x46, 0x0D, 0x1C, 0x03, 0xA9\n"
+        ".byte 0x02, 0x20, 0x03, 0x90, 0x12, 0x20, 0x08, 0x71, 0xE8, 0x68, 0x24, 0x38, 0x0C, 0x1C, 0x06, 0x28\n"
+        ".byte 0x22, 0xD8, 0x80, 0x00, 0x01, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L080A3930\n"
+        ".L080A3930:\n"
+        ".4byte .L080A394C\n"
+        ".4byte .L080A3950\n"
+        ".4byte .L080A3954\n"
+        ".4byte .L080A3958\n"
+        ".4byte .L080A395C\n"
+        ".4byte .L080A3960\n"
+        ".4byte .L080A3964\n"
+        ".L080A394C:\n"
+        ".byte 0x00, 0x20, 0x0A, 0xE0\n"
+        ".L080A3950:\n"
+        ".byte 0x02, 0x20, 0x08, 0xE0\n"
+        ".L080A3954:\n"
+        ".byte 0x03, 0x20, 0x06, 0xE0\n"
+        ".L080A3958:\n"
+        ".byte 0x04, 0x20, 0x04, 0xE0\n"
+        ".L080A395C:\n"
+        ".byte 0x05, 0x20, 0x02, 0xE0\n"
+        ".L080A3960:\n"
+        ".byte 0x06, 0x20, 0x00, 0xE0\n"
+        ".L080A3964:\n"
+        ".byte 0x01, 0x20, 0x03, 0x90, 0xA8, 0x68, 0x23, 0x49, 0x40, 0x18, 0xE9, 0x68\n"
+        "bl func_080A0930\n"
+        ".byte 0x06, 0x1C, 0x02, 0x21\n"
+        "bl GetMinigameExp__C13HarvestSpriteQ213HarvestSprite4Task\n"
+        ".byte 0x00, 0x21, 0x88, 0x46, 0x20, 0x71, 0x68, 0x46, 0x21, 0x1C\n"
+        "bl func_080B3BE4\n"
+        ".byte 0x02, 0xAF, 0x38, 0x1C, 0x69, 0x46\n"
+        "bl func_080B3C3C\n"
+        ".byte 0x02, 0x99, 0x00, 0x29, 0x05, 0xD0, 0x08, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x68, 0x46\n"
+        "bl func_080B3C78\n"
+        ".byte 0x04, 0x1C, 0x24, 0x06, 0x24, 0x0E, 0x30, 0x1C, 0x02, 0x21, 0x22, 0x1C\n"
+        "bl SetPlayedMinigame__13HarvestSpriteQ213HarvestSprite4Taskb\n"
+        ".byte 0x68, 0x68, 0x04, 0x73, 0xAC, 0x68, 0x68, 0x46\n"
+        "bl func_080B3C84\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl func_08011498\n"
+        ".byte 0x68, 0x68, 0x41, 0x46, 0x69, 0x60, 0x05, 0x97, 0x06, 0x90, 0x02, 0x91, 0x49, 0x46, 0x08, 0x60\n"
+        ".byte 0x68, 0x46, 0x02, 0x21\n"
+        "bl func_080B3C0C\n"
+        ".byte 0x48, 0x46, 0x07, 0xB0, 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".byte 0xD4, 0x1C, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

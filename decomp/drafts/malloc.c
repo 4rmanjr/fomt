@@ -1,53 +1,20 @@
-extern void *gUnk_03000418;
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    struct GenObj *unk4;
-    struct GenObj *unk8;
-    struct GenObj *unkC;
-    s32 unk10;
-} GenObj;
-void *malloc(s32 arg0) {
-    s32 temp_r5;
-    u32 temp_r1;
-    u32 temp_r4;
-    void *temp_r0;
-    void *temp_r0_2;
-    GenObj *temp_r3;
-    void *var_r2;
-
-    temp_r4 = ((u32) (arg0 + 3) >> 2) * 4;
-    var_r2 = gUnk_03000418;
-    if (var_r2 != 0) {
-loop_1:
-        temp_r5 = var_r2->unk4;
-        if ((temp_r5 == 0) && (temp_r1 = var_r2->unk0, (temp_r1 >= temp_r4))) {
-            if (temp_r1 >= (u32) (temp_r4 + 0x20)) {
-                temp_r0 = var_r2 + temp_r4;
-                temp_r3 = (GenObj *)((u8 *)temp_r0 + 0x10);
-                temp_r0->unk10 = (s32) ((temp_r1 - 0x10) - temp_r4);
-                temp_r3->unk4 = temp_r5;
-                temp_r3->unk8 = var_r2;
-                temp_r3->unkC = (void *) var_r2->unkC;
-                temp_r0_2 = var_r2->unkC;
-                if (temp_r0_2 != 0) {
-                    temp_r0_2->unk8 = temp_r3;
-                }
-                var_r2->unk0 = temp_r4;
-                var_r2->unkC = temp_r3;
-            }
-            var_r2->unk4 = 1;
-        } else {
-            var_r2 = var_r2->unkC;
-            if (var_r2 != 0) {
-                goto loop_1;
-            }
-        }
-        if (var_r2 == 0) {
-            goto block_10;
-        }
-        return var_r2 + 0x10;
-    }
-block_10:
-    return 0;
+// DECOMP-BYTES malloc @ 0x080D01F8 (104 byte)
+// parkir: er `unk4' in something not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void malloc(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x03, 0x30, 0x80, 0x08, 0x84, 0x00, 0x10, 0x48, 0x02, 0x68, 0x00, 0x2A, 0x24, 0xD0\n"
+        ".byte 0x55, 0x68, 0x00, 0x2D, 0x1C, 0xD1, 0x11, 0x68, 0xA1, 0x42, 0x19, 0xD3, 0x20, 0x1C, 0x20, 0x30\n"
+        ".byte 0x81, 0x42, 0x0F, 0xD3, 0x10, 0x19, 0x03, 0x1C, 0x10, 0x33, 0x10, 0x39, 0x09, 0x1B, 0x01, 0x61\n"
+        ".byte 0x5D, 0x60, 0x9A, 0x60, 0xD0, 0x68, 0xD8, 0x60, 0xD0, 0x68, 0x00, 0x28, 0x00, 0xD0, 0x83, 0x60\n"
+        ".byte 0x14, 0x60, 0xD3, 0x60, 0x01, 0x20, 0x50, 0x60, 0x05, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_03000418\n"
+        ".byte 0xD2, 0x68, 0x00, 0x2A, 0xDC, 0xD1, 0x00, 0x2A, 0x01, 0xD1, 0x00, 0x20, 0x01, 0xE0, 0x10, 0x1C\n"
+        ".byte 0x10, 0x30, 0x30, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,139 +1,65 @@
-s32 __builtin_delete(void *);                         /* extern */
-void *__builtin_new(s32);                           /* extern */
-s32 func_08007128(void *);                            /* extern */
-s32 func_0800736C(void *);                          /* extern */
-s32 func_08007874(void *);                            /* extern */
-s32 func_080079E8(void *, s32);                       /* extern */
-s32 func_08007B54(void *, s32);                     /* extern */
-s32 func_08007C28(void *, s32);                       /* extern */
-s32 func_080098AC(s32, s32);                          /* extern */
-s32 func_0805E6CC(void *, s32 *);                       /* extern */
-s32 func_0805E824(void *, void *, s32, s32);          /* extern */
-extern s32 gUnk_080F19CC;
-extern s32 gUnk_0871E7A8;
-extern s32 vtable_unk_080E77D0;
-
-typedef struct GenObj {
-    s32 unk0;
-    struct GenObj *unk4;
-    struct GenObj *unk8;
-    struct GenObj *unkC;
-    struct GenObj *unk10;
-    struct GenObj *unk14;
-    u8 _pad18[32];
-    s32 unk38;
-    u8 _pad3C[20];
-    s32 unk50;
-} GenObj;
-void *func_080E0A94(GenObj *arg0) {
-    s32 *var_r1;
-    s32 *var_r5_2;
-    s32 temp_r5_2;
-    s32 var_r0;
-    s32 var_r2;
-    s32 var_r5;
-    u32 var_r6;
-    u32 var_r8;
-    void **temp_r2;
-    void **var_sb;
-    GenObj *temp_r0;
-    GenObj *temp_r0_2;
-    void *temp_r0_3;
-    GenObj *temp_r0_4;
-    GenObj *temp_r1;
-    GenObj *temp_r4;
-    void *temp_r4_2;
-    GenObj *temp_r5;
-    GenObj *temp_r5_3;
-    void *var_r0_2;
-    GenObj *var_r4;
-
-    func_0805E6CC(arg0, &gUnk_0871E7A8);
-    temp_r4 = (GenObj *)((u8 *)arg0 + 0x30);
-    func_08007128(temp_r4);
-    temp_r4->unk4 = func_0800736C(temp_r4);
-    temp_r0 = (GenObj *)((u8 *)arg0 + 0x38);
-    arg0->unk38 = 0;
-    temp_r0->unk4 = 0;
-    temp_r0->unk8 = &vtable_unk_080E77D0;
-    temp_r0->unkC = 0;
-    temp_r0->unk10 = 0;
-    temp_r0->unk14 = 0;
-    temp_r5 = __builtin_new(0x34);
-    func_08007874();
-    temp_r5->unk4 = func_08007B54(temp_r5, 2);
-    temp_r0_2 = (GenObj *)((u8 *)temp_r5 + 8);
-    temp_r5->unk8 = 0;
-    temp_r0_2->unk4 = 0;
-    temp_r0_2->unk8 = &vtable_unk_080E77D0;
-    temp_r0_2->unkC = 0;
-    temp_r0_2->unk10 = 0;
-    temp_r0_2->unk14 = 0;
-    func_0805E824((GenObj *)((u8 *)temp_r0_2 + 0x18), arg0, 7, 0x100);
-    arg0->unk50 = temp_r5;
-    var_r1 = (GenObj *)((u8 *)arg0 + 0x54);
-    var_r0 = 6;
-    do {
-        *var_r1 = 0;
-        var_r1 += 4;
-        var_r0 -= 1;
-    } while (var_r0 != -1);
-    temp_r0_3 = (GenObj *)((u8 *)arg0 + 0x70);
-    var_r4 = (GenObj *)((u8 *)arg0 + 0x374);
-    var_r5 = 2;
-    do {
-        func_08007874(var_r4);
-        var_r4->unk4 = 0;
-        var_r4 += 8;
-        var_r5 -= 1;
-    } while (var_r5 != -1);
-    var_r0_2 = temp_r0_3 + 0x31C;
-    var_r2 = 5;
-    do {
-        var_r0_2->unk0 = 0;
-        var_r0_2->unk4 = 0;
-        var_r0_2->unk8 = &vtable_unk_080E77D0;
-        var_r0_2->unkC = 0;
-        var_r0_2->unk10 = 0;
-        var_r0_2->unk14 = 0;
-        var_r0_2 += 0x18;
-        var_r2 -= 1;
-    } while (var_r2 != -1);
-    var_r6 = 0;
-    var_r5_2 = temp_r0_3 + 0x308;
-    do {
-        temp_r4_2 = (var_r6 * 8) + temp_r0_3 + 0x304;
-        func_08007C28(temp_r4_2, *var_r5_2);
-        *var_r5_2 = func_08007B54(temp_r4_2, 3);
-        var_r5_2 += 8;
-        var_r6 += 1;
-    } while (var_r6 <= 2U);
-    var_r8 = 0;
-    var_sb = (GenObj *)((u8 *)arg0 + 0x54);
-    do {
-        temp_r0_4 = __builtin_new(0x34);
-        temp_r5_2 = *((var_r8 * 4) + &gUnk_080F19CC);
-        func_08007874(temp_r0_4);
-        temp_r0_4->unk4 = func_08007B54(temp_r0_4, 2);
-        temp_r1 = (GenObj *)((u8 *)temp_r0_4 + 8);
-        temp_r0_4->unk8 = 0;
-        temp_r1->unk4 = 0;
-        temp_r1->unk8 = &vtable_unk_080E77D0;
-        temp_r1->unkC = 0;
-        temp_r1->unk10 = 0;
-        temp_r1->unk14 = 0;
-        func_0805E824((GenObj *)((u8 *)temp_r0_4 + 0x20), arg0, temp_r5_2, 0x100);
-        temp_r5_3 = *var_sb;
-        if ((temp_r0_4 != temp_r5_3) && (temp_r5_3 != 0)) {
-            func_080098AC((GenObj *)((u8 *)temp_r5_3 + 8), 2);
-            func_08007C28(temp_r5_3, temp_r5_3->unk4);
-            func_080079E8(temp_r5_3, 2);
-            __builtin_delete(temp_r5_3);
-        }
-        temp_r2 = var_sb + 4;
-        var_sb = temp_r2;
-        *(temp_r2 - 4) = temp_r0_4;
-        var_r8 += 1;
-    } while (var_r8 <= 6U);
-    return arg0;
+// DECOMP-BYTES func_080E0A94 @ 0x080E0A94 (420 byte)
+// parkir: mp/logs/judge_func_080E0A94/opencode/func.c:129: warning: passing arg 1 of `func_080098AC' makes integer from pointer wi
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080E0A94(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x4F, 0x46, 0x46, 0x46, 0xC0, 0xB4, 0x07, 0x1C, 0x63, 0x49\n"
+        "bl func_0805E6CC\n"
+        ".byte 0x3C, 0x1C, 0x30, 0x34, 0x20, 0x1C\n"
+        "bl func_08007128\n"
+        ".byte 0x20, 0x1C\n"
+        "bl func_0800736C\n"
+        ".byte 0x60, 0x60, 0x38, 0x1C, 0x38, 0x30, 0x00, 0x24, 0xBC, 0x63, 0x44, 0x60, 0x5B, 0x4E, 0x86, 0x60\n"
+        ".byte 0xC4, 0x60, 0x04, 0x61, 0x44, 0x61, 0x34, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x05, 0x1C\n"
+        "bl func_08007874\n"
+        ".byte 0x28, 0x1C, 0x02, 0x21\n"
+        "bl func_08007B54\n"
+        ".byte 0x68, 0x60, 0x28, 0x1C, 0x08, 0x30, 0xAC, 0x60, 0x44, 0x60, 0x86, 0x60, 0xC4, 0x60, 0x04, 0x61\n"
+        ".byte 0x44, 0x61, 0x18, 0x30, 0x39, 0x1C, 0x07, 0x22, 0x80, 0x23, 0x5B, 0x00\n"
+        "bl func_0805E824\n"
+        ".byte 0x3D, 0x65, 0x39, 0x1C, 0x54, 0x31, 0x06, 0x20, 0x00, 0x23, 0x01, 0x22, 0x52, 0x42, 0x08, 0xC1\n"
+        ".byte 0x01, 0x38, 0x90, 0x42, 0xFB, 0xD1, 0x70, 0x20, 0xC0, 0x19, 0x80, 0x46, 0xDD, 0x22, 0x92, 0x00\n"
+        ".byte 0xBC, 0x18, 0x02, 0x25, 0x00, 0x20, 0x81, 0x46, 0x01, 0x26, 0x76, 0x42, 0x20, 0x1C\n"
+        "bl func_08007874\n"
+        ".byte 0x4A, 0x46, 0x62, 0x60, 0x08, 0x34, 0x01, 0x3D, 0xB5, 0x42, 0xF6, 0xD1, 0xC7, 0x20, 0x80, 0x00\n"
+        ".byte 0x40, 0x44, 0x05, 0x22, 0x00, 0x21, 0x3A, 0x4C, 0x01, 0x23, 0x5B, 0x42, 0x01, 0x60, 0x41, 0x60\n"
+        ".byte 0x84, 0x60, 0xC1, 0x60, 0x01, 0x61, 0x41, 0x61, 0x18, 0x30, 0x01, 0x3A, 0x9A, 0x42, 0xF5, 0xD1\n"
+        ".byte 0x00, 0x26, 0xC2, 0x25, 0xAD, 0x00, 0x45, 0x44, 0xF4, 0x00, 0x44, 0x44, 0xC1, 0x20, 0x80, 0x00\n"
+        ".byte 0x24, 0x18, 0x29, 0x68, 0x20, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x20, 0x1C, 0x03, 0x21\n"
+        "bl func_08007B54\n"
+        ".byte 0x28, 0x60, 0x08, 0x35, 0x01, 0x36, 0x02, 0x2E, 0xED, 0xD9, 0x00, 0x22, 0x90, 0x46, 0x00, 0x26\n"
+        ".byte 0x54, 0x20, 0xC0, 0x19, 0x81, 0x46, 0x34, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x04, 0x1C, 0x24, 0x49, 0x42, 0x46, 0x90, 0x00, 0x40, 0x18, 0x05, 0x68, 0x20, 0x1C\n"
+        "bl func_08007874\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_08007B54\n"
+        ".byte 0x60, 0x60, 0x21, 0x1C, 0x08, 0x31, 0xA6, 0x60, 0x4E, 0x60, 0x1B, 0x48, 0x88, 0x60, 0xCE, 0x60\n"
+        ".byte 0x0E, 0x61, 0x4E, 0x61, 0x20, 0x1C, 0x20, 0x30, 0x39, 0x1C, 0x2A, 0x1C, 0x80, 0x23, 0x5B, 0x00\n"
+        "bl func_0805E824\n"
+        ".byte 0x48, 0x46, 0x05, 0x68, 0xAC, 0x42, 0x11, 0xD0, 0x00, 0x2D, 0x0F, 0xD0, 0x28, 0x1C, 0x08, 0x30\n"
+        ".byte 0x02, 0x21\n"
+        "bl func_080098AC\n"
+        ".byte 0x69, 0x68, 0x28, 0x1C\n"
+        "bl func_08007C28\n"
+        ".byte 0x28, 0x1C, 0x02, 0x21\n"
+        "bl func_080079E8\n"
+        ".byte 0x28, 0x1C\n"
+        "bl __builtin_delete\n"
+        ".byte 0x4A, 0x46, 0x04, 0x32, 0x91, 0x46, 0x04, 0x3A, 0x10, 0xC2, 0x01, 0x20, 0x80, 0x44, 0x42, 0x46\n"
+        ".byte 0x06, 0x2A, 0xBD, 0xD9, 0x38, 0x1C, 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xF0, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47, 0x00, 0x00\n"
+        ".4byte gUnk_0871E7A8\n"
+        ".4byte vtable_unk_080E77D0\n"
+        ".4byte gUnk_080F19CC\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

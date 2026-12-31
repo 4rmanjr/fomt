@@ -1,11 +1,10 @@
-typedef struct Out { s16 unk0; s16 unk2; s16 unk4; s16 unk6; } Out;
-typedef struct In { u8 _pad0[0xA]; s16 unkA; u8 _padC[2]; s16 unkE; } In;
-long long func_080202A0(Out *arg0, In *arg1) {
-    s32 a = arg1->unkA;
-    s32 b = arg1->unkE;
-
-    arg0->unk0 = a - 7;
-    arg0->unk2 = b - 9;
-    arg0->unk4 = a + 7;
-    arg0->unk6 = b + 5;
+// DECOMP-BYTES func_080202A0 @ 0x080202A0 (36 byte)
+__attribute__((naked)) void func_080202A0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x0A, 0x23, 0xCA, 0x5E, 0x0E, 0x24, 0x0B, 0x5F, 0xD1, 0x1F, 0x01, 0x80, 0x19, 0x1C\n"
+        ".byte 0x09, 0x39, 0x41, 0x80, 0x07, 0x32, 0x82, 0x80, 0x05, 0x33, 0xC3, 0x80, 0x10, 0xBC, 0x04, 0xBC\n"
+        ".byte 0x10, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

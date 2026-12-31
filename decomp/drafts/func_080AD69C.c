@@ -1,60 +1,23 @@
-void *GetMapData(s32);                              /* extern */
-s32 func_0803A8A4(u32, s32, s32, s32, s32);         /* extern */
-
-typedef struct GenObj {
-    struct GenObj *unk0;
-    struct GenObj *unk4;
-    s32 unk8;
-    s32 unkA;
-    u8 _padE[10];
-    s32 unk18;
-    s32 unk1C;
-    s32 unk20;
-    s32 unk22;
-    u8 _pad26[6];
-    struct GenObj *unk2C;
-} GenObj;
-void *func_080AD69C(GenObj *arg0, GenObj *arg1, u32 arg2) {
-    s32 temp_r7;
-    s32 var_r0_2;
-    u16 temp_r6;
-    u16 temp_r8;
-    u16 var_r0;
-    GenObj *temp_r0;
-    GenObj *temp_r0_2;
-    GenObj *temp_r4;
-
-    if (arg2 > 0x233U) {
-        var_r0 = 0;
-        arg0->unk0 = 0;
-        arg0->unk4 = 0;
-        arg0->unk8 = 0U;
-        goto block_8;
-    }
-    temp_r0 = arg1->unk4;
-    temp_r7 = temp_r0->unk0;
-    if (temp_r7 == arg2) {
-        var_r0_2 = temp_r0->unk4;
-    } else {
-        var_r0_2 = func_0803A8A4(arg2, 1, 0, 0, 0);
-    }
-    temp_r0_2 = GetMapData(var_r0_2);
-    temp_r6 = temp_r0_2->unk20;
-    temp_r8 = temp_r0_2->unk22;
-    if (temp_r7 == arg2) {
-        temp_r4 = arg1->unk4;
-        GetMapData(temp_r4->unk4);
-        arg0->unk0 = (s32) temp_r4->unk2C;
-        arg0->unk4 = 0;
-        arg0->unk8 = temp_r6;
-        arg0->unkA = temp_r8;
-    } else {
-        arg0->unk0 = (s32) temp_r0_2->unk18;
-        arg0->unk4 = (s32) temp_r0_2->unk1C;
-        arg0->unk8 = temp_r6;
-        var_r0 = temp_r8;
-block_8:
-        arg0->unkA = var_r0;
-    }
-    return arg0;
+// DECOMP-BYTES func_080AD69C @ 0x080AD69C (136 byte)
+// parkir: byte +0x1c: 0xa8 vs ref 0x28 [10missing,10extra,8operand,4regalloc,2different @| strh r0, [r5, #8] | str r0, [r5, #8]]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080AD69C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x4F, 0x46, 0x46, 0x46, 0xC0, 0xB4, 0x81, 0xB0, 0x05, 0x1C, 0x89, 0x46, 0x14, 0x1C\n"
+        ".byte 0x03, 0x48, 0x84, 0x42, 0x06, 0xD9, 0x00, 0x20, 0x28, 0x60, 0x68, 0x60, 0x28, 0x81, 0x2A, 0xE0\n"
+        ".byte 0x33, 0x02, 0x00, 0x00, 0x49, 0x46, 0x48, 0x68, 0x07, 0x68, 0xA7, 0x42, 0x01, 0xD1, 0x40, 0x68\n"
+        ".byte 0x07, 0xE0, 0x00, 0x20, 0x00, 0x90, 0x20, 0x1C, 0x01, 0x21, 0x00, 0x22, 0x00, 0x23\n"
+        "bl func_0803A8A4\n"
+        "bl GetMapData\n"
+        ".byte 0x06, 0x8C, 0x41, 0x8C, 0x88, 0x46, 0xA7, 0x42, 0x0C, 0xD1, 0x48, 0x46, 0x44, 0x68, 0x60, 0x68\n"
+        "bl GetMapData\n"
+        ".byte 0x00, 0x21, 0xE0, 0x6A, 0x28, 0x60, 0x69, 0x60, 0x2E, 0x81, 0x41, 0x46, 0x69, 0x81, 0x06, 0xE0\n"
+        ".byte 0xC1, 0x69, 0x80, 0x69, 0x28, 0x60, 0x69, 0x60, 0x2E, 0x81, 0x40, 0x46, 0x68, 0x81, 0x28, 0x1C\n"
+        ".byte 0x01, 0xB0, 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

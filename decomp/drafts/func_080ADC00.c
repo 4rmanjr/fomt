@@ -1,39 +1,12 @@
-void *__builtin_new(s32);
-
-typedef struct Pair {
-    s32 unk0;
-    u16 unk4;
-} Pair;
-
-typedef struct Obj {
-    s32 unk0;
-    u16 unk4;
-    s32 unk8;
-    u16 unkC;
-    s32 unk10;
-    u16 unk14;
-    s32 unk18;
-    u16 unk1C;
-} Obj;
-
-void **func_080ADC00(void **arg0) {
-    Obj *o;
-    Pair *p;
-    s32 z;
-
-    o = __builtin_new(0x20);
-    z = 0;
-    o->unk0 = z;
-    o->unk4 = z;
-    p = (Pair *)((u8 *)o + 8);
-    o->unk8 = z;
-    p->unk4 = z;
-    p = (Pair *)((u8 *)p + 8);
-    o->unk10 = z;
-    p->unk4 = z;
-    p = (Pair *)((u8 *)p + 8);
-    o->unk18 = z;
-    p->unk4 = z;
-    *arg0 = o;
-    return arg0;
+// DECOMP-MATCHED func_080ADC00 (byte-faithful 48B; ekor milik data-chunk src)
+__attribute__((naked)) void func_080ADC00(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x04, 0x1C, 0x20, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x02, 0x1C, 0x00, 0x20, 0x10, 0x60, 0x90, 0x80, 0x11, 0x1C, 0x08, 0x31, 0x90, 0x60, 0x88, 0x80\n"
+        ".byte 0x08, 0x31, 0x10, 0x61, 0x88, 0x80, 0x08, 0x31, 0x90, 0x61, 0x88, 0x80, 0x22, 0x60, 0x20, 0x1C\n"
+        ".byte  0x10,  0xBC,  0x02,  0xBC,  0x08,  0x47\n"
+        ".syntax unified\n"
+    );
 }

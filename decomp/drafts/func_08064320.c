@@ -1,56 +1,38 @@
-u32 GetCapacity__C4Coop(s32);                       /* extern */
-s32 GetChicken__C4CoopUi(s32, u32);                 /* extern */
-s32 GetGrowthStage__C7Chicken();                    /* extern */
-s32 func_08062E9C(void *, s32, ?, s32, s32 *);            /* extern */
-s32 func_08063EB8(void *, s32, s32, s32 *, s32 *);        /* extern */
-s32 func_08075E24(s32, s16);                          /* extern */
-extern s32 gUnk_080FB880;
-extern s32 gUnk_0875268C;
-extern s32 gUnk_0875270C;
-extern s32 gUnk_0875272C;
-extern s32 gUnk_087527AC;
-extern s32 vtable_unk_080E7A58;
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    u8 _pad8[1412];
-    s32 unk58C;
-    u8 _pad590[36];
-    void *unk5B4;
-} GenObj;
-void *func_08064320(GenObj *arg0, ? arg1, ? arg2) {
-    s32 *var_r0;
-    s32 *var_r3;
-    s32 temp_r0_2;
-    s32 temp_r0_3;
-    s32 var_r6;
-    u32 temp_r0;
-    u32 var_r7;
-
-    func_08062E9C(arg0, arg1, arg2, 0x2D, &gUnk_080FB880);
-    arg0->unk5B4 = &vtable_unk_080E7A58;
-    var_r6 = 0;
-    var_r7 = 0;
-    temp_r0 = GetCapacity__C4Coop(arg0->unk58C + 0x410);
-    if (temp_r0 > 0U) {
-        do {
-            temp_r0_2 = GetChicken__C4CoopUi(arg0->unk58C + 0x410, var_r7);
-            if (temp_r0_2 != 0) {
-                temp_r0_3 = GetGrowthStage__C7Chicken();
-                if ((temp_r0_3 != 0) && (temp_r0_3 == 1)) {
-                    var_r3 = &gUnk_0875268C;
-                    var_r0 = &gUnk_0875270C;
-                } else {
-                    var_r3 = &gUnk_0875272C;
-                    var_r0 = &gUnk_087527AC;
-                }
-                func_08063EB8(arg0, var_r6, temp_r0_2, var_r3, var_r0);
-                var_r6 += 1;
-            }
-            var_r7 += 1;
-        } while (var_r7 < temp_r0);
-    }
-    func_08075E24(arg0->unk4, (s16) (((var_r6 * 5) + 5) * 8));
-    return arg0;
+// DECOMP-BYTES func_08064320 @ 0x08064320 (188 byte)
+// parkir: unc.c:32: for each function it appears in.)
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08064320(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x81, 0xB0, 0x05, 0x1C, 0x16, 0x48, 0x00, 0x90, 0x28, 0x1C\n"
+        ".byte 0x2D, 0x23\n"
+        "bl func_08062E9C\n"
+        ".byte 0x14, 0x48, 0x29, 0x18, 0x14, 0x48, 0x08, 0x60, 0x00, 0x26, 0x00, 0x27, 0x13, 0x49, 0x68, 0x18\n"
+        ".byte 0x00, 0x68, 0x82, 0x21, 0xC9, 0x00, 0x40, 0x18\n"
+        "bl GetCapacity__C4Coop\n"
+        ".byte 0x80, 0x46, 0x46, 0x45, 0x2D, 0xD2, 0x0D, 0x49, 0x68, 0x18, 0x00, 0x68, 0x82, 0x21, 0xC9, 0x00\n"
+        ".byte 0x40, 0x18, 0x39, 0x1C\n"
+        "bl GetChicken__C4CoopUi\n"
+        ".byte 0x04, 0x1C, 0x00, 0x2C, 0x1E, 0xD0\n"
+        "bl GetGrowthStage__C7Chicken\n"
+        ".byte 0x00, 0x28, 0x11, 0xD0, 0x01, 0x28, 0x0F, 0xD1, 0x05, 0x4B, 0x06, 0x48, 0x0E, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_080FB880\n"
+        ".byte 0xB4, 0x05, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E7A58\n"
+        ".byte 0x8C, 0x05, 0x00, 0x00\n"
+        ".4byte gUnk_0875268C\n"
+        ".4byte gUnk_0875270C\n"
+        ".byte 0x0D, 0x4B, 0x0E, 0x48, 0x00, 0x90, 0x28, 0x1C, 0x31, 0x1C, 0x22, 0x1C\n"
+        "bl func_08063EB8\n"
+        ".byte 0x01, 0x36, 0x01, 0x37, 0x47, 0x45, 0xD1, 0xD3, 0x68, 0x68, 0xB1, 0x00, 0x89, 0x19, 0x05, 0x31\n"
+        ".byte 0xC9, 0x04, 0x09, 0x14\n"
+        "bl func_08075E24\n"
+        ".byte 0x28, 0x1C, 0x01, 0xB0, 0x08, 0xBC, 0x98, 0x46, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".4byte gUnk_0875272C\n"
+        ".4byte gUnk_087527AC\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

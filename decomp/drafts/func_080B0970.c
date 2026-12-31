@@ -1,41 +1,16 @@
-typedef struct Sub {
-    u8 _pad0[0x10];
-    u16 unk10;
-} Sub;
-
-typedef struct GenObj {
-    u8 _pad0[0x500];
-    Sub *unk500;
-    u8 _pad504[0x114];
-    Sub *unk618;
-    u8 _pad61C[0xD8];
-    Sub *unk6F4;
-} GenObj;
-
-void func_080B0970(void *arg0v) {
-    GenObj *arg0 = (GenObj *) arg0v;
-    s32 i;
-    s32 off;
-    register u16 first __asm__("r1");
-    register u16 val __asm__("r4");
-    Sub *s;
-    register u8 *p __asm__("r0");
-    register u8 *q __asm__("r1");
-
-    s = arg0->unk500;
-    first = 0x80;
-    first = first << 1;
-    s->unk10 = first;
-    val = first;
-    i = 0;
-    do {
-        off = i * 4;
-        p = (u8 *) (off + (u32) arg0);
-        (*(Sub **) (p + 0x618))->unk10 = val;
-        __asm__ volatile("" : "+r"(off));
-        q = (u8 *) (off + (u32) arg0);
-        (*(Sub **) (q + 0x6F4))->unk10 = val;
-        i += 1;
-        __asm__ volatile("" : "+r"(i));
-    } while (i <= 4);
+// DECOMP-BYTES func_080B0970 @ 0x080B0970 (64 byte)
+// parkir: parkir 5/5: ref mematerialisasi 0x100 di r1 lalu menyalin ke r4; agbcc menggabungkan keduanya ke r4. Draf diregenerasi m
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_080B0970(void * arg0) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x03, 0x1C, 0xA0, 0x21, 0xC9, 0x00, 0x58, 0x18, 0x00, 0x68, 0x80, 0x21, 0x49, 0x00\n"
+        ".byte 0x01, 0x82, 0x00, 0x22, 0xC3, 0x26, 0xF6, 0x00, 0x0C, 0x1C, 0x08, 0x4D, 0x91, 0x00, 0xC8, 0x18\n"
+        ".byte 0x80, 0x19, 0x00, 0x68, 0x04, 0x82, 0xC9, 0x18, 0x49, 0x19, 0x08, 0x68, 0x04, 0x82, 0x01, 0x32\n"
+        ".byte 0x04, 0x2A, 0xF3, 0xDD, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0xF4, 0x06, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

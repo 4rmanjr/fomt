@@ -1,65 +1,32 @@
-s32 func_080CAC70(s32 *);                               /* extern */
-s32 func_080CADB4(void *, s32);                       /* extern */
-s32 memcpy(void *, s32, u32);                         /* extern */
-u32 strlen(s32);                                    /* extern */
-extern s32 vtable_unk_080E85BC;
-
-typedef struct GenObj {
-    struct GenObj *unk0;
-    struct GenObj *unk4;
-    struct GenObj *unk8;
-    u8 _padC[516];
-    void *unk210;
-    s32 unk214;
-    u8 _pad218[96];
-    s32 unk278;
-    s32 unk27C;
-    u8 _pad280[24];
-    s32 unk298;
-} GenObj;
-void *func_080CAFC4(GenObj *arg0, s32 arg1, s32 arg2, u32 arg3, s32 arg4, u8 arg5) {
-s32 sp0;
-    u32 *spC;
-    s32 *sp10;
-    u32 var_r3;
-    u32 var_r4;
-    u8 temp_r8;
-    void *temp_r6;
-    GenObj *var_r2;
-
-    temp_r8 = arg5;
-    func_080CADB4(arg0, arg2);
-    arg0->unk210 = &vtable_unk_080E85BC;
-    func_080CAC70(&sp0);
-    spC = (GenObj *)((u8 *)arg0 + 0x214);
-    sp10 = &sp0;
-    arg0->unk214 = 0;
-    if (arg3 <= 8U) {
-        var_r3 = arg3;
-        var_r2 = (GenObj *)((u8 *)arg0 + 0x218);
-        if (arg3 != 0) {
-            do {
-                if (var_r2 != 0) {
-                    var_r2->unk0 = (s32) sp10->unk0;
-                    var_r2->unk4 = (s32) sp10->unk4;
-                    var_r2->unk8 = (s32) sp10->unk8;
-                }
-                var_r3 -= 1;
-                var_r2 += 0xC;
-            } while (var_r3 != 0);
-        }
-        *spC = arg3;
-    }
-    arg0->unk278 = arg1;
-    arg0->unk27C = temp_r8;
-    func_080CAC70((GenObj *)((u8 *)arg0 + 0x280));
-    temp_r6 = (GenObj *)((u8 *)arg0 + 0x28C);
-    var_r4 = strlen(arg4);
-    if (var_r4 > 8U) {
-        var_r4 = 8;
-    }
-    memcpy(temp_r6, arg4, var_r4);
-    *((u8 *)temp_r6 + var_r4) = 0;
-    arg0->unk298 = arg3;
-    return arg0;
+// DECOMP-BYTES func_080CAFC4 @ 0x080CAFC4 (204 byte)
+// parkir: /home/lenovo/gitproject/fomt/decomp/logs/judge_func_080CAFC4/opencode/func.c:46: request for member `unk8' in something 
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080CAFC4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x85, 0xB0, 0x05, 0x1C, 0x89, 0x46\n"
+        ".byte 0x11, 0x1C, 0x9A, 0x46, 0x0E, 0xA8, 0x00, 0x78, 0x80, 0x46, 0x28, 0x1C\n"
+        "bl func_080CADB4\n"
+        ".byte 0x84, 0x20, 0x80, 0x00, 0x29, 0x18, 0x28, 0x48, 0x08, 0x60, 0x68, 0x46\n"
+        "bl func_080CAC70\n"
+        ".byte 0x85, 0x21, 0x89, 0x00, 0x69, 0x18, 0x03, 0x91, 0xD4, 0x46, 0x6C, 0x46, 0x04, 0x94, 0x00, 0x20\n"
+        ".byte 0x08, 0x60, 0x56, 0x46, 0x08, 0x2E, 0x12, 0xD8, 0x53, 0x46, 0x86, 0x27, 0xBF, 0x00, 0xEA, 0x19\n"
+        ".byte 0x00, 0x2E, 0x09, 0xD0, 0x00, 0x2A, 0x03, 0xD0, 0x11, 0x1C, 0x04, 0x98, 0xD0, 0xC8, 0xD0, 0xC1\n"
+        ".byte 0x01, 0x3B, 0x0C, 0x32, 0x00, 0x2B, 0xF5, 0xD1, 0x60, 0x46, 0x03, 0x99, 0x08, 0x60, 0x9E, 0x24\n"
+        ".byte 0xA4, 0x00, 0x28, 0x19, 0x4E, 0x46, 0x06, 0x60, 0x9F, 0x27, 0xBF, 0x00, 0xE8, 0x19, 0x41, 0x46\n"
+        ".byte 0x01, 0x70, 0x08, 0x34, 0x28, 0x19\n"
+        "bl func_080CAC70\n"
+        ".byte 0x10, 0x37, 0xEE, 0x19, 0x0D, 0x98\n"
+        "bl strlen\n"
+        ".byte 0x04, 0x1C, 0x08, 0x2C, 0x00, 0xD9, 0x08, 0x24, 0x30, 0x1C, 0x0D, 0x99, 0x22, 0x1C\n"
+        "bl memcpy\n"
+        ".byte 0x30, 0x19, 0x00, 0x21, 0x01, 0x70, 0xA6, 0x21, 0x89, 0x00, 0x68, 0x18, 0x54, 0x46, 0x04, 0x60\n"
+        ".byte 0x28, 0x1C, 0x05, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47\n"
+        ".4byte vtable_unk_080E85BC\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

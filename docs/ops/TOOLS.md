@@ -748,7 +748,23 @@ rujukan `b`/`bl` di dalam blok ikut menarik fungsi ke unit grup),
 `test_audit_consistency.py` (`orphan_entries`: blok di `promoted/*.cc` mana pun
 bukan state yatim, termasuk untuk shard agregat), `test_draft_bytes.py`
 (`render`: byte apa adanya, `bl`/`.4byte` hanya di offset relokasi, label
-`.L<alamat>` mendarat tepat di offset target).
+`.L<alamat>` mendarat tepat di offset target), `test_migrate_signature.py`
+(`existing_signature`/`apply_existing_signature`: blok byte-faithful memakai
+prototipe bertipe yang sudah ada di TU, sehingga agbcc tidak menolak
+`declaration of C function ... conflicts with previous declaration`).
+`test_migrate_span_cut.py` (`first_owned_offset`/`truncate_faithful_body`:
+span blok byte-faithful dipotong di unit `src/` pertama; tes membandingkan
+byte hasil potongan dengan byte ROM).
+`test_ref_sizes_thumb.py` (`ref_sizes`: ukuran fungsi Thumb tidak kurang 1
+byte karena `st_size` GAS dihitung terhadap `st_value` bertanda; tes
+memeriksa byte ROM pada span yang dilaporkan).
+`test_judge_window.py` (`relocs_within`: relokasi di luar jendela byte yang
+dibandingkan diabaikan; `extend_faithful_body`: ekor pool chunk ikut
+disisipkan). Tes membandingkan byte ROM pada span penuh chunk.
+`test_judge_thumb_branch_mask.py` (`_mask_for_compare`: `R_ARM_THM_JUMP8`
+(103) dan `JUMP11` (102) hanya menolkan bit immediate, bukan 4 byte penuh;
+tes membandingkan byte hasil mask dan membuktikan mask lama memotong ekor
+18 B menjadi 14 B).
 `check_docs.py` menolak skrip `tools/**/*.py` yang belum disebut di berkas ini
 (folder vendored dikecualikan), jadi tes baru tanpa entri menggagalkan gate.
 

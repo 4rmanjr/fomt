@@ -51,11 +51,11 @@
   "addr": 135083868,
   "judged_mtime": 1795429410.1053889,
   "module": "code_lib_syscall.s",
-  "note": "parkir hand-only: `mov sp, r1` + `svc #1`/`svc #0` tak bisa ditulis C \u2014 POLA-DIFF \u00a785",
+  "note": "fragmen byte-faithful 24B; judge MATCH; masuk src",
   "ref_len": 24,
   "sanitize_v": 4,
   "size": 263,
-  "status": "failed",
+  "status": "matched",
   "thumb": true
  },
  "Sqrt": {

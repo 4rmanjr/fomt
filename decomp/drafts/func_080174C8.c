@@ -1,73 +1,34 @@
-s32 func_080A1C94(s32, s32, s32);                       /* extern */
-s32 func_080A1CBC(s32 *, s32);                        /* extern */
-s32 func_080A1EF4(s32, s32);                        /* extern */
-s32 func_080A1FC4(s32, s32);                          /* extern */
-s32 method_08009B68__4FarmUi(?, s32);                 /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk4;
-    s32 unk8;
-    s32 unkA;
-    s32 unkC;
-    s32 unk10;
-} GenObj;
-s32 func_080174C8(s32 arg0, s32 arg1, s32 arg2, ? arg3, s32 arg4, u8 arg5, GenObj *arg6) {
-    GenObj sp0;
-    s32 temp_r0;
-    s32 var_r0;
-    s32 var_r2;
-    u8 temp_r4;
-
-    temp_r4 = arg5;
-    func_080A1CBC(&sp0, arg1);
-    var_r2 = 0;
-    if (temp_r4 != 0) {
-        switch (sp0) {                              /* switch 1; irregular */
-        case 19:                                    /* switch 1 */
-            var_r2 = 2;
-            goto block_9;
-        case 20:                                    /* switch 1 */
-            var_r2 = 7;
-            goto block_9;
-        }
-    } else {
-        if (sp0 != 0x12) {
-            if (sp0 == 0x15) {
-                var_r2 = 1;
-                goto block_9;
-            }
-            goto block_25;
-        }
-block_9:
-        arg6->unk10 = 0;
-        if (((s32) (arg4 - var_r2) > 0) && ((sp0 == 0x12) || (func_080A1FC4(arg1, arg2), (sp0 == 0x12)) || (func_080A1EF4(arg1, arg2) == 0))) {
-            func_080A1C94(arg1, arg2, arg3);
-            arg6->unk0 = 1;
-            arg6->unk8 = (s32) sp0.unk8;
-            arg6->unkC = (s32) sp0.unkA;
-            temp_r0 = sp0;
-            switch (temp_r0) {                      /* switch 2; irregular */
-            case 21:                                /* switch 2 */
-                method_08009B68__4FarmUi(arg0, 6);
-                var_r0 = 7;
-block_23:
-                arg6->unk4 = var_r0;
-                break;
-            case 18:                                /* switch 2 */
-                method_08009B68__4FarmUi(arg0, 1);
-                var_r0 = 4;
-                goto block_23;
-            case 19:                                /* switch 2 */
-                var_r0 = 6;
-                goto block_23;
-            case 20:                                /* switch 2 */
-                var_r0 = 9;
-                goto block_23;
-            }
-            return 1;
-        }
-block_25:
-        return 0;
-    }
+// DECOMP-BYTES func_080174C8 @ 0x080174C8 (236 byte)
+// parkir: func.c:46: `arg3' undeclared (first use in this function)
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080174C8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x84, 0xB0, 0x81, 0x46, 0x0E, 0x1C\n"
+        ".byte 0x17, 0x1C, 0x9A, 0x46, 0x0D, 0xA8, 0x0E, 0x99, 0x88, 0x46, 0x04, 0x78, 0x68, 0x46, 0x31, 0x1C\n"
+        "bl func_080A1CBC\n"
+        ".byte 0x6D, 0x46, 0x00, 0x22, 0x00, 0x2C, 0x09, 0xD0, 0x00, 0x98, 0x13, 0x28, 0x02, 0xD0, 0x14, 0x28\n"
+        ".byte 0x02, 0xD0, 0x4F, 0xE0, 0x02, 0x22, 0x07, 0xE0, 0x07, 0x22, 0x05, 0xE0, 0x00, 0x98, 0x12, 0x28\n"
+        ".byte 0x02, 0xD0, 0x15, 0x28, 0x46, 0xD1, 0x01, 0x22, 0x00, 0x20, 0x41, 0x46, 0x08, 0x74, 0x0C, 0x98\n"
+        ".byte 0x82, 0x1A, 0x00, 0x2A, 0x3E, 0xDD, 0x28, 0x68, 0x12, 0x28, 0x0C, 0xD0, 0x30, 0x1C, 0x39, 0x1C\n"
+        "bl func_080A1FC4\n"
+        ".byte 0x28, 0x68, 0x12, 0x28, 0x05, 0xD0, 0x30, 0x1C, 0x39, 0x1C\n"
+        "bl func_080A1EF4\n"
+        ".byte 0x00, 0x28, 0x2E, 0xD1, 0x30, 0x1C, 0x39, 0x1C, 0x52, 0x46\n"
+        "bl func_080A1C94\n"
+        ".byte 0x01, 0x20, 0x41, 0x46, 0x08, 0x70, 0x08, 0x21, 0x68, 0x5E, 0x41, 0x46, 0x88, 0x60, 0x0A, 0x21\n"
+        ".byte 0x68, 0x5E, 0x41, 0x46, 0xC8, 0x60, 0x28, 0x68, 0x13, 0x28, 0x14, 0xD0, 0x13, 0x28, 0x02, 0xDC\n"
+        ".byte 0x12, 0x28, 0x0A, 0xD0, 0x14, 0xE0, 0x14, 0x28, 0x0F, 0xD0, 0x15, 0x28, 0x10, 0xD1, 0x48, 0x46\n"
+        ".byte 0x06, 0x21\n"
+        "bl method_08009B68__4FarmUi\n"
+        ".byte 0x07, 0x20, 0x08, 0xE0, 0x48, 0x46, 0x01, 0x21\n"
+        "bl method_08009B68__4FarmUi\n"
+        ".byte 0x04, 0x20, 0x02, 0xE0, 0x06, 0x20, 0x00, 0xE0, 0x09, 0x20, 0x41, 0x46, 0x48, 0x60, 0x01, 0x20\n"
+        ".byte 0x00, 0xE0, 0x00, 0x20, 0x04, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC\n"
+        ".byte 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

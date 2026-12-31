@@ -28,7 +28,7 @@
   "module": "sram_proxy_2.s",
   "note": "",
   "promoted_to": "decomp/promoted/sram_proxy_2.cc",
-  "ref_len": 63,
+  "ref_len": 64,
   "sanitize_v": 5,
   "size": 669,
   "status": "promoted",

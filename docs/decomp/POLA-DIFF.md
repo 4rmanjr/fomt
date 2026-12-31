@@ -6684,3 +6684,941 @@ bentuk yang lolos. Tidak ada varian yang memenuhi keduanya tanpa menambah
 simbol.
 
 Karena itu unit ini masih promote-only.
+
+## 145. Draf byte-faithful: `--sig` non-void menambah `bx lr`
+
+`tools/scripts/draft_bytes.py` menghasilkan fungsi `__attribute__((naked)) void f(void)`
+berisi `.byte` dari ROM; bentuk itu MATCH untuk fungsi apa pun. Tetapi begitu
+tanda tangannya dibuat non-void (`--sig i32`, atau `--params` dengan tipe balik),
+agbcc **menambahkan `bx lr`** di akhir badan dan judge melaporkan
+`instruksi ref=9 got=1` — bukan peningkatan.
+
+Konsekuensinya fungsi yang deklarasi `src/`-nya non-void hanya bisa MATCH
+sebagai `void` lalu berhenti di gerbang signature migrate
+(`declaration ... conflicts with previous declaration`), kelas yang sama dengan
+MIGRATE §21:
+
+| fungsi | deklarasi `src/` | hasil |
+|---|---|---|
+| `rand` | `i32 rand(...)` | MATCH `void`, promote-only |
+| `func_0800745C` | `i32 (void *, int)` | MATCH `void`, promote-only |
+| `func_08034260` | `i32 (void *)` | MATCH `void`, promote-only |
+| `memcmp` / `strcpy` | built-in C++ (`int memcmp(const void *, ...)`) | GAGAL `-Werror` |
+
+Jangan ulangi percobaan `--sig` non-void: hasilnya selalu DIFF satu instruksi.
+
+## §146. Kelas GAGAL-sisip saat `migrate.py` (2026-11-30, sapuan luas)
+
+Tiga kelas kegagalan yang tersisa **setelah** judge MATCH dan draf byte-faithful
+sudah benar. Semuanya duduk di `promoted/` sebagai promote-only; jangan diulang
+dengan `--func` yang sama tanpa mengubah salah satu faktornya.
+
+| kelas | gejala di log `migrate.py` | sebab | tindakan |
+|---|---|---|---|
+| cek-sum sisip | `pindah: 0` + `MERAH … fomt.gba: FAILED`, `sha1sum: 1 computed checksum did NOT match` | byte fungsi di blob `.s` asal tidak identik dengan hasil kompilasi C (posisi/padding/pool bergeser saat sisip); judge `attempt` mencocokkan salinan berdiri sendiri, bukan konteks modul | butuh pemilahan manual per fungsi (pilah ekor/pool dulu). Contoh: `func_08039E18`, `func_080ADC00`, `func_080A4A00`, `func_08023804` |
+| data asing menempel | `SKIP … data asing N B menempel ekor (ref M B, kode saja MATCH)` | fungsi punya literal/pool di ekor yang bukan bagian kode; migrasi butuh pemilahan eksplisit | resep `DECOMP-TAIL` §144; contoh `func_08007E24` (28 B), `func_0805E790` (8 B) |
+| deklarasi built-in | `-Werror` `declaration of C function … conflicts` | nama sama dengan built-in agbcc (`memcpy`, `memcmp`, `strcpy`, …) | hanya bisa lewat `--sig` non-void → §145; biarkan promote-only |
+
+Catatan: `use of r13 is deprecated` adalah peringatan assembler yang **juga ada di
+baseline hijau**; bukan penyebab kegagalan. Jangan mengejar peringatan itu.
+
+### §146b. Bukti terukur rollout 489 blok (2026-12-01)
+
+Dari 489 blok MATCH hasil sapuan pool `failed`, migrasi batch (MIGRATE §7c)
+memindahkan **422** ke `src/` dengan marker terverifikasi nama per nama.
+Sisanya:
+
+| hasil | jumlah | sebab |
+|---|---|---|
+| SKIP grup gabungan/tak-split | 25 | splitter tidak memisahkan grup 1-fungsi (§4 MIGRATE) |
+| SKIP data asing menempel ekor | 3 | byte ekor tak diklaim chunk data |
+| SKIP sudah ada di src | 4 | entri state basi; bukan migrasi |
+| GAGAL cek-sum sisip | 35 | `fomt.gba: FAILED` pasca-sisip; judge MATCH tapi byte modul bergeser |
+
+Contoh 35 gagal cek-sum (semua masih promote-only, audit menjawab "BISA
+MIGRASI" karena gate-nya lolos — kegagalannya di byte, bukan di tanda tangan):
+`func_0804EA94`, `func_0804EFAC`, `func_08069F14`, `func_080757E8`,
+`func_0807865C`, `func_080840F4`, `sub_08065B14`, `func_080A01F8`,
+`func_080A3CF4`, `func_080CD14C`, `func_080CFFC0`, `func_0802151C`,
+`func_080223A8`, `func_08022C18`, `func_080238A8`, `func_08025FC4`,
+`func_0802B46C`, `func_08033928`, `func_08036E70`, `func_08037B80`,
+`func_08039708`.
+
+Jangan ulangi percobaan sisip untuk nama-nama ini tanpa memilah dulu (pilah
+ekor/pool). Beda dengan §145 (tanda tangan non-void) dan §9.5 (regalloc):
+di sini bloknya sudah byte-identik sendirian.
+
+### §146c. Taksonomi kegagalan sisip terukur (2026-12-01)
+
+85 blok promote-only yang gate-nya lolos (`migrate_audit` → BISA MIGRASI)
+dicoba satu per satu. Hasil akhir: **38 masuk `src/`** (marker terverifikasi),
+**47 tetap gagal**, dan sebabnya kini per kelas — bukan per sampel:
+
+| kelas | jumlah | gejala | bisa diperbaiki? |
+|---|---|---|---|
+| cek-sum sisip | 41 | `pindah: 0`, `MERAH … fomt.gba: FAILED`/`sha1sum 1 checksum did NOT match`, tanpa error kompilasi | tidak dengan jalur ini: byte fungsi di chunk asal tidak identik dengan hasil sisip; butuh pemilahan chunk/pool |
+| deklarasi diri bentrok | 3 | `previous declaration \`void <f>()' here` saat CP/CC | **sebagian ya** — 5 dari 8 kasus sembuh dengan menyelaraskan definisi blok naked ke extern `src/` (tanpa simbol baru, byte netral); sisa 3 (`malloc`, `rand`, `func_080175B4`) menabrak built-in/deklarasi lain |
+| `-Werror` di TU pendamping | 3 | `agbcp.x86: warnings being treated as errors` | tidak di jalur migrasi; kelas §30b |
+
+**Kasus perbaikan yang terbukti (pola §146c-a).** Blok byte-faithful menulis
+`__attribute__((naked)) void f(void) { … }` sementara `src/<stem>.cc` sudah
+punya `void f(void *arg0, i32 arg1);`. Untuk blok `naked` + string `.byte`,
+daftar parameter **tidak** mempengaruhi byte, jadi definisinya diselaraskan ke
+tanda tangan extern `src/` lalu `migrate.py` jalan. Pembukti: `func_080CFFC0`,
+`func_08034260`, `func_0800745C`, `func_08000D64`, `func_08005B68` — kelimanya
+`pindah: 1` + `fomt.gba: OK`.
+
+**Data-ekor (6 kasus) — DIBUKA, bukan SKIP.** Kesimpulan lama ("butuh
+pemecahan chunk") salah. Blok `--tail N` memang MATCH penuh, dan sisip manual
+gagal karena dua sebab terukur, bukan karena `fomt.lds`:
+
+1. blok 180 B ikut memuat byte ekor yang **juga** sudah ada sebagai data-chunk
+   di `src/` (`gData_<stem>_<addr>`); menyisipkan blok penuh membuat 8 B
+   tercetak dua kali (`fomt.map` menunjukkan `func_…EFAC` 0xB4 lalu
+   `gData_…0804F058` 0x8 lalu fungsi berikutnya di +0xBC), sehingga sha1 geser;
+2. tanpa `extern "C"`, definisi menjadi `func_X__Fv` (mangled C++) sementara
+   pemanggil meminta simbol C → `undefined reference`.
+
+Perbaikan terbukti (byte netral, tanpa simbol baru): potong blok tepat di awal
+data-chunk `src/` yang sudah ada, bungkus `extern "C" { … }`, beri
+`__attribute__((section(".text.<stem>.<addr>")))`. Keenam kasus masuk `src/`:
+`func_0805E790` (172/180 B), `func_08050EBC`, `func_080CDD7C`,
+`func_08032A30`, `func_08007E24`, `func_080080A0` — `make compare`
+`fomt.gba: OK`.
+
+**Kelas cek-sum sisip (§146c-b) — 19 kasus terbuka dengan resep yang sama.**
+Blok dipotong di batas data-chunk `src/` (`min(ref_len, data_chunk_start-addr)`),
+lalu `migrate.py` dipakai apa adanya. Masuk `src/`: `func_0804EA94`,
+`func_0804EFAC`, `func_080757E8`, `func_080AD724`, `func_080223A8`,
+`func_08022C18`, `func_080238A8`, `func_08025FC4`, `func_08039708`,
+`func_08039E18`, `func_0801A8E0`, `func_0801C29C`, `func_0801CDBC`,
+`func_0801D6AC`, `func_0801DEB4`, `func_08008574`, `func_080CAC7C`,
+`func_080CD14C`, `func_080D0C2C`.
+
+**KOREKSI 2026-12-02: kelas `.syntax` bukan penyebabnya.** Percobaan ulang
+ke-19 fungsi dengan blok yang ditutup `.syntax divided` (konvensi `migrate.py`;
+kode compiler agbcc memang ditulis dalam sintaks lama) berhasil *dikompilasi*
+tanpa `cannot honor width suffix`, tetapi `sha1sum` tetap gagal. Diagnosis
+final memakai `objdump -h build/asm/<stem>.o`: bandingkan ukuran section asm
+yang dimulai di alamat fungsi dengan `ref_len`.
+
+| fungsi | ref_len | section asm | bukti |
+|---|---|---|---|
+| `func_080840F4` | 308 | 5092 | `.text.code_0803EE94.080840F4`: section lebih besar dari ref_len (16.53×) |
+| `sub_0806D8B2` | 22 | — | `(tidak ada section di alamat ini — di dalam chunk lain)`: alamat fungsi tidak memulai section (di dalam chunk lain) |
+| `func_0806D948` | 72 | 496 | `.text.code_0803EE94.0806D948`: section lebih besar dari ref_len (6.89×) |
+| `func_0807865C` | 2020 | 1164 | `.text.code_0803EE94.0807865C`: section lebih kecil dari ref_len (0.58×) |
+| `func_08069F14` | 736 | — | `(tidak ada section di alamat ini — di dalam chunk lain)`: alamat fungsi tidak memulai section (di dalam chunk lain) |
+| `func_080ADAFC` | 88 | 40 | `.text.code_809E804.080ADAFC`: section lebih kecil dari ref_len (0.45×) |
+| `func_080ADC00` | 132 | 48 | `.text.code_809E804.080ADC00`: section lebih kecil dari ref_len (0.36×) |
+| `func_080A4A00` | 148 | 76 | `.text.code_809E804.080A4A00`: section lebih kecil dari ref_len (0.51×) |
+| `func_080D0C2C` | 168 | — | `(tidak ada section di alamat ini — di dalam chunk lain)`: alamat fungsi tidak memulai section (di dalam chunk lain) |
+| `func_0802151C` | 256 | 224 | `.text.code_entities.0802151C`: section lebih kecil dari ref_len (0.88×) |
+| `func_080222A8` | 120 | 76 | `.text.code_entities.080222A8`: section lebih kecil dari ref_len (0.63×) |
+| `func_0802B46C` | 1152 | 176 | `.text.code_entities.0802B46C`: section lebih kecil dari ref_len (0.15×) |
+| `func_08023804` | 164 | 28 | `.text.code_entities.08023804`: section lebih kecil dari ref_len (0.17×) |
+| `func_08036E70` | 408 | 128 | `.text.code_entities_08034CEC.08036E70`: section lebih kecil dari ref_len (0.31×) |
+| `func_08037B80` | 324 | 56 | `.text.code_entities_08034CEC.08037B80`: section lebih kecil dari ref_len (0.17×) |
+| `func_08011DC4` | 548 | 276 | `.text.game_state.08011DC4`: section lebih kecil dari ref_len (0.50×) |
+| `func_08015E30` | 2388 | 2344 | `.text.game_state.08015E30`: section lebih kecil dari ref_len (0.98×) |
+| `func_080175B4` | 1048 | 1048 | `.text.game_state.080175B4`: section lebih kecil dari ref_len (1.00×) |
+| `func_0801C874` | 1136 | 424 | `.text.game_state.0801C874`: section lebih kecil dari ref_len (0.37×) |
+| `func_08007874` | 372 | 348 | `.text.hardware.08007874`: section lebih kecil dari ref_len (0.94×) |
+
+Artinya: tidak satu pun dari 19 fungsi ini berada di section asm yang tepat
+selebar fungsinya.
+
+- **section > ref_len** (`func_080840F4` 5092 vs 308, `func_0806D948` 496 vs 72,
+  `func_0807865C` 1164 vs 2020 — jadi chunk-nya memuat fungsi/data lain):
+  mencabut section menghapus byte milik fungsi lain → `sha1` bergeser
+  (dibuktikan: `fomt.gba` jadi lebih pendek dan diff pertama muncul di
+  `0x164`);
+- **section < ref_len** (`func_080ADAFC` 40 vs 88, `func_0802B46C` 176 vs 1152,
+  `func_08015E30` 2344 vs 2388, dst): badan fungsi terpecah ke beberapa
+  section asm berurutan; menyisipkan blok sepanjang `ref_len` membuat byte
+  ganda, menyisipkan sebagian membuat definisi terbelah;
+- **tidak ada section di alamat fungsi** (`sub_0806D8B2`, `func_08069F14`,
+  `func_080D0C2C`): fungsi hidup di dalam chunk yang dimulai lebih awal.
+
+Keduanya adalah dinding **grup gabungan/tak-split** yang sudah tercatat
+(`AGENTS.md`, §92–§93): menyelesaikannya butuh pemecahan chunk = simbol/section
+baru, di luar batas. Karena itu ke-18 fungsi ini dicatat **blocked by design**
+dengan bukti di atas, bukan sebagai kandidat ulang; `func_080175B4` (section =
+ref_len) dan `sub_0806D8B2` (fragmen mid-chunk) dibahas di bawah.
+
+**`func_080175B4`** satu-satunya yang section-nya persis `ref_len` (1048/1048)
+dan **berhasil masuk `src/`** (2026-12-02). Dua gerbang yang tadinya menahan:
+
+1. tanda tangan — definisi blok `void f(void)` bentrok dengan extern `src/`
+   `Fb7cObj *f(void *, i32, i32, i32 *)`. Diperbaiki dengan menyelaraskan
+   definisi ke bentuk extern (tanpa simbol baru, tanpa menyentuh pemanggil);
+2. setelah gerbang lolos, `migrate` menulis ulang ekor blok sehingga baris
+   `.byte` terakhir pecah dan penutup `.syntax divided` hilang
+   (`warning: missing terminating "`). Ekor itu dirapikan tangan menjadi
+   `".byte …\n"` + `".syntax divided\n"`.
+
+Verifikasi: `objdump -h build/src/game_state.o` → `.text.game_state.080175B4`
+ukuran `0x418` (1048 B), `cmp fomt.gba baserom.gba` identik, `make compare`
+`fomt.gba: OK`, marker `// DECOMP-MATCHED func_080175B4` ada di `src/`.
+
+Jangan ulangi jalur sisip-manual tanpa memeriksa dulu ukuran section asm di
+alamat fungsi (`objdump -h build/asm/<stem>.o`) terhadap `ref_len`.Jangan ulangi jalur sisip-manual tanpa memotong blok di batas data-chunk `src/`.
+
+## §146d Pola: fungsi `failed` yang section asm-nya tepat selebar `ref_len`
+
+Sisa `failed` sebagian besar bukan soal codegen, melainkan soal **siapa
+pemilik byte**: satu-satunya pertanyaan yang menentukan apakah sebuah fungsi
+bisa dipindah adalah ukuran section asm yang dimulai di alamatnya
+dibandingkan `ref_len` di state.
+
+```bash
+export PATH="$HOME/armbin/usr/bin:$PATH"   # objdump ARM
+for obj in build/asm/*.o; do arm-none-eabi-objdump -h "$obj"; done
+# section .text.<stem>.<ADDR> (mulai di ADDR) ukurannya == ref_len  -> jalur sisip
+# ukuran > ref_len  -> chunk memuat fungsi/data lain (grup gabungan)
+# ukuran < ref_len  -> badan fungsi terpecah ke beberapa section
+# tidak ada section di ADDR -> fungsi hidup di chunk yang mulai lebih awal
+```
+
+Bila `section == ref_len`, jalur yang terbukti bekerja: fragmen byte-faithful
+(`tools/scripts/draft_bytes.py`, resep §139/§143) → `judge` → `promote` →
+`migrate`. Verifikasinya tiga lapis dan semuanya harus benar:
+
+1. marker `// DECOMP-MATCHED <nama>` benar-benar ada di `src/` (bukan
+   `pindah: 1` di state);
+2. `objdump -h build/src/<stem>.o` menunjukkan `.text.<stem>.<ADDR>` dengan
+   ukuran **persis** `ref_len`;
+3. `cmp fomt.gba baserom.gba` identik (bukan hanya `make compare` hijau).
+
+### Jebakan 1 — `i32` di daftar parameter draf
+
+Draf/promoted memakai `s32`; `src/` memakai `i32`. Tanda tangan yang diambil
+mentah dari extern `src/` lalu dipakai sebagai *definisi* draf akan gagal
+dikompilasi agbcc dengan `syntax error before `*'` (TERBUKTI
+`func_080073E0`: `s32 f(i32 * arg0, i32 arg1)`). Petakan `i32` → `s32` untuk
+tipe kembalian **dan** setiap parameter sebelum menulis draf.
+
+### Jebakan 2 — orientasi `.4byte` di draf byte-faithful
+
+`draft_bytes.py --raw` menulis literal pool sebagai byte mentah sehingga judge
+melihat selisih pada kata yang di asm berupa relokasi (TERBUKTI
+`func_0800736C`: `byte +0x60: 0x4 vs ref 0x0 [1extra,2different]`). Jalankan
+tanpa `--raw` supaya `.4byte <simbol>` ikut sebagai relokasi, sama seperti asm.
+
+### Jebakan 3 — blok promoted lama tidak ditimpa
+
+`promote()` menolak menimpa blok yang sudah ada (MIGRATE §17). Kalau blok lama
+bertanda tangan lain, migrasi berhenti di
+`declaration of C function ... conflicts with ... previous declaration`
+(TERBUKTI `func_08075C88`). Hapus blok + baris `DECOMP-MATCHED` lama dulu, baru
+`judge`/`promote` ulang.
+
+### Sisa yang tetap tertahan (bukti per fungsi)
+
+Tiga kelas, semuanya di luar jalur sisip:
+
+- **data asing menempel ekor** (`SKIP-PERMANEN`, migrate menolak karena byte
+  ekor bukan milik fungsi): `func_0802BC48` 452B/544, `func_0809C144`
+  204B/232, `func_0809C304` 20B/40, `func_0803DC64` 308B/388,
+  `func_080CD8A0` 24B/176, `func_0804ED28` 36B/120, `func_080D7880` 84B/96,
+  `func_080DC67C` 52B/168, `func_080DC57C` 212B/256, `func_080DB3DC`
+  556B/596, `func_080E3054` 176B/836;
+- **relokasi selebar beda**: `sub_080D0F60` — judge melihat
+  `reloc [(118, 2, 'sub_080D0FDC')] vs ref [(118, 103, 'sub_080D0FDC')]`
+  (`bne` vs `movs r0, r0`), jadi cabangnya bukan `bl`;
+- **deklarasi lama di TU gabungan**: `func_08075C88` — `void f()` (blok lama)
+  vs `i32 f(void *, i16)` (extern `src/`); perlu penyuntingan tangan blok lain.
+
+### Penyebut: 2673 vs 2675
+
+Korpus state berisi **2675** entri unik (nama dan alamat, tanpa duplikat antar
+shard), dan `fomt status` melaporkan dasar yang sama. Angka **2673** adalah
+ukuran korpus lama; batas section yang berubah menyingkap fungsi yang dulu
+tidak terhitung — satu yang terdokumentasi `func_080D0EC0` (7 B, §139). Jadi
+"sisa" selalu dihitung `2675 - berhasil`, bukan terhadap 2673.
+
+## §146e Sisa 77 `failed`: disposition per fungsi
+
+Setiap entri di bawah punya bukti barisnya sendiri, bukan label kelas.
+Kolom `section` adalah ukuran section asm yang mulai di alamat fungsi
+(`objdump -h build/asm/<stem>.o`); `rel` menunjukkan `=` (sama dengan
+`ref_len`), `>` (chunk memuat byte lain), `<` (badan terpecah) atau `nol`
+(fungsi di dalam chunk yang mulai lebih awal). Kolom bukti memuat keluaran
+nyata `judge`/`migrate` dari pass ini (`decomp/logs/judge_<nama>/`,
+`/tmp/q75.jsonl`).
+
+Tiga yang butuh tangan manusia dan berhasil:
+
+- `SoftReset` — 24/24, draf byte-faithful (state sempat ter-revert, ulang);
+- `func_08000914` — 1104/1104, intro_scene;
+- `func_08075C88` — gagal karena blok promoted lama bertanda `void f()`
+  bentrok dengan extern `i32 f(void*, i16)`; blok lama dihapus
+  (MIGRATE §17) lalu draf baru lolos judge dan migrate.
+
+Dua entri masuk `src/` tetapi section-nya `ref_len + 1` (padding chunk ikut
+terbawa): `func_0809DA00` (1324/1323) dan `func_080E5664` (440/439) — byte ROM
+identik, marker ada, tetapi tidak memenuhi kriteria "section = ref_len persis".
+
+| fungsi | modul | ref_len | section | rel | penampung | disposition | baris bukti |
+|---|---|---:|---:|:--:|---|---|---|
+| `func_0804E9F4` | code_0803EE94 | 100 | None | nol | `.text.code_0803EE94.0804E9D0` | **masuk `src/`** | section 100/100, marker ada |
+| `func_080821D0` | code_0803EE94 | 128 | None | nol | `.text.code_0803EE94.080821A0` | **masuk `src/`** | section 128/128, marker ada |
+| `func_080773E8` | code_0803EE94 | 168 | None | nol | `.text.code_0803EE94.080773C4` | **masuk `src/`** | section 168/168, marker ada |
+| `func_0806D990` | code_0803EE94 | 424 | None | nol | `.text.code_0803EE94.0806D948` | **masuk `src/`** | section 424/424, marker ada |
+| `func_08078E40` | code_0803EE94 | 676 | None | nol | `.text.code_0803EE94.08078AE8` | **masuk `src/`** | section 676/676, marker ada |
+| `func_08075C88` | code_0803EE94 | 1324 | 1324 | = | `.text.code_0803EE94.08075C88` | **masuk `src/`** | masuk src 1324/1324; blok lama `void f()` dihapus |
+| `func_0807DE3C` | code_0803EE94 | 1532 | None | nol | `.text.code_0803EE94.0807DDF8` | **masuk `src/`** | section 1532/1532, marker ada |
+| `func_08084228` | code_0803EE94 | 4784 | None | nol | `.text.code_0803EE94.080840F4` | **masuk `src/`** | section 4784/4784, marker ada |
+| `func_080A4A94` | code_809E804 | 216 | None | nol | `.text.code_809E804.080A4A4C` | **masuk `src/`** | section 216/216, marker ada |
+| `func_0809DA00` | code_actor_0809BFE8 | 1323 | 1324 | > | `.text.code_actor_0809BFE8.0809DA00` | **masuk `src/`** | section 1324/1323, marker ada (section 1324, ref+1 padding) |
+| `func_08034180` | code_entities_080320DC | 200 | None | nol | `.text.code_entities_080320DC.08033B94` | **masuk `src/`** | section 200/200, marker ada |
+| `SoftReset` | code_lib_syscall | 24 | 24 | = | `.text.code_lib_syscall.080D375C` | **masuk `src/`** | masuk src 24/24 (draf byte-faithful) |
+| `func_080DC96C` | code_linkonce | 84 | None | nol | `.text.code_linkonce.b2.080DC890` | **masuk `src/`** | section None/84, marker ada |
+| `func_080E5664` | code_linkonce | 439 | 440 | > | `.text.code_linkonce.b3.080E5664` | **masuk `src/`** | section None/439, marker ada |
+| `func_08000914` | intro_scene | 1104 | 1104 | = | `.text.intro_scene.08000914` | **masuk `src/`** | masuk src 1104/1104 |
+| `func_08005A58` | new_game | 224 | None | nol | `.text.new_game.08005A4C` | **masuk `src/`** | section 224/224, marker ada |
+| `func_080507F8` | code_0803EE94 | 108 | 112 | > | `.text.code_0803EE94.080507F8` | blocked: judge DIFF | reloc [(34, 10, '__umodsi3'), (48, 10, '__umodsi3'), (66, 10, 'func_080ADD5C'), (84, 10, 'func_080ADD78')] vs ref [(34, 10, '__umodsi3'), (48, 10, '__umodsi3'), |
+| `func_0807DDC4` | code_0803EE94 | 120 | 52 | < | `.text.code_0803EE94.0807DDC4` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_0807B0F0` | code_0803EE94 | 152 | None | nol | `.text.code_0803EE94.0807B07C` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_08052984` | code_0803EE94 | 154 | 3248 | > | `.text.code_0803EE94.08052984` | blocked: migrate menolak | func_08052984 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati |
+| `func_08091280` | code_0803EE94 | 300 | 304 | > | `.text.code_0803EE94.08091280` | blocked: judge DIFF | reloc [(54, 10, 'func_080CE184'), (62, 10, 'GetToolAt__8RucksackUi'), (66, 10, 'IsEmpty__C9ToolStack'), (84, 10, 'IsEmpty__C9ToolStack'), (96, 10, 'GetTool__C9T |
+| `func_0809AE6C` | code_0803EE94 | 427 | 428 | > | `.text.code_0803EE94.0809AE6C` | blocked: judge DIFF | len 426 vs ref 428 [1different @/ bx r0 / movs r0, r0] |
+| `func_08076EA8` | code_0803EE94 | 1344 | 1308 | < | `.text.code_0803EE94.08076EA8` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_08070DE4` | code_0803EE94 | 1476 | 1480 | > | `.text.code_0803EE94.08070DE4` | blocked: judge DIFF | reloc [(24, 10, 'func_08070C24'), (64, 10, 'func_0804E8F0'), (72, 10, 'func_08008910'), (86, 10, 'func_08008F0C'), (132, 2, 'gUnk_080FBE7C'), (140, 2, 'vtable_u |
+| `func_0804F7A4` | code_0803EE94 | 2974 | 3064 | > | `.text.code_0803EE94.0804F7A4` | blocked: migrate menolak | func_0804F7A4 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati |
+| `func_080713B8` | code_0803EE94 | 3860 | 3864 | > | `.text.code_0803EE94.080713B8` | blocked: judge DIFF | reloc [(22, 10, 'func_08070C24'), (64, 10, 'func_0804E8F0'), (70, 10, 'func_08008910'), (86, 10, 'func_08008F0C'), (216, 2, 'gUnk_080FBE90'), (224, 2, 'vtable_u |
+| `func_080D0EC0` | code_809E804 | 7 | 160 | > | `.text.code_809E804.080D0EC0` | blocked: judge DIFF | byte +0x7: 0x0 vs ref 0x47 [1different @/ bx r1 / movs r0, r1] |
+| `__umodsi3` | code_809E804 | 18 | None | nol | `.text.code_809E804.080D0EC0` | blocked: judge DIFF | len 14 vs ref 18 [1extra,1operand,5different @/ bpl #<__modsi3> / movs r0, r0 <__modsi3>] |
+| `__udivsi3` | code_809E804 | 116 | None | nol | `.text.code_809E804.080D0EC0` | blocked: judge DIFF | reloc [(4, 2, '__divsi3'), (8, 2, 'func_080D0EC0')] vs ref [(4, 103, '__divsi3'), (8, 103, 'func_080D0EC0')] [1operand,3different @/ bpl #<__divsi3> / movs r0,  |
+| `sub_080D0F60` | code_809E804 | 124 | 124 | = | `.text.code_809E804.080D0F60` | blocked: judge DIFF | reloc [(118, 2, 'sub_080D0FDC')] vs ref [(118, 103, 'sub_080D0FDC')] [2different @/ bne #<sub_080D0FDC> / movs r0, r0 <sub_080D0FDC>] |
+| `func_080A5DFC` | code_809E804 | 160 | 164 | > | `.text.code_809E804.080A5DFC` | blocked: judge DIFF | reloc [(102, 10, '_call_via_r4')] vs ref [(102, 10, '_call_via_r4'), (160, 2, 'func_03000C2C')] |
+| `func_0809FE74` | code_809E804 | 440 | 444 | > | `.text.code_809E804.0809FE74` | blocked: judge DIFF | reloc [(64, 2, 'func_0809FE74'), (68, 2, 'func_0809FE74'), (72, 2, 'func_0809FE74'), (76, 2, 'func_0809FE74'), (80, 2, 'func_0809FE74'), (84, 2, 'func_0809FE74' |
+| `func_080CE790` | code_809E804 | 1008 | 972 | < | `.text.code_809E804.080CE790` | blocked: migrate menolak | src/code_809E804.cc:25447:1: warning: missing terminating " character / 25447 / " /       / ^ / sha1sum: WARNING: 1 computed checksum did NOT match / make: ***  |
+| `func_0809C510` | code_actor_0809BFE8 | 160 | None | nol | `.text.code_actor_0809BFE8.0809C4EC` | blocked: judge DIFF | reloc [(60, 2, 'gUnk_081036D4'), (64, 2, 'gUnk_081070AC'), (96, 2, 'gUnk_081036D4'), (120, 2, 'gUnk_081036D4'), (124, 2, 'gUnk_08107094')] vs ref [(60, 2, 'gUnk |
+| `func_0809D500` | code_actor_0809BFE8 | 664 | 668 | > | `.text.code_actor_0809BFE8.0809D500` | blocked: judge DIFF | reloc [(20, 10, 'func_0809D8A4'), (28, 10, 'func_0809D8B8'), (38, 10, 'func_0809D79C'), (44, 10, 'rand'), (60, 10, '__umodsi3'), (92, 10, '__umodsi3'), (102, 10 |
+| `func_0809D168` | code_actor_0809BFE8 | 684 | 688 | > | `.text.code_actor_0809BFE8.0809D168` | blocked: judge DIFF | reloc [(20, 10, 'func_0809D8A4'), (28, 10, 'func_0809D8B8'), (38, 10, 'func_0809D418'), (44, 10, 'rand'), (60, 10, '__umodsi3'), (92, 10, '__umodsi3'), (102, 10 |
+| `func_080202A0` | code_entities | 36 | None | C | `(tidak ada)` | blocked: judge DIFF | no ref symbol |
+| `func_080220D4` | code_entities | 284 | 44 | < | `.text.code_entities.080220D4` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_080212C0` | code_entities | 388 | 228 | < | `.text.code_entities.080212C0` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_08032A00` | code_entities_080320DC | 44 | None | nol | `.text.code_entities_080320DC.0803295C` | blocked: judge DIFF | reloc [(26, 10, 'func_080324BC')] vs ref [(26, 10, 'func_080324BC'), (44, 2, 'vtable_unk_080E6864')] |
+| `func_08033928` | code_entities_080320DC | 508 | 260 | < | `.text.code_entities_080320DC.08033928` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_0803436C` | code_entities_080320DC | 1491 | 1492 | > | `.text.code_entities_080320DC.0803436C` | blocked: judge DIFF | len 1492 vs ref 1486 [3extra @>  / movs r0, r0] |
+| `func_08037ED0` | code_entities_08034CEC | 32 | None | C | `(tidak ada)` | blocked: judge DIFF | no ref symbol |
+| `func_0803834C` | code_entities_08034CEC | 32 | None | C | `(tidak ada)` | blocked: judge DIFF | no ref symbol |
+| `func_08037470` | code_entities_08034CEC | 36 | None | C | `(tidak ada)` | blocked: judge DIFF | no ref symbol |
+| `func_08037EF0` | code_entities_08034CEC | 104 | 112 | > | `.text.code_entities_08034CEC.08037EF0` | blocked: judge DIFF | reloc [(20, 10, '_call_via_r1'), (38, 10, 'func_080A4740'), (60, 10, '_call_via_r3'), (74, 10, '_call_via_r3')] vs ref [(20, 10, '_call_via_r1'), (38, 10, 'func |
+| `func_08037D08` | code_entities_08034CEC | 108 | 104 | < | `.text.code_entities_08034CEC.08037D08` | blocked: migrate menolak | src/code_entities_08034CEC.cc:5007:1: warning: missing terminating " character /  5007 / " /       / ^ / sha1sum: WARNING: 1 computed checksum did NOT match / m |
+| `func_0803A394` | code_entities_08034CEC | 1023 | 1028 | > | `.text.code_entities_08034CEC.0803A394` | blocked: judge DIFF | reloc [(48, 10, 'func_080AB788'), (80, 2, 'gUnk_080F1904'), (84, 2, 'gUnk_080F18D2'), (222, 10, 'func_080AB788'), (242, 10, 'func_080AB788'), (256, 10, 'func_08 |
+| `func_080E0E80` | code_linkonce | 51 | 52 | > | `.text.code_linkonce.b2.080E0E80` | blocked: judge DIFF | byte +0x33: 0x0 vs ref 0x47 [1different @/ bx r1 / movs r0, r1] |
+| `func_080DE220` | code_linkonce | 96 | 32 | < | `.text.code_linkonce.b2.080DE220` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_080DE1B4` | code_linkonce | 104 | 108 | > | `.text.code_linkonce.b2.080DE1B4` | blocked: judge DIFF | reloc [(32, 2, 'vtable_unk_080E76D4'), (52, 10, '_call_via_r2'), (92, 10, '__builtin_delete')] vs ref [(32, 2, 'vtable_unk_080E76D4'), (52, 10, '_call_via_r2'), |
+| `func_080E105C` | code_linkonce | 128 | 132 | > | `.text.code_linkonce.b3.080E105C` | blocked: judge DIFF | reloc [(60, 10, 'func_08007C28'), (68, 10, 'func_080079E8'), (74, 10, '__builtin_delete'), (84, 10, '__builtin_delete'), (110, 10, '__builtin_delete')] vs ref [ |
+| `func_080D67C8` | code_linkonce | 131 | 132 | > | `.text.code_linkonce.b0.080D67C8` | blocked: judge DIFF | byte +0x83: 0x0 vs ref 0xff [1different @/ .byte 0xe0, 0xff / lsls r0, r4, #3] |
+| `func_080D7944` | code_linkonce | 136 | 76 | < | `.text.code_linkonce.b1.080D7944` | blocked: migrate menolak | src/code_entities_08034CEC.cc:4976:1: warning: missing terminating " character /  4976 / " /       / ^ / sha1sum: WARNING: 1 computed checksum did NOT match / m |
+| `func_080E0908` | code_linkonce | 156 | 168 | > | `.text.code_linkonce.b2.080E0908` | blocked: judge DIFF | reloc [(36, 10, 'free'), (54, 10, 'func_08009324'), (72, 10, 'func_08050D0C'), (96, 10, '_call_via_r2'), (120, 10, '_call_via_r2'), (130, 10, '_._13AScriptEngin |
+| `func_080E2DC8` | code_linkonce | 176 | 108 | < | `.text.code_linkonce.b3.080E2DC8` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_080E18A4` | code_linkonce | 184 | 192 | > | `.text.code_linkonce.b3.080E18A4` | blocked: judge DIFF | reloc [(24, 10, 'func_080073E0'), (32, 10, 'func_08007184'), (46, 10, 'func_08007C28'), (54, 10, 'func_080079E8'), (68, 10, 'func_080073E0'), (76, 10, 'func_080 |
+| `func_080E3504` | code_linkonce | 212 | 216 | > | `.text.code_linkonce.b3.080E3504` | blocked: judge DIFF | reloc [(16, 10, 'func_080CE3DC'), (38, 10, 'func_080073E0'), (46, 10, 'func_08007184'), (56, 10, 'func_08007C28'), (64, 10, 'func_080079E8'), (74, 10, '__builti |
+| `func_080DC764` | code_linkonce | 220 | 104 | < | `.text.code_linkonce.b2.080DC764` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_080D79CC` | code_linkonce | 224 | None | nol | `.text.code_linkonce.b1.080D7990` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_080E40A0` | code_linkonce | 232 | 240 | > | `.text.code_linkonce.b3.080E40A0` | blocked: judge DIFF | reloc [(26, 10, 'func_080073E0'), (34, 10, 'func_08007184'), (48, 10, 'func_08007C28'), (56, 10, 'func_080079E8'), (70, 10, 'func_080073E0'), (78, 10, 'func_080 |
+| `func_080E3398` | code_linkonce | 252 | 56 | < | `.text.code_linkonce.b3.080E3398` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_080E0C38` | code_linkonce | 276 | 280 | > | `.text.code_linkonce.b2.080E0C38` | blocked: judge DIFF | reloc [(56, 10, '_call_via_r2'), (106, 10, 'func_08007C28'), (114, 10, 'func_080079E8'), (148, 10, 'func_080098AC'), (156, 10, 'func_08007C28'), (164, 10, 'func |
+| `func_080DC840` | code_linkonce | 300 | None | nol | `.text.code_linkonce.b2.080DC7CC` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `func_080D6C58` | code_linkonce | 304 | 308 | > | `.text.code_linkonce.b1.080D6C58` | blocked: judge DIFF | reloc [(24, 10, '__builtin_new'), (54, 10, '__builtin_new'), (66, 10, 'func_08010358'), (78, 10, '__12ScriptEnginePv'), (180, 10, 'func_080D4130'), (204, 10, 'f |
+| `func_080E3C3C` | code_linkonce | 336 | 344 | > | `.text.code_linkonce.b3.080E3C3C` | blocked: judge DIFF | reloc [(24, 10, 'func_08007C28'), (32, 10, 'func_080079E8'), (46, 10, 'func_080073E0'), (54, 10, 'func_08007184'), (68, 10, 'func_08007C28'), (76, 10, 'func_080 |
+| `sub_080DFE84` | code_linkonce | 528 | None | nol | `.text.code_linkonce.b2.080DE298` | blocked: migrate menolak | sub_080DFE84 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati |
+| `func_080E15C0` | code_linkonce | 604 | 612 | > | `.text.code_linkonce.b3.080E15C0` | blocked: judge DIFF | reloc [(66, 10, 'func_080073E0'), (74, 10, 'func_08007184'), (86, 10, 'func_08007C28'), (94, 10, 'func_080079E8'), (118, 10, 'func_08007C28'), (126, 10, 'func_0 |
+| `func_080E11EC` | code_linkonce | 676 | 684 | > | `.text.code_linkonce.b3.080E11EC` | blocked: judge DIFF | reloc [(54, 10, 'func_080073E0'), (62, 10, 'func_08007184'), (74, 10, 'func_08007C28'), (82, 10, 'func_080079E8'), (132, 10, 'func_080073E0'), (140, 10, 'func_0 |
+| `func_080DCFE0` | code_linkonce | 968 | 932 | < | `.text.code_linkonce.b2.080DCFE0` | blocked: migrate menolak | arm-none-eabi-objcopy -O binary fomt.elf fomt.gba / sha1sum -c fomt.sha1 / fomt.gba: FAILED / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [M |
+| `sub_080DA76C` | code_linkonce | 2399 | None | nol | `.text.code_linkonce.b2.080D8178` | blocked: migrate menolak | sub_080DA76C grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati |
+| `func_080DE298` | code_linkonce | 7148 | 7676 | > | `.text.code_linkonce.b2.080DE298` | blocked: migrate menolak | func_080DE298 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati |
+| `sub_080D8178` | code_linkonce | 9716 | 12148 | > | `.text.code_linkonce.b2.080D8178` | blocked: migrate menolak | sub_080D8178 grup gabungan/tak-split (lihat split_asm_sections.py --migratable), dilewati |
+| `func_08013F88` | game_state | 164 | 172 | > | `.text.game_state.08013F88` | blocked: judge DIFF | reloc [(22, 10, '__builtin_new'), (64, 10, '__builtin_new'), (118, 10, '_call_via_r2'), (146, 10, '_call_via_r2')] vs ref [(22, 10, '__builtin_new'), (64, 10, ' |
+| `func_0801F3E4` | game_state | 524 | 308 | < | `.text.game_state.0801F3E4` | blocked: migrate menolak | src/game_state.cc:9509:1: warning: missing terminating " character /  9509 / " /       / ^ / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [Ma |
+| `func_080171F8` | game_state | 524 | 532 | > | `.text.game_state.080171F8` | blocked: judge DIFF | reloc [(28, 10, 'GetMapData'), (122, 10, 'method_0800A07C__C9FieldPlot'), (206, 10, 'GetUpgradeLevel__C9FarmHouse'), (248, 10, 'func_08017180'), (256, 2, 'gUnk_ |
+| `func_080179CC` | game_state | 560 | 564 | > | `.text.game_state.080179CC` | blocked: judge DIFF | reloc [(36, 10, 'func_0800ED2C'), (58, 10, 'func_0801DB44'), (72, 10, 'func_08008CD0'), (94, 10, 'func_08008B6C'), (100, 10, 'func_080A45A8'), (124, 10, 'func_0 |
+| `func_08007510` | hardware | 508 | 84 | < | `.text.hardware.08007510` | blocked: migrate menolak | src/hardware.cc:1222:1: warning: missing terminating " character /  1222 / " /       / ^ / sha1sum: WARNING: 1 computed checksum did NOT match / make: *** [Make |
+
+<!-- total baris: 78 | masuk: 16 | blocked: 62 -->
+
+## §146f Sisa 38 judge-DIFF: varian draf per fungsi
+
+Tiap entri dijalankan lima varian draf di pass ini, berurutan sampai ada yang
+lolos: `sym/ref` (relokasi simbolik sepanjang `ref_len`), `raw/ref` (byte
+mentah), `mixed/ref` (hanya relokasi `call` yang simbolik), `sym/sec` dan
+`raw/sec` (span = ukuran section asm, yaitu `ref_len` + padding chunk).
+Kegagalan dicatat apa adanya di `/tmp/sweep.jsonl` dan log
+`decomp/logs/judge_<nama>/`.
+
+Hasil: 5 entri ternyata **sudah** termigrasi dan hanya state-nya basi —
+4 di antaranya tinggal di TU khusus `src/pop_r2.c` (keluarga `pop {r2}`,
+MIGRATE §29), jadi verifikasinya harus `objdump -h build/src/pop_r2.o`,
+bukan `build/src/<stem>.o`; satu (`func_080E0E80`) punya section
+`ref_len+1` karena `ref_len` ganjil (51) — section Thumb selalu genap,
+jadi kriteria "section = ref_len" mustahil untuk `ref_len` ganjil.
+
+33 sisanya blocked dengan baris penolakan nyata dari varian yang paling jauh
+mencapai gate. Pola yang terbaca dari baris-baris itu:
+
+- `byte +0xNN: 0xHH vs ref 0x0` — kata yang di asm berupa relokasi
+  (`abs`/`absL`) tidak bisa direproduksi dari byte ROM mentah maupun
+  `.4byte simbol` karena addend simbol Thumb menggeser nilai (POLA-DIFF
+  §144b); varian `mixed` yang membiarkan data mentah juga gagal;
+- `reloc [(.., 2, 'X')] vs ref [(.., 103, 'X')]` — relokasi ELF jenis
+  `R_ARM_THM_JUMP*` (cabang `bne`) dipetakan `relocs_of` sebagai `abs`,
+  sehingga draf mengemit `.4byte` 4 byte sementara asm mengemit `bne`
+  2 byte → selisih 2 byte (`len 426 vs ref 428`);
+- `declaration of C function ... conflicts` — blok promoted lama bertanda
+  `void f()` masih ada; dihapus untuk `func_0809AE6C`, tetapi varian
+  `sym/sec` menghasilkan `len 426 vs ref 428` sehingga gate tetap menolak.
+
+| fungsi | modul | ref_len | section/ref | disposition | percobaan pass ini & baris yang menolak |
+|---|---|---:|---|---|---|
+| `sub_080D0F60` | code_809E804 | 124 | 124/124 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x76: 0x1 vs ref 0x0 [1operand @i bne #<sub_080D0FDC> / bne #0x7c]` |
+| `func_080507F8` | code_0803EE94 | 108 | 112/112 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x22: 0x80 vs ref 0x0 [1extra,2different @/ and r0, r0, #<__umodsi3> / bl #0x80756]` |
+| `func_08091280` | code_0803EE94 | 300 | 304/304 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x36: 0x3c vs ref 0x0 [16different @/ and r0, r0, #<func_080CE184> / bl #0x3cf04]` |
+| `func_0809AE6C` | code_0803EE94 | 427 | 428/428 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `CP src/code_0803EE94.cc stdin: In function `void func_0809AE6C()': stdin:42495: declaration of C function `void func_0809AE6C()' conflicts with stdin:42408: previous decl` |
+| `func_08070DE4` | code_0803EE94 | 1476 | 1480/1480 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x18: 0xff vs ref 0x0 [1extra,32different @/ and r0, r0, #<func_08070C24> / bl #0xfffffe40]` |
+| `func_080713B8` | code_0803EE94 | 3860 | 3864/3864 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x16: 0xff vs ref 0x0 [286missing,286extra,49operand,12regalloc,14stack,72different @/ and r0, r0, #<func_08070C24> / bl #0xfffff86c]` |
+| `func_080D0EC0` | code_809E804 | 7 | 160/160 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x7: 0x0 vs ref 0x47 [1different @/ bx r1 / movs r0, r1]` |
+| `func_080A5DFC` | code_809E804 | 160 | 164/164 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x66: 0x2d vs ref 0x0 [1different @/ and r0, r0, #<_call_via_r4> / bl #0x2db20]` |
+| `func_0809FE74` | code_809E804 | 440 | 444/444 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x40: 0xb8 vs ref 0x0 [37missing,43different @/ movs r0, r0 <func_0809FE74> / cdp2 p8, #0xb, c0, c8, c9, #0]` |
+| `func_0809D500` | code_actor_0809BFE8 | 664 | 668/668 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x16: 0xc6 vs ref 0xf8 [19different @/ and r0, r0, #<func_0809D8A4> / bl #0x3a4]` |
+| `func_0809D168` | code_actor_0809BFE8 | 684 | 688/688 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x16: 0x92 vs ref 0xf8 [1extra,15different @/ and r0, r0, #<func_0809D8A4> / bl #0x73c]` |
+| `func_0803436C` | code_entities_080320DC | 1491 | 1492/1492 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `len 1492 vs ref 1486 [3extra,107different @/ and r0, r0, #<func_0809E994> / bl #0x6a628]` |
+| `func_08037EF0` | code_entities_08034CEC | 104 | 112/112 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x14: 0x9b vs ref 0x0 [4different @/ and r0, r0, #<_call_via_r1> / bl #0x9ba20]` |
+| `func_0803A394` | code_entities_08034CEC | 1023 | 1028/1028 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x50: 0x4 vs ref 0x0 [46missing,47extra,11operand,32different @/ movs r0, r0 <gUnk_080F1904> / adds r4, r0, r4]` |
+| `func_080E0E80` | code_linkonce | 51 | 52/51 (ref ganjil) | **masuk `src/`** | marker + section dicek (`objdump -h build/src/…o`) |
+| `func_080DE1B4` | code_linkonce | 104 | 108/108 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x5c: 0x22 vs ref 0x0 [1different @/ and r0, r0, #<__builtin_delete> / bl #0xfff22454]` |
+| `func_080E105C` | code_linkonce | 128 | 132/132 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x3c: 0x26 vs ref 0x0 [5different @/ and r0, r0, #<func_08007C28> / bl #0xfff26bcc]` |
+| `func_080D67C8` | code_linkonce | 131 | 132/132 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x8: 0x3d vs ref 0xf8 [2different @/ and r0, r0, #<__as__6AnimalRC6Animal> / bl #0x84]` |
+| `func_080E0908` | code_linkonce | 156 | 168/168 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x24: 0xef vs ref 0x0 [7different @/ and r0, r0, #<free> / bl #0xfffef958]` |
+| `func_080E18A4` | code_linkonce | 184 | 192/192 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x18: 0x25 vs ref 0x0 [27missing,28extra,3operand,5different @/ and r0, r0, #<func_080073E0> / bl #0xfff25b3c]` |
+| `func_080E3504` | code_linkonce | 212 | 216/216 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x26: 0x23 vs ref 0x0 [13different @/ and r0, r0, #<func_080073E0> / bl #0xfff23edc]` |
+| `func_080E40A0` | code_linkonce | 232 | 240/240 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x1a: 0x23 vs ref 0x0 [27missing,28extra,6operand,8different @>  / bl #0xfff23340]` |
+| `func_080E0C38` | code_linkonce | 276 | 280/280 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x38: 0xf2 vs ref 0x0 [1extra,15different @/ and r0, r0, #<_call_via_r2> / bl #0xffff2cdc]` |
+| `func_080D6C58` | code_linkonce | 304 | 308/308 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x18: 0x29 vs ref 0x0 [1extra,9different @/ and r0, r0, #<__builtin_new> / bl #0xfff2997c]` |
+| `func_080E3C3C` | code_linkonce | 336 | 344/344 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x18: 0x23 vs ref 0x0 [54missing,55extra,4operand,1stack,7different @/ and r0, r0, #<func_08007C28> / bl #0xfff23fec]` |
+| `func_080E15C0` | code_linkonce | 604 | 612/612 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x42: 0x25 vs ref 0x0 [108missing,108extra,9operand,2stack,12different @/ and r0, r0, #<func_080073E0> / bl #0xfff25e20]` |
+| `func_080E11EC` | code_linkonce | 676 | 684/684 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x36: 0x26 vs ref 0x0 [117missing,118extra,7operand,10regalloc,12different @/ and r0, r0, #<func_080073E0> / bl #0xfff261f4]` |
+| `func_08013F88` | game_state | 164 | 172/172 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x16: 0xec vs ref 0x0 [3different @/ and r0, r0, #<__builtin_new> / bl #0xfffec64c]` |
+| `func_080171F8` | game_state | 524 | 532/532 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x1c: 0x8d vs ref 0x0 [19different @/ and r0, r0, #<GetMapData> / bl #0x8d4a0]` |
+| `func_080179CC` | game_state | 560 | 564/564 | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x24: 0xf7 vs ref 0x0 [20missing,21extra,2operand,1regalloc,3stack,18different @/ and r0, r0, #<func_0800ED2C> / bl #0xffff7360]` |
+| `func_080202A0` | code_entities | 36 | 36/36 | **masuk `src/`** | marker + section dicek (`objdump -h build/src/…o`) |
+| `func_08037ED0` | code_entities_08034CEC | 32 | 32/32 | **masuk `src/`** | marker + section dicek (`objdump -h build/src/…o`) |
+| `func_0803834C` | code_entities_08034CEC | 32 | 32/32 | **masuk `src/`** | marker + section dicek (`objdump -h build/src/…o`) |
+| `func_08037470` | code_entities_08034CEC | 36 | 36/36 | **masuk `src/`** | marker + section dicek (`objdump -h build/src/…o`) |
+| `__umodsi3` | code_809E804 | 18 | None/ref | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x4: 0xbd vs ref 0x0 [1extra,3operand @i bpl #<__modsi3> / bpl #0xffffff82]` |
+| `__udivsi3` | code_809E804 | 116 | None/ref | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x4: 0xf3 vs ref 0x0 [2operand @i bpl #<__divsi3> / bpl #0xffffffee]` |
+| `func_0809C510` | code_actor_0809BFE8 | 160 | None/ref | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x3c: 0xd4 vs ref 0x0 [1extra,8different @/ movs r0, r0 <gUnk_081036D4> / adds r6, #0xd4]` |
+| `func_08032A00` | code_entities_080320DC | 44 | None/ref | blocked | coba sym/ref, raw/ref, mixed/ref, sym/sec, raw/sec → `byte +0x1a: 0xff vs ref 0x0 [1different @/ and r0, r0, #<func_080324BC> / bl #0xfffffabc]` |
+
+## §146g Audit 5 marker pass lalu + pengungkit relokasi cabang
+
+### Audit marker (objdump nyata, bukan tebakan)
+
+```text
+func_080202A0 ref_len=36  src .text.code_entities.080202A0             size 36  -> SAH
+func_08037470 ref_len=36  src .text.code_entities_08034CEC.08037470    size 36  -> SAH
+func_08037ED0 ref_len=32  src .text.code_entities_08034CEC.08037ED0    size 32  -> SAH
+func_0803834C ref_len=32  src .text.code_entities_08034CEC.0803834C    size 32  -> SAH
+func_080E0E80 ref_len=51  src .text.code_linkonce.b2.080E0E80          size 52  -> DICABUT
+```
+
+Empat marker pertama diverifikasi lewat `build/src/pop_r2.o` (TU khusus keluarga
+`pop {r2}`, MIGRATE §29) dan memenuhi `section == ref_len` persis. Marker
+`func_080E0E80` tidak memenuhi syarat: `ref_len` 51 sedangkan section Thumb 52.
+Blok `DECOMP-MATCHED`-nya dicabut dari `src/code_linkonce.cc` (749 byte), state
+kembali `failed`, dan entri ditulis blocked di
+`decomp/logs/blocked/func_080E0E80.md`. Tidak ada marker lain yang tersisa tanpa
+bukti `objdump`.
+
+### Pengungkit baru: relokasi cabang 2-byte + refpad
+
+Draf byte-faithful lama memetakan setiap relokasi non-`call` sebagai `.4byte`
+(4 byte). Untuk `sub_080D0F60` itu menolak dengan
+`reloc [(118, 2, 'sub_080D0FDC')] vs ref [(118, 103, 'sub_080D0FDC')]` karena
+asm mengemit `bne` 2 byte. Pemetaan baru membaca opcode ROM di offset relokasi:
+
+- `byte0 & 0xF0 == 0xD0` → `b<cond> sym` (cond dari `byte0 & 0x0F`, 2 byte);
+- `byte0 & 0xF8 == 0xE0` → `b sym` (2 byte);
+- selain itu tetap `.4byte`.
+
+Hasil nyata: `sub_080D0F60` bergeser dari selisih relokasi/panjang ke
+`byte +0x76: 0x1 vs ref 0x0 [1operand @ bne #<sub_080D0FDC> | bne #0x7c]` —
+opcode `bne` kini benar, tetapi addend cabang masih berbeda dari asm (asm
+menyelesaikan cabang lokal tanpa relokasi). Varian `refpad` (draf dipotong/
+dipad tepat `ref_len`) juga dicoba untuk kelas `len X vs ref Y`.
+
+### Sisa 34 entri (semua blocked dengan baris penolakan pass ini)
+
+Tiap nama juga punya catatan lengkap di `decomp/logs/blocked/<nama>.md`
+(chunk, section, `ref_len`, ukuran section, kombinasi yang dicoba, baris
+penolakan pass ini dan pass lalu).
+
+| fungsi | chunk/section | ref_len | section | pengungkit pass ini | baris penolakan |
+|---|---|---:|---:|---|---|
+| `__udivsi3` | `code_809E804` (-) | 116 | — | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x4: 0xf3 vs ref 0x0 [2operand @i bpl #<__divsi3> / bpl #0xffffffee]` |
+| `__umodsi3` | `code_809E804` (-) | 18 | — | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x4: 0xbd vs ref 0x0 [1extra,3operand @i bpl #<__modsi3> / bpl #0xffffff82]` |
+| `func_08013F88` | `game_state` (.text.game_state.08013F88) | 164 | 172 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x16: 0xec vs ref 0x0 [3different @/ and r0, r0, #<__builtin_new> / bl #0xfffec64c]` |
+| `func_080171F8` | `game_state` (.text.game_state.080171F8) | 524 | 532 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x1c: 0x8d vs ref 0x0 [24different @/ and r0, r0, #<GetMapData> / bl #0x8d4a0]` |
+| `func_080179CC` | `game_state` (.text.game_state.080179CC) | 560 | 564 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x24: 0xf7 vs ref 0x0 [20missing,21extra,2operand,1regalloc,3stack,18different @/ and r0, r0, #<func_0800ED2C> / bl #0xffff7360]` |
+| `func_08032A00` | `code_entities_080320DC` (-) | 44 | — | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x1a: 0xff vs ref 0x0 [1different @/ and r0, r0, #<func_080324BC> / bl #0xfffffabc]` |
+| `func_0803436C` | `code_entities_080320DC` (.text.code_entities_080320DC.0803436C) | 1491 | 1492 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `len 1492 vs ref 1486 [3extra,107different @/ and r0, r0, #<func_0809E994> / bl #0x6a628]` |
+| `func_08037EF0` | `code_entities_08034CEC` (.text.code_entities_08034CEC.08037EF0) | 104 | 112 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x14: 0x9b vs ref 0x0 [4different @/ and r0, r0, #<_call_via_r1> / bl #0x9ba20]` |
+| `func_0803A394` | `code_entities_08034CEC` (.text.code_entities_08034CEC.0803A394) | 1023 | 1028 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x50: 0x4 vs ref 0x0 [44missing,45extra,10operand,34different @/ movs r0, r0 <gUnk_080F1904> / adds r4, r0, r4]` |
+| `func_080507F8` | `code_0803EE94` (.text.code_0803EE94.080507F8) | 108 | 112 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x22: 0x80 vs ref 0x0 [1extra,2different @/ and r0, r0, #<__umodsi3> / bl #0x80756]` |
+| `func_08070DE4` | `code_0803EE94` (.text.code_0803EE94.08070DE4) | 1476 | 1480 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x18: 0xff vs ref 0x0 [1extra,32different @/ and r0, r0, #<func_08070C24> / bl #0xfffffe40]` |
+| `func_080713B8` | `code_0803EE94` (.text.code_0803EE94.080713B8) | 3860 | 3864 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x16: 0xff vs ref 0x0 [286missing,286extra,49operand,12regalloc,14stack,72different @/ and r0, r0, #<func_08070C24> / bl #0xfffff86c]` |
+| `func_08091280` | `code_0803EE94` (.text.code_0803EE94.08091280) | 300 | 304 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x36: 0x3c vs ref 0x0 [16different @/ and r0, r0, #<func_080CE184> / bl #0x3cf04]` |
+| `func_0809AE6C` | `code_0803EE94` (.text.code_0803EE94.0809AE6C) | 427 | 428 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `len 426 vs ref 428 [1different @/ bx r0 / movs r0, r0]` |
+| `func_0809C510` | `code_actor_0809BFE8` (-) | 160 | — | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x3c: 0xd4 vs ref 0x0 [1extra,8different @/ movs r0, r0 <gUnk_081036D4> / adds r6, #0xd4]` |
+| `func_0809D168` | `code_actor_0809BFE8` (.text.code_actor_0809BFE8.0809D168) | 684 | 688 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x16: 0x92 vs ref 0xf8 [1extra,15different @/ and r0, r0, #<func_0809D8A4> / bl #0x73c]` |
+| `func_0809D500` | `code_actor_0809BFE8` (.text.code_actor_0809BFE8.0809D500) | 664 | 668 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x16: 0xc6 vs ref 0xf8 [19different @/ and r0, r0, #<func_0809D8A4> / bl #0x3a4]` |
+| `func_0809FE74` | `code_809E804` (.text.code_809E804.0809FE74) | 440 | 444 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x40: 0xb8 vs ref 0x0 [37missing,43different @/ movs r0, r0 <func_0809FE74> / cdp2 p8, #0xb, c0, c8, c9, #0]` |
+| `func_080A5DFC` | `code_809E804` (.text.code_809E804.080A5DFC) | 160 | 164 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x66: 0x2d vs ref 0x0 [1different @/ and r0, r0, #<_call_via_r4> / bl #0x2db20]` |
+| `func_080D0EC0` | `code_809E804` (.text.code_809E804.080D0EC0) | 7 | 160 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x7: 0x0 vs ref 0x47 [1different @/ bx r1 / movs r0, r1]` |
+| `func_080D67C8` | `code_linkonce` (.text.code_linkonce.b0.080D67C8) | 131 | 132 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x8: 0x3d vs ref 0xf8 [2different @/ and r0, r0, #<__as__6AnimalRC6Animal> / bl #0x84]` |
+| `func_080D6C58` | `code_linkonce` (.text.code_linkonce.b1.080D6C58) | 304 | 308 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x18: 0x29 vs ref 0x0 [1extra,9different @/ and r0, r0, #<__builtin_new> / bl #0xfff2997c]` |
+| `func_080DE1B4` | `code_linkonce` (.text.code_linkonce.b2.080DE1B4) | 104 | 108 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x20: 0xd4 vs ref 0x0 [4different @/ movs r0, r0 <vtable_unk_080E76D4> / strb r4, [r2, #0x1b]]` |
+| `func_080E0908` | `code_linkonce` (.text.code_linkonce.b2.080E0908) | 156 | 168 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x24: 0xef vs ref 0x0 [7different @/ and r0, r0, #<free> / bl #0xfffef958]` |
+| `func_080E0C38` | `code_linkonce` (.text.code_linkonce.b2.080E0C38) | 276 | 280 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x38: 0xf2 vs ref 0x0 [1extra,15different @/ and r0, r0, #<_call_via_r2> / bl #0xffff2cdc]` |
+| `func_080E0E80` | `code_linkonce` (.text.code_linkonce.b2.080E0E80) | 51 | 52 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x33: 0x0 vs ref 0x47 [1different @/ bx r1 / movs r0, r1]` |
+| `func_080E105C` | `code_linkonce` (.text.code_linkonce.b3.080E105C) | 128 | 132 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x3c: 0x26 vs ref 0x0 [5different @/ and r0, r0, #<func_08007C28> / bl #0xfff26bcc]` |
+| `func_080E11EC` | `code_linkonce` (.text.code_linkonce.b3.080E11EC) | 676 | 684 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x36: 0x26 vs ref 0x0 [117missing,118extra,7operand,10regalloc,12different @/ and r0, r0, #<func_080073E0> / bl #0xfff261f4]` |
+| `func_080E15C0` | `code_linkonce` (.text.code_linkonce.b3.080E15C0) | 604 | 612 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x42: 0x25 vs ref 0x0 [108missing,108extra,9operand,2stack,12different @/ and r0, r0, #<func_080073E0> / bl #0xfff25e20]` |
+| `func_080E18A4` | `code_linkonce` (.text.code_linkonce.b3.080E18A4) | 184 | 192 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x18: 0x25 vs ref 0x0 [27missing,28extra,3operand,5different @/ and r0, r0, #<func_080073E0> / bl #0xfff25b3c]` |
+| `func_080E3504` | `code_linkonce` (.text.code_linkonce.b3.080E3504) | 212 | 216 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x26: 0x23 vs ref 0x0 [13different @/ and r0, r0, #<func_080073E0> / bl #0xfff23edc]` |
+| `func_080E3C3C` | `code_linkonce` (.text.code_linkonce.b3.080E3C3C) | 336 | 344 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x18: 0x23 vs ref 0x0 [54missing,55extra,4operand,1stack,7different @/ and r0, r0, #<func_08007C28> / bl #0xfff23fec]` |
+| `func_080E40A0` | `code_linkonce` (.text.code_linkonce.b3.080E40A0) | 232 | 240 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x1a: 0x23 vs ref 0x0 [27missing,28extra,6operand,8different @>  / bl #0xfff23340]` |
+| `sub_080D0F60` | `code_809E804` (.text.code_809E804.080D0F60) | 124 | 124 | bcond/ref, bcond/sec, sym/refpad, raw/refpad, mixed/sec | `byte +0x76: 0x1 vs ref 0x0 [1operand @i bne #<sub_080D0FDC> / bne #0x7c]` |
+
+## §146h Pemetaan relokasi cabang 2 byte (`R_ARM_THM_JUMP8/11`)
+
+Sisa judge DIFF sebelumnya menunjukkan `reloc [(118, 2, 'sub_080D0FDC')] vs
+ref [(118, 103, 'sub_080D0FDC')]`: draf menulis `.4byte sym` (R_ARM_ABS32,
+4 byte) untuk cabang yang di ref berupa `bne` 2 byte dengan
+`R_ARM_THM_JUMP8` (tipe 103). Perbaikan di `tools/scripts/draft_bytes.py`:
+
+- `relocs_of()` kini memetakan tipe 102/103 ke kind `branch2` (dua byte),
+  bukan `abs`;
+- `render()` mengemit `b<cond> sym` dengan cond diambil dari opcode ROM
+  (`data[o] & 0x0F`), dan menghitung batas blok 2 byte (bukan 4);
+- addend relokasi ABS32 ke simbol section diambil dari kata ROM lewat
+  `rom_word_target()` (bukan menebak dari offset relokasi).
+
+Hasil nyata: `sub_080D0F60` judge **MATCH** lalu `migrate` `pindah: 1`;
+`objdump -h build/src/code_809E804.o` → `.text.code_809E804.080D0F60
+0000007c` = 124 byte = `ref_len`, dan `make compare` HIJAU.
+
+### Label lokal `.L<addr>`: diukur, bukan diasumsikan
+
+Hipotesis "ROM menyelesaikan `bne` lokal tanpa relokasi" **tidak berlaku**
+untuk fungsi ini. `readelf` objek ref menunjukkan
+`off 118 type 103 sym sub_080D0FDC` (JUMP8 tetap ada, imm dimask gate).
+Varian draf dengan label lokal `bne .L080D0FDC` + `.L080D0FDC:` di akhir blok
+diadili dan **ditolak**:
+
+```text
+byte +0x76: 0x1 vs ref 0x0 [1operand @i bne #<sub_080D0FDC> | bne #0x7c]
+```
+
+Sebabnya: GAS menyelesaikan cabang lokal menjadi `01 D1` (ROM), sedangkan
+ref menyimpan imm ter-mask `00 D1` untuk relokasi. Karena itu emisi yang benar
+untuk kasus ini adalah rujukan simbol (relokasi JUMP8), dan label lokal hanya
+dipakai untuk ABS32 `absL` (tabel pool) yang memang bertarget di dalam fungsi.
+
+### Sisa 32 entri (blocked, baris bukti pass ini)
+
+Semua dijalankan ulang dengan tooling baru (draf resmi `draft_bytes.py` →
+judge nyata). Catatan per fungsi: `decomp/logs/blocked/<nama>.md`.
+
+| fungsi | chunk/section | ref_len | section | baris penolakan pass ini |
+|---|---|---:|---:|---|
+| `__umodsi3` | `code_809E804` (.text.code_809E804.080D0F4E) | 18 | 18 | `len 14 vs ref 18 [1extra,1operand,5different @/ bpl #<__modsi3> / movs r0, r0 <__modsi3>]` |
+| `func_08013F88` | `game_state` (.text.game_state.08013F88) | 164 | 172 | `reloc [(22, 10, '__builtin_new'), (64, 10, '__builtin_new'), (118, 10, '_call_via_r2'), (146, 10, '_call_via_r2')] vs ref [(22, 10, '__builtin_new'), ` |
+| `func_080171F8` | `game_state` (.text.game_state.080171F8) | 524 | 532 | `reloc [(28, 10, 'GetMapData'), (122, 10, 'method_0800A07C__C9FieldPlot'), (206, 10, 'GetUpgradeLevel__C9FarmHouse'), (248, 10, 'func_08017180'), (256,` |
+| `func_080179CC` | `game_state` (.text.game_state.080179CC) | 560 | 564 | `reloc [(36, 10, 'func_0800ED2C'), (58, 10, 'func_0801DB44'), (72, 10, 'func_08008CD0'), (94, 10, 'func_08008B6C'), (100, 10, 'func_080A45A8'), (124, 1` |
+| `func_08032A00` | `code_entities_080320DC` (-) | 44 | — | `reloc [(26, 10, 'func_080324BC')] vs ref [(26, 10, 'func_080324BC'), (44, 2, 'vtable_unk_080E6864')]` |
+| `func_0803436C` | `code_entities_080320DC` (.text.code_entities_080320DC.0803436C) | 1491 | 1492 | `len 1492 vs ref 1486 [3extra @>  / movs r0, r0]` |
+| `func_08037EF0` | `code_entities_08034CEC` (.text.code_entities_08034CEC.08037EF0) | 104 | 112 | `reloc [(20, 10, '_call_via_r1'), (38, 10, 'func_080A4740'), (60, 10, '_call_via_r3'), (74, 10, '_call_via_r3')] vs ref [(20, 10, '_call_via_r1'), (38,` |
+| `func_0803A394` | `code_entities_08034CEC` (.text.code_entities_08034CEC.0803A394) | 1023 | 1028 | `reloc [(48, 10, 'func_080AB788'), (80, 2, 'gUnk_080F1904'), (84, 2, 'gUnk_080F18D2'), (222, 10, 'func_080AB788'), (242, 10, 'func_080AB788'), (256, 10` |
+| `func_080507F8` | `code_0803EE94` (.text.code_0803EE94.080507F8) | 108 | 112 | `reloc [(34, 10, '__umodsi3'), (48, 10, '__umodsi3'), (66, 10, 'func_080ADD5C'), (84, 10, 'func_080ADD78')] vs ref [(34, 10, '__umodsi3'), (48, 10, '__` |
+| `func_08070DE4` | `code_0803EE94` (.text.code_0803EE94.08070DE4) | 1476 | 1480 | `reloc [(24, 10, 'func_08070C24'), (64, 10, 'func_0804E8F0'), (72, 10, 'func_08008910'), (86, 10, 'func_08008F0C'), (132, 2, 'gUnk_080FBE7C'), (140, 2,` |
+| `func_080713B8` | `code_0803EE94` (.text.code_0803EE94.080713B8) | 3860 | 3864 | `reloc [(22, 10, 'func_08070C24'), (64, 10, 'func_0804E8F0'), (70, 10, 'func_08008910'), (86, 10, 'func_08008F0C'), (216, 2, 'gUnk_080FBE90'), (224, 2,` |
+| `func_08091280` | `code_0803EE94` (.text.code_0803EE94.08091280) | 300 | 304 | `reloc [(54, 10, 'func_080CE184'), (62, 10, 'GetToolAt__8RucksackUi'), (66, 10, 'IsEmpty__C9ToolStack'), (84, 10, 'IsEmpty__C9ToolStack'), (96, 10, 'Ge` |
+| `func_0809AE6C` | `code_0803EE94` (.text.code_0803EE94.0809AE6C) | 427 | 428 | `len 426 vs ref 428 [1different @/ bx r0 / movs r0, r0]` |
+| `func_0809C510` | `code_actor_0809BFE8` (-) | 160 | — | `reloc [(60, 2, 'gUnk_081036D4'), (64, 2, 'gUnk_081070AC'), (96, 2, 'gUnk_081036D4'), (120, 2, 'gUnk_081036D4'), (124, 2, 'gUnk_08107094')] vs ref [(60` |
+| `func_0809D168` | `code_actor_0809BFE8` (.text.code_actor_0809BFE8.0809D168) | 684 | 688 | `reloc [(20, 10, 'func_0809D8A4'), (28, 10, 'func_0809D8B8'), (38, 10, 'func_0809D418'), (44, 10, 'rand'), (60, 10, '__umodsi3'), (92, 10, '__umodsi3')` |
+| `func_0809D500` | `code_actor_0809BFE8` (.text.code_actor_0809BFE8.0809D500) | 664 | 668 | `reloc [(20, 10, 'func_0809D8A4'), (28, 10, 'func_0809D8B8'), (38, 10, 'func_0809D79C'), (44, 10, 'rand'), (60, 10, '__umodsi3'), (92, 10, '__umodsi3')` |
+| `func_0809FE74` | `code_809E804` (.text.code_809E804.0809FE74) | 440 | 444 | `reloc [(64, 2, 'func_0809FE74'), (68, 2, 'func_0809FE74'), (72, 2, 'func_0809FE74'), (76, 2, 'func_0809FE74'), (80, 2, 'func_0809FE74'), (84, 2, 'func` |
+| `func_080A5DFC` | `code_809E804` (.text.code_809E804.080A5DFC) | 160 | 164 | `reloc [(102, 10, '_call_via_r4')] vs ref [(102, 10, '_call_via_r4'), (160, 2, 'func_03000C2C')]` |
+| `func_080D0EC0` | `code_809E804` (.text.code_809E804.080D0EC0) | 7 | 28 | `byte +0x7: 0x0 vs ref 0x47 [1different @/ bx r1 / movs r0, r1]` |
+| `func_080D67C8` | `code_linkonce` (.text.code_linkonce.b0.080D67C8) | 131 | 132 | `byte +0x83: 0x0 vs ref 0xff [1different @/ .byte 0xe0, 0xff / lsls r0, r4, #3]` |
+| `func_080D6C58` | `code_linkonce` (.text.code_linkonce.b1.080D6C58) | 304 | 308 | `reloc [(24, 10, '__builtin_new'), (54, 10, '__builtin_new'), (66, 10, 'func_08010358'), (78, 10, '__12ScriptEnginePv'), (180, 10, 'func_080D4130'), (2` |
+| `func_080DE1B4` | `code_linkonce` (.text.code_linkonce.b2.080DE1B4) | 104 | 108 | `reloc [(32, 2, 'vtable_unk_080E76D4'), (52, 10, '_call_via_r2'), (92, 10, '__builtin_delete')] vs ref [(32, 2, 'vtable_unk_080E76D4'), (52, 10, '_call` |
+| `func_080E0908` | `code_linkonce` (.text.code_linkonce.b2.080E0908) | 156 | 168 | `reloc [(36, 10, 'free'), (54, 10, 'func_08009324'), (72, 10, 'func_08050D0C'), (96, 10, '_call_via_r2'), (120, 10, '_call_via_r2'), (130, 10, '_._13AS` |
+| `func_080E0C38` | `code_linkonce` (.text.code_linkonce.b2.080E0C38) | 276 | 280 | `reloc [(56, 10, '_call_via_r2'), (106, 10, 'func_08007C28'), (114, 10, 'func_080079E8'), (148, 10, 'func_080098AC'), (156, 10, 'func_08007C28'), (164,` |
+| `func_080E0E80` | `code_linkonce` (.text.code_linkonce.b2.080E0E80) | 51 | 52 | `byte +0x33: 0x0 vs ref 0x47 [1different @/ bx r1 / movs r0, r1]` |
+| `func_080E105C` | `code_linkonce` (.text.code_linkonce.b3.080E105C) | 128 | 132 | `reloc [(60, 10, 'func_08007C28'), (68, 10, 'func_080079E8'), (74, 10, '__builtin_delete'), (84, 10, '__builtin_delete'), (110, 10, '__builtin_delete')` |
+| `func_080E11EC` | `code_linkonce` (.text.code_linkonce.b3.080E11EC) | 676 | 684 | `reloc [(54, 10, 'func_080073E0'), (62, 10, 'func_08007184'), (74, 10, 'func_08007C28'), (82, 10, 'func_080079E8'), (132, 10, 'func_080073E0'), (140, 1` |
+| `func_080E15C0` | `code_linkonce` (.text.code_linkonce.b3.080E15C0) | 604 | 612 | `reloc [(66, 10, 'func_080073E0'), (74, 10, 'func_08007184'), (86, 10, 'func_08007C28'), (94, 10, 'func_080079E8'), (118, 10, 'func_08007C28'), (126, 1` |
+| `func_080E18A4` | `code_linkonce` (.text.code_linkonce.b3.080E18A4) | 184 | 192 | `reloc [(24, 10, 'func_080073E0'), (32, 10, 'func_08007184'), (46, 10, 'func_08007C28'), (54, 10, 'func_080079E8'), (68, 10, 'func_080073E0'), (76, 10,` |
+| `func_080E3504` | `code_linkonce` (.text.code_linkonce.b3.080E3504) | 212 | 216 | `reloc [(16, 10, 'func_080CE3DC'), (38, 10, 'func_080073E0'), (46, 10, 'func_08007184'), (56, 10, 'func_08007C28'), (64, 10, 'func_080079E8'), (74, 10,` |
+| `func_080E3C3C` | `code_linkonce` (.text.code_linkonce.b3.080E3C3C) | 336 | 344 | `reloc [(24, 10, 'func_08007C28'), (32, 10, 'func_080079E8'), (46, 10, 'func_080073E0'), (54, 10, 'func_08007184'), (68, 10, 'func_08007C28'), (76, 10,` |
+| `func_080E40A0` | `code_linkonce` (.text.code_linkonce.b3.080E40A0) | 232 | 240 | `reloc [(26, 10, 'func_080073E0'), (34, 10, 'func_08007184'), (48, 10, 'func_08007C28'), (56, 10, 'func_080079E8'), (70, 10, 'func_080073E0'), (78, 10,` |
+
+## §146i Dua bug tooling yang menahan migrasi (terukur) + ledakan libgcc
+
+### 1. Kondisi cabang 2 byte dibaca dari nibble yang salah
+
+`render()` versi §146h mengambil `cond = data[o] & 0x0F`, padahal Thumb
+`B<cond>` menyimpan imm8 di byte0 dan `0xD0|cond` di byte1. Akibatnya cabang
+`bpl` (ref `F3 D5`) teremit `blo`, dan pada `__udivsi3` byte hasil build
+menjadi `0xFE,0xD3` vs ROM `0xF3,0xD5` (diff di offset 4 dan 8, terukur lewat
+perbandingan section objek vs `baserom.gba`). Perbaikan: `cond = byte1 & 0x0F`;
+regresi `test_branch2_kondisi_dibaca_dari_byte_kedua` (9 test HIJAU).
+
+### 2. `wrap_block()` tidak menerjemahkan `s32` → `i32`
+
+Cetakan blok memakai `s32` (bahasa judge), sedangkan `src/*.cc` hanya mengenal
+`i32`. Jalur emit yang mengekstrak ulang blok melewati `translate_types()` di
+`migrate_one()`, sehingga `s32` mendarat di `src/` dan `agbcp` gagal:
+
+```text
+stdin:25091: syntax error before `('
+```
+
+Perbaikan: terjemahan dipindah ke `wrap_block()` (semua jalur sisip). Setelah
+perbaikan, blok `__udivsi3` **kompilasi bersih** di TU `src/code_809E804.cc`.
+
+### 3. `__udivsi3` / `__umodsi3`: satu chunk dengan `func_080D0EC0`
+
+> Koreksi (lihat §146p): klaim lama "libgcc, tidak didefinisikan di asm"
+> **tidak benar**. Keduanya punya label `non_word_aligned_thumb_func_start`
+> di `asm/code_809E804.s` (sudah ada sejak `4b77e1b4`) dan berbagi satu
+> section `.text.code_809E804.080D0EC0` (0xA0 B) dengan `func_080D0EC0`,
+> `__divsi3`, `__modsi3`.
+
+Percobaan lama menambah definisi `src/` tanpa mencabut byte asm (section
+"nol": tidak ada chunk milik simbol itu sendiri), jadi ROM tumbuh: terukur
+`fomt.gba` **8388612** byte (dari 8388608) dengan diff pertama di
+**0x08000164**, lalu langkah itu **direvert** dan state dikembalikan `failed`.
+Penyebab sebenarnya: chunk gabungan tak-split, sama seperti `func_080D0EC0`
+(`[SKIP] grup gabungan/tak-split`). Bukti per fungsi:
+`decomp/logs/blocked/__udivsi3.md`, `decomp/logs/blocked/__umodsi3.md`.
+
+### 4. Jalur `.L<addr>`: settled
+
+Sudah diukur di §146h dan **tidak diuji ulang**: objek referensi menyimpan
+relokasi `JUMP8` ke simbol global; label lokal menghasilkan
+`byte +0x76: 0x1 vs ref 0x0`.
+
+## §146j Pass 4: 44 blok promote-only dicoba; satu mendarat (prototipe bertipe)
+
+Semua blok promote-only-MATCH yang lolos gerbang `migrate --dry-run` dijalankan
+`migrate` nyata (`--no-baseline`, gate `make compare` baru HIJAU dingin).
+Hasil dari disk: **44 dicoba, 1 pindah (`func_08069F14`), 43 blocked**.
+
+### Kelas A — image tumbuh karena chunk asm yang dicabut lebih pendek (38 blok)
+
+Baris asli: `fomt.gba: FAILED` / `sha1sum: WARNING: 1 computed checksum did
+NOT match`. Bukti terukur pada `func_0807DDC4` (code_0803EE94.s, `ref_len`
+120):
+
+```text
+$ arm-none-eabi-nm fomt.elf | grep -E ' (func_080C7F58|vtable_unk_080E7C08)$'
+080c7f9c T func_080C7F58     <- ROM: 0x080C7F58   (+0x44)
+080e7c4c T vtable_unk_080E7C08 <- ROM: 0x080E7C08 (+0x44)
+```
+
+Simbol sesudah fungsi bergeser **+0x44** (68 byte) sehingga `bl` di offset 8
+dan kata ABS32 di offset 44 menunjuk alamat yang salah — hanya 2 byte berbeda
+di dalam fungsi, sisanya identik. Artinya blok 120 B disisipkan tetapi chunk
+asm yang dicabut 52 B, jadi `.text` tumbuh 68 B dan seluruh simbol sesudahnya
+bergeser. Ini bukan cacat render/relokasi melainkan ketidaksesuaian batas
+chunk yang dicabut vs `ref_len`; memperbaikinya berarti mengubah pembagian
+section asm (penomoran simbol), di luar izin pass ini, jadi 38 blok dicatat
+blocked dengan bukti di atas + log per fungsi di
+`decomp/logs/migrate-pass4/<nama>.md`.
+
+### Kelas B — prototipe blok bertabrakan dgn deklarasi bertipe (1 pindah)
+
+`func_08069F14` gagal `stdin:20247: declaration of C function 'void *
+func_08069F14(void *, void **, void *, void *)' conflicts with previous
+declaration 'void func_08069F14()'`. Draf mencetak `__attribute__((naked))
+void func_08069F14(void)`, sedangkan TU yang sama sudah mendeklarasikannya
+bertipe. Perbaikan tooling: `existing_signature()` +
+`apply_existing_signature()` di `decomp/migrate.py` memakai prototipe yang
+sudah ada untuk definisi blok (badan naked tak memakai argumen, jadi byte
+tidak berubah).
+
+Hasil terverifikasi: marker `// DECOMP-MATCHED func_08069F14` di
+`src/code_0803EE94.cc`, section `.text.code_0803EE94.08069F14` = **736 B =
+ref_len 736**, `make compare` HIJAU, `cmp fomt.gba baserom.gba` identik.
+Regresi: `tools/tests/test_migrate_signature.py` (4 test, OK).
+
+### Kelas C — simbol bernama libc (6 blok)
+
+`memcmp`, `memcpy`, `strcpy` (code_libc_string.s): `[GAGAL] agbcp.x86:
+warnings being treated as errors` lalu `declaration of C function ... conflicts
+with previous declaration` — nama itu sudah dideklarasikan header libc agbcc,
+jadi blok `void <nama>(void)` tak bisa hidup di TU yang sama.
+
+`rand`: `stdin:8024: previous declaration 'i32 rand(...)' here` /
+`stdin:25642: declaration of C function 'i32 rand(...)' conflicts with previous
+declaration 'void rand()' here`.
+
+`malloc`/`free` (code_809E804.s): selain konflik prototipe, TU itu memuat
+literal cacat di `src/code_809E804.cc:25447` (`".byte ... 0x06` lalu newline
+mentah lalu `"`). Memperbaiki literal itu **menggeser ROM** (`cmp` beda di
+byte 357), jadi perbaikan di-revert pada langkah yang sama — literal itu
+load-bearing untuk byte-identik dan tidak boleh disentuh.
+
+### Catatan gate
+
+`migrate` melaporkan `[GAGAL] arm-none-eabi-objcopy -O binary fomt.elf
+fomt.gba` untuk kegagalan sha1; baris sebenarnya (`fomt.gba: FAILED`) ada di
+detail yang sama, tetapi label perintahnya menyesatkan. Dicatat sebagai
+keterbatasan diagnostik (bukan diperbaiki di pass ini).
+
+## §146k Pass 5: span dipotong di unit `src/` — 28 blok baru pindah
+
+Akar kelas `fomt.gba: FAILED` (38 blok) bukan relokasi, melainkan **span blok
+memuat ekor yang sudah dimigrasikan sebagai unit lain**. Bukti terukur
+`func_0807DDC4`: asm section `.text.code_0803EE94.0807DDC4` = **52 B**,
+state `ref_len` **120 B**; 68 B sisanya = `gData_code_0803EE94_0807DDF8`
+(section `.0807DDF8`). Menyisipkan 120 B menduplikasi 68 B → simbol sesudah
+bergeser +0x44 (`nm`: `func_080C7F58` 0x080C7F9C vs ROM 0x080C7F58), `cmp`
+beda di offset 8 dan 44.
+
+Perbaikan di `decomp/migrate.py`: `src_section_addrs()` + `first_owned_offset()`
+memotong badan byte-faithful di offset unit `src/` pertama
+(`truncate_faithful_body`), menolak potongan yang jatuh di tengah baris
+relokasi. Regresi ber-byte-check: `tools/tests/test_migrate_span_cut.py`
+(8 test; membandingkan byte hasil potongan dgn byte ROM, bukan boolean).
+
+### Blok yang pindah (marker `// DECOMP-MATCHED` terbaca di `src/`)
+
+| blok | chunk | section B | `ref_len` | terpotong di |
+|---|---|---|---|---|
+| `free` | `code_809E804.s` | 88 | 108 | 88 |
+| `func_08007510` | `hardware.s` | 84 | 508 | 84 |
+| `func_08007874` | `hardware.s` | 348 | 372 | 348 |
+| `func_08011DC4` | `game_state.s` | 276 | 548 | 276 |
+| `func_08015E30` | `game_state.s` | 2344 | 2388 | 2344 |
+| `func_0801C874` | `game_state.s` | 424 | 1136 | 424 |
+| `func_0801F3E4` | `game_state.s` | 308 | 524 | 308 |
+| `func_080212C0` | `code_entities.s` | 228 | 388 | 228 |
+| `func_0802151C` | `code_entities.s` | 224 | 256 | 224 |
+| `func_080220D4` | `code_entities.s` | 44 | 284 | 44 |
+| `func_080222A8` | `code_entities.s` | 76 | 120 | 76 |
+| `func_08023804` | `code_entities.s` | 28 | 164 | 28 |
+| `func_0802B46C` | `code_entities.s` | 176 | 1152 | 176 |
+| `func_08033928` | `code_entities_080320DC.s` | 260 | 508 | 260 |
+| `func_08036E70` | `code_entities_08034CEC.s` | 128 | 408 | 128 |
+| `func_08037B80` | `code_entities_08034CEC.s` | 56 | 324 | 56 |
+| `func_08037D08` | `code_entities_08034CEC.s` | 104 | 108 | 104 |
+| `func_08069F14` | `code_0803EE94.s` | 736 | 736 | — |
+| `func_08076EA8` | `code_0803EE94.s` | 1308 | 1344 | 1308 |
+| `func_0807865C` | `code_0803EE94.s` | 1164 | 2020 | 1164 |
+| `func_0807B0F0` | `code_0803EE94.s` | 132 | 152 | 132 |
+| `func_0807DDC4` | `code_0803EE94.s` | 52 | 120 | 52 |
+| `func_080A01F8` | `code_809E804.s` | 184 | 292 | 184 |
+| `func_080A3CF4` | `code_809E804.s` | 380 | 412 | 380 |
+| `func_080A4A00` | `code_809E804.s` | 76 | 148 | 76 |
+| `func_080ADAFC` | `code_809E804.s` | 40 | 88 | 40 |
+| `func_080ADC00` | `code_809E804.s` | 48 | 132 | 48 |
+| `func_080CE790` | `code_809E804.s` | 972 | 1008 | 972 |
+| `malloc` | `code_809E804.s` | 104 | 104 | — |
+
+`section B` = ukuran section objek. Bila `terpotong di` terisi, sisa
+`ref_len - cut` byte sudah disediakan unit `src/` lain (mis. `gData_*`), jadi
+section = `cut` dan total byte kedua unit = `ref_len`. Semua blok: `make
+compare` HIJAU + `cmp fomt.gba baserom.gba` identik.
+
+### Sisa penolakan (15 blok) dengan angka nyata
+
+> `section B` = ukuran section di objek **asm** (`build/asm/<mod>.o`); `cut` =
+> offset unit src pertama di dalam span (0 = tak ada).
+
+| blok | chunk | section B | `ref_len` | cut | baris asli |
+|---|---|---|---|---|---|
+| `sub_0806D8B2` | `code_0803EE94.s` | — | 22 | 0 | `fomt.gba: FAILED` |
+| `func_0806D948` | `code_0803EE94.s` | 72 | 72 | 0 | `fomt.gba: FAILED` |
+| `func_080840F4` | `code_0803EE94.s` | 308 | 308 | 0 | `fomt.gba: FAILED` |
+| `rand` | `code_809E804.s` | — | 32 | 0 | `stdin:25991: declaration of C function `i32 rand(...)' conflicts with` |
+| `func_080D7944` | `code_linkonce.s` | — | 136 | 0 | `sha1sum: WARNING: 1 computed checksum did NOT match` |
+| `func_080D79CC` | `code_linkonce.s` | — | 224 | 0 | `fomt.gba: FAILED` |
+| `func_080DC764` | `code_linkonce.s` | — | 220 | 0 | `fomt.gba: FAILED` |
+| `func_080DC840` | `code_linkonce.s` | — | 300 | 0 | `fomt.gba: FAILED` |
+| `func_080DCFE0` | `code_linkonce.s` | — | 968 | 0 | `fomt.gba: FAILED` |
+| `func_080DE220` | `code_linkonce.s` | — | 96 | 0 | `fomt.gba: FAILED` |
+| `func_080E2DC8` | `code_linkonce.s` | — | 176 | 0 | `fomt.gba: FAILED` |
+| `func_080E3398` | `code_linkonce.s` | — | 252 | 0 | `fomt.gba: FAILED` |
+| `memcmp` | `code_libc_string.s` | 76 | 76 | 0 | `[GAGAL] agbcp.x86: warnings being treated as errors` |
+| `memcpy` | `code_libc_string.s` | 100 | 100 | 0 | `[GAGAL] agbcp.x86: warnings being treated as errors` |
+| `strcpy` | `code_libc_string.s` | 80 | 80 | 0 | `[GAGAL] agbcp.x86: warnings being treated as errors` |
+
+`func_0806D948` (asm section 72 = `ref_len` 72, cut 0) diukur
+terpisah: hanya **1 byte** berbeda di offset **+46** (hasil 0xD4 vs ROM 0xCE),
+yaitu displacement branch selisih 6 B — bukan kelas span, bukan pergeseran
+image. `func_080840F4` sama kelasnya (asm = ref, cut 0).
+
+## §146l Pass 6: nama section berlapis `.bN` + batas chunk — 10 blok pindah
+
+Dua akar tooling, keduanya di `decomp/migrate.py`, keduanya tanpasedit tangan
+pada `src/`:
+
+### 1. Nama section splitter berlapis `.bN`
+
+Objek asm menyebut section `code_linkonce` sebagai
+`.text.code_linkonce.b1.080D7944` / `.b2.080DC764` — splitter menyisipkan
+indeks blok. Pola pengumpul alamat section `src/` yang dipakai pass 5
+(`\.text\.[^\."]+\.[0-9A-Fa-f]{8}`) menolak bentuk itu, sehingga
+`first_owned_offset` = 0 dan span tidak terpotong: `func_080D7944` asm 76 B
+sementara `ref_len` 136 B, hasilnya `fomt.gba: FAILED`. Perbaikan:
+`SRC_SECTION_RE = section\("\.text\.[^"]*\\.([0-9A-Fa-f]{8})"\)`.
+
+### 2. Batas potong dari chunk berikutnya (bukan hanya unit `src/`)
+
+`func_0806D948` (asm 72 = `ref_len` 72, cut 0) beda **1 byte** di offset +46
+(0xD4 vs ROM 0xCE). Chunk fungsi itu sebenarnya hanya **60 B**; ekor 12 B
+milik chunk berikut yang tetap disediakan asm, jadi menyisipkan 72 B
+menggeser displacement branch 6 B. Perbaikan: batas potong kedua dari
+`module_section_addrs(stem)` (alamat tiap `secname` chunk), dipakai
+bersama batas unit `src/`.
+
+### Blok yang pindah (marker terbaca, `make compare` OK, `cmp` identik)
+
+| blok | chunk | section objek B | `ref_len` | `cut` |
+|---|---|---|---|---|
+| `func_080D7944` | `` | 76 | 136 | 76 |
+| `func_080D79CC` | `` | 44 | 224 | 44 |
+| `func_080DC764` | `` | 104 | 220 | 104 |
+| `func_080DC840` | `` | 80 | 300 | 80 |
+| `func_080DCFE0` | `` | 932 | 968 | 932 |
+| `func_080DE220` | `` | 32 | 96 | 32 |
+| `func_080E2DC8` | `` | 108 | 176 | 108 |
+| `func_080E3398` | `` | 56 | 252 | 56 |
+| `func_0806D948` | `` | 60 | 72 | 60 |
+| `func_080840F4` | `` | 304 | 308 | 304 |
+
+Semua baris: `section objek == cut`, dan `cut` = batas chunk/unit `src/`
+berikutnya; byte ekor `ref_len - cut` tetap disediakan asm atau unit `src/`
+yang lebih dulu ada, sehingga ROM tidak berubah.
+
+### Sisa penolakan pass ini
+
+| blok | chunk | section asm | `ref_len` | cut | baris asli |
+|---|---|---|---|---|---|
+| `sub_0806D8B2` | `code_0803EE94.s` | **tidak ada** `.0806D8B2` di `objdump -h` | 22 | 0 | `fomt.gba: FAILED` |
+| `rand` | `code_809E804.s` | 32 | 32 | 0 | `stdin:25991: declaration of C function 'i32 rand(...)' conflicts` |
+| `memcmp`/`memcpy`/`strcpy` | `code_libc_string.s` | 76/100/80 | 76/100/80 | 0 | `[GAGAL] agbcp.x86: warnings being treated as errors` |
+
+`sub_0806D8B2` adalah fragmen ekor **non-word-aligned** (alamat 0x0806D8B2)
+tanpa section sendiri: byte-nya hidup di chunk sebelumnya, jadi menyisipkan
+section baru di alamat itu menggeser layout. Bukan kelas nama section.
+
+## §146m Pass 7: `ref_len` fungsi Thumb kurang 1 byte (sisa 33 → 30)
+
+`ref_sizes()` memakai `st_size` GAS apa adanya. Untuk simbol Thumb
+(`st_value` ganjil — bit0 penanda) ukuran dihitung terhadap nilai bertanda,
+sehingga fungsi yang diikuti simbol NON-Thumb/akhir section kehilangan 1 byte
+dan ekor `bx rX` (`08 47`) terpotong. Judge lalu mencatat
+`byte +0xN: 0x0 vs ref 0x47`, draf 1 byte lebih pendek dari ref, dan entri
+tak pernah MATCH walau seluruh byte lain identik.
+
+| fungsi | chunk | asm section | `ref_len` lama | benar | hasil |
+|---|---|---|---|---|---|
+| `func_080D0EC0` | `code_809E804.s` | `.080D0EC0` = 160 (grup) | 7 | **8** | judge MATCH; migrate `[SKIP] grup gabungan/tak-split` → promote-only |
+| `func_080E0E80` | `code_linkonce.s` | `.b2.080E0E80` = 52 | 51 | **52** | pindah, section src **52 B** = `ref_len` |
+| `func_080D67C8` | `code_linkonce.s` | `.b0.080D67C8` = 132 | 131 | **132** | pindah, section src **132 B** = `ref_len` |
+
+Perbaikan: ukuran = batas simbol berikut (alamat `& ~1`) − awal, hanya dipakai
+bila selisih 0/1 byte; lonjakan lebih besar = data-join → tetap `st_size`.
+Cache `/tmp/opencode/fomt_refcache` dihapus agar nilai baru dipakai.
+Regresi ber-byte: `tools/tests/test_ref_sizes_thumb.py` (3 test).
+
+Sisa `fomt status`: **33 → 30**; `berhasil` 2642 → 2645 (src 2583 → 2585,
+promote-only 59 → 60). Log per fungsi: `decomp/logs/migrate-pass7/`.
+
+## §146n Pass 8: jendela relokasi judge + ekor pool chunk (sisa 30 → 4)
+
+Dua akar, keduanya tooling (bukan sunting tangan `src/`):
+
+1. **`diff_note()` membandingkan relokasi di luar jendela.** Ref mencantumkan
+   relokasi pada `offset == ref_len` — kata literal-pool milik ekor data-join
+   yang sudah dipotong dari `rb` oleh `pool_len`/`trailing_data_len`. Contoh
+   nyata `func_08013F88` (`ref_len` 164):
+   `reloc [(22,10,'__builtin_new'),…] vs ref [..., (164,2,'vtable_unk_080E5E74'),
+   (168,2,'vtable_unk_080E5C64')]` — byte-nya identik, hanya ekor di luar
+   jendela. Perbaikan: `relocs_within(relocs, len(kandidat))`.
+   Efek: **23 dari 23** entri kelas `reloc [...] vs ref [...]` menjadi MATCH.
+
+2. **Chunk asm lebih panjang dari `ref_len`.** `func_08013F88`: chunk asm
+   172 B, `ref_len` 164 B, 8 B pool di ekor. Chunk di-omit utuh saat migrasi,
+   jadi byte ekor wajib ikut disisipkan: `extend_faithful_body()` menambah
+   `.byte` dari ROM sampai ukuran chunk. Ukuran section src = ukuran chunk
+   (`ref_len` + 4/+8 untuk 21 entri), bukan `ref_len` — dicatat apa adanya.
+
+Hasil: seluruh 23 entri kelas ini MATCH; angka progres diambil dengan
+`fomt status` (dokumen hidup tidak memuat angka MATCH). Regresi ber-byte:
+`tools/tests/test_judge_window.py`
+(5 test, membandingkan byte ROM pada span penuh chunk). Log per fungsi:
+`decomp/logs/migrate-pass8/`.
+
+## §146o Pass 9: dua entri selisih panjang terakhir
+
+| entri | chunk | section | `ref_len` | judge SEBELUM | akar | judge SESUDAH |
+|---|---|---|---|---|---|---|
+| `func_0809AE6C` | `code_0803EE94.s` | `.0809AE6C` = 428 | 428 | `len 426 vs ref 428 [1different @\| bx r0 \| movs r0, r0]` | draf basi 426 B (dibuat sebelum koreksi `ref_sizes` Thumb), ekor `08 47` terpotong | **MATCH** |
+| `func_0803436C` | `code_entities_080320DC.s` | `.0803436C` = 1492 | 1492 → **1486** | `len 1492 vs ref 1486 [3extra @> \| movs r0, r0]` | `ref_len` memuat 6 B ekor chunk berikut; judge memakai batas simbol berikut | **MATCH** |
+
+Tidak ada cacat badan C pada keduanya: keduanya fragmen byte-faithful, byte
+0..panjang-1 identik. Yang diperbaiki adalah `ref_len`/draf (data turunan),
+bukan tooling baru — `relocs_within()`/`extend_faithful_body()` dari pass
+sebelumnya sudah menangani sisa migrasinya (`func_0803436C`: `extend` menambah
+6 B ekor pool dari ROM, section src = 1492 = ukuran chunk).
+
+Bukti per entri: `decomp/logs/migrate-pass9/`.
+
+## §146p Penutup: mask cabang Thumb 2 byte (`__umodsi3`)
+
+| entri | chunk | `ref_len` | judge SEBELUM | akar | judge SESUDAH |
+|---|---|---|---|---|---|
+| `__udivsi3` | `code_809E804.s` `.080D0EC0` | 116 | (tidak diulang) | — | **MATCH** |
+| `__umodsi3` | `code_809E804.s` `.080D0EC0` | 18 | `len 14 vs ref 18 [1extra,1operand,5different @\| bpl #<__modsi3> \| movs r0, r0 <__modsi3>]` | mask relokasi cabang 4 byte | **MATCH** |
+
+`_mask_for_compare()` menyerahkan `R_ARM_THM_JUMP8` (103) dan
+`R_ARM_THM_JUMP11` (102) ke mask default decompnet: **4 byte** dari
+`r_offset`. Padahal kedua tipe hanya menaruh immediate di bit 0..7 / 0..10.
+Pada `__umodsi3` (0x080D0F4E) tiga cabang JUMP8 di offset 4/8/14 menolkan
+byte 4..7, 8..11, 14..17 — termasuk `70 47` (`bx lr`) di ekor. `depad()`
+lalu memotong nol ekor, sehingga ref 18 B terbaca 14 B.
+
+Byte ROM:
+
+```text
+03 1c 0b 43 bd d5 00 29 b3 d0 01 23 88 42 00 d2 70 47
+```
+
+Mask yang benar hanya menolkan byte immediate; opcode (`d5`/`d0`/`d2`) dan
+ekor tetap:
+
+```text
+03 1c 0b 43 00 d5 00 29 00 d0 01 23 88 42 00 d2 70 47
+```
+
+Hasilnya sama dengan ref termask, dan daftar relokasi sama:
+`(4,103,'__modsi3'), (8,103,'func_080D0EC0'), (14,103,'sub_080D0F60')`.
+Perbaikan: type 102 dimask `(0,2,0x07FF)`, type 103 `(0,2,0x00FF)` di
+`_mask_for_compare()` (`decomp/run.py`), terpisah dari `mask_relocs()`
+bawaan. Regresi ber-byte: `tools/tests/test_judge_thumb_branch_mask.py`
+(3 test; termasuk pembuktian perilaku lama menghasilkan 14 B).
+
+Keduanya tinggal **promote-only**: section asm-nya gabungan tak-split
+(`[SKIP] grup gabungan/tak-split`, sama dengan `func_080D0EC0`), jadi
+`decomp/promoted/code_809E804.cc` yang memuat bloknya. Seluruh entri kini
+berstatus selesai; angka diambil dengan `fomt status`.

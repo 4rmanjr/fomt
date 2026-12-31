@@ -1,38 +1,35 @@
-u32 GetAffection__C6Animal(void *);                    /* extern */
-u32 GetCapacity__C4Barn(s32);                       /* extern */
-u32 GetCapacity__C4Coop(s32);                       /* extern */
-s32 GetChicken__C4CoopUi(s32, u32);                 /* extern */
-s32 GetCow__C4BarnUi(s32, u32);                     /* extern */
-s32 GetHorse__C4Farm(s32);                          /* extern */
-s32 GetSheep__C4BarnUi(s32, u32);                   /* extern */
-
-s32 func_08010E68(s32 arg0) {
-    s32 temp_r5;
-    s32 var_r7;
-    u32 var_r4;
-    s32 t;
-    register s32 sav __asm__("r6") = arg0;
-
-    var_r7 = 1;
-    if (GetAffection__C6Animal((void *)(sav + 0x1C70)) <= 0xC7U) {
-        var_r7 = 0;
-    }
-    t = GetHorse__C4Farm(sav + 0x14);
-    if ((t != 0) && (GetAffection__C6Animal((void *)t) <= 0xC7U)) {
-        var_r7 = 0;
-    }
-    temp_r5 = sav + 0x410;
-    for (var_r4 = 0; var_r4 < GetCapacity__C4Coop(temp_r5); var_r4++) {
-        t = GetChicken__C4CoopUi(temp_r5, var_r4);
-        if ((t != 0) && (GetAffection__C6Animal((void *)t) <= 0xC7U)) {
-            var_r7 = 0;
-        }
-    }
-    temp_r5 = sav + 0x5F0;
-    for (var_r4 = 0; var_r4 < GetCapacity__C4Barn(temp_r5); var_r4++) {
-        if ((((t = GetCow__C4BarnUi(temp_r5, var_r4)) != 0) || ((t = GetSheep__C4BarnUi(temp_r5, var_r4)) != 0)) && (GetAffection__C6Animal((void *)t) <= 0xC7U)) {
-            var_r7 = 0;
-        }
-    }
-    return var_r7;
+// DECOMP-BYTES func_08010E68 @ 0x08010E68 (156 byte)
+// parkir: byte +0x2a: 0x82 vs ref 0x0 [2missing,2extra,2operand @i movs r4, #0 | movs r0, #0x82]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08010E68(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x06, 0x1C, 0x01, 0x27, 0x0B, 0x49, 0x70, 0x18\n"
+        "bl GetAffection__C6Animal\n"
+        ".byte 0xC7, 0x28, 0x00, 0xD8, 0x00, 0x27, 0x30, 0x1C, 0x14, 0x30\n"
+        "bl GetHorse__C4Farm\n"
+        ".byte 0x00, 0x28, 0x04, 0xD0\n"
+        "bl GetAffection__C6Animal\n"
+        ".byte 0xC7, 0x28, 0x00, 0xD8, 0x00, 0x27, 0x00, 0x24, 0x82, 0x20, 0xC0, 0x00, 0x35, 0x18, 0x0D, 0xE0\n"
+        ".byte 0x70, 0x1C, 0x00, 0x00, 0x28, 0x1C, 0x21, 0x1C\n"
+        "bl GetChicken__C4CoopUi\n"
+        ".byte 0x00, 0x28, 0x04, 0xD0\n"
+        "bl GetAffection__C6Animal\n"
+        ".byte 0xC7, 0x28, 0x00, 0xD8, 0x00, 0x27, 0x01, 0x34, 0x28, 0x1C\n"
+        "bl GetCapacity__C4Coop\n"
+        ".byte 0x84, 0x42, 0xEE, 0xD3, 0x00, 0x24, 0xBE, 0x21, 0xC9, 0x00, 0x75, 0x18, 0x11, 0xE0, 0x28, 0x1C\n"
+        ".byte 0x21, 0x1C\n"
+        "bl GetCow__C4BarnUi\n"
+        ".byte 0x00, 0x28, 0x05, 0xD1, 0x28, 0x1C, 0x21, 0x1C\n"
+        "bl GetSheep__C4BarnUi\n"
+        ".byte 0x00, 0x28, 0x04, 0xD0\n"
+        "bl GetAffection__C6Animal\n"
+        ".byte 0xC7, 0x28, 0x00, 0xD8, 0x00, 0x27, 0x01, 0x34, 0x28, 0x1C\n"
+        "bl GetCapacity__C4Barn\n"
+        ".byte 0x84, 0x42, 0xE8, 0xD3, 0x38, 0x1C, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

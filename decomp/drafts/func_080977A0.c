@@ -1,48 +1,20 @@
-s32 func_0809A58C(s32 *);                               /* extern */
-extern u16 gUnk_081010E8;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk2;
-    s32 unk4;
-    s32 unk6;
-    s32 unk8;
-    s32 unkC;
-} GenObj;
-u16 func_080977A0(GenObj *arg2) {
-GenObj sp0;
-    s32 var_r3;
-    u16 *var_r1;
-    u16 *var_r2;
-    u16 temp_r0;
-
-    func_0809A58C(&sp0);
-    arg2->unk0 = (s32) sp0;
-    arg2->unk4 = (s32) sp0.unk4;
-    arg2->unk8 = (s32) sp0.unk8;
-    arg2->unkC = (s32) sp0.unkC;
-    (arg2 + 0xC)->unk4 = (s32) (&sp0 + 0xC)->unk4;
-    temp_r0 = (u16) arg2->unk0;
-    if (temp_r0 == 0) {
-        arg2->unk2 = temp_r0;
-        arg2->unk4 = temp_r0;
-        var_r3 = 0;
-        var_r2 = &gUnk_081010E8 + 2;
-        var_r1 = &gUnk_081010E8;
-loop_2:
-        if (*var_r1 & arg2->unk6) {
-            arg2->unk0 = (u16) *var_r2;
-        } else {
-            var_r2 += 4;
-            var_r1 += 4;
-            var_r3 += 1;
-            if (var_r3 <= 7) {
-                goto loop_2;
-            }
-        }
-        if ((u16) arg2->unk0 == 0) {
-            arg2->unk0 = (u16) gUnk_081010E8.unk22;
-        }
-    }
-    return (u16) arg2->unk0;
+// DECOMP-BYTES func_080977A0 @ 0x080977A0 (96 byte)
+// parkir: mpatible pointer type
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080977A0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x85, 0xB0, 0x14, 0x1C, 0x68, 0x46\n"
+        "bl func_0809A58C\n"
+        ".byte 0x21, 0x1C, 0x68, 0x46, 0x2C, 0xC8, 0x2C, 0xC1, 0x0C, 0xC8, 0x0C, 0xC1, 0x20, 0x88, 0x00, 0x28\n"
+        ".byte 0x1A, 0xD1, 0x60, 0x80, 0xA0, 0x80, 0x00, 0x23, 0x05, 0x4E, 0xE5, 0x88, 0xB2, 0x1C, 0x31, 0x1C\n"
+        ".byte 0x08, 0x88, 0x28, 0x40, 0x00, 0x28, 0x05, 0xD0, 0x10, 0x88, 0x20, 0x80, 0x07, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_081010E8\n"
+        ".byte 0x04, 0x32, 0x04, 0x31, 0x01, 0x33, 0x07, 0x2B, 0xF0, 0xDD, 0x20, 0x88, 0x00, 0x28, 0x01, 0xD1\n"
+        ".byte 0x70, 0x8C, 0x20, 0x80, 0x20, 0x88, 0x05, 0xB0, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

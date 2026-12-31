@@ -1,42 +1,20 @@
-struct In;
-typedef struct Vt {
-    u8 _pad0[0x40];
-    s32 (*unk40)(struct In *);
-} Vt;
-
-typedef struct In {
-    u8 _pad0[0xA];
-    s16 unkA;
-    u8 _padC[2];
-    s16 unkE;
-    u8 _pad10[4];
-    struct Vt *unk14;
-} In;
-
-typedef struct Out {
-    s16 unk0;
-    s16 unk2;
-    s16 unk4;
-    s16 unk6;
-} Out;
-
-Out func_0803240C(In *arg1);
-
-void *func_08024BFC(u32 *arg0, In *arg1) {
-    Out r;
-
-    if ((s8) arg1->unk14->unk40(arg1) != 0) {
-        s16 a = arg1->unkA;
-        s16 b = arg1->unkE;
-
-        ((s16 *) &r)[0] = a - 7;
-        ((s16 *) &r)[1] = b - 9;
-        ((s16 *) &r)[2] = a + 7;
-        ((s16 *) &r)[3] = b + 5;
-    } else {
-        r = func_0803240C(arg1);
-    }
-    arg0[0] = ((u32 *) &r)[0];
-    arg0[1] = ((u32 *) &r)[1];
-    return arg0;
+// DECOMP-BYTES func_08024BFC @ 0x08024BFC (88 byte)
+// parkir: [KELUARGA pop {r2} — dua register hidup saat epilog] Epilog `pop {r2}; bx r2` muncul karena r1 ikut nilai balik (tipe 64
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08024BFC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x84, 0xB0, 0x05, 0x1C, 0x0C, 0x1C, 0x60, 0x69, 0x01, 0x6C, 0x20, 0x1C\n"
+        "bl _call_via_r1\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x11, 0xD0, 0x0A, 0x20, 0x21, 0x5E, 0x0E, 0x20, 0x22, 0x5E, 0x6C, 0x46\n"
+        ".byte 0xCB, 0x1F, 0x68, 0x46, 0x03, 0x80, 0x10, 0x1C, 0x09, 0x38, 0x60, 0x80, 0x07, 0x31, 0xA1, 0x80\n"
+        ".byte 0x05, 0x32, 0xE2, 0x80, 0x00, 0x98, 0x01, 0x99, 0x05, 0xE0, 0x02, 0xA8, 0x21, 0x1C\n"
+        "bl func_0803240C\n"
+        ".byte 0x02, 0x98, 0x03, 0x99, 0x28, 0x60, 0x69, 0x60, 0x28, 0x1C, 0x04, 0xB0, 0x30, 0xBC, 0x04, 0xBC\n"
+        ".byte 0x10, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

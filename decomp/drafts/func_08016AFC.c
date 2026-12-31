@@ -1,47 +1,37 @@
-s32 GetUnkEnt__C4Coop(void *);                      /* extern */
-s32 method_0800D058__C4Barn(void *);                /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    u8 _pad8[132];
-    struct GenObj *unk8C;
-    u8 _pad90[8460];
-    struct GenObj *unk219C;
-} GenObj;
-s32 func_08016AFC(GenObj *arg0, u32 arg1) {
-    s32 var_r0;
-    s32 var_r1;
-    GenObj *temp_r2;
-    void *temp_r2_2;
-
-    temp_r2 = arg0->unk4;
-    switch (arg1) {
-    case 0:
-        temp_r2_2 = temp_r2->unk8C;
-        if (!(2 & temp_r2_2->unk219A) && !(4 & temp_r2_2->unk21A1)) {
-        default:
-            var_r1 = -1;
-        } else {
-block_6:
-            var_r1 = 0;
-        }
-        break;
-    case 4:
-        var_r1 = -1;
-        if (0x10 & temp_r2->unk8C->unk219C) {
-            goto block_6;
-        }
-        break;
-    case 1:
-    case 2:
-        var_r0 = method_0800D058__C4Barn(temp_r2->unk8C + 0x5F0);
-block_9:
-        var_r1 = var_r0;
-        break;
-    case 3:
-        var_r0 = GetUnkEnt__C4Coop(temp_r2->unk8C + 0x410);
-        goto block_9;
-    }
-    return var_r1;
+// DECOMP-BYTES func_08016AFC @ 0x08016AFC (168 byte)
+// parkir: : warning: dereferencing `void *' pointer
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08016AFC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x42, 0x68, 0x04, 0x29, 0x22, 0xD8, 0x88, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68\n"
+        ".byte 0x87, 0x46, 0x00, 0x00\n"
+        ".4byte .L08016B14\n"
+        ".L08016B14:\n"
+        ".4byte .L08016B28\n"
+        ".4byte .L08016B78\n"
+        ".4byte .L08016B78\n"
+        ".4byte .L08016B8A\n"
+        ".4byte .L08016B58\n"
+        ".L08016B28:\n"
+        ".byte 0x10, 0x1C, 0x8C, 0x30, 0x02, 0x68, 0x08, 0x49, 0x50, 0x18, 0x01, 0x78, 0x02, 0x20, 0x08, 0x40\n"
+        ".byte 0x00, 0x28, 0x19, 0xD1, 0x05, 0x49, 0x50, 0x18, 0x01, 0x78, 0x04, 0x20, 0x08, 0x40, 0x00, 0x28\n"
+        ".byte 0x12, 0xD1, 0x01, 0x21, 0x49, 0x42, 0x25, 0xE0, 0x9A, 0x21, 0x00, 0x00, 0xA1, 0x21, 0x00, 0x00\n"
+        ".L08016B58:\n"
+        ".byte 0x10, 0x1C, 0x8C, 0x30, 0x00, 0x68, 0x05, 0x49, 0x40, 0x18, 0x01, 0x78, 0x10, 0x20, 0x08, 0x40\n"
+        ".byte 0x01, 0x21, 0x49, 0x42, 0x00, 0x28, 0x15, 0xD0, 0x00, 0x21, 0x13, 0xE0, 0x9C, 0x21, 0x00, 0x00\n"
+        ".L08016B78:\n"
+        ".L08016B78:\n"
+        ".byte 0x10, 0x1C, 0x8C, 0x30, 0x00, 0x68, 0xBE, 0x21, 0xC9, 0x00, 0x40, 0x18\n"
+        "bl method_0800D058__C4Barn\n"
+        ".byte 0x07, 0xE0\n"
+        ".L08016B8A:\n"
+        ".byte 0x10, 0x1C, 0x8C, 0x30, 0x00, 0x68, 0x82, 0x21, 0xC9, 0x00, 0x40, 0x18\n"
+        "bl GetUnkEnt__C4Coop\n"
+        ".byte 0x01, 0x1C, 0x08, 0x1C, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

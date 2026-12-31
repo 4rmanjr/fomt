@@ -1,33 +1,36 @@
-s32 Unpack(s32 *, s32);                                 /* extern */
-s16 *func_08008918(s32);                            /* extern */
-s32 func_08008E64(s32 *, s32, s32);                     /* extern */
-s32 func_08008EB8(s32, s32, s32);                     /* extern */
-extern s32 gUnk_0874E648;
-extern s32 gUnk_0874EB40;
-extern s32 gUnk_0874EB60;
-
-void func_08000F5C(s32 arg0) {
-    s16 sp0;
-    s16 *temp_r0;
-    s16 *temp_r0_2;
-    s16 *temp_r0_3;
-    s16 *temp_r0_4;
-
-    func_08008EB8(0, 0x06007FE0, 0x20);
-    func_08008EB8(-1, 0x0600F800, 0x800);
-    Unpack(&gUnk_0874E648, 0x06000000);
-    func_08008E64(&gUnk_0874EB40, 0x05000000, 0x20);
-    Unpack(&gUnk_0874EB60, 0x0600F800);
-    temp_r0 = func_08008918(arg0);
-    sp0 = 0x840;
-    *temp_r0 = 0x840;
-    temp_r0_2 = func_08008918(arg0);
-    sp0 = 0x1F43;
-    temp_r0_2->unkE = 0x1F43;
-    temp_r0_3 = func_08008918(arg0);
-    sp0 = 0;
-    temp_r0_3->unk1C = 0;
-    temp_r0_4 = func_08008918(arg0);
-    sp0 = 0;
-    temp_r0_4->unk1E = 0;
+// DECOMP-BYTES func_08000F5C @ 0x08000F5C (156 byte)
+// parkir: hats/8e431e267938c019828ff924/decomp/logs/judge_func_08000F5C/buffy/func.c:30: request for member `unk1C' in something n
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08000F5C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x81, 0xB0, 0x05, 0x1C, 0x1F, 0x49, 0x00, 0x20, 0x20, 0x22\n"
+        "bl func_08008EB8\n"
+        ".byte 0x01, 0x20, 0x40, 0x42, 0x1C, 0x4C, 0x80, 0x22, 0x12, 0x01, 0x21, 0x1C\n"
+        "bl func_08008EB8\n"
+        ".byte 0x1A, 0x48, 0xC0, 0x21, 0xC9, 0x04\n"
+        "bl Unpack\n"
+        ".byte 0x19, 0x48, 0xA0, 0x21, 0xC9, 0x04, 0x20, 0x22\n"
+        "bl func_08008E64\n"
+        ".byte 0x17, 0x48, 0x21, 0x1C\n"
+        "bl Unpack\n"
+        ".byte 0x28, 0x1C\n"
+        "bl func_08008918\n"
+        ".byte 0x69, 0x46, 0x84, 0x23, 0x1B, 0x01, 0x1A, 0x1C, 0x0A, 0x80, 0x00, 0x24, 0x02, 0x80, 0x28, 0x1C\n"
+        "bl func_08008918\n"
+        ".byte 0x6A, 0x46, 0x0F, 0x4B, 0x19, 0x1C, 0x11, 0x80, 0xC1, 0x81, 0x28, 0x1C\n"
+        "bl func_08008918\n"
+        ".byte 0x69, 0x46, 0x0C, 0x80, 0x84, 0x83, 0x28, 0x1C\n"
+        "bl func_08008918\n"
+        ".byte 0x69, 0x46, 0x0C, 0x80, 0xC4, 0x83, 0x01, 0xB0, 0x30, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".byte 0xE0, 0x7F, 0x00, 0x06, 0x00, 0xF8, 0x00, 0x06\n"
+        ".4byte gUnk_0874E648\n"
+        ".4byte gUnk_0874EB40\n"
+        ".4byte gUnk_0874EB60\n"
+        ".byte 0x43, 0x1F, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

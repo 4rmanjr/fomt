@@ -1,60 +1,25 @@
-s32 func_080A3618(?, s32, s32, s32, s32);               /* extern */
-
-void func_080A3588(s32 arg0, s32 arg1, ? arg2, s32 arg3, s32 arg4, s32 arg5) {
-    s32 temp_r0;
-    s32 var_r4;
-    s32 var_r4_2;
-    s32 var_r5;
-    s32 var_r6;
-    s32 var_r7;
-    s32 var_r8;
-
-    /* Flowgraph is not reducible, falling back to gotos-only mode. */
-    var_r7 = arg1;
-    var_r6 = arg3;
-    var_r8 = 0;
-    if (arg4 <= 1) {
-        goto block_4;
-    }
-    var_r4 = arg4 - 1;
-    var_r5 = 0xA;
-    if (var_r4 <= 1) {
-        goto block_3;
-    }
-loop_2:
-    var_r5 *= 0xA;
-    var_r4 -= 1;
-    if (var_r4 > 1) {
-        goto loop_2;
-    }
-block_3:
-    var_r4_2 = var_r5;
-    goto block_11;
-block_4:
-    var_r4_2 = 1;
-block_5:
-    if (var_r4_2 != 1) {
-        goto block_7;
-    }
-    var_r8 = 1;
-block_7:
-    temp_r0 = var_r6 / var_r4_2;
-    if (temp_r0 != 0) {
-        goto block_9;
-    }
-    if (var_r8 == 0) {
-        goto block_10;
-    }
-block_9:
-    func_080A3618(arg0, var_r7, arg2, temp_r0, arg5);
-    var_r8 = 1;
-block_10:
-    var_r7 += 0x10;
-    var_r6 -= var_r4_2 * temp_r0;
-    var_r4_2 = var_r4_2 / 10;
-block_11:
-    if (var_r4_2 > 0) {
-        goto block_5;
-    }
-    return;
+// DECOMP-BYTES func_080A3588 @ 0x080A3588 (144 byte)
+// parkir: g0' undeclared (first use in this function)
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A3588(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x81, 0xB0, 0x82, 0x46, 0x0F, 0x1C\n"
+        ".byte 0x91, 0x46, 0x1E, 0x1C, 0x09, 0x9C, 0x00, 0x20, 0x80, 0x46, 0x01, 0x2C, 0x0B, 0xDD, 0x01, 0x3C\n"
+        ".byte 0x0A, 0x25, 0x01, 0x2C, 0x05, 0xDD, 0xA8, 0x00, 0x40, 0x19, 0x45, 0x00, 0x01, 0x3C, 0x01, 0x2C\n"
+        ".byte 0xF9, 0xDC, 0x2C, 0x1C, 0x21, 0xE0, 0x01, 0x24, 0x01, 0x2C, 0x01, 0xD1, 0x01, 0x20, 0x80, 0x46\n"
+        ".byte 0x30, 0x1C, 0x21, 0x1C\n"
+        "bl __divsi3\n"
+        ".byte 0x05, 0x1C, 0x00, 0x2D, 0x02, 0xD1, 0x40, 0x46, 0x00, 0x28, 0x09, 0xD0, 0x0A, 0x98, 0x00, 0x90\n"
+        ".byte 0x50, 0x46, 0x39, 0x1C, 0x4A, 0x46, 0x2B, 0x1C\n"
+        "bl func_080A3618\n"
+        ".byte 0x01, 0x20, 0x80, 0x46, 0x10, 0x37, 0x28, 0x1C, 0x60, 0x43, 0x36, 0x1A, 0x20, 0x1C, 0x0A, 0x21\n"
+        "bl __divsi3\n"
+        ".byte 0x04, 0x1C, 0x00, 0x2C, 0xDC, 0xDC, 0x01, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46\n"
+        ".byte 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

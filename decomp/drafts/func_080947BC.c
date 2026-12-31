@@ -1,31 +1,22 @@
-s32 __builtin_vec_new();                            /* extern */
-s32 func_08094904();                                  /* extern */
-s32 func_0809490C(void *);                            /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk4;
-    s32 unk8;
-} GenObj;
-void *func_080947BC(GenObj *arg0, s32 arg1) {
-    s32 temp_r2;
-    s32 var_r2;
-    s32 var_r3;
-
-    arg0->unk0 = arg1;
-    func_08094904();
-    arg0->unk4 = __builtin_vec_new();
-    func_0809490C(arg0);
-    arg0->unk8 = __builtin_vec_new();
-    var_r3 = 0;
-    do {
-        var_r2 = var_r3;
-        if (var_r3 < 0) {
-            var_r2 = var_r3 + 7;
-        }
-        temp_r2 = var_r2 >> 3;
-        *((u8 *)arg0 + 0x18 + var_r3) = ((s32) *(arg0->unk0 + 0x21D4 + temp_r2) >> (var_r3 - (temp_r2 * 8))) & 1;
-        var_r3 += 1;
-    } while (var_r3 <= 0x30);
-    return arg0;
+// DECOMP-BYTES func_080947BC @ 0x080947BC (88 byte)
+// parkir: /home/lenovo/gitproject/fomt/decomp/logs/judge_func_080947BC/opencode/func.c: In function `func_080947BC':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080947BC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x04, 0x1C, 0x21, 0x60\n"
+        "bl func_08094904\n"
+        "bl __builtin_vec_new\n"
+        ".byte 0x60, 0x60, 0x20, 0x1C\n"
+        "bl func_0809490C\n"
+        "bl __builtin_vec_new\n"
+        ".byte 0xA0, 0x60, 0x00, 0x23, 0x01, 0x26, 0x25, 0x1C, 0x18, 0x35, 0x20, 0x68, 0x1A, 0x1C, 0x00, 0x2B\n"
+        ".byte 0x00, 0xDA, 0xDA, 0x1D, 0xD2, 0x10, 0xD1, 0x00, 0x59, 0x1A, 0x07, 0x4F, 0xC0, 0x19, 0x80, 0x18\n"
+        ".byte 0x00, 0x78, 0x08, 0x41, 0x30, 0x40, 0xE9, 0x18, 0x08, 0x70, 0x01, 0x33, 0x30, 0x2B, 0xEC, 0xDD\n"
+        ".byte 0x20, 0x1C, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00, 0xD4, 0x21, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

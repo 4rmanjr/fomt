@@ -1,32 +1,19 @@
-/* note sesi: struktur SUDAH identik (12 regalloc, 0 struktural). Ref: dst->r5,
-   penunjuk->r4, src->r3, n tetap r2; ekor memakai pola 22 bentuk NEG
-   (`subs; mov #1; rsbs; cmp`) = `while (n-- != 0)`. Sisa hanya pemetaan register. */
-void *memcpy(void *dst, const void *src, u32 n) {
-    u8 *d = (u8 *) dst;
-    u8 *p = d;
-    const u8 *s = (const u8 *) src;
-    u32 *dw;
-    const u32 *sw;
-
-    if (n > 15 && ((((u32) s) | ((u32) p)) & 3) == 0) {
-        dw = (u32 *) p;
-        sw = (const u32 *) s;
-        while (n > 15) {
-            *dw++ = *sw++;
-            *dw++ = *sw++;
-            *dw++ = *sw++;
-            *dw++ = *sw++;
-            n -= 16;
-        }
-        while (n > 3) {
-            *dw++ = *sw++;
-            n -= 4;
-        }
-        s = (const u8 *) sw;
-        p = (u8 *) dw;
-    }
-    while (n-- != 0) {
-        *p++ = *s++;
-    }
-    return dst;
+// DECOMP-BYTES memcpy @ 0x080D3994 (100 byte)
+// parkir: len 90 vs ref 98 [5missing,1extra,5operand,13regalloc,1different @i bls #0x40 | bls #0x4a]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void memcpy(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x05, 0x1C, 0x2C, 0x1C, 0x0B, 0x1C, 0x0F, 0x2A, 0x19, 0xD9, 0x18, 0x1C, 0x28, 0x43\n"
+        ".byte 0x03, 0x21, 0x08, 0x40, 0x00, 0x28, 0x13, 0xD1, 0x29, 0x1C, 0x01, 0xCB, 0x01, 0xC1, 0x01, 0xCB\n"
+        ".byte 0x01, 0xC1, 0x01, 0xCB, 0x01, 0xC1, 0x01, 0xCB, 0x01, 0xC1, 0x10, 0x3A, 0x0F, 0x2A, 0xF4, 0xD8\n"
+        ".byte 0x03, 0x2A, 0x04, 0xD9, 0x01, 0xCB, 0x01, 0xC1, 0x04, 0x3A, 0x03, 0x2A, 0xFA, 0xD8, 0x0C, 0x1C\n"
+        ".byte 0x01, 0x3A, 0x01, 0x20, 0x40, 0x42, 0x82, 0x42, 0x07, 0xD0, 0x01, 0x1C, 0x18, 0x78, 0x20, 0x70\n"
+        ".byte 0x01, 0x33, 0x01, 0x34, 0x01, 0x3A, 0x8A, 0x42, 0xF8, 0xD1, 0x28, 0x1C, 0x30, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,44 +1,33 @@
-s32 func_08034C64(void *, s32);                     /* extern */
-s32 func_08035908(void *, s32);                       /* extern */
-s32 func_08035940(void *, s32);                       /* extern */
-s32 func_08035AE0(void *);                          /* extern */
-u32 func_0809EAD8();                                /* extern */
-s32 func_080A0384(void *);                             /* extern */
-s32 func_080A0490(void *);                             /* extern */
-
-typedef struct Vtbl144 {
-    u8 _pad0[0x144];
-    s32 (*unk144)(void);
-} Vtbl144;
-typedef struct GenObj {
-    Vtbl144 **unk0;
-    u16 unk4;
-    u8 _pad6[46];
-    struct GenObj *unk34;
-    u8 _pad38[0x2133];
-    u8 unk216B;
-} GenObj;
-void func_08035C04(GenObj *arg0) {
-    u8 *temp_r6;
-    s32 var_r7;
-    s32 var_r8;
-    GenObj *temp_r5;
-
-    var_r7 = 0x22F;
-    var_r8 = 0x233;
-    temp_r5 = arg0->unk34;
-    temp_r6 = (u8 *)temp_r5 + 0x1CD4;
-    if ((func_080A0490(temp_r6) == 3) && (arg0->unk4 == 0x1D)) {
-        if (((func_08035AE0(arg0) << 0x18) != 0) || (((u32) (temp_r5->unk216B << 0x19) >> 0x1E) == 1)) {
-            var_r7 = 0x23F;
-        } else if ((func_080A0384(temp_r6) != 0) && (func_0809EAD8() <= 0x3BU)) {
-            Vtbl144 **pp = arg0->unk0;
-            if ((func_08034C64(temp_r5, (*pp)->unk144() + 0xA) << 0x18) != 0) {
-                var_r7 = 0x247;
-                var_r8 = 0x24B;
-            }
-        }
-    }
-    func_08035908(arg0, var_r7);
-    func_08035940(arg0, var_r8);
+// DECOMP-BYTES func_08035C04 @ 0x08035C04 (180 byte)
+// parkir: byte +0x31: 0x49 vs ref 0x4a [1extra,1operand,7regalloc @r ldr r2, [pc, #0x1c] | ldr r1, [pc, #0x1c]]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_08035C04(s32 arg0) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x04, 0x1C, 0x0E, 0x4F, 0x0F, 0x48, 0x80, 0x46, 0x65, 0x6B\n"
+        ".byte 0x0E, 0x49, 0x6E, 0x18, 0x30, 0x1C\n"
+        "bl func_080A0490\n"
+        ".byte 0x03, 0x28, 0x38, 0xD1, 0xA0, 0x88, 0x1D, 0x28, 0x35, 0xD1, 0x20, 0x1C\n"
+        "bl func_08035AE0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x06, 0xD1, 0x07, 0x4A, 0xA8, 0x18, 0x00, 0x78, 0x40, 0x06, 0x80, 0x0F\n"
+        ".byte 0x01, 0x28, 0x0C, 0xD1, 0x05, 0x4F, 0x26, 0xE0, 0x00, 0x00, 0x2F, 0x02, 0x00, 0x00, 0x33, 0x02\n"
+        ".byte 0x00, 0x00, 0xD4, 0x1C, 0x00, 0x00, 0x6B, 0x21, 0x00, 0x00, 0x3F, 0x02, 0x00, 0x00, 0x30, 0x1C\n"
+        "bl func_080A0384\n"
+        ".byte 0x00, 0x28, 0x16, 0xD0\n"
+        "bl func_0809EAD8\n"
+        ".byte 0x3B, 0x28, 0x12, 0xD8, 0x20, 0x68, 0x01, 0x68, 0xA2, 0x22, 0x52, 0x00, 0x89, 0x18, 0x09, 0x68\n"
+        "bl _call_via_r1\n"
+        ".byte 0x01, 0x1C, 0x0A, 0x31, 0x28, 0x1C\n"
+        "bl func_08034C64\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x02, 0xD0, 0x08, 0x4F, 0x08, 0x48, 0x80, 0x46, 0x20, 0x1C, 0x39, 0x1C\n"
+        "bl func_08035908\n"
+        ".byte 0x20, 0x1C, 0x41, 0x46\n"
+        "bl func_08035940\n"
+        ".byte 0x08, 0xBC, 0x98, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0x47, 0x02, 0x00, 0x00\n"
+        ".byte 0x4B, 0x02, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

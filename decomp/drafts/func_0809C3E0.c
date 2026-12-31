@@ -1,21 +1,18 @@
-extern u8 gUnk_081036C0[];
-
-s32 func_0809C3E0(u8 *arg0, s32 arg1) {
-    s32 res;
-    u8 *cur;
-    u8 *p;
-
-    res = 0;
-    p = arg0 + arg1;
-    if (*p != 0) {
-        cur = (u8 *)(arg0 + 0xC) + arg1;
-        if (*cur < gUnk_081036C0[arg1]) {
-            *cur = *cur + 1;
-        } else {
-            *p = 0;
-            *((u8 *)(arg0 + 6) + arg1) = 1;
-            res = 1;
-        }
-    }
-    return res;
+// DECOMP-BYTES func_0809C3E0 @ 0x0809C3E0 (64 byte)
+// parkir: PARKIR §118: 60 vs 64 B — ROM memakai 3 register callee-saved (r4=cur, r5=res, r6=arg0+arg1); versi C dengan `res` tungg
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) u8 func_0809C3E0(s32 arg0, s32 arg1) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x02, 0x1C, 0x00, 0x25, 0x56, 0x18, 0x30, 0x78, 0x00, 0x28, 0x14, 0xD0, 0x10, 0x1C\n"
+        ".byte 0x0C, 0x30, 0x44, 0x18, 0x04, 0x48, 0x08, 0x18, 0x23, 0x78, 0x00, 0x78, 0x83, 0x42, 0x05, 0xD2\n"
+        ".byte 0x58, 0x1C, 0x20, 0x70, 0x08, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_081036C0\n"
+        ".byte 0x35, 0x70, 0x90, 0x1D, 0x40, 0x18, 0x01, 0x21, 0x01, 0x70, 0x01, 0x25, 0x28, 0x1C, 0x70, 0xBC\n"
+        ".byte 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

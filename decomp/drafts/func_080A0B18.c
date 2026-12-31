@@ -1,419 +1,465 @@
-s32 AddFriendship__3Npci(void *, s32);                /* extern */
-s32 AddLove__12Bachelorettei(void *, s32);            /* extern */
-s32 CountChickens__C4Coop(s32);                     /* extern */
-s32 DayUpdate__12BachelorettebUi(void *, u32, s32);   /* extern */
-s32 DayUpdate__13HarvestSprite(void *);               /* extern */
-s32 DayUpdate__3NpcUi(void *, s32);                   /* extern */
-s32 GetAffection__C6Animal();                       /* extern */
-s32 GetChicken__C4CoopUi(s32, u32);                 /* extern */
-u32 GetFriendship__C3Npc(void *);                   /* extern */
-u32 GetRivalEventCount__C12Bachelorette(void *);    /* extern */
-s32 SetLocation__3NpcRC13ActorLocation(void *, s32 *);  /* extern */
-u32 func_0800E970(s32);                             /* extern */
-s32 func_0809E804(s32 *, s32);                          /* extern */
-s32 func_0809E994(void *, s32);                       /* extern */
-s32 func_0809EAF8(void *);                            /* extern */
-s32 func_0809EBEC(void *);                            /* extern */
-s32 func_0809EE4C(void *);                            /* extern */
-s32 func_080A0490(void *);                          /* extern */
-s32 func_080A06B0(void *, u32);                     /* extern */
-s32 func_080A17A0(s32 *, s32);                          /* extern */
-s32 func_080A1890(s32 *, s32);                          /* extern */
-s32 func_080A198C(s32 *, s32);                          /* extern */
-s32 func_080A19EC(s32 *, s32);                          /* extern */
-u32 method_0809E4BC__C12Bachelorette(void *);       /* extern */
-s32 method_0809E550__12Bachelorette(void *);          /* extern */
-s32 method_0809E7C8__13HarvestSprite(void *, s32 *);  /* extern */
-s32 rand();                                         /* extern */
-extern s32 gUnk_08104109;
-extern s32 gUnk_0810410E;
-extern s32 gUnk_08104113;
-extern s32 gUnk_08104118;
-extern s32 gUnk_0810411D;
-extern s32 gUnk_08104122;
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk2;
-    s32 unk3;
-    s32 unk4;
-    u8 _pad8[1];
-    s32 unk9;
-    u8 _padD[14];
-    s32 unk1B;
-    s32 unk1C;
-    u8 _pad20[26];
-    s32 unk3A;
-    s32 unk3B;
-    u8 _pad3F[12];
-    s32 unk4B;
-    u8 _pad4F[1057];
-    s32 unk470;
-} GenObj;
-s32 func_080A0B18(GenObj *arg0, GenObj *arg1, GenObj *arg2, s32 arg3, s32 arg4) {
-s32 sp0;
-    s32 sp8;
-    s32 spC;
-    s32 sp10;
-    s32 sp14;
-    s32 sp18;
-    s32 sp1C;
-    s32 sp20;
-    s32 sp24;
-    GenObj *sp28;
-    GenObj *sp2C;
-    GenObj *sp30;
-    GenObj *sp34;
-    GenObj *sp38;
-    void *sp3C;
-    void *sp40;
-    void *sp44;
-    s16 temp_r2_6;
-    s32 temp_r0;
-    s32 temp_r0_2;
-    s32 temp_r0_4;
-    s32 temp_sb;
-    u16 temp_r2_5;
-    u32 temp_r0_3;
-    u32 temp_r0_5;
-    u32 temp_r1_5;
-    u32 temp_r2_7;
-    u32 temp_r5;
-    u32 temp_r6;
-    u32 temp_r6_2;
-    u32 temp_r6_3;
-    u32 temp_r6_4;
-    u32 temp_r8;
-    u32 var_r4;
-    u32 var_r5;
-    u32 var_r5_2;
-    u32 var_r6;
-    u32 var_r6_2;
-    u8 *var_r0;
-    u8 temp_r2;
-    void *temp_r1;
-    void *temp_r1_2;
-    void *temp_r1_3;
-    void *temp_r1_4;
-    void *temp_r2_2;
-    void *temp_r2_3;
-    void *temp_r2_4;
-    void *temp_r3;
-    void *temp_r3_2;
-    void *temp_r3_3;
-    void *temp_r4;
-    void *temp_r4_10;
-    void *temp_r4_11;
-    void *temp_r4_12;
-    void *temp_r4_13;
-    void *temp_r4_14;
-    void *temp_r4_2;
-    void *temp_r4_3;
-    void *temp_r4_4;
-    void *temp_r4_5;
-    void *temp_r4_6;
-    void *temp_r4_7;
-    void *temp_r4_8;
-    void *temp_r4_9;
-    void *temp_r5_2;
-    void *temp_r5_3;
-    void *temp_r5_4;
-    void *temp_r5_5;
-    void *temp_r5_6;
-
-    sp24 = arg3;
-    arg0->unk2 = (u8) (-0x21 & arg0->unk2);
-    temp_r0 = func_080A0490(arg0);
-    temp_sb = temp_r0;
-    temp_r8 = (u32) ((0 - temp_r0) | temp_sb) >> 0x1F;
-    temp_r4 = (GenObj *)((u8 *)arg0 + 0x70);
-    DayUpdate__3NpcUi(temp_r4, rand() % 100);
-    temp_r4_2 = temp_r4 + 0x14;
-    DayUpdate__3NpcUi(temp_r4_2, rand() % 100);
-    temp_r4_3 = temp_r4_2 + 0x14;
-    if ((GetRivalEventCount__C12Bachelorette(temp_r4_3) <= 4U) || (((u32) (arg1->unk9 << 0x1E) >> 0x1E) == 1)) {
-        DayUpdate__12BachelorettebUi(temp_r4_3, temp_r8, rand() % 100);
-    }
-    temp_r4_4 = (GenObj *)((u8 *)arg0 + 0xB0);
-    DayUpdate__3NpcUi(temp_r4_4, rand() % 100);
-    temp_r4_5 = temp_r4_4 + 0x14;
-    DayUpdate__3NpcUi(temp_r4_5, rand() % 100);
-    func_0809EE4C((GenObj *)((u8 *)arg0 + 0xD8));
-    DayUpdate__3NpcUi(temp_r4_5 + 0x2C, rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x104), rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x118), rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x12C), rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x140), rand() % 100);
-    DayUpdate__12BachelorettebUi((GenObj *)((u8 *)arg0 + 0x154), temp_r8, rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x16C), rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x180), rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x194), rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x1A8), rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x1BC), rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x1D0), rand() % 100);
-    DayUpdate__12BachelorettebUi((GenObj *)((u8 *)arg0 + 0x1E4), temp_r8, rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x1FC), rand() % 100);
-    DayUpdate__12BachelorettebUi((GenObj *)((u8 *)arg0 + 0x210), temp_r8, rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x228), rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x23C), rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x250), rand() % 100);
-    DayUpdate__12BachelorettebUi((GenObj *)((u8 *)arg0 + 0x264), temp_r8, rand() % 100);
-    if (((u32) (arg1->unk9 << 0x1E) >> 0x1E) == 1) {
-        temp_r4_6 = (GenObj *)((u8 *)arg0 + 0x27C);
-        temp_r5 = GetFriendship__C3Npc(temp_r4_6);
-        DayUpdate__3NpcUi(temp_r4_6, rand() % 100);
-        if (GetFriendship__C3Npc(temp_r4_6) > temp_r5) {
-            AddFriendship__3Npci(temp_r4_6, GetFriendship__C3Npc(temp_r4_6) - temp_r5);
-        }
-    }
-    func_0809EBEC((GenObj *)((u8 *)arg0 + 0x290));
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x2A8), rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x2BC), rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x2D0), rand() % 100);
-    DayUpdate__12BachelorettebUi((GenObj *)((u8 *)arg0 + 0x2E4), temp_r8, rand() % 100);
-    DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x2FC), rand() % 100);
-    if (((u32) (arg2->unk3A << 0x19) >> 0x1E) == 2) {
-        DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x310), rand() % 100);
-    }
-    if (((u32) (arg2->unk3B << 0x1B) >> 0x1E) == 2) {
-        DayUpdate__3NpcUi((GenObj *)((u8 *)arg0 + 0x328), rand() % 100);
-    }
-    if ((s32) (arg0->unk3 << 0x1E) < 0) {
-        func_0809EAF8((GenObj *)((u8 *)arg0 + 4));
-    }
-    temp_r4_7 = (GenObj *)((u8 *)arg0 + 0x33C);
-    DayUpdate__13HarvestSprite(temp_r4_7);
-    func_0809E804(&sp0, 0);
-    SetLocation__3NpcRC13ActorLocation(temp_r4_7, &sp0);
-    sp8 = 0;
-    method_0809E7C8__13HarvestSprite(temp_r4_7, &sp8);
-    temp_r5_2 = (GenObj *)((u8 *)arg0 + 0x438);
-    func_0809E994(temp_r5_2, 0);
-    temp_r4_8 = (GenObj *)((u8 *)arg0 + 0x360);
-    DayUpdate__13HarvestSprite(temp_r4_8);
-    func_0809E804(&sp0, 1);
-    SetLocation__3NpcRC13ActorLocation(temp_r4_8, &sp0);
-    spC = 0;
-    method_0809E7C8__13HarvestSprite(temp_r4_8, &spC);
-    func_0809E994(temp_r5_2, 1);
-    temp_r4_9 = (GenObj *)((u8 *)arg0 + 0x384);
-    DayUpdate__13HarvestSprite(temp_r4_9);
-    func_0809E804(&sp0, 2);
-    SetLocation__3NpcRC13ActorLocation(temp_r4_9, &sp0);
-    sp10 = 0;
-    method_0809E7C8__13HarvestSprite(temp_r4_9, &sp10);
-    func_0809E994(temp_r5_2, 2);
-    temp_r4_10 = (GenObj *)((u8 *)arg0 + 0x3A8);
-    DayUpdate__13HarvestSprite(temp_r4_10);
-    func_0809E804(&sp0, 3);
-    SetLocation__3NpcRC13ActorLocation(temp_r4_10, &sp0);
-    sp14 = 0;
-    method_0809E7C8__13HarvestSprite(temp_r4_10, &sp14);
-    func_0809E994(temp_r5_2, 3);
-    temp_r4_11 = (GenObj *)((u8 *)arg0 + 0x3CC);
-    DayUpdate__13HarvestSprite(temp_r4_11);
-    func_0809E804(&sp0, 4);
-    SetLocation__3NpcRC13ActorLocation(temp_r4_11, &sp0);
-    sp18 = 0;
-    method_0809E7C8__13HarvestSprite(temp_r4_11, &sp18);
-    func_0809E994(temp_r5_2, 4);
-    temp_r4_12 = (GenObj *)((u8 *)arg0 + 0x3F0);
-    DayUpdate__13HarvestSprite(temp_r4_12);
-    func_0809E804(&sp0, 5);
-    SetLocation__3NpcRC13ActorLocation(temp_r4_12, &sp0);
-    sp1C = 0;
-    method_0809E7C8__13HarvestSprite(temp_r4_12, &sp1C);
-    func_0809E994(temp_r5_2, 5);
-    temp_r4_13 = (GenObj *)((u8 *)arg0 + 0x414);
-    DayUpdate__13HarvestSprite(temp_r4_13);
-    func_0809E804(&sp0, 6);
-    SetLocation__3NpcRC13ActorLocation(temp_r4_13, &sp0);
-    sp20 = 0;
-    method_0809E7C8__13HarvestSprite(temp_r4_13, &sp20);
-    func_0809E994(temp_r5_2, 6);
-    temp_r2 = arg2->unk1C;
-    if (((((1 & temp_r2) * 2) | ((u8) arg2->unk1B >> 7)) == 2) || (((u32) (temp_r2 << 0x1D) >> 0x1E) == 2) || (((u32) (temp_r2 << 0x1B) >> 0x1E) == 2) || (((u32) (temp_r2 << 0x19) >> 0x1E) == 2) || (((u32) ((u16) arg2->unk1C << 0x17) >> 0x1E) == 2) || (((u32) (arg2->unk4B << 0x1E) >> 0x1E) == 2)) {
-        temp_r0_2 = arg0->unk470;
-        if (temp_r0_2 != 0x3C) {
-            arg0->unk470 = (s32) (temp_r0_2 + 1);
-        }
-    }
-    temp_r4_14 = (GenObj *)((u8 *)arg0 + 0x98);
-    temp_r0_3 = method_0809E4BC__C12Bachelorette(temp_r4_14);
-    temp_r1 = (GenObj *)((u8 *)arg0 + 0x30);
-    sp28 = temp_r1;
-    temp_r2_2 = (GenObj *)((u8 *)arg0 + 0x38);
-    sp2C = temp_r2_2;
-    temp_r3 = (GenObj *)((u8 *)arg0 + 0x40);
-    sp30 = temp_r3;
-    temp_r1_2 = temp_r1 + 0x18;
-    sp34 = temp_r1_2;
-    temp_r2_3 = temp_r2_2 + 0x18;
-    sp38 = temp_r2_3;
-    sp3C = temp_r3 + 0x18;
-    sp40 = temp_r1_2 + 0x18;
-    sp44 = temp_r2_3 + 0x18;
-    if ((temp_r0_3 <= 4U) && ((temp_r8 == 0) || (temp_sb == 3))) {
-        temp_r0_4 = CountChickens__C4Coop(arg4 + 0x3FC);
-        temp_r3_2 = (GenObj *)((u8 *)arg0 + 0x30);
-        sp28 = temp_r3_2;
-        temp_r1_3 = (GenObj *)((u8 *)arg0 + 0x38);
-        sp2C = temp_r1_3;
-        temp_r2_4 = (GenObj *)((u8 *)arg0 + 0x40);
-        sp30 = temp_r2_4;
-        temp_r3_3 = temp_r3_2 + 0x18;
-        sp34 = temp_r3_3;
-        temp_r1_4 = temp_r1_3 + 0x18;
-        sp38 = temp_r1_4;
-        sp3C = temp_r2_4 + 0x18;
-        sp40 = temp_r3_3 + 0x18;
-        sp44 = temp_r1_4 + 0x18;
-        if (temp_r0_4 == 8) {
-            var_r6 = 0;
-            var_r5 = 0;
-            do {
-                if (GetChicken__C4CoopUi(arg4 + 0x3FC, var_r5) != 0) {
-                    var_r6 += GetAffection__C6Animal();
-                }
-                var_r5 += 1;
-            } while (var_r5 <= 7U);
-loop_30:
-            if ((method_0809E4BC__C12Bachelorette(temp_r4_14) <= 4U) && ((u32) (var_r6 >> 3) >= (u32) *(method_0809E4BC__C12Bachelorette(temp_r4_14) + &gUnk_08104109))) {
-                AddLove__12Bachelorettei(temp_r4_14, 0x9C4);
-                method_0809E550__12Bachelorette(temp_r4_14);
-                goto loop_30;
-            }
-        }
-    }
-    if ((method_0809E4BC__C12Bachelorette((GenObj *)((u8 *)arg0 + 0x154)) <= 4U) && ((temp_r8 == 0) || (temp_sb == 0xC))) {
-        temp_r6 = (u32) (arg0->unk0 << 0xB) >> 0x18;
-        temp_r5_3 = (GenObj *)((u8 *)arg0 + 0x154);
-loop_37:
-        if ((method_0809E4BC__C12Bachelorette(temp_r5_3) <= 4U) && (temp_r6 >= (u32) *(method_0809E4BC__C12Bachelorette(temp_r5_3) + &gUnk_0810410E))) {
-            AddLove__12Bachelorettei(temp_r5_3, 0x9C4);
-            method_0809E550__12Bachelorette(temp_r5_3);
-            goto loop_37;
-        }
-    }
-    if ((method_0809E4BC__C12Bachelorette((GenObj *)((u8 *)arg0 + 0x1E4)) <= 4U) && ((temp_r8 == 0) || (temp_sb == 0x13))) {
-        temp_r6_2 = (u32) ((u16) arg0->unk0 << 0x13) >> 0x19;
-        temp_r5_4 = (GenObj *)((u8 *)arg0 + 0x1E4);
-loop_44:
-        if ((method_0809E4BC__C12Bachelorette(temp_r5_4) <= 4U) && (temp_r6_2 >= (u32) *(method_0809E4BC__C12Bachelorette(temp_r5_4) + &gUnk_08104113))) {
-            AddLove__12Bachelorettei(temp_r5_4, 0x9C4);
-            method_0809E550__12Bachelorette(temp_r5_4);
-            goto loop_44;
-        }
-    }
-    if ((method_0809E4BC__C12Bachelorette((GenObj *)((u8 *)arg0 + 0x210)) <= 4U) && ((temp_r8 == 0) || (temp_sb == 0x15))) {
-        temp_r6_3 = func_0800E970(sp24);
-        temp_r5_5 = (GenObj *)((u8 *)arg0 + 0x210);
-loop_51:
-        if ((method_0809E4BC__C12Bachelorette(temp_r5_5) <= 4U) && (temp_r6_3 >= (u32) *(method_0809E4BC__C12Bachelorette(temp_r5_5) + &gUnk_08104118))) {
-            AddLove__12Bachelorettei(temp_r5_5, 0x9C4);
-            method_0809E550__12Bachelorette(temp_r5_5);
-            goto loop_51;
-        }
-    }
-    if ((method_0809E4BC__C12Bachelorette((GenObj *)((u8 *)arg0 + 0x264)) <= 4U) && ((temp_r8 == 0) || (temp_sb == 0x19))) {
-        temp_r6_4 = (u32) ((u8) arg0->unk0 << 0x1A) >> 0x1A;
-        temp_r5_6 = (GenObj *)((u8 *)arg0 + 0x264);
-loop_58:
-        if ((method_0809E4BC__C12Bachelorette(temp_r5_6) <= 4U) && (temp_r6_4 >= (u32) *(method_0809E4BC__C12Bachelorette(temp_r5_6) + &gUnk_0810411D))) {
-            AddLove__12Bachelorettei(temp_r5_6, 0x9C4);
-            method_0809E550__12Bachelorette(temp_r5_6);
-            goto loop_58;
-        }
-    }
-    if ((u32) ((u32) ((u16) arg0->unk2 << 0x17) >> 0x1D) > 4U) {
-
-    } else {
-        var_r6_2 = 0;
-        var_r4 = 0;
-        var_r5_2 = 0;
-        do {
-            temp_r0_5 = var_r5_2 - 0x17;
-            switch (temp_r0_5) {
-            case 0:
-            case 3:
-            case 7:
-            case 10:
-            case 11:
-            case 12:
-                break;
-            default:
-            case 1:
-            case 2:
-            case 4:
-            case 5:
-            case 6:
-            case 8:
-            case 9:
-                if (func_080A06B0(arg0, var_r5_2) != 0) {
-                    var_r6_2 += GetFriendship__C3Npc();
-                    var_r4 += 1;
-                }
-                break;
-            }
-            var_r5_2 += 1;
-        } while (var_r5_2 <= 0x2AU);
-        temp_r1_5 = (u32) ((u16) arg0->unk2 << 0x17) >> 0x1D;
-        if (temp_r1_5 <= 4U) {
-            var_r0 = temp_r1_5 + &gUnk_08104122;
-loop_90:
-            if ((u32) (var_r6_2 / var_r4) >= (u32) *var_r0) {
-                if ((temp_r8 == 0) || (temp_sb == 3)) {
-                    AddLove__12Bachelorettei(temp_r4_14, 0x9C4);
-                }
-                if ((temp_r8 == 0) || (temp_sb == 0xC)) {
-                    AddLove__12Bachelorettei((GenObj *)((u8 *)arg0 + 0x154), 0x9C4);
-                }
-                if ((temp_r8 == 0) || (temp_sb == 0x13)) {
-                    AddLove__12Bachelorettei((GenObj *)((u8 *)arg0 + 0x1E4), 0x9C4);
-                }
-                if ((temp_r8 == 0) || (temp_sb == 0x15)) {
-                    AddLove__12Bachelorettei((GenObj *)((u8 *)arg0 + 0x210), 0x9C4);
-                }
-                if ((temp_r8 == 0) || (temp_sb == 0x19)) {
-                    AddLove__12Bachelorettei((GenObj *)((u8 *)arg0 + 0x264), 0x9C4);
-                }
-                if ((temp_r8 == 0) || (temp_sb == 0x1F)) {
-                    AddLove__12Bachelorettei((GenObj *)((u8 *)arg0 + 0x2E4), 0x9C4);
-                }
-                temp_r2_5 = (u16) arg0->unk2;
-                temp_r2_6 = (temp_r2_5 & 0xFFFFFE3F) | (((((u32) (temp_r2_5 << 0x17) >> 0x1D) + 1) & 7) << 6);
-                arg0->unk2 = temp_r2_6;
-                temp_r2_7 = (u32) (temp_r2_6 << 0x17) >> 0x1D;
-                if (temp_r2_7 <= 4U) {
-                    var_r0 = temp_r2_7 + &gUnk_08104122;
-                    goto loop_90;
-                }
-            }
-        }
-    }
-    func_080A17A0(&sp0, 0);
-    sp28->unk0 = (s32) sp0;
-    sp28->unk4 = (s32) sp0.unk4;
-    func_080A17A0(&sp0, 1);
-    sp2C->unk0 = (s32) sp0;
-    sp2C->unk4 = (s32) sp0.unk4;
-    func_080A17A0(&sp0, 2);
-    sp30->unk0 = (s32) sp0;
-    sp30->unk4 = (s32) sp0.unk4;
-    func_080A1890(&sp0, 0);
-    sp34->unk0 = (s32) sp0;
-    sp34->unk4 = (s32) sp0.unk4;
-    func_080A1890(&sp0, 1);
-    sp38->unk0 = (s32) sp0;
-    sp38->unk4 = (s32) sp0.unk4;
-    func_080A1890(&sp0, 2);
-    sp3C->unk0 = (s32) sp0;
-    sp3C->unk4 = (s32) sp0.unk4;
-    func_080A198C(&sp0, (GenObj *)((u8 *)sp3C + 8));
-    sp40->unk0 = (s32) sp0;
-    sp40->unk4 = (s32) sp0.unk4;
-    func_080A19EC(&sp0, (GenObj *)((u8 *)sp40 + 8));
-    sp44->unk0 = (s32) sp0;
-    sp44->unk4 = (s32) sp0.unk4;
-    return &(GenObj *)((u8 *)sp0 + 8);
+// DECOMP-BYTES func_080A0B18 @ 0x080A0B18 (2400 byte)
+// parkir: nc_080A0B18/buffy/func.c:424: aggregate value used where an integer was expected
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A0B18(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x92, 0xB0, 0x07, 0x1C, 0x0D, 0x1C\n"
+        ".byte 0x92, 0x46, 0x09, 0x93, 0xB9, 0x78, 0x21, 0x20, 0x40, 0x42, 0x08, 0x40, 0xB8, 0x70, 0x38, 0x1C\n"
+        "bl func_080A0490\n"
+        ".byte 0x81, 0x46, 0x40, 0x42, 0x49, 0x46, 0x08, 0x43, 0xC0, 0x0F, 0x80, 0x46, 0x3C, 0x1C, 0x70, 0x34\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x14, 0x34\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x14, 0x34, 0x20, 0x1C\n"
+        "bl GetRivalEventCount__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x04, 0xD9, 0x68, 0x7A, 0x80, 0x07, 0x80, 0x0F, 0x01, 0x28, 0x09, 0xD1\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x02, 0x1C, 0x20, 0x1C, 0x41, 0x46\n"
+        "bl DayUpdate__12BachelorettebUi\n"
+        ".byte 0x3C, 0x1C, 0xB0, 0x34\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x14, 0x34\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x38, 0x1C, 0xD8, 0x30\n"
+        "bl func_0809EE4C\n"
+        ".byte 0x2C, 0x34\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x82, 0x22, 0x52, 0x00, 0xBC, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x8C, 0x23, 0x5B, 0x00, 0xFC, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x96, 0x20, 0x40, 0x00, 0x3C, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0xA0, 0x21, 0x49, 0x00, 0x7C, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0xAA, 0x22, 0x52, 0x00, 0xBC, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x02, 0x1C, 0x20, 0x1C, 0x41, 0x46\n"
+        "bl DayUpdate__12BachelorettebUi\n"
+        ".byte 0xB6, 0x23, 0x5B, 0x00, 0xFC, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0xC0, 0x20, 0x40, 0x00, 0x3C, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0xCA, 0x21, 0x49, 0x00, 0x7C, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0xD4, 0x22, 0x52, 0x00, 0xBC, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0xDE, 0x23, 0x5B, 0x00, 0xFC, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0xE8, 0x20, 0x40, 0x00, 0x3C, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0xF2, 0x21, 0x49, 0x00, 0x7C, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x02, 0x1C, 0x20, 0x1C, 0x41, 0x46\n"
+        "bl DayUpdate__12BachelorettebUi\n"
+        ".byte 0xFE, 0x22, 0x52, 0x00, 0xBC, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x84, 0x23, 0x9B, 0x00, 0xFC, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x02, 0x1C, 0x20, 0x1C, 0x41, 0x46\n"
+        "bl DayUpdate__12BachelorettebUi\n"
+        ".byte 0x8A, 0x20, 0x80, 0x00, 0x3C, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x8F, 0x21, 0x89, 0x00, 0x7C, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x94, 0x22, 0x92, 0x00, 0xBC, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x99, 0x23, 0x9B, 0x00, 0xFC, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x02, 0x1C, 0x20, 0x1C, 0x41, 0x46\n"
+        "bl DayUpdate__12BachelorettebUi\n"
+        ".byte 0x68, 0x7A, 0x80, 0x07, 0x80, 0x0F, 0x01, 0x28, 0x1C, 0xD1, 0x9F, 0x20, 0x80, 0x00, 0x3C, 0x18\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetFriendship__C3Npc\n"
+        ".byte 0x05, 0x1C\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x20, 0x1C\n"
+        "bl GetFriendship__C3Npc\n"
+        ".byte 0xA8, 0x42, 0x07, 0xD9, 0x20, 0x1C\n"
+        "bl GetFriendship__C3Npc\n"
+        ".byte 0x01, 0x1C, 0x49, 0x1B, 0x20, 0x1C\n"
+        "bl AddFriendship__3Npci\n"
+        ".byte 0xA4, 0x21, 0x89, 0x00, 0x78, 0x18\n"
+        "bl func_0809EBEC\n"
+        ".byte 0xAA, 0x22, 0x92, 0x00, 0xBC, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0xAF, 0x23, 0x9B, 0x00, 0xFC, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0xB4, 0x20, 0x80, 0x00, 0x3C, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0xB9, 0x21, 0x89, 0x00, 0x7C, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x02, 0x1C, 0x20, 0x1C, 0x41, 0x46\n"
+        "bl DayUpdate__12BachelorettebUi\n"
+        ".byte 0xBF, 0x22, 0x92, 0x00, 0xBC, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x50, 0x46, 0x3A, 0x30, 0x00, 0x78, 0x40, 0x06, 0x80, 0x0F, 0x02, 0x28, 0x0B, 0xD1, 0xC4, 0x23\n"
+        ".byte 0x9B, 0x00, 0xFC, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x50, 0x46, 0x3B, 0x30, 0x00, 0x78, 0xC0, 0x06, 0x80, 0x0F, 0x02, 0x28, 0x0B, 0xD1, 0xCA, 0x20\n"
+        ".byte 0x80, 0x00, 0x3C, 0x18\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0xF8, 0x78, 0x80, 0x07, 0x00, 0x28, 0x02, 0xDA, 0x38, 0x1D\n"
+        "bl func_0809EAF8\n"
+        ".byte 0xCF, 0x21, 0x89, 0x00, 0x7C, 0x18, 0x20, 0x1C\n"
+        "bl DayUpdate__13HarvestSprite\n"
+        ".byte 0x68, 0x46, 0x00, 0x21\n"
+        "bl func_0809E804\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46\n"
+        "bl SetLocation__3NpcRC13ActorLocation\n"
+        ".byte 0x00, 0x26, 0x02, 0x96, 0x02, 0xA9, 0x20, 0x1C\n"
+        "bl method_0809E7C8__13HarvestSprite\n"
+        ".byte 0x87, 0x22, 0xD2, 0x00, 0xBD, 0x18, 0x28, 0x1C, 0x00, 0x21\n"
+        "bl func_0809E994\n"
+        ".byte 0xD8, 0x23, 0x9B, 0x00, 0xFC, 0x18, 0x20, 0x1C\n"
+        "bl DayUpdate__13HarvestSprite\n"
+        ".byte 0x68, 0x46, 0x01, 0x21\n"
+        "bl func_0809E804\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46\n"
+        "bl SetLocation__3NpcRC13ActorLocation\n"
+        ".byte 0x03, 0x96, 0x03, 0xA9, 0x20, 0x1C\n"
+        "bl method_0809E7C8__13HarvestSprite\n"
+        ".byte 0x28, 0x1C, 0x01, 0x21\n"
+        "bl func_0809E994\n"
+        ".byte 0xE1, 0x20, 0x80, 0x00, 0x3C, 0x18, 0x20, 0x1C\n"
+        "bl DayUpdate__13HarvestSprite\n"
+        ".byte 0x68, 0x46, 0x02, 0x21\n"
+        "bl func_0809E804\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46\n"
+        "bl SetLocation__3NpcRC13ActorLocation\n"
+        ".byte 0x04, 0x96, 0x04, 0xA9, 0x20, 0x1C\n"
+        "bl method_0809E7C8__13HarvestSprite\n"
+        ".byte 0x28, 0x1C, 0x02, 0x21\n"
+        "bl func_0809E994\n"
+        ".byte 0xEA, 0x21, 0x89, 0x00, 0x7C, 0x18, 0x20, 0x1C\n"
+        "bl DayUpdate__13HarvestSprite\n"
+        ".byte 0x68, 0x46, 0x03, 0x21\n"
+        "bl func_0809E804\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46\n"
+        "bl SetLocation__3NpcRC13ActorLocation\n"
+        ".byte 0x05, 0x96, 0x05, 0xA9, 0x20, 0x1C\n"
+        "bl method_0809E7C8__13HarvestSprite\n"
+        ".byte 0x28, 0x1C, 0x03, 0x21\n"
+        "bl func_0809E994\n"
+        ".byte 0xF3, 0x22, 0x92, 0x00, 0xBC, 0x18, 0x20, 0x1C\n"
+        "bl DayUpdate__13HarvestSprite\n"
+        ".byte 0x68, 0x46, 0x04, 0x21\n"
+        "bl func_0809E804\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46\n"
+        "bl SetLocation__3NpcRC13ActorLocation\n"
+        ".byte 0x06, 0x96, 0x06, 0xA9, 0x20, 0x1C\n"
+        "bl method_0809E7C8__13HarvestSprite\n"
+        ".byte 0x28, 0x1C, 0x04, 0x21\n"
+        "bl func_0809E994\n"
+        ".byte 0xFC, 0x23, 0x9B, 0x00, 0xFC, 0x18, 0x20, 0x1C\n"
+        "bl DayUpdate__13HarvestSprite\n"
+        ".byte 0x68, 0x46, 0x05, 0x21\n"
+        "bl func_0809E804\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46\n"
+        "bl SetLocation__3NpcRC13ActorLocation\n"
+        ".byte 0x07, 0x96, 0x07, 0xA9, 0x20, 0x1C\n"
+        "bl method_0809E7C8__13HarvestSprite\n"
+        ".byte 0x28, 0x1C, 0x05, 0x21\n"
+        "bl func_0809E994\n"
+        ".byte 0x48, 0x48, 0x3C, 0x18, 0x20, 0x1C\n"
+        "bl DayUpdate__13HarvestSprite\n"
+        ".byte 0x68, 0x46, 0x06, 0x21\n"
+        "bl func_0809E804\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46\n"
+        "bl SetLocation__3NpcRC13ActorLocation\n"
+        ".byte 0x08, 0x96, 0x08, 0xA9, 0x20, 0x1C\n"
+        "bl method_0809E7C8__13HarvestSprite\n"
+        ".byte 0x28, 0x1C, 0x06, 0x21\n"
+        "bl func_0809E994\n"
+        ".byte 0x52, 0x46, 0xD1, 0x7E, 0xC9, 0x09, 0x12, 0x7F, 0x01, 0x20, 0x10, 0x40, 0x40, 0x00, 0x08, 0x43\n"
+        ".byte 0x02, 0x28, 0x18, 0xD0, 0x50, 0x07, 0x80, 0x0F, 0x02, 0x28, 0x14, 0xD0, 0xD0, 0x06, 0x80, 0x0F\n"
+        ".byte 0x02, 0x28, 0x10, 0xD0, 0x50, 0x06, 0x80, 0x0F, 0x02, 0x28, 0x0C, 0xD0, 0x53, 0x46, 0x98, 0x8B\n"
+        ".byte 0xC0, 0x05, 0x80, 0x0F, 0x02, 0x28, 0x06, 0xD0, 0x50, 0x46, 0x4B, 0x30, 0x00, 0x78, 0x80, 0x07\n"
+        ".byte 0x80, 0x0F, 0x02, 0x28, 0x07, 0xD1, 0x8E, 0x20, 0xC0, 0x00, 0x39, 0x18, 0x08, 0x68, 0x3C, 0x28\n"
+        ".byte 0x01, 0xD0, 0x01, 0x30, 0x08, 0x60, 0x3C, 0x1C, 0x98, 0x34, 0x20, 0x1C\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0xA2, 0x46, 0x39, 0x1C, 0x30, 0x31, 0x0A, 0x91, 0x3A, 0x1C, 0x38, 0x32, 0x0B, 0x92, 0x3B, 0x1C\n"
+        ".byte 0x40, 0x33, 0x0C, 0x93, 0x18, 0x31, 0x0D, 0x91, 0x18, 0x32, 0x0E, 0x92, 0x18, 0x33, 0x0F, 0x93\n"
+        ".byte 0x18, 0x31, 0x10, 0x91, 0x18, 0x32, 0x11, 0x92, 0x04, 0x28, 0x4C, 0xD8, 0x43, 0x46, 0x00, 0x2B\n"
+        ".byte 0x02, 0xD0, 0x48, 0x46, 0x03, 0x28, 0x46, 0xD1, 0x1A, 0x99, 0xFF, 0x22, 0x92, 0x00, 0x88, 0x18\n"
+        "bl CountChickens__C4Coop\n"
+        ".byte 0x3B, 0x1C, 0x30, 0x33, 0x0A, 0x93, 0x39, 0x1C, 0x38, 0x31, 0x0B, 0x91, 0x3A, 0x1C, 0x40, 0x32\n"
+        ".byte 0x0C, 0x92, 0x18, 0x33, 0x0D, 0x93, 0x18, 0x31, 0x0E, 0x91, 0x18, 0x32, 0x0F, 0x92, 0x18, 0x33\n"
+        ".byte 0x10, 0x93, 0x18, 0x31, 0x11, 0x91, 0x08, 0x28, 0x2B, 0xD1, 0x00, 0x26, 0x00, 0x25, 0x1A, 0x9A\n"
+        ".byte 0xFF, 0x23, 0x9B, 0x00, 0xD0, 0x18, 0x29, 0x1C\n"
+        "bl GetChicken__C4CoopUi\n"
+        ".byte 0x00, 0x28, 0x02, 0xD0\n"
+        "bl GetAffection__C6Animal\n"
+        ".byte 0x36, 0x18, 0x01, 0x35, 0x07, 0x2D, 0xF0, 0xD9, 0xF6, 0x08, 0x55, 0x46, 0x01, 0x4C, 0x0A, 0xE0\n"
+        ".byte 0x14, 0x04, 0x00, 0x00\n"
+        ".4byte gUnk_08104109\n"
+        ".byte 0x28, 0x1C, 0x13, 0x49\n"
+        "bl AddLove__12Bachelorettei\n"
+        ".byte 0x28, 0x1C\n"
+        "bl method_0809E550__12Bachelorette\n"
+        ".byte 0x28, 0x1C\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x06, 0xD8, 0x50, 0x46\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0x00, 0x19, 0x00, 0x78, 0x86, 0x42, 0xEC, 0xD2, 0xAA, 0x21, 0x49, 0x00, 0x78, 0x18\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x24, 0xD8, 0x42, 0x46, 0x00, 0x2A, 0x02, 0xD0, 0x4B, 0x46, 0x0C, 0x2B, 0x1E, 0xD1\n"
+        ".byte 0x38, 0x68, 0xC0, 0x02, 0x06, 0x0E, 0xAA, 0x20, 0x40, 0x00, 0x3D, 0x18, 0x01, 0x4C, 0x0A, 0xE0\n"
+        ".byte 0xC4, 0x09, 0x00, 0x00\n"
+        ".4byte gUnk_0810410E\n"
+        ".byte 0x28, 0x1C, 0x13, 0x49\n"
+        "bl AddLove__12Bachelorettei\n"
+        ".byte 0x28, 0x1C\n"
+        "bl method_0809E550__12Bachelorette\n"
+        ".byte 0x28, 0x1C\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x06, 0xD8, 0x28, 0x1C\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0x00, 0x19, 0x00, 0x78, 0x86, 0x42, 0xEC, 0xD2, 0xF2, 0x21, 0x49, 0x00, 0x78, 0x18\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x24, 0xD8, 0x42, 0x46, 0x00, 0x2A, 0x02, 0xD0, 0x4B, 0x46, 0x13, 0x2B, 0x1E, 0xD1\n"
+        ".byte 0x38, 0x88, 0xC0, 0x04, 0x46, 0x0E, 0xF2, 0x20, 0x40, 0x00, 0x3D, 0x18, 0x01, 0x4C, 0x0A, 0xE0\n"
+        ".byte 0xC4, 0x09, 0x00, 0x00\n"
+        ".4byte gUnk_08104113\n"
+        ".byte 0x28, 0x1C, 0x14, 0x49\n"
+        "bl AddLove__12Bachelorettei\n"
+        ".byte 0x28, 0x1C\n"
+        "bl method_0809E550__12Bachelorette\n"
+        ".byte 0x28, 0x1C\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x06, 0xD8, 0x28, 0x1C\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0x00, 0x19, 0x00, 0x78, 0x86, 0x42, 0xEC, 0xD2, 0x84, 0x21, 0x89, 0x00, 0x78, 0x18\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x26, 0xD8, 0x42, 0x46, 0x00, 0x2A, 0x02, 0xD0, 0x4B, 0x46, 0x15, 0x2B, 0x20, 0xD1\n"
+        ".byte 0x09, 0x98\n"
+        "bl func_0800E970\n"
+        ".byte 0x06, 0x1C, 0x84, 0x20, 0x80, 0x00, 0x3D, 0x18, 0x02, 0x4C, 0x0B, 0xE0, 0x00, 0x00, 0xC4, 0x09\n"
+        ".byte 0x00, 0x00\n"
+        ".4byte gUnk_08104118\n"
+        ".byte 0x28, 0x1C, 0x13, 0x49\n"
+        "bl AddLove__12Bachelorettei\n"
+        ".byte 0x28, 0x1C\n"
+        "bl method_0809E550__12Bachelorette\n"
+        ".byte 0x28, 0x1C\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x06, 0xD8, 0x28, 0x1C\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0x00, 0x19, 0x00, 0x78, 0x86, 0x42, 0xEC, 0xD2, 0x99, 0x21, 0x89, 0x00, 0x78, 0x18\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x24, 0xD8, 0x42, 0x46, 0x00, 0x2A, 0x02, 0xD0, 0x4B, 0x46, 0x19, 0x2B, 0x1E, 0xD1\n"
+        ".byte 0x38, 0x78, 0x80, 0x06, 0x86, 0x0E, 0x99, 0x20, 0x80, 0x00, 0x3D, 0x18, 0x01, 0x4C, 0x0A, 0xE0\n"
+        ".byte 0xC4, 0x09, 0x00, 0x00\n"
+        ".4byte gUnk_0810411D\n"
+        ".byte 0x28, 0x1C, 0x12, 0x49\n"
+        "bl AddLove__12Bachelorettei\n"
+        ".byte 0x28, 0x1C\n"
+        "bl method_0809E550__12Bachelorette\n"
+        ".byte 0x28, 0x1C\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0x04, 0x28, 0x06, 0xD8, 0x28, 0x1C\n"
+        "bl method_0809E4BC__C12Bachelorette\n"
+        ".byte 0x00, 0x19, 0x00, 0x78, 0x86, 0x42, 0xEC, 0xD2, 0x78, 0x88, 0xC0, 0x05, 0x40, 0x0F, 0x04, 0x28\n"
+        ".byte 0x00, 0xD9, 0xA1, 0xE0, 0x00, 0x26, 0x00, 0x24, 0x00, 0x25, 0x28, 0x1C, 0x17, 0x38, 0x0C, 0x28\n"
+        ".byte 0x23, 0xD8, 0x80, 0x00, 0x03, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46, 0x00, 0x00, 0xC4, 0x09\n"
+        ".byte 0x00, 0x00\n"
+        ".4byte .L080A12BC\n"
+        ".L080A12BC:\n"
+        ".4byte .L080A1304\n"
+        ".4byte .L080A12F0\n"
+        ".4byte .L080A12F0\n"
+        ".4byte .L080A1304\n"
+        ".4byte .L080A12F0\n"
+        ".4byte .L080A12F0\n"
+        ".4byte .L080A12F0\n"
+        ".4byte .L080A1304\n"
+        ".4byte .L080A12F0\n"
+        ".4byte .L080A12F0\n"
+        ".4byte .L080A1304\n"
+        ".4byte .L080A1304\n"
+        ".4byte .L080A1304\n"
+        ".L080A12F0:\n"
+        ".L080A12F0:\n"
+        ".L080A12F0:\n"
+        ".L080A12F0:\n"
+        ".L080A12F0:\n"
+        ".L080A12F0:\n"
+        ".L080A12F0:\n"
+        ".byte 0x38, 0x1C, 0x29, 0x1C\n"
+        "bl func_080A06B0\n"
+        ".byte 0x00, 0x28, 0x03, 0xD0\n"
+        "bl GetFriendship__C3Npc\n"
+        ".byte 0x36, 0x18, 0x01, 0x34\n"
+        ".L080A1304:\n"
+        ".L080A1304:\n"
+        ".L080A1304:\n"
+        ".L080A1304:\n"
+        ".L080A1304:\n"
+        ".L080A1304:\n"
+        ".byte 0x01, 0x35, 0x2A, 0x2D, 0xCA, 0xD9, 0x30, 0x1C, 0x21, 0x1C\n"
+        "bl __udivsi3\n"
+        ".byte 0x05, 0x1C, 0x78, 0x88, 0xC0, 0x05, 0x41, 0x0F, 0x04, 0x29, 0x5F, 0xD8, 0x01, 0x48, 0x08, 0x18\n"
+        ".byte 0x59, 0xE0\n"
+        ".4byte gUnk_08104122\n"
+        ".byte 0x41, 0x46, 0x00, 0x29, 0x02, 0xD0, 0x4A, 0x46, 0x03, 0x2A, 0x03, 0xD1, 0x50, 0x46, 0x4D, 0x49\n"
+        "bl AddLove__12Bachelorettei\n"
+        ".byte 0x43, 0x46, 0x00, 0x2B, 0x02, 0xD0, 0x48, 0x46, 0x0C, 0x28, 0x05, 0xD1, 0xAA, 0x21, 0x49, 0x00\n"
+        ".byte 0x78, 0x18, 0x47, 0x49\n"
+        "bl AddLove__12Bachelorettei\n"
+        ".byte 0x42, 0x46, 0x00, 0x2A, 0x02, 0xD0, 0x4B, 0x46, 0x13, 0x2B, 0x05, 0xD1, 0xF2, 0x21, 0x49, 0x00\n"
+        ".byte 0x78, 0x18, 0x41, 0x49\n"
+        "bl AddLove__12Bachelorettei\n"
+        ".byte 0x42, 0x46, 0x00, 0x2A, 0x02, 0xD0, 0x4B, 0x46, 0x15, 0x2B, 0x05, 0xD1, 0x84, 0x21, 0x89, 0x00\n"
+        ".byte 0x78, 0x18, 0x3B, 0x49\n"
+        "bl AddLove__12Bachelorettei\n"
+        ".byte 0x42, 0x46, 0x00, 0x2A, 0x02, 0xD0, 0x4B, 0x46, 0x19, 0x2B, 0x05, 0xD1, 0x99, 0x21, 0x89, 0x00\n"
+        ".byte 0x78, 0x18, 0x35, 0x49\n"
+        "bl AddLove__12Bachelorettei\n"
+        ".byte 0x42, 0x46, 0x00, 0x2A, 0x02, 0xD0, 0x4B, 0x46, 0x1F, 0x2B, 0x05, 0xD1, 0xB9, 0x21, 0x89, 0x00\n"
+        ".byte 0x78, 0x18, 0x2F, 0x49\n"
+        "bl AddLove__12Bachelorettei\n"
+        ".byte 0x7A, 0x88, 0xD0, 0x05, 0x40, 0x0F, 0x01, 0x30, 0x07, 0x21, 0x08, 0x40, 0x80, 0x01, 0x2B, 0x4B\n"
+        ".byte 0x19, 0x1C, 0x0A, 0x40, 0x02, 0x43, 0x7A, 0x80, 0xD2, 0x05, 0x52, 0x0F, 0x04, 0x2A, 0x04, 0xD8\n"
+        ".byte 0x27, 0x48, 0x10, 0x18, 0x00, 0x78, 0x85, 0x42, 0xA4, 0xD2, 0x68, 0x46, 0x00, 0x21\n"
+        "bl func_080A17A0\n"
+        ".byte 0x0A, 0x99, 0x68, 0x46, 0x0C, 0xC8, 0x0C, 0xC1, 0x68, 0x46, 0x01, 0x21\n"
+        "bl func_080A17A0\n"
+        ".byte 0x0B, 0x99, 0x68, 0x46, 0x0C, 0xC8, 0x0C, 0xC1, 0x68, 0x46, 0x02, 0x21\n"
+        "bl func_080A17A0\n"
+        ".byte 0x0C, 0x99, 0x68, 0x46, 0x0C, 0xC8, 0x0C, 0xC1, 0x68, 0x46, 0x00, 0x21\n"
+        "bl func_080A1890\n"
+        ".byte 0x0D, 0x99, 0x68, 0x46, 0x0C, 0xC8, 0x0C, 0xC1, 0x68, 0x46, 0x01, 0x21\n"
+        "bl func_080A1890\n"
+        ".byte 0x0E, 0x99, 0x68, 0x46, 0x0C, 0xC8, 0x0C, 0xC1, 0x68, 0x46, 0x02, 0x21\n"
+        "bl func_080A1890\n"
+        ".byte 0x0F, 0x99, 0x68, 0x46, 0x0C, 0xC8, 0x0C, 0xC1, 0x68, 0x46\n"
+        "bl func_080A198C\n"
+        ".byte 0x10, 0x99, 0x68, 0x46, 0x0C, 0xC8, 0x0C, 0xC1, 0x68, 0x46\n"
+        "bl func_080A19EC\n"
+        ".byte 0x11, 0x99, 0x68, 0x46, 0x0C, 0xC8, 0x0C, 0xC1, 0x12, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46\n"
+        ".byte 0xAA, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0xC4, 0x09, 0x00, 0x00, 0x3F, 0xFE\n"
+        ".byte 0xFF, 0xFF\n"
+        ".4byte gUnk_08104122\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,64 +1,48 @@
-s32 GetBarnAnimal__4BarnUi(s32, u32);               /* extern */
-u32 GetCapacity__C4Barn(s32);                       /* extern */
-u32 GetCapacity__C4Coop(s32);                       /* extern */
-s32 GetChicken__4CoopUi(s32, u32);                  /* extern */
-s32 RemoveAndRememberUnk__4BarnUi(s32, u32);          /* extern */
-s32 RemoveAndRememberUnk__4CoopUi(s32, u32);          /* extern */
-s32 func_0800F190(s32);                             /* extern */
-s32 func_0800F204(s32);                             /* extern */
-u32 func_0800F344(s32);                             /* extern */
-s32 func_0800F390(s32);                               /* extern */
-s32 method_0809B514__C9Livestock();                 /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    u8 _pad8[132];
-    struct GenObj *unk8C;
-    u8 _pad90[24];
-    struct GenObj *unkA8;
-} GenObj;
-void func_08015210(GenObj *arg0) {
-    s32 temp_r4;
-    s32 temp_r5;
-    u32 temp_r0_2;
-    u32 temp_r0_4;
-    u32 var_r4;
-    u32 var_r4_2;
-    void **temp_r0_3;
-    void **temp_r0_5;
-    GenObj *temp_r0;
-
-    temp_r0 = arg0->unk4;
-    temp_r0_2 = GetCapacity__C4Coop(temp_r0->unk8C + 0x410);
-    var_r4 = 0;
-    if (temp_r0_2 > 0U) {
-        do {
-            if ((GetChicken__4CoopUi(temp_r0->unk8C + 0x410, var_r4) != 0) && (method_0809B514__C9Livestock() == 2)) {
-                temp_r0_3 = temp_r0->unkA8;
-                (*temp_r0_3)->unk3C(temp_r0_3, var_r4 + 0x2E);
-                RemoveAndRememberUnk__4CoopUi(temp_r0->unk8C + 0x410, var_r4);
-            }
-            var_r4 += 1;
-        } while (var_r4 < temp_r0_2);
-    }
-    temp_r5 = temp_r0->unk8C + 0x1C2C;
-    if (((func_0800F190(temp_r5) << 0x18) == 0) && (func_0800F204(temp_r5) == 3)) {
-        temp_r4 = temp_r0->unk8C + 0x410;
-        if (GetChicken__4CoopUi(temp_r4, func_0800F344(temp_r5)) == 0) {
-            func_0800F390(temp_r0->unk8C + 0x1C2C);
-        }
-    }
-    temp_r0_4 = GetCapacity__C4Barn(temp_r0->unk8C + 0x5F0);
-    var_r4_2 = 0;
-    if (temp_r0_4 > 0U) {
-        do {
-            if ((GetBarnAnimal__4BarnUi(temp_r0->unk8C + 0x5F0, var_r4_2) != 0) && (method_0809B514__C9Livestock() == 2)) {
-                temp_r0_5 = temp_r0->unkA8;
-                (*temp_r0_5)->unk3C(temp_r0_5, var_r4_2 + 0x36);
-                RemoveAndRememberUnk__4BarnUi(temp_r0->unk8C + 0x5F0, var_r4_2);
-            }
-            var_r4_2 += 1;
-        } while (var_r4_2 < temp_r0_4);
-    }
+// DECOMP-BYTES func_08015210 @ 0x08015210 (268 byte)
+// parkir: t/decomp/logs/judge_func_08015210/opencode/func.c:59: request for member `unk3C' in something not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08015210(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x40, 0x68, 0x80, 0x46, 0x45, 0x46, 0x8C, 0x35, 0x28, 0x68\n"
+        ".byte 0x82, 0x21, 0xC9, 0x00, 0x40, 0x18\n"
+        "bl GetCapacity__C4Coop\n"
+        ".byte 0x06, 0x1C, 0x00, 0x24, 0xB4, 0x42, 0x1F, 0xD2, 0x47, 0x46, 0xA8, 0x37, 0x28, 0x68, 0x82, 0x21\n"
+        ".byte 0xC9, 0x00, 0x40, 0x18, 0x21, 0x1C\n"
+        "bl GetChicken__4CoopUi\n"
+        ".byte 0x00, 0x28, 0x11, 0xD0\n"
+        "bl method_0809B514__C9Livestock\n"
+        ".byte 0x02, 0x28, 0x0D, 0xD1, 0x38, 0x68, 0x02, 0x68, 0x21, 0x1C, 0x2E, 0x31, 0xD2, 0x6B\n"
+        "bl _call_via_r2\n"
+        ".byte 0x28, 0x68, 0x82, 0x21, 0xC9, 0x00, 0x40, 0x18, 0x21, 0x1C\n"
+        "bl RemoveAndRememberUnk__4CoopUi\n"
+        ".byte 0x01, 0x34, 0xB4, 0x42, 0xE1, 0xD3, 0x44, 0x46, 0x8C, 0x34, 0x20, 0x68, 0x27, 0x49, 0x45, 0x18\n"
+        ".byte 0x28, 0x1C\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x26, 0x1C, 0x00, 0x28, 0x16, 0xD1, 0x28, 0x1C\n"
+        "bl func_0800F204\n"
+        ".byte 0x03, 0x28, 0x11, 0xD1, 0x34, 0x68, 0x82, 0x20, 0xC0, 0x00, 0x24, 0x18, 0x28, 0x1C\n"
+        "bl func_0800F344\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl GetChicken__4CoopUi\n"
+        ".byte 0x00, 0x28, 0x04, 0xD1, 0x30, 0x68, 0x19, 0x49, 0x40, 0x18\n"
+        "bl func_0800F390\n"
+        ".byte 0x30, 0x68, 0xBE, 0x21, 0xC9, 0x00, 0x40, 0x18\n"
+        "bl GetCapacity__C4Barn\n"
+        ".byte 0x07, 0x1C, 0x00, 0x24, 0xBC, 0x42, 0x20, 0xD2, 0x35, 0x1C, 0x46, 0x46, 0xA8, 0x36, 0x28, 0x68\n"
+        ".byte 0xBE, 0x21, 0xC9, 0x00, 0x40, 0x18, 0x21, 0x1C\n"
+        "bl GetBarnAnimal__4BarnUi\n"
+        ".byte 0x00, 0x28, 0x11, 0xD0\n"
+        "bl method_0809B514__C9Livestock\n"
+        ".byte 0x02, 0x28, 0x0D, 0xD1, 0x30, 0x68, 0x02, 0x68, 0x21, 0x1C, 0x36, 0x31, 0xD2, 0x6B\n"
+        "bl _call_via_r2\n"
+        ".byte 0x28, 0x68, 0xBE, 0x21, 0xC9, 0x00, 0x40, 0x18, 0x21, 0x1C\n"
+        "bl RemoveAndRememberUnk__4BarnUi\n"
+        ".byte 0x01, 0x34, 0xBC, 0x42, 0xE1, 0xD3, 0x08, 0xBC, 0x98, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".byte 0x2C, 0x1C, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

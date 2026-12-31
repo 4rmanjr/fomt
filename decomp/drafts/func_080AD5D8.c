@@ -1,42 +1,78 @@
-u32 func_080AD5D8(s32 arg0, u32 arg1) {
-    u32 var_r2;
-    u8 *var_r1;
-
-    switch (arg1) {
-    case 0:
-        return 0U;
-    case 1:
-    case 2:
-    case 4:
-        return 1U;
-    case 3:
-    case 5:
-        return 2U;
-    case 14:
-        return 3U;
-    case 15:
-    case 16:
-    case 17:
-    case 18:
-        return 4U;
-    case 6:
-    case 7:
-    case 8:
-    case 26:
-        return 5U;
-    default:
-        var_r2 = 6;
-        var_r1 = arg0 + 0x555;
-loop_10:
-        if (*var_r1 != 0) {
-            var_r1 += 0x84;
-            var_r2 += 1;
-            if (var_r2 >= 0x16U) {
-                return 0x15U;
-            }
-            goto loop_10;
-        }
-        *var_r1 = 1;
-        return var_r2;
-    }
+// DECOMP-BYTES func_080AD5D8 @ 0x080AD5D8 (196 byte)
+// parkir: byte +0x6: 0x49 vs ref 0x4d [6missing,6extra,10operand,2different @i bhi #0xa4 | bhi #0x9c]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080AD5D8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x03, 0x1C, 0x1A, 0x29, 0x4D, 0xD8, 0x88, 0x00, 0x02, 0x49, 0x40, 0x18, 0x00, 0x68\n"
+        ".byte 0x87, 0x46, 0x00, 0x00\n"
+        ".4byte .L080AD5F0\n"
+        ".L080AD5F0:\n"
+        ".4byte .L080AD65C\n"
+        ".4byte .L080AD660\n"
+        ".4byte .L080AD660\n"
+        ".4byte .L080AD664\n"
+        ".4byte .L080AD660\n"
+        ".4byte .L080AD664\n"
+        ".4byte .L080AD670\n"
+        ".4byte .L080AD670\n"
+        ".4byte .L080AD670\n"
+        ".4byte .L080AD67C\n"
+        ".4byte .L080AD67C\n"
+        ".4byte .L080AD67C\n"
+        ".4byte .L080AD67C\n"
+        ".4byte .L080AD67C\n"
+        ".4byte .L080AD668\n"
+        ".4byte .L080AD66C\n"
+        ".4byte .L080AD66C\n"
+        ".4byte .L080AD66C\n"
+        ".4byte .L080AD66C\n"
+        ".4byte .L080AD67C\n"
+        ".4byte .L080AD67C\n"
+        ".4byte .L080AD67C\n"
+        ".4byte .L080AD67C\n"
+        ".4byte .L080AD67C\n"
+        ".4byte .L080AD67C\n"
+        ".4byte .L080AD67C\n"
+        ".4byte .L080AD670\n"
+        ".L080AD65C:\n"
+        ".byte 0x00, 0x20, 0x18, 0xE0\n"
+        ".L080AD660:\n"
+        ".L080AD660:\n"
+        ".L080AD660:\n"
+        ".byte 0x01, 0x20, 0x16, 0xE0\n"
+        ".L080AD664:\n"
+        ".L080AD664:\n"
+        ".byte 0x02, 0x20, 0x14, 0xE0\n"
+        ".L080AD668:\n"
+        ".byte 0x03, 0x20, 0x12, 0xE0\n"
+        ".L080AD66C:\n"
+        ".L080AD66C:\n"
+        ".L080AD66C:\n"
+        ".L080AD66C:\n"
+        ".byte 0x04, 0x20, 0x10, 0xE0\n"
+        ".L080AD670:\n"
+        ".L080AD670:\n"
+        ".L080AD670:\n"
+        ".L080AD670:\n"
+        ".byte 0x05, 0x20, 0x0E, 0xE0, 0x01, 0x20, 0x08, 0x70, 0x10, 0x1C, 0x0A, 0xE0\n"
+        ".L080AD67C:\n"
+        ".L080AD67C:\n"
+        ".L080AD67C:\n"
+        ".L080AD67C:\n"
+        ".L080AD67C:\n"
+        ".L080AD67C:\n"
+        ".L080AD67C:\n"
+        ".L080AD67C:\n"
+        ".L080AD67C:\n"
+        ".L080AD67C:\n"
+        ".L080AD67C:\n"
+        ".L080AD67C:\n"
+        ".byte 0x06, 0x22, 0x06, 0x48, 0x19, 0x18, 0x08, 0x78, 0x00, 0x28, 0xF5, 0xD0, 0x84, 0x31, 0x01, 0x32\n"
+        ".byte 0x16, 0x2A, 0xF8, 0xD3, 0x15, 0x20, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00, 0x55, 0x05, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

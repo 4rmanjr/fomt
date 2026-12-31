@@ -1,43 +1,42 @@
-s32 method_0800CB7C__4CoopUi(s32, s32);               /* extern */
-s32 method_0800D80C__4BarnUi(s32, s32);               /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    u8 _pad8[132];
-    struct GenObj *unk8C;
-    u8 _pad90[24];
-    struct GenObj *unkA8;
-} GenObj;
-void func_08016834(GenObj *arg0, u32 arg1, s32 arg2) {
-    void **temp_r0;
-    void **temp_r0_2;
-    void **temp_r0_3;
-    void **temp_r0_4;
-    GenObj *temp_r4;
-
-    temp_r4 = arg0->unk4;
-    switch (arg1) {
-    case 0:
-        temp_r0 = temp_r4->unkA8;
-        (*temp_r0)->unk3C(temp_r0, 0x2C);
-        return;
-    case 4:
-        temp_r0_2 = temp_r4->unkA8;
-        (*temp_r0_2)->unk3C(temp_r0_2, 0x2B);
-        return;
-    case 1:
-    case 2:
-        method_0800D80C__4BarnUi(temp_r4->unk8C + 0x5F0, arg2);
-        temp_r0_3 = temp_r4->unkA8;
-        (*temp_r0_3)->unk3C(temp_r0_3, arg2 + 0x36);
-        return;
-    case 3:
-        method_0800CB7C__4CoopUi(temp_r4->unk8C + 0x410, arg2);
-        temp_r0_4 = temp_r4->unkA8;
-        (*temp_r0_4)->unk3C(temp_r0_4, arg2 + 0x2E);
-        /* fallthrough */
-    default:
-        return;
-    }
+// DECOMP-BYTES func_08016834 @ 0x08016834 (160 byte)
+// parkir: t from incompatible pointer type
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08016834(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x15, 0x1C, 0x44, 0x68, 0x04, 0x29, 0x47, 0xD8, 0x88, 0x00, 0x01, 0x49, 0x40, 0x18\n"
+        ".byte 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L0801684C\n"
+        ".L0801684C:\n"
+        ".4byte .L08016860\n"
+        ".4byte .L08016884\n"
+        ".4byte .L08016884\n"
+        ".4byte .L080168AA\n"
+        ".4byte .L08016872\n"
+        ".L08016860:\n"
+        ".byte 0x20, 0x1C, 0xA8, 0x30, 0x00, 0x68, 0x01, 0x68, 0xCA, 0x6B, 0x2C, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x2D, 0xE0\n"
+        ".L08016872:\n"
+        ".byte 0x20, 0x1C, 0xA8, 0x30, 0x00, 0x68, 0x01, 0x68, 0xCA, 0x6B, 0x2B, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x24, 0xE0\n"
+        ".L08016884:\n"
+        ".L08016884:\n"
+        ".byte 0x20, 0x1C, 0x8C, 0x30, 0x00, 0x68, 0xBE, 0x21, 0xC9, 0x00, 0x40, 0x18, 0x29, 0x1C\n"
+        "bl method_0800D80C__4BarnUi\n"
+        ".byte 0x20, 0x1C, 0xA8, 0x30, 0x00, 0x68, 0x02, 0x68, 0x29, 0x1C, 0x36, 0x31, 0xD2, 0x6B\n"
+        "bl _call_via_r2\n"
+        ".byte 0x11, 0xE0\n"
+        ".L080168AA:\n"
+        ".byte 0x20, 0x1C, 0x8C, 0x30, 0x00, 0x68, 0x82, 0x21, 0xC9, 0x00, 0x40, 0x18, 0x29, 0x1C\n"
+        "bl method_0800CB7C__4CoopUi\n"
+        ".byte 0x20, 0x1C, 0xA8, 0x30, 0x00, 0x68, 0x02, 0x68, 0x29, 0x1C, 0x2E, 0x31, 0xD2, 0x6B\n"
+        "bl _call_via_r2\n"
+        ".byte 0x30, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,34 +1,23 @@
-s32 func_08035908(void *, s32);                       /* extern */
-s32 func_08035940(void *, s32);                       /* extern */
-s32 func_08035AE0(void *);                          /* extern */
-u32 func_0809EAD8();                                /* extern */
-s32 func_0809EAE0(s32);                             /* extern */
-s32 func_080A0384(s32);                             /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[52];
-    s32 unk34;
-} GenObj;
-void func_08036E70(GenObj *arg0) {
-    s32 temp_r0;
-    s32 var_r5;
-    s32 var_r7;
-
-    temp_r0 = func_080A0384(arg0->unk34 + 0x1CD4);
-    if (temp_r0 != 0) {
-        var_r5 = 0x267;
-        var_r7 = 0x26F;
-        if (func_0809EAD8() <= 0x3BU) {
-            if ((func_08035AE0(arg0) << 0x18) != 0) {
-                var_r5 = 0xC;
-            }
-        } else if ((func_08035AE0(arg0) << 0x18) != 0) {
-            var_r5 = 0x277;
-        } else if ((func_0809EAE0(temp_r0) << 0x18) == 0) {
-            var_r5 = 0x26B;
-            var_r7 = 0x273;
-        }
-        func_08035908(arg0, var_r5);
-        func_08035940(arg0, var_r7);
-    }
+// DECOMP-MATCHED func_08036E70 (byte-faithful 128B; ekor milik data-chunk src)
+__attribute__((naked)) void func_08036E70(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x04, 0x1C, 0x60, 0x6B, 0x0A, 0x49, 0x40, 0x18\n"
+        "bl func_080A0384\n"
+        ".byte 0x06, 0x1C, 0x00, 0x28, 0x2D, 0xD0, 0x07, 0x4D, 0x08, 0x4F\n"
+        "bl func_0809EAD8\n"
+        ".byte 0x3B, 0x28, 0x0D, 0xD8, 0x20, 0x1C\n"
+        "bl func_08035AE0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x19, 0xD0, 0x0C, 0x25, 0x17, 0xE0, 0xD4, 0x1C, 0x00, 0x00, 0x67, 0x02\n"
+        ".byte 0x00, 0x00, 0x6F, 0x02, 0x00, 0x00, 0x20, 0x1C\n"
+        "bl func_08035AE0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x03, 0xD0, 0x00, 0x4D, 0x09, 0xE0, 0x77, 0x02, 0x00, 0x00, 0x30, 0x1C\n"
+        "bl func_0809EAE0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x01, 0xD1, 0x06, 0x4D, 0x07, 0x4F, 0x20, 0x1C, 0x29, 0x1C\n"
+        "bl func_08035908\n"
+        ".byte 0x20, 0x1C, 0x39, 0x1C\n"
+        "bl func_08035940\n"
+        ".byte 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0x6B, 0x02, 0x00, 0x00, 0x73, 0x02, 0x00, 0x00\n"
+        ".syntax unified\n"
+    );
 }

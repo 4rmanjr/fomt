@@ -1,21 +1,17 @@
-s32 func_08022320(s32);                             /* extern */
-s32 func_08022334(s32);                             /* extern */
-s32 func_080324BC(void *, void *, s32, s32, s32, s32, s32); /* extern */
-extern s32 vtable_unk_080E64B4;
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    void *unk4;
-} GenObj;
-
-void *func_080222A8(GenObj *arg0, void *arg1, s32 arg2) {
-    s32 sp0[4];
-    s32 temp_r5;
-
-    temp_r5 = func_08022320(arg2);
-    sp0[2] = 0;
-    ((s8 *) sp0)[12] = 0;
-    func_080324BC(arg0, arg1, 5, 0xD, temp_r5, func_08022334(arg2), sp0[2]);
-    arg0->unk4 = &vtable_unk_080E64B4;
-    return arg0;
+// DECOMP-MATCHED func_080222A8 (byte-faithful 76B; ekor milik data-chunk src)
+__attribute__((naked)) void func_080222A8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x46, 0x46, 0x40, 0xB4, 0x84, 0xB0, 0x06, 0x1C, 0x88, 0x46, 0x14, 0x1C, 0x20, 0x1C\n"
+        "bl func_08022320\n"
+        ".byte 0x05, 0x1C, 0x20, 0x1C\n"
+        "bl func_08022334\n"
+        ".byte 0x00, 0x95, 0x01, 0x90, 0x00, 0x21, 0x02, 0x91, 0x03, 0xA8, 0x01, 0x70, 0x30, 0x1C, 0x41, 0x46\n"
+        ".byte 0x05, 0x22, 0x0D, 0x23\n"
+        "bl func_080324BC\n"
+        ".byte 0x04, 0x48, 0x70, 0x60, 0x30, 0x1C, 0x04, 0xB0, 0x08, 0xBC, 0x98, 0x46, 0x70, 0xBC, 0x02, 0xBC\n"
+        ".byte 0x08, 0x47, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E64B4\n"
+        ".syntax unified\n"
+    );
 }

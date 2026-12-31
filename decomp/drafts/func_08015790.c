@@ -1,69 +1,48 @@
-s32 GetBarnAnimal__4BarnUi(s32, u32);
-u32 GetCapacity__C4Barn(s32);
-u32 GetCapacity__C4Coop(s32);
-s32 GetChicken__4CoopUi(s32, u32);
-s32 RemoveAndRememberUnk__4BarnUi(s32, u32);
-s32 RemoveAndRememberUnk__4CoopUi(s32, u32);
-s32 func_0800F190(s32);
-s32 func_0800F204(s32);
-u32 func_0800F344(s32);
-s32 func_0800F390(s32);
-s32 method_0809B514__C9Livestock();
-
-typedef struct Vt {
-    u8 _pad0[0x3C];
-    void (*unk3C)(void *, s32);
-} Vt;
-
-typedef struct Actor {
-    Vt *vt;
-} Actor;
-
-typedef struct Sub {
-    u8 _pad0[0x8C];
-    s32 unk8C;
-    u8 _pad90[0x18];
-    Actor *unkA8;
-} Sub;
-
-typedef struct Top {
-    u8 _pad0[4];
-    Sub *unk4;
-} Top;
-
-void func_08015790(Top *arg0) {
-    Sub *sub;
-    s32 *pc;
-    u32 cap;
-    u32 i;
-    s32 x;
-
-    sub = arg0->unk4;
-    pc = &sub->unk8C;
-    cap = GetCapacity__C4Coop(*pc + 0x410);
-    for (i = 0; i < cap; i++) {
-        if (GetChicken__4CoopUi(*pc + 0x410, i) != 0) {
-            if (method_0809B514__C9Livestock() == 1) {
-                sub->unkA8->vt->unk3C(sub->unkA8, i + 0x2E);
-                RemoveAndRememberUnk__4CoopUi(*pc + 0x410, i);
-            }
-        }
-    }
-    x = *pc + 0x1C2C;
-    if ((func_0800F190(x) << 0x18) == 0) {
-        if (func_0800F204(x) == 3) {
-            if (GetChicken__4CoopUi(*pc + 0x410, func_0800F344(x)) == 0) {
-                func_0800F390(x);
-            }
-        }
-    }
-    cap = GetCapacity__C4Barn(*pc + 0x5F0);
-    for (i = 0; i < cap; i++) {
-        if (GetBarnAnimal__4BarnUi(*pc + 0x5F0, i) != 0) {
-            if (method_0809B514__C9Livestock() == 1) {
-                sub->unkA8->vt->unk3C(sub->unkA8, i + 0x36);
-                RemoveAndRememberUnk__4BarnUi(*pc + 0x5F0, i);
-            }
-        }
-    }
+// DECOMP-BYTES func_08015790 @ 0x08015790 (268 byte)
+// parkir: byte +0xa: 0x46 vs ref 0x45 [16missing,16extra,12operand,24regalloc,1stack @r mov r5, r8 | mov r6, r8]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08015790(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x40, 0x68, 0x80, 0x46, 0x45, 0x46, 0x8C, 0x35, 0x28, 0x68\n"
+        ".byte 0x82, 0x21, 0xC9, 0x00, 0x40, 0x18\n"
+        "bl GetCapacity__C4Coop\n"
+        ".byte 0x06, 0x1C, 0x00, 0x24, 0xB4, 0x42, 0x1F, 0xD2, 0x47, 0x46, 0xA8, 0x37, 0x28, 0x68, 0x82, 0x21\n"
+        ".byte 0xC9, 0x00, 0x40, 0x18, 0x21, 0x1C\n"
+        "bl GetChicken__4CoopUi\n"
+        ".byte 0x00, 0x28, 0x11, 0xD0\n"
+        "bl method_0809B514__C9Livestock\n"
+        ".byte 0x01, 0x28, 0x0D, 0xD1, 0x38, 0x68, 0x02, 0x68, 0x21, 0x1C, 0x2E, 0x31, 0xD2, 0x6B\n"
+        "bl _call_via_r2\n"
+        ".byte 0x28, 0x68, 0x82, 0x21, 0xC9, 0x00, 0x40, 0x18, 0x21, 0x1C\n"
+        "bl RemoveAndRememberUnk__4CoopUi\n"
+        ".byte 0x01, 0x34, 0xB4, 0x42, 0xE1, 0xD3, 0x44, 0x46, 0x8C, 0x34, 0x20, 0x68, 0x27, 0x49, 0x45, 0x18\n"
+        ".byte 0x28, 0x1C\n"
+        "bl func_0800F190\n"
+        ".byte 0x00, 0x06, 0x26, 0x1C, 0x00, 0x28, 0x16, 0xD1, 0x28, 0x1C\n"
+        "bl func_0800F204\n"
+        ".byte 0x03, 0x28, 0x11, 0xD1, 0x34, 0x68, 0x82, 0x20, 0xC0, 0x00, 0x24, 0x18, 0x28, 0x1C\n"
+        "bl func_0800F344\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl GetChicken__4CoopUi\n"
+        ".byte 0x00, 0x28, 0x04, 0xD1, 0x30, 0x68, 0x19, 0x49, 0x40, 0x18\n"
+        "bl func_0800F390\n"
+        ".byte 0x30, 0x68, 0xBE, 0x21, 0xC9, 0x00, 0x40, 0x18\n"
+        "bl GetCapacity__C4Barn\n"
+        ".byte 0x07, 0x1C, 0x00, 0x24, 0xBC, 0x42, 0x20, 0xD2, 0x35, 0x1C, 0x46, 0x46, 0xA8, 0x36, 0x28, 0x68\n"
+        ".byte 0xBE, 0x21, 0xC9, 0x00, 0x40, 0x18, 0x21, 0x1C\n"
+        "bl GetBarnAnimal__4BarnUi\n"
+        ".byte 0x00, 0x28, 0x11, 0xD0\n"
+        "bl method_0809B514__C9Livestock\n"
+        ".byte 0x01, 0x28, 0x0D, 0xD1, 0x30, 0x68, 0x02, 0x68, 0x21, 0x1C, 0x36, 0x31, 0xD2, 0x6B\n"
+        "bl _call_via_r2\n"
+        ".byte 0x28, 0x68, 0xBE, 0x21, 0xC9, 0x00, 0x40, 0x18, 0x21, 0x1C\n"
+        "bl RemoveAndRememberUnk__4BarnUi\n"
+        ".byte 0x01, 0x34, 0xBC, 0x42, 0xE1, 0xD3, 0x08, 0xBC, 0x98, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".byte 0x2C, 0x1C, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

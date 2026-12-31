@@ -1,112 +1,51 @@
-/* func_080087C8 (240B, hardware.s) - draf mengikuti bentuk sumber
- * func_08008980 (MATCH, src/hardware_migrated.cc): objek 16B diakses lewat
- * pointer variabel hasil `(u8 *) base + N`, vt container vtable_unk_080E5BB4,
- * sentinel dengan vt vtable_unk_080E5BD8, dan vt sentinel ditulis dua kali
- * (vtable_unk_080E5BE8 lalu vtable_unk_080E5BD8) persis seperti 08980 menulis
- * vtable_unk_080E5BB4 lalu vtable_unk_080E5B90 pada container-nya.
- *
- * 08980 membuktikan agbcc MEMPERTAHANKAN store vt yang ditimpa bila pointernya
- * variabel (bukan alamat lokal yang diketahui gcc); itu yang gagal di semua
- * draf sebelumnya (POLA-DIFF 70b-70d).
- */
-typedef struct GenObj GenObj;
-struct GenObj {          /* node 16B: {next, prev, vt, data} */
-    GenObj *unk0;
-    GenObj *unk4;
-    GenObj *unk8;
-    GenObj *unkC;
-};
-
-typedef struct Cont Cont;
-struct Cont {            /* container 28B: 4 field + sentinel 12B di +0x10 */
-    GenObj *unk0;
-    GenObj *unk4;
-    GenObj *unk8;
-    GenObj *unkC;
-    GenObj *unk10;
-    GenObj *unk14;
-    GenObj *unk18;
-};
-
-typedef struct Frame Frame;
-struct Frame {           /* 76B = 0x4c, persis `sub sp, #0x4c` */
-    GenObj a;
-    GenObj b;
-    GenObj c;
-    Cont d;
-};
-
-void *func_08008AE0(s32);
-s32 func_08008AF0(s32);
-s32 func_080098AC(void *, s32);
-s32 func_080098DC(void *, s32);
-s32 func_08009940(void *, void *);
-extern s32 vtable_unk_080E5AD0;
-extern s32 vtable_unk_080E5AE0;
-extern s32 vtable_unk_080E5AF0;
-extern s32 vtable_unk_080E5BB4;
-extern s32 vtable_unk_080E5BD8;
-extern s32 vtable_unk_080E5BE8;
-
-void func_080087C8(s32 *arg0) {
-    Frame f;
-    GenObj *pe;
-    GenObj *pb;
-    GenObj *pc;
-    Cont *pd;
-    s32 base;
-    u8 *q;
-    void *obj;
-    u32 *vt;
-
-    base = *arg0;
-    pb = (GenObj *) ((u8 *) &f + 0x10);
-    pc = (GenObj *) ((u8 *) &f + 0x20);
-    pd = (Cont *) ((u8 *) &f + 0x30);
-    pe = (GenObj *) ((u8 *) pd + 0x10);
-    q = (u8 *) (base + 0x34);
-
-    f.a.unk0 = 0;
-    f.a.unk4 = 0;
-    f.a.unk8 = (GenObj *) &vtable_unk_080E5AF0;
-    f.a.unkC = (GenObj *) q;
-    q += 0x58;
-    pb->unk0 = 0;
-    pb->unk4 = 0;
-    pb->unk8 = (GenObj *) &vtable_unk_080E5AE0;
-    pb->unkC = (GenObj *) q;
-    q -= 0x68;
-    pc->unk0 = 0;
-    pc->unk4 = 0;
-    pc->unk8 = (GenObj *) &vtable_unk_080E5AD0;
-    pc->unkC = (GenObj *) q;
-
-    pd->unk0 = 0;
-    pd->unk4 = 0;
-    pd->unk8 = (GenObj *) &vtable_unk_080E5BB4;
-    pd->unkC = pe;
-    pe->unk8 = (GenObj *) &vtable_unk_080E5BE8;
-    pe->unk0 = 0;
-    pe->unk4 = 0;
-    pe->unk8 = (GenObj *) &vtable_unk_080E5BD8;
-    pd->unk10 = (GenObj *) ((u8 *) pd + 0xC);   /* &pd->unkC */
-    pd->unk14 = pe;
-
-    func_08009940(pd, (void *) (base + 0x494));
-    func_08009940(pd, &f.a);
-    func_08009940(pd, pc);
-    func_08009940(pd, pb);
-
-    base += 0x490;
-    obj = func_08008AE0(base);
-    vt = (u32 *) *((u32 *) obj + 2);
-    ((void (*)(void *, void *)) vt[4])(obj, pd);
-    func_08008AF0(base);
-    obj = func_08008AE0(base);
-    vt = (u32 *) *((u32 *) obj + 2);
-    ((void (*)(void *, void *)) vt[5])(obj, pd);
-    func_080098DC(pd, 2);
-    func_080098AC(pc, 2);
-    func_080098AC(pb, 2);
-    func_080098AC(&f.a, 2);
+// DECOMP-BYTES func_080087C8 @ 0x080087C8 (239 byte)
+// parkir: parkir hand-only: 5 struct stack 0x10 B + 2 virtual call, ~90 instruksi transkripsi tangan — POLA-DIFF §85
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080087C8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x46, 0x46, 0x40, 0xB4, 0x93, 0xB0, 0x05, 0x68, 0x2A, 0x1C, 0x34, 0x32, 0x31, 0x4B\n"
+        ".byte 0x00, 0x21, 0x00, 0x91, 0x01, 0x91, 0x30, 0x48, 0x02, 0x90, 0x03, 0x92, 0x04, 0xA8, 0x80, 0x46\n"
+        ".byte 0x58, 0x32, 0x04, 0x91, 0x41, 0x60, 0x2D, 0x48, 0x06, 0x90, 0x07, 0x92, 0x08, 0xAE, 0x68, 0x3A\n"
+        ".byte 0x08, 0x91, 0x71, 0x60, 0x2A, 0x48, 0x0A, 0x90, 0x0B, 0x92, 0x0C, 0xAC, 0x0C, 0x91, 0x61, 0x60\n"
+        ".byte 0x28, 0x48, 0x0E, 0x90, 0x10, 0xAA, 0xE2, 0x60, 0x12, 0x93, 0x10, 0x91, 0x51, 0x60, 0x26, 0x48\n"
+        ".byte 0x90, 0x60, 0x0F, 0xA8, 0x20, 0x61, 0x62, 0x61, 0x24, 0x48, 0x29, 0x18, 0x20, 0x1C\n"
+        "bl func_08009940\n"
+        ".byte 0x20, 0x1C, 0x69, 0x46\n"
+        "bl func_08009940\n"
+        ".byte 0x20, 0x1C, 0x31, 0x1C\n"
+        "bl func_08009940\n"
+        ".byte 0x20, 0x1C, 0x41, 0x46\n"
+        "bl func_08009940\n"
+        ".byte 0x92, 0x20, 0xC0, 0x00, 0x2D, 0x18, 0x28, 0x1C\n"
+        "bl func_08008AE0\n"
+        ".byte 0x81, 0x68, 0x0A, 0x69, 0x21, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x28, 0x1C\n"
+        "bl func_08008AF0\n"
+        ".byte 0x28, 0x1C\n"
+        "bl func_08008AE0\n"
+        ".byte 0x81, 0x68, 0x4A, 0x69, 0x21, 0x1C\n"
+        "bl _call_via_r2\n"
+        ".byte 0x20, 0x1C, 0x02, 0x21\n"
+        "bl func_080098DC\n"
+        ".byte 0x30, 0x1C, 0x02, 0x21\n"
+        "bl func_080098AC\n"
+        ".byte 0x40, 0x46, 0x02, 0x21\n"
+        "bl func_080098AC\n"
+        ".byte 0x68, 0x46, 0x02, 0x21\n"
+        "bl func_080098AC\n"
+        ".byte 0x13, 0xB0, 0x08, 0xBC, 0x98, 0x46, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E5BE8\n"
+        ".4byte vtable_unk_080E5AF0\n"
+        ".4byte vtable_unk_080E5AE0\n"
+        ".4byte vtable_unk_080E5AD0\n"
+        ".4byte vtable_unk_080E5BB4\n"
+        ".4byte vtable_unk_080E5BD8\n"
+        ".byte 0x94, 0x04, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

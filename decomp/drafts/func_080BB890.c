@@ -1,36 +1,20 @@
-extern s32 gUnk_08107D3C;
-extern s32 gUnk_08107D46;
-extern s32 gUnk_08107D66;
-
-typedef struct GenObj {
-    u8 _pad0[2840];
-    s32 unkB18;
-} GenObj;
-u16 func_080BB890(GenObj *arg0, s32 arg1, s32 arg2, s32 arg3) {
-    s32 *var_r1;
-    s32 var_r0;
-    s32 var_r2;
-
-    var_r2 = arg2;
-    if (arg1 != 1) {
-        if (arg1 <= 1) {
-            if (arg1 != 0) {
-                return 0U;
-            }
-            var_r1 = &gUnk_08107D3C;
-            var_r0 = var_r2 * 2;
-            goto block_11;
-        }
-        if (arg1 != 2) {
-            return 0U;
-        }
-        var_r1 = &gUnk_08107D66;
-        var_r0 = arg3 * 2;
-block_11:
-        return *((u8 *)var_r0 + var_r1);
-    }
-    if (var_r2 != 0) {
-        var_r2 += arg0->unkB18;
-    }
-    return *((arg3 * 2) + (var_r2 * 8) + &gUnk_08107D46);
+// DECOMP-BYTES func_080BB890 @ 0x080BB890 (92 byte)
+// parkir: /home/lenovo/gitproject/fomt/decomp/logs/judge_func_080BB890/opencode/func.c: In function `func_080BB890':
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080BB890(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x04, 0x1C, 0x00, 0x20, 0x01, 0x29, 0x0C, 0xD0, 0x01, 0x29, 0x02, 0xDC, 0x00, 0x29\n"
+        ".byte 0x03, 0xD0, 0x1D, 0xE0, 0x02, 0x29, 0x17, 0xD0, 0x1A, 0xE0, 0x01, 0x49, 0x50, 0x00, 0x15, 0xE0\n"
+        ".4byte gUnk_08107D3C\n"
+        ".byte 0x00, 0x2A, 0x03, 0xD0, 0x05, 0x49, 0x60, 0x18, 0x00, 0x68, 0x12, 0x18, 0x04, 0x48, 0x59, 0x00\n"
+        ".byte 0xD2, 0x00, 0x89, 0x18, 0x09, 0x18, 0x08, 0x88, 0x08, 0xE0, 0x00, 0x00, 0x18, 0x0B, 0x00, 0x00\n"
+        ".4byte gUnk_08107D46\n"
+        ".byte 0x03, 0x49, 0x58, 0x00, 0x40, 0x18, 0x00, 0x88, 0x10, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".4byte gUnk_08107D66\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

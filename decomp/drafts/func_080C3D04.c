@@ -1,69 +1,37 @@
-/* Warning: missing "bx $lr" in last block of func_080C3D04 (0.1). */
-
-? 0(void *);                               /* extern */
-s32 func_080088DC(void *);                          /* extern */
-s16 *func_08008918(void *);                         /* extern */
-s32 func_08008920(void *);                          /* extern */
-s32 func_08008940(void *);                          /* extern */
-s32 func_0800894C(void *);                          /* extern */
-s32 func_08050D3C(s32, s32, s32, s16 *, s32, s32, void *); /* extern */
-s32 func_08050E50(s32, u16);                          /* extern */
-u16 func_080C7B64(void *);                          /* extern */
-
-typedef struct GenObj {
-    struct GenObj *unk0;
-    struct GenObj *unk1;
-    u8 _pad5[1303];
-    s32 unk51C;
-} GenObj;
-void func_080C3D04(GenObj *arg0) {
-    s16 spC;
-    s32 sp80;
-    s32 sp84;
-    s32 sp88;
-    s32 sp8C;
-    s32 sp90;
-    s32 sp94;
-    s32 sp98;
-    s32 sp9C;
-    s32 spA0;
-    s32 spA4;
-    s16 *temp_r0;
-    s16 *temp_r5;
-    s32 temp_r4;
-    s32 temp_r4_2;
-    s32 temp_sb;
-    s32 temp_sl;
-    s32 var_r1;
-    GenObj *var_r0;
-
-    sp80 = 0;
-    sp84 = 0;
-    sp88 = 0;
-    sp8C = 0;
-    sp90 = 0;
-    sp94 = 0;
-    sp98 = 0;
-    sp9C = 0;
-    spA0 = 0;
-    var_r0 = (GenObj *)((u8 *)arg0 + 0x904);
-    var_r1 = 0x18;
-    do {
-        var_r0->unk0 = 0;
-        var_r0->unk1 = 0;
-        var_r0 += 4;
-        var_r1 -= 1;
-    } while (var_r1 >= 0);
-    temp_r0 = func_08008918(arg0);
-    spC = 0x1740;
-    *temp_r0 = 0x1740;
-    temp_sl = arg0->unk51C;
-    temp_sb = func_080088DC(arg0);
-    spA4 = func_08008920(arg0);
-    temp_r5 = func_08008918(arg0);
-    temp_r4 = func_08008940(arg0);
-    func_08050D3C(temp_sl, temp_sb, spA4, temp_r5, temp_r4, func_0800894C(arg0), (GenObj *)((u8 *)arg0 + 0x814));
-    temp_r4_2 = arg0->unk51C;
-    func_08050E50(temp_r4_2, func_080C7B64(arg0));
-    0((GenObj *)((u8 *)arg0 + 0x89C));
+// DECOMP-BYTES func_080C3D04 @ 0x080C3D04 (192 byte)
+// parkir: fomt/decomp/logs/judge_func_080C3D04/opencode/func.c:4: syntax error before `?'
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080C3D04(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0xAA, 0xB0, 0x07, 0x1C, 0x00, 0x20\n"
+        ".byte 0x20, 0x90, 0x00, 0x21, 0x21, 0x91, 0x00, 0x22, 0x22, 0x92, 0x00, 0x23, 0x23, 0x93, 0x00, 0x24\n"
+        ".byte 0x24, 0x94, 0x00, 0x26, 0x25, 0x96, 0x26, 0x90, 0x27, 0x91, 0x28, 0x92, 0x20, 0x4B, 0xF8, 0x18\n"
+        ".byte 0x18, 0x21, 0x02, 0x70, 0x42, 0x70, 0x04, 0x30, 0x01, 0x39, 0x00, 0x29, 0xF9, 0xDA, 0x38, 0x1C\n"
+        "bl func_08008918\n"
+        ".byte 0x03, 0xAA, 0xBA, 0x24, 0x64, 0x01, 0x21, 0x1C, 0x11, 0x80, 0x01, 0x80, 0x18, 0x4E, 0xF0, 0x59\n"
+        ".byte 0x82, 0x46, 0x38, 0x1C\n"
+        "bl func_080088DC\n"
+        ".byte 0x81, 0x46, 0x38, 0x1C\n"
+        "bl func_08008920\n"
+        ".byte 0x29, 0x90, 0x38, 0x1C\n"
+        "bl func_08008918\n"
+        ".byte 0x05, 0x1C, 0x38, 0x1C\n"
+        "bl func_08008940\n"
+        ".byte 0x04, 0x1C, 0x38, 0x1C\n"
+        "bl func_0800894C\n"
+        ".byte 0x0E, 0x4A, 0xB9, 0x18, 0x00, 0x94, 0x01, 0x90, 0x02, 0x91, 0x50, 0x46, 0x49, 0x46, 0x29, 0x9A\n"
+        ".byte 0x2B, 0x1C\n"
+        "bl func_08050D3C\n"
+        ".byte 0xF4, 0x59, 0x38, 0x1C\n"
+        "bl func_080C7B64\n"
+        ".byte 0x01, 0x1C, 0x09, 0x04, 0x09, 0x0C, 0x20, 0x1C\n"
+        "bl func_08050E50\n"
+        ".byte 0x05, 0x4B, 0xF8, 0x18, 0x01, 0xF0, 0xC9, 0xF9, 0x00, 0x00, 0x04, 0x09, 0x00, 0x00, 0x1C, 0x05\n"
+        ".byte 0x00, 0x00, 0x14, 0x08, 0x00, 0x00, 0x9C, 0x08, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

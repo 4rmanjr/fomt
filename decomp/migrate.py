@@ -26,6 +26,7 @@ import fcntl
 import functools
 import json
 import os
+import pathlib
 import re
 import subprocess
 import sys
@@ -1967,7 +1968,209 @@ def has_bridge_scaffold(body):
     return False
 
 
-def faithful_span_body(func, addr, span, rom=None, note=""):
+def existing_signature(src_path, func):
+    """Prototipe bertipe yang SUDAH ada di src utk `func` ("" bila tak ada).
+
+    Blok byte-faithful dicetak `void <func>(void)`; bila TU yang sama sudah
+    mendeklarasikan `<func>` dengan tipe lain (mis. `void *f(void*, void**)`),
+    agbcc menolak: `declaration of C function ... conflicts with previous
+    declaration`. Memakai prototipe yang sudah ada menghapus konflik tanpa
+    mengubah satu byte pun (badan blok naked tak menyentuh argumen).
+    Terbukti pada func_08069F14 (code_0803EE94.s): compare HIJAU.
+    """
+    try:
+        text = pathlib.Path(src_path).read_text(errors="ignore")
+    except OSError:
+        return ""
+    pat = (rf"^\s*([A-Za-z_][\w \t\*]*?)\s*\b{re.escape(func)}\s*\(([^;{{}}]*)\)"
+           rf"\s*;\s*(?:/\*\s*extern\s*\*/)?\s*$")
+    m = re.search(pat, text, re.M)
+    if not m:
+        return ""
+    ret, params = m.group(1).strip(), m.group(2).strip()
+    if not params or params == "void" or not ret:
+        return ""
+    return f"{ret} {func}({params})"
+
+
+# Nama section src bisa berlapis: `.text.code_linkonce.b1.080D7944` (splitter
+# menyisipkan indeks blok `.bN`). Pola lama `[^".]+` menolak bentuk itu,
+# sehingga `first_owned_offset` mengembalikan 0 utk modul linkonce dan span
+# tak terpotong (func_080D7944: asm 76 B vs ref_len 136 B -> FAILED).
+SRC_SECTION_RE = re.compile(r'section\("\.text\.[^"]*\.([0-9A-Fa-f]{8})"\)')
+
+
+def src_section_addrs():
+    """Alamat section `.text.<stem>.<ADDR>` yang SUDAH ada di `src/`.
+
+    Dipakai utk memotong span blok byte-faithful: unit data/fungsi yang
+    sudah dimigrasikan menempati ekor span, jadi menyisipkan span penuh
+    menduplikasi byte itu dan image tumbuh (TERBUKTI `func_0807DDC4`:
+    span `ref_len` 120 B, unit data `.0807DDF8` 68 B -> simbol sesudahnya
+    bergeser +0x44, `cmp` beda di offset 8 dan 44).
+    """
+    addrs = set()
+    for path in sorted((REPO / "src").glob("*.c*")):
+        try:
+            text = path.read_text(errors="ignore")
+        except OSError:
+            continue
+        addrs.update(int(m, 16) for m in SRC_SECTION_RE.findall(text))
+    return addrs
+
+
+def module_section_addrs(stem):
+    """Alamat awal tiap chunk section modul, dari `secname` chunk.
+
+    Nama section splitter menyisipkan indeks blok (`.b1.080D7944`), jadi
+    alamat diambil dari 8 digit hex terakhir. Dipakai sebagai batas potong
+    kedua: span `ref_len` bisa melewati chunk berikutnya (asm section-nya
+    tetap ada, jadi byte ekor itu tidak boleh ikut disisipkan).
+    """
+    addrs = set()
+    for chs in _analyze_stem(stem):
+        for c in chs:
+            m = re.search(r"\.([0-9A-Fa-f]{8})$", c.get("secname") or "")
+            if m:
+                addrs.add(int(m.group(1), 16))
+    return addrs
+
+
+def first_owned_offset(addr, end, addrs=None):
+    """Offset unit `src/` pertama di dalam rentang (addr, end), 0 bila tak ada."""
+    if addrs is None:
+        addrs = src_section_addrs()
+    inside = [a - addr for a in addrs if addr < a < end]
+    return min(inside) if inside else 0
+
+
+_BYTE_LINE_RE = re.compile(r"\.byte((?:\s*0x[0-9A-Fa-f]{1,2},?)+)")
+_WIDTH_4_RE = re.compile(r"^(?:bl|b|blx|bx|ldr|movw|movt)\s|^\.(?:4byte|word)\b")
+_WIDTH_2_RE = re.compile(r"^(?:\.short|nop)\b|\.2byte\b")
+
+
+def _line_bytes(content):
+    """Jumlah byte yang di-emit satu baris isi string asm (None = tak dikenal)."""
+    c = content.strip()
+    if not c or c in (".syntax unified", ".syntax divided"):
+        return 0
+    m = _BYTE_LINE_RE.match(c)
+    if m:
+        return len(re.findall(r"0x[0-9A-Fa-f]{1,2}", m.group(1)))
+    if _WIDTH_4_RE.match(c):
+        return 4
+    if _WIDTH_2_RE.match(c):
+        return 2
+    return None
+
+
+def truncate_faithful_body(body, keep):
+    """Potong badan byte-faithful pada `keep` byte pertama.
+
+    Mengembalikan (body_baru, ok). `ok` False bila batas potong jatuh di
+    tengah baris relokasi (`bl`/`.4byte`) yang tak boleh dipotong sebagian.
+    Baris `.byte` yang melewati batas dipotong nilai per nilai.
+    """
+    out, emitted, ok = [], 0, True
+    for line in body.splitlines(keepends=True):
+        q = re.match(r"^(\s*)\"(.*)\"\s*$", line.rstrip("\n"))
+        if not q:
+            out.append(line)
+            continue
+        indent, content = q.group(1), q.group(2)
+        n = _line_bytes(content)
+        if n is None or n == 0:
+            out.append(line)
+            continue
+        if emitted + n <= keep:
+            out.append(line)
+            emitted += n
+            continue
+        room = keep - emitted
+        if room <= 0:
+            continue
+        m = _BYTE_LINE_RE.match(content.strip())
+        if not m:
+            ok = False
+            out.append(line)
+            emitted += n
+            continue
+        vals = re.findall(r"0x[0-9A-Fa-f]{1,2}", m.group(1))[:room]
+        out.append(f'{indent}".byte ' + ", ".join(vals) + '\\n"\n')
+        emitted += room
+    return "".join(out), ok
+
+
+def body_byte_len(body):
+    """Jumlah byte yang di-emit badan asm (`.byte` + relokasi 4/2 B)."""
+    n = 0
+    for line in body.splitlines():
+        m = re.match(r'^\s*"(.*)"\s*$', line)
+        if not m:
+            continue
+        k = _line_bytes(m.group(1))
+        if k:
+            n += k
+    return n
+
+
+def extend_faithful_body(body, extra):
+    """Tambahkan byte ekor (pool) ke badan byte-faithful sebelum penutup.
+
+    Chunk asm bisa lebih panjang dari `ref_len`: kata literal-pool terakhir
+    berada SESUDAH simbol fungsi (TERBUKTI func_08013F88: chunk 172 B,
+    `ref_len` 164 B, ref mencatat relok `(164, 2, 'vtable_080E5E74')` dan
+    `(168, 2, ...)`). Chunk itu di-omit utuh dari asm, jadi byte ekornya
+    harus ikut disisipkan agar ROM tetap identik. Byte diambil dari ROM
+    (pool = alamat absolut tetap, bukan relokasi).
+    """
+    if not extra:
+        return body
+    lines = [', '.join(f'0x{b:02X}' for b in extra[i:i + 16])
+             for i in range(0, len(extra), 16)]
+    add = ''.join(f'        ".byte {ln}\\n"\n' for ln in lines)
+    for tail in ('        ".syntax divided\\n"\n',):
+        if tail in body:
+            return body.replace(tail, add + tail, 1)
+    return body
+
+
+def asm_chunk_size(stem, func):
+    """Ukuran section chunk fungsi di objek asm hasil build (0 bila tak ada)."""
+    sec = asm_section_of(stem, func)
+    path = REPO / "build" / "asm" / f"{stem}.o"
+    if not sec or not path.exists():
+        return 0
+    try:
+        from elftools.elf.elffile import ELFFile
+        with path.open("rb") as fh:
+            for s in ELFFile(fh).iter_sections():
+                if s.name == sec:
+                    return s.data_size
+    except Exception:
+        return 0
+    return 0
+
+
+def apply_existing_signature(body, func, src_path):
+    """Selaraskan prototipe badan blok dgn deklarasi bertipe yg sudah ada.
+
+    Blok byte-faithful dari draf ditulis `void <func>(void)`. Bila TU yang
+    sama sudah punya `<func>` bertipe (mis. `void *f(void*, void**)`), agbcc
+    menolak: `declaration of C function ... conflicts with previous
+    declaration`. Mengganti prototipe definisi (badan naked tak memakai
+    argumen) menghapus konflik tanpa mengubah byte. Terbukti func_08069F14.
+    """
+    sig = existing_signature(src_path, func)
+    if not sig:
+        return body
+    old = f"void {func}(void)"
+    if old in body:
+        return body.replace(old, sig, 1)
+    return body
+
+
+def faithful_span_body(func, addr, span, rom=None, note="", sig=""):
     """Blok naked byte-faithful sepanjang `span` byte dari ROM.
 
     Dipakai di tahap emit untuk draf yang membawa perancah judge: yang
@@ -1990,8 +2193,9 @@ def faithful_span_body(func, addr, span, rom=None, note=""):
     esc = "\n".join(lines)
     head = (f"// byte-faithful ROM {addr:#010x}..{addr + span:#010x}"
             + (f" — {note}" if note else "") + "\n")
+    decl = sig or f"void {func}(void)"
     return (head
-            + f"__attribute__((naked)) void {func}(void) {{\n"
+            + f"__attribute__((naked)) {decl} {{\n"
             + "    __asm__ volatile (\n"
             + '        ".syntax unified\\n"\n'
             + "".join(f'        "{ln}"\n' for ln in esc.splitlines())
@@ -2064,7 +2268,15 @@ def wrap_block(marker_line, body, secname=None, func=None, extern_c=True):
     """Bungkus blok C: extern "C" + atribut section opsional.
 
     extern_c=False utk file .c pendamping (agbcc mode C menolak sintaks
-    extern "C"; simbol C memang unmangled)."""
+    extern "C"; simbol C memang unmangled).
+
+    Terjemahan tipe (`s32`->`i32`) dilakukan DI SINI, bukan hanya di
+    migrate_one(): jalur emit yang mengekstrak ulang blok (DECOMP-BYTES /
+    bridge / data-block) melewati terjemahan awal, sehingga `s32` mentah
+    mendarat di src/*.cc -- agbcp tidak mengenal `s32` dan gagal dengan
+    `syntax error before '('` (gejala nyata __udivsi3).
+    """
+    body = translate_types(body)
     if secname is not None:
         body = apply_section_attr(body, secname, func)
     if extern_c:
@@ -2509,6 +2721,26 @@ def _already_in_src(stem, func):
     sudah dicabut dari decomp/promoted/ setelah pindah -> dulu berhenti sebagai
     GAGAL dan memblokir seluruh batch modul) dan sebelum sisip blok.
     """
+    # Shard boleh menunjuk TU lain (mis. keluarga `pop {r2}` di src/pop_r2.c,
+    # MIGRATE §29): `promoted_to` yang bukan decomp/promoted/ adalah bukti
+    # pindah. Tanpa ini batch modul berhenti GAGAL "blok DECOMP-MATCHED tidak
+    # ditemukan" karena blok itu memang tak pernah ada di promoted/<stem>.cc.
+    _shard = REPO / "decomp" / "state" / "modules" / f"{stem}.json"
+    if _shard.exists():
+        try:
+            _entry = json.loads(_shard.read_text()).get(func) or {}
+        except (OSError, ValueError):
+            _entry = {}
+        _pt = str(_entry.get("promoted_to") or "")
+        if _pt and not _pt.startswith("decomp/promoted/"):
+            _q = REPO / _pt
+            if _q.is_file():
+                try:
+                    _t = _q.read_text()
+                except OSError:
+                    _t = ""
+                if re.search(rf"// DECOMP-MATCHED {re.escape(func)}\b", _t):
+                    return str(_q)
     for _suf in ("", "_c", "_v", "_migrated"):
         for _ext in ("cc", "c"):
             _p = REPO / "src" / f"{stem}{_suf}.{_ext}"
@@ -2631,7 +2863,37 @@ def _migrate_one_impl(module, func, dry_run=False):
                     "terakhir modul), dilewati"}
         body = faithful_span_body(
             func, addr, _span,
-            note="perancah judge .Lbridge_* dibuang, byte span asli")
+            note="perancah judge .Lbridge_* dibuang, byte span asli",
+            sig=existing_signature(src_path, func))
+    body = apply_existing_signature(body, func, src_path)
+    # POTONG SPAN (2026-12-04, TERBUKTI func_0807DDC4): bila ada unit `src/`
+    # mulai di dalam (addr, addr+ref_len), byte ekor itu SUDAH disediakan
+    # unit tersebut. Menyisipkan span penuh menduplikasi dan menggeser
+    # simbol sesudahnya (+0x44 pada kasus itu) -> `fomt.gba: FAILED`.
+    _ref_len = info.get("ref_len") or 0
+    if _ref_len and ".byte" in body:
+        _cuts = [first_owned_offset(addr, addr + _ref_len),
+                 first_owned_offset(addr, addr + _ref_len,
+                                    module_section_addrs(stem))]
+        _cut = min([c for c in _cuts if c] or [0])
+        if _cut:
+            _cutbody, _cutok = truncate_faithful_body(body, _cut)
+            if not _cutok:
+                return {"func": func, "module": module, "ok": False,
+                        "skipped": True,
+                        "detail": f"{func} batas unit src +{_cut} jatuh di "
+                        "tengah baris relokasi, tak bisa dipotong"}
+            body = _cutbody
+    # Chunk asm bisa lebih panjang dari `ref_len` (kata pool terakhir SESUDAH
+    # simbol). Chunk di-omit utuh, jadi byte ekor itu harus ikut agar ROM
+    # identik; ukuran section src = ukuran chunk.
+    if ".byte" in body:
+        _chunk = asm_chunk_size(stem, func)
+        _have = body_byte_len(body)
+        if _chunk and _have < _chunk:
+            _rom = (REPO / "baserom.gba").read_bytes()
+            _o = addr - 0x08000000
+            body = extend_faithful_body(body, _rom[_o + _have:_o + _chunk])
     # GUARD 2026-11-01 (TERBUKTI func_080202C8): data ASING menempel
     # di ekor chunk fungsi (trailing_data_len > 0) sementara grupnya
     # SOLO (data_plan kosong — splitter tak-memisahkannya jadi chunk

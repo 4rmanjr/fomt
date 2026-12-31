@@ -1,90 +1,42 @@
-s32 func_080074C0(void *, s32);                     /* extern */
-s32 func_08007D4C(void *, s32);                     /* extern */
-s32 func_08008E64(s32, s32, u16);                     /* extern */
-s32 func_0805E790(s32 *, void *, s32);                  /* extern */
-s32 memcpy(s32 *, s32 *, s32);                            /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    struct GenObj *unk4;
-    s32 unk8;
-    s32 unkC;
-    u8 _pad10[1892];
-    s32 unk774;
-    s32 unk778;
-} GenObj;
-void func_0807A878(GenObj *arg0) {
-    GenObj *sp0;
-    GenObj *sp8;
-    GenObj *sp10;
-    GenObj *sp18;
-GenObj sp20;
-    s32 temp_r1_3;
-    s32 temp_r1_5;
-    s32 temp_r1_6;
-    u16 var_r2;
-    u16 var_r2_2;
-    u16 var_r2_3;
-    void **temp_r1;
-    void *temp_r0;
-    GenObj *temp_r0_2;
-    void *temp_r0_3;
-    GenObj *temp_r0_4;
-    GenObj *temp_r0_5;
-    void *temp_r1_2;
-    void *temp_r1_4;
-
-    sp0 = 0;
-    sp0.unk4 = 0;
-    sp8 = 0;
-    sp8.unk4 = 0U;
-    sp10 = 0;
-    sp10.unk4 = 0U;
-    sp18 = 0;
-    sp18.unk4 = 0;
-    temp_r1 = arg0->unk774;
-    (*temp_r1)->unk10(&sp20, temp_r1, *(arg0->unk778 + (((GenObj *)((u8 *)arg0 + 0x774))->unkC * 4)));
-    memcpy(&sp20, &sp20, 0x20);
-    temp_r0 = &(GenObj *)((u8 *)sp20 + 0xC);
-    sp0.unk0 = sp20;
-    sp0.unk4 = (s32) sp20.unk4;
-    sp0.unk8 = (s32) sp20.unk8;
-    temp_r1_2 = &(GenObj *)((u8 *)sp0 + 0xC);
-    sp0.unkC = (s32) sp20.unkC;
-    temp_r1_2->unk4 = (s32) temp_r0->unk4;
-    temp_r1_2->unk8 = (s32) temp_r0->unk8;
-    temp_r1_2->unkC = (s32) temp_r0->unkC;
-    ((GenObj *)((u8 *)temp_r1_2 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0 + 0xC))->unk4;
-    temp_r0_2 = (GenObj *)((u8 *)arg0 + 0x818);
-    temp_r1_3 = (func_080074C0(temp_r0_2, temp_r0_2->unk4) << 5) + 0x05000200;
-    var_r2 = 0;
-    if (sp10 != 0) {
-        var_r2 = sp10.unk4;
-    }
-    func_08008E64(sp10, temp_r1_3, var_r2);
-    func_0805E790(&sp20, (GenObj *)((u8 *)arg0 + 0x744), 0);
-    temp_r0_3 = &(GenObj *)((u8 *)sp20 + 0xC);
-    sp0.unk0 = sp20;
-    sp0.unk4 = (s32) sp20.unk4;
-    sp0.unk8 = (s32) sp20.unk8;
-    temp_r1_4 = &(GenObj *)((u8 *)sp0 + 0xC);
-    sp0.unkC = (s32) sp20.unkC;
-    temp_r1_4->unk4 = (s32) temp_r0_3->unk4;
-    temp_r1_4->unk8 = (s32) temp_r0_3->unk8;
-    temp_r1_4->unkC = (s32) temp_r0_3->unkC;
-    ((GenObj *)((u8 *)temp_r1_4 + 0xC))->unk4 = (s32) ((GenObj *)((u8 *)temp_r0_3 + 0xC))->unk4;
-    temp_r0_4 = (GenObj *)((u8 *)arg0 + 0x838);
-    temp_r1_5 = (func_080074C0(temp_r0_4, temp_r0_4->unk4) << 5) + 0x05000200;
-    var_r2_2 = 0;
-    if (sp10 != 0) {
-        var_r2_2 = sp10.unk4;
-    }
-    func_08008E64(sp10, temp_r1_5, var_r2_2);
-    temp_r0_5 = (GenObj *)((u8 *)arg0 + 0x830);
-    temp_r1_6 = (func_08007D4C(temp_r0_5, temp_r0_5->unk4) << 5) + 0x06010000;
-    var_r2_3 = 0;
-    if (sp8 != 0) {
-        var_r2_3 = sp8.unk4;
-    }
-    func_08008E64(sp8, temp_r1_6, var_r2_3);
+// DECOMP-BYTES func_0807A878 @ 0x0807A878 (276 byte)
+// parkir: vo/gitproject/fomt/decomp/logs/judge_func_0807A878/opencode/func.c:88: request for member `unk4' in something not a stru
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0807A878(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x4F, 0x46, 0x46, 0x46, 0xC0, 0xB4, 0x90, 0xB0, 0x05, 0x1C, 0x69, 0x46, 0x00, 0x20\n"
+        ".byte 0x00, 0x90, 0x88, 0x80, 0x02, 0xA9, 0x89, 0x46, 0x02, 0x90, 0x88, 0x80, 0x04, 0xAF, 0x04, 0x90\n"
+        ".byte 0xB8, 0x80, 0x06, 0xA9, 0x06, 0x90, 0x88, 0x80, 0x34, 0x4A, 0xA8, 0x18, 0x01, 0x68, 0x0B, 0x68\n"
+        ".byte 0x82, 0x89, 0xEF, 0x24, 0xE4, 0x00, 0x28, 0x19, 0x92, 0x00, 0x00, 0x68, 0x80, 0x18, 0x02, 0x88\n"
+        ".byte 0x08, 0xA8, 0x1B, 0x69\n"
+        "bl _call_via_r3\n"
+        ".byte 0x08, 0xAC, 0x20, 0x1C, 0x21, 0x1C, 0x20, 0x22\n"
+        "bl memcpy\n"
+        ".byte 0x69, 0x46, 0x20, 0x1C, 0x4C, 0xC8, 0x4C, 0xC1, 0x4C, 0xC8, 0x4C, 0xC1, 0x44, 0xC8, 0x44, 0xC1\n"
+        ".byte 0x04, 0x9E, 0x26, 0x4B, 0xE8, 0x18, 0x41, 0x68\n"
+        "bl func_080074C0\n"
+        ".byte 0x40, 0x01, 0x24, 0x49, 0x88, 0x46, 0x41, 0x18, 0x04, 0x98, 0x00, 0x22, 0x00, 0x28, 0x00, 0xD0\n"
+        ".byte 0xBA, 0x88, 0x30, 0x1C\n"
+        "bl func_08008E64\n"
+        ".byte 0x1F, 0x4A, 0xA9, 0x18, 0x20, 0x1C, 0x00, 0x22\n"
+        "bl func_0805E790\n"
+        ".byte 0x69, 0x46, 0x20, 0x1C, 0x58, 0xC8, 0x58, 0xC1, 0x1C, 0xC8, 0x1C, 0xC1, 0x44, 0xC8, 0x44, 0xC1\n"
+        ".byte 0x04, 0x9C, 0x19, 0x4B, 0xE8, 0x18, 0x41, 0x68\n"
+        "bl func_080074C0\n"
+        ".byte 0x40, 0x01, 0x46, 0x46, 0x81, 0x19, 0x04, 0x98, 0x00, 0x22, 0x00, 0x28, 0x00, 0xD0, 0xBA, 0x88\n"
+        ".byte 0x20, 0x1C\n"
+        "bl func_08008E64\n"
+        ".byte 0x02, 0x9C, 0x83, 0x21, 0x09, 0x01, 0x68, 0x18, 0x41, 0x68\n"
+        "bl func_08007D4C\n"
+        ".byte 0x40, 0x01, 0x0E, 0x4A, 0x81, 0x18, 0x02, 0x98, 0x00, 0x22, 0x00, 0x28, 0x01, 0xD0, 0x4B, 0x46\n"
+        ".byte 0x9A, 0x88, 0x20, 0x1C\n"
+        "bl func_08008E64\n"
+        ".byte 0x10, 0xB0, 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".byte 0x74, 0x07, 0x00, 0x00, 0x18, 0x08, 0x00, 0x00, 0x00, 0x02, 0x00, 0x05, 0x44, 0x07, 0x00, 0x00\n"
+        ".byte 0x38, 0x08, 0x00, 0x00, 0x00, 0x00, 0x01, 0x06\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

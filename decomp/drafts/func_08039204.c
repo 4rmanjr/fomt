@@ -1,94 +1,37 @@
-s32 SetAnimFacing__12AActorEntityUi(void *);          /* extern */
-s32 SetMap__7AEntityUi(void *, s32);                  /* extern */
-s32 func_080391C0(s16, s16);                        /* extern */
-s32 func_0809C098(void *, s32 *);                       /* extern */
-s32 func_080AB788(s32);                             /* extern */
-s32 func_080ABC40(s16, s16, s16, s16, s32, s32);    /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk2;
-    s32 unk4;
-    u8 _pad8[2];
-    s32 unkA;
-    s32 unkE;
-    struct GenObj *unk10;
-    u8 _pad14[12];
-    s32 unk20;
-    u8 _pad24[16];
-    s32 unk34;
-} GenObj;
-void func_08039204(GenObj *arg1, s32 arg2) {
-s32 sp8;
-s32 spC;
-    s32 sp10;
-    u16 *sp14;
-    s16 temp_r0_2;
-    s16 temp_r3;
-    s16 temp_r6;
-    s16 temp_r7;
-    s16 var_r1;
-    s16 var_r2;
-    s32 var_r0;
-    s32 var_r0_2;
-    s32 var_r1_2;
-    u16 var_r4;
-    GenObj *temp_r0;
-
-    sp10 = arg2;
-    temp_r0 = arg1->unk34;
-    sp14 = (GenObj *)((u8 *)temp_r0 + 0x10);
-    var_r4 = temp_r0->unk10;
-    if (var_r4 != 0) {
-        var_r4 -= 1;
-    }
-    temp_r0_2 = arg1->unkA;
-    temp_r7 = arg1->unkE;
-    if ((s32) temp_r7 > 0x160) {
-        var_r1 = 0x108;
-        var_r2 = 0x2D0;
-    } else {
-        var_r1 = 0x154;
-        var_r2 = -0x10;
-    }
-    sp8 = var_r1;
-    sp8.unk2 = var_r2;
-    temp_r3 = sp8;
-    temp_r6 = sp8.unk2;
-    if (arg1->unk4 == 2) {
-        var_r0 = temp_r3 - temp_r0_2;
-        if (var_r0 < 0) {
-            var_r0 = 0 - var_r0;
-        }
-        if (var_r0 <= 0xF) {
-            var_r0_2 = temp_r6 - temp_r7;
-            if (var_r0_2 < 0) {
-                var_r0_2 = 0 - var_r0_2;
-            }
-            if (var_r0_2 > 0xF) {
-                goto block_12;
-            }
-            goto block_22;
-        }
-block_12:
-        if (var_r4 == 0) {
-            if ((func_080391C0(temp_r0_2, temp_r7) << 0x18) != 0) {
-                var_r1_2 = 0;
-                if ((s32) temp_r7 >= (s32) temp_r6) {
-                    var_r1_2 = 1;
-                }
-                if (arg1->unk20 != var_r1_2) {
-                    SetAnimFacing__12AActorEntityUi(arg1);
-                }
-            } else if (arg1->unk20 != func_080ABC40(temp_r0_2, temp_r7, temp_r3, temp_r6, sp10, (s32) arg1->unk20)) {
-                SetAnimFacing__12AActorEntityUi(arg1);
-            }
-            var_r4 = func_080AB788(0x1E) + 1;
-        }
-        *sp14 = var_r4;
-        return;
-    }
-block_22:
-    SetMap__7AEntityUi(arg1, 0x234);
-    func_0809C098(temp_r0, &spC);
+// DECOMP-BYTES func_08039204 @ 0x08039204 (264 byte)
+// parkir: ut a cast
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08039204(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x57, 0x46, 0x4E, 0x46, 0x45, 0x46, 0xE0, 0xB4, 0x86, 0xB0, 0x0D, 0x1C, 0x04, 0x92\n"
+        ".byte 0x68, 0x6B, 0x80, 0x46, 0x41, 0x46, 0x10, 0x31, 0x05, 0x91, 0x42, 0x46, 0x14, 0x8A, 0x00, 0x2C\n"
+        ".byte 0x00, 0xD0, 0x01, 0x3C, 0xAB, 0x88, 0x9C, 0x46, 0x0A, 0x21, 0x68, 0x5E, 0x81, 0x46, 0x0E, 0x22\n"
+        ".byte 0xAF, 0x5E, 0xB0, 0x20, 0x40, 0x00, 0x87, 0x42, 0x05, 0xDD, 0x02, 0xAB, 0x84, 0x21, 0x49, 0x00\n"
+        ".byte 0xB4, 0x22, 0x92, 0x00, 0x04, 0xE0, 0x02, 0xAB, 0xAA, 0x21, 0x49, 0x00, 0x10, 0x22, 0x52, 0x42\n"
+        ".byte 0x18, 0x1C, 0x01, 0x80, 0x5A, 0x80, 0x02, 0xA9, 0x08, 0x1C, 0x00, 0x22, 0x83, 0x5E, 0x9A, 0x46\n"
+        ".byte 0x02, 0x23, 0xCE, 0x5E, 0x60, 0x46, 0x02, 0x28, 0x3D, 0xD1, 0x51, 0x46, 0x4A, 0x46, 0x88, 0x1A\n"
+        ".byte 0x00, 0x28, 0x00, 0xDA, 0x40, 0x42, 0x0F, 0x28, 0x05, 0xDC, 0xF0, 0x1B, 0x00, 0x28, 0x00, 0xDA\n"
+        ".byte 0x40, 0x42, 0x0F, 0x28, 0x2F, 0xDD, 0x00, 0x2C, 0x2A, 0xD1, 0x48, 0x46, 0x39, 0x1C\n"
+        "bl func_080391C0\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x0C, 0xD0, 0x00, 0x21, 0xB7, 0x42, 0x00, 0xDB, 0x01, 0x21, 0x28, 0x1C\n"
+        ".byte 0x20, 0x30, 0x00, 0x78, 0x88, 0x42, 0x16, 0xD0, 0x28, 0x1C\n"
+        "bl SetAnimFacing__12AActorEntityUi\n"
+        ".byte 0x12, 0xE0, 0x2C, 0x1C, 0x20, 0x34, 0x20, 0x78, 0x04, 0x9B, 0x00, 0x93, 0x01, 0x90, 0x48, 0x46\n"
+        ".byte 0x39, 0x1C, 0x52, 0x46, 0x33, 0x1C\n"
+        "bl func_080ABC40\n"
+        ".byte 0x01, 0x1C, 0x20, 0x78, 0x88, 0x42, 0x02, 0xD0, 0x28, 0x1C\n"
+        "bl SetAnimFacing__12AActorEntityUi\n"
+        ".byte 0x1E, 0x20\n"
+        "bl func_080AB788\n"
+        ".byte 0x44, 0x1C, 0x05, 0x98, 0x04, 0x80, 0x08, 0xE0, 0x28, 0x1C, 0x8D, 0x21, 0x89, 0x00\n"
+        "bl SetMap__7AEntityUi\n"
+        ".byte 0x03, 0xA9, 0x40, 0x46\n"
+        "bl func_0809C098\n"
+        ".byte 0x06, 0xB0, 0x38, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0xAA, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

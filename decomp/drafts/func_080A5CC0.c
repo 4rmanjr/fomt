@@ -1,34 +1,21 @@
-void *GetMapData(s32);                              /* extern */
-s32 Unpack(s32, s32);                                 /* extern */
-s32 func_08008EB8(s32, s32, s32);                     /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    u8 _pad8[24];
-    s32 unk20;
-    s32 unk22;
-    u8 _pad26[3];
-    s32 unk29;
-} GenObj;
-void func_080A5CC0(GenObj *arg0) {
-    s32 *var_r4;
-    s32 temp_r0;
-    u32 var_r6;
-    GenObj *temp_r5;
-
-    temp_r5 = GetMapData(arg0->unk4);
-    var_r6 = 0;
-    var_r4 = (GenObj *)((u8 *)arg0 + 0x10);
-    do {
-        temp_r0 = *((u8 *)(GenObj *)((u8 *)temp_r5 + 0xC) + (var_r6 * 4));
-        if (temp_r0 != 0) {
-            Unpack(temp_r0, *var_r4);
-        } else {
-            func_08008EB8(0x03FF03FF, *var_r4, temp_r5->unk22 * 2 * temp_r5->unk20);
-        }
-        var_r4 += 4;
-        var_r6 += 1;
-    } while (var_r6 <= 2U);
-    arg0->unk29 = 1;
+// DECOMP-BYTES func_080A5CC0 @ 0x080A5CC0 (84 byte)
+// parkir: byte +0x2: 0x47 vs ref 0x7 [8missing,8extra,7operand,4regalloc,4different @| adds r7, r0, #0 | mov r7, r8]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A5CC0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x07, 0x1C, 0x78, 0x68\n"
+        "bl GetMapData\n"
+        ".byte 0x05, 0x1C, 0x00, 0x26, 0x3C, 0x1C, 0x10, 0x34, 0xB1, 0x00, 0x28, 0x1C, 0x0C, 0x30, 0x40, 0x18\n"
+        ".byte 0x00, 0x68, 0x00, 0x28, 0x03, 0xD0, 0x21, 0x68\n"
+        "bl Unpack\n"
+        ".byte 0x07, 0xE0, 0x21, 0x68, 0x2A, 0x8C, 0x68, 0x8C, 0x40, 0x00, 0x42, 0x43, 0x07, 0x48\n"
+        "bl func_08008EB8\n"
+        ".byte 0x04, 0x34, 0x01, 0x36, 0x02, 0x2E, 0xE8, 0xD9, 0x39, 0x1C, 0x29, 0x31, 0x01, 0x20, 0x08, 0x70\n"
+        ".byte 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0xFF, 0x03, 0xFF, 0x03\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

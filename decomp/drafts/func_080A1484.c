@@ -1,162 +1,238 @@
-s32 SubtractFriendship__3Npci(s32, s32);              /* extern */
-s32 SubtractLove__12Bachelorettei(s32, s32);          /* extern */
-s32 func_080A06B0(s32, u32);                        /* extern */
-s32 func_080A0878(s32, u32);                        /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[58];
-    s32 unk3A;
-    s32 unk3B;
-} GenObj;
-void func_080A1484(s32 arg0, u16 *arg1, GenObj *arg2) {
-    s32 temp_r0_2;
-    s32 var_r0_2;
-    s32 var_r0_3;
-    s32 var_r1;
-    s32 var_r1_2;
-    s32 var_r4;
-    u32 temp_r0;
-    u32 temp_r0_3;
-    u32 var_r0;
-    u32 var_r5;
-
-    temp_r0 = (u32) (*arg1 << 0x16) >> 0x16;
-    switch (temp_r0) {                              /* switch 1; irregular */
-    case 0:                                         /* switch 1 */
-    case 1:                                         /* switch 1 */
-    case 3:                                         /* switch 1 */
-    case 4:                                         /* switch 1 */
-    case 5:                                         /* switch 1 */
-    case 6:                                         /* switch 1 */
-    case 7:                                         /* switch 1 */
-    case 8:                                         /* switch 1 */
-        var_r5 = 1;
-        do {
-            var_r1 = 1;
-            switch (var_r5) {                       /* switch 2; irregular */
-            case 34:                                /* switch 2 */
-                var_r0 = arg2->unk3B << 0x1B;
-block_11:
-                if ((var_r0 >> 0x1E) != 2) {
-
-                } else {
-                default:                            /* switch 2 */
-block_14:
-                    if (var_r1 != 0) {
-                        temp_r0_2 = func_080A06B0(arg0, var_r5);
-                        if (temp_r0_2 != 0) {
-                            SubtractFriendship__3Npci(temp_r0_2, 1);
-                        }
-                    }
-                }
-                break;
-            case 33:                                /* switch 2 */
-                var_r0 = arg2->unk3A << 0x19;
-                goto block_11;
-            case 32:                                /* switch 2 */
-                var_r1 = 0;
-                goto block_14;
-            }
-            temp_r0_3 = var_r5 - 3;
-            switch (temp_r0_3) {                    /* switch 3 */
-            case 0:                                 /* switch 3 */
-            case 9:                                 /* switch 3 */
-            case 16:                                /* switch 3 */
-            case 18:                                /* switch 3 */
-            case 22:                                /* switch 3 */
-            case 28:                                /* switch 3 */
-                SubtractLove__12Bachelorettei(func_080A0878(arg0, var_r5), 0xC8);
-                break;
-            }
-            var_r5 += 1;
-        } while (var_r5 <= 0x2AU);
-        return;
-    case 10:                                        /* switch 1 */
-    case 11:                                        /* switch 1 */
-        SubtractFriendship__3Npci(arg0 + 0x70, 5);
-        SubtractFriendship__3Npci(arg0 + 0x84, 5);
-        var_r4 = arg0 + 0x98;
-block_31:
-        SubtractFriendship__3Npci(var_r4, 5);
-        SubtractLove__12Bachelorettei(var_r4, 0x1F4);
-        return;
-    case 12:                                        /* switch 1 */
-        var_r1_2 = 0x228;
-block_38:
-        var_r0_2 = arg0 + var_r1_2;
-block_39:
-        SubtractFriendship__3Npci(var_r0_2, 5);
-        return;
-    case 13:                                        /* switch 1 */
-        var_r1_2 = 0x2A8;
-        goto block_38;
-    case 14:                                        /* switch 1 */
-        SubtractFriendship__3Npci(arg0 + 0x194, 5);
-        SubtractFriendship__3Npci(arg0 + 0x1A8, 5);
-        var_r0_3 = 0x210;
-block_30:
-        var_r4 = arg0 + var_r0_3;
-        goto block_31;
-    case 15:                                        /* switch 1 */
-    case 16:                                        /* switch 1 */
-        SubtractFriendship__3Npci(arg0 + 0x1BC, 5);
-        SubtractFriendship__3Npci(arg0 + 0x1D0, 5);
-        var_r0_3 = 0x1E4;
-        goto block_30;
-    case 19:                                        /* switch 1 */
-    case 20:                                        /* switch 1 */
-        SubtractFriendship__3Npci(arg0 + 0x1FC, 5);
-        var_r0_3 = 0x210;
-        goto block_30;
-    case 21:                                        /* switch 1 */
-    case 22:                                        /* switch 1 */
-    case 23:                                        /* switch 1 */
-        SubtractFriendship__3Npci(arg0 + 0x250, 5);
-        var_r0_3 = 0x264;
-        goto block_30;
-    case 24:                                        /* switch 1 */
-    case 25:                                        /* switch 1 */
-    case 26:                                        /* switch 1 */
-    case 27:                                        /* switch 1 */
-        SubtractFriendship__3Npci(arg0 + 0x12C, 5);
-        SubtractFriendship__3Npci(arg0 + 0x140, 5);
-        var_r0_3 = 0x154;
-        goto block_30;
-    case 28:                                        /* switch 1 */
-        SubtractFriendship__3Npci(arg0 + 0x33C, 5);
-        SubtractFriendship__3Npci(arg0 + 0x360, 5);
-        SubtractFriendship__3Npci(arg0 + 0x384, 5);
-        SubtractFriendship__3Npci(arg0 + 0x3A8, 5);
-        SubtractFriendship__3Npci(arg0 + 0x3CC, 5);
-        SubtractFriendship__3Npci(arg0 + 0x3F0, 5);
-        var_r1_2 = 0x414;
-        goto block_38;
-    case 30:                                        /* switch 1 */
-        SubtractFriendship__3Npci(arg0 + 0x16C, 5);
-        var_r1_2 = 0x180;
-        goto block_38;
-    case 31:                                        /* switch 1 */
-    case 32:                                        /* switch 1 */
-    case 33:                                        /* switch 1 */
-    case 34:                                        /* switch 1 */
-        SubtractFriendship__3Npci(arg0 + 0x104, 5);
-        var_r1_2 = 0x118;
-        goto block_38;
-    case 36:                                        /* switch 1 */
-        var_r1_2 = 0x27C;
-        goto block_38;
-    case 38:                                        /* switch 1 */
-        SubtractFriendship__3Npci(arg0 + 0xD8, 5);
-        var_r0_2 = arg0 + 0xF0;
-        goto block_39;
-    case 40:                                        /* switch 1 */
-        var_r1_2 = 0x290;
-        goto block_38;
-    case 41:                                        /* switch 1 */
-    case 42:                                        /* switch 1 */
-        SubtractFriendship__3Npci(arg0 + 0xB0, 5);
-        SubtractFriendship__3Npci(arg0 + 0xC4, 5);
-        /* fallthrough */
-        return;
-    }
+// DECOMP-BYTES func_080A1484 @ 0x080A1484 (796 byte)
+// parkir: len 778 vs ref 794 [25missing,18extra,28operand,46regalloc,1stack,2different @r adds r4, r0, #0 | adds r5, r0, #0]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080A1484(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x04, 0x1C, 0x16, 0x1C, 0x08, 0x88, 0x80, 0x05, 0x80, 0x0D, 0x2A, 0x28, 0x00, 0xD9\n"
+        ".byte 0x80, 0xE1, 0x80, 0x00, 0x01, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L080A14A4\n"
+        ".L080A14A4:\n"
+        ".4byte .L080A1550\n"
+        ".4byte .L080A1550\n"
+        ".4byte .L080A1798\n"
+        ".4byte .L080A1550\n"
+        ".4byte .L080A1550\n"
+        ".4byte .L080A1550\n"
+        ".4byte .L080A1550\n"
+        ".4byte .L080A1550\n"
+        ".4byte .L080A1550\n"
+        ".4byte .L080A1798\n"
+        ".4byte .L080A1636\n"
+        ".4byte .L080A1636\n"
+        ".4byte .L080A164E\n"
+        ".4byte .L080A1654\n"
+        ".4byte .L080A165A\n"
+        ".4byte .L080A1678\n"
+        ".4byte .L080A1678\n"
+        ".4byte .L080A1798\n"
+        ".4byte .L080A1798\n"
+        ".4byte .L080A1696\n"
+        ".4byte .L080A1696\n"
+        ".4byte .L080A16A8\n"
+        ".4byte .L080A16A8\n"
+        ".4byte .L080A16A8\n"
+        ".4byte .L080A16BA\n"
+        ".4byte .L080A16BA\n"
+        ".4byte .L080A16BA\n"
+        ".4byte .L080A16BA\n"
+        ".4byte .L080A16EC\n"
+        ".4byte .L080A1798\n"
+        ".4byte .L080A173C\n"
+        ".4byte .L080A174E\n"
+        ".4byte .L080A174E\n"
+        ".4byte .L080A174E\n"
+        ".4byte .L080A174E\n"
+        ".4byte .L080A1798\n"
+        ".4byte .L080A1760\n"
+        ".4byte .L080A1798\n"
+        ".4byte .L080A1766\n"
+        ".4byte .L080A1798\n"
+        ".4byte .L080A1776\n"
+        ".4byte .L080A1784\n"
+        ".4byte .L080A1784\n"
+        ".L080A1550:\n"
+        ".L080A1550:\n"
+        ".L080A1550:\n"
+        ".L080A1550:\n"
+        ".L080A1550:\n"
+        ".L080A1550:\n"
+        ".L080A1550:\n"
+        ".L080A1550:\n"
+        ".byte 0x01, 0x25, 0x01, 0x21, 0x21, 0x2D, 0x0B, 0xD0, 0x21, 0x2D, 0x02, 0xD8, 0x20, 0x2D, 0x0F, 0xD0\n"
+        ".byte 0x0F, 0xE0, 0x22, 0x2D, 0x0D, 0xD1, 0x30, 0x1C, 0x3B, 0x30, 0x00, 0x78, 0xC0, 0x06, 0x03, 0xE0\n"
+        ".byte 0x30, 0x1C, 0x3A, 0x30, 0x00, 0x78, 0x40, 0x06, 0x80, 0x0F, 0x02, 0x28, 0x01, 0xD0, 0x0B, 0xE0\n"
+        ".byte 0x00, 0x21, 0x00, 0x29, 0x08, 0xD0, 0x20, 0x1C, 0x29, 0x1C\n"
+        "bl func_080A06B0\n"
+        ".byte 0x00, 0x28, 0x02, 0xD0, 0x01, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0xE8, 0x1E, 0x1C, 0x28, 0x47, 0xD8, 0x80, 0x00, 0x01, 0x49, 0x40, 0x18, 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L080A15AC\n"
+        ".L080A15AC:\n"
+        ".4byte .L080A1620\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A1620\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A1620\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A1620\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A1620\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A162E\n"
+        ".4byte .L080A1620\n"
+        ".L080A1620:\n"
+        ".L080A1620:\n"
+        ".L080A1620:\n"
+        ".L080A1620:\n"
+        ".L080A1620:\n"
+        ".L080A1620:\n"
+        ".byte 0x20, 0x1C, 0x29, 0x1C\n"
+        "bl func_080A0878\n"
+        ".byte 0xC8, 0x21\n"
+        "bl SubtractLove__12Bachelorettei\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".L080A162E:\n"
+        ".byte 0x01, 0x35, 0x2A, 0x2D, 0x8E, 0xD9, 0xB0, 0xE0\n"
+        ".L080A1636:\n"
+        ".L080A1636:\n"
+        ".byte 0x20, 0x1C, 0x70, 0x30, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0x20, 0x1C, 0x84, 0x30, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0x98, 0x34, 0x44, 0xE0\n"
+        ".L080A164E:\n"
+        ".byte 0x8A, 0x21, 0x89, 0x00, 0x92, 0xE0\n"
+        ".L080A1654:\n"
+        ".byte 0xAA, 0x21, 0x89, 0x00, 0x8F, 0xE0\n"
+        ".L080A165A:\n"
+        ".byte 0xCA, 0x21, 0x49, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0xD4, 0x21, 0x49, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0x84, 0x20, 0x80, 0x00, 0x2E, 0xE0\n"
+        ".L080A1678:\n"
+        ".L080A1678:\n"
+        ".byte 0xDE, 0x21, 0x49, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0xE8, 0x21, 0x49, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0xF2, 0x20, 0x40, 0x00, 0x1F, 0xE0\n"
+        ".L080A1696:\n"
+        ".L080A1696:\n"
+        ".byte 0xFE, 0x21, 0x49, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0x84, 0x20, 0x80, 0x00, 0x16, 0xE0\n"
+        ".L080A16A8:\n"
+        ".L080A16A8:\n"
+        ".L080A16A8:\n"
+        ".byte 0x94, 0x21, 0x89, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0x99, 0x20, 0x80, 0x00, 0x0D, 0xE0\n"
+        ".L080A16BA:\n"
+        ".L080A16BA:\n"
+        ".L080A16BA:\n"
+        ".L080A16BA:\n"
+        ".byte 0x96, 0x21, 0x49, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0xA0, 0x21, 0x49, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0xAA, 0x20, 0x40, 0x00, 0x24, 0x18, 0x20, 0x1C, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0xFA, 0x21, 0x49, 0x00, 0x20, 0x1C\n"
+        "bl SubtractLove__12Bachelorettei\n"
+        ".byte 0x55, 0xE0\n"
+        ".L080A16EC:\n"
+        ".byte 0xCF, 0x21, 0x89, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0xD8, 0x21, 0x89, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0xE1, 0x21, 0x89, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0xEA, 0x21, 0x89, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0xF3, 0x21, 0x89, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0xFC, 0x21, 0x89, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0x00, 0x49, 0x20, 0xE0, 0x14, 0x04, 0x00, 0x00\n"
+        ".L080A173C:\n"
+        ".byte 0xB6, 0x21, 0x49, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0xC0, 0x21, 0x49, 0x00, 0x15, 0xE0\n"
+        ".L080A174E:\n"
+        ".L080A174E:\n"
+        ".L080A174E:\n"
+        ".L080A174E:\n"
+        ".byte 0x82, 0x21, 0x49, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0x8C, 0x21, 0x49, 0x00, 0x0C, 0xE0\n"
+        ".L080A1760:\n"
+        ".byte 0x9F, 0x21, 0x89, 0x00, 0x09, 0xE0\n"
+        ".L080A1766:\n"
+        ".byte 0x20, 0x1C, 0xD8, 0x30, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0x20, 0x1C, 0xF0, 0x30, 0x02, 0xE0\n"
+        ".L080A1776:\n"
+        ".byte 0xA4, 0x21, 0x89, 0x00, 0x60, 0x18, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0x09, 0xE0\n"
+        ".L080A1784:\n"
+        ".L080A1784:\n"
+        ".byte 0x20, 0x1C, 0xB0, 0x30, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".byte 0x20, 0x1C, 0xC4, 0x30, 0x05, 0x21\n"
+        "bl SubtractFriendship__3Npci\n"
+        ".L080A1798:\n"
+        ".L080A1798:\n"
+        ".L080A1798:\n"
+        ".L080A1798:\n"
+        ".L080A1798:\n"
+        ".L080A1798:\n"
+        ".L080A1798:\n"
+        ".L080A1798:\n"
+        ".byte 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

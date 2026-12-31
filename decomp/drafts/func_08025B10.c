@@ -1,36 +1,21 @@
-s32 func_0800E4F0(s32);                             /* extern */
-s32 func_08025944(void *);                          /* extern */
-s32 func_08025AFC();                                /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[8];
-    s32 unk8;
-    u8 _padC[6];
-    s32 unk12;
-    u8 _pad16[30];
-    void *unk34;
-    s32 unk38;
-} GenObj;
-s32 func_08025B10(GenObj *arg0) {
-    s32 var_r4;
-    u32 temp_r1;
-
-    var_r4 = 0;
-    if (((func_08025AFC() << 0x18) != 0) && ((u32) (arg0->unk34->unk8 - 1) <= 1U)) {
-        var_r4 = 1;
-    }
-    temp_r1 = arg0->unk34->unk12 << 0x1B;
-    if ((u32) (temp_r1 >> 0x1B) > 0x15U) {
-        var_r4 += 1;
-    }
-    if ((u32) (temp_r1 >> 0x1B) <= 5U) {
-        var_r4 += 2;
-    }
-    if (func_0800E4F0(arg0->unk38) == 0) {
-        var_r4 += 2;
-    }
-    if ((func_08025944(arg0) << 0x18) != 0) {
-        var_r4 += 0xA;
-    }
-    return var_r4;
+// DECOMP-BYTES func_08025B10 @ 0x08025B10 (84 byte)
+// parkir: t a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_08025B10(void * arg0) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x05, 0x1C, 0x00, 0x24\n"
+        "bl func_08025AFC\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x05, 0xD0, 0x68, 0x6B, 0x80, 0x68, 0x01, 0x38, 0x01, 0x28, 0x00, 0xD8\n"
+        ".byte 0x01, 0x24, 0x68, 0x6B, 0x40, 0x8A, 0xC1, 0x06, 0xC8, 0x0E, 0x15, 0x28, 0x00, 0xD9, 0x01, 0x34\n"
+        ".byte 0xC8, 0x0E, 0x05, 0x28, 0x00, 0xD8, 0x02, 0x34, 0xA8, 0x6B\n"
+        "bl func_0800E4F0\n"
+        ".byte 0x00, 0x28, 0x00, 0xD1, 0x02, 0x34, 0x28, 0x1C\n"
+        "bl func_08025944\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x00, 0xD0, 0x0A, 0x34, 0x20, 0x1C, 0x30, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

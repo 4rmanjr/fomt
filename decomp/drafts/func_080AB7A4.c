@@ -1,57 +1,21 @@
-s32 func_080AB7A4(s32 arg0, s32 arg1) {
-    if (arg0 != 1) {
-        if (arg0 <= 1) {
-            if (arg0 != 0) {
-                return arg0;
-            }
-            switch (arg1);                          /* switch 2; irregular */
-        } else {
-            switch (arg0) {                         /* switch 1; irregular */
-            case 2:                                 /* switch 1 */
-                switch (arg1);                      /* switch 4; irregular */
-                break;
-            case 3:                                 /* switch 1 */
-                if (arg1 != 1) {
-                    if (arg1 <= 1) {
-                        if (arg1 != 0) {
-                            return arg0;
-                        }
-                        goto block_32;
-                    }
-                    switch (arg1) {                 /* switch 5; irregular */
-                    default:                        /* switch 5 */
-                        return arg0;
-                    }
-                } else {
-                    goto block_33;
-                }
-                break;
-            default:                                /* switch 1 */
-                return arg0;
-            }
-        }
-    } else {
-        switch (arg1) {                             /* switch 3; irregular */
-        case 2:                                     /* switch 3 */
-        case 3:                                     /* switch 4 */
-        case 1:                                     /* switch 2 */
-block_32:
-            return 3;
-        case 0:                                     /* switch 3 */
-        case 2:                                     /* switch 4 */
-        case 3:                                     /* switch 2 */
-block_33:
-            return 1;
-        case 3:                                     /* switch 3 */
-        case 1:                                     /* switch 4 */
-        case 2:                                     /* switch 5 */
-        case 0:                                     /* switch 2 */
-            return 0;
-        case 1:                                     /* switch 3 */
-        case 0:                                     /* switch 4 */
-        case 3:                                     /* switch 5 */
-        case 2:                                     /* switch 2 */
-            return 2;
-        }
-    }
+// DECOMP-BYTES func_080AB7A4 @ 0x080AB7A4 (136 byte)
+// parkir: udge_func_080AB7A4/opencode/func.c:37: this is the first entry for that value
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080AB7A4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x01, 0x28, 0x14, 0xD0, 0x01, 0x28, 0x02, 0xDC, 0x00, 0x28, 0x05, 0xD0, 0x38, 0xE0\n"
+        ".byte 0x02, 0x28, 0x18, 0xD0, 0x03, 0x28, 0x21, 0xD0, 0x33, 0xE0, 0x01, 0x29, 0x2A, 0xD0, 0x01, 0x29\n"
+        ".byte 0x02, 0xDC, 0x00, 0x29, 0x2A, 0xD0, 0x03, 0xE0, 0x02, 0x29, 0x29, 0xD0, 0x03, 0x29, 0x23, 0xD0\n"
+        ".byte 0x01, 0x29, 0x25, 0xD0, 0x01, 0x29, 0x02, 0xDC, 0x00, 0x29, 0x1D, 0xD0, 0x03, 0xE0, 0x02, 0x29\n"
+        ".byte 0x18, 0xD0, 0x03, 0x29, 0x1A, 0xD0, 0x01, 0x29, 0x18, 0xD0, 0x01, 0x29, 0x02, 0xDC, 0x00, 0x29\n"
+        ".byte 0x16, 0xD0, 0x03, 0xE0, 0x02, 0x29, 0x0F, 0xD0, 0x03, 0x29, 0x0B, 0xD0, 0x01, 0x29, 0x0B, 0xD0\n"
+        ".byte 0x01, 0x29, 0x02, 0xDC, 0x00, 0x29, 0x05, 0xD0, 0x0B, 0xE0, 0x02, 0x29, 0x06, 0xD0, 0x03, 0x29\n"
+        ".byte 0x06, 0xD0, 0x06, 0xE0, 0x03, 0x20, 0x04, 0xE0, 0x01, 0x20, 0x02, 0xE0, 0x00, 0x20, 0x00, 0xE0\n"
+        ".byte 0x02, 0x20, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

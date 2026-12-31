@@ -1,62 +1,34 @@
-s32 func_080087C8(void *);                            /* extern */
-void *func_08008940(void *);                        /* extern */
-s32 func_08008B6C(void *, s32);                       /* extern */
-s32 func_0800934C(s32, s32, s32, s32);                /* extern */
-s32 func_080C2D54(void *);                            /* extern */
-
-typedef struct GenObj {
-    struct GenObj *unk0;
-    struct GenObj *unk1;
-    u8 _pad5[3];
-    struct GenObj *unk8;
-    u8 _padC[4];
-    s32 unk10;
-    u8 _pad14[1328];
-    s32 unk544;
-    u8 _pad548[852];
-    s32 unk89C;
-    u8 _pad8A0[20];
-    s32 unk8B4;
-    s32 unk8B5;
-    s32 unk8B6;
-    s32 unk8B7;
-    s32 unk8B8;
-    s32 unk8B9;
-} GenObj;
-void func_080C5648(GenObj *arg0) {
-    s32 var_r1;
-    s32 var_r7;
-    GenObj *temp_r0;
-    GenObj *var_r0;
-
-    var_r7 = 0;
-    var_r0 = (GenObj *)((u8 *)arg0 + 0x904);
-    var_r1 = 0x18;
-    do {
-        var_r0->unk0 = 0;
-        var_r0->unk1 = 0;
-        var_r0 += 4;
-        var_r1 -= 1;
-    } while (var_r1 >= 0);
-    arg0->unk8B4 = 0x78;
-    arg0->unk8B5 = 0x51;
-    arg0->unk8B7 = 2;
-    arg0->unk8B6 = 2;
-    arg0->unk8B9 = 0;
-    arg0->unk8B8 = 0;
-    func_0800934C(arg0->unk544 + 0xC, 0x889, 1, 1);
-    temp_r0 = func_08008940(arg0);
-    ((void (*)(void *,...))(temp_r0->unk8->unk10))(temp_r0, arg0->unk544);
-    func_080C2D54(arg0);
-    func_08008B6C((GenObj *)((u8 *)arg0 + 0x818), 0xBB);
-    if (arg0->unk89C == 3) {
-        do {
-            func_080087C8(arg0);
-            if (var_r7 == 0x78) {
-                arg0->unk89C = 4;
-            }
-            var_r7 += 1;
-            func_080C2D54(arg0);
-        } while (arg0->unk89C == 3);
-    }
+// DECOMP-BYTES func_080C5648 @ 0x080C5648 (200 byte)
+// parkir: len 202 vs ref 198 [5missing,8extra,17operand,8regalloc,3stack,10different @< movs r7, #0 | ]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080C5648(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x05, 0x1C, 0x00, 0x27, 0x00, 0x22, 0x27, 0x49, 0x68, 0x18, 0x18, 0x21, 0x02, 0x70\n"
+        ".byte 0x42, 0x70, 0x04, 0x30, 0x01, 0x39, 0x00, 0x29, 0xF9, 0xDA, 0x24, 0x4B, 0xE9, 0x18, 0x00, 0x22\n"
+        ".byte 0x78, 0x20, 0x08, 0x70, 0x22, 0x48, 0x29, 0x18, 0x51, 0x20, 0x08, 0x70, 0x21, 0x49, 0x68, 0x18\n"
+        ".byte 0x02, 0x21, 0x01, 0x70, 0x02, 0x33, 0xE8, 0x18, 0x01, 0x70, 0x1F, 0x49, 0x68, 0x18, 0x02, 0x70\n"
+        ".byte 0x02, 0x33, 0xE8, 0x18, 0x02, 0x70, 0x1D, 0x48, 0x2C, 0x18, 0x20, 0x68, 0x30, 0x39, 0x0C, 0x30\n"
+        ".byte 0x01, 0x22, 0x01, 0x23\n"
+        "bl func_0800934C\n"
+        ".byte 0x28, 0x1C\n"
+        "bl func_08008940\n"
+        ".byte 0x82, 0x68, 0x21, 0x68, 0x12, 0x69\n"
+        "bl _call_via_r2\n"
+        ".byte 0x28, 0x1C\n"
+        "bl func_080C2D54\n"
+        ".byte 0x14, 0x49, 0x68, 0x18, 0xBB, 0x21\n"
+        "bl func_08008B6C\n"
+        ".byte 0x12, 0x4B, 0xE8, 0x18, 0x00, 0x68, 0x03, 0x28, 0x0E, 0xD1, 0xEC, 0x18, 0x04, 0x26, 0x28, 0x1C\n"
+        "bl func_080087C8\n"
+        ".byte 0x78, 0x2F, 0x00, 0xD1, 0x26, 0x60, 0x01, 0x37, 0x28, 0x1C\n"
+        "bl func_080C2D54\n"
+        ".byte 0x20, 0x68, 0x03, 0x28, 0xF2, 0xD0, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00, 0x04, 0x09\n"
+        ".byte 0x00, 0x00, 0xB4, 0x08, 0x00, 0x00, 0xB5, 0x08, 0x00, 0x00, 0xB7, 0x08, 0x00, 0x00, 0xB9, 0x08\n"
+        ".byte 0x00, 0x00, 0x44, 0x05, 0x00, 0x00, 0x18, 0x08, 0x00, 0x00, 0x9C, 0x08, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

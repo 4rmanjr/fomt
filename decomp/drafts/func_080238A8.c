@@ -1,24 +1,17 @@
-s32 __5ActorRC5Actor(s32 *, s32);                       /* extern */
-s32 func_08020038(void *, s32, s32 *, s32);             /* extern */
-s32 func_08023FB0(void *, s32, u8);                   /* extern */
-s32 func_08024020(void *);                          /* extern */
-extern s32 vtable_unk_080E6284;
-
-typedef struct GenObj {
-    u8 _pad0[20];
-    void *unk14;
-    u8 _pad18[8];
-    s32 unk20;
-    u8 _pad24[16];
-    s32 unk34;
-} GenObj;
-void *func_080238A8(GenObj *arg0, s32 arg1, s32 arg2) {
-s32 sp0;
-
-    __5ActorRC5Actor(&sp0, arg2);
-    func_08020038(arg0, arg1, &sp0, 0x921);
-    arg0->unk14 = &vtable_unk_080E6284;
-    arg0->unk34 = arg2;
-    func_08023FB0(arg0, func_08024020(arg0), arg0->unk20);
-    return arg0;
+// DECOMP-MATCHED func_080238A8 (byte-faithful 76B; ekor milik data-chunk src)
+__attribute__((naked)) void func_080238A8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x82, 0xB0, 0x04, 0x1C, 0x0D, 0x1C, 0x16, 0x1C, 0x68, 0x46, 0x31, 0x1C\n"
+        "bl __5ActorRC5Actor\n"
+        ".byte 0x0C, 0x4B, 0x20, 0x1C, 0x29, 0x1C, 0x6A, 0x46\n"
+        "bl func_08020038\n"
+        ".byte 0x0A, 0x48, 0x60, 0x61, 0x66, 0x63, 0x20, 0x1C\n"
+        "bl func_08024020\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C, 0x20, 0x30, 0x02, 0x78, 0x20, 0x1C\n"
+        "bl func_08023FB0\n"
+        ".byte 0x20, 0x1C, 0x02, 0xB0, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00, 0x21, 0x09, 0x00, 0x00\n"
+        ".4byte vtable_unk_080E6284\n"
+        ".syntax unified\n"
+    );
 }

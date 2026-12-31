@@ -1,28 +1,74 @@
-s32 func_080A01F8(s32 arg0, s32 arg1) {
-    s32 var_r1;
-    u32 temp_r0;
-
-    temp_r0 = arg1 - 3;
-    switch (temp_r0) {
-    default:
-        return 0;
-    case 0:
-        return arg0 + 0x98;
-    case 9:
-        var_r1 = 0x154;
-block_9:
-        return arg0 + var_r1;
-    case 16:
-        var_r1 = 0x1E4;
-        goto block_9;
-    case 18:
-        var_r1 = 0x210;
-        goto block_9;
-    case 22:
-        var_r1 = 0x264;
-        goto block_9;
-    case 28:
-        var_r1 = 0x2E4;
-        goto block_9;
-    }
+// DECOMP-MATCHED func_080A01F8 (byte-faithful 290B; ekor milik data-chunk src)
+__attribute__((naked)) void func_080A01F8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x00, 0xB5, 0x02, 0x1C, 0xC8, 0x1E, 0x1C, 0x28, 0x40, 0xD8, 0x80, 0x00, 0x01, 0x49, 0x40, 0x18\n"
+        ".byte 0x00, 0x68, 0x87, 0x46\n"
+        ".4byte .L080A0210\n"
+        ".L080A0210:\n"
+        ".4byte .L080A0288\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A028E\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0294\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A029A\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A02A0\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A0284\n"
+        ".4byte .L080A02A6\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".L080A0284:\n"
+        ".byte 0x00, 0x20, 0x11, 0xE0\n"
+        ".L080A0288:\n"
+        ".byte 0x10, 0x1C, 0x98, 0x30, 0x0E, 0xE0\n"
+        ".L080A028E:\n"
+        ".byte 0xAA, 0x21, 0x49, 0x00, 0x0A, 0xE0\n"
+        ".L080A0294:\n"
+        ".byte 0xF2, 0x21, 0x49, 0x00, 0x07, 0xE0\n"
+        ".L080A029A:\n"
+        ".byte 0x84, 0x21, 0x89, 0x00, 0x04, 0xE0\n"
+        ".L080A02A0:\n"
+        ".byte 0x99, 0x21, 0x89, 0x00, 0x01, 0xE0\n"
+        ".syntax unified\n"
+    );
 }

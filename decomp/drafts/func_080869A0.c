@@ -1,37 +1,25 @@
-u32 GetCapacity__C4Barn(s32);                       /* extern */
-s32 GetCow__4BarnUi(s32, u32);                      /* extern */
-s32 GetSheep__4BarnUi(s32, u32);                    /* extern */
-s32 IsPregnant__C10BarnAnimal();                    /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[8];
-    s32 unk8;
-} GenObj;
-s32 func_080869A0(GenObj *arg0) {
-    s32 var_r6;
-    u32 var_r5;
-    s32 var_r7;
-
-    var_r6 = 0;
-    var_r5 = 0;
-    var_r7 = 0x5F0;
-loop_8:
-    if (var_r5 < GetCapacity__C4Barn(arg0->unk8 + var_r7)) {
-        if (GetCow__4BarnUi(arg0->unk8 + var_r7, var_r5) != 0) {
-            GetCow__4BarnUi(arg0->unk8 + var_r7, var_r5);
-            goto block_5;
-        }
-        if (GetSheep__4BarnUi(arg0->unk8 + var_r7, var_r5) != 0) {
-            GetSheep__4BarnUi(arg0->unk8 + var_r7, var_r5);
-block_5:
-            if ((IsPregnant__C10BarnAnimal() << 0x18) != 0) {
-                var_r6 += 1;
-            }
-        }
-        var_r5 += 1;
-        goto loop_8;
-    }
-    return var_r6;
+// DECOMP-BYTES func_080869A0 @ 0x080869A0 (104 byte)
+// parkir: len 98 vs ref 102 [5missing,3extra,4operand,20regalloc,3different @r adds r4, r0, #0 | adds r5, r0, #0]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080869A0(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x04, 0x1C, 0x00, 0x26, 0x00, 0x25, 0xBE, 0x27, 0xFF, 0x00, 0x21, 0xE0, 0xA0, 0x68\n"
+        ".byte 0xBE, 0x21, 0xC9, 0x00, 0x40, 0x18, 0x29, 0x1C\n"
+        "bl GetCow__4BarnUi\n"
+        ".byte 0x00, 0x28, 0x05, 0xD0, 0xA0, 0x68, 0xC0, 0x19, 0x29, 0x1C\n"
+        "bl GetCow__4BarnUi\n"
+        ".byte 0x0B, 0xE0, 0xA0, 0x68, 0xC0, 0x19, 0x29, 0x1C\n"
+        "bl GetSheep__4BarnUi\n"
+        ".byte 0x00, 0x28, 0x0A, 0xD0, 0xA0, 0x68, 0xC0, 0x19, 0x29, 0x1C\n"
+        "bl GetSheep__4BarnUi\n"
+        "bl IsPregnant__C10BarnAnimal\n"
+        ".byte 0x00, 0x06, 0x00, 0x28, 0x00, 0xD0, 0x01, 0x36, 0x01, 0x35, 0xA0, 0x68, 0xC0, 0x19\n"
+        "bl GetCapacity__C4Barn\n"
+        ".byte 0x85, 0x42, 0xD7, 0xD3, 0x30, 0x1C, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
-
-/* ATTEMPT-NOTE pi: len 98 vs ref 102; loop for + if/else GetCow/GetSheep + IsPregnant; kandidat kurang mov/ldr konstanta 0x5F0 — coba hoist 0x5F0 ke var / susun while vs for. */

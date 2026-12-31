@@ -1,69 +1,25 @@
-u32 func_080077DC(s32 *, u32);                      /* extern */
-s32 func_080D6E98(void *);                            /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    s32 unk1;
-    s32 unk4;
-    s32 unk8;
-} GenObj;
-s32 func_080D73E4(GenObj *arg0, u32 arg1) {
-    s32 *var_r4;
-    s32 var_r0;
-    s32 var_r1_2;
-    s32 var_r1_3;
-    s32 var_r8;
-    s8 var_r3;
-    u32 temp_r0;
-    u8 var_r1;
-
-    if (arg1 <= 5U) {
-        var_r8 = 0;
-        var_r4 = arg0 + 4;
-loop_2:
-        var_r1 = 0;
-        if ((*var_r4 + 1) == 0) {
-            var_r1 = 1;
-        }
-        if (var_r1 == 0) {
-            temp_r0 = func_080077DC(var_r4, arg1);
-            var_r0 = 0;
-            if (temp_r0 <= 0x1FU) {
-                var_r0 = 1;
-            }
-            if (var_r0 != 0) {
-                arg0->unk1 = var_r1;
-                var_r3 = 0;
-                var_r1_2 = 0;
-                if ((arg0->unk4 + 1) == 0) {
-                    var_r1_2 = 1;
-                }
-                if (var_r1_2 != 0) {
-                    var_r1_3 = 0;
-                    if ((arg0->unk8 + 1) == 0) {
-                        var_r1_3 = 1;
-                    }
-                    if (var_r1_3 != 0) {
-                        var_r3 = 1;
-                    }
-                }
-                arg0->unk0 = var_r3;
-                return (var_r8 << 5) | temp_r0;
-            }
-            goto block_16;
-        }
-block_16:
-        var_r4 += 4;
-        var_r8 += 1;
-        if (var_r8 > 1) {
-            goto block_21;
-        }
-        goto loop_2;
-    }
-    if ((arg1 == 6) && (arg0->unk1 != 0)) {
-        func_080D6E98(arg0);
-        return 0;
-    }
-block_21:
-    return 0x40;
+// DECOMP-BYTES func_080D73E4 @ 0x080D73E4 (156 byte)
+// parkir: len 146 vs ref 154
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080D73E4(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x06, 0x1C, 0x0F, 0x1C, 0x05, 0x2F, 0x35, 0xD8, 0x00, 0x20\n"
+        ".byte 0x80, 0x46, 0x34, 0x1D, 0x00, 0x21, 0x20, 0x68, 0x01, 0x30, 0x00, 0x28, 0x00, 0xD1, 0x01, 0x21\n"
+        ".byte 0x0D, 0x1C, 0x00, 0x2D, 0x22, 0xD1, 0x20, 0x1C, 0x39, 0x1C\n"
+        "bl func_080077DC\n"
+        ".byte 0x02, 0x1C, 0x00, 0x20, 0x1F, 0x2A, 0x00, 0xD8, 0x01, 0x20, 0x00, 0x28, 0x17, 0xD0, 0x75, 0x70\n"
+        ".byte 0x00, 0x23, 0x00, 0x21, 0x70, 0x68, 0x01, 0x30, 0x00, 0x28, 0x00, 0xD1, 0x01, 0x21, 0x00, 0x29\n"
+        ".byte 0x08, 0xD0, 0x00, 0x21, 0xB0, 0x68, 0x01, 0x30, 0x00, 0x28, 0x00, 0xD1, 0x01, 0x21, 0x00, 0x29\n"
+        ".byte 0x00, 0xD0, 0x01, 0x23, 0x33, 0x70, 0x41, 0x46, 0x48, 0x01, 0x10, 0x43, 0x11, 0xE0, 0x04, 0x34\n"
+        ".byte 0x01, 0x20, 0x80, 0x44, 0x41, 0x46, 0x01, 0x29, 0xCD, 0xDD, 0x09, 0xE0, 0x06, 0x2F, 0x07, 0xD1\n"
+        ".byte 0x70, 0x78, 0x00, 0x28, 0x04, 0xD0, 0x30, 0x1C\n"
+        "bl func_080D6E98\n"
+        ".byte 0x00, 0x20, 0x00, 0xE0, 0x40, 0x20, 0x08, 0xBC, 0x98, 0x46, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".byte 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

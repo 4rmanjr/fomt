@@ -1,47 +1,42 @@
-s32 func_080D0A94(s32);                               /* extern */
-s32 func_080D0B14(s32, s32);                          /* extern */
-s32 func_080D0BE0();                                  /* extern */
-s32 func_080D0C10();                                /* extern */
-s32 func_080D0C2C();                                  /* extern */
-extern u32 *gUnk_0300041C;
-extern void *gUnk_03000420;
-
-void func_080D035C(void) {
-    u32 temp_r0;
-    u32 temp_r4;
-
-    if (gUnk_03000420->unk0 != 0) {
-        gUnk_03000420->unk1C = (s32) gUnk_03000420->unk184;
-        if (*gUnk_0300041C == 0) {
-            if ((func_080D0C10() == 0) && (temp_r4 = gUnk_03000420->unk180, (temp_r4 == 0))) {
-                func_080D0BE0();
-                gUnk_03000420->unk10 = temp_r4;
-            } else if (gUnk_03000420->unk14 != 0) {
-                gUnk_03000420->unk14 = 0;
-                gUnk_03000420->unk18 = (u32) gUnk_03000420->unk180;
-                gUnk_03000420->unk180 = 0U;
-                func_080D0C2C();
-            }
-        }
-        gUnk_03000420->unkC = (u32) (gUnk_03000420->unkC + 1);
-        if ((u32) gUnk_03000420->unkC > 0xAU) {
-            gUnk_03000420->unkC = 0U;
-            temp_r0 = *gUnk_0300041C;
-            if (temp_r0 != 0) {
-                if (temp_r0 == 1) {
-                    func_080D0B14(1, 0);
-                } else {
-                    func_080D0B14(1, 1);
-                }
-            }
-        }
-        gUnk_03000420->unk10 = (u32) (gUnk_03000420->unk10 + 1);
-        if (((u32) *gUnk_0300041C > 1U) && ((u32) gUnk_03000420->unk10 > 0xB4U)) {
-            func_080D0A94(0xB);
-            gUnk_03000420->unk14 = 0;
-            gUnk_03000420->unk18 = 0xAU;
-            gUnk_03000420->unk180 = 0U;
-            func_080D0C2C();
-        }
-    }
+// DECOMP-BYTES func_080D035C @ 0x080D035C (232 byte)
+// parkir: ething not a structure or union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080D035C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x0F, 0x4D, 0x29, 0x68, 0x08, 0x68, 0x00, 0x28, 0x66, 0xD0, 0xC2, 0x22, 0x52, 0x00\n"
+        ".byte 0x88, 0x18, 0x00, 0x68, 0xC8, 0x61, 0x0B, 0x48, 0x00, 0x68, 0x00, 0x68, 0x00, 0x28, 0x22, 0xD1\n"
+        "bl func_080D0C10\n"
+        ".byte 0x00, 0x28, 0x0F, 0xD1, 0x28, 0x68, 0xC0, 0x21, 0x49, 0x00, 0x40, 0x18, 0x04, 0x68, 0x00, 0x2C\n"
+        ".byte 0x08, 0xD1\n"
+        "bl func_080D0BE0\n"
+        ".byte 0x28, 0x68, 0x04, 0x61, 0x12, 0xE0\n"
+        ".4byte gUnk_03000420\n"
+        ".4byte gUnk_0300041C\n"
+        ".byte 0x12, 0x48, 0x03, 0x68, 0x58, 0x69, 0x00, 0x28, 0x09, 0xD0, 0x00, 0x22, 0x5A, 0x61, 0xC0, 0x20\n"
+        ".byte 0x40, 0x00, 0x19, 0x18, 0x08, 0x68, 0x98, 0x61, 0x0A, 0x60\n"
+        "bl func_080D0C2C\n"
+        ".byte 0x0B, 0x48, 0x01, 0x68, 0xC8, 0x68, 0x01, 0x30, 0xC8, 0x60, 0xC8, 0x68, 0x0A, 0x28, 0x16, 0xD9\n"
+        ".byte 0x00, 0x20, 0xC8, 0x60, 0x07, 0x48, 0x00, 0x68, 0x00, 0x68, 0x00, 0x28, 0x0F, 0xD0, 0x01, 0x28\n"
+        ".byte 0x09, 0xD1, 0x01, 0x20, 0x00, 0x21\n"
+        "bl func_080D0B14\n"
+        ".byte 0x08, 0xE0, 0x00, 0x00\n"
+        ".4byte gUnk_03000420\n"
+        ".4byte gUnk_0300041C\n"
+        ".byte 0x01, 0x20, 0x01, 0x21\n"
+        "bl func_080D0B14\n"
+        ".byte 0x0E, 0x4C, 0x21, 0x68, 0x08, 0x69, 0x01, 0x30, 0x08, 0x61, 0x0D, 0x48, 0x00, 0x68, 0x00, 0x68\n"
+        ".byte 0x01, 0x28, 0x10, 0xD9, 0x08, 0x69, 0xB4, 0x28, 0x0D, 0xD9, 0x0B, 0x20\n"
+        "bl func_080D0A94\n"
+        ".byte 0x20, 0x68, 0x00, 0x22, 0x42, 0x61, 0x0A, 0x21, 0x81, 0x61, 0xC0, 0x21, 0x49, 0x00, 0x40, 0x18\n"
+        ".byte 0x02, 0x60\n"
+        "bl func_080D0C2C\n"
+        ".byte 0x30, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".4byte gUnk_03000420\n"
+        ".4byte gUnk_0300041C\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

@@ -1,41 +1,25 @@
-s32 GetCurrentTask__C13HarvestSprite(s32);           /* extern */
-s32 GetLocation__C7AEntity(s32 *, s32 *);            /* extern */
-s32 func_080330F4(u8 *, s32, s32, s32 *, s32, s32);  /* extern */
-s32 func_0809E988(s32, u8, u8 *);                    /* extern */
-s32 method_0809E7E4__13HarvestSpritePC15UnkBarnAnimal2C(s32, s32 *); /* extern */
-
-typedef struct GenObj {
-    s32 unk0;
-    u8 _pad4[0x2C];
-    u8 unk30;
-    u8 _pad31[3];
-    s32 unk34;
-    s32 unk38;
-    s32 unk3C;
-    u8 _pad40[1];
-    u8 unk41;
-} GenObj;
-
-s32 func_08034260(GenObj *arg0) {
-    u8 sp8[8];
-    u8 loc[12];
-    s32 temp_r5;
-
-    if (arg0->unk41 == 0) {
-        goto body;
-    }
-    return 0;
-body:
-    temp_r5 = arg0->unk0;
-    GetLocation__C7AEntity((s32 *) &loc[0], (s32 *) arg0);
-    func_080330F4(&sp8[0], arg0->unk3C, temp_r5, (s32 *) &loc[0],
-                  GetCurrentTask__C13HarvestSprite(arg0->unk34), arg0->unk38);
-    if ((sp8[0] << 0x1C) == 0) {
-        arg0->unk41 = 1;
-        return 0;
-    }
-    func_0809E988(arg0->unk38, arg0->unk30, &sp8[0]);
-    *(s32 *) &loc[8] &= 0xFFFF0000;
-    method_0809E7E4__13HarvestSpritePC15UnkBarnAnimal2C(arg0->unk34, (s32 *) &loc[8]);
-    return 1;
+// DECOMP-BYTES func_08034260 @ 0x08034260 (120 byte)
+// parkir: /workspace/chats/19fd550f73b6fba36b4523aa/decomp/logs/judge_func_08034260/4jnl4tkx7d_24623/func.c:10: syntax error befor
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08034260(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x87, 0xB0, 0x06, 0x1C, 0x37, 0x1C, 0x41, 0x37, 0x38, 0x78, 0x00, 0x28, 0x01, 0xD0\n"
+        ".byte 0x00, 0x20, 0x2A, 0xE0, 0x35, 0x68, 0x04, 0xAC, 0x20, 0x1C, 0x31, 0x1C\n"
+        "bl GetLocation__C7AEntity\n"
+        ".byte 0x70, 0x6B\n"
+        "bl GetCurrentTask__C13HarvestSprite\n"
+        ".byte 0xF1, 0x6B, 0x00, 0x90, 0xB0, 0x6B, 0x01, 0x90, 0x02, 0xA8, 0x2A, 0x1C, 0x23, 0x1C\n"
+        "bl func_080330F4\n"
+        ".byte 0x02, 0xA8, 0x00, 0x78, 0x00, 0x07, 0x00, 0x28, 0x03, 0xD1, 0x01, 0x20, 0x38, 0x70, 0x00, 0x20\n"
+        ".byte 0x0F, 0xE0, 0xB0, 0x6B, 0x31, 0x1C, 0x30, 0x31, 0x09, 0x78, 0x02, 0xAA\n"
+        "bl func_0809E988\n"
+        ".byte 0x06, 0x49, 0x06, 0x98, 0x08, 0x40, 0x06, 0x90, 0x70, 0x6B, 0x06, 0xA9\n"
+        "bl method_0809E7E4__13HarvestSpritePC15UnkBarnAnimal2C\n"
+        ".byte 0x01, 0x20, 0x07, 0xB0, 0xF0, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0x00, 0x00, 0x00, 0xFF, 0xFF\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

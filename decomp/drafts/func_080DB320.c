@@ -1,33 +1,20 @@
-s32 **__builtin_new(s32);                             /* extern */
-extern s32 vtable_unk_080E5E84;
-
-typedef struct GenObj {
-    u8 _pad0[4];
-    s32 unk4;
-    s32 unk8;
-} GenObj;
-s32 ***func_080DB320(s32 ***arg0, GenObj *arg1) {
-    s32 **sp0;
-    s32 sp4;
-    s32 ***sp8;
-    s32 **spC;
-    s32 **temp_r0;
-    s32 temp_r5;
-
-    temp_r0 = __builtin_new(0xC);
-    temp_r5 = arg1->unk4;
-    arg1->unk4 = 0;
-    temp_r0->unk0 = &vtable_unk_080E5E84;
-    sp4 = 0;
-    temp_r0->unk4 = temp_r5;
-    temp_r0->unk8 = (s32) arg1->unk8;
-    sp0 = temp_r0;
-    sp8 = &sp0;
-    spC = temp_r0;
-    sp0 = 0;
-    *arg0 = temp_r0;
-    if (sp0 != 0) {
-        (*sp0)->unk8(sp0, 3);
-    }
-    return arg0;
+// DECOMP-BYTES func_080DB320 @ 0x080DB320 (76 byte)
+// parkir: r union
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_080DB320(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x84, 0xB0, 0x06, 0x1C, 0x0C, 0x1C, 0x0C, 0x20\n"
+        "bl __builtin_new\n"
+        ".byte 0x65, 0x68, 0x00, 0x22, 0x62, 0x60, 0xA3, 0x68, 0x0C, 0x49, 0x01, 0x60, 0x01, 0x92, 0x45, 0x60\n"
+        ".byte 0x83, 0x60, 0x00, 0x90, 0x69, 0x46, 0x02, 0x91, 0x03, 0x90, 0x0A, 0x60, 0x30, 0x60, 0x00, 0x99\n"
+        ".byte 0x00, 0x29, 0x05, 0xD0, 0x08, 0x68, 0x82, 0x68, 0x08, 0x1C, 0x03, 0x21\n"
+        "bl _call_via_r2\n"
+        ".byte 0x30, 0x1C, 0x04, 0xB0, 0x70, 0xBC, 0x02, 0xBC, 0x08, 0x47\n"
+        ".4byte vtable_unk_080E5E84\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

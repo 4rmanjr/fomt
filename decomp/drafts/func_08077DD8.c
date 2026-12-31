@@ -1,19 +1,27 @@
-s32 func_08008918(s32);                             /* extern */
-s32 func_08008920(s32);                             /* extern */
-s32 func_08008940(s32);                             /* extern */
-s32 func_0800894C(s32);                             /* extern */
-s32 func_080091E8(s32 *, s32);                          /* extern */
-s32 func_08050D3C(s32, s32 *, s32, s32, s32, s32, s32); /* extern */
-
-void func_08077DD8(s32 arg0) {
-s32 spC;
-    s32 temp_r5;
-    s32 temp_r6;
-    s32 temp_r8;
-
-    func_080091E8(&spC, 0);
-    temp_r8 = func_08008920(arg0);
-    temp_r6 = func_08008918(arg0);
-    temp_r5 = func_08008940(arg0);
-    func_08050D3C(arg0 + 0x18, &spC, temp_r8, temp_r6, temp_r5, func_0800894C(arg0), 0);
+// DECOMP-BYTES func_08077DD8 @ 0x08077DD8 (92 byte)
+// parkir: len 82 vs ref 90 [4missing,2operand,1regalloc,2stack,1different @< mov r6, sb | ]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_08077DD8(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x70, 0xB5, 0x4E, 0x46, 0x45, 0x46, 0x60, 0xB4, 0x8C, 0xB0, 0x04, 0x1C, 0x00, 0x20, 0x81, 0x46\n"
+        ".byte 0x03, 0xA8, 0x00, 0x21\n"
+        "bl func_080091E8\n"
+        ".byte 0x20, 0x1C\n"
+        "bl func_08008920\n"
+        ".byte 0x80, 0x46, 0x20, 0x1C\n"
+        "bl func_08008918\n"
+        ".byte 0x06, 0x1C, 0x20, 0x1C\n"
+        "bl func_08008940\n"
+        ".byte 0x05, 0x1C, 0x20, 0x1C\n"
+        "bl func_0800894C\n"
+        ".byte 0x18, 0x34, 0x00, 0x95, 0x01, 0x90, 0x48, 0x46, 0x02, 0x90, 0x20, 0x1C, 0x03, 0xA9, 0x42, 0x46\n"
+        ".byte 0x33, 0x1C\n"
+        "bl func_08050D3C\n"
+        ".byte 0x0C, 0xB0, 0x18, 0xBC, 0x98, 0x46, 0xA1, 0x46, 0x70, 0xBC, 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

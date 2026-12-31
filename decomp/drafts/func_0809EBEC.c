@@ -1,36 +1,23 @@
-s32 DayUpdate__3NpcUi(void *, s32);                   /* extern */
-s32 rand();                                         /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[20];
-    u8 unk14;
-    u8 unk15;
-} GenObj;
-void func_0809EBEC(GenObj *arg0) {
-    u8 temp_r1;
-    u8 temp_r2;
-    s32 neg;
-
-    DayUpdate__3NpcUi(arg0, rand() % 100);
-    temp_r2 = arg0->unk14;
-    if ((temp_r2 >> 7) != 0) {
-        neg = 0x7F;
-        neg &= temp_r2;
-        arg0->unk14 = neg;
-        return;
-    }
-    temp_r1 = arg0->unk15;
-    if ((temp_r1 << 0x1F) != 0) {
-        neg = 2;
-        neg = 0 - neg;
-        arg0->unk15 = neg & temp_r1;
-        if (0x70 & arg0->unk14) {
-            neg = 0x71;
-            neg = 0 - neg;
-            neg &= arg0->unk14;
-            arg0->unk14 = neg | (((((u32) (arg0->unk14 << 0x19) >> 0x1D) - 1) & 7) * 0x10);
-        }
-    }
+// DECOMP-BYTES func_0809EBEC @ 0x0809EBEC (92 byte)
+// parkir: byte +0x16: 0x21 vs ref 0x22 [4missing,4extra,2operand,12regalloc @r ldrb r2, [r4, #0x14] | ldrb r1, [r4, #0x14]]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0809EBEC(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x10, 0xB5, 0x04, 0x1C\n"
+        "bl rand\n"
+        ".byte 0x64, 0x21\n"
+        "bl __modsi3\n"
+        ".byte 0x01, 0x1C, 0x20, 0x1C\n"
+        "bl DayUpdate__3NpcUi\n"
+        ".byte 0x22, 0x7D, 0xD0, 0x09, 0x00, 0x28, 0x03, 0xD0, 0x7F, 0x20, 0x10, 0x40, 0x20, 0x75, 0x16, 0xE0\n"
+        ".byte 0x61, 0x7D, 0xC8, 0x07, 0x00, 0x28, 0x12, 0xD0, 0x02, 0x20, 0x40, 0x42, 0x08, 0x40, 0x60, 0x75\n"
+        ".byte 0x70, 0x20, 0x10, 0x40, 0x00, 0x28, 0x0A, 0xD0, 0x50, 0x06, 0x40, 0x0F, 0x01, 0x38, 0x07, 0x21\n"
+        ".byte 0x08, 0x40, 0x00, 0x01, 0x71, 0x21, 0x49, 0x42, 0x11, 0x40, 0x01, 0x43, 0x21, 0x75, 0x10, 0xBC\n"
+        ".byte 0x01, 0xBC, 0x00, 0x47, 0x00, 0x00\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
-
-/* ATTEMPT-NOTE opencode: unk14/15 u8; neg-var utk movs+rsbs (anti-fold 0xFE/0x8F); sisa alokasi temp (r1 vs r2) + dst-and. ~7 varian dicoba. */

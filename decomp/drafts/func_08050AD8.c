@@ -1,35 +1,22 @@
-s32 func_08050B3C(void *);                            /* extern */
-s32 func_080ADCA4(void *, u32);                       /* extern */
-u32 func_080ADD20();                                  /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[476];
-    u8 unk1DC;
-    u8 _pad1DD[3];
-    s32 unk1E0;
-} GenObj;
-
-void func_08050AD8(GenObj *arg0, s32 arg1) {
-    u8 temp_r1;
-
-    if (arg1 < 0U) {
-        func_08050B3C(arg0);
-        return;
-    }
-    if (arg1 >= func_080ADD20()) {
-        func_08050B3C(arg0);
-        return;
-    }
-    temp_r1 = arg0->unk1DC;
-    if ((temp_r1 << 0x1F) != 0) {
-        if (arg0->unk1E0 != arg1) {
-            goto block_7;
-        }
-    } else {
-        arg0->unk1DC = (u8) (1 | temp_r1);
-block_7:
-        func_080ADCA4((u8 *) arg0 + 0x1E4, arg1);
-        arg0->unk1E0 = arg1;
-        arg0->unk1DC = (u8) (arg0->unk1DC | 2);
-    }
+// DECOMP-BYTES func_08050AD8 @ 0x08050AD8 (100 byte)
+// parkir: len 96 vs ref 100 (5 percobaan, cap). Lebar field TERBUKTI (unk1DC u8 -> strb, argumen func_080ADCA4 offset byte). Sisa 
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) s32 func_08050AD8(s32 arg0) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0x30, 0xB5, 0x04, 0x1C, 0x0D, 0x1C, 0x00, 0x2D, 0x03, 0xD3\n"
+        "bl func_080ADD20\n"
+        ".byte 0x85, 0x42, 0x03, 0xD3, 0x20, 0x1C\n"
+        "bl func_08050B3C\n"
+        ".byte 0x21, 0xE0, 0xEE, 0x20, 0x40, 0x00, 0x22, 0x18, 0x11, 0x78, 0xC8, 0x07, 0x00, 0x28, 0x06, 0xD0\n"
+        ".byte 0xF0, 0x21, 0x49, 0x00, 0x60, 0x18, 0x00, 0x68, 0xA8, 0x42, 0x14, 0xD0, 0x02, 0xE0, 0x01, 0x20\n"
+        ".byte 0x08, 0x43, 0x10, 0x70, 0xF2, 0x21, 0x49, 0x00, 0x60, 0x18, 0x29, 0x1C\n"
+        "bl func_080ADCA4\n"
+        ".byte 0xF0, 0x21, 0x49, 0x00, 0x60, 0x18, 0x05, 0x60, 0xEE, 0x20, 0x40, 0x00, 0x22, 0x18, 0x10, 0x78\n"
+        ".byte 0x02, 0x21, 0x08, 0x43, 0x10, 0x70, 0x30, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }

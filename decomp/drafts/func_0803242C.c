@@ -1,59 +1,22 @@
-/* note sesi: 4 judge, sisa 17 struktural/22 regalloc, cap tersisa 1.
-   Ref menyimpan arg0 di r3 (caller-saved) + arg1 di r8 lewat `mov r7,r8; push {r7}`;
-   draf selalu memakai r2/r7. Struktur C sudah betul (ref vs draf: alur sama),
-   yang tersisa regalloc global 69 instruksi -> parkir, bukan iterasi.
-   Bentuk ref: delta==0 -> unk28=0 lalu LANGSUNG ke ekor (skip store pos). */
-s32 vfunc_2C__7AEntityUi(void *, s32);                /* extern */
-
-typedef struct GenObj {
-    u8 _pad0[8];
-    s32 unk8;
-    s32 unkC;
-    u8 _pad10[0x14];
-    u16 unk24;
-    u16 unk26;
-    s32 unk28;
-    s16 unk2C;
-    u8 unk2E;
-} GenObj;
-
-void func_0803242C(GenObj *arg0, s32 arg1) {
-    s32 pos;
-    s32 delta;
-    s32 step;
-    s32 d2;
-    u8 flag;
-
-    if (arg0->unk24 != 0) {
-        arg0->unk24 -= 1;
-    } else {
-        arg0->unk24 = arg0->unk26;
-    }
-    step = arg0->unk28;
-    if (step != 0) {
-        flag = 0;
-        if (arg0->unk2E == 0) {
-            flag = 1;
-        }
-        pos = flag ? arg0->unk8 : arg0->unkC;
-        delta = arg0->unk2C - (pos >> 0x10);
-        if (delta == 0) {
-            arg0->unk28 = 0;
-            goto end;
-        }
-        pos = (delta <= 0) ? pos - step : pos + step;
-        if ((pos >> 0x10) != (arg0->unk2C - delta)) {
-            d2 = arg0->unk2C - (pos >> 0x10);
-            if ((delta > 0) ? (d2 <= 0) : (d2 >= 0)) {
-                arg0->unk28 = 0;
-            }
-        }
-        if (flag != 0) {
-            arg0->unk8 = pos;
-        } else {
-            arg0->unkC = pos;
-        }
-    }
-end:
-    vfunc_2C__7AEntityUi(arg0, arg1);
+// DECOMP-BYTES func_0803242C @ 0x0803242C (140 byte)
+// parkir: len 132 vs ref 140 [17missing,13extra,14operand,22regalloc,2different @< push {r4, r5, r6, r7, lr} | ]
+// Fragmen byte-faithful (POLA-DIFF §139/§143): badan fungsi ini tidak
+// direkonstruksi sebagai C murni; byte diambil apa adanya dari
+// baserom.gba, jadi cabang/pool PC-relatif benar tanpa relokasi.
+// Di-generate tools/scripts/draft_bytes.py — jangan disunting tangan.
+__attribute__((naked)) void func_0803242C(void) {
+    __asm__ volatile (
+        ".syntax unified\n"
+        ".byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x03, 0x1C, 0x88, 0x46, 0x98, 0x8C, 0x00, 0x28, 0x01, 0xD0\n"
+        ".byte 0x01, 0x38, 0x00, 0xE0, 0xD8, 0x8C, 0x98, 0x84, 0x9C, 0x6A, 0x00, 0x2C, 0x2D, 0xD0, 0x00, 0x22\n"
+        ".byte 0x18, 0x1C, 0x2E, 0x30, 0x00, 0x78, 0x00, 0x28, 0x00, 0xD1, 0x01, 0x22, 0x94, 0x46, 0x00, 0x2A\n"
+        ".byte 0x01, 0xD0, 0x9A, 0x68, 0x00, 0xE0, 0xDA, 0x68, 0x15, 0x14, 0x2C, 0x20, 0x1E, 0x5E, 0x70, 0x1B\n"
+        ".byte 0x07, 0x1C, 0x00, 0x28, 0x01, 0xD1, 0x98, 0x62, 0x17, 0xE0, 0x11, 0x19, 0x00, 0x28, 0x00, 0xDC\n"
+        ".byte 0x11, 0x1B, 0x0A, 0x1C, 0x10, 0x14, 0xA8, 0x42, 0x09, 0xD0, 0x30, 0x1A, 0x00, 0x2F, 0x02, 0xDD\n"
+        ".byte 0x00, 0x28, 0x02, 0xDD, 0x03, 0xE0, 0x00, 0x28, 0x01, 0xDB, 0x00, 0x20, 0x98, 0x62, 0x60, 0x46\n"
+        ".byte 0x00, 0x28, 0x01, 0xD0, 0x9A, 0x60, 0x00, 0xE0, 0xDA, 0x60, 0x18, 0x1C, 0x41, 0x46\n"
+        "bl vfunc_2C__7AEntityUi\n"
+        ".byte 0x08, 0xBC, 0x98, 0x46, 0xF0, 0xBC, 0x01, 0xBC, 0x00, 0x47\n"
+        ".syntax divided\n"
+        : : : "memory");
 }
