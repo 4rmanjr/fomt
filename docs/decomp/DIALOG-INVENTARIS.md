@@ -53,13 +53,17 @@ Manifest mesin lengkapnya: `/tmp/dialog_inventory.json`.
   membedakan keduanya; sebagai bukti pemakai dipakai referensi simbolik
   di `asm/`+`src/` (kosong selain tabel).
 
-## Status kini (pasca Task 5)
+## Status kini (pasca Task 8)
 
-Bank ini sudah bukan `.incbin` ROM: isinya adalah
-`build/assets/gUnk_0813B288_scripts.bin` hasil encode
+Bank ini sudah bukan `.incbin` ROM: isinya adalah 1328 bin per-script
+`build/assets/script_%04d.bin` hasil encode
 `assets/text/scripts/script_%04d.inc` + `assets/text/charmap.txt`
-via `tools/assets/script_str.py` (manifest `script_bank`
-`rom-exact`). Hanya gap pra-bank di depannya
+via `tools/assets/script_str.py` (gabungan byte-identik blob bank
+Task 5; manifest `script_bank` `rom-exact` tetap membuktikan concat
+bank via meta-nya). Fragment asm bank+tablenya ter-generate di
+`assets/text/asm/{bank,table}.inc` (`script_str.py gen-bank-asm`);
+tabel `gUnk_080F89D4` kini `.word` ke label `gScript<idx>`.
+Hanya gap pra-bank di depannya
 (`0x13B288..0x2AC0B0`) yang tetap `.incbin baserom.gba` di
 `asm/data/data_0813B288.s`. Cara mengambil angka segar:
 `python3 tools/assets/script_str.py verify --bank assets/text/scripts --charmap assets/text/charmap.txt --rom baserom.gba`

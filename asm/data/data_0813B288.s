@@ -6,10 +6,11 @@
 	.incbin "baserom.gba", (.LDATA_BEG), (0x2AC0B0 - .LDATA_BEG)
 
 	@ Bank dialog 1328 script (0x2AC0B0..0x4F90CC) dari source teks
-	@ assets/text/scripts/*.inc + charmap via script_str.py (Task 5;
-	@ pilot Task 4 disatukan ke sini). Verifikasi byte: manifest
-	@ script_bank rom-exact (sha256 e7924bc7... atas slice ROM ini).
-	.incbin "build/assets/gUnk_0813B288_scripts.bin"
+	@ assets/text/scripts/*.inc + charmap via script_str.py (Task 8:
+	@ satu .incbin per script hasil generate assets/text/asm/bank.inc;
+	@ isi gabungan byte-identik blob bank Task 5). Verifikasi byte:
+	@ manifest script_bank rom-exact (sha256 e7924bc7... atas slice ROM).
+	.include "assets/text/asm/bank.inc"
 
 	.global gUnk_084F90CC
 gUnk_084F90CC:

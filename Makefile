@@ -134,8 +134,8 @@ test-tools-serial:
 # lolos gate hash. Jadi kerja aset dan kerja decomp tidak saling mengunci.
 
 # Bangun semua bin aset rom-exact tanpa menyentuh ROM/ELF.
-assets-bin: $(ASSET_BINS)
-	@echo "ASSET $(words $(ASSET_BINS)) bin rom-exact siap di $(BUILD_DIR)/assets"
+assets-bin: $(ASSET_BINS) $(SCRIPT_BINS)
+	@echo "ASSET $(words $(ASSET_BINS)) bin rom-exact + $(words $(SCRIPT_BINS)) bin per-script siap di $(BUILD_DIR)/assets"
 
 # Regenerasi `gfx_rules.mk` setelah menambah/mengubah metadata aset.
 assets-rules:
@@ -208,7 +208,8 @@ $(BUILD_DIR)/%.o: %.s tools/scripts/split_asm_sections.py $(CXX_SRCS) $(C_SRCS) 
 	@python3 tools/scripts/align_sections.py $(BUILD_DIR)/$*.split.s
 	@$(AS) $(ASFLAGS) $(BUILD_DIR)/$*.split.s -o $@ --MD $(BUILD_DIR)/$*.d
 
-$(BUILD_DIR)/asm/data/data_0813B288.o: $(ASSET_BINS)
+$(BUILD_DIR)/asm/data/data_0813B288.o: $(ASSET_BINS) $(SCRIPT_BINS)
+$(BUILD_DIR)/asm/data/data_080F1A80.o: $(SCRIPT_BINS)
 
 # overrides for matching
 $(BUILD_DIR)/src/m4a.o: CC1 := $(OLD_CC1)

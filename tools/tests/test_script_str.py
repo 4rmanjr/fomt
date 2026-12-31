@@ -100,6 +100,22 @@ class BankPenuh(unittest.TestCase):
             head = path.read_text().splitlines()[0]
             self.assertIn("sha256:", head, path.name)
 
+    def test_bank_asm_generated_urutan_dan_isi(self):
+        # Task 8: bank.inc/table.inc repo == hasil generate dari ROM,
+        # urut 1..1328, entri tabel 0 null, dan label cocok per-script.
+        bank_text, table_text = script_str.bank_asm(ROM)
+        repo_bank = (REPO / "assets" / "text" / "asm" / "bank.inc").read_text()
+        repo_table = (REPO / "assets" / "text" / "asm" / "table.inc").read_text()
+        self.assertEqual(repo_bank, bank_text)
+        self.assertEqual(repo_table, table_text)
+        expected_syms = [f"gScript{i:04d}" for i in range(1, script_str.TABLE_COUNT + 1)]
+        globals_ = [ln.split()[1] for ln in bank_text.splitlines()
+                    if ln.strip().startswith(".global gScript")]
+        self.assertEqual(globals_, expected_syms)
+        words = [ln.split()[-1] for ln in table_text.splitlines() if ".word" in ln]
+        self.assertEqual(words[0], "0")
+        self.assertEqual(words[1:], expected_syms)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -286,8 +286,1337 @@ ASSET_BINS := \
   $(BUILD_DIR)/assets/gUnk_0874EFEC.bin \
   $(BUILD_DIR)/assets/gUnk_0874F050.bin \
   $(BUILD_DIR)/assets/gUnk_08755848.bin \
-  $(BUILD_DIR)/assets/gUnk_0875822C.bin \
-  $(BUILD_DIR)/assets/gUnk_0813B288_scripts.bin
+  $(BUILD_DIR)/assets/gUnk_0875822C.bin
+
+SCRIPT_BINS := \
+  $(BUILD_DIR)/assets/script_0001.bin \
+  $(BUILD_DIR)/assets/script_0002.bin \
+  $(BUILD_DIR)/assets/script_0003.bin \
+  $(BUILD_DIR)/assets/script_0004.bin \
+  $(BUILD_DIR)/assets/script_0005.bin \
+  $(BUILD_DIR)/assets/script_0006.bin \
+  $(BUILD_DIR)/assets/script_0007.bin \
+  $(BUILD_DIR)/assets/script_0008.bin \
+  $(BUILD_DIR)/assets/script_0009.bin \
+  $(BUILD_DIR)/assets/script_0010.bin \
+  $(BUILD_DIR)/assets/script_0011.bin \
+  $(BUILD_DIR)/assets/script_0012.bin \
+  $(BUILD_DIR)/assets/script_0013.bin \
+  $(BUILD_DIR)/assets/script_0014.bin \
+  $(BUILD_DIR)/assets/script_0015.bin \
+  $(BUILD_DIR)/assets/script_0016.bin \
+  $(BUILD_DIR)/assets/script_0017.bin \
+  $(BUILD_DIR)/assets/script_0018.bin \
+  $(BUILD_DIR)/assets/script_0019.bin \
+  $(BUILD_DIR)/assets/script_0020.bin \
+  $(BUILD_DIR)/assets/script_0021.bin \
+  $(BUILD_DIR)/assets/script_0022.bin \
+  $(BUILD_DIR)/assets/script_0023.bin \
+  $(BUILD_DIR)/assets/script_0024.bin \
+  $(BUILD_DIR)/assets/script_0025.bin \
+  $(BUILD_DIR)/assets/script_0026.bin \
+  $(BUILD_DIR)/assets/script_0027.bin \
+  $(BUILD_DIR)/assets/script_0028.bin \
+  $(BUILD_DIR)/assets/script_0029.bin \
+  $(BUILD_DIR)/assets/script_0030.bin \
+  $(BUILD_DIR)/assets/script_0031.bin \
+  $(BUILD_DIR)/assets/script_0032.bin \
+  $(BUILD_DIR)/assets/script_0033.bin \
+  $(BUILD_DIR)/assets/script_0034.bin \
+  $(BUILD_DIR)/assets/script_0035.bin \
+  $(BUILD_DIR)/assets/script_0036.bin \
+  $(BUILD_DIR)/assets/script_0037.bin \
+  $(BUILD_DIR)/assets/script_0038.bin \
+  $(BUILD_DIR)/assets/script_0039.bin \
+  $(BUILD_DIR)/assets/script_0040.bin \
+  $(BUILD_DIR)/assets/script_0041.bin \
+  $(BUILD_DIR)/assets/script_0042.bin \
+  $(BUILD_DIR)/assets/script_0043.bin \
+  $(BUILD_DIR)/assets/script_0044.bin \
+  $(BUILD_DIR)/assets/script_0045.bin \
+  $(BUILD_DIR)/assets/script_0046.bin \
+  $(BUILD_DIR)/assets/script_0047.bin \
+  $(BUILD_DIR)/assets/script_0048.bin \
+  $(BUILD_DIR)/assets/script_0049.bin \
+  $(BUILD_DIR)/assets/script_0050.bin \
+  $(BUILD_DIR)/assets/script_0051.bin \
+  $(BUILD_DIR)/assets/script_0052.bin \
+  $(BUILD_DIR)/assets/script_0053.bin \
+  $(BUILD_DIR)/assets/script_0054.bin \
+  $(BUILD_DIR)/assets/script_0055.bin \
+  $(BUILD_DIR)/assets/script_0056.bin \
+  $(BUILD_DIR)/assets/script_0057.bin \
+  $(BUILD_DIR)/assets/script_0058.bin \
+  $(BUILD_DIR)/assets/script_0059.bin \
+  $(BUILD_DIR)/assets/script_0060.bin \
+  $(BUILD_DIR)/assets/script_0061.bin \
+  $(BUILD_DIR)/assets/script_0062.bin \
+  $(BUILD_DIR)/assets/script_0063.bin \
+  $(BUILD_DIR)/assets/script_0064.bin \
+  $(BUILD_DIR)/assets/script_0065.bin \
+  $(BUILD_DIR)/assets/script_0066.bin \
+  $(BUILD_DIR)/assets/script_0067.bin \
+  $(BUILD_DIR)/assets/script_0068.bin \
+  $(BUILD_DIR)/assets/script_0069.bin \
+  $(BUILD_DIR)/assets/script_0070.bin \
+  $(BUILD_DIR)/assets/script_0071.bin \
+  $(BUILD_DIR)/assets/script_0072.bin \
+  $(BUILD_DIR)/assets/script_0073.bin \
+  $(BUILD_DIR)/assets/script_0074.bin \
+  $(BUILD_DIR)/assets/script_0075.bin \
+  $(BUILD_DIR)/assets/script_0076.bin \
+  $(BUILD_DIR)/assets/script_0077.bin \
+  $(BUILD_DIR)/assets/script_0078.bin \
+  $(BUILD_DIR)/assets/script_0079.bin \
+  $(BUILD_DIR)/assets/script_0080.bin \
+  $(BUILD_DIR)/assets/script_0081.bin \
+  $(BUILD_DIR)/assets/script_0082.bin \
+  $(BUILD_DIR)/assets/script_0083.bin \
+  $(BUILD_DIR)/assets/script_0084.bin \
+  $(BUILD_DIR)/assets/script_0085.bin \
+  $(BUILD_DIR)/assets/script_0086.bin \
+  $(BUILD_DIR)/assets/script_0087.bin \
+  $(BUILD_DIR)/assets/script_0088.bin \
+  $(BUILD_DIR)/assets/script_0089.bin \
+  $(BUILD_DIR)/assets/script_0090.bin \
+  $(BUILD_DIR)/assets/script_0091.bin \
+  $(BUILD_DIR)/assets/script_0092.bin \
+  $(BUILD_DIR)/assets/script_0093.bin \
+  $(BUILD_DIR)/assets/script_0094.bin \
+  $(BUILD_DIR)/assets/script_0095.bin \
+  $(BUILD_DIR)/assets/script_0096.bin \
+  $(BUILD_DIR)/assets/script_0097.bin \
+  $(BUILD_DIR)/assets/script_0098.bin \
+  $(BUILD_DIR)/assets/script_0099.bin \
+  $(BUILD_DIR)/assets/script_0100.bin \
+  $(BUILD_DIR)/assets/script_0101.bin \
+  $(BUILD_DIR)/assets/script_0102.bin \
+  $(BUILD_DIR)/assets/script_0103.bin \
+  $(BUILD_DIR)/assets/script_0104.bin \
+  $(BUILD_DIR)/assets/script_0105.bin \
+  $(BUILD_DIR)/assets/script_0106.bin \
+  $(BUILD_DIR)/assets/script_0107.bin \
+  $(BUILD_DIR)/assets/script_0108.bin \
+  $(BUILD_DIR)/assets/script_0109.bin \
+  $(BUILD_DIR)/assets/script_0110.bin \
+  $(BUILD_DIR)/assets/script_0111.bin \
+  $(BUILD_DIR)/assets/script_0112.bin \
+  $(BUILD_DIR)/assets/script_0113.bin \
+  $(BUILD_DIR)/assets/script_0114.bin \
+  $(BUILD_DIR)/assets/script_0115.bin \
+  $(BUILD_DIR)/assets/script_0116.bin \
+  $(BUILD_DIR)/assets/script_0117.bin \
+  $(BUILD_DIR)/assets/script_0118.bin \
+  $(BUILD_DIR)/assets/script_0119.bin \
+  $(BUILD_DIR)/assets/script_0120.bin \
+  $(BUILD_DIR)/assets/script_0121.bin \
+  $(BUILD_DIR)/assets/script_0122.bin \
+  $(BUILD_DIR)/assets/script_0123.bin \
+  $(BUILD_DIR)/assets/script_0124.bin \
+  $(BUILD_DIR)/assets/script_0125.bin \
+  $(BUILD_DIR)/assets/script_0126.bin \
+  $(BUILD_DIR)/assets/script_0127.bin \
+  $(BUILD_DIR)/assets/script_0128.bin \
+  $(BUILD_DIR)/assets/script_0129.bin \
+  $(BUILD_DIR)/assets/script_0130.bin \
+  $(BUILD_DIR)/assets/script_0131.bin \
+  $(BUILD_DIR)/assets/script_0132.bin \
+  $(BUILD_DIR)/assets/script_0133.bin \
+  $(BUILD_DIR)/assets/script_0134.bin \
+  $(BUILD_DIR)/assets/script_0135.bin \
+  $(BUILD_DIR)/assets/script_0136.bin \
+  $(BUILD_DIR)/assets/script_0137.bin \
+  $(BUILD_DIR)/assets/script_0138.bin \
+  $(BUILD_DIR)/assets/script_0139.bin \
+  $(BUILD_DIR)/assets/script_0140.bin \
+  $(BUILD_DIR)/assets/script_0141.bin \
+  $(BUILD_DIR)/assets/script_0142.bin \
+  $(BUILD_DIR)/assets/script_0143.bin \
+  $(BUILD_DIR)/assets/script_0144.bin \
+  $(BUILD_DIR)/assets/script_0145.bin \
+  $(BUILD_DIR)/assets/script_0146.bin \
+  $(BUILD_DIR)/assets/script_0147.bin \
+  $(BUILD_DIR)/assets/script_0148.bin \
+  $(BUILD_DIR)/assets/script_0149.bin \
+  $(BUILD_DIR)/assets/script_0150.bin \
+  $(BUILD_DIR)/assets/script_0151.bin \
+  $(BUILD_DIR)/assets/script_0152.bin \
+  $(BUILD_DIR)/assets/script_0153.bin \
+  $(BUILD_DIR)/assets/script_0154.bin \
+  $(BUILD_DIR)/assets/script_0155.bin \
+  $(BUILD_DIR)/assets/script_0156.bin \
+  $(BUILD_DIR)/assets/script_0157.bin \
+  $(BUILD_DIR)/assets/script_0158.bin \
+  $(BUILD_DIR)/assets/script_0159.bin \
+  $(BUILD_DIR)/assets/script_0160.bin \
+  $(BUILD_DIR)/assets/script_0161.bin \
+  $(BUILD_DIR)/assets/script_0162.bin \
+  $(BUILD_DIR)/assets/script_0163.bin \
+  $(BUILD_DIR)/assets/script_0164.bin \
+  $(BUILD_DIR)/assets/script_0165.bin \
+  $(BUILD_DIR)/assets/script_0166.bin \
+  $(BUILD_DIR)/assets/script_0167.bin \
+  $(BUILD_DIR)/assets/script_0168.bin \
+  $(BUILD_DIR)/assets/script_0169.bin \
+  $(BUILD_DIR)/assets/script_0170.bin \
+  $(BUILD_DIR)/assets/script_0171.bin \
+  $(BUILD_DIR)/assets/script_0172.bin \
+  $(BUILD_DIR)/assets/script_0173.bin \
+  $(BUILD_DIR)/assets/script_0174.bin \
+  $(BUILD_DIR)/assets/script_0175.bin \
+  $(BUILD_DIR)/assets/script_0176.bin \
+  $(BUILD_DIR)/assets/script_0177.bin \
+  $(BUILD_DIR)/assets/script_0178.bin \
+  $(BUILD_DIR)/assets/script_0179.bin \
+  $(BUILD_DIR)/assets/script_0180.bin \
+  $(BUILD_DIR)/assets/script_0181.bin \
+  $(BUILD_DIR)/assets/script_0182.bin \
+  $(BUILD_DIR)/assets/script_0183.bin \
+  $(BUILD_DIR)/assets/script_0184.bin \
+  $(BUILD_DIR)/assets/script_0185.bin \
+  $(BUILD_DIR)/assets/script_0186.bin \
+  $(BUILD_DIR)/assets/script_0187.bin \
+  $(BUILD_DIR)/assets/script_0188.bin \
+  $(BUILD_DIR)/assets/script_0189.bin \
+  $(BUILD_DIR)/assets/script_0190.bin \
+  $(BUILD_DIR)/assets/script_0191.bin \
+  $(BUILD_DIR)/assets/script_0192.bin \
+  $(BUILD_DIR)/assets/script_0193.bin \
+  $(BUILD_DIR)/assets/script_0194.bin \
+  $(BUILD_DIR)/assets/script_0195.bin \
+  $(BUILD_DIR)/assets/script_0196.bin \
+  $(BUILD_DIR)/assets/script_0197.bin \
+  $(BUILD_DIR)/assets/script_0198.bin \
+  $(BUILD_DIR)/assets/script_0199.bin \
+  $(BUILD_DIR)/assets/script_0200.bin \
+  $(BUILD_DIR)/assets/script_0201.bin \
+  $(BUILD_DIR)/assets/script_0202.bin \
+  $(BUILD_DIR)/assets/script_0203.bin \
+  $(BUILD_DIR)/assets/script_0204.bin \
+  $(BUILD_DIR)/assets/script_0205.bin \
+  $(BUILD_DIR)/assets/script_0206.bin \
+  $(BUILD_DIR)/assets/script_0207.bin \
+  $(BUILD_DIR)/assets/script_0208.bin \
+  $(BUILD_DIR)/assets/script_0209.bin \
+  $(BUILD_DIR)/assets/script_0210.bin \
+  $(BUILD_DIR)/assets/script_0211.bin \
+  $(BUILD_DIR)/assets/script_0212.bin \
+  $(BUILD_DIR)/assets/script_0213.bin \
+  $(BUILD_DIR)/assets/script_0214.bin \
+  $(BUILD_DIR)/assets/script_0215.bin \
+  $(BUILD_DIR)/assets/script_0216.bin \
+  $(BUILD_DIR)/assets/script_0217.bin \
+  $(BUILD_DIR)/assets/script_0218.bin \
+  $(BUILD_DIR)/assets/script_0219.bin \
+  $(BUILD_DIR)/assets/script_0220.bin \
+  $(BUILD_DIR)/assets/script_0221.bin \
+  $(BUILD_DIR)/assets/script_0222.bin \
+  $(BUILD_DIR)/assets/script_0223.bin \
+  $(BUILD_DIR)/assets/script_0224.bin \
+  $(BUILD_DIR)/assets/script_0225.bin \
+  $(BUILD_DIR)/assets/script_0226.bin \
+  $(BUILD_DIR)/assets/script_0227.bin \
+  $(BUILD_DIR)/assets/script_0228.bin \
+  $(BUILD_DIR)/assets/script_0229.bin \
+  $(BUILD_DIR)/assets/script_0230.bin \
+  $(BUILD_DIR)/assets/script_0231.bin \
+  $(BUILD_DIR)/assets/script_0232.bin \
+  $(BUILD_DIR)/assets/script_0233.bin \
+  $(BUILD_DIR)/assets/script_0234.bin \
+  $(BUILD_DIR)/assets/script_0235.bin \
+  $(BUILD_DIR)/assets/script_0236.bin \
+  $(BUILD_DIR)/assets/script_0237.bin \
+  $(BUILD_DIR)/assets/script_0238.bin \
+  $(BUILD_DIR)/assets/script_0239.bin \
+  $(BUILD_DIR)/assets/script_0240.bin \
+  $(BUILD_DIR)/assets/script_0241.bin \
+  $(BUILD_DIR)/assets/script_0242.bin \
+  $(BUILD_DIR)/assets/script_0243.bin \
+  $(BUILD_DIR)/assets/script_0244.bin \
+  $(BUILD_DIR)/assets/script_0245.bin \
+  $(BUILD_DIR)/assets/script_0246.bin \
+  $(BUILD_DIR)/assets/script_0247.bin \
+  $(BUILD_DIR)/assets/script_0248.bin \
+  $(BUILD_DIR)/assets/script_0249.bin \
+  $(BUILD_DIR)/assets/script_0250.bin \
+  $(BUILD_DIR)/assets/script_0251.bin \
+  $(BUILD_DIR)/assets/script_0252.bin \
+  $(BUILD_DIR)/assets/script_0253.bin \
+  $(BUILD_DIR)/assets/script_0254.bin \
+  $(BUILD_DIR)/assets/script_0255.bin \
+  $(BUILD_DIR)/assets/script_0256.bin \
+  $(BUILD_DIR)/assets/script_0257.bin \
+  $(BUILD_DIR)/assets/script_0258.bin \
+  $(BUILD_DIR)/assets/script_0259.bin \
+  $(BUILD_DIR)/assets/script_0260.bin \
+  $(BUILD_DIR)/assets/script_0261.bin \
+  $(BUILD_DIR)/assets/script_0262.bin \
+  $(BUILD_DIR)/assets/script_0263.bin \
+  $(BUILD_DIR)/assets/script_0264.bin \
+  $(BUILD_DIR)/assets/script_0265.bin \
+  $(BUILD_DIR)/assets/script_0266.bin \
+  $(BUILD_DIR)/assets/script_0267.bin \
+  $(BUILD_DIR)/assets/script_0268.bin \
+  $(BUILD_DIR)/assets/script_0269.bin \
+  $(BUILD_DIR)/assets/script_0270.bin \
+  $(BUILD_DIR)/assets/script_0271.bin \
+  $(BUILD_DIR)/assets/script_0272.bin \
+  $(BUILD_DIR)/assets/script_0273.bin \
+  $(BUILD_DIR)/assets/script_0274.bin \
+  $(BUILD_DIR)/assets/script_0275.bin \
+  $(BUILD_DIR)/assets/script_0276.bin \
+  $(BUILD_DIR)/assets/script_0277.bin \
+  $(BUILD_DIR)/assets/script_0278.bin \
+  $(BUILD_DIR)/assets/script_0279.bin \
+  $(BUILD_DIR)/assets/script_0280.bin \
+  $(BUILD_DIR)/assets/script_0281.bin \
+  $(BUILD_DIR)/assets/script_0282.bin \
+  $(BUILD_DIR)/assets/script_0283.bin \
+  $(BUILD_DIR)/assets/script_0284.bin \
+  $(BUILD_DIR)/assets/script_0285.bin \
+  $(BUILD_DIR)/assets/script_0286.bin \
+  $(BUILD_DIR)/assets/script_0287.bin \
+  $(BUILD_DIR)/assets/script_0288.bin \
+  $(BUILD_DIR)/assets/script_0289.bin \
+  $(BUILD_DIR)/assets/script_0290.bin \
+  $(BUILD_DIR)/assets/script_0291.bin \
+  $(BUILD_DIR)/assets/script_0292.bin \
+  $(BUILD_DIR)/assets/script_0293.bin \
+  $(BUILD_DIR)/assets/script_0294.bin \
+  $(BUILD_DIR)/assets/script_0295.bin \
+  $(BUILD_DIR)/assets/script_0296.bin \
+  $(BUILD_DIR)/assets/script_0297.bin \
+  $(BUILD_DIR)/assets/script_0298.bin \
+  $(BUILD_DIR)/assets/script_0299.bin \
+  $(BUILD_DIR)/assets/script_0300.bin \
+  $(BUILD_DIR)/assets/script_0301.bin \
+  $(BUILD_DIR)/assets/script_0302.bin \
+  $(BUILD_DIR)/assets/script_0303.bin \
+  $(BUILD_DIR)/assets/script_0304.bin \
+  $(BUILD_DIR)/assets/script_0305.bin \
+  $(BUILD_DIR)/assets/script_0306.bin \
+  $(BUILD_DIR)/assets/script_0307.bin \
+  $(BUILD_DIR)/assets/script_0308.bin \
+  $(BUILD_DIR)/assets/script_0309.bin \
+  $(BUILD_DIR)/assets/script_0310.bin \
+  $(BUILD_DIR)/assets/script_0311.bin \
+  $(BUILD_DIR)/assets/script_0312.bin \
+  $(BUILD_DIR)/assets/script_0313.bin \
+  $(BUILD_DIR)/assets/script_0314.bin \
+  $(BUILD_DIR)/assets/script_0315.bin \
+  $(BUILD_DIR)/assets/script_0316.bin \
+  $(BUILD_DIR)/assets/script_0317.bin \
+  $(BUILD_DIR)/assets/script_0318.bin \
+  $(BUILD_DIR)/assets/script_0319.bin \
+  $(BUILD_DIR)/assets/script_0320.bin \
+  $(BUILD_DIR)/assets/script_0321.bin \
+  $(BUILD_DIR)/assets/script_0322.bin \
+  $(BUILD_DIR)/assets/script_0323.bin \
+  $(BUILD_DIR)/assets/script_0324.bin \
+  $(BUILD_DIR)/assets/script_0325.bin \
+  $(BUILD_DIR)/assets/script_0326.bin \
+  $(BUILD_DIR)/assets/script_0327.bin \
+  $(BUILD_DIR)/assets/script_0328.bin \
+  $(BUILD_DIR)/assets/script_0329.bin \
+  $(BUILD_DIR)/assets/script_0330.bin \
+  $(BUILD_DIR)/assets/script_0331.bin \
+  $(BUILD_DIR)/assets/script_0332.bin \
+  $(BUILD_DIR)/assets/script_0333.bin \
+  $(BUILD_DIR)/assets/script_0334.bin \
+  $(BUILD_DIR)/assets/script_0335.bin \
+  $(BUILD_DIR)/assets/script_0336.bin \
+  $(BUILD_DIR)/assets/script_0337.bin \
+  $(BUILD_DIR)/assets/script_0338.bin \
+  $(BUILD_DIR)/assets/script_0339.bin \
+  $(BUILD_DIR)/assets/script_0340.bin \
+  $(BUILD_DIR)/assets/script_0341.bin \
+  $(BUILD_DIR)/assets/script_0342.bin \
+  $(BUILD_DIR)/assets/script_0343.bin \
+  $(BUILD_DIR)/assets/script_0344.bin \
+  $(BUILD_DIR)/assets/script_0345.bin \
+  $(BUILD_DIR)/assets/script_0346.bin \
+  $(BUILD_DIR)/assets/script_0347.bin \
+  $(BUILD_DIR)/assets/script_0348.bin \
+  $(BUILD_DIR)/assets/script_0349.bin \
+  $(BUILD_DIR)/assets/script_0350.bin \
+  $(BUILD_DIR)/assets/script_0351.bin \
+  $(BUILD_DIR)/assets/script_0352.bin \
+  $(BUILD_DIR)/assets/script_0353.bin \
+  $(BUILD_DIR)/assets/script_0354.bin \
+  $(BUILD_DIR)/assets/script_0355.bin \
+  $(BUILD_DIR)/assets/script_0356.bin \
+  $(BUILD_DIR)/assets/script_0357.bin \
+  $(BUILD_DIR)/assets/script_0358.bin \
+  $(BUILD_DIR)/assets/script_0359.bin \
+  $(BUILD_DIR)/assets/script_0360.bin \
+  $(BUILD_DIR)/assets/script_0361.bin \
+  $(BUILD_DIR)/assets/script_0362.bin \
+  $(BUILD_DIR)/assets/script_0363.bin \
+  $(BUILD_DIR)/assets/script_0364.bin \
+  $(BUILD_DIR)/assets/script_0365.bin \
+  $(BUILD_DIR)/assets/script_0366.bin \
+  $(BUILD_DIR)/assets/script_0367.bin \
+  $(BUILD_DIR)/assets/script_0368.bin \
+  $(BUILD_DIR)/assets/script_0369.bin \
+  $(BUILD_DIR)/assets/script_0370.bin \
+  $(BUILD_DIR)/assets/script_0371.bin \
+  $(BUILD_DIR)/assets/script_0372.bin \
+  $(BUILD_DIR)/assets/script_0373.bin \
+  $(BUILD_DIR)/assets/script_0374.bin \
+  $(BUILD_DIR)/assets/script_0375.bin \
+  $(BUILD_DIR)/assets/script_0376.bin \
+  $(BUILD_DIR)/assets/script_0377.bin \
+  $(BUILD_DIR)/assets/script_0378.bin \
+  $(BUILD_DIR)/assets/script_0379.bin \
+  $(BUILD_DIR)/assets/script_0380.bin \
+  $(BUILD_DIR)/assets/script_0381.bin \
+  $(BUILD_DIR)/assets/script_0382.bin \
+  $(BUILD_DIR)/assets/script_0383.bin \
+  $(BUILD_DIR)/assets/script_0384.bin \
+  $(BUILD_DIR)/assets/script_0385.bin \
+  $(BUILD_DIR)/assets/script_0386.bin \
+  $(BUILD_DIR)/assets/script_0387.bin \
+  $(BUILD_DIR)/assets/script_0388.bin \
+  $(BUILD_DIR)/assets/script_0389.bin \
+  $(BUILD_DIR)/assets/script_0390.bin \
+  $(BUILD_DIR)/assets/script_0391.bin \
+  $(BUILD_DIR)/assets/script_0392.bin \
+  $(BUILD_DIR)/assets/script_0393.bin \
+  $(BUILD_DIR)/assets/script_0394.bin \
+  $(BUILD_DIR)/assets/script_0395.bin \
+  $(BUILD_DIR)/assets/script_0396.bin \
+  $(BUILD_DIR)/assets/script_0397.bin \
+  $(BUILD_DIR)/assets/script_0398.bin \
+  $(BUILD_DIR)/assets/script_0399.bin \
+  $(BUILD_DIR)/assets/script_0400.bin \
+  $(BUILD_DIR)/assets/script_0401.bin \
+  $(BUILD_DIR)/assets/script_0402.bin \
+  $(BUILD_DIR)/assets/script_0403.bin \
+  $(BUILD_DIR)/assets/script_0404.bin \
+  $(BUILD_DIR)/assets/script_0405.bin \
+  $(BUILD_DIR)/assets/script_0406.bin \
+  $(BUILD_DIR)/assets/script_0407.bin \
+  $(BUILD_DIR)/assets/script_0408.bin \
+  $(BUILD_DIR)/assets/script_0409.bin \
+  $(BUILD_DIR)/assets/script_0410.bin \
+  $(BUILD_DIR)/assets/script_0411.bin \
+  $(BUILD_DIR)/assets/script_0412.bin \
+  $(BUILD_DIR)/assets/script_0413.bin \
+  $(BUILD_DIR)/assets/script_0414.bin \
+  $(BUILD_DIR)/assets/script_0415.bin \
+  $(BUILD_DIR)/assets/script_0416.bin \
+  $(BUILD_DIR)/assets/script_0417.bin \
+  $(BUILD_DIR)/assets/script_0418.bin \
+  $(BUILD_DIR)/assets/script_0419.bin \
+  $(BUILD_DIR)/assets/script_0420.bin \
+  $(BUILD_DIR)/assets/script_0421.bin \
+  $(BUILD_DIR)/assets/script_0422.bin \
+  $(BUILD_DIR)/assets/script_0423.bin \
+  $(BUILD_DIR)/assets/script_0424.bin \
+  $(BUILD_DIR)/assets/script_0425.bin \
+  $(BUILD_DIR)/assets/script_0426.bin \
+  $(BUILD_DIR)/assets/script_0427.bin \
+  $(BUILD_DIR)/assets/script_0428.bin \
+  $(BUILD_DIR)/assets/script_0429.bin \
+  $(BUILD_DIR)/assets/script_0430.bin \
+  $(BUILD_DIR)/assets/script_0431.bin \
+  $(BUILD_DIR)/assets/script_0432.bin \
+  $(BUILD_DIR)/assets/script_0433.bin \
+  $(BUILD_DIR)/assets/script_0434.bin \
+  $(BUILD_DIR)/assets/script_0435.bin \
+  $(BUILD_DIR)/assets/script_0436.bin \
+  $(BUILD_DIR)/assets/script_0437.bin \
+  $(BUILD_DIR)/assets/script_0438.bin \
+  $(BUILD_DIR)/assets/script_0439.bin \
+  $(BUILD_DIR)/assets/script_0440.bin \
+  $(BUILD_DIR)/assets/script_0441.bin \
+  $(BUILD_DIR)/assets/script_0442.bin \
+  $(BUILD_DIR)/assets/script_0443.bin \
+  $(BUILD_DIR)/assets/script_0444.bin \
+  $(BUILD_DIR)/assets/script_0445.bin \
+  $(BUILD_DIR)/assets/script_0446.bin \
+  $(BUILD_DIR)/assets/script_0447.bin \
+  $(BUILD_DIR)/assets/script_0448.bin \
+  $(BUILD_DIR)/assets/script_0449.bin \
+  $(BUILD_DIR)/assets/script_0450.bin \
+  $(BUILD_DIR)/assets/script_0451.bin \
+  $(BUILD_DIR)/assets/script_0452.bin \
+  $(BUILD_DIR)/assets/script_0453.bin \
+  $(BUILD_DIR)/assets/script_0454.bin \
+  $(BUILD_DIR)/assets/script_0455.bin \
+  $(BUILD_DIR)/assets/script_0456.bin \
+  $(BUILD_DIR)/assets/script_0457.bin \
+  $(BUILD_DIR)/assets/script_0458.bin \
+  $(BUILD_DIR)/assets/script_0459.bin \
+  $(BUILD_DIR)/assets/script_0460.bin \
+  $(BUILD_DIR)/assets/script_0461.bin \
+  $(BUILD_DIR)/assets/script_0462.bin \
+  $(BUILD_DIR)/assets/script_0463.bin \
+  $(BUILD_DIR)/assets/script_0464.bin \
+  $(BUILD_DIR)/assets/script_0465.bin \
+  $(BUILD_DIR)/assets/script_0466.bin \
+  $(BUILD_DIR)/assets/script_0467.bin \
+  $(BUILD_DIR)/assets/script_0468.bin \
+  $(BUILD_DIR)/assets/script_0469.bin \
+  $(BUILD_DIR)/assets/script_0470.bin \
+  $(BUILD_DIR)/assets/script_0471.bin \
+  $(BUILD_DIR)/assets/script_0472.bin \
+  $(BUILD_DIR)/assets/script_0473.bin \
+  $(BUILD_DIR)/assets/script_0474.bin \
+  $(BUILD_DIR)/assets/script_0475.bin \
+  $(BUILD_DIR)/assets/script_0476.bin \
+  $(BUILD_DIR)/assets/script_0477.bin \
+  $(BUILD_DIR)/assets/script_0478.bin \
+  $(BUILD_DIR)/assets/script_0479.bin \
+  $(BUILD_DIR)/assets/script_0480.bin \
+  $(BUILD_DIR)/assets/script_0481.bin \
+  $(BUILD_DIR)/assets/script_0482.bin \
+  $(BUILD_DIR)/assets/script_0483.bin \
+  $(BUILD_DIR)/assets/script_0484.bin \
+  $(BUILD_DIR)/assets/script_0485.bin \
+  $(BUILD_DIR)/assets/script_0486.bin \
+  $(BUILD_DIR)/assets/script_0487.bin \
+  $(BUILD_DIR)/assets/script_0488.bin \
+  $(BUILD_DIR)/assets/script_0489.bin \
+  $(BUILD_DIR)/assets/script_0490.bin \
+  $(BUILD_DIR)/assets/script_0491.bin \
+  $(BUILD_DIR)/assets/script_0492.bin \
+  $(BUILD_DIR)/assets/script_0493.bin \
+  $(BUILD_DIR)/assets/script_0494.bin \
+  $(BUILD_DIR)/assets/script_0495.bin \
+  $(BUILD_DIR)/assets/script_0496.bin \
+  $(BUILD_DIR)/assets/script_0497.bin \
+  $(BUILD_DIR)/assets/script_0498.bin \
+  $(BUILD_DIR)/assets/script_0499.bin \
+  $(BUILD_DIR)/assets/script_0500.bin \
+  $(BUILD_DIR)/assets/script_0501.bin \
+  $(BUILD_DIR)/assets/script_0502.bin \
+  $(BUILD_DIR)/assets/script_0503.bin \
+  $(BUILD_DIR)/assets/script_0504.bin \
+  $(BUILD_DIR)/assets/script_0505.bin \
+  $(BUILD_DIR)/assets/script_0506.bin \
+  $(BUILD_DIR)/assets/script_0507.bin \
+  $(BUILD_DIR)/assets/script_0508.bin \
+  $(BUILD_DIR)/assets/script_0509.bin \
+  $(BUILD_DIR)/assets/script_0510.bin \
+  $(BUILD_DIR)/assets/script_0511.bin \
+  $(BUILD_DIR)/assets/script_0512.bin \
+  $(BUILD_DIR)/assets/script_0513.bin \
+  $(BUILD_DIR)/assets/script_0514.bin \
+  $(BUILD_DIR)/assets/script_0515.bin \
+  $(BUILD_DIR)/assets/script_0516.bin \
+  $(BUILD_DIR)/assets/script_0517.bin \
+  $(BUILD_DIR)/assets/script_0518.bin \
+  $(BUILD_DIR)/assets/script_0519.bin \
+  $(BUILD_DIR)/assets/script_0520.bin \
+  $(BUILD_DIR)/assets/script_0521.bin \
+  $(BUILD_DIR)/assets/script_0522.bin \
+  $(BUILD_DIR)/assets/script_0523.bin \
+  $(BUILD_DIR)/assets/script_0524.bin \
+  $(BUILD_DIR)/assets/script_0525.bin \
+  $(BUILD_DIR)/assets/script_0526.bin \
+  $(BUILD_DIR)/assets/script_0527.bin \
+  $(BUILD_DIR)/assets/script_0528.bin \
+  $(BUILD_DIR)/assets/script_0529.bin \
+  $(BUILD_DIR)/assets/script_0530.bin \
+  $(BUILD_DIR)/assets/script_0531.bin \
+  $(BUILD_DIR)/assets/script_0532.bin \
+  $(BUILD_DIR)/assets/script_0533.bin \
+  $(BUILD_DIR)/assets/script_0534.bin \
+  $(BUILD_DIR)/assets/script_0535.bin \
+  $(BUILD_DIR)/assets/script_0536.bin \
+  $(BUILD_DIR)/assets/script_0537.bin \
+  $(BUILD_DIR)/assets/script_0538.bin \
+  $(BUILD_DIR)/assets/script_0539.bin \
+  $(BUILD_DIR)/assets/script_0540.bin \
+  $(BUILD_DIR)/assets/script_0541.bin \
+  $(BUILD_DIR)/assets/script_0542.bin \
+  $(BUILD_DIR)/assets/script_0543.bin \
+  $(BUILD_DIR)/assets/script_0544.bin \
+  $(BUILD_DIR)/assets/script_0545.bin \
+  $(BUILD_DIR)/assets/script_0546.bin \
+  $(BUILD_DIR)/assets/script_0547.bin \
+  $(BUILD_DIR)/assets/script_0548.bin \
+  $(BUILD_DIR)/assets/script_0549.bin \
+  $(BUILD_DIR)/assets/script_0550.bin \
+  $(BUILD_DIR)/assets/script_0551.bin \
+  $(BUILD_DIR)/assets/script_0552.bin \
+  $(BUILD_DIR)/assets/script_0553.bin \
+  $(BUILD_DIR)/assets/script_0554.bin \
+  $(BUILD_DIR)/assets/script_0555.bin \
+  $(BUILD_DIR)/assets/script_0556.bin \
+  $(BUILD_DIR)/assets/script_0557.bin \
+  $(BUILD_DIR)/assets/script_0558.bin \
+  $(BUILD_DIR)/assets/script_0559.bin \
+  $(BUILD_DIR)/assets/script_0560.bin \
+  $(BUILD_DIR)/assets/script_0561.bin \
+  $(BUILD_DIR)/assets/script_0562.bin \
+  $(BUILD_DIR)/assets/script_0563.bin \
+  $(BUILD_DIR)/assets/script_0564.bin \
+  $(BUILD_DIR)/assets/script_0565.bin \
+  $(BUILD_DIR)/assets/script_0566.bin \
+  $(BUILD_DIR)/assets/script_0567.bin \
+  $(BUILD_DIR)/assets/script_0568.bin \
+  $(BUILD_DIR)/assets/script_0569.bin \
+  $(BUILD_DIR)/assets/script_0570.bin \
+  $(BUILD_DIR)/assets/script_0571.bin \
+  $(BUILD_DIR)/assets/script_0572.bin \
+  $(BUILD_DIR)/assets/script_0573.bin \
+  $(BUILD_DIR)/assets/script_0574.bin \
+  $(BUILD_DIR)/assets/script_0575.bin \
+  $(BUILD_DIR)/assets/script_0576.bin \
+  $(BUILD_DIR)/assets/script_0577.bin \
+  $(BUILD_DIR)/assets/script_0578.bin \
+  $(BUILD_DIR)/assets/script_0579.bin \
+  $(BUILD_DIR)/assets/script_0580.bin \
+  $(BUILD_DIR)/assets/script_0581.bin \
+  $(BUILD_DIR)/assets/script_0582.bin \
+  $(BUILD_DIR)/assets/script_0583.bin \
+  $(BUILD_DIR)/assets/script_0584.bin \
+  $(BUILD_DIR)/assets/script_0585.bin \
+  $(BUILD_DIR)/assets/script_0586.bin \
+  $(BUILD_DIR)/assets/script_0587.bin \
+  $(BUILD_DIR)/assets/script_0588.bin \
+  $(BUILD_DIR)/assets/script_0589.bin \
+  $(BUILD_DIR)/assets/script_0590.bin \
+  $(BUILD_DIR)/assets/script_0591.bin \
+  $(BUILD_DIR)/assets/script_0592.bin \
+  $(BUILD_DIR)/assets/script_0593.bin \
+  $(BUILD_DIR)/assets/script_0594.bin \
+  $(BUILD_DIR)/assets/script_0595.bin \
+  $(BUILD_DIR)/assets/script_0596.bin \
+  $(BUILD_DIR)/assets/script_0597.bin \
+  $(BUILD_DIR)/assets/script_0598.bin \
+  $(BUILD_DIR)/assets/script_0599.bin \
+  $(BUILD_DIR)/assets/script_0600.bin \
+  $(BUILD_DIR)/assets/script_0601.bin \
+  $(BUILD_DIR)/assets/script_0602.bin \
+  $(BUILD_DIR)/assets/script_0603.bin \
+  $(BUILD_DIR)/assets/script_0604.bin \
+  $(BUILD_DIR)/assets/script_0605.bin \
+  $(BUILD_DIR)/assets/script_0606.bin \
+  $(BUILD_DIR)/assets/script_0607.bin \
+  $(BUILD_DIR)/assets/script_0608.bin \
+  $(BUILD_DIR)/assets/script_0609.bin \
+  $(BUILD_DIR)/assets/script_0610.bin \
+  $(BUILD_DIR)/assets/script_0611.bin \
+  $(BUILD_DIR)/assets/script_0612.bin \
+  $(BUILD_DIR)/assets/script_0613.bin \
+  $(BUILD_DIR)/assets/script_0614.bin \
+  $(BUILD_DIR)/assets/script_0615.bin \
+  $(BUILD_DIR)/assets/script_0616.bin \
+  $(BUILD_DIR)/assets/script_0617.bin \
+  $(BUILD_DIR)/assets/script_0618.bin \
+  $(BUILD_DIR)/assets/script_0619.bin \
+  $(BUILD_DIR)/assets/script_0620.bin \
+  $(BUILD_DIR)/assets/script_0621.bin \
+  $(BUILD_DIR)/assets/script_0622.bin \
+  $(BUILD_DIR)/assets/script_0623.bin \
+  $(BUILD_DIR)/assets/script_0624.bin \
+  $(BUILD_DIR)/assets/script_0625.bin \
+  $(BUILD_DIR)/assets/script_0626.bin \
+  $(BUILD_DIR)/assets/script_0627.bin \
+  $(BUILD_DIR)/assets/script_0628.bin \
+  $(BUILD_DIR)/assets/script_0629.bin \
+  $(BUILD_DIR)/assets/script_0630.bin \
+  $(BUILD_DIR)/assets/script_0631.bin \
+  $(BUILD_DIR)/assets/script_0632.bin \
+  $(BUILD_DIR)/assets/script_0633.bin \
+  $(BUILD_DIR)/assets/script_0634.bin \
+  $(BUILD_DIR)/assets/script_0635.bin \
+  $(BUILD_DIR)/assets/script_0636.bin \
+  $(BUILD_DIR)/assets/script_0637.bin \
+  $(BUILD_DIR)/assets/script_0638.bin \
+  $(BUILD_DIR)/assets/script_0639.bin \
+  $(BUILD_DIR)/assets/script_0640.bin \
+  $(BUILD_DIR)/assets/script_0641.bin \
+  $(BUILD_DIR)/assets/script_0642.bin \
+  $(BUILD_DIR)/assets/script_0643.bin \
+  $(BUILD_DIR)/assets/script_0644.bin \
+  $(BUILD_DIR)/assets/script_0645.bin \
+  $(BUILD_DIR)/assets/script_0646.bin \
+  $(BUILD_DIR)/assets/script_0647.bin \
+  $(BUILD_DIR)/assets/script_0648.bin \
+  $(BUILD_DIR)/assets/script_0649.bin \
+  $(BUILD_DIR)/assets/script_0650.bin \
+  $(BUILD_DIR)/assets/script_0651.bin \
+  $(BUILD_DIR)/assets/script_0652.bin \
+  $(BUILD_DIR)/assets/script_0653.bin \
+  $(BUILD_DIR)/assets/script_0654.bin \
+  $(BUILD_DIR)/assets/script_0655.bin \
+  $(BUILD_DIR)/assets/script_0656.bin \
+  $(BUILD_DIR)/assets/script_0657.bin \
+  $(BUILD_DIR)/assets/script_0658.bin \
+  $(BUILD_DIR)/assets/script_0659.bin \
+  $(BUILD_DIR)/assets/script_0660.bin \
+  $(BUILD_DIR)/assets/script_0661.bin \
+  $(BUILD_DIR)/assets/script_0662.bin \
+  $(BUILD_DIR)/assets/script_0663.bin \
+  $(BUILD_DIR)/assets/script_0664.bin \
+  $(BUILD_DIR)/assets/script_0665.bin \
+  $(BUILD_DIR)/assets/script_0666.bin \
+  $(BUILD_DIR)/assets/script_0667.bin \
+  $(BUILD_DIR)/assets/script_0668.bin \
+  $(BUILD_DIR)/assets/script_0669.bin \
+  $(BUILD_DIR)/assets/script_0670.bin \
+  $(BUILD_DIR)/assets/script_0671.bin \
+  $(BUILD_DIR)/assets/script_0672.bin \
+  $(BUILD_DIR)/assets/script_0673.bin \
+  $(BUILD_DIR)/assets/script_0674.bin \
+  $(BUILD_DIR)/assets/script_0675.bin \
+  $(BUILD_DIR)/assets/script_0676.bin \
+  $(BUILD_DIR)/assets/script_0677.bin \
+  $(BUILD_DIR)/assets/script_0678.bin \
+  $(BUILD_DIR)/assets/script_0679.bin \
+  $(BUILD_DIR)/assets/script_0680.bin \
+  $(BUILD_DIR)/assets/script_0681.bin \
+  $(BUILD_DIR)/assets/script_0682.bin \
+  $(BUILD_DIR)/assets/script_0683.bin \
+  $(BUILD_DIR)/assets/script_0684.bin \
+  $(BUILD_DIR)/assets/script_0685.bin \
+  $(BUILD_DIR)/assets/script_0686.bin \
+  $(BUILD_DIR)/assets/script_0687.bin \
+  $(BUILD_DIR)/assets/script_0688.bin \
+  $(BUILD_DIR)/assets/script_0689.bin \
+  $(BUILD_DIR)/assets/script_0690.bin \
+  $(BUILD_DIR)/assets/script_0691.bin \
+  $(BUILD_DIR)/assets/script_0692.bin \
+  $(BUILD_DIR)/assets/script_0693.bin \
+  $(BUILD_DIR)/assets/script_0694.bin \
+  $(BUILD_DIR)/assets/script_0695.bin \
+  $(BUILD_DIR)/assets/script_0696.bin \
+  $(BUILD_DIR)/assets/script_0697.bin \
+  $(BUILD_DIR)/assets/script_0698.bin \
+  $(BUILD_DIR)/assets/script_0699.bin \
+  $(BUILD_DIR)/assets/script_0700.bin \
+  $(BUILD_DIR)/assets/script_0701.bin \
+  $(BUILD_DIR)/assets/script_0702.bin \
+  $(BUILD_DIR)/assets/script_0703.bin \
+  $(BUILD_DIR)/assets/script_0704.bin \
+  $(BUILD_DIR)/assets/script_0705.bin \
+  $(BUILD_DIR)/assets/script_0706.bin \
+  $(BUILD_DIR)/assets/script_0707.bin \
+  $(BUILD_DIR)/assets/script_0708.bin \
+  $(BUILD_DIR)/assets/script_0709.bin \
+  $(BUILD_DIR)/assets/script_0710.bin \
+  $(BUILD_DIR)/assets/script_0711.bin \
+  $(BUILD_DIR)/assets/script_0712.bin \
+  $(BUILD_DIR)/assets/script_0713.bin \
+  $(BUILD_DIR)/assets/script_0714.bin \
+  $(BUILD_DIR)/assets/script_0715.bin \
+  $(BUILD_DIR)/assets/script_0716.bin \
+  $(BUILD_DIR)/assets/script_0717.bin \
+  $(BUILD_DIR)/assets/script_0718.bin \
+  $(BUILD_DIR)/assets/script_0719.bin \
+  $(BUILD_DIR)/assets/script_0720.bin \
+  $(BUILD_DIR)/assets/script_0721.bin \
+  $(BUILD_DIR)/assets/script_0722.bin \
+  $(BUILD_DIR)/assets/script_0723.bin \
+  $(BUILD_DIR)/assets/script_0724.bin \
+  $(BUILD_DIR)/assets/script_0725.bin \
+  $(BUILD_DIR)/assets/script_0726.bin \
+  $(BUILD_DIR)/assets/script_0727.bin \
+  $(BUILD_DIR)/assets/script_0728.bin \
+  $(BUILD_DIR)/assets/script_0729.bin \
+  $(BUILD_DIR)/assets/script_0730.bin \
+  $(BUILD_DIR)/assets/script_0731.bin \
+  $(BUILD_DIR)/assets/script_0732.bin \
+  $(BUILD_DIR)/assets/script_0733.bin \
+  $(BUILD_DIR)/assets/script_0734.bin \
+  $(BUILD_DIR)/assets/script_0735.bin \
+  $(BUILD_DIR)/assets/script_0736.bin \
+  $(BUILD_DIR)/assets/script_0737.bin \
+  $(BUILD_DIR)/assets/script_0738.bin \
+  $(BUILD_DIR)/assets/script_0739.bin \
+  $(BUILD_DIR)/assets/script_0740.bin \
+  $(BUILD_DIR)/assets/script_0741.bin \
+  $(BUILD_DIR)/assets/script_0742.bin \
+  $(BUILD_DIR)/assets/script_0743.bin \
+  $(BUILD_DIR)/assets/script_0744.bin \
+  $(BUILD_DIR)/assets/script_0745.bin \
+  $(BUILD_DIR)/assets/script_0746.bin \
+  $(BUILD_DIR)/assets/script_0747.bin \
+  $(BUILD_DIR)/assets/script_0748.bin \
+  $(BUILD_DIR)/assets/script_0749.bin \
+  $(BUILD_DIR)/assets/script_0750.bin \
+  $(BUILD_DIR)/assets/script_0751.bin \
+  $(BUILD_DIR)/assets/script_0752.bin \
+  $(BUILD_DIR)/assets/script_0753.bin \
+  $(BUILD_DIR)/assets/script_0754.bin \
+  $(BUILD_DIR)/assets/script_0755.bin \
+  $(BUILD_DIR)/assets/script_0756.bin \
+  $(BUILD_DIR)/assets/script_0757.bin \
+  $(BUILD_DIR)/assets/script_0758.bin \
+  $(BUILD_DIR)/assets/script_0759.bin \
+  $(BUILD_DIR)/assets/script_0760.bin \
+  $(BUILD_DIR)/assets/script_0761.bin \
+  $(BUILD_DIR)/assets/script_0762.bin \
+  $(BUILD_DIR)/assets/script_0763.bin \
+  $(BUILD_DIR)/assets/script_0764.bin \
+  $(BUILD_DIR)/assets/script_0765.bin \
+  $(BUILD_DIR)/assets/script_0766.bin \
+  $(BUILD_DIR)/assets/script_0767.bin \
+  $(BUILD_DIR)/assets/script_0768.bin \
+  $(BUILD_DIR)/assets/script_0769.bin \
+  $(BUILD_DIR)/assets/script_0770.bin \
+  $(BUILD_DIR)/assets/script_0771.bin \
+  $(BUILD_DIR)/assets/script_0772.bin \
+  $(BUILD_DIR)/assets/script_0773.bin \
+  $(BUILD_DIR)/assets/script_0774.bin \
+  $(BUILD_DIR)/assets/script_0775.bin \
+  $(BUILD_DIR)/assets/script_0776.bin \
+  $(BUILD_DIR)/assets/script_0777.bin \
+  $(BUILD_DIR)/assets/script_0778.bin \
+  $(BUILD_DIR)/assets/script_0779.bin \
+  $(BUILD_DIR)/assets/script_0780.bin \
+  $(BUILD_DIR)/assets/script_0781.bin \
+  $(BUILD_DIR)/assets/script_0782.bin \
+  $(BUILD_DIR)/assets/script_0783.bin \
+  $(BUILD_DIR)/assets/script_0784.bin \
+  $(BUILD_DIR)/assets/script_0785.bin \
+  $(BUILD_DIR)/assets/script_0786.bin \
+  $(BUILD_DIR)/assets/script_0787.bin \
+  $(BUILD_DIR)/assets/script_0788.bin \
+  $(BUILD_DIR)/assets/script_0789.bin \
+  $(BUILD_DIR)/assets/script_0790.bin \
+  $(BUILD_DIR)/assets/script_0791.bin \
+  $(BUILD_DIR)/assets/script_0792.bin \
+  $(BUILD_DIR)/assets/script_0793.bin \
+  $(BUILD_DIR)/assets/script_0794.bin \
+  $(BUILD_DIR)/assets/script_0795.bin \
+  $(BUILD_DIR)/assets/script_0796.bin \
+  $(BUILD_DIR)/assets/script_0797.bin \
+  $(BUILD_DIR)/assets/script_0798.bin \
+  $(BUILD_DIR)/assets/script_0799.bin \
+  $(BUILD_DIR)/assets/script_0800.bin \
+  $(BUILD_DIR)/assets/script_0801.bin \
+  $(BUILD_DIR)/assets/script_0802.bin \
+  $(BUILD_DIR)/assets/script_0803.bin \
+  $(BUILD_DIR)/assets/script_0804.bin \
+  $(BUILD_DIR)/assets/script_0805.bin \
+  $(BUILD_DIR)/assets/script_0806.bin \
+  $(BUILD_DIR)/assets/script_0807.bin \
+  $(BUILD_DIR)/assets/script_0808.bin \
+  $(BUILD_DIR)/assets/script_0809.bin \
+  $(BUILD_DIR)/assets/script_0810.bin \
+  $(BUILD_DIR)/assets/script_0811.bin \
+  $(BUILD_DIR)/assets/script_0812.bin \
+  $(BUILD_DIR)/assets/script_0813.bin \
+  $(BUILD_DIR)/assets/script_0814.bin \
+  $(BUILD_DIR)/assets/script_0815.bin \
+  $(BUILD_DIR)/assets/script_0816.bin \
+  $(BUILD_DIR)/assets/script_0817.bin \
+  $(BUILD_DIR)/assets/script_0818.bin \
+  $(BUILD_DIR)/assets/script_0819.bin \
+  $(BUILD_DIR)/assets/script_0820.bin \
+  $(BUILD_DIR)/assets/script_0821.bin \
+  $(BUILD_DIR)/assets/script_0822.bin \
+  $(BUILD_DIR)/assets/script_0823.bin \
+  $(BUILD_DIR)/assets/script_0824.bin \
+  $(BUILD_DIR)/assets/script_0825.bin \
+  $(BUILD_DIR)/assets/script_0826.bin \
+  $(BUILD_DIR)/assets/script_0827.bin \
+  $(BUILD_DIR)/assets/script_0828.bin \
+  $(BUILD_DIR)/assets/script_0829.bin \
+  $(BUILD_DIR)/assets/script_0830.bin \
+  $(BUILD_DIR)/assets/script_0831.bin \
+  $(BUILD_DIR)/assets/script_0832.bin \
+  $(BUILD_DIR)/assets/script_0833.bin \
+  $(BUILD_DIR)/assets/script_0834.bin \
+  $(BUILD_DIR)/assets/script_0835.bin \
+  $(BUILD_DIR)/assets/script_0836.bin \
+  $(BUILD_DIR)/assets/script_0837.bin \
+  $(BUILD_DIR)/assets/script_0838.bin \
+  $(BUILD_DIR)/assets/script_0839.bin \
+  $(BUILD_DIR)/assets/script_0840.bin \
+  $(BUILD_DIR)/assets/script_0841.bin \
+  $(BUILD_DIR)/assets/script_0842.bin \
+  $(BUILD_DIR)/assets/script_0843.bin \
+  $(BUILD_DIR)/assets/script_0844.bin \
+  $(BUILD_DIR)/assets/script_0845.bin \
+  $(BUILD_DIR)/assets/script_0846.bin \
+  $(BUILD_DIR)/assets/script_0847.bin \
+  $(BUILD_DIR)/assets/script_0848.bin \
+  $(BUILD_DIR)/assets/script_0849.bin \
+  $(BUILD_DIR)/assets/script_0850.bin \
+  $(BUILD_DIR)/assets/script_0851.bin \
+  $(BUILD_DIR)/assets/script_0852.bin \
+  $(BUILD_DIR)/assets/script_0853.bin \
+  $(BUILD_DIR)/assets/script_0854.bin \
+  $(BUILD_DIR)/assets/script_0855.bin \
+  $(BUILD_DIR)/assets/script_0856.bin \
+  $(BUILD_DIR)/assets/script_0857.bin \
+  $(BUILD_DIR)/assets/script_0858.bin \
+  $(BUILD_DIR)/assets/script_0859.bin \
+  $(BUILD_DIR)/assets/script_0860.bin \
+  $(BUILD_DIR)/assets/script_0861.bin \
+  $(BUILD_DIR)/assets/script_0862.bin \
+  $(BUILD_DIR)/assets/script_0863.bin \
+  $(BUILD_DIR)/assets/script_0864.bin \
+  $(BUILD_DIR)/assets/script_0865.bin \
+  $(BUILD_DIR)/assets/script_0866.bin \
+  $(BUILD_DIR)/assets/script_0867.bin \
+  $(BUILD_DIR)/assets/script_0868.bin \
+  $(BUILD_DIR)/assets/script_0869.bin \
+  $(BUILD_DIR)/assets/script_0870.bin \
+  $(BUILD_DIR)/assets/script_0871.bin \
+  $(BUILD_DIR)/assets/script_0872.bin \
+  $(BUILD_DIR)/assets/script_0873.bin \
+  $(BUILD_DIR)/assets/script_0874.bin \
+  $(BUILD_DIR)/assets/script_0875.bin \
+  $(BUILD_DIR)/assets/script_0876.bin \
+  $(BUILD_DIR)/assets/script_0877.bin \
+  $(BUILD_DIR)/assets/script_0878.bin \
+  $(BUILD_DIR)/assets/script_0879.bin \
+  $(BUILD_DIR)/assets/script_0880.bin \
+  $(BUILD_DIR)/assets/script_0881.bin \
+  $(BUILD_DIR)/assets/script_0882.bin \
+  $(BUILD_DIR)/assets/script_0883.bin \
+  $(BUILD_DIR)/assets/script_0884.bin \
+  $(BUILD_DIR)/assets/script_0885.bin \
+  $(BUILD_DIR)/assets/script_0886.bin \
+  $(BUILD_DIR)/assets/script_0887.bin \
+  $(BUILD_DIR)/assets/script_0888.bin \
+  $(BUILD_DIR)/assets/script_0889.bin \
+  $(BUILD_DIR)/assets/script_0890.bin \
+  $(BUILD_DIR)/assets/script_0891.bin \
+  $(BUILD_DIR)/assets/script_0892.bin \
+  $(BUILD_DIR)/assets/script_0893.bin \
+  $(BUILD_DIR)/assets/script_0894.bin \
+  $(BUILD_DIR)/assets/script_0895.bin \
+  $(BUILD_DIR)/assets/script_0896.bin \
+  $(BUILD_DIR)/assets/script_0897.bin \
+  $(BUILD_DIR)/assets/script_0898.bin \
+  $(BUILD_DIR)/assets/script_0899.bin \
+  $(BUILD_DIR)/assets/script_0900.bin \
+  $(BUILD_DIR)/assets/script_0901.bin \
+  $(BUILD_DIR)/assets/script_0902.bin \
+  $(BUILD_DIR)/assets/script_0903.bin \
+  $(BUILD_DIR)/assets/script_0904.bin \
+  $(BUILD_DIR)/assets/script_0905.bin \
+  $(BUILD_DIR)/assets/script_0906.bin \
+  $(BUILD_DIR)/assets/script_0907.bin \
+  $(BUILD_DIR)/assets/script_0908.bin \
+  $(BUILD_DIR)/assets/script_0909.bin \
+  $(BUILD_DIR)/assets/script_0910.bin \
+  $(BUILD_DIR)/assets/script_0911.bin \
+  $(BUILD_DIR)/assets/script_0912.bin \
+  $(BUILD_DIR)/assets/script_0913.bin \
+  $(BUILD_DIR)/assets/script_0914.bin \
+  $(BUILD_DIR)/assets/script_0915.bin \
+  $(BUILD_DIR)/assets/script_0916.bin \
+  $(BUILD_DIR)/assets/script_0917.bin \
+  $(BUILD_DIR)/assets/script_0918.bin \
+  $(BUILD_DIR)/assets/script_0919.bin \
+  $(BUILD_DIR)/assets/script_0920.bin \
+  $(BUILD_DIR)/assets/script_0921.bin \
+  $(BUILD_DIR)/assets/script_0922.bin \
+  $(BUILD_DIR)/assets/script_0923.bin \
+  $(BUILD_DIR)/assets/script_0924.bin \
+  $(BUILD_DIR)/assets/script_0925.bin \
+  $(BUILD_DIR)/assets/script_0926.bin \
+  $(BUILD_DIR)/assets/script_0927.bin \
+  $(BUILD_DIR)/assets/script_0928.bin \
+  $(BUILD_DIR)/assets/script_0929.bin \
+  $(BUILD_DIR)/assets/script_0930.bin \
+  $(BUILD_DIR)/assets/script_0931.bin \
+  $(BUILD_DIR)/assets/script_0932.bin \
+  $(BUILD_DIR)/assets/script_0933.bin \
+  $(BUILD_DIR)/assets/script_0934.bin \
+  $(BUILD_DIR)/assets/script_0935.bin \
+  $(BUILD_DIR)/assets/script_0936.bin \
+  $(BUILD_DIR)/assets/script_0937.bin \
+  $(BUILD_DIR)/assets/script_0938.bin \
+  $(BUILD_DIR)/assets/script_0939.bin \
+  $(BUILD_DIR)/assets/script_0940.bin \
+  $(BUILD_DIR)/assets/script_0941.bin \
+  $(BUILD_DIR)/assets/script_0942.bin \
+  $(BUILD_DIR)/assets/script_0943.bin \
+  $(BUILD_DIR)/assets/script_0944.bin \
+  $(BUILD_DIR)/assets/script_0945.bin \
+  $(BUILD_DIR)/assets/script_0946.bin \
+  $(BUILD_DIR)/assets/script_0947.bin \
+  $(BUILD_DIR)/assets/script_0948.bin \
+  $(BUILD_DIR)/assets/script_0949.bin \
+  $(BUILD_DIR)/assets/script_0950.bin \
+  $(BUILD_DIR)/assets/script_0951.bin \
+  $(BUILD_DIR)/assets/script_0952.bin \
+  $(BUILD_DIR)/assets/script_0953.bin \
+  $(BUILD_DIR)/assets/script_0954.bin \
+  $(BUILD_DIR)/assets/script_0955.bin \
+  $(BUILD_DIR)/assets/script_0956.bin \
+  $(BUILD_DIR)/assets/script_0957.bin \
+  $(BUILD_DIR)/assets/script_0958.bin \
+  $(BUILD_DIR)/assets/script_0959.bin \
+  $(BUILD_DIR)/assets/script_0960.bin \
+  $(BUILD_DIR)/assets/script_0961.bin \
+  $(BUILD_DIR)/assets/script_0962.bin \
+  $(BUILD_DIR)/assets/script_0963.bin \
+  $(BUILD_DIR)/assets/script_0964.bin \
+  $(BUILD_DIR)/assets/script_0965.bin \
+  $(BUILD_DIR)/assets/script_0966.bin \
+  $(BUILD_DIR)/assets/script_0967.bin \
+  $(BUILD_DIR)/assets/script_0968.bin \
+  $(BUILD_DIR)/assets/script_0969.bin \
+  $(BUILD_DIR)/assets/script_0970.bin \
+  $(BUILD_DIR)/assets/script_0971.bin \
+  $(BUILD_DIR)/assets/script_0972.bin \
+  $(BUILD_DIR)/assets/script_0973.bin \
+  $(BUILD_DIR)/assets/script_0974.bin \
+  $(BUILD_DIR)/assets/script_0975.bin \
+  $(BUILD_DIR)/assets/script_0976.bin \
+  $(BUILD_DIR)/assets/script_0977.bin \
+  $(BUILD_DIR)/assets/script_0978.bin \
+  $(BUILD_DIR)/assets/script_0979.bin \
+  $(BUILD_DIR)/assets/script_0980.bin \
+  $(BUILD_DIR)/assets/script_0981.bin \
+  $(BUILD_DIR)/assets/script_0982.bin \
+  $(BUILD_DIR)/assets/script_0983.bin \
+  $(BUILD_DIR)/assets/script_0984.bin \
+  $(BUILD_DIR)/assets/script_0985.bin \
+  $(BUILD_DIR)/assets/script_0986.bin \
+  $(BUILD_DIR)/assets/script_0987.bin \
+  $(BUILD_DIR)/assets/script_0988.bin \
+  $(BUILD_DIR)/assets/script_0989.bin \
+  $(BUILD_DIR)/assets/script_0990.bin \
+  $(BUILD_DIR)/assets/script_0991.bin \
+  $(BUILD_DIR)/assets/script_0992.bin \
+  $(BUILD_DIR)/assets/script_0993.bin \
+  $(BUILD_DIR)/assets/script_0994.bin \
+  $(BUILD_DIR)/assets/script_0995.bin \
+  $(BUILD_DIR)/assets/script_0996.bin \
+  $(BUILD_DIR)/assets/script_0997.bin \
+  $(BUILD_DIR)/assets/script_0998.bin \
+  $(BUILD_DIR)/assets/script_0999.bin \
+  $(BUILD_DIR)/assets/script_1000.bin \
+  $(BUILD_DIR)/assets/script_1001.bin \
+  $(BUILD_DIR)/assets/script_1002.bin \
+  $(BUILD_DIR)/assets/script_1003.bin \
+  $(BUILD_DIR)/assets/script_1004.bin \
+  $(BUILD_DIR)/assets/script_1005.bin \
+  $(BUILD_DIR)/assets/script_1006.bin \
+  $(BUILD_DIR)/assets/script_1007.bin \
+  $(BUILD_DIR)/assets/script_1008.bin \
+  $(BUILD_DIR)/assets/script_1009.bin \
+  $(BUILD_DIR)/assets/script_1010.bin \
+  $(BUILD_DIR)/assets/script_1011.bin \
+  $(BUILD_DIR)/assets/script_1012.bin \
+  $(BUILD_DIR)/assets/script_1013.bin \
+  $(BUILD_DIR)/assets/script_1014.bin \
+  $(BUILD_DIR)/assets/script_1015.bin \
+  $(BUILD_DIR)/assets/script_1016.bin \
+  $(BUILD_DIR)/assets/script_1017.bin \
+  $(BUILD_DIR)/assets/script_1018.bin \
+  $(BUILD_DIR)/assets/script_1019.bin \
+  $(BUILD_DIR)/assets/script_1020.bin \
+  $(BUILD_DIR)/assets/script_1021.bin \
+  $(BUILD_DIR)/assets/script_1022.bin \
+  $(BUILD_DIR)/assets/script_1023.bin \
+  $(BUILD_DIR)/assets/script_1024.bin \
+  $(BUILD_DIR)/assets/script_1025.bin \
+  $(BUILD_DIR)/assets/script_1026.bin \
+  $(BUILD_DIR)/assets/script_1027.bin \
+  $(BUILD_DIR)/assets/script_1028.bin \
+  $(BUILD_DIR)/assets/script_1029.bin \
+  $(BUILD_DIR)/assets/script_1030.bin \
+  $(BUILD_DIR)/assets/script_1031.bin \
+  $(BUILD_DIR)/assets/script_1032.bin \
+  $(BUILD_DIR)/assets/script_1033.bin \
+  $(BUILD_DIR)/assets/script_1034.bin \
+  $(BUILD_DIR)/assets/script_1035.bin \
+  $(BUILD_DIR)/assets/script_1036.bin \
+  $(BUILD_DIR)/assets/script_1037.bin \
+  $(BUILD_DIR)/assets/script_1038.bin \
+  $(BUILD_DIR)/assets/script_1039.bin \
+  $(BUILD_DIR)/assets/script_1040.bin \
+  $(BUILD_DIR)/assets/script_1041.bin \
+  $(BUILD_DIR)/assets/script_1042.bin \
+  $(BUILD_DIR)/assets/script_1043.bin \
+  $(BUILD_DIR)/assets/script_1044.bin \
+  $(BUILD_DIR)/assets/script_1045.bin \
+  $(BUILD_DIR)/assets/script_1046.bin \
+  $(BUILD_DIR)/assets/script_1047.bin \
+  $(BUILD_DIR)/assets/script_1048.bin \
+  $(BUILD_DIR)/assets/script_1049.bin \
+  $(BUILD_DIR)/assets/script_1050.bin \
+  $(BUILD_DIR)/assets/script_1051.bin \
+  $(BUILD_DIR)/assets/script_1052.bin \
+  $(BUILD_DIR)/assets/script_1053.bin \
+  $(BUILD_DIR)/assets/script_1054.bin \
+  $(BUILD_DIR)/assets/script_1055.bin \
+  $(BUILD_DIR)/assets/script_1056.bin \
+  $(BUILD_DIR)/assets/script_1057.bin \
+  $(BUILD_DIR)/assets/script_1058.bin \
+  $(BUILD_DIR)/assets/script_1059.bin \
+  $(BUILD_DIR)/assets/script_1060.bin \
+  $(BUILD_DIR)/assets/script_1061.bin \
+  $(BUILD_DIR)/assets/script_1062.bin \
+  $(BUILD_DIR)/assets/script_1063.bin \
+  $(BUILD_DIR)/assets/script_1064.bin \
+  $(BUILD_DIR)/assets/script_1065.bin \
+  $(BUILD_DIR)/assets/script_1066.bin \
+  $(BUILD_DIR)/assets/script_1067.bin \
+  $(BUILD_DIR)/assets/script_1068.bin \
+  $(BUILD_DIR)/assets/script_1069.bin \
+  $(BUILD_DIR)/assets/script_1070.bin \
+  $(BUILD_DIR)/assets/script_1071.bin \
+  $(BUILD_DIR)/assets/script_1072.bin \
+  $(BUILD_DIR)/assets/script_1073.bin \
+  $(BUILD_DIR)/assets/script_1074.bin \
+  $(BUILD_DIR)/assets/script_1075.bin \
+  $(BUILD_DIR)/assets/script_1076.bin \
+  $(BUILD_DIR)/assets/script_1077.bin \
+  $(BUILD_DIR)/assets/script_1078.bin \
+  $(BUILD_DIR)/assets/script_1079.bin \
+  $(BUILD_DIR)/assets/script_1080.bin \
+  $(BUILD_DIR)/assets/script_1081.bin \
+  $(BUILD_DIR)/assets/script_1082.bin \
+  $(BUILD_DIR)/assets/script_1083.bin \
+  $(BUILD_DIR)/assets/script_1084.bin \
+  $(BUILD_DIR)/assets/script_1085.bin \
+  $(BUILD_DIR)/assets/script_1086.bin \
+  $(BUILD_DIR)/assets/script_1087.bin \
+  $(BUILD_DIR)/assets/script_1088.bin \
+  $(BUILD_DIR)/assets/script_1089.bin \
+  $(BUILD_DIR)/assets/script_1090.bin \
+  $(BUILD_DIR)/assets/script_1091.bin \
+  $(BUILD_DIR)/assets/script_1092.bin \
+  $(BUILD_DIR)/assets/script_1093.bin \
+  $(BUILD_DIR)/assets/script_1094.bin \
+  $(BUILD_DIR)/assets/script_1095.bin \
+  $(BUILD_DIR)/assets/script_1096.bin \
+  $(BUILD_DIR)/assets/script_1097.bin \
+  $(BUILD_DIR)/assets/script_1098.bin \
+  $(BUILD_DIR)/assets/script_1099.bin \
+  $(BUILD_DIR)/assets/script_1100.bin \
+  $(BUILD_DIR)/assets/script_1101.bin \
+  $(BUILD_DIR)/assets/script_1102.bin \
+  $(BUILD_DIR)/assets/script_1103.bin \
+  $(BUILD_DIR)/assets/script_1104.bin \
+  $(BUILD_DIR)/assets/script_1105.bin \
+  $(BUILD_DIR)/assets/script_1106.bin \
+  $(BUILD_DIR)/assets/script_1107.bin \
+  $(BUILD_DIR)/assets/script_1108.bin \
+  $(BUILD_DIR)/assets/script_1109.bin \
+  $(BUILD_DIR)/assets/script_1110.bin \
+  $(BUILD_DIR)/assets/script_1111.bin \
+  $(BUILD_DIR)/assets/script_1112.bin \
+  $(BUILD_DIR)/assets/script_1113.bin \
+  $(BUILD_DIR)/assets/script_1114.bin \
+  $(BUILD_DIR)/assets/script_1115.bin \
+  $(BUILD_DIR)/assets/script_1116.bin \
+  $(BUILD_DIR)/assets/script_1117.bin \
+  $(BUILD_DIR)/assets/script_1118.bin \
+  $(BUILD_DIR)/assets/script_1119.bin \
+  $(BUILD_DIR)/assets/script_1120.bin \
+  $(BUILD_DIR)/assets/script_1121.bin \
+  $(BUILD_DIR)/assets/script_1122.bin \
+  $(BUILD_DIR)/assets/script_1123.bin \
+  $(BUILD_DIR)/assets/script_1124.bin \
+  $(BUILD_DIR)/assets/script_1125.bin \
+  $(BUILD_DIR)/assets/script_1126.bin \
+  $(BUILD_DIR)/assets/script_1127.bin \
+  $(BUILD_DIR)/assets/script_1128.bin \
+  $(BUILD_DIR)/assets/script_1129.bin \
+  $(BUILD_DIR)/assets/script_1130.bin \
+  $(BUILD_DIR)/assets/script_1131.bin \
+  $(BUILD_DIR)/assets/script_1132.bin \
+  $(BUILD_DIR)/assets/script_1133.bin \
+  $(BUILD_DIR)/assets/script_1134.bin \
+  $(BUILD_DIR)/assets/script_1135.bin \
+  $(BUILD_DIR)/assets/script_1136.bin \
+  $(BUILD_DIR)/assets/script_1137.bin \
+  $(BUILD_DIR)/assets/script_1138.bin \
+  $(BUILD_DIR)/assets/script_1139.bin \
+  $(BUILD_DIR)/assets/script_1140.bin \
+  $(BUILD_DIR)/assets/script_1141.bin \
+  $(BUILD_DIR)/assets/script_1142.bin \
+  $(BUILD_DIR)/assets/script_1143.bin \
+  $(BUILD_DIR)/assets/script_1144.bin \
+  $(BUILD_DIR)/assets/script_1145.bin \
+  $(BUILD_DIR)/assets/script_1146.bin \
+  $(BUILD_DIR)/assets/script_1147.bin \
+  $(BUILD_DIR)/assets/script_1148.bin \
+  $(BUILD_DIR)/assets/script_1149.bin \
+  $(BUILD_DIR)/assets/script_1150.bin \
+  $(BUILD_DIR)/assets/script_1151.bin \
+  $(BUILD_DIR)/assets/script_1152.bin \
+  $(BUILD_DIR)/assets/script_1153.bin \
+  $(BUILD_DIR)/assets/script_1154.bin \
+  $(BUILD_DIR)/assets/script_1155.bin \
+  $(BUILD_DIR)/assets/script_1156.bin \
+  $(BUILD_DIR)/assets/script_1157.bin \
+  $(BUILD_DIR)/assets/script_1158.bin \
+  $(BUILD_DIR)/assets/script_1159.bin \
+  $(BUILD_DIR)/assets/script_1160.bin \
+  $(BUILD_DIR)/assets/script_1161.bin \
+  $(BUILD_DIR)/assets/script_1162.bin \
+  $(BUILD_DIR)/assets/script_1163.bin \
+  $(BUILD_DIR)/assets/script_1164.bin \
+  $(BUILD_DIR)/assets/script_1165.bin \
+  $(BUILD_DIR)/assets/script_1166.bin \
+  $(BUILD_DIR)/assets/script_1167.bin \
+  $(BUILD_DIR)/assets/script_1168.bin \
+  $(BUILD_DIR)/assets/script_1169.bin \
+  $(BUILD_DIR)/assets/script_1170.bin \
+  $(BUILD_DIR)/assets/script_1171.bin \
+  $(BUILD_DIR)/assets/script_1172.bin \
+  $(BUILD_DIR)/assets/script_1173.bin \
+  $(BUILD_DIR)/assets/script_1174.bin \
+  $(BUILD_DIR)/assets/script_1175.bin \
+  $(BUILD_DIR)/assets/script_1176.bin \
+  $(BUILD_DIR)/assets/script_1177.bin \
+  $(BUILD_DIR)/assets/script_1178.bin \
+  $(BUILD_DIR)/assets/script_1179.bin \
+  $(BUILD_DIR)/assets/script_1180.bin \
+  $(BUILD_DIR)/assets/script_1181.bin \
+  $(BUILD_DIR)/assets/script_1182.bin \
+  $(BUILD_DIR)/assets/script_1183.bin \
+  $(BUILD_DIR)/assets/script_1184.bin \
+  $(BUILD_DIR)/assets/script_1185.bin \
+  $(BUILD_DIR)/assets/script_1186.bin \
+  $(BUILD_DIR)/assets/script_1187.bin \
+  $(BUILD_DIR)/assets/script_1188.bin \
+  $(BUILD_DIR)/assets/script_1189.bin \
+  $(BUILD_DIR)/assets/script_1190.bin \
+  $(BUILD_DIR)/assets/script_1191.bin \
+  $(BUILD_DIR)/assets/script_1192.bin \
+  $(BUILD_DIR)/assets/script_1193.bin \
+  $(BUILD_DIR)/assets/script_1194.bin \
+  $(BUILD_DIR)/assets/script_1195.bin \
+  $(BUILD_DIR)/assets/script_1196.bin \
+  $(BUILD_DIR)/assets/script_1197.bin \
+  $(BUILD_DIR)/assets/script_1198.bin \
+  $(BUILD_DIR)/assets/script_1199.bin \
+  $(BUILD_DIR)/assets/script_1200.bin \
+  $(BUILD_DIR)/assets/script_1201.bin \
+  $(BUILD_DIR)/assets/script_1202.bin \
+  $(BUILD_DIR)/assets/script_1203.bin \
+  $(BUILD_DIR)/assets/script_1204.bin \
+  $(BUILD_DIR)/assets/script_1205.bin \
+  $(BUILD_DIR)/assets/script_1206.bin \
+  $(BUILD_DIR)/assets/script_1207.bin \
+  $(BUILD_DIR)/assets/script_1208.bin \
+  $(BUILD_DIR)/assets/script_1209.bin \
+  $(BUILD_DIR)/assets/script_1210.bin \
+  $(BUILD_DIR)/assets/script_1211.bin \
+  $(BUILD_DIR)/assets/script_1212.bin \
+  $(BUILD_DIR)/assets/script_1213.bin \
+  $(BUILD_DIR)/assets/script_1214.bin \
+  $(BUILD_DIR)/assets/script_1215.bin \
+  $(BUILD_DIR)/assets/script_1216.bin \
+  $(BUILD_DIR)/assets/script_1217.bin \
+  $(BUILD_DIR)/assets/script_1218.bin \
+  $(BUILD_DIR)/assets/script_1219.bin \
+  $(BUILD_DIR)/assets/script_1220.bin \
+  $(BUILD_DIR)/assets/script_1221.bin \
+  $(BUILD_DIR)/assets/script_1222.bin \
+  $(BUILD_DIR)/assets/script_1223.bin \
+  $(BUILD_DIR)/assets/script_1224.bin \
+  $(BUILD_DIR)/assets/script_1225.bin \
+  $(BUILD_DIR)/assets/script_1226.bin \
+  $(BUILD_DIR)/assets/script_1227.bin \
+  $(BUILD_DIR)/assets/script_1228.bin \
+  $(BUILD_DIR)/assets/script_1229.bin \
+  $(BUILD_DIR)/assets/script_1230.bin \
+  $(BUILD_DIR)/assets/script_1231.bin \
+  $(BUILD_DIR)/assets/script_1232.bin \
+  $(BUILD_DIR)/assets/script_1233.bin \
+  $(BUILD_DIR)/assets/script_1234.bin \
+  $(BUILD_DIR)/assets/script_1235.bin \
+  $(BUILD_DIR)/assets/script_1236.bin \
+  $(BUILD_DIR)/assets/script_1237.bin \
+  $(BUILD_DIR)/assets/script_1238.bin \
+  $(BUILD_DIR)/assets/script_1239.bin \
+  $(BUILD_DIR)/assets/script_1240.bin \
+  $(BUILD_DIR)/assets/script_1241.bin \
+  $(BUILD_DIR)/assets/script_1242.bin \
+  $(BUILD_DIR)/assets/script_1243.bin \
+  $(BUILD_DIR)/assets/script_1244.bin \
+  $(BUILD_DIR)/assets/script_1245.bin \
+  $(BUILD_DIR)/assets/script_1246.bin \
+  $(BUILD_DIR)/assets/script_1247.bin \
+  $(BUILD_DIR)/assets/script_1248.bin \
+  $(BUILD_DIR)/assets/script_1249.bin \
+  $(BUILD_DIR)/assets/script_1250.bin \
+  $(BUILD_DIR)/assets/script_1251.bin \
+  $(BUILD_DIR)/assets/script_1252.bin \
+  $(BUILD_DIR)/assets/script_1253.bin \
+  $(BUILD_DIR)/assets/script_1254.bin \
+  $(BUILD_DIR)/assets/script_1255.bin \
+  $(BUILD_DIR)/assets/script_1256.bin \
+  $(BUILD_DIR)/assets/script_1257.bin \
+  $(BUILD_DIR)/assets/script_1258.bin \
+  $(BUILD_DIR)/assets/script_1259.bin \
+  $(BUILD_DIR)/assets/script_1260.bin \
+  $(BUILD_DIR)/assets/script_1261.bin \
+  $(BUILD_DIR)/assets/script_1262.bin \
+  $(BUILD_DIR)/assets/script_1263.bin \
+  $(BUILD_DIR)/assets/script_1264.bin \
+  $(BUILD_DIR)/assets/script_1265.bin \
+  $(BUILD_DIR)/assets/script_1266.bin \
+  $(BUILD_DIR)/assets/script_1267.bin \
+  $(BUILD_DIR)/assets/script_1268.bin \
+  $(BUILD_DIR)/assets/script_1269.bin \
+  $(BUILD_DIR)/assets/script_1270.bin \
+  $(BUILD_DIR)/assets/script_1271.bin \
+  $(BUILD_DIR)/assets/script_1272.bin \
+  $(BUILD_DIR)/assets/script_1273.bin \
+  $(BUILD_DIR)/assets/script_1274.bin \
+  $(BUILD_DIR)/assets/script_1275.bin \
+  $(BUILD_DIR)/assets/script_1276.bin \
+  $(BUILD_DIR)/assets/script_1277.bin \
+  $(BUILD_DIR)/assets/script_1278.bin \
+  $(BUILD_DIR)/assets/script_1279.bin \
+  $(BUILD_DIR)/assets/script_1280.bin \
+  $(BUILD_DIR)/assets/script_1281.bin \
+  $(BUILD_DIR)/assets/script_1282.bin \
+  $(BUILD_DIR)/assets/script_1283.bin \
+  $(BUILD_DIR)/assets/script_1284.bin \
+  $(BUILD_DIR)/assets/script_1285.bin \
+  $(BUILD_DIR)/assets/script_1286.bin \
+  $(BUILD_DIR)/assets/script_1287.bin \
+  $(BUILD_DIR)/assets/script_1288.bin \
+  $(BUILD_DIR)/assets/script_1289.bin \
+  $(BUILD_DIR)/assets/script_1290.bin \
+  $(BUILD_DIR)/assets/script_1291.bin \
+  $(BUILD_DIR)/assets/script_1292.bin \
+  $(BUILD_DIR)/assets/script_1293.bin \
+  $(BUILD_DIR)/assets/script_1294.bin \
+  $(BUILD_DIR)/assets/script_1295.bin \
+  $(BUILD_DIR)/assets/script_1296.bin \
+  $(BUILD_DIR)/assets/script_1297.bin \
+  $(BUILD_DIR)/assets/script_1298.bin \
+  $(BUILD_DIR)/assets/script_1299.bin \
+  $(BUILD_DIR)/assets/script_1300.bin \
+  $(BUILD_DIR)/assets/script_1301.bin \
+  $(BUILD_DIR)/assets/script_1302.bin \
+  $(BUILD_DIR)/assets/script_1303.bin \
+  $(BUILD_DIR)/assets/script_1304.bin \
+  $(BUILD_DIR)/assets/script_1305.bin \
+  $(BUILD_DIR)/assets/script_1306.bin \
+  $(BUILD_DIR)/assets/script_1307.bin \
+  $(BUILD_DIR)/assets/script_1308.bin \
+  $(BUILD_DIR)/assets/script_1309.bin \
+  $(BUILD_DIR)/assets/script_1310.bin \
+  $(BUILD_DIR)/assets/script_1311.bin \
+  $(BUILD_DIR)/assets/script_1312.bin \
+  $(BUILD_DIR)/assets/script_1313.bin \
+  $(BUILD_DIR)/assets/script_1314.bin \
+  $(BUILD_DIR)/assets/script_1315.bin \
+  $(BUILD_DIR)/assets/script_1316.bin \
+  $(BUILD_DIR)/assets/script_1317.bin \
+  $(BUILD_DIR)/assets/script_1318.bin \
+  $(BUILD_DIR)/assets/script_1319.bin \
+  $(BUILD_DIR)/assets/script_1320.bin \
+  $(BUILD_DIR)/assets/script_1321.bin \
+  $(BUILD_DIR)/assets/script_1322.bin \
+  $(BUILD_DIR)/assets/script_1323.bin \
+  $(BUILD_DIR)/assets/script_1324.bin \
+  $(BUILD_DIR)/assets/script_1325.bin \
+  $(BUILD_DIR)/assets/script_1326.bin \
+  $(BUILD_DIR)/assets/script_1327.bin \
+  $(BUILD_DIR)/assets/script_1328.bin
 
 $(BUILD_DIR)/assets/gUnk_0875A440.bin: \
     assets/gfx/fonts/clock.json \
@@ -2481,1337 +3810,6642 @@ $(BUILD_DIR)/assets/gUnk_0875822C.bin: \
 	@echo "ASSET $@"
 	@python3 tools/assets/stream_bank.py encode --json assets/gfx/streams/gunk_0875822c.json --out $@
 
-$(BUILD_DIR)/assets/gUnk_0813B288_scripts.bin: \
-    assets/text/script_bank.meta.json \
-    assets/text/scripts/script_0001.inc \
-    assets/text/scripts/script_0002.inc \
-    assets/text/scripts/script_0003.inc \
-    assets/text/scripts/script_0004.inc \
-    assets/text/scripts/script_0005.inc \
-    assets/text/scripts/script_0006.inc \
-    assets/text/scripts/script_0007.inc \
-    assets/text/scripts/script_0008.inc \
-    assets/text/scripts/script_0009.inc \
-    assets/text/scripts/script_0010.inc \
-    assets/text/scripts/script_0011.inc \
-    assets/text/scripts/script_0012.inc \
-    assets/text/scripts/script_0013.inc \
-    assets/text/scripts/script_0014.inc \
-    assets/text/scripts/script_0015.inc \
-    assets/text/scripts/script_0016.inc \
-    assets/text/scripts/script_0017.inc \
-    assets/text/scripts/script_0018.inc \
-    assets/text/scripts/script_0019.inc \
-    assets/text/scripts/script_0020.inc \
-    assets/text/scripts/script_0021.inc \
-    assets/text/scripts/script_0022.inc \
-    assets/text/scripts/script_0023.inc \
-    assets/text/scripts/script_0024.inc \
-    assets/text/scripts/script_0025.inc \
-    assets/text/scripts/script_0026.inc \
-    assets/text/scripts/script_0027.inc \
-    assets/text/scripts/script_0028.inc \
-    assets/text/scripts/script_0029.inc \
-    assets/text/scripts/script_0030.inc \
-    assets/text/scripts/script_0031.inc \
-    assets/text/scripts/script_0032.inc \
-    assets/text/scripts/script_0033.inc \
-    assets/text/scripts/script_0034.inc \
-    assets/text/scripts/script_0035.inc \
-    assets/text/scripts/script_0036.inc \
-    assets/text/scripts/script_0037.inc \
-    assets/text/scripts/script_0038.inc \
-    assets/text/scripts/script_0039.inc \
-    assets/text/scripts/script_0040.inc \
-    assets/text/scripts/script_0041.inc \
-    assets/text/scripts/script_0042.inc \
-    assets/text/scripts/script_0043.inc \
-    assets/text/scripts/script_0044.inc \
-    assets/text/scripts/script_0045.inc \
-    assets/text/scripts/script_0046.inc \
-    assets/text/scripts/script_0047.inc \
-    assets/text/scripts/script_0048.inc \
-    assets/text/scripts/script_0049.inc \
-    assets/text/scripts/script_0050.inc \
-    assets/text/scripts/script_0051.inc \
-    assets/text/scripts/script_0052.inc \
-    assets/text/scripts/script_0053.inc \
-    assets/text/scripts/script_0054.inc \
-    assets/text/scripts/script_0055.inc \
-    assets/text/scripts/script_0056.inc \
-    assets/text/scripts/script_0057.inc \
-    assets/text/scripts/script_0058.inc \
-    assets/text/scripts/script_0059.inc \
-    assets/text/scripts/script_0060.inc \
-    assets/text/scripts/script_0061.inc \
-    assets/text/scripts/script_0062.inc \
-    assets/text/scripts/script_0063.inc \
-    assets/text/scripts/script_0064.inc \
-    assets/text/scripts/script_0065.inc \
-    assets/text/scripts/script_0066.inc \
-    assets/text/scripts/script_0067.inc \
-    assets/text/scripts/script_0068.inc \
-    assets/text/scripts/script_0069.inc \
-    assets/text/scripts/script_0070.inc \
-    assets/text/scripts/script_0071.inc \
-    assets/text/scripts/script_0072.inc \
-    assets/text/scripts/script_0073.inc \
-    assets/text/scripts/script_0074.inc \
-    assets/text/scripts/script_0075.inc \
-    assets/text/scripts/script_0076.inc \
-    assets/text/scripts/script_0077.inc \
-    assets/text/scripts/script_0078.inc \
-    assets/text/scripts/script_0079.inc \
-    assets/text/scripts/script_0080.inc \
-    assets/text/scripts/script_0081.inc \
-    assets/text/scripts/script_0082.inc \
-    assets/text/scripts/script_0083.inc \
-    assets/text/scripts/script_0084.inc \
-    assets/text/scripts/script_0085.inc \
-    assets/text/scripts/script_0086.inc \
-    assets/text/scripts/script_0087.inc \
-    assets/text/scripts/script_0088.inc \
-    assets/text/scripts/script_0089.inc \
-    assets/text/scripts/script_0090.inc \
-    assets/text/scripts/script_0091.inc \
-    assets/text/scripts/script_0092.inc \
-    assets/text/scripts/script_0093.inc \
-    assets/text/scripts/script_0094.inc \
-    assets/text/scripts/script_0095.inc \
-    assets/text/scripts/script_0096.inc \
-    assets/text/scripts/script_0097.inc \
-    assets/text/scripts/script_0098.inc \
-    assets/text/scripts/script_0099.inc \
-    assets/text/scripts/script_0100.inc \
-    assets/text/scripts/script_0101.inc \
-    assets/text/scripts/script_0102.inc \
-    assets/text/scripts/script_0103.inc \
-    assets/text/scripts/script_0104.inc \
-    assets/text/scripts/script_0105.inc \
-    assets/text/scripts/script_0106.inc \
-    assets/text/scripts/script_0107.inc \
-    assets/text/scripts/script_0108.inc \
-    assets/text/scripts/script_0109.inc \
-    assets/text/scripts/script_0110.inc \
-    assets/text/scripts/script_0111.inc \
-    assets/text/scripts/script_0112.inc \
-    assets/text/scripts/script_0113.inc \
-    assets/text/scripts/script_0114.inc \
-    assets/text/scripts/script_0115.inc \
-    assets/text/scripts/script_0116.inc \
-    assets/text/scripts/script_0117.inc \
-    assets/text/scripts/script_0118.inc \
-    assets/text/scripts/script_0119.inc \
-    assets/text/scripts/script_0120.inc \
-    assets/text/scripts/script_0121.inc \
-    assets/text/scripts/script_0122.inc \
-    assets/text/scripts/script_0123.inc \
-    assets/text/scripts/script_0124.inc \
-    assets/text/scripts/script_0125.inc \
-    assets/text/scripts/script_0126.inc \
-    assets/text/scripts/script_0127.inc \
-    assets/text/scripts/script_0128.inc \
-    assets/text/scripts/script_0129.inc \
-    assets/text/scripts/script_0130.inc \
-    assets/text/scripts/script_0131.inc \
-    assets/text/scripts/script_0132.inc \
-    assets/text/scripts/script_0133.inc \
-    assets/text/scripts/script_0134.inc \
-    assets/text/scripts/script_0135.inc \
-    assets/text/scripts/script_0136.inc \
-    assets/text/scripts/script_0137.inc \
-    assets/text/scripts/script_0138.inc \
-    assets/text/scripts/script_0139.inc \
-    assets/text/scripts/script_0140.inc \
-    assets/text/scripts/script_0141.inc \
-    assets/text/scripts/script_0142.inc \
-    assets/text/scripts/script_0143.inc \
-    assets/text/scripts/script_0144.inc \
-    assets/text/scripts/script_0145.inc \
-    assets/text/scripts/script_0146.inc \
-    assets/text/scripts/script_0147.inc \
-    assets/text/scripts/script_0148.inc \
-    assets/text/scripts/script_0149.inc \
-    assets/text/scripts/script_0150.inc \
-    assets/text/scripts/script_0151.inc \
-    assets/text/scripts/script_0152.inc \
-    assets/text/scripts/script_0153.inc \
-    assets/text/scripts/script_0154.inc \
-    assets/text/scripts/script_0155.inc \
-    assets/text/scripts/script_0156.inc \
-    assets/text/scripts/script_0157.inc \
-    assets/text/scripts/script_0158.inc \
-    assets/text/scripts/script_0159.inc \
-    assets/text/scripts/script_0160.inc \
-    assets/text/scripts/script_0161.inc \
-    assets/text/scripts/script_0162.inc \
-    assets/text/scripts/script_0163.inc \
-    assets/text/scripts/script_0164.inc \
-    assets/text/scripts/script_0165.inc \
-    assets/text/scripts/script_0166.inc \
-    assets/text/scripts/script_0167.inc \
-    assets/text/scripts/script_0168.inc \
-    assets/text/scripts/script_0169.inc \
-    assets/text/scripts/script_0170.inc \
-    assets/text/scripts/script_0171.inc \
-    assets/text/scripts/script_0172.inc \
-    assets/text/scripts/script_0173.inc \
-    assets/text/scripts/script_0174.inc \
-    assets/text/scripts/script_0175.inc \
-    assets/text/scripts/script_0176.inc \
-    assets/text/scripts/script_0177.inc \
-    assets/text/scripts/script_0178.inc \
-    assets/text/scripts/script_0179.inc \
-    assets/text/scripts/script_0180.inc \
-    assets/text/scripts/script_0181.inc \
-    assets/text/scripts/script_0182.inc \
-    assets/text/scripts/script_0183.inc \
-    assets/text/scripts/script_0184.inc \
-    assets/text/scripts/script_0185.inc \
-    assets/text/scripts/script_0186.inc \
-    assets/text/scripts/script_0187.inc \
-    assets/text/scripts/script_0188.inc \
-    assets/text/scripts/script_0189.inc \
-    assets/text/scripts/script_0190.inc \
-    assets/text/scripts/script_0191.inc \
-    assets/text/scripts/script_0192.inc \
-    assets/text/scripts/script_0193.inc \
-    assets/text/scripts/script_0194.inc \
-    assets/text/scripts/script_0195.inc \
-    assets/text/scripts/script_0196.inc \
-    assets/text/scripts/script_0197.inc \
-    assets/text/scripts/script_0198.inc \
-    assets/text/scripts/script_0199.inc \
-    assets/text/scripts/script_0200.inc \
-    assets/text/scripts/script_0201.inc \
-    assets/text/scripts/script_0202.inc \
-    assets/text/scripts/script_0203.inc \
-    assets/text/scripts/script_0204.inc \
-    assets/text/scripts/script_0205.inc \
-    assets/text/scripts/script_0206.inc \
-    assets/text/scripts/script_0207.inc \
-    assets/text/scripts/script_0208.inc \
-    assets/text/scripts/script_0209.inc \
-    assets/text/scripts/script_0210.inc \
-    assets/text/scripts/script_0211.inc \
-    assets/text/scripts/script_0212.inc \
-    assets/text/scripts/script_0213.inc \
-    assets/text/scripts/script_0214.inc \
-    assets/text/scripts/script_0215.inc \
-    assets/text/scripts/script_0216.inc \
-    assets/text/scripts/script_0217.inc \
-    assets/text/scripts/script_0218.inc \
-    assets/text/scripts/script_0219.inc \
-    assets/text/scripts/script_0220.inc \
-    assets/text/scripts/script_0221.inc \
-    assets/text/scripts/script_0222.inc \
-    assets/text/scripts/script_0223.inc \
-    assets/text/scripts/script_0224.inc \
-    assets/text/scripts/script_0225.inc \
-    assets/text/scripts/script_0226.inc \
-    assets/text/scripts/script_0227.inc \
-    assets/text/scripts/script_0228.inc \
-    assets/text/scripts/script_0229.inc \
-    assets/text/scripts/script_0230.inc \
-    assets/text/scripts/script_0231.inc \
-    assets/text/scripts/script_0232.inc \
-    assets/text/scripts/script_0233.inc \
-    assets/text/scripts/script_0234.inc \
-    assets/text/scripts/script_0235.inc \
-    assets/text/scripts/script_0236.inc \
-    assets/text/scripts/script_0237.inc \
-    assets/text/scripts/script_0238.inc \
-    assets/text/scripts/script_0239.inc \
-    assets/text/scripts/script_0240.inc \
-    assets/text/scripts/script_0241.inc \
-    assets/text/scripts/script_0242.inc \
-    assets/text/scripts/script_0243.inc \
-    assets/text/scripts/script_0244.inc \
-    assets/text/scripts/script_0245.inc \
-    assets/text/scripts/script_0246.inc \
-    assets/text/scripts/script_0247.inc \
-    assets/text/scripts/script_0248.inc \
-    assets/text/scripts/script_0249.inc \
-    assets/text/scripts/script_0250.inc \
-    assets/text/scripts/script_0251.inc \
-    assets/text/scripts/script_0252.inc \
-    assets/text/scripts/script_0253.inc \
-    assets/text/scripts/script_0254.inc \
-    assets/text/scripts/script_0255.inc \
-    assets/text/scripts/script_0256.inc \
-    assets/text/scripts/script_0257.inc \
-    assets/text/scripts/script_0258.inc \
-    assets/text/scripts/script_0259.inc \
-    assets/text/scripts/script_0260.inc \
-    assets/text/scripts/script_0261.inc \
-    assets/text/scripts/script_0262.inc \
-    assets/text/scripts/script_0263.inc \
-    assets/text/scripts/script_0264.inc \
-    assets/text/scripts/script_0265.inc \
-    assets/text/scripts/script_0266.inc \
-    assets/text/scripts/script_0267.inc \
-    assets/text/scripts/script_0268.inc \
-    assets/text/scripts/script_0269.inc \
-    assets/text/scripts/script_0270.inc \
-    assets/text/scripts/script_0271.inc \
-    assets/text/scripts/script_0272.inc \
-    assets/text/scripts/script_0273.inc \
-    assets/text/scripts/script_0274.inc \
-    assets/text/scripts/script_0275.inc \
-    assets/text/scripts/script_0276.inc \
-    assets/text/scripts/script_0277.inc \
-    assets/text/scripts/script_0278.inc \
-    assets/text/scripts/script_0279.inc \
-    assets/text/scripts/script_0280.inc \
-    assets/text/scripts/script_0281.inc \
-    assets/text/scripts/script_0282.inc \
-    assets/text/scripts/script_0283.inc \
-    assets/text/scripts/script_0284.inc \
-    assets/text/scripts/script_0285.inc \
-    assets/text/scripts/script_0286.inc \
-    assets/text/scripts/script_0287.inc \
-    assets/text/scripts/script_0288.inc \
-    assets/text/scripts/script_0289.inc \
-    assets/text/scripts/script_0290.inc \
-    assets/text/scripts/script_0291.inc \
-    assets/text/scripts/script_0292.inc \
-    assets/text/scripts/script_0293.inc \
-    assets/text/scripts/script_0294.inc \
-    assets/text/scripts/script_0295.inc \
-    assets/text/scripts/script_0296.inc \
-    assets/text/scripts/script_0297.inc \
-    assets/text/scripts/script_0298.inc \
-    assets/text/scripts/script_0299.inc \
-    assets/text/scripts/script_0300.inc \
-    assets/text/scripts/script_0301.inc \
-    assets/text/scripts/script_0302.inc \
-    assets/text/scripts/script_0303.inc \
-    assets/text/scripts/script_0304.inc \
-    assets/text/scripts/script_0305.inc \
-    assets/text/scripts/script_0306.inc \
-    assets/text/scripts/script_0307.inc \
-    assets/text/scripts/script_0308.inc \
-    assets/text/scripts/script_0309.inc \
-    assets/text/scripts/script_0310.inc \
-    assets/text/scripts/script_0311.inc \
-    assets/text/scripts/script_0312.inc \
-    assets/text/scripts/script_0313.inc \
-    assets/text/scripts/script_0314.inc \
-    assets/text/scripts/script_0315.inc \
-    assets/text/scripts/script_0316.inc \
-    assets/text/scripts/script_0317.inc \
-    assets/text/scripts/script_0318.inc \
-    assets/text/scripts/script_0319.inc \
-    assets/text/scripts/script_0320.inc \
-    assets/text/scripts/script_0321.inc \
-    assets/text/scripts/script_0322.inc \
-    assets/text/scripts/script_0323.inc \
-    assets/text/scripts/script_0324.inc \
-    assets/text/scripts/script_0325.inc \
-    assets/text/scripts/script_0326.inc \
-    assets/text/scripts/script_0327.inc \
-    assets/text/scripts/script_0328.inc \
-    assets/text/scripts/script_0329.inc \
-    assets/text/scripts/script_0330.inc \
-    assets/text/scripts/script_0331.inc \
-    assets/text/scripts/script_0332.inc \
-    assets/text/scripts/script_0333.inc \
-    assets/text/scripts/script_0334.inc \
-    assets/text/scripts/script_0335.inc \
-    assets/text/scripts/script_0336.inc \
-    assets/text/scripts/script_0337.inc \
-    assets/text/scripts/script_0338.inc \
-    assets/text/scripts/script_0339.inc \
-    assets/text/scripts/script_0340.inc \
-    assets/text/scripts/script_0341.inc \
-    assets/text/scripts/script_0342.inc \
-    assets/text/scripts/script_0343.inc \
-    assets/text/scripts/script_0344.inc \
-    assets/text/scripts/script_0345.inc \
-    assets/text/scripts/script_0346.inc \
-    assets/text/scripts/script_0347.inc \
-    assets/text/scripts/script_0348.inc \
-    assets/text/scripts/script_0349.inc \
-    assets/text/scripts/script_0350.inc \
-    assets/text/scripts/script_0351.inc \
-    assets/text/scripts/script_0352.inc \
-    assets/text/scripts/script_0353.inc \
-    assets/text/scripts/script_0354.inc \
-    assets/text/scripts/script_0355.inc \
-    assets/text/scripts/script_0356.inc \
-    assets/text/scripts/script_0357.inc \
-    assets/text/scripts/script_0358.inc \
-    assets/text/scripts/script_0359.inc \
-    assets/text/scripts/script_0360.inc \
-    assets/text/scripts/script_0361.inc \
-    assets/text/scripts/script_0362.inc \
-    assets/text/scripts/script_0363.inc \
-    assets/text/scripts/script_0364.inc \
-    assets/text/scripts/script_0365.inc \
-    assets/text/scripts/script_0366.inc \
-    assets/text/scripts/script_0367.inc \
-    assets/text/scripts/script_0368.inc \
-    assets/text/scripts/script_0369.inc \
-    assets/text/scripts/script_0370.inc \
-    assets/text/scripts/script_0371.inc \
-    assets/text/scripts/script_0372.inc \
-    assets/text/scripts/script_0373.inc \
-    assets/text/scripts/script_0374.inc \
-    assets/text/scripts/script_0375.inc \
-    assets/text/scripts/script_0376.inc \
-    assets/text/scripts/script_0377.inc \
-    assets/text/scripts/script_0378.inc \
-    assets/text/scripts/script_0379.inc \
-    assets/text/scripts/script_0380.inc \
-    assets/text/scripts/script_0381.inc \
-    assets/text/scripts/script_0382.inc \
-    assets/text/scripts/script_0383.inc \
-    assets/text/scripts/script_0384.inc \
-    assets/text/scripts/script_0385.inc \
-    assets/text/scripts/script_0386.inc \
-    assets/text/scripts/script_0387.inc \
-    assets/text/scripts/script_0388.inc \
-    assets/text/scripts/script_0389.inc \
-    assets/text/scripts/script_0390.inc \
-    assets/text/scripts/script_0391.inc \
-    assets/text/scripts/script_0392.inc \
-    assets/text/scripts/script_0393.inc \
-    assets/text/scripts/script_0394.inc \
-    assets/text/scripts/script_0395.inc \
-    assets/text/scripts/script_0396.inc \
-    assets/text/scripts/script_0397.inc \
-    assets/text/scripts/script_0398.inc \
-    assets/text/scripts/script_0399.inc \
-    assets/text/scripts/script_0400.inc \
-    assets/text/scripts/script_0401.inc \
-    assets/text/scripts/script_0402.inc \
-    assets/text/scripts/script_0403.inc \
-    assets/text/scripts/script_0404.inc \
-    assets/text/scripts/script_0405.inc \
-    assets/text/scripts/script_0406.inc \
-    assets/text/scripts/script_0407.inc \
-    assets/text/scripts/script_0408.inc \
-    assets/text/scripts/script_0409.inc \
-    assets/text/scripts/script_0410.inc \
-    assets/text/scripts/script_0411.inc \
-    assets/text/scripts/script_0412.inc \
-    assets/text/scripts/script_0413.inc \
-    assets/text/scripts/script_0414.inc \
-    assets/text/scripts/script_0415.inc \
-    assets/text/scripts/script_0416.inc \
-    assets/text/scripts/script_0417.inc \
-    assets/text/scripts/script_0418.inc \
-    assets/text/scripts/script_0419.inc \
-    assets/text/scripts/script_0420.inc \
-    assets/text/scripts/script_0421.inc \
-    assets/text/scripts/script_0422.inc \
-    assets/text/scripts/script_0423.inc \
-    assets/text/scripts/script_0424.inc \
-    assets/text/scripts/script_0425.inc \
-    assets/text/scripts/script_0426.inc \
-    assets/text/scripts/script_0427.inc \
-    assets/text/scripts/script_0428.inc \
-    assets/text/scripts/script_0429.inc \
-    assets/text/scripts/script_0430.inc \
-    assets/text/scripts/script_0431.inc \
-    assets/text/scripts/script_0432.inc \
-    assets/text/scripts/script_0433.inc \
-    assets/text/scripts/script_0434.inc \
-    assets/text/scripts/script_0435.inc \
-    assets/text/scripts/script_0436.inc \
-    assets/text/scripts/script_0437.inc \
-    assets/text/scripts/script_0438.inc \
-    assets/text/scripts/script_0439.inc \
-    assets/text/scripts/script_0440.inc \
-    assets/text/scripts/script_0441.inc \
-    assets/text/scripts/script_0442.inc \
-    assets/text/scripts/script_0443.inc \
-    assets/text/scripts/script_0444.inc \
-    assets/text/scripts/script_0445.inc \
-    assets/text/scripts/script_0446.inc \
-    assets/text/scripts/script_0447.inc \
-    assets/text/scripts/script_0448.inc \
-    assets/text/scripts/script_0449.inc \
-    assets/text/scripts/script_0450.inc \
-    assets/text/scripts/script_0451.inc \
-    assets/text/scripts/script_0452.inc \
-    assets/text/scripts/script_0453.inc \
-    assets/text/scripts/script_0454.inc \
-    assets/text/scripts/script_0455.inc \
-    assets/text/scripts/script_0456.inc \
-    assets/text/scripts/script_0457.inc \
-    assets/text/scripts/script_0458.inc \
-    assets/text/scripts/script_0459.inc \
-    assets/text/scripts/script_0460.inc \
-    assets/text/scripts/script_0461.inc \
-    assets/text/scripts/script_0462.inc \
-    assets/text/scripts/script_0463.inc \
-    assets/text/scripts/script_0464.inc \
-    assets/text/scripts/script_0465.inc \
-    assets/text/scripts/script_0466.inc \
-    assets/text/scripts/script_0467.inc \
-    assets/text/scripts/script_0468.inc \
-    assets/text/scripts/script_0469.inc \
-    assets/text/scripts/script_0470.inc \
-    assets/text/scripts/script_0471.inc \
-    assets/text/scripts/script_0472.inc \
-    assets/text/scripts/script_0473.inc \
-    assets/text/scripts/script_0474.inc \
-    assets/text/scripts/script_0475.inc \
-    assets/text/scripts/script_0476.inc \
-    assets/text/scripts/script_0477.inc \
-    assets/text/scripts/script_0478.inc \
-    assets/text/scripts/script_0479.inc \
-    assets/text/scripts/script_0480.inc \
-    assets/text/scripts/script_0481.inc \
-    assets/text/scripts/script_0482.inc \
-    assets/text/scripts/script_0483.inc \
-    assets/text/scripts/script_0484.inc \
-    assets/text/scripts/script_0485.inc \
-    assets/text/scripts/script_0486.inc \
-    assets/text/scripts/script_0487.inc \
-    assets/text/scripts/script_0488.inc \
-    assets/text/scripts/script_0489.inc \
-    assets/text/scripts/script_0490.inc \
-    assets/text/scripts/script_0491.inc \
-    assets/text/scripts/script_0492.inc \
-    assets/text/scripts/script_0493.inc \
-    assets/text/scripts/script_0494.inc \
-    assets/text/scripts/script_0495.inc \
-    assets/text/scripts/script_0496.inc \
-    assets/text/scripts/script_0497.inc \
-    assets/text/scripts/script_0498.inc \
-    assets/text/scripts/script_0499.inc \
-    assets/text/scripts/script_0500.inc \
-    assets/text/scripts/script_0501.inc \
-    assets/text/scripts/script_0502.inc \
-    assets/text/scripts/script_0503.inc \
-    assets/text/scripts/script_0504.inc \
-    assets/text/scripts/script_0505.inc \
-    assets/text/scripts/script_0506.inc \
-    assets/text/scripts/script_0507.inc \
-    assets/text/scripts/script_0508.inc \
-    assets/text/scripts/script_0509.inc \
-    assets/text/scripts/script_0510.inc \
-    assets/text/scripts/script_0511.inc \
-    assets/text/scripts/script_0512.inc \
-    assets/text/scripts/script_0513.inc \
-    assets/text/scripts/script_0514.inc \
-    assets/text/scripts/script_0515.inc \
-    assets/text/scripts/script_0516.inc \
-    assets/text/scripts/script_0517.inc \
-    assets/text/scripts/script_0518.inc \
-    assets/text/scripts/script_0519.inc \
-    assets/text/scripts/script_0520.inc \
-    assets/text/scripts/script_0521.inc \
-    assets/text/scripts/script_0522.inc \
-    assets/text/scripts/script_0523.inc \
-    assets/text/scripts/script_0524.inc \
-    assets/text/scripts/script_0525.inc \
-    assets/text/scripts/script_0526.inc \
-    assets/text/scripts/script_0527.inc \
-    assets/text/scripts/script_0528.inc \
-    assets/text/scripts/script_0529.inc \
-    assets/text/scripts/script_0530.inc \
-    assets/text/scripts/script_0531.inc \
-    assets/text/scripts/script_0532.inc \
-    assets/text/scripts/script_0533.inc \
-    assets/text/scripts/script_0534.inc \
-    assets/text/scripts/script_0535.inc \
-    assets/text/scripts/script_0536.inc \
-    assets/text/scripts/script_0537.inc \
-    assets/text/scripts/script_0538.inc \
-    assets/text/scripts/script_0539.inc \
-    assets/text/scripts/script_0540.inc \
-    assets/text/scripts/script_0541.inc \
-    assets/text/scripts/script_0542.inc \
-    assets/text/scripts/script_0543.inc \
-    assets/text/scripts/script_0544.inc \
-    assets/text/scripts/script_0545.inc \
-    assets/text/scripts/script_0546.inc \
-    assets/text/scripts/script_0547.inc \
-    assets/text/scripts/script_0548.inc \
-    assets/text/scripts/script_0549.inc \
-    assets/text/scripts/script_0550.inc \
-    assets/text/scripts/script_0551.inc \
-    assets/text/scripts/script_0552.inc \
-    assets/text/scripts/script_0553.inc \
-    assets/text/scripts/script_0554.inc \
-    assets/text/scripts/script_0555.inc \
-    assets/text/scripts/script_0556.inc \
-    assets/text/scripts/script_0557.inc \
-    assets/text/scripts/script_0558.inc \
-    assets/text/scripts/script_0559.inc \
-    assets/text/scripts/script_0560.inc \
-    assets/text/scripts/script_0561.inc \
-    assets/text/scripts/script_0562.inc \
-    assets/text/scripts/script_0563.inc \
-    assets/text/scripts/script_0564.inc \
-    assets/text/scripts/script_0565.inc \
-    assets/text/scripts/script_0566.inc \
-    assets/text/scripts/script_0567.inc \
-    assets/text/scripts/script_0568.inc \
-    assets/text/scripts/script_0569.inc \
-    assets/text/scripts/script_0570.inc \
-    assets/text/scripts/script_0571.inc \
-    assets/text/scripts/script_0572.inc \
-    assets/text/scripts/script_0573.inc \
-    assets/text/scripts/script_0574.inc \
-    assets/text/scripts/script_0575.inc \
-    assets/text/scripts/script_0576.inc \
-    assets/text/scripts/script_0577.inc \
-    assets/text/scripts/script_0578.inc \
-    assets/text/scripts/script_0579.inc \
-    assets/text/scripts/script_0580.inc \
-    assets/text/scripts/script_0581.inc \
-    assets/text/scripts/script_0582.inc \
-    assets/text/scripts/script_0583.inc \
-    assets/text/scripts/script_0584.inc \
-    assets/text/scripts/script_0585.inc \
-    assets/text/scripts/script_0586.inc \
-    assets/text/scripts/script_0587.inc \
-    assets/text/scripts/script_0588.inc \
-    assets/text/scripts/script_0589.inc \
-    assets/text/scripts/script_0590.inc \
-    assets/text/scripts/script_0591.inc \
-    assets/text/scripts/script_0592.inc \
-    assets/text/scripts/script_0593.inc \
-    assets/text/scripts/script_0594.inc \
-    assets/text/scripts/script_0595.inc \
-    assets/text/scripts/script_0596.inc \
-    assets/text/scripts/script_0597.inc \
-    assets/text/scripts/script_0598.inc \
-    assets/text/scripts/script_0599.inc \
-    assets/text/scripts/script_0600.inc \
-    assets/text/scripts/script_0601.inc \
-    assets/text/scripts/script_0602.inc \
-    assets/text/scripts/script_0603.inc \
-    assets/text/scripts/script_0604.inc \
-    assets/text/scripts/script_0605.inc \
-    assets/text/scripts/script_0606.inc \
-    assets/text/scripts/script_0607.inc \
-    assets/text/scripts/script_0608.inc \
-    assets/text/scripts/script_0609.inc \
-    assets/text/scripts/script_0610.inc \
-    assets/text/scripts/script_0611.inc \
-    assets/text/scripts/script_0612.inc \
-    assets/text/scripts/script_0613.inc \
-    assets/text/scripts/script_0614.inc \
-    assets/text/scripts/script_0615.inc \
-    assets/text/scripts/script_0616.inc \
-    assets/text/scripts/script_0617.inc \
-    assets/text/scripts/script_0618.inc \
-    assets/text/scripts/script_0619.inc \
-    assets/text/scripts/script_0620.inc \
-    assets/text/scripts/script_0621.inc \
-    assets/text/scripts/script_0622.inc \
-    assets/text/scripts/script_0623.inc \
-    assets/text/scripts/script_0624.inc \
-    assets/text/scripts/script_0625.inc \
-    assets/text/scripts/script_0626.inc \
-    assets/text/scripts/script_0627.inc \
-    assets/text/scripts/script_0628.inc \
-    assets/text/scripts/script_0629.inc \
-    assets/text/scripts/script_0630.inc \
-    assets/text/scripts/script_0631.inc \
-    assets/text/scripts/script_0632.inc \
-    assets/text/scripts/script_0633.inc \
-    assets/text/scripts/script_0634.inc \
-    assets/text/scripts/script_0635.inc \
-    assets/text/scripts/script_0636.inc \
-    assets/text/scripts/script_0637.inc \
-    assets/text/scripts/script_0638.inc \
-    assets/text/scripts/script_0639.inc \
-    assets/text/scripts/script_0640.inc \
-    assets/text/scripts/script_0641.inc \
-    assets/text/scripts/script_0642.inc \
-    assets/text/scripts/script_0643.inc \
-    assets/text/scripts/script_0644.inc \
-    assets/text/scripts/script_0645.inc \
-    assets/text/scripts/script_0646.inc \
-    assets/text/scripts/script_0647.inc \
-    assets/text/scripts/script_0648.inc \
-    assets/text/scripts/script_0649.inc \
-    assets/text/scripts/script_0650.inc \
-    assets/text/scripts/script_0651.inc \
-    assets/text/scripts/script_0652.inc \
-    assets/text/scripts/script_0653.inc \
-    assets/text/scripts/script_0654.inc \
-    assets/text/scripts/script_0655.inc \
-    assets/text/scripts/script_0656.inc \
-    assets/text/scripts/script_0657.inc \
-    assets/text/scripts/script_0658.inc \
-    assets/text/scripts/script_0659.inc \
-    assets/text/scripts/script_0660.inc \
-    assets/text/scripts/script_0661.inc \
-    assets/text/scripts/script_0662.inc \
-    assets/text/scripts/script_0663.inc \
-    assets/text/scripts/script_0664.inc \
-    assets/text/scripts/script_0665.inc \
-    assets/text/scripts/script_0666.inc \
-    assets/text/scripts/script_0667.inc \
-    assets/text/scripts/script_0668.inc \
-    assets/text/scripts/script_0669.inc \
-    assets/text/scripts/script_0670.inc \
-    assets/text/scripts/script_0671.inc \
-    assets/text/scripts/script_0672.inc \
-    assets/text/scripts/script_0673.inc \
-    assets/text/scripts/script_0674.inc \
-    assets/text/scripts/script_0675.inc \
-    assets/text/scripts/script_0676.inc \
-    assets/text/scripts/script_0677.inc \
-    assets/text/scripts/script_0678.inc \
-    assets/text/scripts/script_0679.inc \
-    assets/text/scripts/script_0680.inc \
-    assets/text/scripts/script_0681.inc \
-    assets/text/scripts/script_0682.inc \
-    assets/text/scripts/script_0683.inc \
-    assets/text/scripts/script_0684.inc \
-    assets/text/scripts/script_0685.inc \
-    assets/text/scripts/script_0686.inc \
-    assets/text/scripts/script_0687.inc \
-    assets/text/scripts/script_0688.inc \
-    assets/text/scripts/script_0689.inc \
-    assets/text/scripts/script_0690.inc \
-    assets/text/scripts/script_0691.inc \
-    assets/text/scripts/script_0692.inc \
-    assets/text/scripts/script_0693.inc \
-    assets/text/scripts/script_0694.inc \
-    assets/text/scripts/script_0695.inc \
-    assets/text/scripts/script_0696.inc \
-    assets/text/scripts/script_0697.inc \
-    assets/text/scripts/script_0698.inc \
-    assets/text/scripts/script_0699.inc \
-    assets/text/scripts/script_0700.inc \
-    assets/text/scripts/script_0701.inc \
-    assets/text/scripts/script_0702.inc \
-    assets/text/scripts/script_0703.inc \
-    assets/text/scripts/script_0704.inc \
-    assets/text/scripts/script_0705.inc \
-    assets/text/scripts/script_0706.inc \
-    assets/text/scripts/script_0707.inc \
-    assets/text/scripts/script_0708.inc \
-    assets/text/scripts/script_0709.inc \
-    assets/text/scripts/script_0710.inc \
-    assets/text/scripts/script_0711.inc \
-    assets/text/scripts/script_0712.inc \
-    assets/text/scripts/script_0713.inc \
-    assets/text/scripts/script_0714.inc \
-    assets/text/scripts/script_0715.inc \
-    assets/text/scripts/script_0716.inc \
-    assets/text/scripts/script_0717.inc \
-    assets/text/scripts/script_0718.inc \
-    assets/text/scripts/script_0719.inc \
-    assets/text/scripts/script_0720.inc \
-    assets/text/scripts/script_0721.inc \
-    assets/text/scripts/script_0722.inc \
-    assets/text/scripts/script_0723.inc \
-    assets/text/scripts/script_0724.inc \
-    assets/text/scripts/script_0725.inc \
-    assets/text/scripts/script_0726.inc \
-    assets/text/scripts/script_0727.inc \
-    assets/text/scripts/script_0728.inc \
-    assets/text/scripts/script_0729.inc \
-    assets/text/scripts/script_0730.inc \
-    assets/text/scripts/script_0731.inc \
-    assets/text/scripts/script_0732.inc \
-    assets/text/scripts/script_0733.inc \
-    assets/text/scripts/script_0734.inc \
-    assets/text/scripts/script_0735.inc \
-    assets/text/scripts/script_0736.inc \
-    assets/text/scripts/script_0737.inc \
-    assets/text/scripts/script_0738.inc \
-    assets/text/scripts/script_0739.inc \
-    assets/text/scripts/script_0740.inc \
-    assets/text/scripts/script_0741.inc \
-    assets/text/scripts/script_0742.inc \
-    assets/text/scripts/script_0743.inc \
-    assets/text/scripts/script_0744.inc \
-    assets/text/scripts/script_0745.inc \
-    assets/text/scripts/script_0746.inc \
-    assets/text/scripts/script_0747.inc \
-    assets/text/scripts/script_0748.inc \
-    assets/text/scripts/script_0749.inc \
-    assets/text/scripts/script_0750.inc \
-    assets/text/scripts/script_0751.inc \
-    assets/text/scripts/script_0752.inc \
-    assets/text/scripts/script_0753.inc \
-    assets/text/scripts/script_0754.inc \
-    assets/text/scripts/script_0755.inc \
-    assets/text/scripts/script_0756.inc \
-    assets/text/scripts/script_0757.inc \
-    assets/text/scripts/script_0758.inc \
-    assets/text/scripts/script_0759.inc \
-    assets/text/scripts/script_0760.inc \
-    assets/text/scripts/script_0761.inc \
-    assets/text/scripts/script_0762.inc \
-    assets/text/scripts/script_0763.inc \
-    assets/text/scripts/script_0764.inc \
-    assets/text/scripts/script_0765.inc \
-    assets/text/scripts/script_0766.inc \
-    assets/text/scripts/script_0767.inc \
-    assets/text/scripts/script_0768.inc \
-    assets/text/scripts/script_0769.inc \
-    assets/text/scripts/script_0770.inc \
-    assets/text/scripts/script_0771.inc \
-    assets/text/scripts/script_0772.inc \
-    assets/text/scripts/script_0773.inc \
-    assets/text/scripts/script_0774.inc \
-    assets/text/scripts/script_0775.inc \
-    assets/text/scripts/script_0776.inc \
-    assets/text/scripts/script_0777.inc \
-    assets/text/scripts/script_0778.inc \
-    assets/text/scripts/script_0779.inc \
-    assets/text/scripts/script_0780.inc \
-    assets/text/scripts/script_0781.inc \
-    assets/text/scripts/script_0782.inc \
-    assets/text/scripts/script_0783.inc \
-    assets/text/scripts/script_0784.inc \
-    assets/text/scripts/script_0785.inc \
-    assets/text/scripts/script_0786.inc \
-    assets/text/scripts/script_0787.inc \
-    assets/text/scripts/script_0788.inc \
-    assets/text/scripts/script_0789.inc \
-    assets/text/scripts/script_0790.inc \
-    assets/text/scripts/script_0791.inc \
-    assets/text/scripts/script_0792.inc \
-    assets/text/scripts/script_0793.inc \
-    assets/text/scripts/script_0794.inc \
-    assets/text/scripts/script_0795.inc \
-    assets/text/scripts/script_0796.inc \
-    assets/text/scripts/script_0797.inc \
-    assets/text/scripts/script_0798.inc \
-    assets/text/scripts/script_0799.inc \
-    assets/text/scripts/script_0800.inc \
-    assets/text/scripts/script_0801.inc \
-    assets/text/scripts/script_0802.inc \
-    assets/text/scripts/script_0803.inc \
-    assets/text/scripts/script_0804.inc \
-    assets/text/scripts/script_0805.inc \
-    assets/text/scripts/script_0806.inc \
-    assets/text/scripts/script_0807.inc \
-    assets/text/scripts/script_0808.inc \
-    assets/text/scripts/script_0809.inc \
-    assets/text/scripts/script_0810.inc \
-    assets/text/scripts/script_0811.inc \
-    assets/text/scripts/script_0812.inc \
-    assets/text/scripts/script_0813.inc \
-    assets/text/scripts/script_0814.inc \
-    assets/text/scripts/script_0815.inc \
-    assets/text/scripts/script_0816.inc \
-    assets/text/scripts/script_0817.inc \
-    assets/text/scripts/script_0818.inc \
-    assets/text/scripts/script_0819.inc \
-    assets/text/scripts/script_0820.inc \
-    assets/text/scripts/script_0821.inc \
-    assets/text/scripts/script_0822.inc \
-    assets/text/scripts/script_0823.inc \
-    assets/text/scripts/script_0824.inc \
-    assets/text/scripts/script_0825.inc \
-    assets/text/scripts/script_0826.inc \
-    assets/text/scripts/script_0827.inc \
-    assets/text/scripts/script_0828.inc \
-    assets/text/scripts/script_0829.inc \
-    assets/text/scripts/script_0830.inc \
-    assets/text/scripts/script_0831.inc \
-    assets/text/scripts/script_0832.inc \
-    assets/text/scripts/script_0833.inc \
-    assets/text/scripts/script_0834.inc \
-    assets/text/scripts/script_0835.inc \
-    assets/text/scripts/script_0836.inc \
-    assets/text/scripts/script_0837.inc \
-    assets/text/scripts/script_0838.inc \
-    assets/text/scripts/script_0839.inc \
-    assets/text/scripts/script_0840.inc \
-    assets/text/scripts/script_0841.inc \
-    assets/text/scripts/script_0842.inc \
-    assets/text/scripts/script_0843.inc \
-    assets/text/scripts/script_0844.inc \
-    assets/text/scripts/script_0845.inc \
-    assets/text/scripts/script_0846.inc \
-    assets/text/scripts/script_0847.inc \
-    assets/text/scripts/script_0848.inc \
-    assets/text/scripts/script_0849.inc \
-    assets/text/scripts/script_0850.inc \
-    assets/text/scripts/script_0851.inc \
-    assets/text/scripts/script_0852.inc \
-    assets/text/scripts/script_0853.inc \
-    assets/text/scripts/script_0854.inc \
-    assets/text/scripts/script_0855.inc \
-    assets/text/scripts/script_0856.inc \
-    assets/text/scripts/script_0857.inc \
-    assets/text/scripts/script_0858.inc \
-    assets/text/scripts/script_0859.inc \
-    assets/text/scripts/script_0860.inc \
-    assets/text/scripts/script_0861.inc \
-    assets/text/scripts/script_0862.inc \
-    assets/text/scripts/script_0863.inc \
-    assets/text/scripts/script_0864.inc \
-    assets/text/scripts/script_0865.inc \
-    assets/text/scripts/script_0866.inc \
-    assets/text/scripts/script_0867.inc \
-    assets/text/scripts/script_0868.inc \
-    assets/text/scripts/script_0869.inc \
-    assets/text/scripts/script_0870.inc \
-    assets/text/scripts/script_0871.inc \
-    assets/text/scripts/script_0872.inc \
-    assets/text/scripts/script_0873.inc \
-    assets/text/scripts/script_0874.inc \
-    assets/text/scripts/script_0875.inc \
-    assets/text/scripts/script_0876.inc \
-    assets/text/scripts/script_0877.inc \
-    assets/text/scripts/script_0878.inc \
-    assets/text/scripts/script_0879.inc \
-    assets/text/scripts/script_0880.inc \
-    assets/text/scripts/script_0881.inc \
-    assets/text/scripts/script_0882.inc \
-    assets/text/scripts/script_0883.inc \
-    assets/text/scripts/script_0884.inc \
-    assets/text/scripts/script_0885.inc \
-    assets/text/scripts/script_0886.inc \
-    assets/text/scripts/script_0887.inc \
-    assets/text/scripts/script_0888.inc \
-    assets/text/scripts/script_0889.inc \
-    assets/text/scripts/script_0890.inc \
-    assets/text/scripts/script_0891.inc \
-    assets/text/scripts/script_0892.inc \
-    assets/text/scripts/script_0893.inc \
-    assets/text/scripts/script_0894.inc \
-    assets/text/scripts/script_0895.inc \
-    assets/text/scripts/script_0896.inc \
-    assets/text/scripts/script_0897.inc \
-    assets/text/scripts/script_0898.inc \
-    assets/text/scripts/script_0899.inc \
-    assets/text/scripts/script_0900.inc \
-    assets/text/scripts/script_0901.inc \
-    assets/text/scripts/script_0902.inc \
-    assets/text/scripts/script_0903.inc \
-    assets/text/scripts/script_0904.inc \
-    assets/text/scripts/script_0905.inc \
-    assets/text/scripts/script_0906.inc \
-    assets/text/scripts/script_0907.inc \
-    assets/text/scripts/script_0908.inc \
-    assets/text/scripts/script_0909.inc \
-    assets/text/scripts/script_0910.inc \
-    assets/text/scripts/script_0911.inc \
-    assets/text/scripts/script_0912.inc \
-    assets/text/scripts/script_0913.inc \
-    assets/text/scripts/script_0914.inc \
-    assets/text/scripts/script_0915.inc \
-    assets/text/scripts/script_0916.inc \
-    assets/text/scripts/script_0917.inc \
-    assets/text/scripts/script_0918.inc \
-    assets/text/scripts/script_0919.inc \
-    assets/text/scripts/script_0920.inc \
-    assets/text/scripts/script_0921.inc \
-    assets/text/scripts/script_0922.inc \
-    assets/text/scripts/script_0923.inc \
-    assets/text/scripts/script_0924.inc \
-    assets/text/scripts/script_0925.inc \
-    assets/text/scripts/script_0926.inc \
-    assets/text/scripts/script_0927.inc \
-    assets/text/scripts/script_0928.inc \
-    assets/text/scripts/script_0929.inc \
-    assets/text/scripts/script_0930.inc \
-    assets/text/scripts/script_0931.inc \
-    assets/text/scripts/script_0932.inc \
-    assets/text/scripts/script_0933.inc \
-    assets/text/scripts/script_0934.inc \
-    assets/text/scripts/script_0935.inc \
-    assets/text/scripts/script_0936.inc \
-    assets/text/scripts/script_0937.inc \
-    assets/text/scripts/script_0938.inc \
-    assets/text/scripts/script_0939.inc \
-    assets/text/scripts/script_0940.inc \
-    assets/text/scripts/script_0941.inc \
-    assets/text/scripts/script_0942.inc \
-    assets/text/scripts/script_0943.inc \
-    assets/text/scripts/script_0944.inc \
-    assets/text/scripts/script_0945.inc \
-    assets/text/scripts/script_0946.inc \
-    assets/text/scripts/script_0947.inc \
-    assets/text/scripts/script_0948.inc \
-    assets/text/scripts/script_0949.inc \
-    assets/text/scripts/script_0950.inc \
-    assets/text/scripts/script_0951.inc \
-    assets/text/scripts/script_0952.inc \
-    assets/text/scripts/script_0953.inc \
-    assets/text/scripts/script_0954.inc \
-    assets/text/scripts/script_0955.inc \
-    assets/text/scripts/script_0956.inc \
-    assets/text/scripts/script_0957.inc \
-    assets/text/scripts/script_0958.inc \
-    assets/text/scripts/script_0959.inc \
-    assets/text/scripts/script_0960.inc \
-    assets/text/scripts/script_0961.inc \
-    assets/text/scripts/script_0962.inc \
-    assets/text/scripts/script_0963.inc \
-    assets/text/scripts/script_0964.inc \
-    assets/text/scripts/script_0965.inc \
-    assets/text/scripts/script_0966.inc \
-    assets/text/scripts/script_0967.inc \
-    assets/text/scripts/script_0968.inc \
-    assets/text/scripts/script_0969.inc \
-    assets/text/scripts/script_0970.inc \
-    assets/text/scripts/script_0971.inc \
-    assets/text/scripts/script_0972.inc \
-    assets/text/scripts/script_0973.inc \
-    assets/text/scripts/script_0974.inc \
-    assets/text/scripts/script_0975.inc \
-    assets/text/scripts/script_0976.inc \
-    assets/text/scripts/script_0977.inc \
-    assets/text/scripts/script_0978.inc \
-    assets/text/scripts/script_0979.inc \
-    assets/text/scripts/script_0980.inc \
-    assets/text/scripts/script_0981.inc \
-    assets/text/scripts/script_0982.inc \
-    assets/text/scripts/script_0983.inc \
-    assets/text/scripts/script_0984.inc \
-    assets/text/scripts/script_0985.inc \
-    assets/text/scripts/script_0986.inc \
-    assets/text/scripts/script_0987.inc \
-    assets/text/scripts/script_0988.inc \
-    assets/text/scripts/script_0989.inc \
-    assets/text/scripts/script_0990.inc \
-    assets/text/scripts/script_0991.inc \
-    assets/text/scripts/script_0992.inc \
-    assets/text/scripts/script_0993.inc \
-    assets/text/scripts/script_0994.inc \
-    assets/text/scripts/script_0995.inc \
-    assets/text/scripts/script_0996.inc \
-    assets/text/scripts/script_0997.inc \
-    assets/text/scripts/script_0998.inc \
-    assets/text/scripts/script_0999.inc \
-    assets/text/scripts/script_1000.inc \
-    assets/text/scripts/script_1001.inc \
-    assets/text/scripts/script_1002.inc \
-    assets/text/scripts/script_1003.inc \
-    assets/text/scripts/script_1004.inc \
-    assets/text/scripts/script_1005.inc \
-    assets/text/scripts/script_1006.inc \
-    assets/text/scripts/script_1007.inc \
-    assets/text/scripts/script_1008.inc \
-    assets/text/scripts/script_1009.inc \
-    assets/text/scripts/script_1010.inc \
-    assets/text/scripts/script_1011.inc \
-    assets/text/scripts/script_1012.inc \
-    assets/text/scripts/script_1013.inc \
-    assets/text/scripts/script_1014.inc \
-    assets/text/scripts/script_1015.inc \
-    assets/text/scripts/script_1016.inc \
-    assets/text/scripts/script_1017.inc \
-    assets/text/scripts/script_1018.inc \
-    assets/text/scripts/script_1019.inc \
-    assets/text/scripts/script_1020.inc \
-    assets/text/scripts/script_1021.inc \
-    assets/text/scripts/script_1022.inc \
-    assets/text/scripts/script_1023.inc \
-    assets/text/scripts/script_1024.inc \
-    assets/text/scripts/script_1025.inc \
-    assets/text/scripts/script_1026.inc \
-    assets/text/scripts/script_1027.inc \
-    assets/text/scripts/script_1028.inc \
-    assets/text/scripts/script_1029.inc \
-    assets/text/scripts/script_1030.inc \
-    assets/text/scripts/script_1031.inc \
-    assets/text/scripts/script_1032.inc \
-    assets/text/scripts/script_1033.inc \
-    assets/text/scripts/script_1034.inc \
-    assets/text/scripts/script_1035.inc \
-    assets/text/scripts/script_1036.inc \
-    assets/text/scripts/script_1037.inc \
-    assets/text/scripts/script_1038.inc \
-    assets/text/scripts/script_1039.inc \
-    assets/text/scripts/script_1040.inc \
-    assets/text/scripts/script_1041.inc \
-    assets/text/scripts/script_1042.inc \
-    assets/text/scripts/script_1043.inc \
-    assets/text/scripts/script_1044.inc \
-    assets/text/scripts/script_1045.inc \
-    assets/text/scripts/script_1046.inc \
-    assets/text/scripts/script_1047.inc \
-    assets/text/scripts/script_1048.inc \
-    assets/text/scripts/script_1049.inc \
-    assets/text/scripts/script_1050.inc \
-    assets/text/scripts/script_1051.inc \
-    assets/text/scripts/script_1052.inc \
-    assets/text/scripts/script_1053.inc \
-    assets/text/scripts/script_1054.inc \
-    assets/text/scripts/script_1055.inc \
-    assets/text/scripts/script_1056.inc \
-    assets/text/scripts/script_1057.inc \
-    assets/text/scripts/script_1058.inc \
-    assets/text/scripts/script_1059.inc \
-    assets/text/scripts/script_1060.inc \
-    assets/text/scripts/script_1061.inc \
-    assets/text/scripts/script_1062.inc \
-    assets/text/scripts/script_1063.inc \
-    assets/text/scripts/script_1064.inc \
-    assets/text/scripts/script_1065.inc \
-    assets/text/scripts/script_1066.inc \
-    assets/text/scripts/script_1067.inc \
-    assets/text/scripts/script_1068.inc \
-    assets/text/scripts/script_1069.inc \
-    assets/text/scripts/script_1070.inc \
-    assets/text/scripts/script_1071.inc \
-    assets/text/scripts/script_1072.inc \
-    assets/text/scripts/script_1073.inc \
-    assets/text/scripts/script_1074.inc \
-    assets/text/scripts/script_1075.inc \
-    assets/text/scripts/script_1076.inc \
-    assets/text/scripts/script_1077.inc \
-    assets/text/scripts/script_1078.inc \
-    assets/text/scripts/script_1079.inc \
-    assets/text/scripts/script_1080.inc \
-    assets/text/scripts/script_1081.inc \
-    assets/text/scripts/script_1082.inc \
-    assets/text/scripts/script_1083.inc \
-    assets/text/scripts/script_1084.inc \
-    assets/text/scripts/script_1085.inc \
-    assets/text/scripts/script_1086.inc \
-    assets/text/scripts/script_1087.inc \
-    assets/text/scripts/script_1088.inc \
-    assets/text/scripts/script_1089.inc \
-    assets/text/scripts/script_1090.inc \
-    assets/text/scripts/script_1091.inc \
-    assets/text/scripts/script_1092.inc \
-    assets/text/scripts/script_1093.inc \
-    assets/text/scripts/script_1094.inc \
-    assets/text/scripts/script_1095.inc \
-    assets/text/scripts/script_1096.inc \
-    assets/text/scripts/script_1097.inc \
-    assets/text/scripts/script_1098.inc \
-    assets/text/scripts/script_1099.inc \
-    assets/text/scripts/script_1100.inc \
-    assets/text/scripts/script_1101.inc \
-    assets/text/scripts/script_1102.inc \
-    assets/text/scripts/script_1103.inc \
-    assets/text/scripts/script_1104.inc \
-    assets/text/scripts/script_1105.inc \
-    assets/text/scripts/script_1106.inc \
-    assets/text/scripts/script_1107.inc \
-    assets/text/scripts/script_1108.inc \
-    assets/text/scripts/script_1109.inc \
-    assets/text/scripts/script_1110.inc \
-    assets/text/scripts/script_1111.inc \
-    assets/text/scripts/script_1112.inc \
-    assets/text/scripts/script_1113.inc \
-    assets/text/scripts/script_1114.inc \
-    assets/text/scripts/script_1115.inc \
-    assets/text/scripts/script_1116.inc \
-    assets/text/scripts/script_1117.inc \
-    assets/text/scripts/script_1118.inc \
-    assets/text/scripts/script_1119.inc \
-    assets/text/scripts/script_1120.inc \
-    assets/text/scripts/script_1121.inc \
-    assets/text/scripts/script_1122.inc \
-    assets/text/scripts/script_1123.inc \
-    assets/text/scripts/script_1124.inc \
-    assets/text/scripts/script_1125.inc \
-    assets/text/scripts/script_1126.inc \
-    assets/text/scripts/script_1127.inc \
-    assets/text/scripts/script_1128.inc \
-    assets/text/scripts/script_1129.inc \
-    assets/text/scripts/script_1130.inc \
-    assets/text/scripts/script_1131.inc \
-    assets/text/scripts/script_1132.inc \
-    assets/text/scripts/script_1133.inc \
-    assets/text/scripts/script_1134.inc \
-    assets/text/scripts/script_1135.inc \
-    assets/text/scripts/script_1136.inc \
-    assets/text/scripts/script_1137.inc \
-    assets/text/scripts/script_1138.inc \
-    assets/text/scripts/script_1139.inc \
-    assets/text/scripts/script_1140.inc \
-    assets/text/scripts/script_1141.inc \
-    assets/text/scripts/script_1142.inc \
-    assets/text/scripts/script_1143.inc \
-    assets/text/scripts/script_1144.inc \
-    assets/text/scripts/script_1145.inc \
-    assets/text/scripts/script_1146.inc \
-    assets/text/scripts/script_1147.inc \
-    assets/text/scripts/script_1148.inc \
-    assets/text/scripts/script_1149.inc \
-    assets/text/scripts/script_1150.inc \
-    assets/text/scripts/script_1151.inc \
-    assets/text/scripts/script_1152.inc \
-    assets/text/scripts/script_1153.inc \
-    assets/text/scripts/script_1154.inc \
-    assets/text/scripts/script_1155.inc \
-    assets/text/scripts/script_1156.inc \
-    assets/text/scripts/script_1157.inc \
-    assets/text/scripts/script_1158.inc \
-    assets/text/scripts/script_1159.inc \
-    assets/text/scripts/script_1160.inc \
-    assets/text/scripts/script_1161.inc \
-    assets/text/scripts/script_1162.inc \
-    assets/text/scripts/script_1163.inc \
-    assets/text/scripts/script_1164.inc \
-    assets/text/scripts/script_1165.inc \
-    assets/text/scripts/script_1166.inc \
-    assets/text/scripts/script_1167.inc \
-    assets/text/scripts/script_1168.inc \
-    assets/text/scripts/script_1169.inc \
-    assets/text/scripts/script_1170.inc \
-    assets/text/scripts/script_1171.inc \
-    assets/text/scripts/script_1172.inc \
-    assets/text/scripts/script_1173.inc \
-    assets/text/scripts/script_1174.inc \
-    assets/text/scripts/script_1175.inc \
-    assets/text/scripts/script_1176.inc \
-    assets/text/scripts/script_1177.inc \
-    assets/text/scripts/script_1178.inc \
-    assets/text/scripts/script_1179.inc \
-    assets/text/scripts/script_1180.inc \
-    assets/text/scripts/script_1181.inc \
-    assets/text/scripts/script_1182.inc \
-    assets/text/scripts/script_1183.inc \
-    assets/text/scripts/script_1184.inc \
-    assets/text/scripts/script_1185.inc \
-    assets/text/scripts/script_1186.inc \
-    assets/text/scripts/script_1187.inc \
-    assets/text/scripts/script_1188.inc \
-    assets/text/scripts/script_1189.inc \
-    assets/text/scripts/script_1190.inc \
-    assets/text/scripts/script_1191.inc \
-    assets/text/scripts/script_1192.inc \
-    assets/text/scripts/script_1193.inc \
-    assets/text/scripts/script_1194.inc \
-    assets/text/scripts/script_1195.inc \
-    assets/text/scripts/script_1196.inc \
-    assets/text/scripts/script_1197.inc \
-    assets/text/scripts/script_1198.inc \
-    assets/text/scripts/script_1199.inc \
-    assets/text/scripts/script_1200.inc \
-    assets/text/scripts/script_1201.inc \
-    assets/text/scripts/script_1202.inc \
-    assets/text/scripts/script_1203.inc \
-    assets/text/scripts/script_1204.inc \
-    assets/text/scripts/script_1205.inc \
-    assets/text/scripts/script_1206.inc \
-    assets/text/scripts/script_1207.inc \
-    assets/text/scripts/script_1208.inc \
-    assets/text/scripts/script_1209.inc \
-    assets/text/scripts/script_1210.inc \
-    assets/text/scripts/script_1211.inc \
-    assets/text/scripts/script_1212.inc \
-    assets/text/scripts/script_1213.inc \
-    assets/text/scripts/script_1214.inc \
-    assets/text/scripts/script_1215.inc \
-    assets/text/scripts/script_1216.inc \
-    assets/text/scripts/script_1217.inc \
-    assets/text/scripts/script_1218.inc \
-    assets/text/scripts/script_1219.inc \
-    assets/text/scripts/script_1220.inc \
-    assets/text/scripts/script_1221.inc \
-    assets/text/scripts/script_1222.inc \
-    assets/text/scripts/script_1223.inc \
-    assets/text/scripts/script_1224.inc \
-    assets/text/scripts/script_1225.inc \
-    assets/text/scripts/script_1226.inc \
-    assets/text/scripts/script_1227.inc \
-    assets/text/scripts/script_1228.inc \
-    assets/text/scripts/script_1229.inc \
-    assets/text/scripts/script_1230.inc \
-    assets/text/scripts/script_1231.inc \
-    assets/text/scripts/script_1232.inc \
-    assets/text/scripts/script_1233.inc \
-    assets/text/scripts/script_1234.inc \
-    assets/text/scripts/script_1235.inc \
-    assets/text/scripts/script_1236.inc \
-    assets/text/scripts/script_1237.inc \
-    assets/text/scripts/script_1238.inc \
-    assets/text/scripts/script_1239.inc \
-    assets/text/scripts/script_1240.inc \
-    assets/text/scripts/script_1241.inc \
-    assets/text/scripts/script_1242.inc \
-    assets/text/scripts/script_1243.inc \
-    assets/text/scripts/script_1244.inc \
-    assets/text/scripts/script_1245.inc \
-    assets/text/scripts/script_1246.inc \
-    assets/text/scripts/script_1247.inc \
-    assets/text/scripts/script_1248.inc \
-    assets/text/scripts/script_1249.inc \
-    assets/text/scripts/script_1250.inc \
-    assets/text/scripts/script_1251.inc \
-    assets/text/scripts/script_1252.inc \
-    assets/text/scripts/script_1253.inc \
-    assets/text/scripts/script_1254.inc \
-    assets/text/scripts/script_1255.inc \
-    assets/text/scripts/script_1256.inc \
-    assets/text/scripts/script_1257.inc \
-    assets/text/scripts/script_1258.inc \
-    assets/text/scripts/script_1259.inc \
-    assets/text/scripts/script_1260.inc \
-    assets/text/scripts/script_1261.inc \
-    assets/text/scripts/script_1262.inc \
-    assets/text/scripts/script_1263.inc \
-    assets/text/scripts/script_1264.inc \
-    assets/text/scripts/script_1265.inc \
-    assets/text/scripts/script_1266.inc \
-    assets/text/scripts/script_1267.inc \
-    assets/text/scripts/script_1268.inc \
-    assets/text/scripts/script_1269.inc \
-    assets/text/scripts/script_1270.inc \
-    assets/text/scripts/script_1271.inc \
-    assets/text/scripts/script_1272.inc \
-    assets/text/scripts/script_1273.inc \
-    assets/text/scripts/script_1274.inc \
-    assets/text/scripts/script_1275.inc \
-    assets/text/scripts/script_1276.inc \
-    assets/text/scripts/script_1277.inc \
-    assets/text/scripts/script_1278.inc \
-    assets/text/scripts/script_1279.inc \
-    assets/text/scripts/script_1280.inc \
-    assets/text/scripts/script_1281.inc \
-    assets/text/scripts/script_1282.inc \
-    assets/text/scripts/script_1283.inc \
-    assets/text/scripts/script_1284.inc \
-    assets/text/scripts/script_1285.inc \
-    assets/text/scripts/script_1286.inc \
-    assets/text/scripts/script_1287.inc \
-    assets/text/scripts/script_1288.inc \
-    assets/text/scripts/script_1289.inc \
-    assets/text/scripts/script_1290.inc \
-    assets/text/scripts/script_1291.inc \
-    assets/text/scripts/script_1292.inc \
-    assets/text/scripts/script_1293.inc \
-    assets/text/scripts/script_1294.inc \
-    assets/text/scripts/script_1295.inc \
-    assets/text/scripts/script_1296.inc \
-    assets/text/scripts/script_1297.inc \
-    assets/text/scripts/script_1298.inc \
-    assets/text/scripts/script_1299.inc \
-    assets/text/scripts/script_1300.inc \
-    assets/text/scripts/script_1301.inc \
-    assets/text/scripts/script_1302.inc \
-    assets/text/scripts/script_1303.inc \
-    assets/text/scripts/script_1304.inc \
-    assets/text/scripts/script_1305.inc \
-    assets/text/scripts/script_1306.inc \
-    assets/text/scripts/script_1307.inc \
-    assets/text/scripts/script_1308.inc \
-    assets/text/scripts/script_1309.inc \
-    assets/text/scripts/script_1310.inc \
-    assets/text/scripts/script_1311.inc \
-    assets/text/scripts/script_1312.inc \
-    assets/text/scripts/script_1313.inc \
-    assets/text/scripts/script_1314.inc \
-    assets/text/scripts/script_1315.inc \
-    assets/text/scripts/script_1316.inc \
-    assets/text/scripts/script_1317.inc \
-    assets/text/scripts/script_1318.inc \
-    assets/text/scripts/script_1319.inc \
-    assets/text/scripts/script_1320.inc \
-    assets/text/scripts/script_1321.inc \
-    assets/text/scripts/script_1322.inc \
-    assets/text/scripts/script_1323.inc \
-    assets/text/scripts/script_1324.inc \
-    assets/text/scripts/script_1325.inc \
-    assets/text/scripts/script_1326.inc \
-    assets/text/scripts/script_1327.inc \
-    assets/text/scripts/script_1328.inc \
-    assets/text/charmap.txt \
-    tools/assets/script_str.py
+$(BUILD_DIR)/assets/script_0001.bin: assets/text/scripts/script_0001.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
 	@echo "ASSET $@"
-	@python3 tools/assets/script_str.py encode --json assets/text/script_bank.meta.json --out $@
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0001.inc --out $@
+
+$(BUILD_DIR)/assets/script_0002.bin: assets/text/scripts/script_0002.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0002.inc --out $@
+
+$(BUILD_DIR)/assets/script_0003.bin: assets/text/scripts/script_0003.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0003.inc --out $@
+
+$(BUILD_DIR)/assets/script_0004.bin: assets/text/scripts/script_0004.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0004.inc --out $@
+
+$(BUILD_DIR)/assets/script_0005.bin: assets/text/scripts/script_0005.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0005.inc --out $@
+
+$(BUILD_DIR)/assets/script_0006.bin: assets/text/scripts/script_0006.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0006.inc --out $@
+
+$(BUILD_DIR)/assets/script_0007.bin: assets/text/scripts/script_0007.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0007.inc --out $@
+
+$(BUILD_DIR)/assets/script_0008.bin: assets/text/scripts/script_0008.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0008.inc --out $@
+
+$(BUILD_DIR)/assets/script_0009.bin: assets/text/scripts/script_0009.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0009.inc --out $@
+
+$(BUILD_DIR)/assets/script_0010.bin: assets/text/scripts/script_0010.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0010.inc --out $@
+
+$(BUILD_DIR)/assets/script_0011.bin: assets/text/scripts/script_0011.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0011.inc --out $@
+
+$(BUILD_DIR)/assets/script_0012.bin: assets/text/scripts/script_0012.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0012.inc --out $@
+
+$(BUILD_DIR)/assets/script_0013.bin: assets/text/scripts/script_0013.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0013.inc --out $@
+
+$(BUILD_DIR)/assets/script_0014.bin: assets/text/scripts/script_0014.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0014.inc --out $@
+
+$(BUILD_DIR)/assets/script_0015.bin: assets/text/scripts/script_0015.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0015.inc --out $@
+
+$(BUILD_DIR)/assets/script_0016.bin: assets/text/scripts/script_0016.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0016.inc --out $@
+
+$(BUILD_DIR)/assets/script_0017.bin: assets/text/scripts/script_0017.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0017.inc --out $@
+
+$(BUILD_DIR)/assets/script_0018.bin: assets/text/scripts/script_0018.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0018.inc --out $@
+
+$(BUILD_DIR)/assets/script_0019.bin: assets/text/scripts/script_0019.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0019.inc --out $@
+
+$(BUILD_DIR)/assets/script_0020.bin: assets/text/scripts/script_0020.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0020.inc --out $@
+
+$(BUILD_DIR)/assets/script_0021.bin: assets/text/scripts/script_0021.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0021.inc --out $@
+
+$(BUILD_DIR)/assets/script_0022.bin: assets/text/scripts/script_0022.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0022.inc --out $@
+
+$(BUILD_DIR)/assets/script_0023.bin: assets/text/scripts/script_0023.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0023.inc --out $@
+
+$(BUILD_DIR)/assets/script_0024.bin: assets/text/scripts/script_0024.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0024.inc --out $@
+
+$(BUILD_DIR)/assets/script_0025.bin: assets/text/scripts/script_0025.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0025.inc --out $@
+
+$(BUILD_DIR)/assets/script_0026.bin: assets/text/scripts/script_0026.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0026.inc --out $@
+
+$(BUILD_DIR)/assets/script_0027.bin: assets/text/scripts/script_0027.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0027.inc --out $@
+
+$(BUILD_DIR)/assets/script_0028.bin: assets/text/scripts/script_0028.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0028.inc --out $@
+
+$(BUILD_DIR)/assets/script_0029.bin: assets/text/scripts/script_0029.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0029.inc --out $@
+
+$(BUILD_DIR)/assets/script_0030.bin: assets/text/scripts/script_0030.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0030.inc --out $@
+
+$(BUILD_DIR)/assets/script_0031.bin: assets/text/scripts/script_0031.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0031.inc --out $@
+
+$(BUILD_DIR)/assets/script_0032.bin: assets/text/scripts/script_0032.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0032.inc --out $@
+
+$(BUILD_DIR)/assets/script_0033.bin: assets/text/scripts/script_0033.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0033.inc --out $@
+
+$(BUILD_DIR)/assets/script_0034.bin: assets/text/scripts/script_0034.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0034.inc --out $@
+
+$(BUILD_DIR)/assets/script_0035.bin: assets/text/scripts/script_0035.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0035.inc --out $@
+
+$(BUILD_DIR)/assets/script_0036.bin: assets/text/scripts/script_0036.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0036.inc --out $@
+
+$(BUILD_DIR)/assets/script_0037.bin: assets/text/scripts/script_0037.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0037.inc --out $@
+
+$(BUILD_DIR)/assets/script_0038.bin: assets/text/scripts/script_0038.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0038.inc --out $@
+
+$(BUILD_DIR)/assets/script_0039.bin: assets/text/scripts/script_0039.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0039.inc --out $@
+
+$(BUILD_DIR)/assets/script_0040.bin: assets/text/scripts/script_0040.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0040.inc --out $@
+
+$(BUILD_DIR)/assets/script_0041.bin: assets/text/scripts/script_0041.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0041.inc --out $@
+
+$(BUILD_DIR)/assets/script_0042.bin: assets/text/scripts/script_0042.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0042.inc --out $@
+
+$(BUILD_DIR)/assets/script_0043.bin: assets/text/scripts/script_0043.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0043.inc --out $@
+
+$(BUILD_DIR)/assets/script_0044.bin: assets/text/scripts/script_0044.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0044.inc --out $@
+
+$(BUILD_DIR)/assets/script_0045.bin: assets/text/scripts/script_0045.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0045.inc --out $@
+
+$(BUILD_DIR)/assets/script_0046.bin: assets/text/scripts/script_0046.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0046.inc --out $@
+
+$(BUILD_DIR)/assets/script_0047.bin: assets/text/scripts/script_0047.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0047.inc --out $@
+
+$(BUILD_DIR)/assets/script_0048.bin: assets/text/scripts/script_0048.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0048.inc --out $@
+
+$(BUILD_DIR)/assets/script_0049.bin: assets/text/scripts/script_0049.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0049.inc --out $@
+
+$(BUILD_DIR)/assets/script_0050.bin: assets/text/scripts/script_0050.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0050.inc --out $@
+
+$(BUILD_DIR)/assets/script_0051.bin: assets/text/scripts/script_0051.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0051.inc --out $@
+
+$(BUILD_DIR)/assets/script_0052.bin: assets/text/scripts/script_0052.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0052.inc --out $@
+
+$(BUILD_DIR)/assets/script_0053.bin: assets/text/scripts/script_0053.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0053.inc --out $@
+
+$(BUILD_DIR)/assets/script_0054.bin: assets/text/scripts/script_0054.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0054.inc --out $@
+
+$(BUILD_DIR)/assets/script_0055.bin: assets/text/scripts/script_0055.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0055.inc --out $@
+
+$(BUILD_DIR)/assets/script_0056.bin: assets/text/scripts/script_0056.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0056.inc --out $@
+
+$(BUILD_DIR)/assets/script_0057.bin: assets/text/scripts/script_0057.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0057.inc --out $@
+
+$(BUILD_DIR)/assets/script_0058.bin: assets/text/scripts/script_0058.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0058.inc --out $@
+
+$(BUILD_DIR)/assets/script_0059.bin: assets/text/scripts/script_0059.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0059.inc --out $@
+
+$(BUILD_DIR)/assets/script_0060.bin: assets/text/scripts/script_0060.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0060.inc --out $@
+
+$(BUILD_DIR)/assets/script_0061.bin: assets/text/scripts/script_0061.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0061.inc --out $@
+
+$(BUILD_DIR)/assets/script_0062.bin: assets/text/scripts/script_0062.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0062.inc --out $@
+
+$(BUILD_DIR)/assets/script_0063.bin: assets/text/scripts/script_0063.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0063.inc --out $@
+
+$(BUILD_DIR)/assets/script_0064.bin: assets/text/scripts/script_0064.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0064.inc --out $@
+
+$(BUILD_DIR)/assets/script_0065.bin: assets/text/scripts/script_0065.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0065.inc --out $@
+
+$(BUILD_DIR)/assets/script_0066.bin: assets/text/scripts/script_0066.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0066.inc --out $@
+
+$(BUILD_DIR)/assets/script_0067.bin: assets/text/scripts/script_0067.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0067.inc --out $@
+
+$(BUILD_DIR)/assets/script_0068.bin: assets/text/scripts/script_0068.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0068.inc --out $@
+
+$(BUILD_DIR)/assets/script_0069.bin: assets/text/scripts/script_0069.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0069.inc --out $@
+
+$(BUILD_DIR)/assets/script_0070.bin: assets/text/scripts/script_0070.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0070.inc --out $@
+
+$(BUILD_DIR)/assets/script_0071.bin: assets/text/scripts/script_0071.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0071.inc --out $@
+
+$(BUILD_DIR)/assets/script_0072.bin: assets/text/scripts/script_0072.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0072.inc --out $@
+
+$(BUILD_DIR)/assets/script_0073.bin: assets/text/scripts/script_0073.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0073.inc --out $@
+
+$(BUILD_DIR)/assets/script_0074.bin: assets/text/scripts/script_0074.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0074.inc --out $@
+
+$(BUILD_DIR)/assets/script_0075.bin: assets/text/scripts/script_0075.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0075.inc --out $@
+
+$(BUILD_DIR)/assets/script_0076.bin: assets/text/scripts/script_0076.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0076.inc --out $@
+
+$(BUILD_DIR)/assets/script_0077.bin: assets/text/scripts/script_0077.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0077.inc --out $@
+
+$(BUILD_DIR)/assets/script_0078.bin: assets/text/scripts/script_0078.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0078.inc --out $@
+
+$(BUILD_DIR)/assets/script_0079.bin: assets/text/scripts/script_0079.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0079.inc --out $@
+
+$(BUILD_DIR)/assets/script_0080.bin: assets/text/scripts/script_0080.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0080.inc --out $@
+
+$(BUILD_DIR)/assets/script_0081.bin: assets/text/scripts/script_0081.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0081.inc --out $@
+
+$(BUILD_DIR)/assets/script_0082.bin: assets/text/scripts/script_0082.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0082.inc --out $@
+
+$(BUILD_DIR)/assets/script_0083.bin: assets/text/scripts/script_0083.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0083.inc --out $@
+
+$(BUILD_DIR)/assets/script_0084.bin: assets/text/scripts/script_0084.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0084.inc --out $@
+
+$(BUILD_DIR)/assets/script_0085.bin: assets/text/scripts/script_0085.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0085.inc --out $@
+
+$(BUILD_DIR)/assets/script_0086.bin: assets/text/scripts/script_0086.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0086.inc --out $@
+
+$(BUILD_DIR)/assets/script_0087.bin: assets/text/scripts/script_0087.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0087.inc --out $@
+
+$(BUILD_DIR)/assets/script_0088.bin: assets/text/scripts/script_0088.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0088.inc --out $@
+
+$(BUILD_DIR)/assets/script_0089.bin: assets/text/scripts/script_0089.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0089.inc --out $@
+
+$(BUILD_DIR)/assets/script_0090.bin: assets/text/scripts/script_0090.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0090.inc --out $@
+
+$(BUILD_DIR)/assets/script_0091.bin: assets/text/scripts/script_0091.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0091.inc --out $@
+
+$(BUILD_DIR)/assets/script_0092.bin: assets/text/scripts/script_0092.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0092.inc --out $@
+
+$(BUILD_DIR)/assets/script_0093.bin: assets/text/scripts/script_0093.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0093.inc --out $@
+
+$(BUILD_DIR)/assets/script_0094.bin: assets/text/scripts/script_0094.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0094.inc --out $@
+
+$(BUILD_DIR)/assets/script_0095.bin: assets/text/scripts/script_0095.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0095.inc --out $@
+
+$(BUILD_DIR)/assets/script_0096.bin: assets/text/scripts/script_0096.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0096.inc --out $@
+
+$(BUILD_DIR)/assets/script_0097.bin: assets/text/scripts/script_0097.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0097.inc --out $@
+
+$(BUILD_DIR)/assets/script_0098.bin: assets/text/scripts/script_0098.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0098.inc --out $@
+
+$(BUILD_DIR)/assets/script_0099.bin: assets/text/scripts/script_0099.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0099.inc --out $@
+
+$(BUILD_DIR)/assets/script_0100.bin: assets/text/scripts/script_0100.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0100.inc --out $@
+
+$(BUILD_DIR)/assets/script_0101.bin: assets/text/scripts/script_0101.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0101.inc --out $@
+
+$(BUILD_DIR)/assets/script_0102.bin: assets/text/scripts/script_0102.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0102.inc --out $@
+
+$(BUILD_DIR)/assets/script_0103.bin: assets/text/scripts/script_0103.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0103.inc --out $@
+
+$(BUILD_DIR)/assets/script_0104.bin: assets/text/scripts/script_0104.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0104.inc --out $@
+
+$(BUILD_DIR)/assets/script_0105.bin: assets/text/scripts/script_0105.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0105.inc --out $@
+
+$(BUILD_DIR)/assets/script_0106.bin: assets/text/scripts/script_0106.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0106.inc --out $@
+
+$(BUILD_DIR)/assets/script_0107.bin: assets/text/scripts/script_0107.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0107.inc --out $@
+
+$(BUILD_DIR)/assets/script_0108.bin: assets/text/scripts/script_0108.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0108.inc --out $@
+
+$(BUILD_DIR)/assets/script_0109.bin: assets/text/scripts/script_0109.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0109.inc --out $@
+
+$(BUILD_DIR)/assets/script_0110.bin: assets/text/scripts/script_0110.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0110.inc --out $@
+
+$(BUILD_DIR)/assets/script_0111.bin: assets/text/scripts/script_0111.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0111.inc --out $@
+
+$(BUILD_DIR)/assets/script_0112.bin: assets/text/scripts/script_0112.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0112.inc --out $@
+
+$(BUILD_DIR)/assets/script_0113.bin: assets/text/scripts/script_0113.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0113.inc --out $@
+
+$(BUILD_DIR)/assets/script_0114.bin: assets/text/scripts/script_0114.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0114.inc --out $@
+
+$(BUILD_DIR)/assets/script_0115.bin: assets/text/scripts/script_0115.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0115.inc --out $@
+
+$(BUILD_DIR)/assets/script_0116.bin: assets/text/scripts/script_0116.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0116.inc --out $@
+
+$(BUILD_DIR)/assets/script_0117.bin: assets/text/scripts/script_0117.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0117.inc --out $@
+
+$(BUILD_DIR)/assets/script_0118.bin: assets/text/scripts/script_0118.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0118.inc --out $@
+
+$(BUILD_DIR)/assets/script_0119.bin: assets/text/scripts/script_0119.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0119.inc --out $@
+
+$(BUILD_DIR)/assets/script_0120.bin: assets/text/scripts/script_0120.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0120.inc --out $@
+
+$(BUILD_DIR)/assets/script_0121.bin: assets/text/scripts/script_0121.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0121.inc --out $@
+
+$(BUILD_DIR)/assets/script_0122.bin: assets/text/scripts/script_0122.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0122.inc --out $@
+
+$(BUILD_DIR)/assets/script_0123.bin: assets/text/scripts/script_0123.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0123.inc --out $@
+
+$(BUILD_DIR)/assets/script_0124.bin: assets/text/scripts/script_0124.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0124.inc --out $@
+
+$(BUILD_DIR)/assets/script_0125.bin: assets/text/scripts/script_0125.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0125.inc --out $@
+
+$(BUILD_DIR)/assets/script_0126.bin: assets/text/scripts/script_0126.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0126.inc --out $@
+
+$(BUILD_DIR)/assets/script_0127.bin: assets/text/scripts/script_0127.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0127.inc --out $@
+
+$(BUILD_DIR)/assets/script_0128.bin: assets/text/scripts/script_0128.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0128.inc --out $@
+
+$(BUILD_DIR)/assets/script_0129.bin: assets/text/scripts/script_0129.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0129.inc --out $@
+
+$(BUILD_DIR)/assets/script_0130.bin: assets/text/scripts/script_0130.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0130.inc --out $@
+
+$(BUILD_DIR)/assets/script_0131.bin: assets/text/scripts/script_0131.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0131.inc --out $@
+
+$(BUILD_DIR)/assets/script_0132.bin: assets/text/scripts/script_0132.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0132.inc --out $@
+
+$(BUILD_DIR)/assets/script_0133.bin: assets/text/scripts/script_0133.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0133.inc --out $@
+
+$(BUILD_DIR)/assets/script_0134.bin: assets/text/scripts/script_0134.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0134.inc --out $@
+
+$(BUILD_DIR)/assets/script_0135.bin: assets/text/scripts/script_0135.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0135.inc --out $@
+
+$(BUILD_DIR)/assets/script_0136.bin: assets/text/scripts/script_0136.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0136.inc --out $@
+
+$(BUILD_DIR)/assets/script_0137.bin: assets/text/scripts/script_0137.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0137.inc --out $@
+
+$(BUILD_DIR)/assets/script_0138.bin: assets/text/scripts/script_0138.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0138.inc --out $@
+
+$(BUILD_DIR)/assets/script_0139.bin: assets/text/scripts/script_0139.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0139.inc --out $@
+
+$(BUILD_DIR)/assets/script_0140.bin: assets/text/scripts/script_0140.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0140.inc --out $@
+
+$(BUILD_DIR)/assets/script_0141.bin: assets/text/scripts/script_0141.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0141.inc --out $@
+
+$(BUILD_DIR)/assets/script_0142.bin: assets/text/scripts/script_0142.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0142.inc --out $@
+
+$(BUILD_DIR)/assets/script_0143.bin: assets/text/scripts/script_0143.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0143.inc --out $@
+
+$(BUILD_DIR)/assets/script_0144.bin: assets/text/scripts/script_0144.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0144.inc --out $@
+
+$(BUILD_DIR)/assets/script_0145.bin: assets/text/scripts/script_0145.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0145.inc --out $@
+
+$(BUILD_DIR)/assets/script_0146.bin: assets/text/scripts/script_0146.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0146.inc --out $@
+
+$(BUILD_DIR)/assets/script_0147.bin: assets/text/scripts/script_0147.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0147.inc --out $@
+
+$(BUILD_DIR)/assets/script_0148.bin: assets/text/scripts/script_0148.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0148.inc --out $@
+
+$(BUILD_DIR)/assets/script_0149.bin: assets/text/scripts/script_0149.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0149.inc --out $@
+
+$(BUILD_DIR)/assets/script_0150.bin: assets/text/scripts/script_0150.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0150.inc --out $@
+
+$(BUILD_DIR)/assets/script_0151.bin: assets/text/scripts/script_0151.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0151.inc --out $@
+
+$(BUILD_DIR)/assets/script_0152.bin: assets/text/scripts/script_0152.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0152.inc --out $@
+
+$(BUILD_DIR)/assets/script_0153.bin: assets/text/scripts/script_0153.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0153.inc --out $@
+
+$(BUILD_DIR)/assets/script_0154.bin: assets/text/scripts/script_0154.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0154.inc --out $@
+
+$(BUILD_DIR)/assets/script_0155.bin: assets/text/scripts/script_0155.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0155.inc --out $@
+
+$(BUILD_DIR)/assets/script_0156.bin: assets/text/scripts/script_0156.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0156.inc --out $@
+
+$(BUILD_DIR)/assets/script_0157.bin: assets/text/scripts/script_0157.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0157.inc --out $@
+
+$(BUILD_DIR)/assets/script_0158.bin: assets/text/scripts/script_0158.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0158.inc --out $@
+
+$(BUILD_DIR)/assets/script_0159.bin: assets/text/scripts/script_0159.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0159.inc --out $@
+
+$(BUILD_DIR)/assets/script_0160.bin: assets/text/scripts/script_0160.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0160.inc --out $@
+
+$(BUILD_DIR)/assets/script_0161.bin: assets/text/scripts/script_0161.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0161.inc --out $@
+
+$(BUILD_DIR)/assets/script_0162.bin: assets/text/scripts/script_0162.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0162.inc --out $@
+
+$(BUILD_DIR)/assets/script_0163.bin: assets/text/scripts/script_0163.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0163.inc --out $@
+
+$(BUILD_DIR)/assets/script_0164.bin: assets/text/scripts/script_0164.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0164.inc --out $@
+
+$(BUILD_DIR)/assets/script_0165.bin: assets/text/scripts/script_0165.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0165.inc --out $@
+
+$(BUILD_DIR)/assets/script_0166.bin: assets/text/scripts/script_0166.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0166.inc --out $@
+
+$(BUILD_DIR)/assets/script_0167.bin: assets/text/scripts/script_0167.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0167.inc --out $@
+
+$(BUILD_DIR)/assets/script_0168.bin: assets/text/scripts/script_0168.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0168.inc --out $@
+
+$(BUILD_DIR)/assets/script_0169.bin: assets/text/scripts/script_0169.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0169.inc --out $@
+
+$(BUILD_DIR)/assets/script_0170.bin: assets/text/scripts/script_0170.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0170.inc --out $@
+
+$(BUILD_DIR)/assets/script_0171.bin: assets/text/scripts/script_0171.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0171.inc --out $@
+
+$(BUILD_DIR)/assets/script_0172.bin: assets/text/scripts/script_0172.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0172.inc --out $@
+
+$(BUILD_DIR)/assets/script_0173.bin: assets/text/scripts/script_0173.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0173.inc --out $@
+
+$(BUILD_DIR)/assets/script_0174.bin: assets/text/scripts/script_0174.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0174.inc --out $@
+
+$(BUILD_DIR)/assets/script_0175.bin: assets/text/scripts/script_0175.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0175.inc --out $@
+
+$(BUILD_DIR)/assets/script_0176.bin: assets/text/scripts/script_0176.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0176.inc --out $@
+
+$(BUILD_DIR)/assets/script_0177.bin: assets/text/scripts/script_0177.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0177.inc --out $@
+
+$(BUILD_DIR)/assets/script_0178.bin: assets/text/scripts/script_0178.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0178.inc --out $@
+
+$(BUILD_DIR)/assets/script_0179.bin: assets/text/scripts/script_0179.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0179.inc --out $@
+
+$(BUILD_DIR)/assets/script_0180.bin: assets/text/scripts/script_0180.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0180.inc --out $@
+
+$(BUILD_DIR)/assets/script_0181.bin: assets/text/scripts/script_0181.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0181.inc --out $@
+
+$(BUILD_DIR)/assets/script_0182.bin: assets/text/scripts/script_0182.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0182.inc --out $@
+
+$(BUILD_DIR)/assets/script_0183.bin: assets/text/scripts/script_0183.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0183.inc --out $@
+
+$(BUILD_DIR)/assets/script_0184.bin: assets/text/scripts/script_0184.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0184.inc --out $@
+
+$(BUILD_DIR)/assets/script_0185.bin: assets/text/scripts/script_0185.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0185.inc --out $@
+
+$(BUILD_DIR)/assets/script_0186.bin: assets/text/scripts/script_0186.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0186.inc --out $@
+
+$(BUILD_DIR)/assets/script_0187.bin: assets/text/scripts/script_0187.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0187.inc --out $@
+
+$(BUILD_DIR)/assets/script_0188.bin: assets/text/scripts/script_0188.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0188.inc --out $@
+
+$(BUILD_DIR)/assets/script_0189.bin: assets/text/scripts/script_0189.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0189.inc --out $@
+
+$(BUILD_DIR)/assets/script_0190.bin: assets/text/scripts/script_0190.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0190.inc --out $@
+
+$(BUILD_DIR)/assets/script_0191.bin: assets/text/scripts/script_0191.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0191.inc --out $@
+
+$(BUILD_DIR)/assets/script_0192.bin: assets/text/scripts/script_0192.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0192.inc --out $@
+
+$(BUILD_DIR)/assets/script_0193.bin: assets/text/scripts/script_0193.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0193.inc --out $@
+
+$(BUILD_DIR)/assets/script_0194.bin: assets/text/scripts/script_0194.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0194.inc --out $@
+
+$(BUILD_DIR)/assets/script_0195.bin: assets/text/scripts/script_0195.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0195.inc --out $@
+
+$(BUILD_DIR)/assets/script_0196.bin: assets/text/scripts/script_0196.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0196.inc --out $@
+
+$(BUILD_DIR)/assets/script_0197.bin: assets/text/scripts/script_0197.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0197.inc --out $@
+
+$(BUILD_DIR)/assets/script_0198.bin: assets/text/scripts/script_0198.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0198.inc --out $@
+
+$(BUILD_DIR)/assets/script_0199.bin: assets/text/scripts/script_0199.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0199.inc --out $@
+
+$(BUILD_DIR)/assets/script_0200.bin: assets/text/scripts/script_0200.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0200.inc --out $@
+
+$(BUILD_DIR)/assets/script_0201.bin: assets/text/scripts/script_0201.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0201.inc --out $@
+
+$(BUILD_DIR)/assets/script_0202.bin: assets/text/scripts/script_0202.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0202.inc --out $@
+
+$(BUILD_DIR)/assets/script_0203.bin: assets/text/scripts/script_0203.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0203.inc --out $@
+
+$(BUILD_DIR)/assets/script_0204.bin: assets/text/scripts/script_0204.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0204.inc --out $@
+
+$(BUILD_DIR)/assets/script_0205.bin: assets/text/scripts/script_0205.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0205.inc --out $@
+
+$(BUILD_DIR)/assets/script_0206.bin: assets/text/scripts/script_0206.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0206.inc --out $@
+
+$(BUILD_DIR)/assets/script_0207.bin: assets/text/scripts/script_0207.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0207.inc --out $@
+
+$(BUILD_DIR)/assets/script_0208.bin: assets/text/scripts/script_0208.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0208.inc --out $@
+
+$(BUILD_DIR)/assets/script_0209.bin: assets/text/scripts/script_0209.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0209.inc --out $@
+
+$(BUILD_DIR)/assets/script_0210.bin: assets/text/scripts/script_0210.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0210.inc --out $@
+
+$(BUILD_DIR)/assets/script_0211.bin: assets/text/scripts/script_0211.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0211.inc --out $@
+
+$(BUILD_DIR)/assets/script_0212.bin: assets/text/scripts/script_0212.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0212.inc --out $@
+
+$(BUILD_DIR)/assets/script_0213.bin: assets/text/scripts/script_0213.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0213.inc --out $@
+
+$(BUILD_DIR)/assets/script_0214.bin: assets/text/scripts/script_0214.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0214.inc --out $@
+
+$(BUILD_DIR)/assets/script_0215.bin: assets/text/scripts/script_0215.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0215.inc --out $@
+
+$(BUILD_DIR)/assets/script_0216.bin: assets/text/scripts/script_0216.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0216.inc --out $@
+
+$(BUILD_DIR)/assets/script_0217.bin: assets/text/scripts/script_0217.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0217.inc --out $@
+
+$(BUILD_DIR)/assets/script_0218.bin: assets/text/scripts/script_0218.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0218.inc --out $@
+
+$(BUILD_DIR)/assets/script_0219.bin: assets/text/scripts/script_0219.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0219.inc --out $@
+
+$(BUILD_DIR)/assets/script_0220.bin: assets/text/scripts/script_0220.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0220.inc --out $@
+
+$(BUILD_DIR)/assets/script_0221.bin: assets/text/scripts/script_0221.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0221.inc --out $@
+
+$(BUILD_DIR)/assets/script_0222.bin: assets/text/scripts/script_0222.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0222.inc --out $@
+
+$(BUILD_DIR)/assets/script_0223.bin: assets/text/scripts/script_0223.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0223.inc --out $@
+
+$(BUILD_DIR)/assets/script_0224.bin: assets/text/scripts/script_0224.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0224.inc --out $@
+
+$(BUILD_DIR)/assets/script_0225.bin: assets/text/scripts/script_0225.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0225.inc --out $@
+
+$(BUILD_DIR)/assets/script_0226.bin: assets/text/scripts/script_0226.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0226.inc --out $@
+
+$(BUILD_DIR)/assets/script_0227.bin: assets/text/scripts/script_0227.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0227.inc --out $@
+
+$(BUILD_DIR)/assets/script_0228.bin: assets/text/scripts/script_0228.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0228.inc --out $@
+
+$(BUILD_DIR)/assets/script_0229.bin: assets/text/scripts/script_0229.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0229.inc --out $@
+
+$(BUILD_DIR)/assets/script_0230.bin: assets/text/scripts/script_0230.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0230.inc --out $@
+
+$(BUILD_DIR)/assets/script_0231.bin: assets/text/scripts/script_0231.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0231.inc --out $@
+
+$(BUILD_DIR)/assets/script_0232.bin: assets/text/scripts/script_0232.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0232.inc --out $@
+
+$(BUILD_DIR)/assets/script_0233.bin: assets/text/scripts/script_0233.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0233.inc --out $@
+
+$(BUILD_DIR)/assets/script_0234.bin: assets/text/scripts/script_0234.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0234.inc --out $@
+
+$(BUILD_DIR)/assets/script_0235.bin: assets/text/scripts/script_0235.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0235.inc --out $@
+
+$(BUILD_DIR)/assets/script_0236.bin: assets/text/scripts/script_0236.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0236.inc --out $@
+
+$(BUILD_DIR)/assets/script_0237.bin: assets/text/scripts/script_0237.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0237.inc --out $@
+
+$(BUILD_DIR)/assets/script_0238.bin: assets/text/scripts/script_0238.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0238.inc --out $@
+
+$(BUILD_DIR)/assets/script_0239.bin: assets/text/scripts/script_0239.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0239.inc --out $@
+
+$(BUILD_DIR)/assets/script_0240.bin: assets/text/scripts/script_0240.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0240.inc --out $@
+
+$(BUILD_DIR)/assets/script_0241.bin: assets/text/scripts/script_0241.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0241.inc --out $@
+
+$(BUILD_DIR)/assets/script_0242.bin: assets/text/scripts/script_0242.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0242.inc --out $@
+
+$(BUILD_DIR)/assets/script_0243.bin: assets/text/scripts/script_0243.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0243.inc --out $@
+
+$(BUILD_DIR)/assets/script_0244.bin: assets/text/scripts/script_0244.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0244.inc --out $@
+
+$(BUILD_DIR)/assets/script_0245.bin: assets/text/scripts/script_0245.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0245.inc --out $@
+
+$(BUILD_DIR)/assets/script_0246.bin: assets/text/scripts/script_0246.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0246.inc --out $@
+
+$(BUILD_DIR)/assets/script_0247.bin: assets/text/scripts/script_0247.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0247.inc --out $@
+
+$(BUILD_DIR)/assets/script_0248.bin: assets/text/scripts/script_0248.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0248.inc --out $@
+
+$(BUILD_DIR)/assets/script_0249.bin: assets/text/scripts/script_0249.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0249.inc --out $@
+
+$(BUILD_DIR)/assets/script_0250.bin: assets/text/scripts/script_0250.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0250.inc --out $@
+
+$(BUILD_DIR)/assets/script_0251.bin: assets/text/scripts/script_0251.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0251.inc --out $@
+
+$(BUILD_DIR)/assets/script_0252.bin: assets/text/scripts/script_0252.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0252.inc --out $@
+
+$(BUILD_DIR)/assets/script_0253.bin: assets/text/scripts/script_0253.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0253.inc --out $@
+
+$(BUILD_DIR)/assets/script_0254.bin: assets/text/scripts/script_0254.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0254.inc --out $@
+
+$(BUILD_DIR)/assets/script_0255.bin: assets/text/scripts/script_0255.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0255.inc --out $@
+
+$(BUILD_DIR)/assets/script_0256.bin: assets/text/scripts/script_0256.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0256.inc --out $@
+
+$(BUILD_DIR)/assets/script_0257.bin: assets/text/scripts/script_0257.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0257.inc --out $@
+
+$(BUILD_DIR)/assets/script_0258.bin: assets/text/scripts/script_0258.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0258.inc --out $@
+
+$(BUILD_DIR)/assets/script_0259.bin: assets/text/scripts/script_0259.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0259.inc --out $@
+
+$(BUILD_DIR)/assets/script_0260.bin: assets/text/scripts/script_0260.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0260.inc --out $@
+
+$(BUILD_DIR)/assets/script_0261.bin: assets/text/scripts/script_0261.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0261.inc --out $@
+
+$(BUILD_DIR)/assets/script_0262.bin: assets/text/scripts/script_0262.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0262.inc --out $@
+
+$(BUILD_DIR)/assets/script_0263.bin: assets/text/scripts/script_0263.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0263.inc --out $@
+
+$(BUILD_DIR)/assets/script_0264.bin: assets/text/scripts/script_0264.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0264.inc --out $@
+
+$(BUILD_DIR)/assets/script_0265.bin: assets/text/scripts/script_0265.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0265.inc --out $@
+
+$(BUILD_DIR)/assets/script_0266.bin: assets/text/scripts/script_0266.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0266.inc --out $@
+
+$(BUILD_DIR)/assets/script_0267.bin: assets/text/scripts/script_0267.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0267.inc --out $@
+
+$(BUILD_DIR)/assets/script_0268.bin: assets/text/scripts/script_0268.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0268.inc --out $@
+
+$(BUILD_DIR)/assets/script_0269.bin: assets/text/scripts/script_0269.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0269.inc --out $@
+
+$(BUILD_DIR)/assets/script_0270.bin: assets/text/scripts/script_0270.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0270.inc --out $@
+
+$(BUILD_DIR)/assets/script_0271.bin: assets/text/scripts/script_0271.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0271.inc --out $@
+
+$(BUILD_DIR)/assets/script_0272.bin: assets/text/scripts/script_0272.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0272.inc --out $@
+
+$(BUILD_DIR)/assets/script_0273.bin: assets/text/scripts/script_0273.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0273.inc --out $@
+
+$(BUILD_DIR)/assets/script_0274.bin: assets/text/scripts/script_0274.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0274.inc --out $@
+
+$(BUILD_DIR)/assets/script_0275.bin: assets/text/scripts/script_0275.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0275.inc --out $@
+
+$(BUILD_DIR)/assets/script_0276.bin: assets/text/scripts/script_0276.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0276.inc --out $@
+
+$(BUILD_DIR)/assets/script_0277.bin: assets/text/scripts/script_0277.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0277.inc --out $@
+
+$(BUILD_DIR)/assets/script_0278.bin: assets/text/scripts/script_0278.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0278.inc --out $@
+
+$(BUILD_DIR)/assets/script_0279.bin: assets/text/scripts/script_0279.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0279.inc --out $@
+
+$(BUILD_DIR)/assets/script_0280.bin: assets/text/scripts/script_0280.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0280.inc --out $@
+
+$(BUILD_DIR)/assets/script_0281.bin: assets/text/scripts/script_0281.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0281.inc --out $@
+
+$(BUILD_DIR)/assets/script_0282.bin: assets/text/scripts/script_0282.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0282.inc --out $@
+
+$(BUILD_DIR)/assets/script_0283.bin: assets/text/scripts/script_0283.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0283.inc --out $@
+
+$(BUILD_DIR)/assets/script_0284.bin: assets/text/scripts/script_0284.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0284.inc --out $@
+
+$(BUILD_DIR)/assets/script_0285.bin: assets/text/scripts/script_0285.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0285.inc --out $@
+
+$(BUILD_DIR)/assets/script_0286.bin: assets/text/scripts/script_0286.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0286.inc --out $@
+
+$(BUILD_DIR)/assets/script_0287.bin: assets/text/scripts/script_0287.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0287.inc --out $@
+
+$(BUILD_DIR)/assets/script_0288.bin: assets/text/scripts/script_0288.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0288.inc --out $@
+
+$(BUILD_DIR)/assets/script_0289.bin: assets/text/scripts/script_0289.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0289.inc --out $@
+
+$(BUILD_DIR)/assets/script_0290.bin: assets/text/scripts/script_0290.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0290.inc --out $@
+
+$(BUILD_DIR)/assets/script_0291.bin: assets/text/scripts/script_0291.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0291.inc --out $@
+
+$(BUILD_DIR)/assets/script_0292.bin: assets/text/scripts/script_0292.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0292.inc --out $@
+
+$(BUILD_DIR)/assets/script_0293.bin: assets/text/scripts/script_0293.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0293.inc --out $@
+
+$(BUILD_DIR)/assets/script_0294.bin: assets/text/scripts/script_0294.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0294.inc --out $@
+
+$(BUILD_DIR)/assets/script_0295.bin: assets/text/scripts/script_0295.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0295.inc --out $@
+
+$(BUILD_DIR)/assets/script_0296.bin: assets/text/scripts/script_0296.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0296.inc --out $@
+
+$(BUILD_DIR)/assets/script_0297.bin: assets/text/scripts/script_0297.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0297.inc --out $@
+
+$(BUILD_DIR)/assets/script_0298.bin: assets/text/scripts/script_0298.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0298.inc --out $@
+
+$(BUILD_DIR)/assets/script_0299.bin: assets/text/scripts/script_0299.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0299.inc --out $@
+
+$(BUILD_DIR)/assets/script_0300.bin: assets/text/scripts/script_0300.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0300.inc --out $@
+
+$(BUILD_DIR)/assets/script_0301.bin: assets/text/scripts/script_0301.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0301.inc --out $@
+
+$(BUILD_DIR)/assets/script_0302.bin: assets/text/scripts/script_0302.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0302.inc --out $@
+
+$(BUILD_DIR)/assets/script_0303.bin: assets/text/scripts/script_0303.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0303.inc --out $@
+
+$(BUILD_DIR)/assets/script_0304.bin: assets/text/scripts/script_0304.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0304.inc --out $@
+
+$(BUILD_DIR)/assets/script_0305.bin: assets/text/scripts/script_0305.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0305.inc --out $@
+
+$(BUILD_DIR)/assets/script_0306.bin: assets/text/scripts/script_0306.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0306.inc --out $@
+
+$(BUILD_DIR)/assets/script_0307.bin: assets/text/scripts/script_0307.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0307.inc --out $@
+
+$(BUILD_DIR)/assets/script_0308.bin: assets/text/scripts/script_0308.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0308.inc --out $@
+
+$(BUILD_DIR)/assets/script_0309.bin: assets/text/scripts/script_0309.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0309.inc --out $@
+
+$(BUILD_DIR)/assets/script_0310.bin: assets/text/scripts/script_0310.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0310.inc --out $@
+
+$(BUILD_DIR)/assets/script_0311.bin: assets/text/scripts/script_0311.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0311.inc --out $@
+
+$(BUILD_DIR)/assets/script_0312.bin: assets/text/scripts/script_0312.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0312.inc --out $@
+
+$(BUILD_DIR)/assets/script_0313.bin: assets/text/scripts/script_0313.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0313.inc --out $@
+
+$(BUILD_DIR)/assets/script_0314.bin: assets/text/scripts/script_0314.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0314.inc --out $@
+
+$(BUILD_DIR)/assets/script_0315.bin: assets/text/scripts/script_0315.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0315.inc --out $@
+
+$(BUILD_DIR)/assets/script_0316.bin: assets/text/scripts/script_0316.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0316.inc --out $@
+
+$(BUILD_DIR)/assets/script_0317.bin: assets/text/scripts/script_0317.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0317.inc --out $@
+
+$(BUILD_DIR)/assets/script_0318.bin: assets/text/scripts/script_0318.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0318.inc --out $@
+
+$(BUILD_DIR)/assets/script_0319.bin: assets/text/scripts/script_0319.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0319.inc --out $@
+
+$(BUILD_DIR)/assets/script_0320.bin: assets/text/scripts/script_0320.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0320.inc --out $@
+
+$(BUILD_DIR)/assets/script_0321.bin: assets/text/scripts/script_0321.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0321.inc --out $@
+
+$(BUILD_DIR)/assets/script_0322.bin: assets/text/scripts/script_0322.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0322.inc --out $@
+
+$(BUILD_DIR)/assets/script_0323.bin: assets/text/scripts/script_0323.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0323.inc --out $@
+
+$(BUILD_DIR)/assets/script_0324.bin: assets/text/scripts/script_0324.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0324.inc --out $@
+
+$(BUILD_DIR)/assets/script_0325.bin: assets/text/scripts/script_0325.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0325.inc --out $@
+
+$(BUILD_DIR)/assets/script_0326.bin: assets/text/scripts/script_0326.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0326.inc --out $@
+
+$(BUILD_DIR)/assets/script_0327.bin: assets/text/scripts/script_0327.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0327.inc --out $@
+
+$(BUILD_DIR)/assets/script_0328.bin: assets/text/scripts/script_0328.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0328.inc --out $@
+
+$(BUILD_DIR)/assets/script_0329.bin: assets/text/scripts/script_0329.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0329.inc --out $@
+
+$(BUILD_DIR)/assets/script_0330.bin: assets/text/scripts/script_0330.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0330.inc --out $@
+
+$(BUILD_DIR)/assets/script_0331.bin: assets/text/scripts/script_0331.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0331.inc --out $@
+
+$(BUILD_DIR)/assets/script_0332.bin: assets/text/scripts/script_0332.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0332.inc --out $@
+
+$(BUILD_DIR)/assets/script_0333.bin: assets/text/scripts/script_0333.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0333.inc --out $@
+
+$(BUILD_DIR)/assets/script_0334.bin: assets/text/scripts/script_0334.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0334.inc --out $@
+
+$(BUILD_DIR)/assets/script_0335.bin: assets/text/scripts/script_0335.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0335.inc --out $@
+
+$(BUILD_DIR)/assets/script_0336.bin: assets/text/scripts/script_0336.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0336.inc --out $@
+
+$(BUILD_DIR)/assets/script_0337.bin: assets/text/scripts/script_0337.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0337.inc --out $@
+
+$(BUILD_DIR)/assets/script_0338.bin: assets/text/scripts/script_0338.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0338.inc --out $@
+
+$(BUILD_DIR)/assets/script_0339.bin: assets/text/scripts/script_0339.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0339.inc --out $@
+
+$(BUILD_DIR)/assets/script_0340.bin: assets/text/scripts/script_0340.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0340.inc --out $@
+
+$(BUILD_DIR)/assets/script_0341.bin: assets/text/scripts/script_0341.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0341.inc --out $@
+
+$(BUILD_DIR)/assets/script_0342.bin: assets/text/scripts/script_0342.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0342.inc --out $@
+
+$(BUILD_DIR)/assets/script_0343.bin: assets/text/scripts/script_0343.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0343.inc --out $@
+
+$(BUILD_DIR)/assets/script_0344.bin: assets/text/scripts/script_0344.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0344.inc --out $@
+
+$(BUILD_DIR)/assets/script_0345.bin: assets/text/scripts/script_0345.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0345.inc --out $@
+
+$(BUILD_DIR)/assets/script_0346.bin: assets/text/scripts/script_0346.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0346.inc --out $@
+
+$(BUILD_DIR)/assets/script_0347.bin: assets/text/scripts/script_0347.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0347.inc --out $@
+
+$(BUILD_DIR)/assets/script_0348.bin: assets/text/scripts/script_0348.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0348.inc --out $@
+
+$(BUILD_DIR)/assets/script_0349.bin: assets/text/scripts/script_0349.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0349.inc --out $@
+
+$(BUILD_DIR)/assets/script_0350.bin: assets/text/scripts/script_0350.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0350.inc --out $@
+
+$(BUILD_DIR)/assets/script_0351.bin: assets/text/scripts/script_0351.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0351.inc --out $@
+
+$(BUILD_DIR)/assets/script_0352.bin: assets/text/scripts/script_0352.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0352.inc --out $@
+
+$(BUILD_DIR)/assets/script_0353.bin: assets/text/scripts/script_0353.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0353.inc --out $@
+
+$(BUILD_DIR)/assets/script_0354.bin: assets/text/scripts/script_0354.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0354.inc --out $@
+
+$(BUILD_DIR)/assets/script_0355.bin: assets/text/scripts/script_0355.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0355.inc --out $@
+
+$(BUILD_DIR)/assets/script_0356.bin: assets/text/scripts/script_0356.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0356.inc --out $@
+
+$(BUILD_DIR)/assets/script_0357.bin: assets/text/scripts/script_0357.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0357.inc --out $@
+
+$(BUILD_DIR)/assets/script_0358.bin: assets/text/scripts/script_0358.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0358.inc --out $@
+
+$(BUILD_DIR)/assets/script_0359.bin: assets/text/scripts/script_0359.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0359.inc --out $@
+
+$(BUILD_DIR)/assets/script_0360.bin: assets/text/scripts/script_0360.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0360.inc --out $@
+
+$(BUILD_DIR)/assets/script_0361.bin: assets/text/scripts/script_0361.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0361.inc --out $@
+
+$(BUILD_DIR)/assets/script_0362.bin: assets/text/scripts/script_0362.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0362.inc --out $@
+
+$(BUILD_DIR)/assets/script_0363.bin: assets/text/scripts/script_0363.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0363.inc --out $@
+
+$(BUILD_DIR)/assets/script_0364.bin: assets/text/scripts/script_0364.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0364.inc --out $@
+
+$(BUILD_DIR)/assets/script_0365.bin: assets/text/scripts/script_0365.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0365.inc --out $@
+
+$(BUILD_DIR)/assets/script_0366.bin: assets/text/scripts/script_0366.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0366.inc --out $@
+
+$(BUILD_DIR)/assets/script_0367.bin: assets/text/scripts/script_0367.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0367.inc --out $@
+
+$(BUILD_DIR)/assets/script_0368.bin: assets/text/scripts/script_0368.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0368.inc --out $@
+
+$(BUILD_DIR)/assets/script_0369.bin: assets/text/scripts/script_0369.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0369.inc --out $@
+
+$(BUILD_DIR)/assets/script_0370.bin: assets/text/scripts/script_0370.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0370.inc --out $@
+
+$(BUILD_DIR)/assets/script_0371.bin: assets/text/scripts/script_0371.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0371.inc --out $@
+
+$(BUILD_DIR)/assets/script_0372.bin: assets/text/scripts/script_0372.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0372.inc --out $@
+
+$(BUILD_DIR)/assets/script_0373.bin: assets/text/scripts/script_0373.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0373.inc --out $@
+
+$(BUILD_DIR)/assets/script_0374.bin: assets/text/scripts/script_0374.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0374.inc --out $@
+
+$(BUILD_DIR)/assets/script_0375.bin: assets/text/scripts/script_0375.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0375.inc --out $@
+
+$(BUILD_DIR)/assets/script_0376.bin: assets/text/scripts/script_0376.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0376.inc --out $@
+
+$(BUILD_DIR)/assets/script_0377.bin: assets/text/scripts/script_0377.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0377.inc --out $@
+
+$(BUILD_DIR)/assets/script_0378.bin: assets/text/scripts/script_0378.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0378.inc --out $@
+
+$(BUILD_DIR)/assets/script_0379.bin: assets/text/scripts/script_0379.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0379.inc --out $@
+
+$(BUILD_DIR)/assets/script_0380.bin: assets/text/scripts/script_0380.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0380.inc --out $@
+
+$(BUILD_DIR)/assets/script_0381.bin: assets/text/scripts/script_0381.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0381.inc --out $@
+
+$(BUILD_DIR)/assets/script_0382.bin: assets/text/scripts/script_0382.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0382.inc --out $@
+
+$(BUILD_DIR)/assets/script_0383.bin: assets/text/scripts/script_0383.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0383.inc --out $@
+
+$(BUILD_DIR)/assets/script_0384.bin: assets/text/scripts/script_0384.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0384.inc --out $@
+
+$(BUILD_DIR)/assets/script_0385.bin: assets/text/scripts/script_0385.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0385.inc --out $@
+
+$(BUILD_DIR)/assets/script_0386.bin: assets/text/scripts/script_0386.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0386.inc --out $@
+
+$(BUILD_DIR)/assets/script_0387.bin: assets/text/scripts/script_0387.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0387.inc --out $@
+
+$(BUILD_DIR)/assets/script_0388.bin: assets/text/scripts/script_0388.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0388.inc --out $@
+
+$(BUILD_DIR)/assets/script_0389.bin: assets/text/scripts/script_0389.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0389.inc --out $@
+
+$(BUILD_DIR)/assets/script_0390.bin: assets/text/scripts/script_0390.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0390.inc --out $@
+
+$(BUILD_DIR)/assets/script_0391.bin: assets/text/scripts/script_0391.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0391.inc --out $@
+
+$(BUILD_DIR)/assets/script_0392.bin: assets/text/scripts/script_0392.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0392.inc --out $@
+
+$(BUILD_DIR)/assets/script_0393.bin: assets/text/scripts/script_0393.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0393.inc --out $@
+
+$(BUILD_DIR)/assets/script_0394.bin: assets/text/scripts/script_0394.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0394.inc --out $@
+
+$(BUILD_DIR)/assets/script_0395.bin: assets/text/scripts/script_0395.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0395.inc --out $@
+
+$(BUILD_DIR)/assets/script_0396.bin: assets/text/scripts/script_0396.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0396.inc --out $@
+
+$(BUILD_DIR)/assets/script_0397.bin: assets/text/scripts/script_0397.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0397.inc --out $@
+
+$(BUILD_DIR)/assets/script_0398.bin: assets/text/scripts/script_0398.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0398.inc --out $@
+
+$(BUILD_DIR)/assets/script_0399.bin: assets/text/scripts/script_0399.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0399.inc --out $@
+
+$(BUILD_DIR)/assets/script_0400.bin: assets/text/scripts/script_0400.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0400.inc --out $@
+
+$(BUILD_DIR)/assets/script_0401.bin: assets/text/scripts/script_0401.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0401.inc --out $@
+
+$(BUILD_DIR)/assets/script_0402.bin: assets/text/scripts/script_0402.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0402.inc --out $@
+
+$(BUILD_DIR)/assets/script_0403.bin: assets/text/scripts/script_0403.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0403.inc --out $@
+
+$(BUILD_DIR)/assets/script_0404.bin: assets/text/scripts/script_0404.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0404.inc --out $@
+
+$(BUILD_DIR)/assets/script_0405.bin: assets/text/scripts/script_0405.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0405.inc --out $@
+
+$(BUILD_DIR)/assets/script_0406.bin: assets/text/scripts/script_0406.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0406.inc --out $@
+
+$(BUILD_DIR)/assets/script_0407.bin: assets/text/scripts/script_0407.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0407.inc --out $@
+
+$(BUILD_DIR)/assets/script_0408.bin: assets/text/scripts/script_0408.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0408.inc --out $@
+
+$(BUILD_DIR)/assets/script_0409.bin: assets/text/scripts/script_0409.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0409.inc --out $@
+
+$(BUILD_DIR)/assets/script_0410.bin: assets/text/scripts/script_0410.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0410.inc --out $@
+
+$(BUILD_DIR)/assets/script_0411.bin: assets/text/scripts/script_0411.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0411.inc --out $@
+
+$(BUILD_DIR)/assets/script_0412.bin: assets/text/scripts/script_0412.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0412.inc --out $@
+
+$(BUILD_DIR)/assets/script_0413.bin: assets/text/scripts/script_0413.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0413.inc --out $@
+
+$(BUILD_DIR)/assets/script_0414.bin: assets/text/scripts/script_0414.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0414.inc --out $@
+
+$(BUILD_DIR)/assets/script_0415.bin: assets/text/scripts/script_0415.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0415.inc --out $@
+
+$(BUILD_DIR)/assets/script_0416.bin: assets/text/scripts/script_0416.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0416.inc --out $@
+
+$(BUILD_DIR)/assets/script_0417.bin: assets/text/scripts/script_0417.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0417.inc --out $@
+
+$(BUILD_DIR)/assets/script_0418.bin: assets/text/scripts/script_0418.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0418.inc --out $@
+
+$(BUILD_DIR)/assets/script_0419.bin: assets/text/scripts/script_0419.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0419.inc --out $@
+
+$(BUILD_DIR)/assets/script_0420.bin: assets/text/scripts/script_0420.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0420.inc --out $@
+
+$(BUILD_DIR)/assets/script_0421.bin: assets/text/scripts/script_0421.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0421.inc --out $@
+
+$(BUILD_DIR)/assets/script_0422.bin: assets/text/scripts/script_0422.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0422.inc --out $@
+
+$(BUILD_DIR)/assets/script_0423.bin: assets/text/scripts/script_0423.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0423.inc --out $@
+
+$(BUILD_DIR)/assets/script_0424.bin: assets/text/scripts/script_0424.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0424.inc --out $@
+
+$(BUILD_DIR)/assets/script_0425.bin: assets/text/scripts/script_0425.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0425.inc --out $@
+
+$(BUILD_DIR)/assets/script_0426.bin: assets/text/scripts/script_0426.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0426.inc --out $@
+
+$(BUILD_DIR)/assets/script_0427.bin: assets/text/scripts/script_0427.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0427.inc --out $@
+
+$(BUILD_DIR)/assets/script_0428.bin: assets/text/scripts/script_0428.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0428.inc --out $@
+
+$(BUILD_DIR)/assets/script_0429.bin: assets/text/scripts/script_0429.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0429.inc --out $@
+
+$(BUILD_DIR)/assets/script_0430.bin: assets/text/scripts/script_0430.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0430.inc --out $@
+
+$(BUILD_DIR)/assets/script_0431.bin: assets/text/scripts/script_0431.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0431.inc --out $@
+
+$(BUILD_DIR)/assets/script_0432.bin: assets/text/scripts/script_0432.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0432.inc --out $@
+
+$(BUILD_DIR)/assets/script_0433.bin: assets/text/scripts/script_0433.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0433.inc --out $@
+
+$(BUILD_DIR)/assets/script_0434.bin: assets/text/scripts/script_0434.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0434.inc --out $@
+
+$(BUILD_DIR)/assets/script_0435.bin: assets/text/scripts/script_0435.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0435.inc --out $@
+
+$(BUILD_DIR)/assets/script_0436.bin: assets/text/scripts/script_0436.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0436.inc --out $@
+
+$(BUILD_DIR)/assets/script_0437.bin: assets/text/scripts/script_0437.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0437.inc --out $@
+
+$(BUILD_DIR)/assets/script_0438.bin: assets/text/scripts/script_0438.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0438.inc --out $@
+
+$(BUILD_DIR)/assets/script_0439.bin: assets/text/scripts/script_0439.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0439.inc --out $@
+
+$(BUILD_DIR)/assets/script_0440.bin: assets/text/scripts/script_0440.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0440.inc --out $@
+
+$(BUILD_DIR)/assets/script_0441.bin: assets/text/scripts/script_0441.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0441.inc --out $@
+
+$(BUILD_DIR)/assets/script_0442.bin: assets/text/scripts/script_0442.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0442.inc --out $@
+
+$(BUILD_DIR)/assets/script_0443.bin: assets/text/scripts/script_0443.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0443.inc --out $@
+
+$(BUILD_DIR)/assets/script_0444.bin: assets/text/scripts/script_0444.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0444.inc --out $@
+
+$(BUILD_DIR)/assets/script_0445.bin: assets/text/scripts/script_0445.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0445.inc --out $@
+
+$(BUILD_DIR)/assets/script_0446.bin: assets/text/scripts/script_0446.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0446.inc --out $@
+
+$(BUILD_DIR)/assets/script_0447.bin: assets/text/scripts/script_0447.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0447.inc --out $@
+
+$(BUILD_DIR)/assets/script_0448.bin: assets/text/scripts/script_0448.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0448.inc --out $@
+
+$(BUILD_DIR)/assets/script_0449.bin: assets/text/scripts/script_0449.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0449.inc --out $@
+
+$(BUILD_DIR)/assets/script_0450.bin: assets/text/scripts/script_0450.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0450.inc --out $@
+
+$(BUILD_DIR)/assets/script_0451.bin: assets/text/scripts/script_0451.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0451.inc --out $@
+
+$(BUILD_DIR)/assets/script_0452.bin: assets/text/scripts/script_0452.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0452.inc --out $@
+
+$(BUILD_DIR)/assets/script_0453.bin: assets/text/scripts/script_0453.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0453.inc --out $@
+
+$(BUILD_DIR)/assets/script_0454.bin: assets/text/scripts/script_0454.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0454.inc --out $@
+
+$(BUILD_DIR)/assets/script_0455.bin: assets/text/scripts/script_0455.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0455.inc --out $@
+
+$(BUILD_DIR)/assets/script_0456.bin: assets/text/scripts/script_0456.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0456.inc --out $@
+
+$(BUILD_DIR)/assets/script_0457.bin: assets/text/scripts/script_0457.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0457.inc --out $@
+
+$(BUILD_DIR)/assets/script_0458.bin: assets/text/scripts/script_0458.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0458.inc --out $@
+
+$(BUILD_DIR)/assets/script_0459.bin: assets/text/scripts/script_0459.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0459.inc --out $@
+
+$(BUILD_DIR)/assets/script_0460.bin: assets/text/scripts/script_0460.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0460.inc --out $@
+
+$(BUILD_DIR)/assets/script_0461.bin: assets/text/scripts/script_0461.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0461.inc --out $@
+
+$(BUILD_DIR)/assets/script_0462.bin: assets/text/scripts/script_0462.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0462.inc --out $@
+
+$(BUILD_DIR)/assets/script_0463.bin: assets/text/scripts/script_0463.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0463.inc --out $@
+
+$(BUILD_DIR)/assets/script_0464.bin: assets/text/scripts/script_0464.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0464.inc --out $@
+
+$(BUILD_DIR)/assets/script_0465.bin: assets/text/scripts/script_0465.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0465.inc --out $@
+
+$(BUILD_DIR)/assets/script_0466.bin: assets/text/scripts/script_0466.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0466.inc --out $@
+
+$(BUILD_DIR)/assets/script_0467.bin: assets/text/scripts/script_0467.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0467.inc --out $@
+
+$(BUILD_DIR)/assets/script_0468.bin: assets/text/scripts/script_0468.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0468.inc --out $@
+
+$(BUILD_DIR)/assets/script_0469.bin: assets/text/scripts/script_0469.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0469.inc --out $@
+
+$(BUILD_DIR)/assets/script_0470.bin: assets/text/scripts/script_0470.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0470.inc --out $@
+
+$(BUILD_DIR)/assets/script_0471.bin: assets/text/scripts/script_0471.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0471.inc --out $@
+
+$(BUILD_DIR)/assets/script_0472.bin: assets/text/scripts/script_0472.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0472.inc --out $@
+
+$(BUILD_DIR)/assets/script_0473.bin: assets/text/scripts/script_0473.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0473.inc --out $@
+
+$(BUILD_DIR)/assets/script_0474.bin: assets/text/scripts/script_0474.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0474.inc --out $@
+
+$(BUILD_DIR)/assets/script_0475.bin: assets/text/scripts/script_0475.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0475.inc --out $@
+
+$(BUILD_DIR)/assets/script_0476.bin: assets/text/scripts/script_0476.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0476.inc --out $@
+
+$(BUILD_DIR)/assets/script_0477.bin: assets/text/scripts/script_0477.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0477.inc --out $@
+
+$(BUILD_DIR)/assets/script_0478.bin: assets/text/scripts/script_0478.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0478.inc --out $@
+
+$(BUILD_DIR)/assets/script_0479.bin: assets/text/scripts/script_0479.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0479.inc --out $@
+
+$(BUILD_DIR)/assets/script_0480.bin: assets/text/scripts/script_0480.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0480.inc --out $@
+
+$(BUILD_DIR)/assets/script_0481.bin: assets/text/scripts/script_0481.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0481.inc --out $@
+
+$(BUILD_DIR)/assets/script_0482.bin: assets/text/scripts/script_0482.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0482.inc --out $@
+
+$(BUILD_DIR)/assets/script_0483.bin: assets/text/scripts/script_0483.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0483.inc --out $@
+
+$(BUILD_DIR)/assets/script_0484.bin: assets/text/scripts/script_0484.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0484.inc --out $@
+
+$(BUILD_DIR)/assets/script_0485.bin: assets/text/scripts/script_0485.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0485.inc --out $@
+
+$(BUILD_DIR)/assets/script_0486.bin: assets/text/scripts/script_0486.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0486.inc --out $@
+
+$(BUILD_DIR)/assets/script_0487.bin: assets/text/scripts/script_0487.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0487.inc --out $@
+
+$(BUILD_DIR)/assets/script_0488.bin: assets/text/scripts/script_0488.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0488.inc --out $@
+
+$(BUILD_DIR)/assets/script_0489.bin: assets/text/scripts/script_0489.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0489.inc --out $@
+
+$(BUILD_DIR)/assets/script_0490.bin: assets/text/scripts/script_0490.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0490.inc --out $@
+
+$(BUILD_DIR)/assets/script_0491.bin: assets/text/scripts/script_0491.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0491.inc --out $@
+
+$(BUILD_DIR)/assets/script_0492.bin: assets/text/scripts/script_0492.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0492.inc --out $@
+
+$(BUILD_DIR)/assets/script_0493.bin: assets/text/scripts/script_0493.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0493.inc --out $@
+
+$(BUILD_DIR)/assets/script_0494.bin: assets/text/scripts/script_0494.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0494.inc --out $@
+
+$(BUILD_DIR)/assets/script_0495.bin: assets/text/scripts/script_0495.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0495.inc --out $@
+
+$(BUILD_DIR)/assets/script_0496.bin: assets/text/scripts/script_0496.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0496.inc --out $@
+
+$(BUILD_DIR)/assets/script_0497.bin: assets/text/scripts/script_0497.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0497.inc --out $@
+
+$(BUILD_DIR)/assets/script_0498.bin: assets/text/scripts/script_0498.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0498.inc --out $@
+
+$(BUILD_DIR)/assets/script_0499.bin: assets/text/scripts/script_0499.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0499.inc --out $@
+
+$(BUILD_DIR)/assets/script_0500.bin: assets/text/scripts/script_0500.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0500.inc --out $@
+
+$(BUILD_DIR)/assets/script_0501.bin: assets/text/scripts/script_0501.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0501.inc --out $@
+
+$(BUILD_DIR)/assets/script_0502.bin: assets/text/scripts/script_0502.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0502.inc --out $@
+
+$(BUILD_DIR)/assets/script_0503.bin: assets/text/scripts/script_0503.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0503.inc --out $@
+
+$(BUILD_DIR)/assets/script_0504.bin: assets/text/scripts/script_0504.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0504.inc --out $@
+
+$(BUILD_DIR)/assets/script_0505.bin: assets/text/scripts/script_0505.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0505.inc --out $@
+
+$(BUILD_DIR)/assets/script_0506.bin: assets/text/scripts/script_0506.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0506.inc --out $@
+
+$(BUILD_DIR)/assets/script_0507.bin: assets/text/scripts/script_0507.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0507.inc --out $@
+
+$(BUILD_DIR)/assets/script_0508.bin: assets/text/scripts/script_0508.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0508.inc --out $@
+
+$(BUILD_DIR)/assets/script_0509.bin: assets/text/scripts/script_0509.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0509.inc --out $@
+
+$(BUILD_DIR)/assets/script_0510.bin: assets/text/scripts/script_0510.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0510.inc --out $@
+
+$(BUILD_DIR)/assets/script_0511.bin: assets/text/scripts/script_0511.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0511.inc --out $@
+
+$(BUILD_DIR)/assets/script_0512.bin: assets/text/scripts/script_0512.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0512.inc --out $@
+
+$(BUILD_DIR)/assets/script_0513.bin: assets/text/scripts/script_0513.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0513.inc --out $@
+
+$(BUILD_DIR)/assets/script_0514.bin: assets/text/scripts/script_0514.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0514.inc --out $@
+
+$(BUILD_DIR)/assets/script_0515.bin: assets/text/scripts/script_0515.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0515.inc --out $@
+
+$(BUILD_DIR)/assets/script_0516.bin: assets/text/scripts/script_0516.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0516.inc --out $@
+
+$(BUILD_DIR)/assets/script_0517.bin: assets/text/scripts/script_0517.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0517.inc --out $@
+
+$(BUILD_DIR)/assets/script_0518.bin: assets/text/scripts/script_0518.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0518.inc --out $@
+
+$(BUILD_DIR)/assets/script_0519.bin: assets/text/scripts/script_0519.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0519.inc --out $@
+
+$(BUILD_DIR)/assets/script_0520.bin: assets/text/scripts/script_0520.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0520.inc --out $@
+
+$(BUILD_DIR)/assets/script_0521.bin: assets/text/scripts/script_0521.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0521.inc --out $@
+
+$(BUILD_DIR)/assets/script_0522.bin: assets/text/scripts/script_0522.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0522.inc --out $@
+
+$(BUILD_DIR)/assets/script_0523.bin: assets/text/scripts/script_0523.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0523.inc --out $@
+
+$(BUILD_DIR)/assets/script_0524.bin: assets/text/scripts/script_0524.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0524.inc --out $@
+
+$(BUILD_DIR)/assets/script_0525.bin: assets/text/scripts/script_0525.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0525.inc --out $@
+
+$(BUILD_DIR)/assets/script_0526.bin: assets/text/scripts/script_0526.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0526.inc --out $@
+
+$(BUILD_DIR)/assets/script_0527.bin: assets/text/scripts/script_0527.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0527.inc --out $@
+
+$(BUILD_DIR)/assets/script_0528.bin: assets/text/scripts/script_0528.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0528.inc --out $@
+
+$(BUILD_DIR)/assets/script_0529.bin: assets/text/scripts/script_0529.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0529.inc --out $@
+
+$(BUILD_DIR)/assets/script_0530.bin: assets/text/scripts/script_0530.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0530.inc --out $@
+
+$(BUILD_DIR)/assets/script_0531.bin: assets/text/scripts/script_0531.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0531.inc --out $@
+
+$(BUILD_DIR)/assets/script_0532.bin: assets/text/scripts/script_0532.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0532.inc --out $@
+
+$(BUILD_DIR)/assets/script_0533.bin: assets/text/scripts/script_0533.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0533.inc --out $@
+
+$(BUILD_DIR)/assets/script_0534.bin: assets/text/scripts/script_0534.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0534.inc --out $@
+
+$(BUILD_DIR)/assets/script_0535.bin: assets/text/scripts/script_0535.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0535.inc --out $@
+
+$(BUILD_DIR)/assets/script_0536.bin: assets/text/scripts/script_0536.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0536.inc --out $@
+
+$(BUILD_DIR)/assets/script_0537.bin: assets/text/scripts/script_0537.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0537.inc --out $@
+
+$(BUILD_DIR)/assets/script_0538.bin: assets/text/scripts/script_0538.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0538.inc --out $@
+
+$(BUILD_DIR)/assets/script_0539.bin: assets/text/scripts/script_0539.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0539.inc --out $@
+
+$(BUILD_DIR)/assets/script_0540.bin: assets/text/scripts/script_0540.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0540.inc --out $@
+
+$(BUILD_DIR)/assets/script_0541.bin: assets/text/scripts/script_0541.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0541.inc --out $@
+
+$(BUILD_DIR)/assets/script_0542.bin: assets/text/scripts/script_0542.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0542.inc --out $@
+
+$(BUILD_DIR)/assets/script_0543.bin: assets/text/scripts/script_0543.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0543.inc --out $@
+
+$(BUILD_DIR)/assets/script_0544.bin: assets/text/scripts/script_0544.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0544.inc --out $@
+
+$(BUILD_DIR)/assets/script_0545.bin: assets/text/scripts/script_0545.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0545.inc --out $@
+
+$(BUILD_DIR)/assets/script_0546.bin: assets/text/scripts/script_0546.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0546.inc --out $@
+
+$(BUILD_DIR)/assets/script_0547.bin: assets/text/scripts/script_0547.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0547.inc --out $@
+
+$(BUILD_DIR)/assets/script_0548.bin: assets/text/scripts/script_0548.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0548.inc --out $@
+
+$(BUILD_DIR)/assets/script_0549.bin: assets/text/scripts/script_0549.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0549.inc --out $@
+
+$(BUILD_DIR)/assets/script_0550.bin: assets/text/scripts/script_0550.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0550.inc --out $@
+
+$(BUILD_DIR)/assets/script_0551.bin: assets/text/scripts/script_0551.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0551.inc --out $@
+
+$(BUILD_DIR)/assets/script_0552.bin: assets/text/scripts/script_0552.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0552.inc --out $@
+
+$(BUILD_DIR)/assets/script_0553.bin: assets/text/scripts/script_0553.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0553.inc --out $@
+
+$(BUILD_DIR)/assets/script_0554.bin: assets/text/scripts/script_0554.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0554.inc --out $@
+
+$(BUILD_DIR)/assets/script_0555.bin: assets/text/scripts/script_0555.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0555.inc --out $@
+
+$(BUILD_DIR)/assets/script_0556.bin: assets/text/scripts/script_0556.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0556.inc --out $@
+
+$(BUILD_DIR)/assets/script_0557.bin: assets/text/scripts/script_0557.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0557.inc --out $@
+
+$(BUILD_DIR)/assets/script_0558.bin: assets/text/scripts/script_0558.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0558.inc --out $@
+
+$(BUILD_DIR)/assets/script_0559.bin: assets/text/scripts/script_0559.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0559.inc --out $@
+
+$(BUILD_DIR)/assets/script_0560.bin: assets/text/scripts/script_0560.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0560.inc --out $@
+
+$(BUILD_DIR)/assets/script_0561.bin: assets/text/scripts/script_0561.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0561.inc --out $@
+
+$(BUILD_DIR)/assets/script_0562.bin: assets/text/scripts/script_0562.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0562.inc --out $@
+
+$(BUILD_DIR)/assets/script_0563.bin: assets/text/scripts/script_0563.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0563.inc --out $@
+
+$(BUILD_DIR)/assets/script_0564.bin: assets/text/scripts/script_0564.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0564.inc --out $@
+
+$(BUILD_DIR)/assets/script_0565.bin: assets/text/scripts/script_0565.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0565.inc --out $@
+
+$(BUILD_DIR)/assets/script_0566.bin: assets/text/scripts/script_0566.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0566.inc --out $@
+
+$(BUILD_DIR)/assets/script_0567.bin: assets/text/scripts/script_0567.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0567.inc --out $@
+
+$(BUILD_DIR)/assets/script_0568.bin: assets/text/scripts/script_0568.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0568.inc --out $@
+
+$(BUILD_DIR)/assets/script_0569.bin: assets/text/scripts/script_0569.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0569.inc --out $@
+
+$(BUILD_DIR)/assets/script_0570.bin: assets/text/scripts/script_0570.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0570.inc --out $@
+
+$(BUILD_DIR)/assets/script_0571.bin: assets/text/scripts/script_0571.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0571.inc --out $@
+
+$(BUILD_DIR)/assets/script_0572.bin: assets/text/scripts/script_0572.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0572.inc --out $@
+
+$(BUILD_DIR)/assets/script_0573.bin: assets/text/scripts/script_0573.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0573.inc --out $@
+
+$(BUILD_DIR)/assets/script_0574.bin: assets/text/scripts/script_0574.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0574.inc --out $@
+
+$(BUILD_DIR)/assets/script_0575.bin: assets/text/scripts/script_0575.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0575.inc --out $@
+
+$(BUILD_DIR)/assets/script_0576.bin: assets/text/scripts/script_0576.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0576.inc --out $@
+
+$(BUILD_DIR)/assets/script_0577.bin: assets/text/scripts/script_0577.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0577.inc --out $@
+
+$(BUILD_DIR)/assets/script_0578.bin: assets/text/scripts/script_0578.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0578.inc --out $@
+
+$(BUILD_DIR)/assets/script_0579.bin: assets/text/scripts/script_0579.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0579.inc --out $@
+
+$(BUILD_DIR)/assets/script_0580.bin: assets/text/scripts/script_0580.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0580.inc --out $@
+
+$(BUILD_DIR)/assets/script_0581.bin: assets/text/scripts/script_0581.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0581.inc --out $@
+
+$(BUILD_DIR)/assets/script_0582.bin: assets/text/scripts/script_0582.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0582.inc --out $@
+
+$(BUILD_DIR)/assets/script_0583.bin: assets/text/scripts/script_0583.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0583.inc --out $@
+
+$(BUILD_DIR)/assets/script_0584.bin: assets/text/scripts/script_0584.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0584.inc --out $@
+
+$(BUILD_DIR)/assets/script_0585.bin: assets/text/scripts/script_0585.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0585.inc --out $@
+
+$(BUILD_DIR)/assets/script_0586.bin: assets/text/scripts/script_0586.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0586.inc --out $@
+
+$(BUILD_DIR)/assets/script_0587.bin: assets/text/scripts/script_0587.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0587.inc --out $@
+
+$(BUILD_DIR)/assets/script_0588.bin: assets/text/scripts/script_0588.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0588.inc --out $@
+
+$(BUILD_DIR)/assets/script_0589.bin: assets/text/scripts/script_0589.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0589.inc --out $@
+
+$(BUILD_DIR)/assets/script_0590.bin: assets/text/scripts/script_0590.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0590.inc --out $@
+
+$(BUILD_DIR)/assets/script_0591.bin: assets/text/scripts/script_0591.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0591.inc --out $@
+
+$(BUILD_DIR)/assets/script_0592.bin: assets/text/scripts/script_0592.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0592.inc --out $@
+
+$(BUILD_DIR)/assets/script_0593.bin: assets/text/scripts/script_0593.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0593.inc --out $@
+
+$(BUILD_DIR)/assets/script_0594.bin: assets/text/scripts/script_0594.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0594.inc --out $@
+
+$(BUILD_DIR)/assets/script_0595.bin: assets/text/scripts/script_0595.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0595.inc --out $@
+
+$(BUILD_DIR)/assets/script_0596.bin: assets/text/scripts/script_0596.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0596.inc --out $@
+
+$(BUILD_DIR)/assets/script_0597.bin: assets/text/scripts/script_0597.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0597.inc --out $@
+
+$(BUILD_DIR)/assets/script_0598.bin: assets/text/scripts/script_0598.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0598.inc --out $@
+
+$(BUILD_DIR)/assets/script_0599.bin: assets/text/scripts/script_0599.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0599.inc --out $@
+
+$(BUILD_DIR)/assets/script_0600.bin: assets/text/scripts/script_0600.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0600.inc --out $@
+
+$(BUILD_DIR)/assets/script_0601.bin: assets/text/scripts/script_0601.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0601.inc --out $@
+
+$(BUILD_DIR)/assets/script_0602.bin: assets/text/scripts/script_0602.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0602.inc --out $@
+
+$(BUILD_DIR)/assets/script_0603.bin: assets/text/scripts/script_0603.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0603.inc --out $@
+
+$(BUILD_DIR)/assets/script_0604.bin: assets/text/scripts/script_0604.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0604.inc --out $@
+
+$(BUILD_DIR)/assets/script_0605.bin: assets/text/scripts/script_0605.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0605.inc --out $@
+
+$(BUILD_DIR)/assets/script_0606.bin: assets/text/scripts/script_0606.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0606.inc --out $@
+
+$(BUILD_DIR)/assets/script_0607.bin: assets/text/scripts/script_0607.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0607.inc --out $@
+
+$(BUILD_DIR)/assets/script_0608.bin: assets/text/scripts/script_0608.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0608.inc --out $@
+
+$(BUILD_DIR)/assets/script_0609.bin: assets/text/scripts/script_0609.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0609.inc --out $@
+
+$(BUILD_DIR)/assets/script_0610.bin: assets/text/scripts/script_0610.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0610.inc --out $@
+
+$(BUILD_DIR)/assets/script_0611.bin: assets/text/scripts/script_0611.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0611.inc --out $@
+
+$(BUILD_DIR)/assets/script_0612.bin: assets/text/scripts/script_0612.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0612.inc --out $@
+
+$(BUILD_DIR)/assets/script_0613.bin: assets/text/scripts/script_0613.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0613.inc --out $@
+
+$(BUILD_DIR)/assets/script_0614.bin: assets/text/scripts/script_0614.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0614.inc --out $@
+
+$(BUILD_DIR)/assets/script_0615.bin: assets/text/scripts/script_0615.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0615.inc --out $@
+
+$(BUILD_DIR)/assets/script_0616.bin: assets/text/scripts/script_0616.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0616.inc --out $@
+
+$(BUILD_DIR)/assets/script_0617.bin: assets/text/scripts/script_0617.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0617.inc --out $@
+
+$(BUILD_DIR)/assets/script_0618.bin: assets/text/scripts/script_0618.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0618.inc --out $@
+
+$(BUILD_DIR)/assets/script_0619.bin: assets/text/scripts/script_0619.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0619.inc --out $@
+
+$(BUILD_DIR)/assets/script_0620.bin: assets/text/scripts/script_0620.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0620.inc --out $@
+
+$(BUILD_DIR)/assets/script_0621.bin: assets/text/scripts/script_0621.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0621.inc --out $@
+
+$(BUILD_DIR)/assets/script_0622.bin: assets/text/scripts/script_0622.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0622.inc --out $@
+
+$(BUILD_DIR)/assets/script_0623.bin: assets/text/scripts/script_0623.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0623.inc --out $@
+
+$(BUILD_DIR)/assets/script_0624.bin: assets/text/scripts/script_0624.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0624.inc --out $@
+
+$(BUILD_DIR)/assets/script_0625.bin: assets/text/scripts/script_0625.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0625.inc --out $@
+
+$(BUILD_DIR)/assets/script_0626.bin: assets/text/scripts/script_0626.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0626.inc --out $@
+
+$(BUILD_DIR)/assets/script_0627.bin: assets/text/scripts/script_0627.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0627.inc --out $@
+
+$(BUILD_DIR)/assets/script_0628.bin: assets/text/scripts/script_0628.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0628.inc --out $@
+
+$(BUILD_DIR)/assets/script_0629.bin: assets/text/scripts/script_0629.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0629.inc --out $@
+
+$(BUILD_DIR)/assets/script_0630.bin: assets/text/scripts/script_0630.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0630.inc --out $@
+
+$(BUILD_DIR)/assets/script_0631.bin: assets/text/scripts/script_0631.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0631.inc --out $@
+
+$(BUILD_DIR)/assets/script_0632.bin: assets/text/scripts/script_0632.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0632.inc --out $@
+
+$(BUILD_DIR)/assets/script_0633.bin: assets/text/scripts/script_0633.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0633.inc --out $@
+
+$(BUILD_DIR)/assets/script_0634.bin: assets/text/scripts/script_0634.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0634.inc --out $@
+
+$(BUILD_DIR)/assets/script_0635.bin: assets/text/scripts/script_0635.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0635.inc --out $@
+
+$(BUILD_DIR)/assets/script_0636.bin: assets/text/scripts/script_0636.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0636.inc --out $@
+
+$(BUILD_DIR)/assets/script_0637.bin: assets/text/scripts/script_0637.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0637.inc --out $@
+
+$(BUILD_DIR)/assets/script_0638.bin: assets/text/scripts/script_0638.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0638.inc --out $@
+
+$(BUILD_DIR)/assets/script_0639.bin: assets/text/scripts/script_0639.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0639.inc --out $@
+
+$(BUILD_DIR)/assets/script_0640.bin: assets/text/scripts/script_0640.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0640.inc --out $@
+
+$(BUILD_DIR)/assets/script_0641.bin: assets/text/scripts/script_0641.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0641.inc --out $@
+
+$(BUILD_DIR)/assets/script_0642.bin: assets/text/scripts/script_0642.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0642.inc --out $@
+
+$(BUILD_DIR)/assets/script_0643.bin: assets/text/scripts/script_0643.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0643.inc --out $@
+
+$(BUILD_DIR)/assets/script_0644.bin: assets/text/scripts/script_0644.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0644.inc --out $@
+
+$(BUILD_DIR)/assets/script_0645.bin: assets/text/scripts/script_0645.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0645.inc --out $@
+
+$(BUILD_DIR)/assets/script_0646.bin: assets/text/scripts/script_0646.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0646.inc --out $@
+
+$(BUILD_DIR)/assets/script_0647.bin: assets/text/scripts/script_0647.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0647.inc --out $@
+
+$(BUILD_DIR)/assets/script_0648.bin: assets/text/scripts/script_0648.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0648.inc --out $@
+
+$(BUILD_DIR)/assets/script_0649.bin: assets/text/scripts/script_0649.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0649.inc --out $@
+
+$(BUILD_DIR)/assets/script_0650.bin: assets/text/scripts/script_0650.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0650.inc --out $@
+
+$(BUILD_DIR)/assets/script_0651.bin: assets/text/scripts/script_0651.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0651.inc --out $@
+
+$(BUILD_DIR)/assets/script_0652.bin: assets/text/scripts/script_0652.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0652.inc --out $@
+
+$(BUILD_DIR)/assets/script_0653.bin: assets/text/scripts/script_0653.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0653.inc --out $@
+
+$(BUILD_DIR)/assets/script_0654.bin: assets/text/scripts/script_0654.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0654.inc --out $@
+
+$(BUILD_DIR)/assets/script_0655.bin: assets/text/scripts/script_0655.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0655.inc --out $@
+
+$(BUILD_DIR)/assets/script_0656.bin: assets/text/scripts/script_0656.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0656.inc --out $@
+
+$(BUILD_DIR)/assets/script_0657.bin: assets/text/scripts/script_0657.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0657.inc --out $@
+
+$(BUILD_DIR)/assets/script_0658.bin: assets/text/scripts/script_0658.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0658.inc --out $@
+
+$(BUILD_DIR)/assets/script_0659.bin: assets/text/scripts/script_0659.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0659.inc --out $@
+
+$(BUILD_DIR)/assets/script_0660.bin: assets/text/scripts/script_0660.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0660.inc --out $@
+
+$(BUILD_DIR)/assets/script_0661.bin: assets/text/scripts/script_0661.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0661.inc --out $@
+
+$(BUILD_DIR)/assets/script_0662.bin: assets/text/scripts/script_0662.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0662.inc --out $@
+
+$(BUILD_DIR)/assets/script_0663.bin: assets/text/scripts/script_0663.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0663.inc --out $@
+
+$(BUILD_DIR)/assets/script_0664.bin: assets/text/scripts/script_0664.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0664.inc --out $@
+
+$(BUILD_DIR)/assets/script_0665.bin: assets/text/scripts/script_0665.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0665.inc --out $@
+
+$(BUILD_DIR)/assets/script_0666.bin: assets/text/scripts/script_0666.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0666.inc --out $@
+
+$(BUILD_DIR)/assets/script_0667.bin: assets/text/scripts/script_0667.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0667.inc --out $@
+
+$(BUILD_DIR)/assets/script_0668.bin: assets/text/scripts/script_0668.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0668.inc --out $@
+
+$(BUILD_DIR)/assets/script_0669.bin: assets/text/scripts/script_0669.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0669.inc --out $@
+
+$(BUILD_DIR)/assets/script_0670.bin: assets/text/scripts/script_0670.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0670.inc --out $@
+
+$(BUILD_DIR)/assets/script_0671.bin: assets/text/scripts/script_0671.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0671.inc --out $@
+
+$(BUILD_DIR)/assets/script_0672.bin: assets/text/scripts/script_0672.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0672.inc --out $@
+
+$(BUILD_DIR)/assets/script_0673.bin: assets/text/scripts/script_0673.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0673.inc --out $@
+
+$(BUILD_DIR)/assets/script_0674.bin: assets/text/scripts/script_0674.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0674.inc --out $@
+
+$(BUILD_DIR)/assets/script_0675.bin: assets/text/scripts/script_0675.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0675.inc --out $@
+
+$(BUILD_DIR)/assets/script_0676.bin: assets/text/scripts/script_0676.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0676.inc --out $@
+
+$(BUILD_DIR)/assets/script_0677.bin: assets/text/scripts/script_0677.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0677.inc --out $@
+
+$(BUILD_DIR)/assets/script_0678.bin: assets/text/scripts/script_0678.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0678.inc --out $@
+
+$(BUILD_DIR)/assets/script_0679.bin: assets/text/scripts/script_0679.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0679.inc --out $@
+
+$(BUILD_DIR)/assets/script_0680.bin: assets/text/scripts/script_0680.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0680.inc --out $@
+
+$(BUILD_DIR)/assets/script_0681.bin: assets/text/scripts/script_0681.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0681.inc --out $@
+
+$(BUILD_DIR)/assets/script_0682.bin: assets/text/scripts/script_0682.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0682.inc --out $@
+
+$(BUILD_DIR)/assets/script_0683.bin: assets/text/scripts/script_0683.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0683.inc --out $@
+
+$(BUILD_DIR)/assets/script_0684.bin: assets/text/scripts/script_0684.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0684.inc --out $@
+
+$(BUILD_DIR)/assets/script_0685.bin: assets/text/scripts/script_0685.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0685.inc --out $@
+
+$(BUILD_DIR)/assets/script_0686.bin: assets/text/scripts/script_0686.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0686.inc --out $@
+
+$(BUILD_DIR)/assets/script_0687.bin: assets/text/scripts/script_0687.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0687.inc --out $@
+
+$(BUILD_DIR)/assets/script_0688.bin: assets/text/scripts/script_0688.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0688.inc --out $@
+
+$(BUILD_DIR)/assets/script_0689.bin: assets/text/scripts/script_0689.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0689.inc --out $@
+
+$(BUILD_DIR)/assets/script_0690.bin: assets/text/scripts/script_0690.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0690.inc --out $@
+
+$(BUILD_DIR)/assets/script_0691.bin: assets/text/scripts/script_0691.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0691.inc --out $@
+
+$(BUILD_DIR)/assets/script_0692.bin: assets/text/scripts/script_0692.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0692.inc --out $@
+
+$(BUILD_DIR)/assets/script_0693.bin: assets/text/scripts/script_0693.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0693.inc --out $@
+
+$(BUILD_DIR)/assets/script_0694.bin: assets/text/scripts/script_0694.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0694.inc --out $@
+
+$(BUILD_DIR)/assets/script_0695.bin: assets/text/scripts/script_0695.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0695.inc --out $@
+
+$(BUILD_DIR)/assets/script_0696.bin: assets/text/scripts/script_0696.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0696.inc --out $@
+
+$(BUILD_DIR)/assets/script_0697.bin: assets/text/scripts/script_0697.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0697.inc --out $@
+
+$(BUILD_DIR)/assets/script_0698.bin: assets/text/scripts/script_0698.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0698.inc --out $@
+
+$(BUILD_DIR)/assets/script_0699.bin: assets/text/scripts/script_0699.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0699.inc --out $@
+
+$(BUILD_DIR)/assets/script_0700.bin: assets/text/scripts/script_0700.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0700.inc --out $@
+
+$(BUILD_DIR)/assets/script_0701.bin: assets/text/scripts/script_0701.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0701.inc --out $@
+
+$(BUILD_DIR)/assets/script_0702.bin: assets/text/scripts/script_0702.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0702.inc --out $@
+
+$(BUILD_DIR)/assets/script_0703.bin: assets/text/scripts/script_0703.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0703.inc --out $@
+
+$(BUILD_DIR)/assets/script_0704.bin: assets/text/scripts/script_0704.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0704.inc --out $@
+
+$(BUILD_DIR)/assets/script_0705.bin: assets/text/scripts/script_0705.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0705.inc --out $@
+
+$(BUILD_DIR)/assets/script_0706.bin: assets/text/scripts/script_0706.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0706.inc --out $@
+
+$(BUILD_DIR)/assets/script_0707.bin: assets/text/scripts/script_0707.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0707.inc --out $@
+
+$(BUILD_DIR)/assets/script_0708.bin: assets/text/scripts/script_0708.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0708.inc --out $@
+
+$(BUILD_DIR)/assets/script_0709.bin: assets/text/scripts/script_0709.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0709.inc --out $@
+
+$(BUILD_DIR)/assets/script_0710.bin: assets/text/scripts/script_0710.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0710.inc --out $@
+
+$(BUILD_DIR)/assets/script_0711.bin: assets/text/scripts/script_0711.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0711.inc --out $@
+
+$(BUILD_DIR)/assets/script_0712.bin: assets/text/scripts/script_0712.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0712.inc --out $@
+
+$(BUILD_DIR)/assets/script_0713.bin: assets/text/scripts/script_0713.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0713.inc --out $@
+
+$(BUILD_DIR)/assets/script_0714.bin: assets/text/scripts/script_0714.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0714.inc --out $@
+
+$(BUILD_DIR)/assets/script_0715.bin: assets/text/scripts/script_0715.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0715.inc --out $@
+
+$(BUILD_DIR)/assets/script_0716.bin: assets/text/scripts/script_0716.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0716.inc --out $@
+
+$(BUILD_DIR)/assets/script_0717.bin: assets/text/scripts/script_0717.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0717.inc --out $@
+
+$(BUILD_DIR)/assets/script_0718.bin: assets/text/scripts/script_0718.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0718.inc --out $@
+
+$(BUILD_DIR)/assets/script_0719.bin: assets/text/scripts/script_0719.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0719.inc --out $@
+
+$(BUILD_DIR)/assets/script_0720.bin: assets/text/scripts/script_0720.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0720.inc --out $@
+
+$(BUILD_DIR)/assets/script_0721.bin: assets/text/scripts/script_0721.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0721.inc --out $@
+
+$(BUILD_DIR)/assets/script_0722.bin: assets/text/scripts/script_0722.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0722.inc --out $@
+
+$(BUILD_DIR)/assets/script_0723.bin: assets/text/scripts/script_0723.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0723.inc --out $@
+
+$(BUILD_DIR)/assets/script_0724.bin: assets/text/scripts/script_0724.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0724.inc --out $@
+
+$(BUILD_DIR)/assets/script_0725.bin: assets/text/scripts/script_0725.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0725.inc --out $@
+
+$(BUILD_DIR)/assets/script_0726.bin: assets/text/scripts/script_0726.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0726.inc --out $@
+
+$(BUILD_DIR)/assets/script_0727.bin: assets/text/scripts/script_0727.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0727.inc --out $@
+
+$(BUILD_DIR)/assets/script_0728.bin: assets/text/scripts/script_0728.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0728.inc --out $@
+
+$(BUILD_DIR)/assets/script_0729.bin: assets/text/scripts/script_0729.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0729.inc --out $@
+
+$(BUILD_DIR)/assets/script_0730.bin: assets/text/scripts/script_0730.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0730.inc --out $@
+
+$(BUILD_DIR)/assets/script_0731.bin: assets/text/scripts/script_0731.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0731.inc --out $@
+
+$(BUILD_DIR)/assets/script_0732.bin: assets/text/scripts/script_0732.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0732.inc --out $@
+
+$(BUILD_DIR)/assets/script_0733.bin: assets/text/scripts/script_0733.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0733.inc --out $@
+
+$(BUILD_DIR)/assets/script_0734.bin: assets/text/scripts/script_0734.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0734.inc --out $@
+
+$(BUILD_DIR)/assets/script_0735.bin: assets/text/scripts/script_0735.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0735.inc --out $@
+
+$(BUILD_DIR)/assets/script_0736.bin: assets/text/scripts/script_0736.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0736.inc --out $@
+
+$(BUILD_DIR)/assets/script_0737.bin: assets/text/scripts/script_0737.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0737.inc --out $@
+
+$(BUILD_DIR)/assets/script_0738.bin: assets/text/scripts/script_0738.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0738.inc --out $@
+
+$(BUILD_DIR)/assets/script_0739.bin: assets/text/scripts/script_0739.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0739.inc --out $@
+
+$(BUILD_DIR)/assets/script_0740.bin: assets/text/scripts/script_0740.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0740.inc --out $@
+
+$(BUILD_DIR)/assets/script_0741.bin: assets/text/scripts/script_0741.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0741.inc --out $@
+
+$(BUILD_DIR)/assets/script_0742.bin: assets/text/scripts/script_0742.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0742.inc --out $@
+
+$(BUILD_DIR)/assets/script_0743.bin: assets/text/scripts/script_0743.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0743.inc --out $@
+
+$(BUILD_DIR)/assets/script_0744.bin: assets/text/scripts/script_0744.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0744.inc --out $@
+
+$(BUILD_DIR)/assets/script_0745.bin: assets/text/scripts/script_0745.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0745.inc --out $@
+
+$(BUILD_DIR)/assets/script_0746.bin: assets/text/scripts/script_0746.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0746.inc --out $@
+
+$(BUILD_DIR)/assets/script_0747.bin: assets/text/scripts/script_0747.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0747.inc --out $@
+
+$(BUILD_DIR)/assets/script_0748.bin: assets/text/scripts/script_0748.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0748.inc --out $@
+
+$(BUILD_DIR)/assets/script_0749.bin: assets/text/scripts/script_0749.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0749.inc --out $@
+
+$(BUILD_DIR)/assets/script_0750.bin: assets/text/scripts/script_0750.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0750.inc --out $@
+
+$(BUILD_DIR)/assets/script_0751.bin: assets/text/scripts/script_0751.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0751.inc --out $@
+
+$(BUILD_DIR)/assets/script_0752.bin: assets/text/scripts/script_0752.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0752.inc --out $@
+
+$(BUILD_DIR)/assets/script_0753.bin: assets/text/scripts/script_0753.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0753.inc --out $@
+
+$(BUILD_DIR)/assets/script_0754.bin: assets/text/scripts/script_0754.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0754.inc --out $@
+
+$(BUILD_DIR)/assets/script_0755.bin: assets/text/scripts/script_0755.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0755.inc --out $@
+
+$(BUILD_DIR)/assets/script_0756.bin: assets/text/scripts/script_0756.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0756.inc --out $@
+
+$(BUILD_DIR)/assets/script_0757.bin: assets/text/scripts/script_0757.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0757.inc --out $@
+
+$(BUILD_DIR)/assets/script_0758.bin: assets/text/scripts/script_0758.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0758.inc --out $@
+
+$(BUILD_DIR)/assets/script_0759.bin: assets/text/scripts/script_0759.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0759.inc --out $@
+
+$(BUILD_DIR)/assets/script_0760.bin: assets/text/scripts/script_0760.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0760.inc --out $@
+
+$(BUILD_DIR)/assets/script_0761.bin: assets/text/scripts/script_0761.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0761.inc --out $@
+
+$(BUILD_DIR)/assets/script_0762.bin: assets/text/scripts/script_0762.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0762.inc --out $@
+
+$(BUILD_DIR)/assets/script_0763.bin: assets/text/scripts/script_0763.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0763.inc --out $@
+
+$(BUILD_DIR)/assets/script_0764.bin: assets/text/scripts/script_0764.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0764.inc --out $@
+
+$(BUILD_DIR)/assets/script_0765.bin: assets/text/scripts/script_0765.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0765.inc --out $@
+
+$(BUILD_DIR)/assets/script_0766.bin: assets/text/scripts/script_0766.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0766.inc --out $@
+
+$(BUILD_DIR)/assets/script_0767.bin: assets/text/scripts/script_0767.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0767.inc --out $@
+
+$(BUILD_DIR)/assets/script_0768.bin: assets/text/scripts/script_0768.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0768.inc --out $@
+
+$(BUILD_DIR)/assets/script_0769.bin: assets/text/scripts/script_0769.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0769.inc --out $@
+
+$(BUILD_DIR)/assets/script_0770.bin: assets/text/scripts/script_0770.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0770.inc --out $@
+
+$(BUILD_DIR)/assets/script_0771.bin: assets/text/scripts/script_0771.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0771.inc --out $@
+
+$(BUILD_DIR)/assets/script_0772.bin: assets/text/scripts/script_0772.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0772.inc --out $@
+
+$(BUILD_DIR)/assets/script_0773.bin: assets/text/scripts/script_0773.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0773.inc --out $@
+
+$(BUILD_DIR)/assets/script_0774.bin: assets/text/scripts/script_0774.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0774.inc --out $@
+
+$(BUILD_DIR)/assets/script_0775.bin: assets/text/scripts/script_0775.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0775.inc --out $@
+
+$(BUILD_DIR)/assets/script_0776.bin: assets/text/scripts/script_0776.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0776.inc --out $@
+
+$(BUILD_DIR)/assets/script_0777.bin: assets/text/scripts/script_0777.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0777.inc --out $@
+
+$(BUILD_DIR)/assets/script_0778.bin: assets/text/scripts/script_0778.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0778.inc --out $@
+
+$(BUILD_DIR)/assets/script_0779.bin: assets/text/scripts/script_0779.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0779.inc --out $@
+
+$(BUILD_DIR)/assets/script_0780.bin: assets/text/scripts/script_0780.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0780.inc --out $@
+
+$(BUILD_DIR)/assets/script_0781.bin: assets/text/scripts/script_0781.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0781.inc --out $@
+
+$(BUILD_DIR)/assets/script_0782.bin: assets/text/scripts/script_0782.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0782.inc --out $@
+
+$(BUILD_DIR)/assets/script_0783.bin: assets/text/scripts/script_0783.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0783.inc --out $@
+
+$(BUILD_DIR)/assets/script_0784.bin: assets/text/scripts/script_0784.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0784.inc --out $@
+
+$(BUILD_DIR)/assets/script_0785.bin: assets/text/scripts/script_0785.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0785.inc --out $@
+
+$(BUILD_DIR)/assets/script_0786.bin: assets/text/scripts/script_0786.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0786.inc --out $@
+
+$(BUILD_DIR)/assets/script_0787.bin: assets/text/scripts/script_0787.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0787.inc --out $@
+
+$(BUILD_DIR)/assets/script_0788.bin: assets/text/scripts/script_0788.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0788.inc --out $@
+
+$(BUILD_DIR)/assets/script_0789.bin: assets/text/scripts/script_0789.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0789.inc --out $@
+
+$(BUILD_DIR)/assets/script_0790.bin: assets/text/scripts/script_0790.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0790.inc --out $@
+
+$(BUILD_DIR)/assets/script_0791.bin: assets/text/scripts/script_0791.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0791.inc --out $@
+
+$(BUILD_DIR)/assets/script_0792.bin: assets/text/scripts/script_0792.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0792.inc --out $@
+
+$(BUILD_DIR)/assets/script_0793.bin: assets/text/scripts/script_0793.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0793.inc --out $@
+
+$(BUILD_DIR)/assets/script_0794.bin: assets/text/scripts/script_0794.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0794.inc --out $@
+
+$(BUILD_DIR)/assets/script_0795.bin: assets/text/scripts/script_0795.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0795.inc --out $@
+
+$(BUILD_DIR)/assets/script_0796.bin: assets/text/scripts/script_0796.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0796.inc --out $@
+
+$(BUILD_DIR)/assets/script_0797.bin: assets/text/scripts/script_0797.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0797.inc --out $@
+
+$(BUILD_DIR)/assets/script_0798.bin: assets/text/scripts/script_0798.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0798.inc --out $@
+
+$(BUILD_DIR)/assets/script_0799.bin: assets/text/scripts/script_0799.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0799.inc --out $@
+
+$(BUILD_DIR)/assets/script_0800.bin: assets/text/scripts/script_0800.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0800.inc --out $@
+
+$(BUILD_DIR)/assets/script_0801.bin: assets/text/scripts/script_0801.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0801.inc --out $@
+
+$(BUILD_DIR)/assets/script_0802.bin: assets/text/scripts/script_0802.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0802.inc --out $@
+
+$(BUILD_DIR)/assets/script_0803.bin: assets/text/scripts/script_0803.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0803.inc --out $@
+
+$(BUILD_DIR)/assets/script_0804.bin: assets/text/scripts/script_0804.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0804.inc --out $@
+
+$(BUILD_DIR)/assets/script_0805.bin: assets/text/scripts/script_0805.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0805.inc --out $@
+
+$(BUILD_DIR)/assets/script_0806.bin: assets/text/scripts/script_0806.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0806.inc --out $@
+
+$(BUILD_DIR)/assets/script_0807.bin: assets/text/scripts/script_0807.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0807.inc --out $@
+
+$(BUILD_DIR)/assets/script_0808.bin: assets/text/scripts/script_0808.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0808.inc --out $@
+
+$(BUILD_DIR)/assets/script_0809.bin: assets/text/scripts/script_0809.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0809.inc --out $@
+
+$(BUILD_DIR)/assets/script_0810.bin: assets/text/scripts/script_0810.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0810.inc --out $@
+
+$(BUILD_DIR)/assets/script_0811.bin: assets/text/scripts/script_0811.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0811.inc --out $@
+
+$(BUILD_DIR)/assets/script_0812.bin: assets/text/scripts/script_0812.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0812.inc --out $@
+
+$(BUILD_DIR)/assets/script_0813.bin: assets/text/scripts/script_0813.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0813.inc --out $@
+
+$(BUILD_DIR)/assets/script_0814.bin: assets/text/scripts/script_0814.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0814.inc --out $@
+
+$(BUILD_DIR)/assets/script_0815.bin: assets/text/scripts/script_0815.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0815.inc --out $@
+
+$(BUILD_DIR)/assets/script_0816.bin: assets/text/scripts/script_0816.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0816.inc --out $@
+
+$(BUILD_DIR)/assets/script_0817.bin: assets/text/scripts/script_0817.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0817.inc --out $@
+
+$(BUILD_DIR)/assets/script_0818.bin: assets/text/scripts/script_0818.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0818.inc --out $@
+
+$(BUILD_DIR)/assets/script_0819.bin: assets/text/scripts/script_0819.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0819.inc --out $@
+
+$(BUILD_DIR)/assets/script_0820.bin: assets/text/scripts/script_0820.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0820.inc --out $@
+
+$(BUILD_DIR)/assets/script_0821.bin: assets/text/scripts/script_0821.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0821.inc --out $@
+
+$(BUILD_DIR)/assets/script_0822.bin: assets/text/scripts/script_0822.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0822.inc --out $@
+
+$(BUILD_DIR)/assets/script_0823.bin: assets/text/scripts/script_0823.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0823.inc --out $@
+
+$(BUILD_DIR)/assets/script_0824.bin: assets/text/scripts/script_0824.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0824.inc --out $@
+
+$(BUILD_DIR)/assets/script_0825.bin: assets/text/scripts/script_0825.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0825.inc --out $@
+
+$(BUILD_DIR)/assets/script_0826.bin: assets/text/scripts/script_0826.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0826.inc --out $@
+
+$(BUILD_DIR)/assets/script_0827.bin: assets/text/scripts/script_0827.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0827.inc --out $@
+
+$(BUILD_DIR)/assets/script_0828.bin: assets/text/scripts/script_0828.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0828.inc --out $@
+
+$(BUILD_DIR)/assets/script_0829.bin: assets/text/scripts/script_0829.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0829.inc --out $@
+
+$(BUILD_DIR)/assets/script_0830.bin: assets/text/scripts/script_0830.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0830.inc --out $@
+
+$(BUILD_DIR)/assets/script_0831.bin: assets/text/scripts/script_0831.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0831.inc --out $@
+
+$(BUILD_DIR)/assets/script_0832.bin: assets/text/scripts/script_0832.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0832.inc --out $@
+
+$(BUILD_DIR)/assets/script_0833.bin: assets/text/scripts/script_0833.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0833.inc --out $@
+
+$(BUILD_DIR)/assets/script_0834.bin: assets/text/scripts/script_0834.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0834.inc --out $@
+
+$(BUILD_DIR)/assets/script_0835.bin: assets/text/scripts/script_0835.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0835.inc --out $@
+
+$(BUILD_DIR)/assets/script_0836.bin: assets/text/scripts/script_0836.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0836.inc --out $@
+
+$(BUILD_DIR)/assets/script_0837.bin: assets/text/scripts/script_0837.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0837.inc --out $@
+
+$(BUILD_DIR)/assets/script_0838.bin: assets/text/scripts/script_0838.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0838.inc --out $@
+
+$(BUILD_DIR)/assets/script_0839.bin: assets/text/scripts/script_0839.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0839.inc --out $@
+
+$(BUILD_DIR)/assets/script_0840.bin: assets/text/scripts/script_0840.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0840.inc --out $@
+
+$(BUILD_DIR)/assets/script_0841.bin: assets/text/scripts/script_0841.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0841.inc --out $@
+
+$(BUILD_DIR)/assets/script_0842.bin: assets/text/scripts/script_0842.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0842.inc --out $@
+
+$(BUILD_DIR)/assets/script_0843.bin: assets/text/scripts/script_0843.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0843.inc --out $@
+
+$(BUILD_DIR)/assets/script_0844.bin: assets/text/scripts/script_0844.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0844.inc --out $@
+
+$(BUILD_DIR)/assets/script_0845.bin: assets/text/scripts/script_0845.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0845.inc --out $@
+
+$(BUILD_DIR)/assets/script_0846.bin: assets/text/scripts/script_0846.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0846.inc --out $@
+
+$(BUILD_DIR)/assets/script_0847.bin: assets/text/scripts/script_0847.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0847.inc --out $@
+
+$(BUILD_DIR)/assets/script_0848.bin: assets/text/scripts/script_0848.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0848.inc --out $@
+
+$(BUILD_DIR)/assets/script_0849.bin: assets/text/scripts/script_0849.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0849.inc --out $@
+
+$(BUILD_DIR)/assets/script_0850.bin: assets/text/scripts/script_0850.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0850.inc --out $@
+
+$(BUILD_DIR)/assets/script_0851.bin: assets/text/scripts/script_0851.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0851.inc --out $@
+
+$(BUILD_DIR)/assets/script_0852.bin: assets/text/scripts/script_0852.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0852.inc --out $@
+
+$(BUILD_DIR)/assets/script_0853.bin: assets/text/scripts/script_0853.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0853.inc --out $@
+
+$(BUILD_DIR)/assets/script_0854.bin: assets/text/scripts/script_0854.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0854.inc --out $@
+
+$(BUILD_DIR)/assets/script_0855.bin: assets/text/scripts/script_0855.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0855.inc --out $@
+
+$(BUILD_DIR)/assets/script_0856.bin: assets/text/scripts/script_0856.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0856.inc --out $@
+
+$(BUILD_DIR)/assets/script_0857.bin: assets/text/scripts/script_0857.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0857.inc --out $@
+
+$(BUILD_DIR)/assets/script_0858.bin: assets/text/scripts/script_0858.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0858.inc --out $@
+
+$(BUILD_DIR)/assets/script_0859.bin: assets/text/scripts/script_0859.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0859.inc --out $@
+
+$(BUILD_DIR)/assets/script_0860.bin: assets/text/scripts/script_0860.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0860.inc --out $@
+
+$(BUILD_DIR)/assets/script_0861.bin: assets/text/scripts/script_0861.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0861.inc --out $@
+
+$(BUILD_DIR)/assets/script_0862.bin: assets/text/scripts/script_0862.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0862.inc --out $@
+
+$(BUILD_DIR)/assets/script_0863.bin: assets/text/scripts/script_0863.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0863.inc --out $@
+
+$(BUILD_DIR)/assets/script_0864.bin: assets/text/scripts/script_0864.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0864.inc --out $@
+
+$(BUILD_DIR)/assets/script_0865.bin: assets/text/scripts/script_0865.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0865.inc --out $@
+
+$(BUILD_DIR)/assets/script_0866.bin: assets/text/scripts/script_0866.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0866.inc --out $@
+
+$(BUILD_DIR)/assets/script_0867.bin: assets/text/scripts/script_0867.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0867.inc --out $@
+
+$(BUILD_DIR)/assets/script_0868.bin: assets/text/scripts/script_0868.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0868.inc --out $@
+
+$(BUILD_DIR)/assets/script_0869.bin: assets/text/scripts/script_0869.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0869.inc --out $@
+
+$(BUILD_DIR)/assets/script_0870.bin: assets/text/scripts/script_0870.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0870.inc --out $@
+
+$(BUILD_DIR)/assets/script_0871.bin: assets/text/scripts/script_0871.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0871.inc --out $@
+
+$(BUILD_DIR)/assets/script_0872.bin: assets/text/scripts/script_0872.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0872.inc --out $@
+
+$(BUILD_DIR)/assets/script_0873.bin: assets/text/scripts/script_0873.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0873.inc --out $@
+
+$(BUILD_DIR)/assets/script_0874.bin: assets/text/scripts/script_0874.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0874.inc --out $@
+
+$(BUILD_DIR)/assets/script_0875.bin: assets/text/scripts/script_0875.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0875.inc --out $@
+
+$(BUILD_DIR)/assets/script_0876.bin: assets/text/scripts/script_0876.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0876.inc --out $@
+
+$(BUILD_DIR)/assets/script_0877.bin: assets/text/scripts/script_0877.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0877.inc --out $@
+
+$(BUILD_DIR)/assets/script_0878.bin: assets/text/scripts/script_0878.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0878.inc --out $@
+
+$(BUILD_DIR)/assets/script_0879.bin: assets/text/scripts/script_0879.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0879.inc --out $@
+
+$(BUILD_DIR)/assets/script_0880.bin: assets/text/scripts/script_0880.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0880.inc --out $@
+
+$(BUILD_DIR)/assets/script_0881.bin: assets/text/scripts/script_0881.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0881.inc --out $@
+
+$(BUILD_DIR)/assets/script_0882.bin: assets/text/scripts/script_0882.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0882.inc --out $@
+
+$(BUILD_DIR)/assets/script_0883.bin: assets/text/scripts/script_0883.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0883.inc --out $@
+
+$(BUILD_DIR)/assets/script_0884.bin: assets/text/scripts/script_0884.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0884.inc --out $@
+
+$(BUILD_DIR)/assets/script_0885.bin: assets/text/scripts/script_0885.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0885.inc --out $@
+
+$(BUILD_DIR)/assets/script_0886.bin: assets/text/scripts/script_0886.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0886.inc --out $@
+
+$(BUILD_DIR)/assets/script_0887.bin: assets/text/scripts/script_0887.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0887.inc --out $@
+
+$(BUILD_DIR)/assets/script_0888.bin: assets/text/scripts/script_0888.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0888.inc --out $@
+
+$(BUILD_DIR)/assets/script_0889.bin: assets/text/scripts/script_0889.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0889.inc --out $@
+
+$(BUILD_DIR)/assets/script_0890.bin: assets/text/scripts/script_0890.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0890.inc --out $@
+
+$(BUILD_DIR)/assets/script_0891.bin: assets/text/scripts/script_0891.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0891.inc --out $@
+
+$(BUILD_DIR)/assets/script_0892.bin: assets/text/scripts/script_0892.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0892.inc --out $@
+
+$(BUILD_DIR)/assets/script_0893.bin: assets/text/scripts/script_0893.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0893.inc --out $@
+
+$(BUILD_DIR)/assets/script_0894.bin: assets/text/scripts/script_0894.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0894.inc --out $@
+
+$(BUILD_DIR)/assets/script_0895.bin: assets/text/scripts/script_0895.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0895.inc --out $@
+
+$(BUILD_DIR)/assets/script_0896.bin: assets/text/scripts/script_0896.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0896.inc --out $@
+
+$(BUILD_DIR)/assets/script_0897.bin: assets/text/scripts/script_0897.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0897.inc --out $@
+
+$(BUILD_DIR)/assets/script_0898.bin: assets/text/scripts/script_0898.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0898.inc --out $@
+
+$(BUILD_DIR)/assets/script_0899.bin: assets/text/scripts/script_0899.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0899.inc --out $@
+
+$(BUILD_DIR)/assets/script_0900.bin: assets/text/scripts/script_0900.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0900.inc --out $@
+
+$(BUILD_DIR)/assets/script_0901.bin: assets/text/scripts/script_0901.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0901.inc --out $@
+
+$(BUILD_DIR)/assets/script_0902.bin: assets/text/scripts/script_0902.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0902.inc --out $@
+
+$(BUILD_DIR)/assets/script_0903.bin: assets/text/scripts/script_0903.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0903.inc --out $@
+
+$(BUILD_DIR)/assets/script_0904.bin: assets/text/scripts/script_0904.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0904.inc --out $@
+
+$(BUILD_DIR)/assets/script_0905.bin: assets/text/scripts/script_0905.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0905.inc --out $@
+
+$(BUILD_DIR)/assets/script_0906.bin: assets/text/scripts/script_0906.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0906.inc --out $@
+
+$(BUILD_DIR)/assets/script_0907.bin: assets/text/scripts/script_0907.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0907.inc --out $@
+
+$(BUILD_DIR)/assets/script_0908.bin: assets/text/scripts/script_0908.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0908.inc --out $@
+
+$(BUILD_DIR)/assets/script_0909.bin: assets/text/scripts/script_0909.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0909.inc --out $@
+
+$(BUILD_DIR)/assets/script_0910.bin: assets/text/scripts/script_0910.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0910.inc --out $@
+
+$(BUILD_DIR)/assets/script_0911.bin: assets/text/scripts/script_0911.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0911.inc --out $@
+
+$(BUILD_DIR)/assets/script_0912.bin: assets/text/scripts/script_0912.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0912.inc --out $@
+
+$(BUILD_DIR)/assets/script_0913.bin: assets/text/scripts/script_0913.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0913.inc --out $@
+
+$(BUILD_DIR)/assets/script_0914.bin: assets/text/scripts/script_0914.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0914.inc --out $@
+
+$(BUILD_DIR)/assets/script_0915.bin: assets/text/scripts/script_0915.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0915.inc --out $@
+
+$(BUILD_DIR)/assets/script_0916.bin: assets/text/scripts/script_0916.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0916.inc --out $@
+
+$(BUILD_DIR)/assets/script_0917.bin: assets/text/scripts/script_0917.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0917.inc --out $@
+
+$(BUILD_DIR)/assets/script_0918.bin: assets/text/scripts/script_0918.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0918.inc --out $@
+
+$(BUILD_DIR)/assets/script_0919.bin: assets/text/scripts/script_0919.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0919.inc --out $@
+
+$(BUILD_DIR)/assets/script_0920.bin: assets/text/scripts/script_0920.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0920.inc --out $@
+
+$(BUILD_DIR)/assets/script_0921.bin: assets/text/scripts/script_0921.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0921.inc --out $@
+
+$(BUILD_DIR)/assets/script_0922.bin: assets/text/scripts/script_0922.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0922.inc --out $@
+
+$(BUILD_DIR)/assets/script_0923.bin: assets/text/scripts/script_0923.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0923.inc --out $@
+
+$(BUILD_DIR)/assets/script_0924.bin: assets/text/scripts/script_0924.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0924.inc --out $@
+
+$(BUILD_DIR)/assets/script_0925.bin: assets/text/scripts/script_0925.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0925.inc --out $@
+
+$(BUILD_DIR)/assets/script_0926.bin: assets/text/scripts/script_0926.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0926.inc --out $@
+
+$(BUILD_DIR)/assets/script_0927.bin: assets/text/scripts/script_0927.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0927.inc --out $@
+
+$(BUILD_DIR)/assets/script_0928.bin: assets/text/scripts/script_0928.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0928.inc --out $@
+
+$(BUILD_DIR)/assets/script_0929.bin: assets/text/scripts/script_0929.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0929.inc --out $@
+
+$(BUILD_DIR)/assets/script_0930.bin: assets/text/scripts/script_0930.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0930.inc --out $@
+
+$(BUILD_DIR)/assets/script_0931.bin: assets/text/scripts/script_0931.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0931.inc --out $@
+
+$(BUILD_DIR)/assets/script_0932.bin: assets/text/scripts/script_0932.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0932.inc --out $@
+
+$(BUILD_DIR)/assets/script_0933.bin: assets/text/scripts/script_0933.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0933.inc --out $@
+
+$(BUILD_DIR)/assets/script_0934.bin: assets/text/scripts/script_0934.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0934.inc --out $@
+
+$(BUILD_DIR)/assets/script_0935.bin: assets/text/scripts/script_0935.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0935.inc --out $@
+
+$(BUILD_DIR)/assets/script_0936.bin: assets/text/scripts/script_0936.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0936.inc --out $@
+
+$(BUILD_DIR)/assets/script_0937.bin: assets/text/scripts/script_0937.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0937.inc --out $@
+
+$(BUILD_DIR)/assets/script_0938.bin: assets/text/scripts/script_0938.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0938.inc --out $@
+
+$(BUILD_DIR)/assets/script_0939.bin: assets/text/scripts/script_0939.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0939.inc --out $@
+
+$(BUILD_DIR)/assets/script_0940.bin: assets/text/scripts/script_0940.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0940.inc --out $@
+
+$(BUILD_DIR)/assets/script_0941.bin: assets/text/scripts/script_0941.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0941.inc --out $@
+
+$(BUILD_DIR)/assets/script_0942.bin: assets/text/scripts/script_0942.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0942.inc --out $@
+
+$(BUILD_DIR)/assets/script_0943.bin: assets/text/scripts/script_0943.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0943.inc --out $@
+
+$(BUILD_DIR)/assets/script_0944.bin: assets/text/scripts/script_0944.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0944.inc --out $@
+
+$(BUILD_DIR)/assets/script_0945.bin: assets/text/scripts/script_0945.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0945.inc --out $@
+
+$(BUILD_DIR)/assets/script_0946.bin: assets/text/scripts/script_0946.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0946.inc --out $@
+
+$(BUILD_DIR)/assets/script_0947.bin: assets/text/scripts/script_0947.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0947.inc --out $@
+
+$(BUILD_DIR)/assets/script_0948.bin: assets/text/scripts/script_0948.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0948.inc --out $@
+
+$(BUILD_DIR)/assets/script_0949.bin: assets/text/scripts/script_0949.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0949.inc --out $@
+
+$(BUILD_DIR)/assets/script_0950.bin: assets/text/scripts/script_0950.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0950.inc --out $@
+
+$(BUILD_DIR)/assets/script_0951.bin: assets/text/scripts/script_0951.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0951.inc --out $@
+
+$(BUILD_DIR)/assets/script_0952.bin: assets/text/scripts/script_0952.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0952.inc --out $@
+
+$(BUILD_DIR)/assets/script_0953.bin: assets/text/scripts/script_0953.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0953.inc --out $@
+
+$(BUILD_DIR)/assets/script_0954.bin: assets/text/scripts/script_0954.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0954.inc --out $@
+
+$(BUILD_DIR)/assets/script_0955.bin: assets/text/scripts/script_0955.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0955.inc --out $@
+
+$(BUILD_DIR)/assets/script_0956.bin: assets/text/scripts/script_0956.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0956.inc --out $@
+
+$(BUILD_DIR)/assets/script_0957.bin: assets/text/scripts/script_0957.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0957.inc --out $@
+
+$(BUILD_DIR)/assets/script_0958.bin: assets/text/scripts/script_0958.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0958.inc --out $@
+
+$(BUILD_DIR)/assets/script_0959.bin: assets/text/scripts/script_0959.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0959.inc --out $@
+
+$(BUILD_DIR)/assets/script_0960.bin: assets/text/scripts/script_0960.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0960.inc --out $@
+
+$(BUILD_DIR)/assets/script_0961.bin: assets/text/scripts/script_0961.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0961.inc --out $@
+
+$(BUILD_DIR)/assets/script_0962.bin: assets/text/scripts/script_0962.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0962.inc --out $@
+
+$(BUILD_DIR)/assets/script_0963.bin: assets/text/scripts/script_0963.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0963.inc --out $@
+
+$(BUILD_DIR)/assets/script_0964.bin: assets/text/scripts/script_0964.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0964.inc --out $@
+
+$(BUILD_DIR)/assets/script_0965.bin: assets/text/scripts/script_0965.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0965.inc --out $@
+
+$(BUILD_DIR)/assets/script_0966.bin: assets/text/scripts/script_0966.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0966.inc --out $@
+
+$(BUILD_DIR)/assets/script_0967.bin: assets/text/scripts/script_0967.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0967.inc --out $@
+
+$(BUILD_DIR)/assets/script_0968.bin: assets/text/scripts/script_0968.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0968.inc --out $@
+
+$(BUILD_DIR)/assets/script_0969.bin: assets/text/scripts/script_0969.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0969.inc --out $@
+
+$(BUILD_DIR)/assets/script_0970.bin: assets/text/scripts/script_0970.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0970.inc --out $@
+
+$(BUILD_DIR)/assets/script_0971.bin: assets/text/scripts/script_0971.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0971.inc --out $@
+
+$(BUILD_DIR)/assets/script_0972.bin: assets/text/scripts/script_0972.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0972.inc --out $@
+
+$(BUILD_DIR)/assets/script_0973.bin: assets/text/scripts/script_0973.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0973.inc --out $@
+
+$(BUILD_DIR)/assets/script_0974.bin: assets/text/scripts/script_0974.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0974.inc --out $@
+
+$(BUILD_DIR)/assets/script_0975.bin: assets/text/scripts/script_0975.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0975.inc --out $@
+
+$(BUILD_DIR)/assets/script_0976.bin: assets/text/scripts/script_0976.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0976.inc --out $@
+
+$(BUILD_DIR)/assets/script_0977.bin: assets/text/scripts/script_0977.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0977.inc --out $@
+
+$(BUILD_DIR)/assets/script_0978.bin: assets/text/scripts/script_0978.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0978.inc --out $@
+
+$(BUILD_DIR)/assets/script_0979.bin: assets/text/scripts/script_0979.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0979.inc --out $@
+
+$(BUILD_DIR)/assets/script_0980.bin: assets/text/scripts/script_0980.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0980.inc --out $@
+
+$(BUILD_DIR)/assets/script_0981.bin: assets/text/scripts/script_0981.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0981.inc --out $@
+
+$(BUILD_DIR)/assets/script_0982.bin: assets/text/scripts/script_0982.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0982.inc --out $@
+
+$(BUILD_DIR)/assets/script_0983.bin: assets/text/scripts/script_0983.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0983.inc --out $@
+
+$(BUILD_DIR)/assets/script_0984.bin: assets/text/scripts/script_0984.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0984.inc --out $@
+
+$(BUILD_DIR)/assets/script_0985.bin: assets/text/scripts/script_0985.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0985.inc --out $@
+
+$(BUILD_DIR)/assets/script_0986.bin: assets/text/scripts/script_0986.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0986.inc --out $@
+
+$(BUILD_DIR)/assets/script_0987.bin: assets/text/scripts/script_0987.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0987.inc --out $@
+
+$(BUILD_DIR)/assets/script_0988.bin: assets/text/scripts/script_0988.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0988.inc --out $@
+
+$(BUILD_DIR)/assets/script_0989.bin: assets/text/scripts/script_0989.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0989.inc --out $@
+
+$(BUILD_DIR)/assets/script_0990.bin: assets/text/scripts/script_0990.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0990.inc --out $@
+
+$(BUILD_DIR)/assets/script_0991.bin: assets/text/scripts/script_0991.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0991.inc --out $@
+
+$(BUILD_DIR)/assets/script_0992.bin: assets/text/scripts/script_0992.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0992.inc --out $@
+
+$(BUILD_DIR)/assets/script_0993.bin: assets/text/scripts/script_0993.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0993.inc --out $@
+
+$(BUILD_DIR)/assets/script_0994.bin: assets/text/scripts/script_0994.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0994.inc --out $@
+
+$(BUILD_DIR)/assets/script_0995.bin: assets/text/scripts/script_0995.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0995.inc --out $@
+
+$(BUILD_DIR)/assets/script_0996.bin: assets/text/scripts/script_0996.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0996.inc --out $@
+
+$(BUILD_DIR)/assets/script_0997.bin: assets/text/scripts/script_0997.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0997.inc --out $@
+
+$(BUILD_DIR)/assets/script_0998.bin: assets/text/scripts/script_0998.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0998.inc --out $@
+
+$(BUILD_DIR)/assets/script_0999.bin: assets/text/scripts/script_0999.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0999.inc --out $@
+
+$(BUILD_DIR)/assets/script_1000.bin: assets/text/scripts/script_1000.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1000.inc --out $@
+
+$(BUILD_DIR)/assets/script_1001.bin: assets/text/scripts/script_1001.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1001.inc --out $@
+
+$(BUILD_DIR)/assets/script_1002.bin: assets/text/scripts/script_1002.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1002.inc --out $@
+
+$(BUILD_DIR)/assets/script_1003.bin: assets/text/scripts/script_1003.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1003.inc --out $@
+
+$(BUILD_DIR)/assets/script_1004.bin: assets/text/scripts/script_1004.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1004.inc --out $@
+
+$(BUILD_DIR)/assets/script_1005.bin: assets/text/scripts/script_1005.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1005.inc --out $@
+
+$(BUILD_DIR)/assets/script_1006.bin: assets/text/scripts/script_1006.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1006.inc --out $@
+
+$(BUILD_DIR)/assets/script_1007.bin: assets/text/scripts/script_1007.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1007.inc --out $@
+
+$(BUILD_DIR)/assets/script_1008.bin: assets/text/scripts/script_1008.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1008.inc --out $@
+
+$(BUILD_DIR)/assets/script_1009.bin: assets/text/scripts/script_1009.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1009.inc --out $@
+
+$(BUILD_DIR)/assets/script_1010.bin: assets/text/scripts/script_1010.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1010.inc --out $@
+
+$(BUILD_DIR)/assets/script_1011.bin: assets/text/scripts/script_1011.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1011.inc --out $@
+
+$(BUILD_DIR)/assets/script_1012.bin: assets/text/scripts/script_1012.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1012.inc --out $@
+
+$(BUILD_DIR)/assets/script_1013.bin: assets/text/scripts/script_1013.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1013.inc --out $@
+
+$(BUILD_DIR)/assets/script_1014.bin: assets/text/scripts/script_1014.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1014.inc --out $@
+
+$(BUILD_DIR)/assets/script_1015.bin: assets/text/scripts/script_1015.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1015.inc --out $@
+
+$(BUILD_DIR)/assets/script_1016.bin: assets/text/scripts/script_1016.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1016.inc --out $@
+
+$(BUILD_DIR)/assets/script_1017.bin: assets/text/scripts/script_1017.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1017.inc --out $@
+
+$(BUILD_DIR)/assets/script_1018.bin: assets/text/scripts/script_1018.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1018.inc --out $@
+
+$(BUILD_DIR)/assets/script_1019.bin: assets/text/scripts/script_1019.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1019.inc --out $@
+
+$(BUILD_DIR)/assets/script_1020.bin: assets/text/scripts/script_1020.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1020.inc --out $@
+
+$(BUILD_DIR)/assets/script_1021.bin: assets/text/scripts/script_1021.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1021.inc --out $@
+
+$(BUILD_DIR)/assets/script_1022.bin: assets/text/scripts/script_1022.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1022.inc --out $@
+
+$(BUILD_DIR)/assets/script_1023.bin: assets/text/scripts/script_1023.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1023.inc --out $@
+
+$(BUILD_DIR)/assets/script_1024.bin: assets/text/scripts/script_1024.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1024.inc --out $@
+
+$(BUILD_DIR)/assets/script_1025.bin: assets/text/scripts/script_1025.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1025.inc --out $@
+
+$(BUILD_DIR)/assets/script_1026.bin: assets/text/scripts/script_1026.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1026.inc --out $@
+
+$(BUILD_DIR)/assets/script_1027.bin: assets/text/scripts/script_1027.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1027.inc --out $@
+
+$(BUILD_DIR)/assets/script_1028.bin: assets/text/scripts/script_1028.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1028.inc --out $@
+
+$(BUILD_DIR)/assets/script_1029.bin: assets/text/scripts/script_1029.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1029.inc --out $@
+
+$(BUILD_DIR)/assets/script_1030.bin: assets/text/scripts/script_1030.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1030.inc --out $@
+
+$(BUILD_DIR)/assets/script_1031.bin: assets/text/scripts/script_1031.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1031.inc --out $@
+
+$(BUILD_DIR)/assets/script_1032.bin: assets/text/scripts/script_1032.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1032.inc --out $@
+
+$(BUILD_DIR)/assets/script_1033.bin: assets/text/scripts/script_1033.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1033.inc --out $@
+
+$(BUILD_DIR)/assets/script_1034.bin: assets/text/scripts/script_1034.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1034.inc --out $@
+
+$(BUILD_DIR)/assets/script_1035.bin: assets/text/scripts/script_1035.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1035.inc --out $@
+
+$(BUILD_DIR)/assets/script_1036.bin: assets/text/scripts/script_1036.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1036.inc --out $@
+
+$(BUILD_DIR)/assets/script_1037.bin: assets/text/scripts/script_1037.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1037.inc --out $@
+
+$(BUILD_DIR)/assets/script_1038.bin: assets/text/scripts/script_1038.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1038.inc --out $@
+
+$(BUILD_DIR)/assets/script_1039.bin: assets/text/scripts/script_1039.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1039.inc --out $@
+
+$(BUILD_DIR)/assets/script_1040.bin: assets/text/scripts/script_1040.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1040.inc --out $@
+
+$(BUILD_DIR)/assets/script_1041.bin: assets/text/scripts/script_1041.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1041.inc --out $@
+
+$(BUILD_DIR)/assets/script_1042.bin: assets/text/scripts/script_1042.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1042.inc --out $@
+
+$(BUILD_DIR)/assets/script_1043.bin: assets/text/scripts/script_1043.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1043.inc --out $@
+
+$(BUILD_DIR)/assets/script_1044.bin: assets/text/scripts/script_1044.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1044.inc --out $@
+
+$(BUILD_DIR)/assets/script_1045.bin: assets/text/scripts/script_1045.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1045.inc --out $@
+
+$(BUILD_DIR)/assets/script_1046.bin: assets/text/scripts/script_1046.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1046.inc --out $@
+
+$(BUILD_DIR)/assets/script_1047.bin: assets/text/scripts/script_1047.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1047.inc --out $@
+
+$(BUILD_DIR)/assets/script_1048.bin: assets/text/scripts/script_1048.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1048.inc --out $@
+
+$(BUILD_DIR)/assets/script_1049.bin: assets/text/scripts/script_1049.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1049.inc --out $@
+
+$(BUILD_DIR)/assets/script_1050.bin: assets/text/scripts/script_1050.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1050.inc --out $@
+
+$(BUILD_DIR)/assets/script_1051.bin: assets/text/scripts/script_1051.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1051.inc --out $@
+
+$(BUILD_DIR)/assets/script_1052.bin: assets/text/scripts/script_1052.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1052.inc --out $@
+
+$(BUILD_DIR)/assets/script_1053.bin: assets/text/scripts/script_1053.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1053.inc --out $@
+
+$(BUILD_DIR)/assets/script_1054.bin: assets/text/scripts/script_1054.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1054.inc --out $@
+
+$(BUILD_DIR)/assets/script_1055.bin: assets/text/scripts/script_1055.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1055.inc --out $@
+
+$(BUILD_DIR)/assets/script_1056.bin: assets/text/scripts/script_1056.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1056.inc --out $@
+
+$(BUILD_DIR)/assets/script_1057.bin: assets/text/scripts/script_1057.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1057.inc --out $@
+
+$(BUILD_DIR)/assets/script_1058.bin: assets/text/scripts/script_1058.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1058.inc --out $@
+
+$(BUILD_DIR)/assets/script_1059.bin: assets/text/scripts/script_1059.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1059.inc --out $@
+
+$(BUILD_DIR)/assets/script_1060.bin: assets/text/scripts/script_1060.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1060.inc --out $@
+
+$(BUILD_DIR)/assets/script_1061.bin: assets/text/scripts/script_1061.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1061.inc --out $@
+
+$(BUILD_DIR)/assets/script_1062.bin: assets/text/scripts/script_1062.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1062.inc --out $@
+
+$(BUILD_DIR)/assets/script_1063.bin: assets/text/scripts/script_1063.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1063.inc --out $@
+
+$(BUILD_DIR)/assets/script_1064.bin: assets/text/scripts/script_1064.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1064.inc --out $@
+
+$(BUILD_DIR)/assets/script_1065.bin: assets/text/scripts/script_1065.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1065.inc --out $@
+
+$(BUILD_DIR)/assets/script_1066.bin: assets/text/scripts/script_1066.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1066.inc --out $@
+
+$(BUILD_DIR)/assets/script_1067.bin: assets/text/scripts/script_1067.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1067.inc --out $@
+
+$(BUILD_DIR)/assets/script_1068.bin: assets/text/scripts/script_1068.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1068.inc --out $@
+
+$(BUILD_DIR)/assets/script_1069.bin: assets/text/scripts/script_1069.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1069.inc --out $@
+
+$(BUILD_DIR)/assets/script_1070.bin: assets/text/scripts/script_1070.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1070.inc --out $@
+
+$(BUILD_DIR)/assets/script_1071.bin: assets/text/scripts/script_1071.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1071.inc --out $@
+
+$(BUILD_DIR)/assets/script_1072.bin: assets/text/scripts/script_1072.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1072.inc --out $@
+
+$(BUILD_DIR)/assets/script_1073.bin: assets/text/scripts/script_1073.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1073.inc --out $@
+
+$(BUILD_DIR)/assets/script_1074.bin: assets/text/scripts/script_1074.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1074.inc --out $@
+
+$(BUILD_DIR)/assets/script_1075.bin: assets/text/scripts/script_1075.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1075.inc --out $@
+
+$(BUILD_DIR)/assets/script_1076.bin: assets/text/scripts/script_1076.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1076.inc --out $@
+
+$(BUILD_DIR)/assets/script_1077.bin: assets/text/scripts/script_1077.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1077.inc --out $@
+
+$(BUILD_DIR)/assets/script_1078.bin: assets/text/scripts/script_1078.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1078.inc --out $@
+
+$(BUILD_DIR)/assets/script_1079.bin: assets/text/scripts/script_1079.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1079.inc --out $@
+
+$(BUILD_DIR)/assets/script_1080.bin: assets/text/scripts/script_1080.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1080.inc --out $@
+
+$(BUILD_DIR)/assets/script_1081.bin: assets/text/scripts/script_1081.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1081.inc --out $@
+
+$(BUILD_DIR)/assets/script_1082.bin: assets/text/scripts/script_1082.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1082.inc --out $@
+
+$(BUILD_DIR)/assets/script_1083.bin: assets/text/scripts/script_1083.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1083.inc --out $@
+
+$(BUILD_DIR)/assets/script_1084.bin: assets/text/scripts/script_1084.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1084.inc --out $@
+
+$(BUILD_DIR)/assets/script_1085.bin: assets/text/scripts/script_1085.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1085.inc --out $@
+
+$(BUILD_DIR)/assets/script_1086.bin: assets/text/scripts/script_1086.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1086.inc --out $@
+
+$(BUILD_DIR)/assets/script_1087.bin: assets/text/scripts/script_1087.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1087.inc --out $@
+
+$(BUILD_DIR)/assets/script_1088.bin: assets/text/scripts/script_1088.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1088.inc --out $@
+
+$(BUILD_DIR)/assets/script_1089.bin: assets/text/scripts/script_1089.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1089.inc --out $@
+
+$(BUILD_DIR)/assets/script_1090.bin: assets/text/scripts/script_1090.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1090.inc --out $@
+
+$(BUILD_DIR)/assets/script_1091.bin: assets/text/scripts/script_1091.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1091.inc --out $@
+
+$(BUILD_DIR)/assets/script_1092.bin: assets/text/scripts/script_1092.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1092.inc --out $@
+
+$(BUILD_DIR)/assets/script_1093.bin: assets/text/scripts/script_1093.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1093.inc --out $@
+
+$(BUILD_DIR)/assets/script_1094.bin: assets/text/scripts/script_1094.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1094.inc --out $@
+
+$(BUILD_DIR)/assets/script_1095.bin: assets/text/scripts/script_1095.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1095.inc --out $@
+
+$(BUILD_DIR)/assets/script_1096.bin: assets/text/scripts/script_1096.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1096.inc --out $@
+
+$(BUILD_DIR)/assets/script_1097.bin: assets/text/scripts/script_1097.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1097.inc --out $@
+
+$(BUILD_DIR)/assets/script_1098.bin: assets/text/scripts/script_1098.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1098.inc --out $@
+
+$(BUILD_DIR)/assets/script_1099.bin: assets/text/scripts/script_1099.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1099.inc --out $@
+
+$(BUILD_DIR)/assets/script_1100.bin: assets/text/scripts/script_1100.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1100.inc --out $@
+
+$(BUILD_DIR)/assets/script_1101.bin: assets/text/scripts/script_1101.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1101.inc --out $@
+
+$(BUILD_DIR)/assets/script_1102.bin: assets/text/scripts/script_1102.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1102.inc --out $@
+
+$(BUILD_DIR)/assets/script_1103.bin: assets/text/scripts/script_1103.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1103.inc --out $@
+
+$(BUILD_DIR)/assets/script_1104.bin: assets/text/scripts/script_1104.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1104.inc --out $@
+
+$(BUILD_DIR)/assets/script_1105.bin: assets/text/scripts/script_1105.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1105.inc --out $@
+
+$(BUILD_DIR)/assets/script_1106.bin: assets/text/scripts/script_1106.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1106.inc --out $@
+
+$(BUILD_DIR)/assets/script_1107.bin: assets/text/scripts/script_1107.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1107.inc --out $@
+
+$(BUILD_DIR)/assets/script_1108.bin: assets/text/scripts/script_1108.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1108.inc --out $@
+
+$(BUILD_DIR)/assets/script_1109.bin: assets/text/scripts/script_1109.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1109.inc --out $@
+
+$(BUILD_DIR)/assets/script_1110.bin: assets/text/scripts/script_1110.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1110.inc --out $@
+
+$(BUILD_DIR)/assets/script_1111.bin: assets/text/scripts/script_1111.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1111.inc --out $@
+
+$(BUILD_DIR)/assets/script_1112.bin: assets/text/scripts/script_1112.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1112.inc --out $@
+
+$(BUILD_DIR)/assets/script_1113.bin: assets/text/scripts/script_1113.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1113.inc --out $@
+
+$(BUILD_DIR)/assets/script_1114.bin: assets/text/scripts/script_1114.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1114.inc --out $@
+
+$(BUILD_DIR)/assets/script_1115.bin: assets/text/scripts/script_1115.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1115.inc --out $@
+
+$(BUILD_DIR)/assets/script_1116.bin: assets/text/scripts/script_1116.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1116.inc --out $@
+
+$(BUILD_DIR)/assets/script_1117.bin: assets/text/scripts/script_1117.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1117.inc --out $@
+
+$(BUILD_DIR)/assets/script_1118.bin: assets/text/scripts/script_1118.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1118.inc --out $@
+
+$(BUILD_DIR)/assets/script_1119.bin: assets/text/scripts/script_1119.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1119.inc --out $@
+
+$(BUILD_DIR)/assets/script_1120.bin: assets/text/scripts/script_1120.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1120.inc --out $@
+
+$(BUILD_DIR)/assets/script_1121.bin: assets/text/scripts/script_1121.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1121.inc --out $@
+
+$(BUILD_DIR)/assets/script_1122.bin: assets/text/scripts/script_1122.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1122.inc --out $@
+
+$(BUILD_DIR)/assets/script_1123.bin: assets/text/scripts/script_1123.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1123.inc --out $@
+
+$(BUILD_DIR)/assets/script_1124.bin: assets/text/scripts/script_1124.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1124.inc --out $@
+
+$(BUILD_DIR)/assets/script_1125.bin: assets/text/scripts/script_1125.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1125.inc --out $@
+
+$(BUILD_DIR)/assets/script_1126.bin: assets/text/scripts/script_1126.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1126.inc --out $@
+
+$(BUILD_DIR)/assets/script_1127.bin: assets/text/scripts/script_1127.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1127.inc --out $@
+
+$(BUILD_DIR)/assets/script_1128.bin: assets/text/scripts/script_1128.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1128.inc --out $@
+
+$(BUILD_DIR)/assets/script_1129.bin: assets/text/scripts/script_1129.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1129.inc --out $@
+
+$(BUILD_DIR)/assets/script_1130.bin: assets/text/scripts/script_1130.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1130.inc --out $@
+
+$(BUILD_DIR)/assets/script_1131.bin: assets/text/scripts/script_1131.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1131.inc --out $@
+
+$(BUILD_DIR)/assets/script_1132.bin: assets/text/scripts/script_1132.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1132.inc --out $@
+
+$(BUILD_DIR)/assets/script_1133.bin: assets/text/scripts/script_1133.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1133.inc --out $@
+
+$(BUILD_DIR)/assets/script_1134.bin: assets/text/scripts/script_1134.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1134.inc --out $@
+
+$(BUILD_DIR)/assets/script_1135.bin: assets/text/scripts/script_1135.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1135.inc --out $@
+
+$(BUILD_DIR)/assets/script_1136.bin: assets/text/scripts/script_1136.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1136.inc --out $@
+
+$(BUILD_DIR)/assets/script_1137.bin: assets/text/scripts/script_1137.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1137.inc --out $@
+
+$(BUILD_DIR)/assets/script_1138.bin: assets/text/scripts/script_1138.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1138.inc --out $@
+
+$(BUILD_DIR)/assets/script_1139.bin: assets/text/scripts/script_1139.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1139.inc --out $@
+
+$(BUILD_DIR)/assets/script_1140.bin: assets/text/scripts/script_1140.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1140.inc --out $@
+
+$(BUILD_DIR)/assets/script_1141.bin: assets/text/scripts/script_1141.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1141.inc --out $@
+
+$(BUILD_DIR)/assets/script_1142.bin: assets/text/scripts/script_1142.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1142.inc --out $@
+
+$(BUILD_DIR)/assets/script_1143.bin: assets/text/scripts/script_1143.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1143.inc --out $@
+
+$(BUILD_DIR)/assets/script_1144.bin: assets/text/scripts/script_1144.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1144.inc --out $@
+
+$(BUILD_DIR)/assets/script_1145.bin: assets/text/scripts/script_1145.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1145.inc --out $@
+
+$(BUILD_DIR)/assets/script_1146.bin: assets/text/scripts/script_1146.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1146.inc --out $@
+
+$(BUILD_DIR)/assets/script_1147.bin: assets/text/scripts/script_1147.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1147.inc --out $@
+
+$(BUILD_DIR)/assets/script_1148.bin: assets/text/scripts/script_1148.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1148.inc --out $@
+
+$(BUILD_DIR)/assets/script_1149.bin: assets/text/scripts/script_1149.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1149.inc --out $@
+
+$(BUILD_DIR)/assets/script_1150.bin: assets/text/scripts/script_1150.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1150.inc --out $@
+
+$(BUILD_DIR)/assets/script_1151.bin: assets/text/scripts/script_1151.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1151.inc --out $@
+
+$(BUILD_DIR)/assets/script_1152.bin: assets/text/scripts/script_1152.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1152.inc --out $@
+
+$(BUILD_DIR)/assets/script_1153.bin: assets/text/scripts/script_1153.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1153.inc --out $@
+
+$(BUILD_DIR)/assets/script_1154.bin: assets/text/scripts/script_1154.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1154.inc --out $@
+
+$(BUILD_DIR)/assets/script_1155.bin: assets/text/scripts/script_1155.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1155.inc --out $@
+
+$(BUILD_DIR)/assets/script_1156.bin: assets/text/scripts/script_1156.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1156.inc --out $@
+
+$(BUILD_DIR)/assets/script_1157.bin: assets/text/scripts/script_1157.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1157.inc --out $@
+
+$(BUILD_DIR)/assets/script_1158.bin: assets/text/scripts/script_1158.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1158.inc --out $@
+
+$(BUILD_DIR)/assets/script_1159.bin: assets/text/scripts/script_1159.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1159.inc --out $@
+
+$(BUILD_DIR)/assets/script_1160.bin: assets/text/scripts/script_1160.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1160.inc --out $@
+
+$(BUILD_DIR)/assets/script_1161.bin: assets/text/scripts/script_1161.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1161.inc --out $@
+
+$(BUILD_DIR)/assets/script_1162.bin: assets/text/scripts/script_1162.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1162.inc --out $@
+
+$(BUILD_DIR)/assets/script_1163.bin: assets/text/scripts/script_1163.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1163.inc --out $@
+
+$(BUILD_DIR)/assets/script_1164.bin: assets/text/scripts/script_1164.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1164.inc --out $@
+
+$(BUILD_DIR)/assets/script_1165.bin: assets/text/scripts/script_1165.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1165.inc --out $@
+
+$(BUILD_DIR)/assets/script_1166.bin: assets/text/scripts/script_1166.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1166.inc --out $@
+
+$(BUILD_DIR)/assets/script_1167.bin: assets/text/scripts/script_1167.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1167.inc --out $@
+
+$(BUILD_DIR)/assets/script_1168.bin: assets/text/scripts/script_1168.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1168.inc --out $@
+
+$(BUILD_DIR)/assets/script_1169.bin: assets/text/scripts/script_1169.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1169.inc --out $@
+
+$(BUILD_DIR)/assets/script_1170.bin: assets/text/scripts/script_1170.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1170.inc --out $@
+
+$(BUILD_DIR)/assets/script_1171.bin: assets/text/scripts/script_1171.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1171.inc --out $@
+
+$(BUILD_DIR)/assets/script_1172.bin: assets/text/scripts/script_1172.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1172.inc --out $@
+
+$(BUILD_DIR)/assets/script_1173.bin: assets/text/scripts/script_1173.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1173.inc --out $@
+
+$(BUILD_DIR)/assets/script_1174.bin: assets/text/scripts/script_1174.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1174.inc --out $@
+
+$(BUILD_DIR)/assets/script_1175.bin: assets/text/scripts/script_1175.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1175.inc --out $@
+
+$(BUILD_DIR)/assets/script_1176.bin: assets/text/scripts/script_1176.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1176.inc --out $@
+
+$(BUILD_DIR)/assets/script_1177.bin: assets/text/scripts/script_1177.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1177.inc --out $@
+
+$(BUILD_DIR)/assets/script_1178.bin: assets/text/scripts/script_1178.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1178.inc --out $@
+
+$(BUILD_DIR)/assets/script_1179.bin: assets/text/scripts/script_1179.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1179.inc --out $@
+
+$(BUILD_DIR)/assets/script_1180.bin: assets/text/scripts/script_1180.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1180.inc --out $@
+
+$(BUILD_DIR)/assets/script_1181.bin: assets/text/scripts/script_1181.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1181.inc --out $@
+
+$(BUILD_DIR)/assets/script_1182.bin: assets/text/scripts/script_1182.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1182.inc --out $@
+
+$(BUILD_DIR)/assets/script_1183.bin: assets/text/scripts/script_1183.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1183.inc --out $@
+
+$(BUILD_DIR)/assets/script_1184.bin: assets/text/scripts/script_1184.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1184.inc --out $@
+
+$(BUILD_DIR)/assets/script_1185.bin: assets/text/scripts/script_1185.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1185.inc --out $@
+
+$(BUILD_DIR)/assets/script_1186.bin: assets/text/scripts/script_1186.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1186.inc --out $@
+
+$(BUILD_DIR)/assets/script_1187.bin: assets/text/scripts/script_1187.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1187.inc --out $@
+
+$(BUILD_DIR)/assets/script_1188.bin: assets/text/scripts/script_1188.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1188.inc --out $@
+
+$(BUILD_DIR)/assets/script_1189.bin: assets/text/scripts/script_1189.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1189.inc --out $@
+
+$(BUILD_DIR)/assets/script_1190.bin: assets/text/scripts/script_1190.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1190.inc --out $@
+
+$(BUILD_DIR)/assets/script_1191.bin: assets/text/scripts/script_1191.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1191.inc --out $@
+
+$(BUILD_DIR)/assets/script_1192.bin: assets/text/scripts/script_1192.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1192.inc --out $@
+
+$(BUILD_DIR)/assets/script_1193.bin: assets/text/scripts/script_1193.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1193.inc --out $@
+
+$(BUILD_DIR)/assets/script_1194.bin: assets/text/scripts/script_1194.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1194.inc --out $@
+
+$(BUILD_DIR)/assets/script_1195.bin: assets/text/scripts/script_1195.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1195.inc --out $@
+
+$(BUILD_DIR)/assets/script_1196.bin: assets/text/scripts/script_1196.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1196.inc --out $@
+
+$(BUILD_DIR)/assets/script_1197.bin: assets/text/scripts/script_1197.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1197.inc --out $@
+
+$(BUILD_DIR)/assets/script_1198.bin: assets/text/scripts/script_1198.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1198.inc --out $@
+
+$(BUILD_DIR)/assets/script_1199.bin: assets/text/scripts/script_1199.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1199.inc --out $@
+
+$(BUILD_DIR)/assets/script_1200.bin: assets/text/scripts/script_1200.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1200.inc --out $@
+
+$(BUILD_DIR)/assets/script_1201.bin: assets/text/scripts/script_1201.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1201.inc --out $@
+
+$(BUILD_DIR)/assets/script_1202.bin: assets/text/scripts/script_1202.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1202.inc --out $@
+
+$(BUILD_DIR)/assets/script_1203.bin: assets/text/scripts/script_1203.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1203.inc --out $@
+
+$(BUILD_DIR)/assets/script_1204.bin: assets/text/scripts/script_1204.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1204.inc --out $@
+
+$(BUILD_DIR)/assets/script_1205.bin: assets/text/scripts/script_1205.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1205.inc --out $@
+
+$(BUILD_DIR)/assets/script_1206.bin: assets/text/scripts/script_1206.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1206.inc --out $@
+
+$(BUILD_DIR)/assets/script_1207.bin: assets/text/scripts/script_1207.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1207.inc --out $@
+
+$(BUILD_DIR)/assets/script_1208.bin: assets/text/scripts/script_1208.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1208.inc --out $@
+
+$(BUILD_DIR)/assets/script_1209.bin: assets/text/scripts/script_1209.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1209.inc --out $@
+
+$(BUILD_DIR)/assets/script_1210.bin: assets/text/scripts/script_1210.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1210.inc --out $@
+
+$(BUILD_DIR)/assets/script_1211.bin: assets/text/scripts/script_1211.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1211.inc --out $@
+
+$(BUILD_DIR)/assets/script_1212.bin: assets/text/scripts/script_1212.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1212.inc --out $@
+
+$(BUILD_DIR)/assets/script_1213.bin: assets/text/scripts/script_1213.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1213.inc --out $@
+
+$(BUILD_DIR)/assets/script_1214.bin: assets/text/scripts/script_1214.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1214.inc --out $@
+
+$(BUILD_DIR)/assets/script_1215.bin: assets/text/scripts/script_1215.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1215.inc --out $@
+
+$(BUILD_DIR)/assets/script_1216.bin: assets/text/scripts/script_1216.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1216.inc --out $@
+
+$(BUILD_DIR)/assets/script_1217.bin: assets/text/scripts/script_1217.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1217.inc --out $@
+
+$(BUILD_DIR)/assets/script_1218.bin: assets/text/scripts/script_1218.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1218.inc --out $@
+
+$(BUILD_DIR)/assets/script_1219.bin: assets/text/scripts/script_1219.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1219.inc --out $@
+
+$(BUILD_DIR)/assets/script_1220.bin: assets/text/scripts/script_1220.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1220.inc --out $@
+
+$(BUILD_DIR)/assets/script_1221.bin: assets/text/scripts/script_1221.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1221.inc --out $@
+
+$(BUILD_DIR)/assets/script_1222.bin: assets/text/scripts/script_1222.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1222.inc --out $@
+
+$(BUILD_DIR)/assets/script_1223.bin: assets/text/scripts/script_1223.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1223.inc --out $@
+
+$(BUILD_DIR)/assets/script_1224.bin: assets/text/scripts/script_1224.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1224.inc --out $@
+
+$(BUILD_DIR)/assets/script_1225.bin: assets/text/scripts/script_1225.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1225.inc --out $@
+
+$(BUILD_DIR)/assets/script_1226.bin: assets/text/scripts/script_1226.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1226.inc --out $@
+
+$(BUILD_DIR)/assets/script_1227.bin: assets/text/scripts/script_1227.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1227.inc --out $@
+
+$(BUILD_DIR)/assets/script_1228.bin: assets/text/scripts/script_1228.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1228.inc --out $@
+
+$(BUILD_DIR)/assets/script_1229.bin: assets/text/scripts/script_1229.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1229.inc --out $@
+
+$(BUILD_DIR)/assets/script_1230.bin: assets/text/scripts/script_1230.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1230.inc --out $@
+
+$(BUILD_DIR)/assets/script_1231.bin: assets/text/scripts/script_1231.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1231.inc --out $@
+
+$(BUILD_DIR)/assets/script_1232.bin: assets/text/scripts/script_1232.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1232.inc --out $@
+
+$(BUILD_DIR)/assets/script_1233.bin: assets/text/scripts/script_1233.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1233.inc --out $@
+
+$(BUILD_DIR)/assets/script_1234.bin: assets/text/scripts/script_1234.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1234.inc --out $@
+
+$(BUILD_DIR)/assets/script_1235.bin: assets/text/scripts/script_1235.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1235.inc --out $@
+
+$(BUILD_DIR)/assets/script_1236.bin: assets/text/scripts/script_1236.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1236.inc --out $@
+
+$(BUILD_DIR)/assets/script_1237.bin: assets/text/scripts/script_1237.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1237.inc --out $@
+
+$(BUILD_DIR)/assets/script_1238.bin: assets/text/scripts/script_1238.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1238.inc --out $@
+
+$(BUILD_DIR)/assets/script_1239.bin: assets/text/scripts/script_1239.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1239.inc --out $@
+
+$(BUILD_DIR)/assets/script_1240.bin: assets/text/scripts/script_1240.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1240.inc --out $@
+
+$(BUILD_DIR)/assets/script_1241.bin: assets/text/scripts/script_1241.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1241.inc --out $@
+
+$(BUILD_DIR)/assets/script_1242.bin: assets/text/scripts/script_1242.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1242.inc --out $@
+
+$(BUILD_DIR)/assets/script_1243.bin: assets/text/scripts/script_1243.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1243.inc --out $@
+
+$(BUILD_DIR)/assets/script_1244.bin: assets/text/scripts/script_1244.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1244.inc --out $@
+
+$(BUILD_DIR)/assets/script_1245.bin: assets/text/scripts/script_1245.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1245.inc --out $@
+
+$(BUILD_DIR)/assets/script_1246.bin: assets/text/scripts/script_1246.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1246.inc --out $@
+
+$(BUILD_DIR)/assets/script_1247.bin: assets/text/scripts/script_1247.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1247.inc --out $@
+
+$(BUILD_DIR)/assets/script_1248.bin: assets/text/scripts/script_1248.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1248.inc --out $@
+
+$(BUILD_DIR)/assets/script_1249.bin: assets/text/scripts/script_1249.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1249.inc --out $@
+
+$(BUILD_DIR)/assets/script_1250.bin: assets/text/scripts/script_1250.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1250.inc --out $@
+
+$(BUILD_DIR)/assets/script_1251.bin: assets/text/scripts/script_1251.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1251.inc --out $@
+
+$(BUILD_DIR)/assets/script_1252.bin: assets/text/scripts/script_1252.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1252.inc --out $@
+
+$(BUILD_DIR)/assets/script_1253.bin: assets/text/scripts/script_1253.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1253.inc --out $@
+
+$(BUILD_DIR)/assets/script_1254.bin: assets/text/scripts/script_1254.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1254.inc --out $@
+
+$(BUILD_DIR)/assets/script_1255.bin: assets/text/scripts/script_1255.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1255.inc --out $@
+
+$(BUILD_DIR)/assets/script_1256.bin: assets/text/scripts/script_1256.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1256.inc --out $@
+
+$(BUILD_DIR)/assets/script_1257.bin: assets/text/scripts/script_1257.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1257.inc --out $@
+
+$(BUILD_DIR)/assets/script_1258.bin: assets/text/scripts/script_1258.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1258.inc --out $@
+
+$(BUILD_DIR)/assets/script_1259.bin: assets/text/scripts/script_1259.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1259.inc --out $@
+
+$(BUILD_DIR)/assets/script_1260.bin: assets/text/scripts/script_1260.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1260.inc --out $@
+
+$(BUILD_DIR)/assets/script_1261.bin: assets/text/scripts/script_1261.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1261.inc --out $@
+
+$(BUILD_DIR)/assets/script_1262.bin: assets/text/scripts/script_1262.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1262.inc --out $@
+
+$(BUILD_DIR)/assets/script_1263.bin: assets/text/scripts/script_1263.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1263.inc --out $@
+
+$(BUILD_DIR)/assets/script_1264.bin: assets/text/scripts/script_1264.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1264.inc --out $@
+
+$(BUILD_DIR)/assets/script_1265.bin: assets/text/scripts/script_1265.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1265.inc --out $@
+
+$(BUILD_DIR)/assets/script_1266.bin: assets/text/scripts/script_1266.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1266.inc --out $@
+
+$(BUILD_DIR)/assets/script_1267.bin: assets/text/scripts/script_1267.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1267.inc --out $@
+
+$(BUILD_DIR)/assets/script_1268.bin: assets/text/scripts/script_1268.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1268.inc --out $@
+
+$(BUILD_DIR)/assets/script_1269.bin: assets/text/scripts/script_1269.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1269.inc --out $@
+
+$(BUILD_DIR)/assets/script_1270.bin: assets/text/scripts/script_1270.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1270.inc --out $@
+
+$(BUILD_DIR)/assets/script_1271.bin: assets/text/scripts/script_1271.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1271.inc --out $@
+
+$(BUILD_DIR)/assets/script_1272.bin: assets/text/scripts/script_1272.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1272.inc --out $@
+
+$(BUILD_DIR)/assets/script_1273.bin: assets/text/scripts/script_1273.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1273.inc --out $@
+
+$(BUILD_DIR)/assets/script_1274.bin: assets/text/scripts/script_1274.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1274.inc --out $@
+
+$(BUILD_DIR)/assets/script_1275.bin: assets/text/scripts/script_1275.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1275.inc --out $@
+
+$(BUILD_DIR)/assets/script_1276.bin: assets/text/scripts/script_1276.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1276.inc --out $@
+
+$(BUILD_DIR)/assets/script_1277.bin: assets/text/scripts/script_1277.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1277.inc --out $@
+
+$(BUILD_DIR)/assets/script_1278.bin: assets/text/scripts/script_1278.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1278.inc --out $@
+
+$(BUILD_DIR)/assets/script_1279.bin: assets/text/scripts/script_1279.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1279.inc --out $@
+
+$(BUILD_DIR)/assets/script_1280.bin: assets/text/scripts/script_1280.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1280.inc --out $@
+
+$(BUILD_DIR)/assets/script_1281.bin: assets/text/scripts/script_1281.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1281.inc --out $@
+
+$(BUILD_DIR)/assets/script_1282.bin: assets/text/scripts/script_1282.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1282.inc --out $@
+
+$(BUILD_DIR)/assets/script_1283.bin: assets/text/scripts/script_1283.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1283.inc --out $@
+
+$(BUILD_DIR)/assets/script_1284.bin: assets/text/scripts/script_1284.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1284.inc --out $@
+
+$(BUILD_DIR)/assets/script_1285.bin: assets/text/scripts/script_1285.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1285.inc --out $@
+
+$(BUILD_DIR)/assets/script_1286.bin: assets/text/scripts/script_1286.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1286.inc --out $@
+
+$(BUILD_DIR)/assets/script_1287.bin: assets/text/scripts/script_1287.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1287.inc --out $@
+
+$(BUILD_DIR)/assets/script_1288.bin: assets/text/scripts/script_1288.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1288.inc --out $@
+
+$(BUILD_DIR)/assets/script_1289.bin: assets/text/scripts/script_1289.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1289.inc --out $@
+
+$(BUILD_DIR)/assets/script_1290.bin: assets/text/scripts/script_1290.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1290.inc --out $@
+
+$(BUILD_DIR)/assets/script_1291.bin: assets/text/scripts/script_1291.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1291.inc --out $@
+
+$(BUILD_DIR)/assets/script_1292.bin: assets/text/scripts/script_1292.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1292.inc --out $@
+
+$(BUILD_DIR)/assets/script_1293.bin: assets/text/scripts/script_1293.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1293.inc --out $@
+
+$(BUILD_DIR)/assets/script_1294.bin: assets/text/scripts/script_1294.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1294.inc --out $@
+
+$(BUILD_DIR)/assets/script_1295.bin: assets/text/scripts/script_1295.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1295.inc --out $@
+
+$(BUILD_DIR)/assets/script_1296.bin: assets/text/scripts/script_1296.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1296.inc --out $@
+
+$(BUILD_DIR)/assets/script_1297.bin: assets/text/scripts/script_1297.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1297.inc --out $@
+
+$(BUILD_DIR)/assets/script_1298.bin: assets/text/scripts/script_1298.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1298.inc --out $@
+
+$(BUILD_DIR)/assets/script_1299.bin: assets/text/scripts/script_1299.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1299.inc --out $@
+
+$(BUILD_DIR)/assets/script_1300.bin: assets/text/scripts/script_1300.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1300.inc --out $@
+
+$(BUILD_DIR)/assets/script_1301.bin: assets/text/scripts/script_1301.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1301.inc --out $@
+
+$(BUILD_DIR)/assets/script_1302.bin: assets/text/scripts/script_1302.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1302.inc --out $@
+
+$(BUILD_DIR)/assets/script_1303.bin: assets/text/scripts/script_1303.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1303.inc --out $@
+
+$(BUILD_DIR)/assets/script_1304.bin: assets/text/scripts/script_1304.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1304.inc --out $@
+
+$(BUILD_DIR)/assets/script_1305.bin: assets/text/scripts/script_1305.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1305.inc --out $@
+
+$(BUILD_DIR)/assets/script_1306.bin: assets/text/scripts/script_1306.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1306.inc --out $@
+
+$(BUILD_DIR)/assets/script_1307.bin: assets/text/scripts/script_1307.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1307.inc --out $@
+
+$(BUILD_DIR)/assets/script_1308.bin: assets/text/scripts/script_1308.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1308.inc --out $@
+
+$(BUILD_DIR)/assets/script_1309.bin: assets/text/scripts/script_1309.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1309.inc --out $@
+
+$(BUILD_DIR)/assets/script_1310.bin: assets/text/scripts/script_1310.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1310.inc --out $@
+
+$(BUILD_DIR)/assets/script_1311.bin: assets/text/scripts/script_1311.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1311.inc --out $@
+
+$(BUILD_DIR)/assets/script_1312.bin: assets/text/scripts/script_1312.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1312.inc --out $@
+
+$(BUILD_DIR)/assets/script_1313.bin: assets/text/scripts/script_1313.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1313.inc --out $@
+
+$(BUILD_DIR)/assets/script_1314.bin: assets/text/scripts/script_1314.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1314.inc --out $@
+
+$(BUILD_DIR)/assets/script_1315.bin: assets/text/scripts/script_1315.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1315.inc --out $@
+
+$(BUILD_DIR)/assets/script_1316.bin: assets/text/scripts/script_1316.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1316.inc --out $@
+
+$(BUILD_DIR)/assets/script_1317.bin: assets/text/scripts/script_1317.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1317.inc --out $@
+
+$(BUILD_DIR)/assets/script_1318.bin: assets/text/scripts/script_1318.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1318.inc --out $@
+
+$(BUILD_DIR)/assets/script_1319.bin: assets/text/scripts/script_1319.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1319.inc --out $@
+
+$(BUILD_DIR)/assets/script_1320.bin: assets/text/scripts/script_1320.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1320.inc --out $@
+
+$(BUILD_DIR)/assets/script_1321.bin: assets/text/scripts/script_1321.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1321.inc --out $@
+
+$(BUILD_DIR)/assets/script_1322.bin: assets/text/scripts/script_1322.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1322.inc --out $@
+
+$(BUILD_DIR)/assets/script_1323.bin: assets/text/scripts/script_1323.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1323.inc --out $@
+
+$(BUILD_DIR)/assets/script_1324.bin: assets/text/scripts/script_1324.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1324.inc --out $@
+
+$(BUILD_DIR)/assets/script_1325.bin: assets/text/scripts/script_1325.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1325.inc --out $@
+
+$(BUILD_DIR)/assets/script_1326.bin: assets/text/scripts/script_1326.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1326.inc --out $@
+
+$(BUILD_DIR)/assets/script_1327.bin: assets/text/scripts/script_1327.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1327.inc --out $@
+
+$(BUILD_DIR)/assets/script_1328.bin: assets/text/scripts/script_1328.inc assets/text/charmap.txt tools/assets/script_str.py
+	@mkdir -p $(dir $@)
+	@echo "ASSET $@"
+	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_1328.inc --out $@

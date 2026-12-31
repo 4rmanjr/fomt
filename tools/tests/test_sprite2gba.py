@@ -484,8 +484,15 @@ class GfxRules(unittest.TestCase):
     def test_every_rom_exact_asset_has_rule(self):
         text = (REPO / "gfx_rules.mk").read_text()
         for row in gfx_rules.collect():
-            self.assertIn(f"$(BUILD_DIR)/assets/{row['symbol']}.bin:", text)
-            self.assertIn(row["json"], text)
+            if row.get("kind") == "script_bank":
+                # Bank teks dipecah per-script (Task 8): tidak ada bin
+                # tunggal <symbol>.bin; SCRIPT_BINS memuat semua script.
+                self.assertIn("SCRIPT_BINS :=", text)
+                self.assertIn("$(BUILD_DIR)/assets/script_0001.bin", text)
+                self.assertIn("$(BUILD_DIR)/assets/script_1328.bin:", text)
+            else:
+                self.assertIn(f"$(BUILD_DIR)/assets/{row['symbol']}.bin:", text)
+                self.assertIn(row["json"], text)
 
     def test_recipe_not_joined_to_prerequisites(self):
         text = (REPO / "gfx_rules.mk").read_text()

@@ -362,7 +362,13 @@ dibuktikan, bukan dari yang paling banyak.
 ### 7.1 Dialog: cara mengedit teks (profil `match`)
 
 Bank dialog kini source `.inc` + charmap, bukan lagi `.incbin baserom`
-(angka populasi diambil segar via `script_str.py verify --bank`):
+(angka populasi diambil segar via `script_str.py verify --bank`).
+Sejak Task 8 build-nya per-script: `gfx_rules.py` menghasilkan
+`SCRIPT_BINS` (1328 target) dan `script_str.py gen-bank-asm`
+menghasilkan `assets/text/asm/bank.inc` + `table.inc` (jangan sunting
+tangan; tabel `gUnk_080F89D4` kini daftar `.word` ke label
+`gScript<idx>`, bukan `.incbin baserom` lagi). Gabungan per-script
+byte-identik dengan blob bank lama — `make compare` tetap hakimnya:
 
 1. Ubah teks di `assets/text/scripts/script_<idx>.inc` — di dalam profiler
    `match`, **jaga panjang byte** string tetap sama dan pertahankan escape

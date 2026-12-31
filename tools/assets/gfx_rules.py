@@ -75,6 +75,8 @@ def collect(asset_dirs=None):
                 deps.append(REPO / src["charmap"])
             deps.append(TOOLS / encoder)
             rows.append({
+                "kind": meta.get("kind"),
+                "_meta": meta,
                 "symbol": meta["symbol"],
                 "json": path.relative_to(REPO).as_posix(),
                 "deps": [p.relative_to(REPO).as_posix() for p in deps],
@@ -88,16 +90,63 @@ def collect(asset_dirs=None):
     return rows
 
 
+SCRIPT_BANK_ASM = "script_bank"
+
+
+def script_bank_rows(meta):
+    """Baris build per-script untuk bank teks (Task 8).
+
+    Mengembalikan (targets, rules) teks Makefile: satu target
+    `build/assets/script_<idx>.bin` per berkas `.inc`, masing-masing
+    hanya bergantung pada `.inc`-nya sendiri + charmap + encoder.
+    Sumber kebenaran daftar berkas adalah `source.dir` di metadata
+    (bukan hitungan tetap di sini).
+    """
+    src = meta.get("source") or {}
+    bank_dir = REPO / src["dir"]
+    pattern = re.sub(r"%\d*d", "*", src.get("file_pattern", "script_*.inc"))
+    files = sorted(bank_dir.glob(pattern))
+    charmap = src.get("charmap")
+    lines = []
+    targets = []
+    for path in files:
+        stem = path.stem  # script_0001
+        targets.append(f"$(BUILD_DIR)/assets/{stem}.bin")
+        lines.append(f"$(BUILD_DIR)/assets/{stem}.bin: "
+                     f"{path.relative_to(REPO).as_posix()} "
+                     f"{charmap} tools/assets/script_str.py")
+        lines.append(f"\t@mkdir -p $(dir $@)")
+        lines.append("\t@echo \"ASSET $@\"")
+        lines.append(f"\t@python3 tools/assets/script_str.py encode "
+                     f"--json {path.relative_to(REPO).as_posix()} --out $@")
+        lines.append("")
+    return targets, lines
+
+
 def render(rows):
     out = ["# Dihasilkan `tools/assets/gfx_rules.py` — jangan disunting tangan.",
            "# Menambah aset: taruh PNG/palet + JSON di assets/gfx/**, jalankan",
            "# tool ini. Hanya aset `rom-exact` yang punya aturan build.",
            "",
            "ASSET_BINS := \\"]
-    bins = [f"$(BUILD_DIR)/assets/{row['symbol']}.bin" for row in rows]
+    script_targets = []
+    for row in rows:
+        if row.get("kind") == SCRIPT_BANK_ASM:
+            targets, _lines = script_bank_rows(row["_meta"])
+            script_targets.extend(targets)
+    bins = [f"$(BUILD_DIR)/assets/{row['symbol']}.bin" for row in rows
+            if row.get("kind") != SCRIPT_BANK_ASM]
     out.append(" \\\n".join(f"  {b}" for b in bins))
     out.append("")
+    if script_targets:
+        out.append("SCRIPT_BINS := \\")
+        out.append(" \\\n".join(f"  {b}" for b in script_targets))
+        out.append("")
     for row in rows:
+        if row.get("kind") == SCRIPT_BANK_ASM:
+            _targets, lines = script_bank_rows(row["_meta"])
+            out.extend(lines)
+            continue
         target = f"$(BUILD_DIR)/assets/{row['symbol']}.bin"
         out.append(f"{target}: \\")
         deps = [f"    {dep}" for dep in row["deps"]]
@@ -116,7 +165,8 @@ def main(argv=None):
     ap.add_argument("--check", action="store_true",
                     help="exit 1 bila gfx_rules.mk basi")
     args = ap.parse_args(argv)
-    text = render(collect())
+    rows = collect()
+    text = render(rows)
     if args.check:
         if not OUT.exists() or OUT.read_text() != text:
             print(f"BASI: {OUT.name} — jalankan python3 tools/assets/gfx_rules.py",
@@ -124,8 +174,9 @@ def main(argv=None):
             return 1
         return 0
     OUT.write_text(text)
-    count = text.count("ASSET_BINS") and text.count(".bin: \\")
-    print(f"{OUT.name}: {count} aset rom-exact punya aturan build")
+    per_script = sum(1 for row in rows if row.get("kind") == SCRIPT_BANK_ASM)
+    print(f"{OUT.name}: {len(rows)} aset rom-exact punya aturan build"
+          + (f" (+{per_script} bank per-script di SCRIPT_BINS)" if per_script else ""))
     return 0
 
 

@@ -333,6 +333,52 @@ def verify_bank(bankdir, rom, charmap):
                 f"rom=0x{start:X}..0x{end:X} sha256={sha256(bytes(blob))}")
 
 
+SCRIPT_SYMBOL = "gScript{:04d}"
+
+
+def bank_asm(rom):
+    """Dua berkas asm hasil generate untuk Task 8 (Fase 2).
+
+    Return (bank_text, table_text):
+      bank_text  — badan .rodata berisi label per script + .incbin
+                   per script dari build/assets/script_<idx>.bin,
+                   dalam urutan & ukuran yang sama dengan blob bank
+                   lama (concat byte-identik slice ROM bank).
+      table_text — daftar .word untuk gUnk_080F89D4: entri 0 null,
+                   entri 1..1328 menunjuk label script yang sama.
+
+    ScriptError bila packing tabel ROM tidak rapat (Task 0 Step 3
+    wajib kosong; relokasi diam-diam dilarang di sini).
+    """
+    entries = bank_entries(rom)
+    bank = ["\t@ Dihasilkan `script_str.py gen-bank-asm` — jangan sunting tangan.",
+            "\t@ Satu .incbin per script, urutan & ukuran sama dengan blob bank lama."]
+    for idx, _off, blob in entries:
+        bank.append(f"\t.global {SCRIPT_SYMBOL.format(idx)}")
+        bank.append(f"{SCRIPT_SYMBOL.format(idx)}:")
+        bank.append(f'\t@ script {idx} ({len(blob)} B) — dari assets/text/scripts/script_{idx:04d}.inc')
+        bank.append(f'\t.incbin "build/assets/script_{idx:04d}.bin"')
+    table = ["\t@ Dihasilkan `script_str.py gen-bank-asm` — jangan sunting tangan.",
+             "\t@ Tabel script: entri 0 null, 1..1328 ke label per-script."]
+    table.append("\t\t.word 0")
+    for idx, _off, _blob in entries:
+        table.append(f"\t\t.word {SCRIPT_SYMBOL.format(idx)}")
+    return "\n".join(bank) + "\n", "\n".join(table) + "\n"
+
+
+def gen_bank_asm(rom, outdir):
+    """Tulis bank.inc + table.inc ke outdir; return daftar Path."""
+    outdir = Path(outdir)
+    outdir.mkdir(parents=True, exist_ok=True)
+    bank_text, table_text = bank_asm(rom)
+    paths = []
+    for name, text in (("bank.inc", bank_text), ("table.inc", table_text)):
+        path = outdir / name
+        path.write_text(text)
+        paths.append(path)
+    return paths
+
+
 def encode_source(meta_path):
     """Kontrak encoder manifest: metadata bank -> byte bank hasil encode.
 
@@ -451,6 +497,11 @@ def main(argv=None):
                    help="berkas .inc, atau metadata bank (source.dir)")
     e.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
     e.add_argument("--out", required=True)
+    g = sub.add_parser("gen-bank-asm",
+                       help="generate bank.inc/table.inc (Task 8, label per-script)")
+    g.add_argument("--rom", default="baserom.gba")
+    g.add_argument("--outdir", default=str(REPO / "assets" / "text" / "asm"))
+    g.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
     v = sub.add_parser("verify")
     v.add_argument("--json", help="berkas .inc (wajib kecuali --bank)")
     v.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
@@ -460,6 +511,13 @@ def main(argv=None):
     args = ap.parse_args(argv)
     charmap = load_charmap(args.charmap)
     try:
+        if args.cmd == "gen-bank-asm":
+            valid, _detail = verify_bank(REPO / "assets" / "text" / "scripts", Path(args.rom).read_bytes(), charmap)
+            if not valid:
+                raise ScriptError("bank .inc repo tidak cocok ROM; generate dibatalkan")
+            paths = gen_bank_asm(Path(args.rom).read_bytes(), args.outdir)
+            print(f"gen-bank-asm: {len(paths)} berkas -> {args.outdir}")
+            return 0
         if args.cmd == "decode" and args.bank:
             rom = Path(args.rom).read_bytes()
             paths = decode_bank(rom, args.outdir, charmap)
