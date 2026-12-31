@@ -208,14 +208,7 @@ $(BUILD_DIR)/%.o: %.s tools/scripts/split_asm_sections.py $(CXX_SRCS) $(C_SRCS) 
 	@python3 tools/scripts/align_sections.py $(BUILD_DIR)/$*.split.s
 	@$(AS) $(ASFLAGS) $(BUILD_DIR)/$*.split.s -o $@ --MD $(BUILD_DIR)/$*.d
 
-$(BUILD_DIR)/asm/data/data_0813B288.o: $(ASSET_BINS) $(BUILD_DIR)/assets/pilot_script_0003.bin
-
-# Pilot Task 4 ekstraksi dialog: satu script sebagai probe jalur
-# .incbin build/assets sebelum bank penuh dialihkan (Task 5).
-$(BUILD_DIR)/assets/pilot_script_0003.bin: assets/text/scripts/script_0003.inc assets/text/charmap.txt tools/assets/script_str.py
-	@mkdir -p $(dir $@)
-	@echo "ASSET $@"
-	@python3 tools/assets/script_str.py encode --json assets/text/scripts/script_0003.inc --out $@
+$(BUILD_DIR)/asm/data/data_0813B288.o: $(ASSET_BINS)
 
 # overrides for matching
 $(BUILD_DIR)/src/m4a.o: CC1 := $(OLD_CC1)

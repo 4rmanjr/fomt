@@ -2,12 +2,14 @@
 
     .LDATA_BEG = 0x13B288
 
-	@ Pilot Task 4 ekstraksi dialog: script entri tabel 3 (0x2AC1A8..0x2AC1F8,
-	@ 80 B) dari source assets/text/scripts/script_0003.inc via script_str.py;
-	@ sha256 bin == slice ROM (dd7a3371...). Sisanya tetap .incbin baserom.
-	.incbin "baserom.gba", (.LDATA_BEG), (0x2AC1A8 - .LDATA_BEG)
-	.incbin "build/assets/pilot_script_0003.bin"
-	.incbin "baserom.gba", (0x2AC1F8), (0x4F90CC - 0x2AC1F8)
+	@ Gap pra-bank (bukan dialog) tetap .incbin baserom.
+	.incbin "baserom.gba", (.LDATA_BEG), (0x2AC0B0 - .LDATA_BEG)
+
+	@ Bank dialog 1328 script (0x2AC0B0..0x4F90CC) dari source teks
+	@ assets/text/scripts/*.inc + charmap via script_str.py (Task 5;
+	@ pilot Task 4 disatukan ke sini). Verifikasi byte: manifest
+	@ script_bank rom-exact (sha256 e7924bc7... atas slice ROM ini).
+	.incbin "build/assets/gUnk_0813B288_scripts.bin"
 
 	.global gUnk_084F90CC
 gUnk_084F90CC:
