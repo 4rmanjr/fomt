@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""Regresi codec dialog `script_str.py` (Task 1 rencana ekstraksi dialog).
+"""Regresi codec dialog `script_str.py` (Task 1 + Task 6 ekstraksi dialog).
 
 Mengunci kontrak round-trip pada script pilot dari baserom.gba:
 entri tabel 1..4 (dari inventory Task 0) harus ter-decode menjadi
 teks `.inc` yang memuat dialog aslinya, dan ter-encode kembali
 byte-identik dengan slice ROM-nya (termasuk padding align4).
+
+Task 6 menambah kasus bank penuh: encode 1328 `.inc` repo
+(`assets/text/scripts/`, jalur metadata `encode_source`) harus
+byte-sama dengan slice ROM bank dialog `0x2AC0B0..0x4F90CC`.
 
 Jalankan: python3 -m unittest tools.tests.test_script_str -v
 """
@@ -62,6 +66,39 @@ class DecodePilot(unittest.TestCase):
         text = text.replace("\\p", "\\q")
         with self.assertRaises(script_str.ScriptError):
             script_str.encode_script(text)
+
+
+class BankPenuh(unittest.TestCase):
+    """Encode bank repo == slice ROM (pola test_raw_assets: data repo asli)."""
+
+    BANK_META = REPO / "assets" / "text" / "script_bank.meta.json"
+    BANK_DIR = REPO / "assets" / "text" / "scripts"
+    BANK_START = 0x2AC0B0
+    BANK_END = 0x4F90CC
+
+    @classmethod
+    def setUpClass(cls):
+        if not ROM:
+            raise unittest.SkipTest("baserom.gba tidak ada")
+
+    def test_encode_source_bank_sama_slice_rom(self):
+        encoded = script_str.encode_source(self.BANK_META)
+        expected = ROM[self.BANK_START:self.BANK_END]
+        self.assertEqual(len(encoded), len(expected))
+        self.assertEqual(hashlib.sha256(encoded).hexdigest(),
+                         hashlib.sha256(expected).hexdigest())
+        self.assertEqual(encoded, expected)
+
+    def test_verify_bank_match_dan_jumlah_berkas(self):
+        charmap = script_str.load_charmap(REPO / "assets" / "text" / "charmap.txt")
+        ok, detail = script_str.verify_bank(self.BANK_DIR, ROM, charmap)
+        self.assertTrue(ok, detail)
+        files = sorted(self.BANK_DIR.glob("script_*.inc"))
+        self.assertEqual(len(files), script_str.TABLE_COUNT)
+        for path in files:
+            # kepala tiap .inc wajib membawa jejak sha256 blob ROM-nya
+            head = path.read_text().splitlines()[0]
+            self.assertIn("sha256:", head, path.name)
 
 
 if __name__ == "__main__":

@@ -740,7 +740,7 @@ build dan tidak menulis ROM. Berkas yang ada:
 `test_glyph_font.py`, `test_glyph_index.py`, `test_lz70.py`, `test_map2bin.py`, `test_table.py`, `test_tilemap_bank.py`,
 `test_raw_assets.py`, `test_split_asm_sections.py` (pengelompokan section asm:
 pool/runa kontigu, `DECOMP-ABSORB`, rujukan label `.L*`),
-`test_readme_stats.py`, `test_script_str.py` (round-trip codec dialog `script_str.py` script pilot 1..4),
+`test_readme_stats.py`, `test_script_str.py` (round-trip codec dialog `script_str.py` pilot 1..4 + bank penuh 1328 script),
 `test_sprite2gba.py`, `test_stream_audit.py`, `test_stream_bank.py`, `test_tile4bpp.py`,
 `test_align_sections.py` (alignment section per-alamat: `2**1` untuk chunk
 2-mod-4 dan padding ekor), `test_migrate_group_unit.py` (`extend_unit_by_blocks`:
