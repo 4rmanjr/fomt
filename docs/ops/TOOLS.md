@@ -541,6 +541,7 @@ source asset, encoder, profil `match`/`mod`, dan gate byte ada di
   `189*lead + (trail - 0x40)`. Contoh: `python3 tools/assets/glyph_index.py
   verify --json assets/gfx/fonts/glyph_index_08523290.json`. Dipakai
   0x4FA7A0 (256 entri) dan 0x523290 (7938 entri).
+- `tools/assets/script_str.py` — codec dialog bank script `RIFF/SCR ` (1328 script, 8368 string) ke source teks pola pokeemerald-expansion: `.inc` dengan label `gText_<idx>_<str>::` + `.string "..."`, chunk selain `STR ` sebagai baris hex verbatim, byte kontrol terbukti jadi escape `\p`/`\f`/`\n` (lainnya `\xNN`). Framing persis `Load()` (`src/script_engine.cc`): `length` = offset akhir chunk terakhir dari awal script, script berikut di `align4(end)`. Charmap `assets/text/charmap.txt` dibangun otomatis dari `glyph_index` rom-exact bila belum ada; encoder menolak escape/karakter tanpa peta. Contoh: `python3 tools/assets/script_str.py decode --rom baserom.gba --offset 0x2AC1A8 --index 3 --out /tmp/pilot.inc`. Belum terhubung ke build — `.incbin` dialog masih di `asm/data/data_0813B288.s` (rencana: `docs/superpowers/plans/2026-12-31-dialog-extraction.md`).
 - `tools/assets/stream_audit.py` — audit seluruh stream `0x70` yang sudah
   diekstrak: blob utuh (`assets/0x70/manifest.json`) **dan** bank tertanam
   (`assets/0x70/embedded_manifest.json`). Hash compressed dihitung dari slice
@@ -739,7 +740,7 @@ build dan tidak menulis ROM. Berkas yang ada:
 `test_glyph_font.py`, `test_glyph_index.py`, `test_lz70.py`, `test_map2bin.py`, `test_table.py`, `test_tilemap_bank.py`,
 `test_raw_assets.py`, `test_split_asm_sections.py` (pengelompokan section asm:
 pool/runa kontigu, `DECOMP-ABSORB`, rujukan label `.L*`),
-`test_readme_stats.py`,
+`test_readme_stats.py`, `test_script_str.py` (round-trip codec dialog `script_str.py` script pilot 1..4),
 `test_sprite2gba.py`, `test_stream_audit.py`, `test_stream_bank.py`, `test_tile4bpp.py`,
 `test_align_sections.py` (alignment section per-alamat: `2**1` untuk chunk
 2-mod-4 dan padding ekor), `test_migrate_group_unit.py` (`extend_unit_by_blocks`:
