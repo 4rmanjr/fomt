@@ -39,8 +39,9 @@ TABLE_DIR = ASSETS / "gfx" / "tables"
 STREAM_DIR = ASSETS / "gfx" / "streams"
 # Direktori metadata aset yang dipindai. Berkas tanpa `rom`/`kind` dilewati,
 # jadi indeks status seperti `fonts/palettes.json` tidak ikut.
+TEXT_DIR = ASSETS / "text"
 ASSET_DIRS = (FONT_DIR, MAP_DIR, PALETTE_DIR, SPRITE_DIR, TILE_DIR, TABLE_DIR,
-              STREAM_DIR)
+              STREAM_DIR, TEXT_DIR)
 MANIFEST = ASSETS / "manifest.json"
 ROM = REPO / "baserom.gba"
 TOOLS_DIR = Path(__file__).resolve().parent
@@ -57,6 +58,7 @@ ENCODERS = {
     "tilemap_bank": "tilemap_bank.py",
     "compressed_bank": "compressed_bank.py",
     "stream_bank": "stream_bank.py",
+    "script_bank": "script_str.py",
     "table": "table.py",
 }
 
@@ -73,6 +75,8 @@ SHARED_ENCODERS = {
                            SCRIPTS / "asset_inventory.py"),
     "stream_bank.py": (TOOLS_DIR / "lz70.py", SCRIPTS / "decompress.py"),
     "font_container.py": (TOOLS_DIR / "tile4bpp.py",),
+    "script_str.py": (REPO / "assets" / "text" / "charmap.txt",
+                      *(REPO / "assets" / "text" / "scripts").glob("script_*.inc")),
 }
 
 

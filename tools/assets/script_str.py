@@ -333,6 +333,46 @@ def verify_bank(bankdir, rom, charmap):
                 f"rom=0x{start:X}..0x{end:X} sha256={sha256(bytes(blob))}")
 
 
+def encode_source(meta_path):
+    """Kontrak encoder manifest: metadata bank -> byte bank hasil encode.
+
+    Membaca `source.dir` (relatif repo) + `source.file_pattern`
+    dari metadata; berkas diurutkan berdasar nomor di nama berkas
+    (pola `script_%04d.inc`). Dependensi hasil-deterministik:
+    charmap `assets/text/charmap.txt` selalu ikut dibaca lewat
+    `load_charmap` di `encode_script`.
+    """
+    meta_path = Path(meta_path)
+    meta = json.loads(meta_path.read_text())
+    source = meta.get("source") or {}
+    bank_dir = source.get("dir")
+    if not bank_dir:
+        raise SystemExit(f"{meta_path}: source.dir tidak ada")
+    pattern = re.sub(r"%\d*d", "*", source.get("file_pattern", "script_*.inc"))
+    root = Path(bank_dir)
+    if not root.is_absolute():
+        root = meta_path.parent / bank_dir
+        if not root.exists():
+            root = REPO / bank_dir
+    files = sorted(root.glob(pattern))
+    if not files:
+        raise SystemExit(f"{meta_path}: tidak ada berkas bank di {root} ({pattern})")
+    expected = source.get("script_count")
+    if expected is not None and expected != len(files):
+        raise SystemExit(
+            f"{meta_path}: source.script_count {expected} != "
+            f"{len(files)} berkas .inc")
+    charmap = load_charmap(REPO / "assets" / "text" / "charmap.txt")
+    blob = bytearray()
+    for path in files:
+        blob += encode_script(path.read_text(), charmap=charmap)
+    size = int(str(meta.get("rom", {}).get("size", 0)))
+    if size and len(blob) != size:
+        raise SystemExit(
+            f"{meta_path}: hasil encode {len(blob)} B != rom.size {size} B")
+    return bytes(blob)
+
+
 def _parse_inc(text):
     lines = [l for l in text.splitlines() if l.strip()]
     return lines
@@ -407,7 +447,8 @@ def main(argv=None):
     d.add_argument("--outdir", default=str(REPO / "assets" / "text" / "scripts"))
     d.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
     e = sub.add_parser("encode")
-    e.add_argument("--json", required=True, help="berkas .inc")
+    e.add_argument("--json", required=True,
+                   help="berkas .inc, atau metadata bank (source.dir)")
     e.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
     e.add_argument("--out", required=True)
     v = sub.add_parser("verify")
@@ -446,6 +487,15 @@ def main(argv=None):
         if not args.json:
             raise ScriptError("verify single wajib --json")
         text = Path(args.json).read_text()
+        if args.cmd == "encode" and args.json.endswith(".json"):
+            # kontrak manifest/gfx_rules: encode --json <meta bank> --out <bin>
+            try:
+                blob = encode_source(args.json)
+            except SystemExit as exc:
+                raise ScriptError(str(exc))
+            Path(args.out).write_bytes(blob)
+            print(f"encode bank: {len(blob)} B -> {args.out} sha256={sha256(blob)}")
+            return 0
         blob = encode_script(text, charmap=charmap)
         if args.cmd == "encode":
             Path(args.out).write_bytes(blob)

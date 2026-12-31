@@ -22,6 +22,7 @@ menunjuk ROM, jadi build tidak bisa memakai byte yang belum lolos gate.
 import argparse
 import importlib.util
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -61,6 +62,17 @@ def collect(asset_dirs=None):
             for stream in meta.get("streams") or ():
                 if stream.get("bin"):
                     deps.append(REPO / stream["bin"])
+            # Bank teks (script_bank): byte hasil ditentukan seluruh
+            # berkas sumber .inc + charmap; edit teks wajib rebuild.
+            src = meta.get("source") or {}
+            if src.get("dir") and src.get("file_pattern"):
+                bank_dir = REPO / src["dir"]
+                if not bank_dir.exists():
+                    bank_dir = source_dir / src["dir"]
+                pattern = re.sub(r"%\d*d", "*", src["file_pattern"])
+                deps.extend(sorted(bank_dir.glob(pattern)))
+            if src.get("charmap"):
+                deps.append(REPO / src["charmap"])
             deps.append(TOOLS / encoder)
             rows.append({
                 "symbol": meta["symbol"],

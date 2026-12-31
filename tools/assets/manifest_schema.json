@@ -45,6 +45,7 @@
        "tilemap_bank",
        "compressed_bank",
        "stream_bank",
+       "script_bank",
        "table"
       ]
      },

@@ -70,15 +70,16 @@ class AssetManifest(unittest.TestCase):
             self.assertIn("json", entry["source"])
             # source minimal punya satu representasi gambar: png atau pal.
             # Pengecualian `tilemap`, `tilemap_bank`, `table`, `glyph_index`,
-            # `compressed_bank`, dan `stream_bank`: sumbernya grid/array/segmen
-            # (plus prefix) atau payload biner per stream di metadata/berkas
+            # `compressed_bank`, `stream_bank`, dan `script_bank`: sumbernya grid/array/segmen
+            # (plus prefix), payload biner per stream di metadata/berkas,
+            # atau bank teks .inc di metadata/berkas
             # pendamping; peta butuh tileset pasangan yang belum tentu
             # terbukti, tabel/indeks glyph bukan gambar, dan container
             # terkompresi menyimpan stream biner (preview PNG-nya di
             # `assets/0x70/png/`).
             if entry["kind"] not in ("tilemap", "tilemap_bank", "table",
                                      "glyph_index", "compressed_bank",
-                                     "stream_bank"):
+                                     "stream_bank", "script_bank"):
                 self.assertTrue(entry["source"].get("png")
                                 or entry["source"].get("pal"))
             self.assertRegex(entry["rom"]["sha256"], r"^[0-9a-f]{64}$")

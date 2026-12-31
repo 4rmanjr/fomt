@@ -47,6 +47,8 @@ Byte ROM yang sudah dihasilkan dari C: **82.220 / 889.266 B (9,2%)** — persent
 | Tilemap | 15 | 15 | `████████████████████` 100% | 10 Tilemap, 3 Bank layer peta, 2 Tabel |
 | Kontainer 0x70 | 53 | 53 | `████████████████████` 100% | 53 Stream 0x70 |
 | **Total (semua grup)** | 284 | 284 | `████████████████████` 100% | |
+
+Aset rom-exact tanpa blob inventaris (tak dihitung di penyebut): `gUnk_0813B288_scripts`.
 <!-- README-STATS:END -->
 
 Definisi selesainya sengaja ketat di kedua jalur:
