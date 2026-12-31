@@ -53,6 +53,18 @@ Manifest mesin lengkapnya: `/tmp/dialog_inventory.json`.
   membedakan keduanya; sebagai bukti pemakai dipakai referensi simbolik
   di `asm/`+`src/` (kosong selain tabel).
 
+## Status kini (pasca Task 5)
+
+Bank ini sudah bukan `.incbin` ROM: isinya adalah
+`build/assets/gUnk_0813B288_scripts.bin` hasil encode
+`assets/text/scripts/script_%04d.inc` + `assets/text/charmap.txt`
+via `tools/assets/script_str.py` (manifest `script_bank`
+`rom-exact`). Hanya gap pra-bank di depannya
+(`0x13B288..0x2AC0B0`) yang tetap `.incbin baserom.gba` di
+`asm/data/data_0813B288.s`. Cara mengambil angka segar:
+`python3 tools/assets/script_str.py verify --bank assets/text/scripts --charmap assets/text/charmap.txt --rom baserom.gba`
+(angka di bawah adalah snapshot Task 0, bukan klaim hidup).
+
 ## Byte kontrol di pool string
 
 Dari renderer `func_080D0D28` (`asm/code_809E804.s:103042`, jump table

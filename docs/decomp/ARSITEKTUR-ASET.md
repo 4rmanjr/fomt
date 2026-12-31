@@ -343,6 +343,7 @@ Untuk container `0x70`, tambahkan:
 | kontainer 0x70 utuh (`stream_bank`) | bin decoded per stream di `assets/0x70/bin` + header kompresi asli di JSON | `stream_bank.py` | tiap stream reencode byte-identik; total packed = `rom.size`, SHA-256 vs slice ROM |
 | container font/objek (`func_0805E6CC`) | JSON tabel + PNG tile | `font_container.py` | urutan enam tabel + ekor, SHA-256 seluruh container |
 | bank stream 0x70 tertanam | bin `extern/` + `embedded_manifest.json` | `embedded_streams.py` | rantai stream berakhir di ujung blob; sha256 bin + PNG tanpa ROM |
+| bank dialog/script (`script_bank`) | `.inc` per script (`assets/text/scripts/`) + `assets/text/charmap.txt` | `script_str.py` | encode concat byte-identik slice ROM bank; artefak `CODE`/`JUMP` verbatim hex |
 | audio | MIDI/WAV | encoder m4a | urutan/loop, sample, hash |
 
 Kelas `layar` diputuskan dari fungsi pemuat scene (`SCREEN_SCENES` di
@@ -357,6 +358,31 @@ layar 32x32, bukan lapis peta; render-nya memperlihatkan kotak dialog/panel BG.
 Urutan prioritas: palet → tile/font/UI → tilemap → container `0x70` →
 map/tileset → audio → tabel/struct. Mulai dari yang encoder-nya paling mudah
 dibuktikan, bukan dari yang paling banyak.
+
+### 7.1 Dialog: cara mengedit teks (profil `match`)
+
+Bank dialog kini source `.inc` + charmap, bukan lagi `.incbin baserom`
+(angka populasi diambil segar via `script_str.py verify --bank`):
+
+1. Ubah teks di `assets/text/scripts/script_<idx>.inc` — di dalam profiler
+   `match`, **jaga panjang byte** string tetap sama dan pertahankan escape
+   kontrol apa adanya (`\p`/`\f`/`\n` bernama; byte lain `\xNN`, termasuk
+   `0xFF` placeholder nama). Chunk `CODE`/`JUMP` di kepala berkas adalah
+   hex verbatim — jangan disentuh. Jumlah/ label string jangan diubah.
+2. `python3 tools/assets/script_str.py verify --bank assets/text/scripts --charmap assets/text/charmap.txt --rom baserom.gba`
+   — untuk teks yang belum berniat mengklaim cocok ROM, verifikasi ini
+   akan MISMATCH secara isi; yang digerbang di sini adalah framing
+   (panjang/shape), bukan sha. Untuk build profil match yang harus tetap
+   ROM-identik, langkah 3 adalah hakimnya.
+3. `make compare` — HIJAU berarti ROM identik; untuk edit teks sadar
+   (panjang sama), buktikan byte-lokal via `cmp` dua build (hanya byte
+   string itu berubah), lalu kembalikan bila bukan perubahan permanen.
+
+Batasan eksplisit: teks yang lebih panjang (atau lebih pendek) **tidak**
+didukung profil `match`. Itu wilayah profil `mod` — script yang berubah
+ukuran direlokasi per-script ke area baru dan entri tabelnya digenerate
+ulang (rencana: `docs/superpowers/plans/2026-12-31-dialog-extraction.md`
+Task 9–11). Jangan memaksa teks panjang masuk profil match.
 
 ## 8. Pipeline build
 
@@ -558,7 +584,11 @@ aset source yang lolos gate.
   build-nya digenerate, jadi aset baru di kelas ini tidak menyentuh Makefile.
   Kelas tilemap punya `tools/assets/map2bin.py` (grid entri u16, grid wajib
   cocok dengan `rom.size`) dan sudah dipakai `gUnk_08755230`; palet dan
-  tiles4bpp menyusul dengan pola yang sama.
+  tiles4bpp menyusul dengan pola yang sama. Kelas teks punya
+  `tools/assets/script_str.py` (bank script `RIFF/SCR ` -> `.inc` label
+  `gText_<idx>_<str>` + `.string`, charmap dari glyph_index) dan bank dialog
+  sudah dialihkan `.incbin`-nya dengan `make compare` HIJAU (Task 5 rencana
+  ekstraksi dialog; panduan edit di bawah §7.1).
 
 **Exit:** ada minimal satu kelas yang seluruh asetnya `rom-exact`.
 
