@@ -1,0 +1,5 @@
+@ rom: (script 140) size 0x43 sha256:c70d7fecaf7d24aca9c0c0933b3bb2e6859fb29ae57bf3d7e57163981f5ae1ed
+@ CODE hex: 14000000211f000000230021230000002120000000200000
+gText_0140_0000::
+	.string "Organ\p"
+@ pad hex: 00

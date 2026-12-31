@@ -1,0 +1,5 @@
+@ rom: (script 407) size 0x4F sha256:4f2a0537fe612cc13f3f43f11a0a895eca67a46a06233c57d22a16124ac376fd
+@ CODE hex: 14000000211f000000230021230000002120000000200000
+gText_0407_0000::
+	.string "Pestle and mortar\p"
+@ pad hex: 00

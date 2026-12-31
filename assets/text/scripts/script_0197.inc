@@ -1,0 +1,5 @@
+@ rom: (script 197) size 0x4F sha256:bf41fcf439489bfba4099073b982ecea086334c7ca2601c8f4696653c18ac03c
+@ CODE hex: 14000000211f000000230021230000002120000000200000
+gText_0197_0000::
+	.string "Painting of Kappa\p"
+@ pad hex: 00

@@ -12,9 +12,11 @@ dari awal script. Chunk menutup `[12, length)`. Script berikutnya mulai
 di `align4(off+length)`; padding itu termasuk dalam blob per script.
 
 Mode:
-  decode --rom baserom.gba --offset 0x... --index N --out x.inc [--verify]
+  decode --rom baserom.gba --offset 0x... --index N --out x.inc
+  decode --bank --rom baserom.gba --outdir assets/text/scripts
   encode --json x.inc --charmap assets/text/charmap.txt --out x.bin
   verify --json x.inc --charmap ... --rom baserom.gba [--offset ...]
+  verify --bank assets/text/scripts --charmap ... --rom baserom.gba
 
 Tidak menjalankan build dan tidak menyentuh `asm/data/*.s`.
 """
@@ -266,6 +268,71 @@ def text_to_bytes(text, charmap):
     return bytes(out)
 
 
+TABLE_OFF = 0xF89D4
+TABLE_COUNT = 1328  # entri 1..1328; entri 0 = null
+
+
+def bank_entries(rom):
+    """[(index, offset, padded_blob)] dari tabel gUnk_080F89D4.
+
+    Memvalidasi packing Task 0: script berikutnya tepat di
+    align4(akhir script sebelumnya). ScriptError bila menyimpang.
+    """
+    entries = []
+    prev_end = None
+    for idx in range(1, TABLE_COUNT + 1):
+        ptr = struct.unpack_from("<I", rom, TABLE_OFF + idx * 4)[0]
+        if ptr < 0x8000000:
+            raise ScriptError(f"entri tabel {idx} bukan pointer ROM: 0x{ptr:08X}")
+        off = ptr - 0x8000000
+        length = struct.unpack_from("<I", rom, off + 4)[0]
+        padded = align4(off + length)
+        if prev_end is not None and off != prev_end:
+            raise ScriptError(
+                f"bank tidak rapat: script {idx} di 0x{off:X}, "
+                f"script sebelumnya berakhir padded 0x{prev_end:X}")
+        entries.append((idx, off, rom[off:padded]))
+        prev_end = padded
+    return entries
+
+
+def decode_bank(rom, outdir, charmap):
+    """Decode seluruh bank -> satu .inc per script. Return daftar path."""
+    outdir = Path(outdir)
+    outdir.mkdir(parents=True, exist_ok=True)
+    paths = []
+    for idx, _off, blob in bank_entries(rom):
+        path = outdir / f"script_{idx:04d}.inc"
+        path.write_text(decode_script(blob, index=idx, charmap=charmap))
+        paths.append(path)
+    return paths
+
+
+def verify_bank(bankdir, rom, charmap):
+    """Encode(concat .inc bankdir) == slice ROM script pertama..terakhir.
+
+    Return (ok, detail). Urutan file = urutan label gText_<idx>_*
+    (nama berkas script_<idx>.inc, idx = entri tabel 1..1328).
+    """
+    entries = bank_entries(rom)
+    files = sorted(Path(bankdir).glob("script_*.inc"))
+    if len(files) != len(entries):
+        raise ScriptError(
+            f"jumlah .inc {len(files)} != entri tabel {len(entries)}")
+    blob = bytearray()
+    for path, (idx, _off, _raw) in zip(files, entries):
+        expected_name = f"script_{idx:04d}.inc"
+        if path.name != expected_name:
+            raise ScriptError(f"urutan bank putus: {path.name} != {expected_name}")
+        blob += encode_script(path.read_text(), charmap=charmap)
+    start = entries[0][1]
+    end = entries[-1][1] + len(entries[-1][2])
+    expected = rom[start:end]
+    ok = bytes(blob) == expected
+    return ok, (f"scripts={len(entries)} bytes={len(blob)} "
+                f"rom=0x{start:X}..0x{end:X} sha256={sha256(bytes(blob))}")
+
+
 def _parse_inc(text):
     lines = [l for l in text.splitlines() if l.strip()]
     return lines
@@ -332,23 +399,42 @@ def main(argv=None):
     sub = ap.add_subparsers(dest="cmd", required=True)
     d = sub.add_parser("decode")
     d.add_argument("--rom", default="baserom.gba")
-    d.add_argument("--offset", required=True)
+    d.add_argument("--offset", help="wajib kecuali --bank")
     d.add_argument("--index", type=int, default=0)
-    d.add_argument("--out", required=True)
+    d.add_argument("--out")
+    d.add_argument("--bank", action="store_true",
+                   help="decode seluruh bank tabel ke --outdir")
+    d.add_argument("--outdir", default=str(REPO / "assets" / "text" / "scripts"))
     d.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
     e = sub.add_parser("encode")
     e.add_argument("--json", required=True, help="berkas .inc")
     e.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
     e.add_argument("--out", required=True)
     v = sub.add_parser("verify")
-    v.add_argument("--json", required=True, help="berkas .inc")
+    v.add_argument("--json", help="berkas .inc (wajib kecuali --bank)")
     v.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
     v.add_argument("--rom", default="baserom.gba")
     v.add_argument("--offset")
+    v.add_argument("--bank", help="direktori .inc bank (script_*.inc)")
     args = ap.parse_args(argv)
     charmap = load_charmap(args.charmap)
     try:
+        if args.cmd == "decode" and args.bank:
+            rom = Path(args.rom).read_bytes()
+            paths = decode_bank(rom, args.outdir, charmap)
+            print(f"decode bank: {len(paths)} script -> {args.outdir}")
+            return 0
+        if args.cmd == "verify" and args.bank:
+            rom = Path(args.rom).read_bytes()
+            ok, detail = verify_bank(args.bank, rom, charmap)
+            print(detail)
+            print(f"status={'MATCH' if ok else 'MISMATCH'}")
+            return 0 if ok else 1
         if args.cmd == "decode":
+            if not args.out:
+                raise ScriptError("decode single wajib --out")
+            if not args.offset:
+                raise ScriptError("decode single wajib --offset")
             rom = Path(args.rom).read_bytes()
             off = int(args.offset, 0)
             length = struct.unpack_from("<I", rom, off + 4)[0]
@@ -357,6 +443,8 @@ def main(argv=None):
             Path(args.out).write_text(text)
             print(f"decode script {args.index}: {len(blob)} B -> {args.out}")
             return 0
+        if not args.json:
+            raise ScriptError("verify single wajib --json")
         text = Path(args.json).read_text()
         blob = encode_script(text, charmap=charmap)
         if args.cmd == "encode":

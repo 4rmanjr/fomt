@@ -1,0 +1,5 @@
+@ rom: (script 419) size 0x4A sha256:44db7b5a482acdfed96d92ccf0f1fdb72a15085d6c4ef99d4ae36953ec1e058c
+@ CODE hex: 14000000211f000000230021230000002120000000200000
+gText_0419_0000::
+	.string "Barrel Shelf\p"
+@ pad hex: 0000

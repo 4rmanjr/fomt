@@ -1,0 +1,24 @@
+{
+  "kind": "script_bank",
+  "id": "text/script_bank",
+  "encoder": {
+    "tool": "script_str.py",
+    "version": 1
+  },
+  "status": "rom-exact",
+  "rom": {
+    "offset": "0x2AC0B0",
+    "size": 2412572,
+    "sha256": "e7924bc7d2119b08654920b0022af5bf0bc0f154a579eb6e9f791c3a08e11b51",
+    "end": "0x4F90CC"
+  },
+  "source": {
+    "format": "inc+charmap",
+    "dir": "assets/text/scripts",
+    "file_pattern": "script_%04d.inc",
+    "script_count": 1328,
+    "string_count": 8368
+  },
+  "note": "Bank dialog RIFF/SCR: 1328 script (tabel gUnk_080F89D4 0xF89D4, entri 1..1328), packing rapat align4 per script. .inc hasil mesin dari script_str.py decode --bank; encode(concat) byte-sama slice ROM ini.",
+  "evidence": "docs/decomp/DIALOG-INVENTARIS.md (Task 0); docs/superpowers/plans/2026-12-31-dialog-extraction.md Task 2"
+}

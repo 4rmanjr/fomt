@@ -1,0 +1,3 @@
+@ rom: (script 869) size 0x28 sha256:5018086835cee19a67e89b614299b97766ccc1e35de4d39239649bb4f8e62f4a
+@ CODE hex: 0400000020000000
+@ STR0 placeholder

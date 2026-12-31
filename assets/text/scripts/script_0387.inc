@@ -1,0 +1,5 @@
+@ rom: (script 387) size 0x4D sha256:71c22943bee249b050f3ec0efd376ed4eb31e2c9b741597b9f6e2f45a8e4591a
+@ CODE hex: 14000000211f000000230021230000002120000000200000
+gText_0387_0000::
+	.string "Kitchen Cabinet\p"
+@ pad hex: 000000
