@@ -149,5 +149,46 @@ class PoolT2(unittest.TestCase):
         self.assertEqual(globals_, syms)
 
 
+
+class PoolT1T3(unittest.TestCase):
+    """T1/T3: pool teks data_080F9EB8 / data_080F0348 == slice ROM."""
+
+    CASES = (
+        ("pool_080f9eb8", 0xF9EAC, 0x13ABB4),
+        ("pool_080f0348", 0xF04E4, 0xF1A80),
+    )
+
+    @classmethod
+    def setUpClass(cls):
+        if not ROM:
+            raise unittest.SkipTest("baserom.gba tidak ada")
+
+    def test_encode_pool_sama_slice_rom(self):
+        for base, start, end in self.CASES:
+            with self.subTest(pool=base):
+                meta = REPO / "assets" / "text" / f"{base}.meta.json"
+                encoded = script_str.encode_source(meta)
+                self.assertEqual(encoded, ROM[start:end])
+
+    def test_decode_pool_roundtrip_dan_asm(self):
+        import json
+        charmap = script_str.load_charmap(REPO / "assets" / "text" / "charmap.txt")
+        for base, _start, _end in self.CASES:
+            with self.subTest(pool=base):
+                meta_path = REPO / "assets" / "text" / f"{base}.meta.json"
+                meta = json.loads(meta_path.read_text())
+                again = script_str.decode_pool(ROM, meta, charmap)
+                self.assertEqual(
+                    again,
+                    (REPO / "assets" / "text" / f"{base}.inc").read_text())
+                repo_asm = (REPO / "assets" / "text" / "asm" / f"{base}.inc").read_text()
+                self.assertEqual(repo_asm, script_str.pool_asm(meta))
+                syms = [b.get("symbol") for b in meta["source"]["blobs"]
+                        if b.get("symbol")]
+                globals_ = [ln.split()[1] for ln in repo_asm.splitlines()
+                            if ln.strip().startswith(".global ")]
+                self.assertEqual(globals_, syms)
+
+
 if __name__ == "__main__":
     unittest.main()

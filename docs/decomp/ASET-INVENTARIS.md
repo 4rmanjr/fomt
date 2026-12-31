@@ -107,9 +107,9 @@ Pointer yang menunjuk awal blob: **572** kata (284 blob punya pemakai, 0 tanpa p
 | `gUnk_086EAD8C` | `6EAD8C` | 33.312 | mentah | – | – | `func_080AA9C8` |
 | `gUnk_086F2FAC` | `6F2FAC` | 31.444 | mentah | – | – | `func_080AC674` |
 | `gUnk_086FAA80` | `6FAA80` | 1.412 | mentah | – | – | `func_080AC674` |
-| `gUnk_086FB004` | `6FB004` | 8.600 | lzss-0x70 | 8.600 B · `230` | 32.768 B | `func_080B55D0`, `gUnk_08105EDC` |
-| `gUnk_086FD19C` | `6FD19C` | 164 | lzss-0x70 | 164 B · `030` | 480 B | `func_080B55D0`, `gUnk_08105EDC` |
-| `gUnk_086FD240` | `6FD240` | 96.240 | lzss-0x70 | 50 stream · 96.240 B · format 000, 023, 024, +9 | 414.496 B | `func_080B55D0`, `gUnk_08105EDC` |
+| `gUnk_086FB004` | `6FB004` | 8.600 | lzss-0x70 | 8.600 B · `230` | 32.768 B | `func_080B55D0`, `gUnk_080F89D4` |
+| `gUnk_086FD19C` | `6FD19C` | 164 | lzss-0x70 | 164 B · `030` | 480 B | `func_080B55D0`, `gUnk_080F89D4` |
+| `gUnk_086FD240` | `6FD240` | 96.240 | lzss-0x70 | 50 stream · 96.240 B · format 000, 023, 024, +9 | 414.496 B | `func_080B55D0`, `gUnk_080F89D4` |
 | `gUnk_08714A30` | `714A30` | 304 | lzss-0x70 | 160+144 B · `030` + `030` | 960 B | `func_080A95A4` |
 | `gUnk_08714B60` | `714B60` | 140 | lzss-0x70 | 140 B · `030` | 480 B | `func_080A95A4` |
 | `gUnk_08714BEC` | `714BEC` | 9.112 | lzss-0x70 | 6 stream · 9.112 B · format 000, 023, 030, +2 | 55.328 B | `func_080A95A4` |
@@ -235,20 +235,20 @@ Pointer yang menunjuk awal blob: **572** kata (284 blob punya pemakai, 0 tanpa p
 | `gUnk_08751E4C` | `751E4C` | 32 | mentah | – | – | `func_080643DC` |
 | `gUnk_08751E6C` | `751E6C` | 128 | mentah | – | – | `func_080722DC`, `sub_08061E00` |
 | `gUnk_08751EEC` | `751EEC` | 32 | mentah | – | – | `func_080722DC`, `sub_08061E00` |
-| `gUnk_08751F0C` | `751F0C` | 128 | mentah | – | – | `gUnk_080FC024`, `sub_08065B14` |
-| `gUnk_08751F8C` | `751F8C` | 32 | mentah | – | – | `gUnk_080FC024`, `sub_08065B14` |
-| `gUnk_08751FAC` | `751FAC` | 128 | mentah | – | – | `gUnk_080FC024`, `sub_08065B14` |
-| `gUnk_0875202C` | `75202C` | 32 | mentah | – | – | `gUnk_080FC024`, `sub_08065B14` |
-| `gUnk_0875204C` | `75204C` | 128 | mentah | – | – | `gUnk_080FC024`, `sub_08065B14` |
-| `gUnk_087520CC` | `7520CC` | 32 | mentah | – | – | `gUnk_080FC024`, `sub_08065B14` |
-| `gUnk_087520EC` | `7520EC` | 128 | mentah | – | – | `gUnk_080FC024`, `sub_08065B14` |
-| `gUnk_0875216C` | `75216C` | 32 | mentah | – | – | `gUnk_080FC024`, `sub_08065B14` |
-| `gUnk_0875218C` | `75218C` | 128 | mentah | – | – | `gUnk_080FC024`, `sub_08065B14` |
-| `gUnk_0875220C` | `75220C` | 32 | mentah | – | – | `gUnk_080FC024`, `sub_08065B14` |
-| `gUnk_0875222C` | `75222C` | 128 | mentah | – | – | `gUnk_080FC024`, `sub_08065B14` |
-| `gUnk_087522AC` | `7522AC` | 32 | mentah | – | – | `gUnk_080FC024`, `sub_08065B14` |
-| `gUnk_087522CC` | `7522CC` | 128 | mentah | – | – | `gUnk_080FC024`, `sub_08065B14` |
-| `gUnk_0875234C` | `75234C` | 32 | mentah | – | – | `gUnk_080FC024`, `sub_08065B14` |
+| `gUnk_08751F0C` | `751F0C` | 128 | mentah | – | – | `gUnk_080F89D4`, `sub_08065B14` |
+| `gUnk_08751F8C` | `751F8C` | 32 | mentah | – | – | `gUnk_080F89D4`, `sub_08065B14` |
+| `gUnk_08751FAC` | `751FAC` | 128 | mentah | – | – | `gUnk_080F89D4`, `sub_08065B14` |
+| `gUnk_0875202C` | `75202C` | 32 | mentah | – | – | `gUnk_080F89D4`, `sub_08065B14` |
+| `gUnk_0875204C` | `75204C` | 128 | mentah | – | – | `gUnk_080F89D4`, `sub_08065B14` |
+| `gUnk_087520CC` | `7520CC` | 32 | mentah | – | – | `gUnk_080F89D4`, `sub_08065B14` |
+| `gUnk_087520EC` | `7520EC` | 128 | mentah | – | – | `gUnk_080F89D4`, `sub_08065B14` |
+| `gUnk_0875216C` | `75216C` | 32 | mentah | – | – | `gUnk_080F89D4`, `sub_08065B14` |
+| `gUnk_0875218C` | `75218C` | 128 | mentah | – | – | `gUnk_080F89D4`, `sub_08065B14` |
+| `gUnk_0875220C` | `75220C` | 32 | mentah | – | – | `gUnk_080F89D4`, `sub_08065B14` |
+| `gUnk_0875222C` | `75222C` | 128 | mentah | – | – | `gUnk_080F89D4`, `sub_08065B14` |
+| `gUnk_087522AC` | `7522AC` | 32 | mentah | – | – | `gUnk_080F89D4`, `sub_08065B14` |
+| `gUnk_087522CC` | `7522CC` | 128 | mentah | – | – | `gUnk_080F89D4`, `sub_08065B14` |
+| `gUnk_0875234C` | `75234C` | 32 | mentah | – | – | `gUnk_080F89D4`, `sub_08065B14` |
 | `gUnk_0875236C` | `75236C` | 128 | mentah | – | – | `sub_08061E00` |
 | `gUnk_087523EC` | `7523EC` | 32 | mentah | – | – | `sub_08061E00` |
 | `gUnk_0875240C` | `75240C` | 128 | mentah | – | – | `func_0805FF14` |

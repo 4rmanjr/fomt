@@ -451,7 +451,7 @@ def _text_safe(raw, charmap, rev):
     i = 0
     while i < len(raw):
         b = raw[i]
-        if b in (0x05, 0x09) or 0x20 <= b < 0x7F:
+        if b in (0x05, 0x09, 0x0C, 0xFF) or 0x20 <= b < 0x7F:
             i += 1
             continue
         if b == 0x0D and i + 1 < len(raw) and raw[i + 1] == 0x0A:

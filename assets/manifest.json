@@ -11223,6 +11223,46 @@
    "evidence": "assets/0x70/manifest.json entri gUnk_0875822C: 1 stream, 8492 B; stream_audit.py membuktikan encoder lz70 byte-identik untuk semua stream (reencode ok)."
   },
   {
+   "id": "text/pool_080f0348",
+   "symbol": "gTextPool080F0348",
+   "kind": "text_pool",
+   "semantics": "proven",
+   "status": "rom-exact",
+   "rom": {
+    "offset": "0xF04E4",
+    "size": 5532,
+    "sha256": "3a8ff32824d2bfc3d59daed6ee76698a0839dcc1918be85f1973bb26974d1619"
+   },
+   "source": {
+    "json": "assets/text/pool_080f0348.meta.json"
+   },
+   "encoder": {
+    "tool": "script_str.py",
+    "version": 1
+   },
+   "evidence": "docs/decomp/EKSTRAKSI-TEKS-EN.md"
+  },
+  {
+   "id": "text/pool_080f9eb8",
+   "symbol": "gTextPool080F9EB8",
+   "kind": "text_pool",
+   "semantics": "proven",
+   "status": "rom-exact",
+   "rom": {
+    "offset": "0xF9EAC",
+    "size": 265480,
+    "sha256": "00e90add18632c992756997dcb3b0d7fe58d2a26e0372e43f17adef3ab9efe87"
+   },
+   "source": {
+    "json": "assets/text/pool_080f9eb8.meta.json"
+   },
+   "encoder": {
+    "tool": "script_str.py",
+    "version": 1
+   },
+   "evidence": "docs/decomp/EKSTRAKSI-TEKS-EN.md"
+  },
+  {
    "id": "text/pool_new_game",
    "symbol": "gTextPool080E8610",
    "kind": "text_pool",

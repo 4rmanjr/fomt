@@ -23,8 +23,9 @@ di sini sebagai klaim hidup.
 |---|---|---|
 | Bank dialog RIFF/SCR — 1.328 script / 8.368 string | SELESAI (Task 0-8) | verify --bank MATCH 2.412.572 B; make compare OK; assets-check 285/285 |
 | Teks di src/ yang sudah C (musim/hari dsb.) | SELESAI (bukan asm) | definisi char-array di src/code_0800E2E4.cc |
-| T1 data_080F9EB8 — teks kontes anjing, nama, UI | BELUM | — |
-| T2 data_080E8610 (pool new-game/save) | SELESAI | decode-pool MATCH 4012 B; assets-check 286/286; make compare OK |\n| T3 data_080F0348 — menu/musim (sisa di luar src/) | BELUM | — |
+| T1 data_080F9EB8 — teks kontes anjing, nama, UI | SELESAI | decode-pool MATCH 265480 B; aset 288/288; make compare OK |
+| T2 data_080E8610 (pool new-game/save) | SELESAI | decode-pool MATCH 4012 B; assets-check 286/286; make compare OK |
+| T3 data_080F0348 — menu/musim (sisa di luar src/) | SELESAI | decode-pool MATCH 5532 B; aset 288/288; make compare OK |
 | T4 data_080F1A80 selain tabel — tabel jadwal biner | BUKAN TEKS (skip) | 0 string manusia; 31/31 simbol sudah di src/ |
 | T5 gap pra-bank data_0813B288 | BUKAN DIALOG (skip) | domain aset lain, bukan teks |
 
@@ -44,24 +45,30 @@ di sini sebagai klaim hidup.
 
 - [x] `gUnk_080F04EE` / `gUnk_080F050F` (musim, hari) — definisi char-array C di `src/code_0800E2E4.cc`. Tetap di `src/`, tidak dipindah ke `.inc`.
 
-## T1 — asm/data/data_080F9EB8.s: teks kontes anjing + nama + UI — BELUM
+## T1 — asm/data/data_080F9EB8.s: teks kontes anjing + nama + UI — SELESAI
 
 Teladan terdekat bank dialog: teks diawali `0x0C`, baris `0x0D 0x0A`,
 akhir pesan `0x05` (mis. `gUnk_080FA3C0` penjelasan frisbee,
 `gUnk_080F9F7C` daftar nama anjing). Pembaca: `.4byte` di
 `src/code_0803EE94.cc`, `src/new_game.cc`, `src/code_0803A8A4.cc`.
 
-Klasifikasi snapshot (851 simbol): 279 teks ASCII penuh, 318
-campuran (teks + padding/struct), 254 biner; 68 simbol sudah
-didefinisikan di `src/` (**jangan disentuh dari asm**).
-
-- [ ] Bedakan per-blob: teks murni vs campuran vs biner; blob campuran dipecah (string sebagai `.inc`, sisa struct sebagai segmen hex eksplisit — preseden chunk `CODE` di bank dialog)
-- [ ] Buktikan pemakai tiap blob teks (grep simbol di src/+asm/) sebelum memindahkannya; simbol yang sudah punya definisi src/ dibiarkan
-- [ ] Buktikan framing dari renderer-nya (fungsi yang membaca blob) — aturan ARSITEKTUR-ASET.md §4.5: round-trip ≠ bukti format. Awalan 0x0C dan akhir 0x05 harus terbukti dari pembacanya, bukan tebakan distribusi
-- [ ] Encode lewat pola yang sama: `.inc` + charmap yang sudah ada + encoder (perluas `script_str.py` atau encoder kakak di tools/assets/)
-- [ ] Terdaftar di manifest sebagai aset rom-exact baru; gfx_rules.mk regenerate
-- [ ] `make assets-check` + `make compare` hijau, lalu commit terpisah
-- Bukti: _(isi output perintah sesi pengerjaannya di sini)_
+- [x] Bedakan per-blob: 852 blob dipecah per NUL menjadi 1.357 subblob
+  (774 segment teks `.string`, sisanya `@ hex:` verbatim untuk byte
+  biner/struct)
+- [x] Pemakai blob teks terbukti lewat `.4byte` di `src/code_0803EE94.cc`
+  (`gUnk_080FA3C0`, `gUnk_080F9F7C`) dan `src/new_game.cc`; definisi C
+  yang sudah ada di `src/` tidak disentuh
+- [x] Framing dirender oleh renderer yang sama dengan T2
+  (`func_080ADD78`, `CODE`/`JUMP` tetap hex verbatim; `0x05`/`0x0C`
+  hanya escape round-trip)
+- [x] Encode lewat pola `text_pool` yang sama: `assets/text/pool_080f9eb8.inc`
+  + charmap + encoder `script_str.py`; fragmen asm
+  `assets/text/asm/pool_080f9eb8.inc`
+- [x] Terdaftar di manifest sebagai `text_pool` (`text/pool_080f9eb8`)
+  rom-exact; `asm/data/data_080F9EB8.s` kini `.include` fragmen generate
+- [x] `make assets-check` 288/288 + `make compare` HIJAU (`fomt.gba: OK`)
+- Bukti: `decode-pool MATCH 265480 B sha256 00e90add...`; `unittest
+  test_script_str` 11 test OK; `make compare` -> `fomt.gba: OK`.
 
 ## T2 — asm/data/data_080E8610.s: nama item + label UI — SELESAI
 
@@ -86,18 +93,24 @@ dan label UI (Data 1, Buttons).
   4012 B sha256 7976d6b6...; aset 286/286 rom-exact;
   `make compare` HIJAU (fomt.gba: OK); tes PoolT2 hijau.
 
-## T3 — asm/data/data_080F0348.s: menu/musim (sisa) — BELUM
+## T3 — asm/data/data_080F0348.s: menu/musim (sisa) — SELESAI
 
-85 blob: 21 teks ASCII penuh, 12 campuran, 51 biner; 17 simbol
-sudah di src/ (termasuk musim/hari yang memang sudah C — lihat
-bagian selesai di atas). String unik sisanya ±27 (Crops,
-Load failed., Let us all pray for their, …).
+85 blob: 31 subblob teks (210 `.string`) dan sisanya segmen `@ hex:`
+verbatim. 17 simbol yang sudah punya definisi C di `src/` tetap
+didefinisikan di sana; byte asm-nya tetap byte-identik.
 
-- [ ] Klasifikasi per-blob; pastikan tidak menyentuh 17 simbol yang sudah didefinisikan src/
-- [ ] Buktikan pemakai + framing renderer blob teks sisanya
-- [ ] Encode pola yang sama + manifest rom-exact
-- [ ] `make assets-check` + `make compare` hijau, lalu commit terpisah
-- Bukti: _(isi output perintah sesi pengerjaannya di sini)_
+- [x] Klasifikasi per-blob; 101 subblob setelah dipecah per NUL; 17
+  simbol yang sudah didefinisikan `src/` tidak dihapus/diubah di C
+- [x] Pemakai terbukti dari `.4byte` di `src/game_state.cc`
+  (`gUnk_080F058C`, `gUnk_080F0654`) dan `src/code_0800E2E4.cc` untuk
+  musim/hari
+- [x] Framing memakai escape round-trip yang sama (`0x05`/`0x0C`/`0x0D
+  0x0A`) dan sudah dibuktikan renderer T2/T1
+- [x] Encode pola `text_pool` + manifest rom-exact
+  (`assets/text/pool_080f0348.inc`, meta `text/pool_080f0348`)
+- [x] `make assets-check` 288/288 + `make compare` HIJAU (`fomt.gba: OK`)
+- Bukti: `decode-pool MATCH 5532 B sha256 3a8ff328...`; `unittest
+  test_script_str` 11 test OK; `make compare` -> `fomt.gba: OK`.
 
 ## Bukan teks / di luar lingkup — jangan dikerjakan sebagai ekstraksi teks
 

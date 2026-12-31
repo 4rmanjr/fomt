@@ -48,7 +48,7 @@ Byte ROM yang sudah dihasilkan dari C: **769.830 / 892.140 B (86,3%)** — perse
 | Kontainer 0x70 | 53 | 53 | `████████████████████` 100% | 53 Stream 0x70 |
 | **Total (semua grup)** | 284 | 284 | `████████████████████` 100% | |
 
-Aset rom-exact tanpa blob inventaris (tak dihitung di penyebut): `gTextPool080E8610`, `gUnk_0813B288_scripts`.
+Aset rom-exact tanpa blob inventaris (tak dihitung di penyebut): `gTextPool080F0348`, `gTextPool080F9EB8`, `gTextPool080E8610`, `gUnk_0813B288_scripts`.
 <!-- README-STATS:END -->
 
 Definisi selesainya sengaja ketat di kedua jalur:
