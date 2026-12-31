@@ -68,6 +68,9 @@ Hanya gap pra-bank di depannya
 `asm/data/data_0813B288.s`. Cara mengambil angka segar:
 `python3 tools/assets/script_str.py verify --bank assets/text/scripts --charmap assets/text/charmap.txt --rom baserom.gba`
 (angka di bawah adalah snapshot Task 0, bukan klaim hidup).
+Permukaan teks EN lain yang masih `.incbin` dan urutan pengerjaannya
+tercatat di `docs/decomp/EKSTRAKSI-TEKS-EN.md` — buka tracker itu
+sebelum menyentuh permukaan teks apa pun di luar bank ini.
 
 ## Byte kontrol di pool string
 

@@ -389,6 +389,8 @@ didukung profil `match`. Itu wilayah profil `mod` — script yang berubah
 ukuran direlokasi per-script ke area baru dan entri tabelnya digenerate
 ulang (rencana: `docs/superpowers/plans/2026-12-31-dialog-extraction.md`
 Task 9–11). Jangan memaksa teks panjang masuk profil match.
+Permukaan teks EN lain yang masih `.incbin` (T1–T3) dan aturan
+pengerjaannya per permukaan tercatat di `docs/decomp/EKSTRAKSI-TEKS-EN.md`.
 
 ## 8. Pipeline build
 

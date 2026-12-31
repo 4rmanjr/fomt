@@ -13,7 +13,7 @@ invarian + peta rute; detail per topik ada di berkas rujukan, baca yang relevan.
 | judge DIFF / gagal kompilasi (pola codegen + pembukti) | `docs/decomp/POLA-DIFF.md` |
 | migrate SKIP/GAGAL, signature, blok duplikat, drift | `docs/decomp/MIGRATE.md` |
 | urutan kerja, jebakan proses, parkir; rencana translasi; arsitektur & migrasi aset | `skills/gba-decomp/SKILL.md`, `docs/RENCANA-TRANSLASI.md`, `docs/decomp/ARSITEKTUR-ASET.md` |
-| angka progres per sesi (arsip, jangan diedit) | `docs/SESI-<tanggal>.md` |
+| angka progres per sesi (arsip, jangan diedit); ekstraksi teks EN tersisa (tracker) | `docs/SESI-<tanggal>.md`, `docs/decomp/EKSTRAKSI-TEKS-EN.md` |
 | build/instalasi toolchain, proot, qemu wrapper | `INSTALL.md` |
 
 ## R1. Satu perintah decomp
