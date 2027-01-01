@@ -5174,7 +5174,8 @@ gUnk_08100DF4::
 	.string ""
 @ blob gUnk_08100E28 off=0x100E28 size=12
 gUnk_08100E28::
-	.string "Terbungkus"
+	.string "Dibungkus"
+	.string ""
 	.string ""
 @ blob gUnk_08100E34 off=0x100E34 size=20
 gUnk_08100E34::
