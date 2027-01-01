@@ -188,10 +188,7 @@ gUnk_080E8944::
 	.string ""
 @ blob gUnk_080E8958 off=0xE8958 size=16
 gUnk_080E8958::
-	.string "Namamu     "
-	.string ""
-	.string ""
-	.string ""
+	.string "Namamu        "
 	.string ""
 @ blob gUnk_080E8968 off=0xE8968 size=16
 gUnk_080E8968::
