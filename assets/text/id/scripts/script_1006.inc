@@ -4,7 +4,7 @@
 gText_1006_0000::
 	.string "Ah, jadi kamu\n\xFF!?\p\fNamaku Ellen.\nSenang berkenalan...\p"
 gText_1006_0001::
-	.string "Kakiku? Kondisinya jadi\nburuk sejak sakit bertahun-tahun\nlalu, jadi tak bisa banyak \p\nbergerak.\p"
+	.string "Kakiku? Kondisinya jadi\nburuk sejak aku sakit lama\nlalu, jadi tak bisa banyak \p\nbergerak.\p"
 gText_1006_0002::
 	.string "Hadiah, untukku?\p\fYa ampun! Sungguh \nkejutan, menerima\nhadiah dari remaja putra\p\npada usia aku! Tee-hee...\p"
 gText_1006_0003::

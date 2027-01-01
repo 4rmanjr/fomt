@@ -26,7 +26,7 @@ gText_0994_0010::
 gText_0994_0011::
 	.string "Suatu kali, suamiku pergi ke\nkota untuk membelikanku Parfum\nuntuk ulang tahunku, tapi dia \p\ntidak kembali sampai\nulang tahun setelah itu!\p"
 gText_0994_0012::
-	.string "Selagi aku memikirkannya,\nkuberi tahu resep\nTelur Orak-arik. Ini\p\fmudah. Cukup masukkan\nMinyak ke dalam Wajan, lalu\nmemasukkan Telur.\p\n Selesai!\p\fTapi, rasanya tidak akan terlalu\nenak seperti itu. \p\fKocok Telur dengan Pengocok, \nTelur, atau tambahkan Mentega\ndan Mayones. Anak-anak suka\p\nseperti itu.\p\fKatanya cukup \nsatu Telur \nsehari, tapi bagiku \p\nsepuasnya!\p"
+	.string "Selagi aku memikirkannya,\nkuberi tahu resep\nTelur Orak-arik. Ini\p\fmudah. Cukup masukkan\nMinyak ke dalam Wajan, lalu\nmemasukkan Telur.\p\n Selesai!\p\fTapi rasanya tak akan terlalu\nenak seperti itu. \p\fKocok Telur dengan Pengocok, \nTelur, atau tambahkan Mentega\ndan Mayones. Anak-anak suka\p\nseperti itu.\p\fKatanya cukup \nsatu Telur \nsehari, tapi bagiku \p\nsepuasnya!\p"
 gText_0994_0013::
 	.string "Ah, Bulu Biru...\p\fSuamiku pergi mencari\nsatu untukku, tapi kemudian \ntidak kembali untuk \p\nlama!\p"
 gText_0994_0014::

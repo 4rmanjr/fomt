@@ -32,7 +32,7 @@ gText_1022_0013::
 gText_1022_0014::
 	.string "Lembah Forget-me-not\nsepertinya penuh dengan\npeluang. Aku akan\nsegera pergi ke sana.\p"
 gText_1022_0015::
-	.string "Sepertinya aku akan ke \nLembah Lupakan-aku-jangan lagi.\p"
+	.string "Sepertinya aku akan ke \nlembah itu lagi.\p"
 gText_1022_0016::
 	.string "Ada apa?\p"
 gText_1022_0017::

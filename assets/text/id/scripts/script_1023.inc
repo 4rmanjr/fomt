@@ -26,7 +26,7 @@ gText_1023_0010::
 gText_1023_0011::
 	.string "Kai dan anak-anak muda lainnya\n sangat suka berpetualang.\p\fMembuatku berpikir tentang\nAja...\p"
 gText_1023_0012::
-	.string "Kamu pasti sama sepertiku: \nterlalu sibuk untuk banyak \nmasak. Nah, ini \p\nresep praktis \nuntuk Nasi Goreng. \p\fPertama, taruh sedikit minyak di \nPenggorengan, lalu tambah \nTelur dan Bola Nasi. \p\fKamu bisa tambahkan \nbahan lain sesuai selera, tapi \npotong dulu dengan\nPisau. \p\fBumbui dengan Gula, Garam,\ndan Kecap bikin\nlebih nikmat!\p"
+	.string "Kamu pasti sama sepertiku: \nterlalu sibuk untuk banyak \nmasak. Nah, ini \p\nresep praktis \nuntuk Nasi Goreng. \p\fPertama, taruh minyak di \nPenggorengan, lalu tambah \nTelur dan Bola Nasi. \p\fKamu bisa tambahkan \nbahan lain sesuai selera,\npotong dulu dengan\nPisau. \p\fBumbui dengan Gula, Garam,\ndan Kecap bikin\nlebih nikmat!\p"
 gText_1023_0013::
 	.string "Apakah kamu akan menikah \p\f? Aku juga ingin \nmenikah segera...\p"
 gText_1023_0014::
@@ -60,5 +60,5 @@ gText_1023_0027::
 gText_1023_0028::
 	.string "Ada masalah di mana pun!?\nHa! Tentu tak ada!\p"
 gText_1023_0029::
-	.string "Sebaiknya pulang sekarang,ret>\xFF!.\nAnjing liar keluar malam. \p"
+	.string "Sebaiknya pulang,ret>\xFF!.\nAnjing liar keluar malam. \p"
 @ pad hex: 000000
