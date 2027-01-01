@@ -5,7 +5,7 @@ gText_0915_0000::
 gText_0915_0001::
 	.string "Terima kasih!\nMaaf merepotkan kamu. \p"
 gText_0915_0002::
-	.string "Tidak ada masalah sama sekali. \p"
+	.string "Tidak masalah sama sekali. \p"
 gText_0915_0003::
 	.string "Hai, Ann. \nSelamat datang. \p"
 gText_0915_0004::
@@ -13,7 +13,7 @@ gText_0915_0004::
 gText_0915_0005::
 	.string "Ada perlu apa?\p"
 gText_0915_0006::
-	.string "Aku lupa makan siangku, jadi Ann \n membawakannya untukku. \p"
+	.string "Aku lupa makan siang, jadi\nAnn membawakannya. \p"
 gText_0915_0007::
 	.string "Kamu baik sekali, Ann. \nKalian berdua hampir seperti \npasangan suami istri! \p"
 gText_0915_0008::
@@ -27,8 +27,8 @@ gText_0915_0011::
 gText_0915_0012::
 	.string "Ann! Tunggu...\p"
 gText_0915_0013::
-	.string "Dia menyukaimu...aku tahu. \nKamu juga menyukainya, kan? \p\fKenapa harus menunggu? \nKamu bisa melamarnya\n sekarang juga, jika kamu mau...\p"
+	.string "Dia menyukaimu...aku tahu. \nKamu juga suka padanya, kan? \p\fKenapa menunggu? \nKamu bisa melamarnya\nsekarang, kalau mau...\p"
 gText_0915_0014::
 	.string "A-apa yang kamu bicarakan \n!?...\p"
 gText_0915_0015::
-	.string "Kamu seperti anakku sendiri, \n lho. \p\fMenurutku Ann dan kamu akan \n menjadi pasangan yang serasi. \p"
+	.string "Kamu seperti anakku sendiri,\nlho. \p\fMenurutku Ann dan kamu\nakan jadi pasangan serasi. \p"

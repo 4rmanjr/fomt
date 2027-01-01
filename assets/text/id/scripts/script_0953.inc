@@ -7,21 +7,21 @@ gText_0953_0001::
 gText_0953_0002::
 	.string "Dokter...?\p"
 gText_0953_0003::
-	.string "Aku belum pernah melakukan ini \nsebelumnya, kamu tahu...\p"
+	.string "Aku belum pernah lakukan\nini, lho...\p"
 gText_0953_0004::
 	.string "Melakukan apa...?\p"
 gText_0953_0005::
 	.string "...Bagaimana kabar nenekmu?\p"
 gText_0953_0006::
-	.string "Aku mencoba memijat\nkakinya setiap hari. Itu membuat\nsedikit lebih baik...\p\fAku masih berharap untuk menyembuhkannya\nsepenuhnya!\p"
+	.string "Aku pijat kakinya tiap\nhari. Itu sedikit lebih\nbaik...\p\fTapi aku masih berharap\ndia sembuh total!\p"
 gText_0953_0007::
 	.string "Elli, kamu sangat kuat...\nAku pikir itu sebabnya aku \njatuh cinta padamu...\p"
 gText_0953_0008::
-	.string "...A-apa yang baru saja kamu katakan?\p"
+	.string "...A-apa katamu tadi?\p"
 gText_0953_0009::
 	.string "Elli. Aku ingin kamu selalu \nbersamaku. Aku tidak bisa \nmelakukan apa pun tanpamu. \p"
 gText_0953_0010::
-	.string "Kamu... kamu benar-benar bersungguh-sungguh? \p"
+	.string "Kamu... benar-benar bisa? \p"
 gText_0953_0011::
 	.string "Ya. Aku ingin kamu di \nsisiku... selalu. \p"
 @ pad hex: 00

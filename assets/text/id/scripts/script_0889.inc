@@ -5,11 +5,11 @@ gText_0889_0000::
 gText_0889_0001::
 	.string "Terima kasih telah menepati \njanji kamu. \p"
 gText_0889_0002::
-	.string "Aku hanya berharap itu bermanfaat\nbaginya. \p"
+	.string "Kuharap itu bermanfaat\nbaginya. \p"
 gText_0889_0003::
 	.string "Aku juga. \p"
 gText_0889_0004::
-	.string "Aku senang Rick tidak ada di rumah.\nDia pasti akan \n marah jika dia melihatmu \p\fdi rumahku! \p"
+	.string "Untung Rick tak di rumah.\nDia pasti akan marah\nkalau lihat kamu \p\fdi rumahku! \p"
 gText_0889_0005::
 	.string "Ya...\p"
 gText_0889_0006::
@@ -21,7 +21,7 @@ gText_0889_0008::
 gText_0889_0009::
 	.string "Baiklah, kamu harus kembali ke\nbantuan di toko!\p"
 gText_0889_0010::
-	.string "Kenapa kamu tidak melakukannya \nsendiri!\p"
+	.string "Kenapa kamu tak lakukan\nsendiri!?\p"
 gText_0889_0011::
 	.string "Ini salahmu, Kai!\nKamu tidak boleh mendekati\nadikku, selamanya!\p"
 gText_0889_0012::
@@ -31,7 +31,7 @@ gText_0889_0013::
 gText_0889_0014::
 	.string "Lagipula kamu harus kembali.\nPikirkan tentang ibumu. \p"
 gText_0889_0015::
-	.string "...Tapi...Yah, menurutku begitu.\p"
+	.string "...Tapi...Yah, mungkin iya.\p"
 gText_0889_0016::
 	.string "Tinggalkan Popuri sendirian \nmulai sekarang, Kai!\p"
 gText_0889_0017::
