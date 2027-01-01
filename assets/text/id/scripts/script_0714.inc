@@ -25,7 +25,7 @@ gText_0714_0010::
 gText_0714_0011::
 	.string "Terima kasih sudah datang. \p"
 gText_0714_0012::
-	.string "Sampai jumpa sekarang. \p"
+	.string "Sampai jumpa. \p"
 gText_0714_0013::
 	.string "Sampai jumpa lagi, \xFF!.\p"
 gText_0714_0014::

@@ -17,7 +17,7 @@ gText_0707_0006::
 gText_0707_0007::
 	.string "Mahal itu?!\p"
 gText_0707_0008::
-	.string "Apakah terlalu berlebihan...?\p"
+	.string "Kebanyakan, ya...?\p"
 gText_0707_0009::
 	.string "Tidak mungkin aku menghabiskan\nsebanyak itu untuk membeli sebuah kalung!\p"
 gText_0707_0010::
@@ -25,9 +25,9 @@ gText_0707_0010::
 gText_0707_0011::
 	.string "Aku bilang TIDAK!!...\p"
 gText_0707_0012::
-	.string "Aku hanya ingin itu terlihat \nlebih bagus untukmu!!\p\fKamu tidak harus \nsangat jahat padaku...\p\fMengendus, mengendus...\p"
+	.string "Aku hanya ingin itu terlihat \nlebih bagus untukmu!!\p\fKamu tidak harus \nsangat jahat padaku...\p\fHiks, hiks...\p"
 gText_0707_0013::
-	.string "Oh, jangan menangisiku!\nOK, oke, aku akan membelikannya untukmu\nnanti. \p"
+	.string "Jangan menangis di depanku!\nOK, oke, aku akan membelikannya untukmu\nnanti. \p"
 gText_0707_0014::
 	.string "Terima kasih, Kai!\p"
 gText_0707_0015::

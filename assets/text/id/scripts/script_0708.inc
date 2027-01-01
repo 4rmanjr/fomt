@@ -1,7 +1,7 @@
 @ rom: (script 708) size 0x141 sha256:69ac9c7e3871f6e22c9249ebd32fa156b8edce262f0f19eae1ff30d9e12185f8
 @ CODE hex: 78000000231a2300210600000021130000002105000000211f000000231a212c000000231a21820000002300121b350000002300183700000023011b50000000229c00212f00000023002121000000185f000000229a00212f000000230121210000002120000000231a2180000000231a2301210500000020200000
 gText_0708_0000::
-	.string "Sulit sekali bergaul\ndengan Popuri!\p\fKatakan hal sekecil apa pun\nsalah dan dia akan hancur!\p"
+	.string "Sulit sekali bergaul\ndengan Popuri!\p\fCukup salah bicara sedikit,\ndia langsung tersinggung!\p"
 gText_0708_0001::
 	.string "Tetap saja, Popuri \nmemahamiku lebih baik daripada\norang lain.\p"
 @ pad hex: 000000

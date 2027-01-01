@@ -5,7 +5,7 @@ gText_0713_0000::
 gText_0713_0001::
 	.string "Halo, Saibara.\p"
 gText_0713_0002::
-	.string "Aku baru saja lewat, jadi \nSaya pikir aku akan mampir. \p"
+	.string "Aku baru saja lewat, jadi \naku pikir akan mampir. \p"
 gText_0713_0003::
 	.string "Sama-sama kapan saja \n, Sai! \p"
 gText_0713_0004::
@@ -17,7 +17,7 @@ gText_0713_0006::
 gText_0713_0007::
 	.string "Aku ingat saat dulu kita \njalan-jalan ke pegunungan, \npantai, dan banyak \p\ntempat bersama-sama...!\p\fSayang sekali kita tidak bisa melakukannya sekarang,\nsemua karena \nkakiku yang terkutuk ini!\p"
 gText_0713_0008::
-	.string "Jangan berkata begitu!\nSaya yakin kaki kamu akan \nlebih baik, dan kita bisa \p\nberjalan lagi! \p"
+	.string "Jangan berkata begitu!\nAku yakin kakimu akan \nlebih baik, dan kita bisa \p\nberjalan lagi! \p"
 gText_0713_0009::
 	.string "Terima kasih, Sai...\p"
 gText_0713_0010::
