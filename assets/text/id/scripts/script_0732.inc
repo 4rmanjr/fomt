@@ -24,7 +24,7 @@ gText_0732_0009::
 gText_0732_0010::
 	.string "Pelajaran hari ini akan membahas \nApple Pie. \p\fAku tahu Ellen sangat menyukai \nresep ini. \p\fDia akan senang jika kamu \nmembawakannya beberapa. \p\fBahannya adalah Telur, Tepung, \ndan Mentega. \nKamu memerlukan Pisau, Panci, \p\nPenggulung, dan Oven.\p\fIni tidak mudah, tapi \nsangat lezat. \p"
 gText_0732_0011::
-	.string "Aku khawatir lain kali akan menjadi\npelajaran terakhir kita. \p"
+	.string "Kurasa lain kali pelajaran\nterakhir kita. \p"
 gText_0732_0012::
 	.string "Benarkah? Mengapa?\p"
 gText_0732_0013::
@@ -32,11 +32,11 @@ gText_0732_0013::
 gText_0732_0014::
 	.string "Sayang sekali...\n\p"
 gText_0732_0015::
-	.string "Maaf, \xFF!, \ntapi hanya itu yang bisa aku ajarkan\nkamu. \p"
+	.string "Maaf, \xFF!, \nhanya itu yang bisa\nkuajarkan. \p"
 gText_0732_0016::
 	.string "Pelajaran terakhir kita adalah tentang \nIce Cream. \nSemua orang menyukai Es Krim. \p\fKamu membutuhkan Susu, Telur, \ndan tentu saja Gula. \p\fKamu juga membutuhkan Panci \ndan Pengocok. \p\fSemua anak menyukai ini!\p"
 gText_0732_0017::
-	.string "Sekian kelas makanan penutupku. \p"
+	.string "Sekian kelas penutupku. \p"
 gText_0732_0018::
 	.string "Sama-sama. Aku\nsenang bisa berbagi\nresep ini. \p"
 @ pad hex: 00

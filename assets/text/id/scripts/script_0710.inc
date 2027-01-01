@@ -3,25 +3,25 @@
 gText_0710_0000::
 	.string "Ini aku. Bagaimana kabarmu?\p"
 gText_0710_0001::
-	.string "Kamu belum siap untuk \nkembali...?\p\f...Begitu.\p\fAku akan menelepon lagi. Hati-hati.\p"
+	.string "Kamu belum siap \nkembali...?\p\f...Begitu.\p\fAku telepon lagi. Hati-hati.\p"
 gText_0710_0002::
 	.string "Apakah itu Joanna? \p"
 gText_0710_0003::
 	.string "..Ya...\p\fMay menunggu setiap hari\nuntuk pulang, \p\ntapi dia tidak juga...!\p"
 gText_0710_0004::
-	.string "Aku yakin dia punya alasannya sendiri.\p"
+	.string "Dia pasti punya alasan.\p"
 gText_0710_0005::
-	.string "Mungkinkah ada yang\nlebih penting daripada putrinya sendiri\n?!\p\fKasihan May...\p"
+	.string "Apa ada yang lebih penting\ndaripada putrinya?!\p\fKasihan May...\p"
 gText_0710_0006::
-	.string "Aku ingat...\nDia pergi untuk waktu yang lama \n, dan ketika dia akhirnya \p\nkembali ke rumah, dia pergi\nMay bersamamu dan kemudian \n berangkat lagi!\p"
+	.string "Aku ingat...\nDia pergi lama sekali,\ndan saat akhirnya \p\npulang, dia tinggalkan May\npadamu lalu pergi lagi!\p"
 gText_0710_0007::
-	.string "Joanna selalu seperti itu. \p\fDia mencoba menyelesaikan semua \nmasalahnya sendiri. \p"
+	.string "Joanna memang begitu. \p\fDia mencoba menyelesaikan\nmasalahnya sendiri. \p"
 gText_0710_0008::
 	.string "Tapi aku tidak bisa memaafkannya \nkali ini!\p\fMeninggalkan May bersamaku dan \npergi ke kota...\nsemuanya tanpa memberi tahuku alasannya!\p\fMay mencoba bersikap berani, \ntapi dia merindukan ibunya. \p\fItu membuatku sangat marah...!!\p"
 gText_0710_0009::
 	.string "Dia masih di usia \nsaat dia membutuhkan ibunya, \nbukankah dia...?\p"
 gText_0710_0010::
-	.string "Joanna terus bersikeras bahwa dia \n punya urusan lain yang harus diurus\nurus...\p\fApa itu!?\p"
+	.string "Joanna tetap bilang ada\nurusan lain yang harus\ndiurus...\p\fApa itu!?\p"
 gText_0710_0011::
-	.string "Aku akan menjadikan May\nfavorit hari ini. Sampai jumpa sekarang. \p"
+	.string "Aku buatkan makanan favorit\nMay hari ini. Dadah. \p"
 @ pad hex: 00

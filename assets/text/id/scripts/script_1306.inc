@@ -27,25 +27,25 @@ gText_1306_0011::
 gText_1306_0012::
 	.string "Kamu sudah lelah?\nTidak bisakah kamu setidaknya \nmendaki gunung?\p"
 gText_1306_0013::
-	.string "Bintang-bintang seharusnya sudah \n keluar sekarang. Ayo pergi\nke puncak gunung.\p"
+	.string "Bintang seharusnya sudah\nkeluar sekarang. Ayo ke\npuncak gunung.\p"
 gText_1306_0014::
-	.string "Ini adalah pemandangan bintang yang sempurna\ncuaca, bukan?\p\fAyo kita lihat nanti. \p"
+	.string "Cuaca sempurna untuk\nmelihat bintang, kan?\p\fAyo lihat nanti. \p"
 gText_1306_0015::
 	.string "Ingin pergi ke \npuncak gunung untuk melihat \nbintang terbaik tahun ini \p\nbersama aku? \p"
 gText_1306_0016::
 	.string "Aku tidak pernah bosan \nmelihat bintang\ndari sini. \p\fMereka sangat cantik...\p"
 gText_1306_0017::
-	.string "Tidak peduli berapa kali aku\nmelihatnya, mereka berubah. \p\fOrang-orang tidak berpikir begitu, tapi\ngunung dan bintang-bintang\nhidup juga lho!\p"
+	.string "Tak peduli berapa kali\nkulihat, mereka berubah. \p\fOrang bilang tidak, tapi\ngunung dan bintang juga\nhidup, lho!\p"
 gText_1306_0018::
-	.string "Saat aku melihat seluruh langit \npenuh bintang seperti ini,\n membuatku takjub.\p"
+	.string "Saat melihat seluruh langit\npenuh bintang begini,\naku takjub.\p"
 gText_1306_0019::
-	.string "Aku ingin tahu apakah ada \nseseorang di luar sana yang melihat\nbintang kita dan memikirkan\p\nhal yang sama...?\p"
+	.string "Ada ya seseorang di luar\nsana yang menatap bintang\nkita dan berpikir \p\nhal sama...?\p"
 gText_1306_0020::
 	.string "Lihat! Bintang jatuh..!!\p\nApakah kamu melihatnya?\p"
 gText_1306_0021::
 	.string "Ya ampun, aku lupa \n membuat permohonan!\p"
 gText_1306_0022::
-	.string "Bintang-bintang yang kita lihat ini\nsekarang bahkan mungkin tidak \nada lagi...\p"
+	.string "Bintang yang kita lihat ini\nbahkan mungkin sudah tak\nada lagi...\p"
 gText_1306_0023::
 	.string "Namun meskipun mereka mungkin\npergi, cahaya mereka masih \nmencapai kita...\p"
 gText_1306_0024::
@@ -57,5 +57,5 @@ gText_1306_0026::
 gText_1306_0027::
 	.string "Aku ingin tetap di sini\nbersamamu selamanya, \n\xFF!.\p\fTapi, tugas Dewi\nPanen tidak pernah berakhir.\p\fAku butuh liburan! \p"
 gText_1306_0028::
-	.string "Itu menyenangkan! \nAku tahu aku akan tidur nyenyak\nmalam ini...\p"
+	.string "Itu menyenangkan! \nAku akan tidur nyenyak\nmalam ini...\p"
 @ pad hex: 0000
