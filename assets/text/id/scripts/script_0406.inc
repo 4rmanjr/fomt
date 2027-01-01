@@ -16,7 +16,7 @@ gText_0406_0005::
 gText_0406_0006::
 	.string "Bagaimana kalau kita mulai\nperayaan tahun baru?\p"
 gText_0406_0007::
-	.string "...Tapi, kamu tidak bisa makan selagi\ntanganmu penuh, \nbisakah?\p"
+	.string "...Tapi kau tak bisa makan\nsaat tanganmu penuh, \nkan?\p"
 gText_0406_0008::
 	.string "Mulai."
 gText_0406_0009::
