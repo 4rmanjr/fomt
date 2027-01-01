@@ -18,6 +18,11 @@ ID = REPO / "assets" / "text" / "id" / "scripts"
 S = re.compile(r'^\s*\.string "(.*)"\s*$')
 TOK = re.compile(r'(\\xFF\\x22|\\xFF[%&#)]?|\\x[0-9A-Fa-f]{2}|\\[npf])')
 CTRL = {"\\n", "\\p", "\\f"}
+VIS = re.compile(r'(\\xFF\\x22|\\xFF[%&#)]?|\\x[0-9A-Fa-f]{2})')
+
+
+def _wide(part):
+    return len(VIS.sub("", part))
 
 
 def rows():
@@ -45,7 +50,7 @@ def rows():
             if ca != cb:
                 score += 2; reasons.append("kontrol")
             lebar_en = max(len(part) for part in re.split(r"\\[npf]", a))
-            lebar_id = max(len(part) for part in re.split(r"\\[npf]", b))
+            lebar_id = max(_wide(part) for part in re.split(r"\\[npf]", b))
             if lebar_id > max(30, lebar_en + 3):
                 score += 1; reasons.append("baris>30")
             if a == b and len(re.findall(r"[A-Za-z]{3,}", a)) >= 2:

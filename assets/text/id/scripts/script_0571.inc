@@ -186,9 +186,9 @@ gText_0571_0090::
 gText_0571_0091::
 	.string "Ngomong-ngomong, aku sangat\nmenyukai persembahan\nterakhir itu. Sampai jumpa.\p"
 gText_0571_0092::
-	.string "Ngomong-ngomong, aku tak terlalu \nmenyukai atau tidak menyukai \npersembahan terakhir itu. Dadah. \p"
+	.string "Ngomong-ngomong, aku tak\nsuka atau tidak suka \nhadiah terakhir itu. Dadah.\p"
 gText_0571_0093::
-	.string "Ngomong-ngomong, aku benar-benar tak \nsuka persembahan terakhir itu.\nSampai jumpa. \p"
+	.string "Ngomong-ngomong, aku tak \nsuka persembahan terakhir itu.\nSampai jumpa. \p"
 gText_0571_0094::
 	.string "Ngomong-ngomong, aku\nbenar-benar benci persembahan\nterakhir itu. Sampai jumpa.\p"
 gText_0571_0095::
