@@ -2539,7 +2539,10 @@ gUnk_080FDB9C::
 	.string ""
 @ blob gUnk_080FDBC4 off=0xFDBC4 size=36
 gUnk_080FDBC4::
-	.string "Jadi tak jadi\nmembeli...?\p"
+	.string "Jadi batal\nmembeli...?\p"
+	.string ""
+	.string ""
+	.string ""
 	.string ""
 	.string ""
 	.string ""
