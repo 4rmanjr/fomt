@@ -8,7 +8,7 @@ gText_0571_0001::
 gText_0571_0002::
 	.string "Nah, kalau bukan \n\xFF!.\p\fKamu datang lagi.\nTerima kasih telah membuat \npersembahan di hari ulang tahunku! \p\f"
 gText_0571_0003::
-	.string "Nah, jika bukan \n\xFF!.\p\fAnda datang lagi.\nTerima kasih telah memberikan \npersembahan! \p\f"
+	.string "Nah, kalau bukan \n\xFF!.\p\fKamu datang lagi.\nTerima kasih telah memberikan \npersembahan! \p\f"
 gText_0571_0004::
 	.string "Apakah kamu ingin berkomunikasi \ndengan GameCube? \p"
 gText_0571_0005::
@@ -18,91 +18,91 @@ gText_0571_0006::
 gText_0571_0007::
 	.string "Saat ini kekuatan tautan kamu \n adalah...\p"
 gText_0571_0008::
-	.string "\n \n\p"
+	.string "☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0009::
-	.string "\n \n\p"
+	.string "★☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0010::
-	.string "\n \n\p"
+	.string "★★☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0011::
-	.string "\n \n\p"
+	.string "★★★☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0012::
-	.string "\n \n\p"
+	.string "★★★★☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0013::
-	.string "\n \n\p"
+	.string "★★★★★☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0014::
-	.string "\n \n\p"
+	.string "★★★★★★☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0015::
-	.string "\n \n\p"
+	.string "★★★★★★★☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0016::
-	.string "\n \n\p"
+	.string "★★★★★★★★☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0017::
-	.string "\n \n\p"
+	.string "★★★★★★★★★☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0018::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0019::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0020::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0021::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0022::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0023::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★☆☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0024::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★☆☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0025::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★☆☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0026::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0027::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★☆☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0028::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★☆☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0029::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★☆☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0030::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★☆☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0031::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★☆☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0032::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★☆☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0033::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★☆☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0034::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★☆☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0035::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★☆\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0036::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n☆☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0037::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n★☆☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0038::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n★★☆☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0039::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n★★★☆☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0040::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n★★★★☆☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0041::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n★★★★★☆☆☆☆☆☆☆☆☆\p"
 gText_0571_0042::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n★★★★★★☆☆☆☆☆☆☆☆\p"
 gText_0571_0043::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n★★★★★★★☆☆☆☆☆☆☆\p"
 gText_0571_0044::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n★★★★★★★★☆☆☆☆☆☆\p"
 gText_0571_0045::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n★★★★★★★★★☆☆☆☆☆\p"
 gText_0571_0046::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n★★★★★★★★★★☆☆☆☆\p"
 gText_0571_0047::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n★★★★★★★★★★★☆☆☆\p"
 gText_0571_0048::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n★★★★★★★★★★★★☆☆\p"
 gText_0571_0049::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n★★★★★★★★★★★★★☆\p"
 gText_0571_0050::
-	.string "\n \n\p"
+	.string "★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\n★★★★★★★★★★★★★★\p"
 gText_0571_0051::
 	.string "Itu saja. \p"
 gText_0571_0052::
@@ -134,7 +134,7 @@ gText_0571_0064::
 gText_0571_0065::
 	.string "Elli"
 gText_0571_0066::
-	.string "Maria"
+	.string "Mary"
 gText_0571_0067::
 	.string "Popuri"
 gText_0571_0068::
@@ -142,7 +142,7 @@ gText_0571_0068::
 gText_0571_0069::
 	.string "Karen"
 gText_0571_0070::
-	.string "H.Dewi"
+	.string "Dewi Panen"
 gText_0571_0071::
 	.string "Oke, Elli.\p\f"
 gText_0571_0072::
@@ -152,7 +152,7 @@ gText_0571_0073::
 gText_0571_0074::
 	.string "...Semua selesai! \p\fJangan jadi orang asing sekarang. \p"
 gText_0571_0075::
-	.string "Oke, Maria. \p\f"
+	.string "Oke, Mary. \p\f"
 gText_0571_0076::
 	.string "Mary sudah menikah dengan \nGray! \p\fIni, aku akan memberimu ini\nsebagai gantinya. Hanya saja, jangan menimbulkan\nmasalah apa pun!\p"
 gText_0571_0077::
@@ -178,7 +178,7 @@ gText_0571_0086::
 gText_0571_0087::
 	.string "Ini luar biasa!!\nTerima kasih banyak! \p\fIni, anggap ini sebagai\nterima kasihku. \p"
 gText_0571_0088::
-	.string "Benarkah? Kamu tidak suka \ngadis-gadis di sekitar sini?\nSungguh disayangkan...\nLagi pula! \p\f"
+	.string "Benarkah? Kamu tidak suka \ngadis-gadis di sekitar sini?\nSungguh disayangkan...\nDatang lagi, ya! \p\f"
 gText_0571_0089::
 	.string "Karena kamu telah datang dan \nmengunjungiku berkali-kali,\nSekarang aku akan memberimu \p\nRumput Putih sebagai tanda\n terima kasihku.\p"
 gText_0571_0090::
@@ -186,7 +186,7 @@ gText_0571_0090::
 gText_0571_0091::
 	.string "Ngomong-ngomong, aku sangat \nmenyukai persembahan terakhir itu.\nSampai jumpa. \p"
 gText_0571_0092::
-	.string "Ngomong-ngomong, aku tidak terlalu \nmenyukai atau tidak menyukai \npenawaran terakhir itu. Sampai jumpa sekarang. \p"
+	.string "Ngomong-ngomong, aku tidak terlalu \nmenyukai atau tidak menyukai \npersembahan terakhir itu. Sampai jumpa sekarang. \p"
 gText_0571_0093::
 	.string "Ngomong-ngomong, aku benar-benar tidak \nmenyukai persembahan terakhir itu.\nSampai jumpa. \p"
 gText_0571_0094::
@@ -194,5 +194,5 @@ gText_0571_0094::
 gText_0571_0095::
 	.string "Tidak, tidak di sini.\p"
 gText_0571_0096::
-	.string "Ngomong-ngomong, \npersembahan terakhir itu benar-benar membuatku \ndingin. Sampai jumpa sekarang. \p"
+	.string "Ngomong-ngomong, \npersembahan terakhir itu benar-benar kurang berkesan.\nSampai jumpa. \p"
 @ pad hex: 000000
