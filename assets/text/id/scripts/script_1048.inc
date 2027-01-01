@@ -252,7 +252,7 @@ gText_1048_0123::
 gText_1048_0124::
 	.string "putrinya Maria. \n"
 gText_1048_0125::
-	.string "Dia menikmati kehidupan pedesaan\ntapi sedikit bosan\nkarena Basil selalu\nsibuk belajar.\nPandai membuat kue.   \n              \n              \n"
+	.string "Dia suka hidup di desa\ntapi sedikit bosan\nkarena Basil selalu\nsibuk belajar.\nPandai membuat kue.   \n              \n              \n"
 gText_1048_0126::
 	.string "Lain kali kami akan\nmemperkenalkan Menang.\p"
 gText_1048_0127::
@@ -352,7 +352,7 @@ gText_1048_0173::
 gText_1048_0174::
 	.string "Putrinya, Joanna,\nberangkat ke kota,\nlalu kembali bersama\nputrinya, May.\nNamun, dia kemudian\nmeninggalkan May\nbersama Barley sebelum\nberangkat lagi. Barley\nsangat mencintai May ,\njadi dia khawatir\ntentangnya."
 gText_1048_0175::
-	.string "Lain kali kami akan memperkenalkan\nseseorang yang tidak pernah muncul.\p"
+	.string "Lain kali kami kenalkan\nseseorang yang tak muncul.\p"
 gText_1048_0176::
 	.string "Hari ini kami akan\nmemperkenalkan\nseseorang baru.\nIni Kano. Ulang\ntahunnya adalah\ntanggal 2 dari\nMusim Dingin. Dia\nmengambil foto\nKota Mineral untuk\nmenunjukkan kepada\norang-orang hidup\nselaras dengan\nAlam. Ini Louis.\nUlang tahunnya\ntanggal 2 Musim\nSemi. Dia\nmempelajari\nserangga, dan\ndatang ke Kota\nMineral untuk\nmenulis tentang\nLebah. Ini Greg.\nUlang tahunnya\ntanggal 29 Musim\nSemi. Dia\nmencintai\nmemancing, dan\nPancing pada\nkhususnya."
 gText_1048_0177::

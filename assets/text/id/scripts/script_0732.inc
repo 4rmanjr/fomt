@@ -12,13 +12,13 @@ gText_0732_0003::
 gText_0732_0004::
 	.string "Dengarkan sekarang...\p"
 gText_0732_0005::
-	.string "Kelas hari ini akan membahas \nKue Kering. Kalian semua yang \nsuka manisan pasti suka yang ini.\p\fBahannya Telur, \nTepung, Mentega, dan Gula.\p\fKamu juga butuh Penggiling Adonan\ndan oven. \p\fRasanya juga lebih enak \njika ditambahkan Madu. \p\fJuga, jika kamu menambahkan Cokelat,\nkamu dapat membuat Kue\nCokelat yang sempurna\p\nuntuk Festival Syukur Musim Semi. \p"
+	.string "Kelas hari ini tentang\nKue Kering. Yang suka\nmanisan pasti suka ini.\p\fBahannya Telur,\nTepung, Mentega, dan Gula.\p\fButuh Penggiling Adonan\ndan oven. \p\fLebih enak jika\nditambah Madu. \p\fKalau ditambah Cokelat,\nkamu bisa membuat Kue\nCokelat sempurna\p\nuntuk Festival Syukur\nMusim Semi. \p"
 gText_0732_0006::
 	.string "Terima kasih, Guru!\p"
 gText_0732_0007::
 	.string "Sama-sama. \nSampai jumpa lagi. \p"
 gText_0732_0008::
-	.string "Menurutku Puding adalah mata pelajaran \n yang bagus untuk kelas hari ini. \p\fYang kamu butuhkan hanyalah Telur, Susu, \nGula, dan Oven untuk \nmemasak semuanya. \p\fRasanya lebih enak dengan\nBuah atau Corn Flakes. \nCobalah!\p"
+	.string "Menurutku Puding topik yang\nbagus untuk kelas hari ini. \p\fModalnya Telur, Susu,\nGula, dan Oven untuk\nmemasak semuanya. \p\fLebih enak dengan\nBuah atau Corn Flakes. \nCoba!\p"
 gText_0732_0009::
 	.string "Pelajaran hari ini adalah\nKue Keju. Makanan penutup\nyang cukup canggih\p,\nbukan?\p\fTerbuat dari Keju,\nTelur, dan Susu, serta\nGula sebagai pemanisnya.\p\fKamu memerlukan Panci,\nPengocok, dan Oven.\p\fkamu juga bisa menambah Madu\npada acara-acara khusus.\p"
 gText_0732_0010::

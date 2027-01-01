@@ -5,7 +5,7 @@ gText_0867_0000::
 gText_0867_0001::
 	.string "Apa? Kamu mengenalnya?\p\fDan kamu tidak tahu bahwa\ndia telah meninggal...?\p"
 gText_0867_0002::
-	.string "Dia meninggal sekitar...\p\fOh, 6 bulan lalu, kurasa.\nSaat kubersihkan tempatnya\nAku temukan surat wasiatnya. \p\fDi dalamnya dia bilang \x22Aku tinggalkan\nlahan ini ke \xFF!.\x22\p\fJadi, sampai siapa pun yang \n muncul, aku akan mengurus\n pertanian. \p"
+	.string "Dia meninggal sekitar...\p\fOh, 6 bulan lalu, kurasa.\nSaat kubersihkan tempatnya\nAku temukan surat wasiatnya. \p\fDi dalamnya dia bilang \x22Aku\ntinggalkan lahan ini\nuntuk \xFF!.\x22\p\fJadi sampai orang itu\nmuncul, aku yang mengurus\nlahan ini. \p"
 gText_0867_0003::
 	.string "Apa? Kamu bilang \nkamu \xFF!? \p"
 gText_0867_0004::
