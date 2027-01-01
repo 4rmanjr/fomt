@@ -4,9 +4,9 @@
 gText_1244_0000::
 	.string "Kudengar ini adalah \ntempat terbaik untuk melihat bulan.\nBisakah kita duduk bersama?\p"
 gText_1244_0001::
-	.string "Hari ini melihat bulan, \n lho. \nMau pergi bersama? \p"
+	.string "Hari ini waktunya melihat bulan, \nlho. \nMau pergi bersama? \p"
 gText_1244_0002::
-	.string "Bayangkan bertemu di sini!\nBagaimana kalau kita nonton bersama?\p"
+	.string "Bayangkan bertemu di sini!\nBagaimana kalau kita menonton bersama?\p"
 gText_1244_0003::
 	.string "Hari ini adalah hari melihat bulan,\nsaat bulan terlihat sangat\nindah. \p"
 gText_1244_0004::

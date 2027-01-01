@@ -32,17 +32,17 @@ gText_1243_0013::
 gText_1243_0014::
 	.string "Bulan begitu terang, aku \nbisa melihat semuanya \nseperti di siang hari! \p"
 gText_1243_0015::
-	.string "Aku suka menghabiskan sepanjang malam\nmoongazing seperti ini...\p"
+	.string "Aku suka menghabiskan sepanjang malam\nmenatap bulan seperti ini...\p"
 gText_1243_0016::
 	.string "Wah! Lihat ini!\nKelihatannya enak. \nTerima kasih banyak karena \p\nmembuatnya! \p"
 gText_1243_0017::
 	.string "Kamu membuat ini untuk \nberbagi dengan aku? Terima kasih!\p\fMmmm...Bagus sekali!\p"
 gText_1243_0018::
-	.string "Kamu membuatkan Moon Dumplings\nuntukku? Kamu manis sekali!\p\fMmmm...Enak sekali!\p"
+	.string "Kamu membuatkan Pangsit Bulan\nuntukku? Kamu manis sekali!\p\fMmmm...Enak sekali!\p"
 gText_1243_0019::
 	.string "Pangsit Bulan? Untuk aku?\p\fTerima kasih banyak! Aku suka\nmakan ini sambil \nmelihat bulan! \p\nEnak sekali! \p"
 gText_1243_0020::
-	.string "Pangsit Bulan! \nAku mencoba membuatnya sendiri\nhari ini, tapi hasilnya tidak \p\n bagus...\p\fMaksudmu aku bisa pesan punyamu?\p\fMmmm...Enak sekali! \p"
+	.string "Pangsit Bulan! \nAku mencoba membuatnya sendiri\nhari ini, tapi hasilnya tidak \p\n bagus...\p\fMaksudmu aku boleh dapat punyamu?\p\fMmmm...Enak sekali! \p"
 gText_1243_0021::
 	.string "Bulan terlihat sangat \nindah malam ini, bukan\n? \p"
 gText_1243_0022::
@@ -50,9 +50,9 @@ gText_1243_0022::
 gText_1243_0023::
 	.string "Ayah bilang dia akan ikut dengan\nIbu, tapi mungkin mereka menemukan\ntempat yang lebih baik. \p\fAtau, mungkin Ibu memutuskan untuk tidak \nuntuk melakukan semuanya. Dia benci \ngunung di malam hari. \p"
 gText_1243_0024::
-	.string "Pangsit Bulan! \nAku mencoba membuatnya sendiri\nhari ini, tapi hasilnya tidak \n bagus...\p\fMaksudmu aku bisa pesan punyamu?\p\fMmmm...Enak sekali! \p"
+	.string "Pangsit Bulan! \nAku mencoba membuatnya sendiri\nhari ini, tapi hasilnya tidak \n bagus...\p\fMaksudmu aku boleh dapat punyamu?\p\fMmmm...Enak sekali! \p"
 gText_1243_0025::
 	.string "Mengapa kita bisa melihat bulan\ndengan jelas malam ini?\p\fMengapa hanya\nmalam ini?\p"
 gText_1243_0026::
-	.string "Aku suka menghabiskan sepanjang malam \nmoongazing seperti ini...\p"
+	.string "Aku suka menghabiskan sepanjang malam \nmenatap bulan seperti ini...\p"
 @ pad hex: 0000
