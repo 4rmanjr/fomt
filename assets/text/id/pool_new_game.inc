@@ -200,15 +200,13 @@ gUnk_080E8978::
 	.string ""
 @ blob gUnk_080E8988 off=0xE8988 size=15
 gUnk_080E8988::
-	.string "Nama anjing  "
-	.string ""
+	.string "Nama anjing   "
 @ blob gUnk_080E8997 off=0xE8997 size=1
 gUnk_080E8997::
 	.string ""
 @ blob gUnk_080E8998 off=0xE8998 size=12
 gUnk_080E8998::
-	.string "Sudah oke?"
-	.string ""
+	.string "Sudah oke? "
 @ blob gUnk_080E89A4 off=0xE89A4 size=4
 gUnk_080E89A4::
 	.string "Ya"
