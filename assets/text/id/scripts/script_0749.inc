@@ -7,6 +7,6 @@ gText_0749_0001::
 gText_0749_0002::
 	.string "Siap!\p\fHa...aku lelah.\p"
 gText_0749_0003::
-	.string "Aku senang kamu menyukainya.\nSaya akan meminta Stu mengirimkannya\nkepada kamu nanti.\p"
+	.string "Aku senang kamu menyukainya.\nAku akan meminta Stu mengirimkannya\nkepada kamu nanti.\p"
 gText_0749_0004::
 	.string "Aku akan menggantung kaus kaki ini\ndi dinding aku mulai sekarang...\p"

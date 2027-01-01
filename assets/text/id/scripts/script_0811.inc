@@ -38,7 +38,7 @@ gText_0811_0016::
 gText_0811_0017::
 	.string "Tidak, terima kasih."
 gText_0811_0018::
-	.string "Terima kasih banyak!\nSaya tidak berpikir ada orang yang akan\npernah -- maksud aku...\p\nMata kamu bagus, Pak!\nSaya berangkat sekarang!\p"
+	.string "Terima kasih banyak!\nAku tidak berpikir ada orang yang akan\npernah -- maksud aku...\p\nMata kamu bagus, Pak!\nAku berangkat sekarang!\p"
 gText_0811_0019::
 	.string "Kamu bahkan tidak punya 500G?\nKasihan sekali kamu!\p"
 @ pad hex: 0000

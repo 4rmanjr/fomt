@@ -104,19 +104,19 @@ gText_1002_0049::
 gText_1002_0050::
 	.string "1 minggu"
 gText_1002_0051::
-	.string "Mengerti.\nSaya akan menyiram selama 1 hari, budum.\p"
+	.string "Mengerti.\nAku akan menyiram selama 1 hari, budum.\p"
 gText_1002_0052::
-	.string "Mengerti.\nSaya akan menyiram selama 3 hari, \nbudum.\p"
+	.string "Mengerti.\nAku akan menyiram selama 3 hari, \nbudum.\p"
 gText_1002_0053::
-	.string "Mengerti.\nSaya akan menyiram selama 1 minggu,\nbudum.\p"
+	.string "Mengerti.\nAku akan menyiram selama 1 minggu,\nbudum.\p"
 gText_1002_0054::
 	.string "Berapa hari kamu\ningin aku panen \nuntuk, budum?\p"
 gText_1002_0055::
-	.string "Mengerti.\nSaya akan panen selama \n1 hari, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n1 hari, budum.\p"
 gText_1002_0056::
-	.string "Mengerti.\nSaya akan panen selama \n3 hari, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n3 hari, budum.\p"
 gText_1002_0057::
-	.string "Mengerti.\nSaya akan panen selama \n1 minggu, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n1 minggu, budum.\p"
 gText_1002_0058::
 	.string "Berapa lama kamu\ningin aku menjaga \nhewan, budum?\p"
 gText_1002_0059::

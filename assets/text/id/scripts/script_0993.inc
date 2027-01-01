@@ -22,11 +22,11 @@ gText_0993_0008::
 gText_0993_0009::
 	.string "Terima kasih! Aku menyukainya!\p"
 gText_0993_0010::
-	.string "Terima kasih, \xFF).\nSaya sangat senang...\p"
+	.string "Terima kasih, \xFF).\nAku sangat senang...\p"
 gText_0993_0011::
 	.string "Terima kasih banyak!\p"
 gText_0993_0012::
-	.string "Terima kasih banyak!\nSaya sangat senang!\p"
+	.string "Terima kasih banyak!\nAku sangat senang!\p"
 gText_0993_0013::
 	.string "Terima kasih!\p"
 gText_0993_0014::
@@ -38,7 +38,7 @@ gText_0993_0016::
 gText_0993_0017::
 	.string "Siapa yang \nmenginginkan ini!?...\p"
 gText_0993_0018::
-	.string "Lucu!\p\fSaya besar di sebuah peternakan dengan\nAyam, jadi aku suka \p\nhewan...\p"
+	.string "Lucu!\p\fAku besar di sebuah peternakan dengan\nAyam, jadi aku suka \p\nhewan...\p"
 gText_0993_0019::
 	.string "Sangat lucu!!\p"
 gText_0993_0020::
@@ -52,7 +52,7 @@ gText_0993_0023::
 gText_0993_0024::
 	.string "Ini untukku?!...\nLuar biasa!...Aku merasa sangat...\n...seperti wanita!\p"
 gText_0993_0025::
-	.string "Kamu memberikan ini kepada aku?\nSaya menyukainya! Terima kasih\nbanyak!\p\fKamu hebat, \xFF).\p"
+	.string "Kamu memberikan ini kepada aku?\nAku menyukainya! Terima kasih\nbanyak!\p\fKamu hebat, \xFF).\p"
 gText_0993_0026::
 	.string "Ini untukku?!\nTerima kasih! Aku tidak sabar untuk \nmenunjukkannya kepada Ibu!\p"
 gText_0993_0027::
@@ -64,7 +64,7 @@ gText_0993_0029::
 gText_0993_0030::
 	.string "Terima kasih!\nApakah kamu memberikan hadiah kepada\nsemua orang, atau hanya aku?...\p"
 gText_0993_0031::
-	.string "Terima kasih!\p\fSaya tidak sabar untuk memakannya!\nSaya tahu hari ini akan\nmenjadi luar biasa!\p"
+	.string "Terima kasih!\p\fAku tidak sabar untuk memakannya!\nAku tahu hari ini akan\nmenjadi luar biasa!\p"
 gText_0993_0032::
 	.string "Wow...Terima kasih banyak!\nApakah kamu yakin tidak apa-apa?\p\fDan aku bahkan tidak memberimu\napa pun di Musim Dingin\nFestival Thanksgiving!\p"
 gText_0993_0033::
@@ -88,7 +88,7 @@ gText_0993_0041::
 gText_0993_0042::
 	.string "Besok adalah Festival Malam Berbintang\nMalam, jadi ayo\npesta di rumahku!\p\fAku baru belajar resep baru\nKue dari Anna!\p"
 gText_0993_0043::
-	.string "Aku pikir aku merasa \naneh...Aku hanya senang \nSaya tidak sakit!\p"
+	.string "Aku pikir aku merasa \naneh...Aku hanya senang \nAku tidak sakit!\p"
 gText_0993_0044::
 	.string "Aku hanya sedikit \nlebih lapar dari biasanya, \nitu saja!\p"
 gText_0993_0045::
@@ -114,7 +114,7 @@ gText_0993_0054::
 gText_0993_0055::
 	.string "Sekarang dia membuat \nsuara bayi! \nAku sangat mencintainya...!\p"
 gText_0993_0056::
-	.string "Aku akan melakukan apa saja untuk\n\xFF*....Jangan\nAnda setuju, \xFF)?\p"
+	.string "Aku akan melakukan apa saja untuk\n\xFF*....Jangan\nKamu setuju, \xFF)?\p"
 gText_0993_0057::
 	.string "\xFF* sudah bisa\nberjalan! Dia sangat maju untuk\nseusianya, bukan begitu?\p"
 gText_0993_0058::
@@ -136,7 +136,7 @@ gText_0993_0065::
 gText_0993_0066::
 	.string "Akhir-akhir ini kamu jarang menghabiskan\nwaktu di rumah, \n\xFF).\p"
 gText_0993_0067::
-	.string "Selamat pagi!\nSemua orang di Peternakan\nPeternakan bangun pagi, jadi\p\nSaya sudah terbiasa!\p"
+	.string "Selamat pagi!\nSemua orang di Peternakan\nPeternakan bangun pagi, jadi\p\nAku sudah terbiasa!\p"
 gText_0993_0068::
 	.string "Kerjakan harimu dengan baik\n, sekarang!\p"
 gText_0993_0069::
@@ -212,11 +212,11 @@ gText_0993_0103::
 gText_0993_0104::
 	.string "Aku berharap aku masih \ndikelilingi oleh binatang seperti\nkamu, \xFF!.\p"
 gText_0993_0105::
-	.string "Hai, \xFF!.\nSaya dengar kamu melakukan pekerjaan yang baik\n di peternakanmu.\p"
+	.string "Hai, \xFF!.\nAku dengar kamu melakukan pekerjaan yang baik\n di peternakanmu.\p"
 gText_0993_0106::
 	.string "Dulu aku selalu\ningin meninggalkan kota ini...\nTapi sekarang aku menghargainya\p\nlebih.\p"
 gText_0993_0107::
-	.string "Kamu tampak semakin dewasa\nsetiap tahun, \xFF!.\p\fSaya rasa itu wajar,\nmeskipun...\p"
+	.string "Kamu tampak semakin dewasa\nsetiap tahun, \xFF!.\p\fAku rasa itu wajar,\nmeskipun...\p"
 gText_0993_0108::
 	.string "Aku mencoba membuat Kai \ntinggal bersama kami di rumah,\ntapi dia bersikeras untuk tinggal\p\ndi penginapan!\p\fAku penasaran kenapa...?\p"
 gText_0993_0109::
@@ -254,7 +254,7 @@ gText_0993_0124::
 gText_0993_0125::
 	.string "Adikku sangat terikat\npadaku! \nBisakah kamu mempercayainya?\p"
 gText_0993_0126::
-	.string "Bagaimana rasanya di tempat\nAnda tinggal, \xFF!?\p"
+	.string "Bagaimana rasanya di tempat\nKamu tinggal, \xFF!?\p"
 gText_0993_0127::
 	.string "Aku ingin mengunjungi\nbanyak tempat berbeda!\p"
 gText_0993_0128::
@@ -276,7 +276,7 @@ gText_0993_0135::
 gText_0993_0136::
 	.string "Menurut kamu untuk apa \nGereja itu?\p\fSetiap kali aku bertanya kepada Carter, dia\n tidak akan memberi aku jawaban langsung \n!\p"
 gText_0993_0137::
-	.string "Gereja ini dibangun ketika\nSaya masih kecil.\p\fAdik aku biasa mengajak\nsaya ke sini sepanjang waktu. \p"
+	.string "Gereja ini dibangun ketika\nAku masih kecil.\p\fAdik aku biasa mengajak\nsaya ke sini sepanjang waktu. \p"
 gText_0993_0138::
 	.string "Ibuku mengurus toko,\ndan adikku menjaga\nAyam. \p"
 gText_0993_0139::

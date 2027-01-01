@@ -7,7 +7,7 @@ gText_0769_0001::
 gText_0769_0002::
 	.string "Aku tidak percaya itu\nselama bertahun-tahun...\p"
 gText_0769_0003::
-	.string "Segala sesuatunya memang sebagaimana adanya.\nAnda sebaiknya \nmenerimanya...\p"
+	.string "Segala sesuatunya memang sebagaimana adanya.\nKamu sebaiknya \nmenerimanya...\p"
 gText_0769_0004::
 	.string ".......\p"
 gText_0769_0005::

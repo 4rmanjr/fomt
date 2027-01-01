@@ -3,7 +3,7 @@
 gText_0741_0000::
 	.string "Maaf mengganggumu\nsangat terlambat. \p"
 gText_0741_0001::
-	.string "Penampilanku kurang sehat?\nYa, ada alasannya.\p\fSetelah berbicara denganmu, aku \nmenulis surat kepada Aja dan memberi tahunya\nsemua perasaanku \p\ntentang dia. \p\fResponnya datang hari ini.\p"
+	.string "Kelihatannya aku kurang sehat?\nYa, ada alasannya.\p\fSetelah berbicara denganmu, aku \nmenulis surat kepada Aja dan memberi tahu\nsemua perasaanku \p\ntentang dia. \p\fResponnya datang hari ini.\p"
 gText_0741_0002::
 	.string "Aja bilang dia sudah \npunya pacar \ndi kota!\p\fTidak beruntung bagiku, kurasa.\p"
 gText_0741_0003::

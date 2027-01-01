@@ -3,7 +3,7 @@
 gText_0877_0000::
 	.string "Karen dan aku akan \nmenikah, lho.\p\fKami selalu bersama,\njadi menikah tidak akan \nmenjadi banyak perubahan! \p"
 gText_0877_0001::
-	.string "Pernikahan kita hari ini. \nSaya berharap dapat bertemu kamu di sana. \p"
+	.string "Pernikahan kita hari ini. \nAku berharap dapat bertemu kamu di sana. \p"
 gText_0877_0002::
 	.string "Kamu sekarang dapat mencium pengantin wanita. \p"
 gText_0877_0003::

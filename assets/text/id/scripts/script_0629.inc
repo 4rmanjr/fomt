@@ -24,7 +24,7 @@ gText_0629_0009::
 gText_0629_0010::
 	.string "Awww...Kamu ingat!\nKamu sangat sibuk sepanjang waktu\nAku takut kamu tidak akan melakukannya.\p\fAku seharusnya tidak ragu!\p"
 gText_0629_0011::
-	.string "Maaf semua makananku\nsama seperti di Inn. \p\fSaya mempelajari semuanya dari ayah!\p"
+	.string "Maaf semua makananku\nsama seperti di Inn. \p\fAku mempelajari semuanya dari ayah!\p"
 gText_0629_0012::
 	.string "Aku sangat bersenang-senang hari ini!\nAku akan tidur nyenyak...\p"
 gText_0629_0013::

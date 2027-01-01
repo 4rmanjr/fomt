@@ -8,7 +8,7 @@ gText_1017_0001::
 gText_1017_0002::
 	.string "Ini untukku? \nWah, terima kasih...Aku suka ini!\p"
 gText_1017_0003::
-	.string "Wow, terima kasih...\nSaya akan mengingat ini!\p"
+	.string "Wow, terima kasih...\nAku akan mengingat ini!\p"
 gText_1017_0004::
 	.string "Err...Terima kasih...\p"
 gText_1017_0005::
@@ -26,7 +26,7 @@ gText_1017_0010::
 gText_1017_0011::
 	.string "Selamat!\nSiapa gadis yang beruntung, \nbolehkah aku bertanya?\p"
 gText_1017_0012::
-	.string "Pernahkah kamu mendengar tentang Lembah\nLupakan-aku-jangan?\p\fSaya mendengar ada seseorang \ndi sana bernama \xFF,\nyang sangat populer. \p\fSaya ingin bertemu dengannya...\p"
+	.string "Pernahkah kamu mendengar tentang Lembah\nLupakan-aku-jangan?\p\fAku mendengar ada seseorang \ndi sana bernama \xFF,\nyang sangat populer. \p\fAku ingin bertemu dengannya...\p"
 gText_1017_0013::
 	.string "Dahulu kala, seseorang\nbernama Kano pernah menginap di\nrumahku. \p\fDia dulu suka mengambil \nfoto Kota Mineral.\p\fNamun, suatu hari, dia hanya \nmeninggalkan surat dan menghilang.\p\fAku ingin tahu di mana dia sekarang?\p"
 gText_1017_0014::
@@ -40,7 +40,7 @@ gText_1017_0017::
 gText_1017_0018::
 	.string "Ellen dan aku selalu makan \nApple Pie bersama di\nakhir pekan. \p\fPai Apel di \nPenginapan adalah yang terbaik!\p"
 gText_1017_0019::
-	.string "Hai, \xFF!. \nSaya berangkat berbelanja!\p"
+	.string "Hai, \xFF!. \nAku berangkat berbelanja!\p"
 gText_1017_0020::
 	.string "Nah, jika bukan \n\xFF!. \p\fBagaimana kamu menikmati \nkehidupan di pertanian?\p"
 gText_1017_0021::
@@ -50,7 +50,7 @@ gText_1017_0022::
 gText_1017_0023::
 	.string "Aku sendiri...Aku tahu lebih banyak tentang\nmenjalankan kota daripada bertani!\p"
 gText_1017_0024::
-	.string "Hai, \xFF!!\nSaya dengar kamu telah melakukan\ndengan baik di pertanian!\p"
+	.string "Hai, \xFF!!\nAku dengar kamu telah melakukan\ndengan baik di pertanian!\p"
 gText_1017_0025::
 	.string "Orang-orang seperti aku bergantung pada\norang-orang seperti kamu untuk menanam\nmakanan kami, \p\njadi aku berterima kasih kepada kamu!\p"
 gText_1017_0026::

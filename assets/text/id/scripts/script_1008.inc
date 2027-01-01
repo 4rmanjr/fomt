@@ -108,7 +108,7 @@ gText_1008_0051::
 gText_1008_0052::
 	.string "Apa!!!....\p"
 gText_1008_0053::
-	.string "Bayinya selalu membuat\nsaya terjaga di malam hari sambil menangis,\njadi aku kurang tidur\p\ntidur!\p\fSaya lihat kamu tidak punya\nmasalah yang sama!\p"
+	.string "Bayinya selalu membuat\nsaya terjaga di malam hari sambil menangis,\njadi aku kurang tidur\p\ntidur!\p\fAku lihat kamu tidak punya\nmasalah yang sama!\p"
 gText_1008_0054::
 	.string "Apakah menurutmu dia \nmendapatkan kenakalan ini dari\npihak keluargamu\p\natau keluargaku?\p"
 gText_1008_0055::
@@ -136,7 +136,7 @@ gText_1008_0065::
 gText_1008_0066::
 	.string "Aku sangat lelah \nkarena harus merencanakan \nmakanan setiap hari...\p"
 gText_1008_0067::
-	.string "Jangan terlalu khawatir!\nSaya akan membuat sesuatu.\p"
+	.string "Jangan terlalu khawatir!\nAku akan membuat sesuatu.\p"
 gText_1008_0068::
 	.string "Selamat pagi!\nSepertinya hari yang baik \nuntuk bekerja!\p"
 gText_1008_0069::
@@ -162,7 +162,7 @@ gText_1008_0078::
 gText_1008_0079::
 	.string "Ada begitu banyak \npilihan untuk dipilih...\p"
 gText_1008_0080::
-	.string "Selamat datang, \xFF).\p\fSaya tahu, aku tahu! \nSaya berjanji tidak akan bekerja\nterlalu keras!\p"
+	.string "Selamat datang, \xFF).\p\fAku tahu, aku tahu! \nAku berjanji tidak akan bekerja\nterlalu keras!\p"
 gText_1008_0081::
 	.string "Terima kasih sudah mengkhawatirkan\naku, tapi sebenarnya kamu tidak\nharus!\p"
 gText_1008_0082::
@@ -188,9 +188,9 @@ gText_1008_0091::
 gText_1008_0092::
 	.string "Hai, \xFF).\nSilakan nongkrong\nsepuasnya.\p"
 gText_1008_0093::
-	.string "Aku harus segera bekerja!\nSaya akan kembali pada \nmalam, oke?\p"
+	.string "Aku harus segera bekerja!\nAku akan kembali pada \nmalam, oke?\p"
 gText_1008_0094::
-	.string "Hai, \xFF!.\nSaya suka membantu di \nrumah orang tua aku pada hari Minggu.\p"
+	.string "Hai, \xFF!.\nAku suka membantu di \nrumah orang tua aku pada hari Minggu.\p"
 gText_1008_0095::
 	.string "Bagaimana kamu menyukai\nkehidupan pernikahan...?\p"
 gText_1008_0096::
@@ -282,7 +282,7 @@ gText_1008_0138::
 gText_1008_0139::
 	.string "Halo, \xFF!.\p"
 gText_1008_0140::
-	.string "Kami makan telur setiap hari!\nTidak apa-apa...\nSaya suka telur!\p"
+	.string "Kami makan telur setiap hari!\nTidak apa-apa...\nAku suka telur!\p"
 gText_1008_0141::
 	.string "Halo, \xFF!. \p"
 gText_1008_0142::

@@ -60,7 +60,7 @@ gText_1007_0027::
 gText_1007_0028::
 	.string "Selamat datang!\p\fDulu sebaiknya banget\nbeli bibit lho. \p\fJangan khawatir tentang menghabiskan\nsemua uang kamu, itu akan \nkembali!\p"
 gText_1007_0029::
-	.string "Itu benar!\nAnda hanya perlu memilih\ndengan sangat hati-hati!\p"
+	.string "Itu benar!\nKamu hanya perlu memilih\ndengan sangat hati-hati!\p"
 gText_1007_0030::
 	.string "Kamu kelihatannya\nbekerja terlalu keras, hanya\nseperti aku!\p"
 gText_1007_0031::
@@ -84,7 +84,7 @@ gText_1007_0039::
 gText_1007_0040::
 	.string "Entah kenapa, aku \nmerasa lebih baik saat datang\nke Klinik.\p"
 gText_1007_0041::
-	.string "Aku tidak suka Anggur...\nRasanya oke, tapi \nSaya tidak tahan dengan baunya!\p"
+	.string "Aku tidak suka Anggur...\nRasanya oke, tapi \nAku tidak tahan dengan baunya!\p"
 gText_1007_0042::
 	.string "Aku tidak mengerti. \nDuke membuat Anggur sendiri,\p\ftapi kemudian dia membayar uang kepada\nDoug untuk meminumnya di \nPenginapan! Aneh...\p"
 @ pad hex: 000000

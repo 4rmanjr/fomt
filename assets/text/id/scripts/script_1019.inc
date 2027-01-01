@@ -20,7 +20,7 @@ gText_1019_0007::
 gText_1019_0008::
 	.string "Astaga! Maksudmu ini\nbenar-benar untukku?\p"
 gText_1019_0009::
-	.string "Terima kasih! Ketika aku bertambah tua, \nSaya akan memberikannya kepada seorang gadis \nSaya suka. \p"
+	.string "Terima kasih! Ketika aku bertambah tua, \nAku akan memberikannya kepada seorang gadis \nAku suka. \p"
 gText_1019_0010::
 	.string "Terima kasih, tapi aku tidak akan\nmenggunakannya, jadi aku akan memberikannya\nkepada adikku Elli.\p"
 gText_1019_0011::
@@ -34,7 +34,7 @@ gText_1019_0014::
 gText_1019_0015::
 	.string "Hei...\p"
 gText_1019_0016::
-	.string "Pernahkah kamu menunggangi sapi?\nSaya ingin melakukan Rodeo. \p\f...Kamu tidak tahu Rodeo? \nSapi Susu berbeda dengan\nSapi Rodeo, kudengar...\p"
+	.string "Pernahkah kamu menunggangi sapi?\nAku ingin melakukan Rodeo. \p\f...Kamu tidak tahu Rodeo? \nSapi Susu berbeda dengan\nSapi Rodeo, kudengar...\p"
 gText_1019_0017::
 	.string "Maukah kamu bermain denganku?\p"
 gText_1019_0018::

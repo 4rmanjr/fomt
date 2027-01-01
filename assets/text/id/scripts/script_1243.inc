@@ -18,7 +18,7 @@ gText_1243_0006::
 gText_1243_0007::
 	.string "Bulan purnama sangat terang!\nSeperti \nsenter besar...\p"
 gText_1243_0008::
-	.string "Bulan itu sangat misterius...\nSaya pikir kita semua punya \nhubungan mendalam dengannya, tapi\p\nSaya tidak bisa mengungkapkannya dengan kata-kata. \p"
+	.string "Bulan itu sangat misterius...\nAku pikir kita semua punya \nhubungan mendalam dengannya, tapi\p\nAku tidak bisa mengungkapkannya dengan kata-kata. \p"
 gText_1243_0009::
 	.string "Aku selalu menyukai bulan.\nTerutama bulan pucat \nterlihat di pagi hari. \p\nCantik kan? \p"
 gText_1243_0010::

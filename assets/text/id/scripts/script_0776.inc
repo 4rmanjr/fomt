@@ -17,7 +17,7 @@ gText_0776_0006::
 gText_0776_0007::
 	.string "Ah, \xFF!. \nWaktu yang tepat. \p"
 gText_0776_0008::
-	.string "tiba-tiba. \p\fMaukah kamu membantu aku dan\nmembawanya ke Klinik? \p\fSaya akan pergi mencari Dokter. \nIni hari liburnya, tapi dia akan\nmembantu kita, aku yakin. \p"
+	.string "tiba-tiba. \p\fMaukah kamu membantu aku dan\nmembawanya ke Klinik? \p\fAku akan pergi mencari Dokter. \nIni hari liburnya, tapi dia akan\nmembantu kita, aku yakin. \p"
 gText_0776_0009::
 	.string "Terima kasih banyak. \nAku berhutang budi padamu!\p"
 gText_0776_0010::

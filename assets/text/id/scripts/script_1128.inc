@@ -72,9 +72,9 @@ gText_1128_0033::
 gText_1128_0034::
 	.string "Wow...ini...\p"
 gText_1128_0035::
-	.string "Ini luar biasa\nluar biasa.\p\fKamu bisa mengalahkan koki\nprofesional dengan makanan ini!\nSaya terkesan.\p"
+	.string "Ini luar biasa\nluar biasa.\p\fKamu bisa mengalahkan koki\nprofesional dengan makanan ini!\nAku terkesan.\p"
 gText_1128_0036::
-	.string "Lezat!\nAnda bisa menjadi\nkoki profesional!\p\fMenakjubkan.\p"
+	.string "Lezat!\nKamu bisa menjadi\nkoki profesional!\p\fMenakjubkan.\p"
 gText_1128_0037::
 	.string "Ini benar-benar buatan sendiri.\nBagus sekali.\p"
 gText_1128_0038::
@@ -82,5 +82,5 @@ gText_1128_0038::
 gText_1128_0039::
 	.string "Ah... Aku tidak punya apa-apa\nuntuk dikatakan...\n...ugh...\p"
 gText_1128_0040::
-	.string "Ini adalah tema yang salah!\nAnda didiskualifikasi!\p"
+	.string "Ini adalah tema yang salah!\nKamu didiskualifikasi!\p"
 @ pad hex: 00

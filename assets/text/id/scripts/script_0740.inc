@@ -8,9 +8,9 @@ gText_0740_0001::
 gText_0740_0002::
 	.string "Tidak sekarang."
 gText_0740_0003::
-	.string "Begini...Aku punya rahasia \nnaksir Aja, Duke dan \nputri Manna yang \p\ntinggal di kota.\p"
+	.string "Begini...Aku punya rahasia\nnaksir Aja, putri Duke dan\nManna yang \p\ntinggal di kota.\p"
 gText_0740_0004::
-	.string "Aku ingin menulis surat \n untuknya, tapi aku agak\n terjebak...\p"
+	.string "Aku ingin menulis surat \n untuknya, tapi aku agak\nbuntu...\p"
 gText_0740_0005::
 	.string "Aku pikir kamu mungkin\nmenjadi orang yang baik untuk meminta \nnasihat. \p\fApakah kamu punya ide \napa yang harus aku tulis ke Aja?\p"
 gText_0740_0006::

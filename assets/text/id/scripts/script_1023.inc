@@ -26,7 +26,7 @@ gText_1023_0010::
 gText_1023_0011::
 	.string "Kai dan anak-anak muda lainnya\n sangat suka berpetualang.\p\fMembuatku berpikir tentang\nAja...\p"
 gText_1023_0012::
-	.string "Aku yakin kamu seperti aku: \nterlalu sibuk untuk menghabiskan banyak \nwaktu memasak. Nah, inilah \p\nresep yang sangat praktis \nuntuk Nasi Goreng. \p\fPertama, masukkan sedikit minyak ke dalam \nPenggorengan, lalu tambahkan \nTelur dan Bola Nasi. \p\fAnda dapat menambahkan \nbahan lain sesuai selera, namun \npastikan untuk memotongnya terlebih dahulu dengan\nPisau kamu. \p\fBumbu dengan Gula, Garam,\ndan Kecap membuat\nterasa lebih nikmat!\p"
+	.string "Aku yakin kamu seperti aku: \nterlalu sibuk untuk menghabiskan banyak \nwaktu memasak. Nah, inilah \p\nresep yang sangat praktis \nuntuk Nasi Goreng. \p\fPertama, masukkan sedikit minyak ke dalam \nPenggorengan, lalu tambahkan \nTelur dan Bola Nasi. \p\fKamu dapat menambahkan \nbahan lain sesuai selera, namun \npastikan untuk memotongnya terlebih dahulu dengan\nPisau kamu. \p\fBumbu dengan Gula, Garam,\ndan Kecap membuat\nterasa lebih nikmat!\p"
 gText_1023_0013::
 	.string "Apakah kamu akan menikah \p\f? Aku juga ingin \nmenikah segera...\p"
 gText_1023_0014::

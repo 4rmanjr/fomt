@@ -32,7 +32,7 @@ gText_1005_0013::
 gText_1005_0014::
 	.string "Terima kasih banyak!\nApakah ini benar-benar untukku, \nbudum?\p"
 gText_1005_0015::
-	.string "Terima kasih!\nSaya senang!"
+	.string "Terima kasih!\nAku senang!"
 gText_1005_0016::
 	.string "Ini bulu yang bagus,\ntapi tidak akan membuatku kenyang \nup, budum.\p"
 gText_1005_0017::
@@ -100,19 +100,19 @@ gText_1005_0047::
 gText_1005_0048::
 	.string "1 minggu"
 gText_1005_0049::
-	.string "Mengerti.\nSaya akan menyiram selama 1 hari, budum.\p"
+	.string "Mengerti.\nAku akan menyiram selama 1 hari, budum.\p"
 gText_1005_0050::
-	.string "Mengerti.\nSaya akan menyiram selama 3 hari, \nbudum.\p"
+	.string "Mengerti.\nAku akan menyiram selama 3 hari, \nbudum.\p"
 gText_1005_0051::
-	.string "Mengerti.\nSaya akan menyiram selama 1 minggu, \nbudum.\p"
+	.string "Mengerti.\nAku akan menyiram selama 1 minggu, \nbudum.\p"
 gText_1005_0052::
 	.string "Berapa hari kamu\ningin aku panen \nuntuk, budum?\p"
 gText_1005_0053::
-	.string "Mengerti.\nSaya akan panen selama \n1 hari, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n1 hari, budum.\p"
 gText_1005_0054::
-	.string "Mengerti.\nSaya akan panen selama \n3 hari, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n3 hari, budum.\p"
 gText_1005_0055::
-	.string "Mengerti.\nSaya akan panen selama \n1 minggu, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n1 minggu, budum.\p"
 gText_1005_0056::
 	.string "Berapa lama kamu\ningin aku menjaga \nhewan, budum?\p"
 gText_1005_0057::

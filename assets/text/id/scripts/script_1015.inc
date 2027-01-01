@@ -28,15 +28,15 @@ gText_1015_0011::
 gText_1015_0012::
 	.string "Ah...Bulu Biru...\nKuharap Basil menggunakannya\nuntuk melamarku...\p"
 gText_1015_0013::
-	.string "Oh, \xFF!. \nBagaimana \xFF*? \nSaya tidak sabar untuk bertemu dengannya!\p"
+	.string "Oh, \xFF!. \nBagaimana \xFF*? \nAku tidak sabar untuk bertemu dengannya!\p"
 gText_1015_0014::
 	.string "Percayakah kamu?\p\fBasil ingin membawa \n\xFF* ke \npegunungan untuk menjadikan dirinya \p\nbotanis!\p"
 gText_1015_0015::
 	.string "Halo, \xFF!. \p\fSudahkah kamu menyiapkan buku Basil \n? Dia punya banyak \ndi Perpustakaan.\p"
 gText_1015_0016::
-	.string "Dia mengatakan bahwa buku \ntentang kota ini lebih \npopuler daripada buku tentang\p\ntanaman...\p\fSaya pikir dia berharap hal itu terjadi\nsebaliknya!\p"
+	.string "Dia mengatakan bahwa buku \ntentang kota ini lebih \npopuler daripada buku tentang\p\ntanaman...\p\fAku pikir dia berharap hal itu terjadi\nsebaliknya!\p"
 gText_1015_0017::
-	.string "Halo, \xFF!. \nSaya baru teringat \nsaat Basil mengejar \p\nkupu-kupu dari tebing!\p"
+	.string "Halo, \xFF!. \nAku baru teringat \nsaat Basil mengejar \p\nkupu-kupu dari tebing!\p"
 gText_1015_0018::
 	.string "Basil suka pergi \nminum di malam hari...\p\fPria!\p"
 gText_1015_0019::
@@ -54,11 +54,11 @@ gText_1015_0024::
 gText_1015_0025::
 	.string "Sebagian besar istri di kota\nberkumpul di Rose Square \nsekitar tengah hari.\p\fTapi aku tidak membawa Basil.\nDia hanya berbicara tentang tanaman!\p"
 gText_1015_0026::
-	.string "Halo, \xFF!. \nSaya senang melihat kamu \ntampak bahagia dan sehat!\p"
+	.string "Halo, \xFF!. \nAku senang melihat kamu \ntampak bahagia dan sehat!\p"
 gText_1015_0027::
-	.string "Hari ini adalah hari belanjaku. \p\fSaya suka pergi ke \nSupermarket untuk membeli sesuatu.\p"
+	.string "Hari ini adalah hari belanjaku. \p\fAku suka pergi ke \nSupermarket untuk membeli sesuatu.\p"
 gText_1015_0028::
-	.string "Pernahkah kamu menonton\nTV Shopping Network?\p\fSaya menyarankan Pot. Kamu tidak bisa\nmemasak apa pun tanpanya!\p"
+	.string "Pernahkah kamu menonton\nTV Shopping Network?\p\fAku menyarankan Pot. Kamu tidak bisa\nmemasak apa pun tanpanya!\p"
 gText_1015_0029::
 	.string "Jeff juga bekerja sangat keras.\p\fPasti sulit, \nmenjalankan toko!\p"
 gText_1015_0030::

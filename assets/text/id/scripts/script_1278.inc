@@ -3,7 +3,7 @@
 gText_1278_0000::
 	.string "Lebih sulit mengetahui apa yang\nDomba pikirkan daripada \nSapi, bukan begitu? \p"
 gText_1278_0001::
-	.string "Domba kamu memiliki wol yang sangat bagus\nSaya yakin itu akan\nmenang! \p"
+	.string "Domba kamu memiliki wol yang sangat bagus\nAku yakin itu akan\nmenang! \p"
 gText_1278_0002::
 	.string "Jangan khawatir. \nSelalu ada tahun depan.\p"
 @ pad hex: 0000

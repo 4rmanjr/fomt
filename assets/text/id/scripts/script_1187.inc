@@ -5,5 +5,5 @@ gText_1187_0000::
 gText_1187_0001::
 	.string "Aku sangat senang untuk kamu! \p"
 gText_1187_0002::
-	.string "Maaf...\nSaya pikir Sapi kamu adalah \nyang terbaik!\p"
+	.string "Maaf...\nAku pikir Sapi kamu adalah \nyang terbaik!\p"
 @ pad hex: 00

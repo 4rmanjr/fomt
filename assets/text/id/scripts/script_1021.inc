@@ -18,7 +18,7 @@ gText_1021_0006::
 gText_1021_0007::
 	.string "Lalu dia akan memberikannya kepada \nme seolah-olah tidak terjadi apa-apa \n! \p"
 gText_1021_0008::
-	.string "Tahu apa yang akan aku lakukan? \nSaya akan menukarnya dengan \nsesuatu yang sangat aku inginkan. \p\fDuke tidak akan menyadarinya karena \ndia tidak akan tahu apa yang \ndi dalamnya!... \p"
+	.string "Tahu apa yang akan aku lakukan? \nAku akan menukarnya dengan \nsesuatu yang sangat aku inginkan. \p\fDuke tidak akan menyadarinya karena \ndia tidak akan tahu apa yang \ndi dalamnya!... \p"
 gText_1021_0009::
 	.string "Bagaimanapun, terima kasih banyak! \napakah kamu selalu memberikan hadiah\nkepada penduduk kota seperti\njika kamu ingin memberikannya\nkepada beberapa orang, kamu harus memberikan \nkepada semua orang, sekarang! \nBukan hanya gadis-gadis cantik, \nkamu dengar?! Ha ha... \nPokoknya, sekali lagi terima kasih! \p"
 gText_1021_0010::
@@ -26,7 +26,7 @@ gText_1021_0010::
 gText_1021_0011::
 	.string "Terima kasih. \nOh ya, apakah kamu memberi \norang apa yang mereka sukai? \nOrang yang berbeda menyukai \nhal yang berbeda, \njadi pastikan untuk memperhatikan \nreaksi mereka. \nMereka belum tentu langsung memberi tahu \nAnda, tetapi \njika kamu mengamatinya \ndengan cermat, kamu akan dapat\nmengetahui apakah mereka senang atau \ntidak. \p"
 gText_1021_0012::
-	.string "Maaf, tapi aku benar-benar \ntidak suka ini! \nSaya akan menerimanya, tentu saja,\nkarena aku tahu maksud kamu baik.\nTetap saja, aku lebih memilih \nsesuatu yang sebenarnya aku \nsuka...\p"
+	.string "Maaf, tapi aku benar-benar \ntidak suka ini! \nAku akan menerimanya, tentu saja,\nkarena aku tahu maksud kamu baik.\nTetap saja, aku lebih memilih \nsesuatu yang sebenarnya aku \nsuka...\p"
 gText_1021_0013::
 	.string "Sekarang apa ini!? \nAku menyukaimu, jadi aku akan menerimanya\nitu, tapi orang lain mungkin akan \ngila, lho! \nKebanyakan orang di \nkota ini tidak memiliki\nselera humor yang baik, \njadi berhati-hatilah! \n"
 gText_1021_0014::
@@ -64,7 +64,7 @@ gText_1021_0029::
 gText_1021_0030::
 	.string "Percayakah kamu dengan waktu?!\nHari sepertinya berlalu \nbegitu cepat! Aku tidak bisa membuang\nlebih banyak waktu untuk berbicara dengan Duke!\p"
 gText_1021_0031::
-	.string "Kamu bangun pagi,\n\xFF!. Aku kira kamu\ntidak bisa tidur jika kamu menjalankan\npertanian sendirian!\nApa? Kamu bilang kamu kadang-kadang\nmelakukannya?! Ya, aku katakan sekali dalam \nsementara kamu layak istirahat!\nJangan terlalu keras pada\ndiri sendiri - itulah yang \nSaya selalu katakan!\p"
+	.string "Kamu bangun pagi,\n\xFF!. Aku kira kamu\ntidak bisa tidur jika kamu menjalankan\npertanian sendirian!\nApa? Kamu bilang kamu kadang-kadang\nmelakukannya?! Ya, aku katakan sekali dalam \nsementara kamu layak istirahat!\nJangan terlalu keras pada\ndiri sendiri - itulah yang \nAku selalu katakan!\p"
 gText_1021_0032::
 	.string "Hai, \xFF!.\nApakah kamu masih di sini?\nKamu bekerja terlalu keras, hanya \nseperti Elli, \ncucu Ellen. \nDia tidak hanya bekerja untuk\nDokter, tapi dia juga mencoba\nmembantu membesarkan Stu! Sungguh \ngadis yang malang!...\nStu juga sering kesepian.\nAnak yang malang!...Tidakkah kamu\nberpikir begitu, \xFF!?\p"
 gText_1021_0033::
@@ -96,7 +96,7 @@ gText_1021_0045::
 gText_1021_0046::
 	.string "Aku sepenuhnya setuju!...\p"
 gText_1021_0047::
-	.string "Tidak, tidak...Aku pikir kamu \nsalah cerita!\nSaya dengar...\p"
+	.string "Tidak, tidak...Aku pikir kamu \nsalah cerita!\nAku dengar...\p"
 gText_1021_0048::
 	.string "Menurut kamu mengapa dia...\p"
 gText_1021_0049::
@@ -112,7 +112,7 @@ gText_1021_0053::
 gText_1021_0054::
 	.string "Cliff juga memberikan pengaruh yang baik\npada Duke. \nHari ini dia hampir \nbahagia seperti saat Aja bersama\nkami! Cliff anak yang baik\n, dan dia serta Duke rukun\ndengan sangat baik!\p"
 gText_1021_0055::
-	.string "Cliff juga anak yang baik,\n. Dia sangat pendiam dan \n penuh hormat. \nDia pergi ke Gereja\nsering, dan Carter memberi tahu kita \nbetapa sulitnya kehidupan yang dia alami.\nSaya suka menjadi \nibu bagi anak laki-laki itu...\nJika dia mau, dia bahkan bisa\nmengambil alih kilang anggur dari\nkita saat kita pensiun...\nDuke tidak ingin merasa\nseperti dia menyerah pada Aja,\ntapi dia harus melihat ke\nmasa depan juga, tahu?\p"
+	.string "Cliff juga anak yang baik,\n. Dia sangat pendiam dan \n penuh hormat. \nDia pergi ke Gereja\nsering, dan Carter memberi tahu kita \nbetapa sulitnya kehidupan yang dia alami.\nAku suka menjadi \nibu bagi anak laki-laki itu...\nJika dia mau, dia bahkan bisa\nmengambil alih kilang anggur dari\nkita saat kita pensiun...\nDuke tidak ingin merasa\nseperti dia menyerah pada Aja,\ntapi dia harus melihat ke\nmasa depan juga, tahu?\p"
 gText_1021_0056::
 	.string "Kamu harus \ntenang di Gereja!\p"
 @ pad hex: 000000

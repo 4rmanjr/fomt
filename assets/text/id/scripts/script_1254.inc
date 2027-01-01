@@ -3,5 +3,5 @@
 gText_1254_0000::
 	.string "Aku akan bertaruh hari ini, \ntapi aku belum memutuskan \nKuda yang mana...\p"
 gText_1254_0001::
-	.string "Semoga berhasil. \nSaya akan mendukung kamu. \p"
+	.string "Semoga berhasil. \nAku akan mendukung kamu. \p"
 @ pad hex: 000000

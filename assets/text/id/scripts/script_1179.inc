@@ -3,7 +3,7 @@
 gText_1179_0000::
 	.string "Sayang sekali tahun ini,\ntetapi kamu harus mencoba lagi \ntahun depan. \p"
 gText_1179_0001::
-	.string "Selamat! \nSaya pikir kamu akan menang!\p"
+	.string "Selamat! \nAku pikir kamu akan menang!\p"
 gText_1179_0002::
 	.string "Maaf \xFF% \ntidak menang. Aku pikir \ndia seharusnya melakukannya!\p"
 @ pad hex: 000000

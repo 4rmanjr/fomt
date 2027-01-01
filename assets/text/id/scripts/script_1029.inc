@@ -8,7 +8,7 @@ gText_1029_0001::
 gText_1029_0002::
 	.string "Aku senang...\nTapi aku sangat ingin dia \n datang berkunjung...\p"
 gText_1029_0003::
-	.string "Terima kasih, terima kasih!\nSaya tidak sabar untuk menunjukkannya\nkepada Kakek!\p"
+	.string "Terima kasih, terima kasih!\nAku tidak sabar untuk menunjukkannya\nkepada Kakek!\p"
 gText_1029_0004::
 	.string "Ini adalah hadiah\nterindah yang pernah ada! Terima kasih!\p"
 gText_1029_0005::

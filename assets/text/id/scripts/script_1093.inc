@@ -3,4 +3,4 @@
 gText_1093_0000::
 	.string "Aku selalu kalah di \nbalapan ini! Sepertinya aku tidak pernah bisa \nmemilih pemenangnya.\p\fYah, ini hanya untuk \nbersenang-senang, jadi siapa yang peduli!\p"
 gText_1093_0001::
-	.string "Aku akan bertaruh padamu, \n\xFF!! \nSaya mengandalkan kamu untuk \p\nmemberi aku keberuntungan. \p\fSaya tidak pernah tahu harus bertaruh pada siapa \n, jadi aku hanya bertaruh pada orang\nyang tahu. \p"
+	.string "Aku akan bertaruh padamu, \n\xFF!! \nAku mengandalkan kamu untuk \p\nmemberi aku keberuntungan. \p\fAku tidak pernah tahu harus bertaruh pada siapa \n, jadi aku hanya bertaruh pada orang\nyang tahu. \p"

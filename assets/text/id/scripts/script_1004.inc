@@ -32,13 +32,13 @@ gText_1004_0013::
 gText_1004_0014::
 	.string "Terima kasih banyak!\nApakah ini benar-benar untukku, \nbudum?\p"
 gText_1004_0015::
-	.string "Terima kasih!\nAnda tahu apa yang aku suka!\p"
+	.string "Terima kasih!\nKamu tahu apa yang aku suka!\p"
 gText_1004_0016::
 	.string "Sungguh indah \nbulu, budum!\p"
 gText_1004_0017::
 	.string "Aku mendengar rumor bahwa \nada teman kita di\nLembah Lupakan Aku, kawan?\p"
 gText_1004_0018::
-	.string "Musim semi adalah musimnya\nPesta Teh, budum.\nSaya tidak sabar!\p"
+	.string "Musim semi adalah musimnya\nPesta Teh, budum.\nAku tidak sabar!\p"
 gText_1004_0019::
 	.string "Musim semi adalah musim untuk\nPesta Teh. Tugas aku\nmenulis undangan.\p"
 gText_1004_0020::
@@ -100,19 +100,19 @@ gText_1004_0047::
 gText_1004_0048::
 	.string "1 minggu"
 gText_1004_0049::
-	.string "Mengerti.\nSaya akan menyiram selama 1 hari, budum.\p"
+	.string "Mengerti.\nAku akan menyiram selama 1 hari, budum.\p"
 gText_1004_0050::
-	.string "Mengerti.\nSaya akan menyiram selama 3 hari, \nbudum.\p"
+	.string "Mengerti.\nAku akan menyiram selama 3 hari, \nbudum.\p"
 gText_1004_0051::
-	.string "Mengerti.\nSaya akan menyiram selama 1 minggu, \nbudum.\p"
+	.string "Mengerti.\nAku akan menyiram selama 1 minggu, \nbudum.\p"
 gText_1004_0052::
 	.string "Berapa hari kamu\ningin aku panen \nuntuk, budum?\p"
 gText_1004_0053::
-	.string "Mengerti.\nSaya akan panen selama \n1 hari, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n1 hari, budum.\p"
 gText_1004_0054::
-	.string "Mengerti.\nSaya akan panen selama \n3 hari, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n3 hari, budum.\p"
 gText_1004_0055::
-	.string "Mengerti.\nSaya akan panen selama \n1 minggu, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n1 minggu, budum.\p"
 gText_1004_0056::
 	.string "Berapa lama kamu\ningin aku menjaga \nhewan, budum?\p"
 gText_1004_0057::

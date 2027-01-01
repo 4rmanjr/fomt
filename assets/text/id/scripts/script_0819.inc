@@ -3,7 +3,7 @@
 gText_0819_0000::
 	.string "Apakah kamu tidak tahu bagaimana harus \nberperilaku, anak muda?\p"
 gText_0819_0001::
-	.string "Jika tujuan kamu adalah \nmenghina kami semua, \nAnda telah melakukan pekerjaan dengan baik!\p"
+	.string "Jika tujuan kamu adalah \nmenghina kami semua, \nKamu telah melakukan pekerjaan dengan baik!\p"
 gText_0819_0002::
 	.string "Tahukah kamu kenapa aku marah?\nHarusnya kamu tahu!\p"
 gText_0819_0003::
@@ -19,7 +19,7 @@ gText_0819_0007::
 gText_0819_0008::
 	.string "Aku bahkan tidak tahu \n harus berkata apa padamu...\p"
 gText_0819_0009::
-	.string "Tentu saja semua orang marah \npadamu! \p\nItu karena Emas\nKayu itu! \p\fJika kamu menghormati salah satu dari kami,\nAnda akan menghapusnya sekarang!!\p"
+	.string "Tentu saja semua orang marah \npadamu! \p\nItu karena Emas\nKayu itu! \p\fJika kamu menghormati salah satu dari kami,\nKamu akan menghapusnya sekarang!!\p"
 gText_0819_0010::
 	.string "Semua orang di Kota Mineral \n marah padamu!\p\fJika kamu tidak berdamai, \nAku akan terpaksa \nmenangkapmu!\p"
 gText_0819_0011::

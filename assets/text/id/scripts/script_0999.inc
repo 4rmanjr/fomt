@@ -40,7 +40,7 @@ gText_0999_0017::
 gText_0999_0018::
 	.string "Aku mendengar rumor bahwa ada\nada teman kita di \nLembah Lupakan Aku, kawan?\p"
 gText_0999_0019::
-	.string "Musim semi adalah musim untuk\nPesta Teh.  \nSaya tidak sabar!\p"
+	.string "Musim semi adalah musim untuk\nPesta Teh.  \nAku tidak sabar!\p"
 gText_0999_0020::
 	.string "Musim semi adalah musimnya\nPesta Teh, kawan.\nPekerjaan itu penting,\p\ntetapi begitu juga Pesta Teh!\p"
 gText_0999_0021::
@@ -102,7 +102,7 @@ gText_0999_0048::
 gText_0999_0049::
 	.string "1 minggu"
 gText_0999_0050::
-	.string "Mengerti.\nSaya akan menyiram selama 1 hari, budum.\p"
+	.string "Mengerti.\nAku akan menyiram selama 1 hari, budum.\p"
 gText_0999_0051::
 	.string "Mengerti. Aku akan menyiram selama\n3 hari, budum.\p"
 gText_0999_0052::
@@ -110,11 +110,11 @@ gText_0999_0052::
 gText_0999_0053::
 	.string "Berapa hari kamu\ningin aku panen \nuntuk, budum?\p"
 gText_0999_0054::
-	.string "Mengerti.\nSaya akan panen selama \n1 hari, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n1 hari, budum.\p"
 gText_0999_0055::
-	.string "Mengerti.\nSaya akan panen selama \n3 hari, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n3 hari, budum.\p"
 gText_0999_0056::
-	.string "Mengerti.\nSaya akan panen selama \n1 minggu, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n1 minggu, budum.\p"
 gText_0999_0057::
 	.string "Berapa lama kamu\ningin aku menjaga \nhewan, budum?\p"
 gText_0999_0058::

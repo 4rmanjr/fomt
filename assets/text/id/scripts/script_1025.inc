@@ -22,7 +22,7 @@ gText_1025_0008::
 gText_1025_0009::
 	.string "Astaga, terima kasih! Cewek\nmenyukai hal semacam ini.\p\fDan, mereka suka kalau \npria memberikannya kepada mereka\nbahkan lebih...\p"
 gText_1025_0010::
-	.string "Ini sungguh bagus!\nSaya pikir aku akan memberikannya kepada seorang\ngadis dan lihat apa yang terjadi.\p"
+	.string "Ini sungguh bagus!\nAku pikir aku akan memberikannya kepada seorang\ngadis dan lihat apa yang terjadi.\p"
 gText_1025_0011::
 	.string "Bagus sekali.\nMaksudmu ini untukku?\nTerima kasih!\p"
 gText_1025_0012::

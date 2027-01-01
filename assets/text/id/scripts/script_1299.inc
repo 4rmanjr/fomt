@@ -11,7 +11,7 @@ gText_1299_0003::
 gText_1299_0004::
 	.string "Tadinya aku akan memberikannya kepada\nkamu jika kamu punya tempat\ndi ranselmu, tapi...\p\nOh baiklah, sepertinya aku akan\nmemakannya.\p"
 gText_1299_0005::
-	.string "Aku harap dia segera bangun!\nSaya tidak sabar untuk melihat \nekspresi wajahnya!\p"
+	.string "Aku harap dia segera bangun!\nAku tidak sabar untuk melihat \nekspresi wajahnya!\p"
 gText_1299_0006::
 	.string "Acak...acak....\p"
 gText_1299_0007::

@@ -1,6 +1,6 @@
 @ rom: (script 746) size 0xD0 sha256:8310a33242da69be096c22251a23452774ffb5b03f7d44a3e8bdbdf649858b0b
 @ CODE hex: 54000000221101213d0000002301121b170000002300181900000023011b52000000211f0000002340212f000000230f212c00000023002121000000233f212f000000230121210000002120000000230f21800000002000
 gText_0746_0000::
-	.string "Sepertinya dia \nmenyembunyikannya seperti itu. \p"
+	.string "Itu memang gaya dia \nmenyembunyikannya. \p"
 gText_0746_0001::
-	.string "Dia begitu mudahnya \nmalu...!\p"
+	.string "Dia memang gampang \ntersipu...!\p"

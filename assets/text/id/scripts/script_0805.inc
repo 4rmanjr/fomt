@@ -3,5 +3,5 @@
 gText_0805_0000::
 	.string "Zack sepertinya sedih\n harus pergi...\nAku penasaran kenapa? \p"
 gText_0805_0001::
-	.string "Zack sepertinya selalu \ngugup saat berada di dekatku. \nSaya penasaran kenapa...\p"
+	.string "Zack sepertinya selalu \ngugup saat berada di dekatku. \nAku penasaran kenapa...\p"
 @ pad hex: 000000

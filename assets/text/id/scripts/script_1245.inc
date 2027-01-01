@@ -4,9 +4,9 @@
 gText_1245_0000::
 	.string "Besok Musim Gugur \nPacuan Kuda di Lapangan.\p\fJika kamu punya Kuda yang\nbisa masuk, kamu harus \nmencobanya. \p"
 gText_1245_0001::
-	.string "Besok Musim Gugur \nPacuan Kuda di Lapangan.\p\fJika kamu memiliki Kuda yang bagus, \nAnda harus mencoba masuk.\p"
+	.string "Besok Musim Gugur \nPacuan Kuda di Lapangan.\p\fJika kamu memiliki Kuda yang bagus, \nKamu harus mencoba masuk.\p"
 gText_1245_0002::
-	.string "Hai, \xFF!. \nBesok adalah Kuda \nPacuan di Lapangan. \p\fAnda berpikir untuk ikut serta?\p"
+	.string "Hai, \xFF!. \nBesok adalah Kuda \nPacuan di Lapangan. \p\fKamu berpikir untuk ikut serta?\p"
 gText_1245_0003::
 	.string "Ya."
 gText_1245_0004::
@@ -14,5 +14,5 @@ gText_1245_0004::
 gText_1245_0005::
 	.string "Kalau begitu, aku akan membawa \n\xFF\x22 bersamaku sekarang.\nDatang ke sana jam 10 pagi besok!\p"
 gText_1245_0006::
-	.string "Itu terlalu buruk. \nAnda tetap harus datang dan \nbertaruh pada balapannya. \nMenyenangkan!\p"
+	.string "Itu terlalu buruk. \nKamu tetap harus datang dan \nbertaruh pada balapannya. \nMenyenangkan!\p"
 @ pad hex: 0000

@@ -32,7 +32,7 @@ gText_1009_0013::
 gText_1009_0014::
 	.string "Selamat datang, \xFF!.\p\fBagaimana kehidupan bersama Karen?\p"
 gText_1009_0015::
-	.string "Bagaimana \xFF*?\nDia sangat mirip\nibunya...\p\fSaya tidak sabar untuk melihat \ndia lagi!\p"
+	.string "Bagaimana \xFF*?\nDia sangat mirip\nibunya...\p\fAku tidak sabar untuk melihat \ndia lagi!\p"
 gText_1009_0016::
 	.string "Bagaimana kabarmu?\p"
 gText_1009_0017::
@@ -52,7 +52,7 @@ gText_1009_0023::
 gText_1009_0024::
 	.string "Selamat datang! \nJika kamu butuh sesuatu, \ntanyakan saja!\p"
 gText_1009_0025::
-	.string "Datang lagi kapan saja!\p\fSaya selalu menikmati kunjungan kamu!\p"
+	.string "Datang lagi kapan saja!\p\fAku selalu menikmati kunjungan kamu!\p"
 gText_1009_0026::
 	.string "Halo, \xFF!.\nCuaca cerah ya?\p"
 gText_1009_0027::
@@ -62,7 +62,7 @@ gText_1009_0028::
 gText_1009_0029::
 	.string "Aku mendengar keadaan sulit bagi \nBarley dan May di \nYodel Farm. Hanya \nmereka berdua. \p\fSilakan berkunjung\njika kamu punya waktu. \p"
 gText_1009_0030::
-	.string "Halo!\nSaya merasa jauh lebih baik\nsaat cuaca cerah seperti ini!\p"
+	.string "Halo!\nAku merasa jauh lebih baik\nsaat cuaca cerah seperti ini!\p"
 gText_1009_0031::
 	.string "Apakah kamu sudah meminta Barley\n untuk mengajarimu banyak hal?\p\fDia sangat baik, lho.\nDia banyak mengajariku.\p"
 gText_1009_0032::

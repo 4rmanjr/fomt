@@ -13,7 +13,7 @@ gText_0744_0004::
 gText_0744_0005::
 	.string "Di mana kamu menemukan ini, \n\xFF!?\p\fDi puncak gunung?\nJadi di situlah bunganya mekar!\p"
 gText_0744_0006::
-	.string "Terima kasih, \xFF!. \nSaya akan menghargainya. \p"
+	.string "Terima kasih, \xFF!. \nAku akan menjaganya baik-baik. \p"
 gText_0744_0007::
 	.string "Kamu membuat Ellen sangat \nbahagia. \p"
 @ pad hex: 000000

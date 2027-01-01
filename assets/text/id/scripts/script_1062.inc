@@ -19,7 +19,7 @@ gText_1062_0007::
 gText_1062_0008::
 	.string "Kamu bisa menjual Wool dari \npertanian kamu dengan menekan Tombol \nA di depan \nKotak pengiriman.  \p"
 gText_1062_0009::
-	.string "Jika Domba kamu sakit, \nAnda dapat menyembuhkannya dengan \nPengobatan Hewan. \p\fIni dapat dibeli di\nPeternakan Unggas atau Yodel\nFarm. \p"
+	.string "Jika Domba kamu sakit, \nKamu dapat menyembuhkannya dengan \nPengobatan Hewan. \p\fIni dapat dibeli di\nPeternakan Unggas atau Yodel\nFarm. \p"
 gText_1062_0010::
 	.string "Kamu bisa menyembuhkan Domba yang sakit \ndengan menggunakan Obat Hewan\ndi sebelahnya. \p"
 gText_1062_0011::

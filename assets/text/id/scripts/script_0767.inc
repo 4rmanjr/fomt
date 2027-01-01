@@ -5,7 +5,7 @@ gText_0767_0000::
 gText_0767_0001::
 	.string "Keluarga aku selalu menjadi \ndokter. Ayah aku adalah seorang \ndokter dan ibu aku \p\nseorang perawat. \p"
 gText_0767_0002::
-	.string "Mereka sangat sibuk sehingga \ntidak punya banyak waktu untuk\nsaya ketika aku masih kecil. \p\fSaya kesepian, dan aku menyalahkan \nmereka karena tidak memberikan \ncukup perhatian kepada aku. \p"
+	.string "Mereka sangat sibuk sehingga \ntidak punya banyak waktu untuk\nsaya ketika aku masih kecil. \p\fAku kesepian, dan aku menyalahkan \nmereka karena tidak memberikan \ncukup perhatian kepada aku. \p"
 gText_0767_0003::
 	.string "Tapi, sekarang aku sendiri adalah seorang dokter\n, aku memahaminya\njauh lebih baik. \p\fIni adalah tugas suci, \nbertanggung jawab atas kehidupan\n seseorang! \p\fSekarang aku berharap aku tidak \n memberontak terhadap mereka sebanyak \n! Betapa bodohnya aku!...\p"
 @ pad hex: 0000

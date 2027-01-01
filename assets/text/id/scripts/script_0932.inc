@@ -11,7 +11,7 @@ gText_0932_0003::
 gText_0932_0004::
 	.string "Ada apa, Gray? \p"
 gText_0932_0005::
-	.string "Aku hanya tidak menjadi lebih baik \nmenjadi pandai besi! \p\fSaya tidak punya bakat apa pun, \ntidak seperti kamu...\p"
+	.string "Aku hanya tidak menjadi lebih baik \nmenjadi pandai besi! \p\fAku tidak punya bakat apa pun, \ntidak seperti kamu...\p"
 gText_0932_0006::
 	.string "Itu salah, Gray! \p"
 gText_0932_0007::

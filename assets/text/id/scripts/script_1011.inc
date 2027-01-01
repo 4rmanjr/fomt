@@ -8,7 +8,7 @@ gText_1011_0001::
 gText_1011_0002::
 	.string "Maksudmu ini hadiah?\nUntukku! Luar biasa!\p"
 gText_1011_0003::
-	.string "...\xFF)...\nTerima kasih banyak...!\nSaya sangat senang!\p"
+	.string "...\xFF)...\nTerima kasih banyak...!\nAku sangat senang!\p"
 gText_1011_0004::
 	.string "Untukku? Kejutan yang luar biasa!\nHadiah ulang tahun yang luar biasa!\p"
 gText_1011_0005::
@@ -18,11 +18,11 @@ gText_1011_0006::
 gText_1011_0007::
 	.string "Ya! Bolehkah aku mengambil\nsesuatu yang begitu bagus...?\p"
 gText_1011_0008::
-	.string "Terima kasih!\nSaya senang mendapat hadiah \ndari kamu!\p"
+	.string "Terima kasih!\nAku senang mendapat hadiah \ndari kamu!\p"
 gText_1011_0009::
 	.string "Apakah ini benar-benar untukku?\nTerima kasih banyak!\p"
 gText_1011_0010::
-	.string "Terima kasih, \xFF)!\nSaya suka hadiah!\p"
+	.string "Terima kasih, \xFF)!\nAku suka hadiah!\p"
 gText_1011_0011::
 	.string "Terima kasih! Ini bagus!\p"
 gText_1011_0012::
@@ -66,15 +66,15 @@ gText_1011_0030::
 gText_1011_0031::
 	.string "kue? Untuk \nFestival Thanksgiving? \nBetapa bijaksananya kamu!\p"
 gText_1011_0032::
-	.string "Ini tampak hebat!\nSaya sangat menyukai Musim Semi \nFestival Thanksgiving!\p\fMereka terlihat lebih bagus \ndaripada yang bisa aku hasilkan!\p"
+	.string "Ini tampak hebat!\nAku sangat menyukai Musim Semi \nFestival Thanksgiving!\p\fMereka terlihat lebih bagus \ndaripada yang bisa aku hasilkan!\p"
 gText_1011_0033::
 	.string "Wow, Kue Kering!\p\fApakah ini untuk Musim Semi\nFestival Thanksgiving?\p\fDan aku tidak memberimu \napa pun pada Musim Dingin yang lalu! Aku \nmerasa tidak enak!\p"
 gText_1011_0034::
-	.string "Terima kasih...! \nSaya tidak berharap kamu \nbenar-benar mengembalikan sebagian\p\npengembalian...Aku sangat senang!\p"
+	.string "Terima kasih...! \nAku tidak berharap kamu \nbenar-benar mengembalikan sebagian\p\npengembalian...Aku sangat senang!\p"
 gText_1011_0035::
 	.string "Maksudmu...?\p\fUmm...Kenapa kita tidak\nke rumahmu dulu...?\p"
 gText_1011_0036::
-	.string "Apakah itu berarti apa yang aku pikirkan\nartinya? Selamat!\p\fSaya yakin dia menunggu\nuntuk kamu!\p"
+	.string "Apakah itu berarti apa yang aku pikirkan\nartinya? Selamat!\p\fAku yakin dia menunggu\nuntuk kamu!\p"
 gText_1011_0037::
 	.string "Ha ha ha! \nLelucon yang lucu!\p\fSekarang...Untuk siapa kamu sebenarnya\nberarti seperti itu?\p"
 gText_1011_0038::
@@ -86,7 +86,7 @@ gText_1011_0040::
 gText_1011_0041::
 	.string "Benarkah? Hebat!\nKami akan menunggu.\p"
 gText_1011_0042::
-	.string "Baiklah, \njika kamu sudah sibuk,\nSaya mengerti...Aku rasa...\p"
+	.string "Baiklah, \njika kamu sudah sibuk,\nAku mengerti...Aku rasa...\p"
 gText_1011_0043::
 	.string "Kami akan membuatkanmu pesta yang luar biasa\nkamu tidak akan menyesalinya!\nDatanglah sekitar tengah hari, oke?\p"
 gText_1011_0044::
@@ -94,7 +94,7 @@ gText_1011_0044::
 gText_1011_0045::
 	.string "Saat aku bilang pada Elli, aku pikir aku\nmakan terlalu banyak, dia\nhanya menertawakanku!\p"
 gText_1011_0046::
-	.string "Selamat pagi!\nSaya merasa jauh lebih baik hari ini!\p"
+	.string "Selamat pagi!\nAku merasa jauh lebih baik hari ini!\p"
 gText_1011_0047::
 	.string "Aku baik-baik saja, aku baik-baik saja...\p\f"
 gText_1011_0048::

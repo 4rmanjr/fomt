@@ -7,7 +7,7 @@ gText_0874_0001::
 gText_0874_0002::
 	.string "Kami juga bergulat...\nMeskipun...Aku tidak pernah bisa \nmengalahkanmu.\p"
 gText_0874_0003::
-	.string "Apa maksudmu?!\nSaya tidak ingat satu pun\ntentangnya!\p"
+	.string "Apa maksudmu?!\nAku tidak ingat satu pun\ntentangnya!\p"
 gText_0874_0004::
 	.string "Apakah kamu tidak ingat bagaimana aku \nbiasa menangis ketika kamu melempar\naku ke tanah?\p"
 gText_0874_0005::

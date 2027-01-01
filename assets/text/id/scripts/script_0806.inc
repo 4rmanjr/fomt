@@ -3,7 +3,7 @@
 gText_0806_0000::
 	.string "Hmm...Apa yang harus kulakukan \ndengan ini....?\p"
 gText_0806_0001::
-	.string "Hei, \xFF!! \p\fAnda datang pada saat yang tepat!\p"
+	.string "Hei, \xFF!! \p\fKamu datang pada saat yang tepat!\p"
 gText_0806_0002::
 	.string "Soalnya, teman aku \nmeninggalkan Pancing ini untuk aku. \p\fAku tidak memancing, tapi aku juga tidak\nmembuangnya, \njuga. \p\fApakah kamu akan menggunakannya? Bagiku, kamu terlihat \nseperti nelayan yang baik!\p"
 gText_0806_0003::

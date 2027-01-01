@@ -8,9 +8,9 @@ gText_1020_0001::
 gText_1020_0002::
 	.string "Terima kasih! Aku senang bisa \nmakan makanan enak \nsaat bekerja!\p"
 gText_1020_0003::
-	.string "Terima kasih banyak! \nSaya pikir aku akan menyembunyikan ini dari\nManna dan memakannya sendiri!\p"
+	.string "Terima kasih banyak! \nAku pikir aku akan menyembunyikan ini dari\nManna dan memakannya sendiri!\p"
 gText_1020_0004::
-	.string "Terima kasih banyak!\nSaya akan mengingat ini.\p"
+	.string "Terima kasih banyak!\nAku akan mengingat ini.\p"
 gText_1020_0005::
 	.string "Hmm? Apa ini?\nEnak?\p"
 gText_1020_0006::
@@ -82,6 +82,6 @@ gText_1020_0038::
 gText_1020_0039::
 	.string "Ruang bawah tanahnya menyenangkan, \n bukan? Apakah kamu mendengarnya?\nSuara anggur menua?\p\fAnggur juga hidup, lho.\p"
 gText_1020_0040::
-	.string "Kamu tahu, \xFF!,\nSaya pikir kamu dan Carter\nadalah orang yang sangat baik!\p"
+	.string "Kamu tahu, \xFF!,\nAku pikir kamu dan Carter\nadalah orang yang sangat baik!\p"
 gText_1020_0041::
 	.string "Cliff telah banyak berubah\ndi sini, termasuk aku.\p\fAku biasanya hanya duduk-duduk\nbosan di hari Sabtu!\p"

@@ -5,7 +5,7 @@ gText_0911_0000::
 gText_0911_0001::
 	.string "Apa?\nAda apa tiba-tiba\n? \p"
 gText_0911_0002::
-	.string "Terkadang dia terlihat seperti\nmengingat sesuatu \ntidak menyenangkan, bukan? \p\fSaya pikir dia pasti mengalami \nsesuatu yang sangat buruk terjadi \n padanya sebelum dia datang ke sini.\p\fKuharap dia bertahan, jadi kita bisa \nmembuatnya lupa! \p"
+	.string "Terkadang dia terlihat seperti\nmengingat sesuatu \ntidak menyenangkan, bukan? \p\fAku pikir dia pasti mengalami \nsesuatu yang sangat buruk terjadi \n padanya sebelum dia datang ke sini.\p\fKuharap dia bertahan, jadi kita bisa \nmembuatnya lupa! \p"
 gText_0911_0003::
 	.string "Kamu benar...\p"
 gText_0911_0004::
@@ -13,7 +13,7 @@ gText_0911_0004::
 gText_0911_0005::
 	.string "Tidak ada yang khusus...\p"
 gText_0911_0006::
-	.string "Kami bertanya-tanya berapa lama\nAnda berencana \ntinggal di sini...\p"
+	.string "Kami bertanya-tanya berapa lama\nKamu berencana \ntinggal di sini...\p"
 gText_0911_0007::
 	.string "Apa?\p"
 gText_0911_0008::

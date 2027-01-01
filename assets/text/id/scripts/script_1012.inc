@@ -30,7 +30,7 @@ gText_1012_0012::
 gText_1012_0013::
 	.string "\xFF!, apakah kamu\nsuka memasak?\p\fIni resep praktis\nuntukmu.\p"
 gText_1012_0014::
-	.string "\xFF!, apakah kamu\nsuka memasak?\p\fSaya pikir kamu akan menyukai \nresep ini.\p"
+	.string "\xFF!, apakah kamu\nsuka memasak?\p\fAku pikir kamu akan menyukai \nresep ini.\p"
 gText_1012_0015::
 	.string "\xFF!, apakah kamu\nsuka memasak?\p\fCobalah resep ini.\p"
 gText_1012_0016::
@@ -50,13 +50,13 @@ gText_1012_0022::
 gText_1012_0023::
 	.string "Tahukah kamu cara membuat\nJus Sayur?\p\fIni satu-satunya cara untuk membuat \nanak-anak muda jaman sekarang\nmakan sayur-sayuran mereka!\p\fMasukkan Mentimun, Wortel,\ndan Kubis ke dalam Mixer.\p\fTentu saja, kamu juga bisa menggunakan \nsayuran lainnya.\p\f"
 gText_1012_0024::
-	.string "Sudahkah kamu belajar cara membuat\nRoti Kari?\p\fKamu membutuhkan Roti, Kari\nBubuk, dan Minyak. \p\fSatu-satunya yang lain adalah \nFry Pan. \p\fAnda dapat melakukan banyak \nvariasi dengan yang satu ini.\p"
+	.string "Sudahkah kamu belajar cara membuat\nRoti Kari?\p\fKamu membutuhkan Roti, Kari\nBubuk, dan Minyak. \p\fSatu-satunya yang lain adalah \nFry Pan. \p\fKamu dapat melakukan banyak \nvariasi dengan yang satu ini.\p"
 gText_1012_0025::
 	.string "Pernahkah kamu mendengar tentang \nApple Soufle?\p\fYang kamu butuhkan hanyalah Apel\ndan Wajan Penggorengan.\p\fEnak seperti gurun pasir. \nTambahkan gula jika kamu mau.\p"
 gText_1012_0026::
 	.string "Apakah kamu membutuhkan aku?\p"
 gText_1012_0027::
-	.string "Ada banyak makanan enak\ndi Mineral Town.\nSaya suka makan!...\p"
+	.string "Ada banyak makanan enak\ndi Mineral Town.\nAku suka makan!...\p"
 gText_1012_0028::
 	.string "Hai, \xFF!.\nBagaimana kabarmu?\p"
 gText_1012_0029::

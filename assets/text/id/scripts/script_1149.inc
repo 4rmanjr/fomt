@@ -3,5 +3,5 @@
 gText_1149_0000::
 	.string "Aku menantikan ini \nsetiap tahun. \p"
 gText_1149_0001::
-	.string "Jika kamu ingin ikut, \nAnda mungkin juga menang. \p"
+	.string "Jika kamu ingin ikut, \nKamu mungkin juga menang. \p"
 @ pad hex: 0000

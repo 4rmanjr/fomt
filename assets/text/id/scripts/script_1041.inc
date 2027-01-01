@@ -16,9 +16,9 @@ gText_1041_0005::
 gText_1041_0006::
 	.string "\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\n\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\n\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\p"
 gText_1041_0007::
-	.string "Angka pertama adalah \xFF&,\ndan angka kedua adalah \xFF%.\nAnda memilih \x22Lebih besar,\x22 jadi...\p"
+	.string "Angka pertama adalah \xFF&,\ndan angka kedua adalah \xFF%.\nKamu memilih \x22Lebih besar,\x22 jadi...\p"
 gText_1041_0008::
-	.string "Angka pertama adalah \xFF&,\ndan angka kedua adalah \xFF%.\nAnda memilih \x22Lebih kecil,\x22 jadi...\p"
+	.string "Angka pertama adalah \xFF&,\ndan angka kedua adalah \xFF%.\nKamu memilih \x22Lebih kecil,\x22 jadi...\p"
 gText_1041_0009::
 	.string "Benar! \p\fSekali lagi, sekarang.\p"
 gText_1041_0010::
@@ -30,9 +30,9 @@ gText_1041_0012::
 gText_1041_0013::
 	.string "Kamu hanya menang sekali.\nSampai jumpa. \p"
 gText_1041_0014::
-	.string "Wow!\nSaya tidak percaya kamu telah \nmenang lebih dari 100\p\n kali berturut-turut!\p"
+	.string "Wow!\nAku tidak percaya kamu telah \nmenang lebih dari 100\p\n kali berturut-turut!\p"
 gText_1041_0015::
-	.string "Aku terkesan!\nAnda menang \xFF%\n kali berturut-turut!\p"
+	.string "Aku terkesan!\nKamu menang \xFF%\n kali berturut-turut!\p"
 gText_1041_0016::
 	.string "Aku akan memberimu ini \nsebagai hadiah. \p"
 gText_1041_0017::

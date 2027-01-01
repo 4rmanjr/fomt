@@ -19,9 +19,9 @@ gText_0908_0007::
 gText_0908_0008::
 	.string "Tidak biasa bagimu untuk datang\nke Gereja, Ann. \nApakah ada yang salah? \p"
 gText_0908_0009::
-	.string "Bukankah kamu sudah memesan makan siang? \nSaya membawanya. \p"
+	.string "Bukankah kamu sudah memesan makan siang? \nAku membawanya. \p"
 gText_0908_0010::
-	.string "Aku benar-benar lupa! \nSaya minta maaf. \p"
+	.string "Aku benar-benar lupa! \nAku minta maaf. \p"
 gText_0908_0011::
 	.string "Ini dia. \p"
 gText_0908_0012::

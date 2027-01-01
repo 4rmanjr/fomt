@@ -3,5 +3,5 @@
 gText_1224_0000::
 	.string "Aku bertanya-tanya mengapa aku merasa sangat \nlelah...\p"
 gText_1224_0001::
-	.string "Enak sekali!\nSaya lihat tidak ada \nbahan yang tersisa. \p"
+	.string "Enak sekali!\nAku lihat tidak ada \nbahan yang tersisa. \p"
 @ pad hex: 0000

@@ -1,4 +1,4 @@
 @ rom: (script 1070) size 0x13C sha256:7cb592f4dc7bcc9d94a7db8a29610d4a160b0429f11a3a8d14115ba9734577b1
 @ CODE hex: 90000000230d21830000002300121b160000002300181800000023011b24000000230d2180000000230d2300210600000021130000002105000000211f0000002376212f000000230d212c000000230021210000002120000000230d21810000002300121b6c0000002300186e00000023011b7c000000230d2305217d000000230d2180000000230d2300210500000020000000
 gText_1070_0000::
-	.string "Jadi kamu datang juga, \n\xFF!?\p\fSaya tidak pernah melewatkan kesempatan untuk \nmakan Kue Beras! \p\fYang ada di Tahun Baru\n rasanya selalu \nlebih enak juga! \p"
+	.string "Jadi kamu datang juga, \n\xFF!?\p\fAku tidak pernah melewatkan kesempatan untuk \nmakan Kue Beras! \p\fYang ada di Tahun Baru\n rasanya selalu \nlebih enak juga! \p"

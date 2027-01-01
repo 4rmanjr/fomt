@@ -14,7 +14,7 @@ gText_1014_0004::
 gText_1014_0005::
 	.string "Hadiah yang luar biasa!\nTerima kasih banyak!\p\fYang ayahku berikan\naku hanyalah buku...!\p"
 gText_1014_0006::
-	.string "Terima kasih! \nSaya sangat bersyukur!\p"
+	.string "Terima kasih! \nAku sangat bersyukur!\p"
 gText_1014_0007::
 	.string "Maksudmu sesuatu\nbegitu bagusnya untukku?\p"
 gText_1014_0008::
@@ -46,7 +46,7 @@ gText_1014_0020::
 gText_1014_0021::
 	.string "...!\n.................................\n.................................\p"
 gText_1014_0022::
-	.string "Wah, terima kasih!\p\fAnda sendiri yang menemukan batu ini\n, bukan? Itu \nmembuatnya lebih istimewa!\p"
+	.string "Wah, terima kasih!\p\fKamu sendiri yang menemukan batu ini\n, bukan? Itu \nmembuatnya lebih istimewa!\p"
 gText_1014_0023::
 	.string "Ini benar-benar untukku?\nSerius?\p\fKakek Gray membuat \nini, bukan? \p\fAku ingin tahu apakah Gray akan pernah melakukannya?\p"
 gText_1014_0024::
@@ -212,7 +212,7 @@ gText_1014_0103::
 gText_1014_0104::
 	.string "Hai \xFF!!\nPasti kamu datang untuk \nmembaca buku, ya?\p"
 gText_1014_0105::
-	.string "Aku menyukaimu karena kamu \nsuka membaca, \xFF!. \p\fSaya suka jika lebih banyak orang\nmembaca buku aku!\p"
+	.string "Aku menyukaimu karena kamu \nsuka membaca, \xFF!. \p\fAku suka jika lebih banyak orang\nmembaca buku aku!\p"
 gText_1014_0106::
 	.string "Hai, \xFF!. \nBagaimana kabarmu hari ini?\p"
 gText_1014_0107::
@@ -236,13 +236,13 @@ gText_1014_0115::
 gText_1014_0116::
 	.string "Halo!\p"
 gText_1014_0117::
-	.string "Bukankah kota ini mengingatkan\nAnda pada sebuah desa dalam \ndongeng...?\p"
+	.string "Bukankah kota ini mengingatkan\nKamu pada sebuah desa dalam \ndongeng...?\p"
 gText_1014_0118::
 	.string "Hai.  \nBagaimana kehidupan di pertanian?\p"
 gText_1014_0119::
 	.string "Maukah kamu mengajariku tentang \nhal-hal pertanian?\p\fAku suka mempelajari hal-hal baru,\nkamu tahu!\p"
 gText_1014_0120::
-	.string "Hai, \xFF!!\nSaya senang jika orang \n datang membaca buku kami!\p"
+	.string "Hai, \xFF!!\nAku senang jika orang \n datang membaca buku kami!\p"
 gText_1014_0121::
 	.string "Aku suka bau buku.\nMenurutku baunya seperti\nbagian dalam hutan...\p\natau dongeng!\p"
 gText_1014_0122::
@@ -252,7 +252,7 @@ gText_1014_0123::
 gText_1014_0124::
 	.string "Jadi kamu datang!\nTerima kasih!\p"
 gText_1014_0125::
-	.string "Aku tidak dapat membayangkan berhenti \npekerjaan aku di sini hanya karena\nSaya menikah. \p\fSaya ingin lebih banyak orang \ndatang ke sini dan membaca buku!\p"
+	.string "Aku tidak dapat membayangkan berhenti \npekerjaan aku di sini hanya karena\nAku menikah. \p\fAku ingin lebih banyak orang \ndatang ke sini dan membaca buku!\p"
 gText_1014_0126::
 	.string "Sial-ooh....\p"
 gText_1014_0127::

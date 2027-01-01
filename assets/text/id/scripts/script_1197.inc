@@ -12,6 +12,6 @@ gText_1197_0003::
 gText_1197_0004::
 	.string "Jangan mengundang."
 gText_1197_0005::
-	.string "Terima kasih sudah bertanya!\nSaya ingin menontonnya bersama kamu.\p"
+	.string "Terima kasih sudah bertanya!\nAku ingin menontonnya bersama kamu.\p"
 gText_1197_0006::
 	.string "Halo, \xFF!. \nApakah kamu ingin menonton \nbersama? \p\fKamu sendirian kan? \p"

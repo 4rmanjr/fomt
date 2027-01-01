@@ -14,7 +14,7 @@ gText_0899_0004::
 gText_0899_0005::
 	.string "Buat Popuri bahagia saja, Kai.\p"
 gText_0899_0006::
-	.string "Aku akan melakukan yang terbaik. \nSaya berjanji. \p"
+	.string "Aku akan melakukan yang terbaik. \nAku berjanji. \p"
 gText_0899_0007::
 	.string "Hai, \xFF!!\nHari ini adalah \nhari pernikahan Popuri dan Kai!\p\fApakah kamu ingin merayakan \nbersama kami sampai pagi?\p"
 gText_0899_0008::

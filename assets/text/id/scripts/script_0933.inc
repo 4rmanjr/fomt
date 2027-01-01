@@ -19,7 +19,7 @@ gText_0933_0007::
 gText_0933_0008::
 	.string "Berbicara denganmu di puncak\ngunung membuatku\nmenyadari apa yang salah \p\ndenganku.\p"
 gText_0933_0009::
-	.string "Oh ya...\nSaya senang apa pun yang aku katakan \nbermanfaat...\p"
+	.string "Oh ya...\nAku senang apa pun yang aku katakan \nbermanfaat...\p"
 gText_0933_0010::
 	.string "Jika kamu tidak mengatakan itu,\nmaka aku mungkin sudah menyerah!\p"
 gText_0933_0011::

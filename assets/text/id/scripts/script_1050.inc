@@ -50,7 +50,7 @@ gText_1050_0022::
 gText_1050_0023::
 	.string "1+1+1+1+1-1+1=\n \n \f"
 gText_1050_0024::
-	.string "Selamat!\nAnda menjawab semua \n soal dengan benar!\p"
+	.string "Selamat!\nKamu menjawab semua \n soal dengan benar!\p"
 gText_1050_0025::
 	.string "Tapi aku sudah memberimu \na Permata Kebenaran. \nJadi, kali ini tidak ada hadiah. \p"
 gText_1050_0026::

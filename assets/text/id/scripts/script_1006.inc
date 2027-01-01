@@ -8,7 +8,7 @@ gText_1006_0001::
 gText_1006_0002::
 	.string "Hadiah, untukku?\p\fYa ampun! Sungguh \nkejutan, menerima\nhadiah dari remaja putra\p\npada usia aku! Tee-hee...\p"
 gText_1006_0003::
-	.string "Aku sangat menghargainya\nbanyak. Datanglah kapan saja,\nAnda dengar?\p"
+	.string "Aku sangat menghargainya\nbanyak. Datanglah kapan saja,\nKamu dengar?\p"
 gText_1006_0004::
 	.string "Terima kasih banyak!\nSungguh kejutan yang menyenangkan!\p"
 gText_1006_0005::
@@ -24,9 +24,9 @@ gText_1006_0009::
 gText_1006_0010::
 	.string "Hadiah yang luar biasa,\nanak muda!...\p\fBukankah Saibara pernah memberiku\nsesuatu seperti ini...?\p"
 gText_1006_0011::
-	.string "Kamu akan memberikan \nsesuatu seperti ini kepada \nwanita tua kecil seperti aku...?\p\fSaya merasa muda kembali!...\p"
+	.string "Kamu akan memberikan \nsesuatu seperti ini kepada \nwanita tua kecil seperti aku...?\p\fAku merasa muda kembali!...\p"
 gText_1006_0012::
-	.string "Parfum...\nHadiah yang luar biasa\nini, anak muda!\p\fSaya merasa muda kembali!...\p"
+	.string "Parfum...\nHadiah yang luar biasa\nini, anak muda!\p\fAku merasa muda kembali!...\p"
 gText_1006_0013::
 	.string "Mau \nresep Sandwich yang enak?\p\fApa tadi...?\nOh ya, ini dia.\p\fPertama, oleskan Mentega pada \nbeberapa Roti, lalu masukkan\nbeberapa Mentimun dan \p\fTomat. Telur rebus \nenak juga.\p\fElli mencoba banyak masakan\nbaru di Stu lho.\p"
 gText_1006_0014::

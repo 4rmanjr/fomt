@@ -21,13 +21,13 @@ gText_0795_0008::
 gText_0795_0009::
 	.string "Masih ada lagi \ndatang!\p"
 gText_0795_0010::
-	.string "Ha ha ha!! \nSaya rasa kamu juga mengundang \nbanyak yang cocok!\p"
+	.string "Ha ha ha!! \nAku rasa kamu juga mengundang \nbanyak yang cocok!\p"
 gText_0795_0011::
 	.string "Aku tidak bisa memasak untuk begitu banyak \norang sendirian, \xFF!.\p\fMaukah kamu membantu? \p"
 gText_0795_0012::
 	.string "Wah, aku capek!\p\fAku senang kamu mengundang semua\norang-orang itu untukku, tapi \ntentunya kerja keras untuk \p\nmemasak untuk mereka semua!\p"
 gText_0795_0013::
-	.string "Aku hanya ingin membantumu \n, Kai. Maaf jika\nSaya berlebihan...\p"
+	.string "Aku hanya ingin membantumu \n, Kai. Maaf jika\nAku berlebihan...\p"
 gText_0795_0014::
 	.string "Mungkin memiliki \npelanggan yang sangat sedikit adalah hal yang baik, \n!\p"
 gText_0795_0015::

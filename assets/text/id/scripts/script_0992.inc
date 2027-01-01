@@ -8,7 +8,7 @@ gText_0992_0001::
 gText_0992_0002::
 	.string "T-terima kasih banyak.\nKamu benar-benar pria yang baik.\p"
 gText_0992_0003::
-	.string "Hai terima kasih!\nSaya akan mengingatnya.\p"
+	.string "Hai terima kasih!\nAku akan mengingatnya.\p"
 gText_0992_0004::
 	.string "Hei terima kasih!\p"
 gText_0992_0005::
@@ -22,7 +22,7 @@ gText_0992_0008::
 gText_0992_0009::
 	.string "Cantik sekali.\nAku yakin ibu akan menyukainya!\p"
 gText_0992_0010::
-	.string "Aku tidak akan menggunakannya, tapi\nSaya yakin ibu akan menyukainya!\p"
+	.string "Aku tidak akan menggunakannya, tapi\nAku yakin ibu akan menyukainya!\p"
 gText_0992_0011::
 	.string "Jika kamu membawa barang seperti itu\nke mana-mana...kamu akan \nterlihat seperti Kai!...\p"
 gText_0992_0012::

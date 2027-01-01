@@ -7,9 +7,9 @@ gText_0866_0001::
 gText_0866_0002::
 	.string "Waaahh!!!...\p"
 gText_0866_0003::
-	.string "Ya ampun! \nSaya melihat \xFF*\n telah jatuh dari tempat tidur!\p"
+	.string "Ya ampun! \nAku melihat \xFF*\n telah jatuh dari tempat tidur!\p"
 gText_0866_0004::
-	.string "Jangan khawatir. \nSaya akan mengurus ini. \p"
+	.string "Jangan khawatir. \nAku akan mengurus ini. \p"
 gText_0866_0005::
 	.string "Hhhrrr...\nWaaa!!....\p"
 gText_0866_0006::
@@ -17,7 +17,7 @@ gText_0866_0006::
 gText_0866_0007::
 	.string "Bagus!\p"
 gText_0866_0008::
-	.string "Sekarang \xFF*'s\nboo-boo telah disembuhkan, \nSaya akan pergi sekarang. Sampai jumpa.\p"
+	.string "Sekarang \xFF*'s\nboo-boo telah disembuhkan, \nAku akan pergi sekarang. Sampai jumpa.\p"
 gText_0866_0009::
 	.string "Dia benar-benar bisa \nmelakukan apa saja...\p"
 @ pad hex: 0000

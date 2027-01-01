@@ -22,7 +22,7 @@ gText_1026_0008::
 gText_1026_0009::
 	.string "Apakah kakek yang membuat ini?\p\fTerima kasih. Bukan berarti aku bisa\nmelihat karyanya atau\napa pun...\p"
 gText_1026_0010::
-	.string "Itu sangat bagus! \nSaya pikir aku akan mengirimkannya ke \nibu aku. \p"
+	.string "Itu sangat bagus! \nAku pikir aku akan mengirimkannya ke \nibu aku. \p"
 gText_1026_0011::
 	.string "Ini hadiah yang bagus untuk\ngadis, bukan?\p"
 gText_1026_0012::
@@ -50,11 +50,11 @@ gText_1026_0022::
 gText_1026_0023::
 	.string "Aku tidak menyangka buku itu\nsangat menyenangkan!\p"
 gText_1026_0024::
-	.string "Tahukah kamu Mary menulis \nnovel! Itu luar biasa. \p\fSaya berharap suatu hari nanti aku bisa membuat\nsesuatu juga.\p"
+	.string "Tahukah kamu Mary menulis \nnovel! Itu luar biasa. \p\fAku berharap suatu hari nanti aku bisa membuat\nsesuatu juga.\p"
 gText_1026_0025::
 	.string "Bekerja keras, begitu. \p"
 gText_1026_0026::
-	.string "Akhir-akhir ini aku menjadi \nlebih baik dengan kakek. \p\fSaya semakin menikmati bekerja sebagai \npandai besi.\p"
+	.string "Akhir-akhir ini aku menjadi \nlebih baik dengan kakek. \p\fAku semakin menikmati bekerja sebagai \npandai besi.\p"
 gText_1026_0027::
 	.string "Mary berbeda dari \ngadis lain. \p\fAku ingin dia menyukaiku!\p"
 gText_1026_0028::

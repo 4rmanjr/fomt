@@ -16,7 +16,7 @@ gText_1000_0005::
 gText_1000_0006::
 	.string "Hari ini ulang tahunku, kawan!\nTerima kasih!\p"
 gText_1000_0007::
-	.string "Astaga!! \nSaya sangat senang, kawan!\nTerima kasih!\p"
+	.string "Astaga!! \nAku sangat senang, kawan!\nTerima kasih!\p"
 gText_1000_0008::
 	.string "Terima kasih!\nIni bagus, kawan!\p"
 gText_1000_0009::
@@ -38,13 +38,13 @@ gText_1000_0016::
 gText_1000_0017::
 	.string "Aku mendengar rumor bahwa ada\nada teman kita di\nLembah Terlupakan, kawan?\p"
 gText_1000_0018::
-	.string "Musim semi adalah musimnya\nPesta Teh, budum.\nSaya tidak sabar!\p"
+	.string "Musim semi adalah musimnya\nPesta Teh, budum.\nAku tidak sabar!\p"
 gText_1000_0019::
 	.string "Musim semi adalah musim untuk\nPesta Teh. Kami suka \nmengundang teman-teman kami.\p"
 gText_1000_0020::
 	.string "Musim semi adalah musimnya\nPesta Teh, kawan.\nApakah kamu menantikan\p\nke sana?\p"
 gText_1000_0021::
-	.string "Musim semi adalah musimnya\nPesta Teh, budum.\nSaya menantikan \p\nmendatangimu di sana!\p"
+	.string "Musim semi adalah musimnya\nPesta Teh, budum.\nAku menantikan \p\nmendatangimu di sana!\p"
 gText_1000_0022::
 	.string "............................\p"
 gText_1000_0023::
@@ -100,7 +100,7 @@ gText_1000_0047::
 gText_1000_0048::
 	.string "1 minggu"
 gText_1000_0049::
-	.string "Mengerti.\nSaya akan menyiram selama 1 hari, budum.\p"
+	.string "Mengerti.\nAku akan menyiram selama 1 hari, budum.\p"
 gText_1000_0050::
 	.string "Mengerti. Aku akan menyiram selama\n3 hari, budum.\p"
 gText_1000_0051::
@@ -108,11 +108,11 @@ gText_1000_0051::
 gText_1000_0052::
 	.string "Berapa hari kamu\ningin aku panen \nuntuk, budum?\p"
 gText_1000_0053::
-	.string "Mengerti.\nSaya akan panen selama \n1 hari, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n1 hari, budum.\p"
 gText_1000_0054::
-	.string "Mengerti.\nSaya akan panen selama \n3 hari, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n3 hari, budum.\p"
 gText_1000_0055::
-	.string "Mengerti.\nSaya akan panen selama \n1 minggu, budum.\p"
+	.string "Mengerti.\nAku akan panen selama \n1 minggu, budum.\p"
 gText_1000_0056::
 	.string "Berapa lama kamu\ningin aku menjaga \nhewan, budum?\p"
 gText_1000_0057::

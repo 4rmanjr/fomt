@@ -5,7 +5,7 @@ gText_0742_0000::
 gText_0742_0001::
 	.string "Basil juga seharusnya datang\nhari ini. \p"
 gText_0742_0002::
-	.string "Selamat datang, Kemangi. \p"
+	.string "Selamat datang, Basil. \p"
 gText_0742_0003::
 	.string "Terima kasih telah membantu \nsaya, Ellen. \p"
 gText_0742_0004::
@@ -17,13 +17,13 @@ gText_0742_0006::
 gText_0742_0007::
 	.string "Aku siap, Ellen. \p"
 gText_0742_0008::
-	.string "Ketika aku masih muda, sebelum \nkalian berdua lahir...\p\fSaya mendengar seseorang berbicara tentang \nbunga putih indah yang\nmekar di malam musim panas.\p"
+	.string "Ketika aku masih muda, sebelum \nkalian berdua lahir...\p\fAku mendengar seseorang berbicara tentang \nbunga putih indah yang\nmekar di malam musim panas.\p"
 gText_0742_0009::
 	.string "Bunga itu disebut \nBunga Putih, dan \ntidak ada seorang pun yang masih hidup\p\nyang pernah melihatnya. \p"
 gText_0742_0010::
 	.string "Bunga Putih ya?\nAku ingin sekali menemukannya...\p"
 gText_0742_0011::
-	.string "Jika kamu menemukannya, \n\xFF!, maukah kamu \nmembawakannya ke Ellen untukku? \p\fSaya akan mencoba mencarinya \n juga. \p"
+	.string "Jika kamu menemukannya, \n\xFF!, maukah kamu \nmembawakannya ke Ellen untukku? \p\fAku akan mencoba mencarinya \n juga. \p"
 gText_0742_0012::
 	.string "Aku akan meneliti \nlebih lanjut di rumah. \p"
 @ pad hex: 000000

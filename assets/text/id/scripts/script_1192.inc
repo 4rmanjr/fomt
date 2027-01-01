@@ -19,7 +19,7 @@ gText_1192_0007::
 gText_1192_0008::
 	.string "Itu menyenangkan! \nSekarang aku bisa kembali bekerja \nbesok semuanya segar! \p"
 gText_1192_0009::
-	.string "Hanya setahun sekali \nlangit menjadi begitu cerah dan \nkeras...\p\fSaya selalu bertanya-tanya apa yang menurut \nikan sedang terjadi!\p"
+	.string "Hanya setahun sekali \nlangit menjadi begitu cerah dan \nkeras...\p\fAku selalu bertanya-tanya apa yang menurut \nikan sedang terjadi!\p"
 gText_1192_0010::
 	.string "Leherku sakit karena \nterlalu sering melihat ke atas! \nWaktunya pulang. \p"
 @ pad hex: 0000

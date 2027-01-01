@@ -50,7 +50,7 @@ gText_0739_0022::
 gText_0739_0023::
 	.string "Aku butuh Truffle, bukan \nJamur biasa!\p\fBawakan aku secepatnya!\p"
 gText_0739_0024::
-	.string "Aku memerlukan Apple AEPFE, \nbukan yang biasa!\p\fBawakan aku secepatnya!\p"
+	.string "Aku memerlukan AEPFE Apple, \nbukan yang biasa!\p\fBawakan aku secepatnya!\p"
 gText_0739_0025::
 	.string "Kelihatannya enak, tapi aku \nmembutuhkan AEPFE Apple, bukan \nbiasa! \p\fBawakan satu untukku secepatnya!\p"
 gText_0739_0026::

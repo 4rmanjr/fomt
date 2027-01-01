@@ -9,4 +9,4 @@ gText_1066_0002::
 gText_1066_0003::
 	.string "Sekarang itu bagus! \nAku hanya berharap bisa\nmembawa pulang!...\p"
 gText_1066_0004::
-	.string "Sekarang itu bagus! \nSaya tidak sabar untuk makan\nlagi di rumah! \p"
+	.string "Sekarang itu bagus! \nAku tidak sabar untuk makan\nlagi di rumah! \p"

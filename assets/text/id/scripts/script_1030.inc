@@ -20,7 +20,7 @@ gText_1030_0007::
 gText_1030_0008::
 	.string "Rubah bisa berbahaya, \n lho. Lebih baik atur \nyang itu gratis. \p"
 gText_1030_0009::
-	.string "Perhiasan yang sangat bagus. \nSaya pikir aku akan memberikannya kepada May\nketika dia bertambah dewasa.\p"
+	.string "Perhiasan yang sangat bagus. \nAku pikir aku akan memberikannya kepada May\nketika dia bertambah dewasa.\p"
 gText_1030_0010::
 	.string "Aku akan memberikan ini pada May saat \ndia bertambah besar. Terima kasih!\p"
 gText_1030_0011::
@@ -66,7 +66,7 @@ gText_1030_0030::
 gText_1030_0031::
 	.string "Aku penasaran bagaimana nasib Saibara dan \nEllen. Kita semua \nharus lebih sering bertemu.\p"
 gText_1030_0032::
-	.string "Dapatkan banyak teman di sini, \n\xFF!. \nAnda tidak akan menyesalinya.\p"
+	.string "Dapatkan banyak teman di sini, \n\xFF!. \nKamu tidak akan menyesalinya.\p"
 gText_1030_0033::
 	.string "Apakah kamu ingin berendam\ndi Pemandian Air Panas juga?\p"
 gText_1030_0034::

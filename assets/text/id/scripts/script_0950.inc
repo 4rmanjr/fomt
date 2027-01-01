@@ -13,7 +13,7 @@ gText_0950_0004::
 gText_0950_0005::
 	.string "Tapi...\p"
 gText_0950_0006::
-	.string "Jangan khawatirkan aku. \nSaya tahu cara menjaga \ndiri aku sendiri. \p\f Selain itu, aku punya kamu bersamaku.\p"
+	.string "Jangan khawatirkan aku. \nAku tahu cara menjaga \ndiri aku sendiri. \p\f Selain itu, aku punya kamu bersamaku.\p"
 gText_0950_0007::
 	.string "Jika kamu berkata demikian, Dokter.\nJangan berlebihan! \p"
 gText_0950_0008::

@@ -17,7 +17,7 @@ gText_0794_0006::
 gText_0794_0007::
 	.string "Maafkan aku...\nKamu benar, Ann. \p\fAku tidak bermaksud menyakiti\nperasaanmu. \p\fAku benar-benar menyukaimu hanya \napa adanya!\p"
 gText_0794_0008::
-	.string "...Aku juga minta maaf. \nSaya tidak bermaksud \nbegitu marah.\p"
+	.string "...Aku juga minta maaf. \nAku tidak bermaksud \nbegitu marah.\p"
 gText_0794_0009::
 	.string "Dan...Aku bahkan akan mencoba bersikap \nsedikit lebih seperti gadis \nuntukmu. Sesekali...\p"
 gText_0794_0010::

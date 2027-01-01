@@ -14,13 +14,13 @@ gText_1063_0004::
 gText_1063_0005::
 	.string "Namun, kamu tidak boleh membuang \nBatu di ladangmu.\p\fKamu harus membawanya ke\ntepi air. \p"
 gText_1063_0006::
-	.string "Kamu tidak dapat mengangkat Batu yang besar atau\nbesar. \p\fAnda harus meningkatkan \nPalu kamu di \nPandai Besi untuk menghancurkannya.\p"
+	.string "Kamu tidak dapat mengangkat Batu yang besar atau\nbesar. \p\fKamu harus meningkatkan \nPalu kamu di \nPandai Besi untuk menghancurkannya.\p"
 gText_1063_0007::
-	.string "Tahan Tombol B untuk \nmengisi daya Palu kamu, lalu \nmelepaskannya. \p\nAnda tidak dapat mengisi daya \nHammer sampai kamu meningkatkan \nit. \p"
+	.string "Tahan Tombol B untuk \nmengisi daya Palu kamu, lalu \nmelepaskannya. \p\nKamu tidak dapat mengisi daya \nHammer sampai kamu meningkatkan \nit. \p"
 gText_1063_0008::
 	.string "Gunakan Kapakmu untuk membersihkan \nCabang, atau ambil \ndan buang. \p"
 gText_1063_0009::
-	.string "Kamu tidak dapat membuang \nCabang di ladang kamu. \nAnda harus membawanya ke \p\ntepi air. \p"
+	.string "Kamu tidak dapat membuang \nCabang di ladang kamu. \nKamu harus membawanya ke \p\ntepi air. \p"
 gText_1063_0010::
 	.string "Kamu tidak dapat mengangkat Tunggul. \nKamu harus memotongnya dengan\nKapakmu setelah \p\npandai besi meningkatkannya.\p"
 gText_1063_0011::

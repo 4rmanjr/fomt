@@ -8,7 +8,7 @@ gText_0994_0001::
 gText_0994_0002::
 	.string "Oh...Terima kasih banyak!\nSuamiku biasa\nmembawakanku ini...\p"
 gText_0994_0003::
-	.string "Terima kasih!\p\fSaya berharap Rick tahu apa yang \nsuka juga...\p"
+	.string "Terima kasih!\p\fAku berharap Rick tahu apa yang \nsuka juga...\p"
 gText_0994_0004::
 	.string "Terima kasih!\p"
 gText_0994_0005::

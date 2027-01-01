@@ -11,7 +11,7 @@ gText_0764_0003::
 gText_0764_0004::
 	.string "Halo, Karen. \nKami jarang bertemu\nsini. \p"
 gText_0764_0005::
-	.string "Lagipula aku sedang berada di pantai,\ndan ingin mengunjungi\ntoko barumu. \p\fSaya pernah mendengar rumor tentang hal itu. \p"
+	.string "Lagipula aku sedang berada di pantai,\ndan ingin mengunjungi\ntoko barumu. \p\fAku pernah mendengar rumor tentang hal itu. \p"
 gText_0764_0006::
 	.string "Sungguh indah...!!\p"
 gText_0764_0007::
@@ -37,7 +37,7 @@ gText_0764_0016::
 gText_0764_0017::
 	.string "Seleramu bagus!\nSaat ini adalah waktu emas \nwaktu layanan,\p\njadi kamu bisa membawa pulang \napa saja secara gratis.\p"
 gText_0764_0018::
-	.string "Benar-benar?! Wah, terima kasih!\nSaya ambil ini.\p"
+	.string "Benar-benar?! Wah, terima kasih!\nAku ambil ini.\p"
 gText_0764_0019::
 	.string "Baru saja kembali, oke?\p"
 gText_0764_0020::
@@ -45,5 +45,5 @@ gText_0764_0020::
 gText_0764_0021::
 	.string "Waktu pelayanan emas, ya? \nApa yang harus aku ambil...?\p"
 gText_0764_0022::
-	.string "Waktu layanan emas telah berakhir!\nAnda menginginkan sesuatu, kamu \nharus membayar!\p"
+	.string "Waktu layanan emas telah berakhir!\nKamu menginginkan sesuatu, kamu \nharus membayar!\p"
 @ pad hex: 00

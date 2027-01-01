@@ -13,7 +13,7 @@ gText_0714_0004::
 gText_0714_0005::
 	.string "Halo. \p"
 gText_0714_0006::
-	.string "Kamu bilang tidak biasa bagiku\nberada di tempat Kai? \p\fSaya kira begitu, tapi dia \nmengundang aku. \p"
+	.string "Kamu bilang tidak biasa bagiku\nberada di tempat Kai? \p\fAku kira begitu, tapi dia \nmengundang aku. \p"
 gText_0714_0007::
 	.string "Gray adalah satu-satunya orang \ndi sekitar sini yang mengetahui \nmakanan di kota ini rasanya \p\nseperti apa. \p\fJadi, aku menghargai pendapatnya. \p"
 gText_0714_0008::

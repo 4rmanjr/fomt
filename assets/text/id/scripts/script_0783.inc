@@ -17,5 +17,5 @@ gText_0783_0006::
 gText_0783_0007::
 	.string "Sekali lagi terima kasih untuk \nsemuanya. \p"
 gText_0783_0008::
-	.string "Kembalilah kapan saja \nAnda mau!\p"
+	.string "Kembalilah kapan saja \nKamu mau!\p"
 @ pad hex: 0000

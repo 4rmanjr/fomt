@@ -50,7 +50,7 @@ gText_0996_0022::
 gText_0996_0023::
 	.string "Duke dan Manna memperlakukanku\npraktis seperti anak mereka\nsendiri!\p"
 gText_0996_0024::
-	.string "Tapi...Manna selalu meminta\nsaya untuk bertemu putri mereka.\nSaya heran kenapa...\p"
+	.string "Tapi...Manna selalu meminta\nsaya untuk bertemu putri mereka.\nAku heran kenapa...\p"
 gText_0996_0025::
 	.string "Ann selalu melakukan \npengiriman. Dia menyenangkan untuk \ndiajak bicara!\p"
 gText_0996_0026::
@@ -58,7 +58,7 @@ gText_0996_0026::
 gText_0996_0027::
 	.string "Aku sangat senang dengan\npekerjaan di Aja Winery!\p"
 gText_0996_0028::
-	.string "Semua orang terus bertanya apakah\nSaya akan berada di sana \nsecara permanen...\p"
+	.string "Semua orang terus bertanya apakah\nAku akan berada di sana \nsecara permanen...\p"
 gText_0996_0029::
 	.string "Hai, \xFF!!\nApa kabarmu?\p"
 gText_0996_0030::
@@ -104,7 +104,7 @@ gText_0996_0049::
 gText_0996_0050::
 	.string "Aku belum menemukan pekerjaan,\njadi aku memutuskan untuk pergi.\p\fTerima kasih atas segalanya. \p"
 gText_0996_0051::
-	.string "Apakah ini benar-benar yang \nSaya inginkan...?\p"
+	.string "Apakah ini benar-benar yang \nAku inginkan...?\p"
 gText_0996_0052::
 	.string "Hei! Bukankah ruang bawah tanahnya\nenak dan sejuk?\p\fPantas saja anggurnya jadi\nrasanya enak sekali!\p"
 gText_0996_0053::

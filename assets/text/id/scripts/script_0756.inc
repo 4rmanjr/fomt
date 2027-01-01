@@ -7,7 +7,7 @@ gText_0756_0001::
 gText_0756_0002::
 	.string "Ini tentang Aja.\p"
 gText_0756_0003::
-	.string "Putrimu? \nSaya belum pernah melihatnya. \p"
+	.string "Putrimu? \nAku belum pernah melihatnya. \p"
 gText_0756_0004::
 	.string "Dia berkelahi dengan Duke, \nlalu lari dari rumah. \p"
 gText_0756_0005::
@@ -21,7 +21,7 @@ gText_0756_0008::
 gText_0756_0009::
 	.string "Aku punya ide. Aku akan mencoba \nmeyakinkan Aja untuk datang\nkembali ke rumah.\p\fTerkadang hal-hal ini berhasil\nlebih baik jika bukan \norang tua yang berbicara. \p"
 gText_0756_0010::
-	.string "Itu ide yang bagus. \nSaya pikir kita akan mengantarnya\nlebih jauh jika kita mencoba\p\nmeyakinkannya sendiri. \p"
+	.string "Itu ide yang bagus. \nAku pikir kita akan mengantarnya\nlebih jauh jika kita mencoba\p\nmeyakinkannya sendiri. \p"
 gText_0756_0011::
 	.string "Terima kasih, Sasha dan Anna. \nAku senang bisa melepaskan ini dari \n dadaku. \p\nTeman memang \npenting ya. \p"
 gText_0756_0012::

@@ -11,7 +11,7 @@ gText_0929_0003::
 gText_0929_0004::
 	.string "Kamu baik sekali mengatakan \nitu.\p"
 gText_0929_0005::
-	.string "Aku sedang menulis novel,\nsebenarnya. Apakah kamu ingin\nmembacanya?\p\fSaya ingin mendengar \npendapat kamu. \p"
+	.string "Aku sedang menulis novel,\nsebenarnya. Apakah kamu ingin\nmembacanya?\p\fAku ingin mendengar \npendapat kamu. \p"
 gText_0929_0006::
 	.string "Kamu sedang menulis buku? \nLuar biasa! \p"
 gText_0929_0007::

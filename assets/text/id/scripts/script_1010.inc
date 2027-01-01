@@ -6,7 +6,7 @@ gText_1010_0000::
 gText_1010_0001::
 	.string "Wow, sudah bertahun-tahun sejak \nsiapa pun kecuali Ann memberiku\nhadiah ulang tahun!\p"
 gText_1010_0002::
-	.string "Terima kasih banyak.\nSaya bersungguh-sungguh!\p"
+	.string "Terima kasih banyak.\nAku bersungguh-sungguh!\p"
 gText_1010_0003::
 	.string "Kamu orang yang baik, \nkamu tahu itu?\p"
 gText_1010_0004::
@@ -26,7 +26,7 @@ gText_1010_0010::
 gText_1010_0011::
 	.string "Parfum ya?\nBukankah aku sudah memberikan yang sama\nkepada Ann bertahun-tahun yang lalu...?\p\fYah, aku akan memberikan ini \nkepadanya. Terima kasih.\p"
 gText_1010_0012::
-	.string "Sebagai ucapan terima kasih, aku akan memberi tahu\nresep Fondue Keju\nSaya yang terkenal. Pernahkah kamu\p\nmendengarnya?\p\fJangan lupakan ini sekarang.\p\fBahan satu-satunya adalah \nKeju. Gunakan Pisau untuk \nmemotongnya menjadi potongan-potongan kecil.\p\fYang kamu butuhkan hanyalah Panci!\nJika kamu ingin membuatnya\nlebih baik lagi, coba tambahkan\p\nGaram atau Anggur. \p\fAnda akan menyukainya!\p"
+	.string "Sebagai ucapan terima kasih, aku akan memberi tahu\nresep Fondue Keju\nAku yang terkenal. Pernahkah kamu\p\nmendengarnya?\p\fJangan lupakan ini sekarang.\p\fBahan satu-satunya adalah \nKeju. Gunakan Pisau untuk \nmemotongnya menjadi potongan-potongan kecil.\p\fYang kamu butuhkan hanyalah Panci!\nJika kamu ingin membuatnya\nlebih baik lagi, coba tambahkan\p\nGaram atau Anggur. \p\fKamu akan menyukainya!\p"
 gText_1010_0013::
 	.string "Kamu memerlukan \nFeather Biru ini untuk melamar, jadi jagalah\nbaik-baik. \p\nSemoga berhasil!\p"
 gText_1010_0014::
@@ -34,7 +34,7 @@ gText_1010_0014::
 gText_1010_0015::
 	.string "Selamat datang! Oh, itu kamu,\n\xFF!.\p"
 gText_1010_0016::
-	.string "Bagaimana \xFF*?\nSaya akan memberinya banyak \nhadiah untuk \p\nulang tahun berikutnya!\p"
+	.string "Bagaimana \xFF*?\nAku akan memberinya banyak \nhadiah untuk \p\nulang tahun berikutnya!\p"
 gText_1010_0017::
 	.string "Bagaimana kabar Ann?\p"
 gText_1010_0018::
@@ -58,11 +58,11 @@ gText_1010_0026::
 gText_1010_0027::
 	.string "Apakah kamu datang untuk \nistirahat, \xFF!?\p"
 gText_1010_0028::
-	.string "Aku tidak pernah mendapat kesempatan untuk\nliburan! \nDisertai pekerjaan,\p\nSaya kira...\p"
+	.string "Aku tidak pernah mendapat kesempatan untuk\nliburan! \nDisertai pekerjaan,\p\nAku kira...\p"
 gText_1010_0029::
 	.string "Ini saat yang aneh...\p"
 gText_1010_0030::
-	.string "Datanglah saat kami buka!\nSaya hendak tidur.\p"
+	.string "Datanglah saat kami buka!\nAku hendak tidur.\p"
 gText_1010_0031::
 	.string "Saat ini aku sedang memasak.\nHati-hati terhadap nyala api!\p"
 gText_1010_0032::

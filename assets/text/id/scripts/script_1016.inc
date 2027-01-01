@@ -8,7 +8,7 @@ gText_1016_0001::
 gText_1016_0002::
 	.string "Kamu orang yang sangat baik\n, memberikan hadiah\n yang sangat bagus kepada orang sepertiku.\p"
 gText_1016_0003::
-	.string "Terima kasih.\nSaya suka ini.\nIngin membeli sesuatu?\p"
+	.string "Terima kasih.\nAku suka ini.\nIngin membeli sesuatu?\p"
 gText_1016_0004::
 	.string "Terima kasih.\nIngin membeli sesuatu?\p"
 gText_1016_0005::
@@ -16,7 +16,7 @@ gText_1016_0005::
 gText_1016_0006::
 	.string "Apakah kamu mencoba membuat\naku marah padamu?\nItu tidak baik!\p"
 gText_1016_0007::
-	.string "Apakah kamu suka binatang?\nSaya punya beberapa hewan bagus untuk\njual! Harga rahasia hanya untuk\p\nAnda. Bug langka juga!\p"
+	.string "Apakah kamu suka binatang?\nAku punya beberapa hewan bagus untuk\njual! Harga rahasia hanya untuk\p\nAnda. Bug langka juga!\p"
 gText_1016_0008::
 	.string "Maaf, tapi aku tidak bisa\nmenjual ini kepada siapa pun! \nCoba berikan kepada orang lain \nlainnya, oke?\p"
 gText_1016_0009::
