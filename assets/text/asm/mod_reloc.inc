@@ -54,3 +54,33 @@ gScriptReloc0021:
 	.global gScriptReloc0022
 gScriptReloc0022:
 	.incbin "build-mod/assets/script_0022.bin"
+	.global gScriptReloc0023
+gScriptReloc0023:
+	.incbin "build-mod/assets/script_0023.bin"
+	.global gScriptReloc0024
+gScriptReloc0024:
+	.incbin "build-mod/assets/script_0024.bin"
+	.global gScriptReloc0025
+gScriptReloc0025:
+	.incbin "build-mod/assets/script_0025.bin"
+	.global gScriptReloc0026
+gScriptReloc0026:
+	.incbin "build-mod/assets/script_0026.bin"
+	.global gScriptReloc0027
+gScriptReloc0027:
+	.incbin "build-mod/assets/script_0027.bin"
+	.global gScriptReloc0028
+gScriptReloc0028:
+	.incbin "build-mod/assets/script_0028.bin"
+	.global gScriptReloc0029
+gScriptReloc0029:
+	.incbin "build-mod/assets/script_0029.bin"
+	.global gScriptReloc0030
+gScriptReloc0030:
+	.incbin "build-mod/assets/script_0030.bin"
+	.global gScriptReloc0031
+gScriptReloc0031:
+	.incbin "build-mod/assets/script_0031.bin"
+	.global gScriptReloc0032
+gScriptReloc0032:
+	.incbin "build-mod/assets/script_0032.bin"

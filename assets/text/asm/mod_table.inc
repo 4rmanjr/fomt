@@ -23,16 +23,16 @@
 		.word gScriptReloc0020
 		.word gScriptReloc0021
 		.word gScriptReloc0022
-		.word gScript0023
-		.word gScript0024
-		.word gScript0025
-		.word gScript0026
-		.word gScript0027
-		.word gScript0028
-		.word gScript0029
-		.word gScript0030
-		.word gScript0031
-		.word gScript0032
+		.word gScriptReloc0023
+		.word gScriptReloc0024
+		.word gScriptReloc0025
+		.word gScriptReloc0026
+		.word gScriptReloc0027
+		.word gScriptReloc0028
+		.word gScriptReloc0029
+		.word gScriptReloc0030
+		.word gScriptReloc0031
+		.word gScriptReloc0032
 		.word gScript0033
 		.word gScript0034
 		.word gScript0035
