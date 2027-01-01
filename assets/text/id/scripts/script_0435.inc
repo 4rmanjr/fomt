@@ -1,0 +1,5 @@
+@ rom: (script 435) size 0x4E sha256:19817a0d29d65fe0b23bf49ffd63435d3b4f6b605ed47604da4d2a4120fd7599
+@ CODE hex: 14000000211f000000230021230000002120000000200000
+gText_0435_0000::
+	.string "Peralatan Memasak\p"
+@ pad hex: 0000

@@ -1,0 +1,5 @@
+@ rom: (script 96) size 0x43 sha256:7f9caa07b2d0fa274e0215eee7ddc22a48fc7f8795f6f2d620a6f8a2f9fb2c4f
+@ CODE hex: 14000000211f000000230021230000002120000000200000
+gText_0096_0000::
+	.string "Alat\p"
+@ pad hex: 00

@@ -1,0 +1,5 @@
+@ rom: (script 501) size 0x63 sha256:50a510763e5c6cb6194fe2947c39328ab23bdd6b60e1233fd4ca087c6e916ed3
+@ CODE hex: 14000000211f000000230021230000002120000000200000
+gText_0501_0000::
+	.string "Doug's Place\nJam Bar: 8:00 - 21:00\p"
+@ pad hex: 00

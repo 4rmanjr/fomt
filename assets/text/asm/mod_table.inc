@@ -63,31 +63,31 @@
 		.word gScriptReloc0060
 		.word gScriptReloc0061
 		.word gScriptReloc0062
-		.word gScript0063
-		.word gScript0064
-		.word gScript0065
-		.word gScript0066
-		.word gScript0067
-		.word gScript0068
-		.word gScript0069
+		.word gScriptReloc0063
+		.word gScriptReloc0064
+		.word gScriptReloc0065
+		.word gScriptReloc0066
+		.word gScriptReloc0067
+		.word gScriptReloc0068
+		.word gScriptReloc0069
 		.word gScript0070
-		.word gScript0071
-		.word gScript0072
-		.word gScript0073
-		.word gScript0074
-		.word gScript0075
-		.word gScript0076
-		.word gScript0077
-		.word gScript0078
-		.word gScript0079
+		.word gScriptReloc0071
+		.word gScriptReloc0072
+		.word gScriptReloc0073
+		.word gScriptReloc0074
+		.word gScriptReloc0075
+		.word gScriptReloc0076
+		.word gScriptReloc0077
+		.word gScriptReloc0078
+		.word gScriptReloc0079
 		.word gScript0080
 		.word gScript0081
 		.word gScript0082
 		.word gScript0083
 		.word gScript0084
-		.word gScript0085
+		.word gScriptReloc0085
 		.word gScript0086
-		.word gScript0087
+		.word gScriptReloc0087
 		.word gScript0088
 		.word gScript0089
 		.word gScript0090
@@ -95,217 +95,217 @@
 		.word gScript0092
 		.word gScript0093
 		.word gScript0094
-		.word gScript0095
-		.word gScript0096
+		.word gScriptReloc0095
+		.word gScriptReloc0096
 		.word gScript0097
-		.word gScript0098
-		.word gScript0099
-		.word gScript0100
-		.word gScript0101
-		.word gScript0102
-		.word gScript0103
-		.word gScript0104
+		.word gScriptReloc0098
+		.word gScriptReloc0099
+		.word gScriptReloc0100
+		.word gScriptReloc0101
+		.word gScriptReloc0102
+		.word gScriptReloc0103
+		.word gScriptReloc0104
 		.word gScript0105
-		.word gScript0106
-		.word gScript0107
+		.word gScriptReloc0106
+		.word gScriptReloc0107
 		.word gScript0108
 		.word gScript0109
-		.word gScript0110
+		.word gScriptReloc0110
 		.word gScript0111
 		.word gScript0112
 		.word gScript0113
 		.word gScript0114
 		.word gScript0115
 		.word gScript0116
-		.word gScript0117
-		.word gScript0118
-		.word gScript0119
+		.word gScriptReloc0117
+		.word gScriptReloc0118
+		.word gScriptReloc0119
 		.word gScript0120
-		.word gScript0121
+		.word gScriptReloc0121
 		.word gScript0122
-		.word gScript0123
+		.word gScriptReloc0123
 		.word gScript0124
-		.word gScript0125
-		.word gScript0126
-		.word gScript0127
+		.word gScriptReloc0125
+		.word gScriptReloc0126
+		.word gScriptReloc0127
 		.word gScript0128
-		.word gScript0129
-		.word gScript0130
-		.word gScript0131
-		.word gScript0132
+		.word gScriptReloc0129
+		.word gScriptReloc0130
+		.word gScriptReloc0131
+		.word gScriptReloc0132
 		.word gScript0133
 		.word gScript0134
-		.word gScript0135
+		.word gScriptReloc0135
 		.word gScript0136
 		.word gScript0137
 		.word gScript0138
-		.word gScript0139
+		.word gScriptReloc0139
 		.word gScript0140
 		.word gScript0141
 		.word gScript0142
-		.word gScript0143
-		.word gScript0144
+		.word gScriptReloc0143
+		.word gScriptReloc0144
 		.word gScript0145
-		.word gScript0146
-		.word gScript0147
-		.word gScript0148
-		.word gScript0149
-		.word gScript0150
-		.word gScript0151
-		.word gScript0152
+		.word gScriptReloc0146
+		.word gScriptReloc0147
+		.word gScriptReloc0148
+		.word gScriptReloc0149
+		.word gScriptReloc0150
+		.word gScriptReloc0151
+		.word gScriptReloc0152
 		.word gScript0153
-		.word gScript0154
-		.word gScript0155
-		.word gScript0156
-		.word gScript0157
-		.word gScript0158
-		.word gScript0159
-		.word gScript0160
-		.word gScript0161
-		.word gScript0162
-		.word gScript0163
-		.word gScript0164
+		.word gScriptReloc0154
+		.word gScriptReloc0155
+		.word gScriptReloc0156
+		.word gScriptReloc0157
+		.word gScriptReloc0158
+		.word gScriptReloc0159
+		.word gScriptReloc0160
+		.word gScriptReloc0161
+		.word gScriptReloc0162
+		.word gScriptReloc0163
+		.word gScriptReloc0164
 		.word gScript0165
-		.word gScript0166
-		.word gScript0167
-		.word gScript0168
-		.word gScript0169
-		.word gScript0170
-		.word gScript0171
-		.word gScript0172
+		.word gScriptReloc0166
+		.word gScriptReloc0167
+		.word gScriptReloc0168
+		.word gScriptReloc0169
+		.word gScriptReloc0170
+		.word gScriptReloc0171
+		.word gScriptReloc0172
 		.word gScript0173
-		.word gScript0174
+		.word gScriptReloc0174
 		.word gScript0175
 		.word gScript0176
 		.word gScript0177
 		.word gScript0178
 		.word gScript0179
-		.word gScript0180
-		.word gScript0181
+		.word gScriptReloc0180
+		.word gScriptReloc0181
 		.word gScript0182
-		.word gScript0183
-		.word gScript0184
-		.word gScript0185
-		.word gScript0186
+		.word gScriptReloc0183
+		.word gScriptReloc0184
+		.word gScriptReloc0185
+		.word gScriptReloc0186
 		.word gScript0187
 		.word gScript0188
-		.word gScript0189
-		.word gScript0190
-		.word gScript0191
+		.word gScriptReloc0189
+		.word gScriptReloc0190
+		.word gScriptReloc0191
 		.word gScript0192
 		.word gScript0193
-		.word gScript0194
-		.word gScript0195
-		.word gScript0196
-		.word gScript0197
-		.word gScript0198
-		.word gScript0199
+		.word gScriptReloc0194
+		.word gScriptReloc0195
+		.word gScriptReloc0196
+		.word gScriptReloc0197
+		.word gScriptReloc0198
+		.word gScriptReloc0199
 		.word gScript0200
 		.word gScript0201
-		.word gScript0202
-		.word gScript0203
-		.word gScript0204
+		.word gScriptReloc0202
+		.word gScriptReloc0203
+		.word gScriptReloc0204
 		.word gScript0205
 		.word gScript0206
-		.word gScript0207
+		.word gScriptReloc0207
 		.word gScript0208
-		.word gScript0209
-		.word gScript0210
-		.word gScript0211
-		.word gScript0212
-		.word gScript0213
-		.word gScript0214
-		.word gScript0215
-		.word gScript0216
-		.word gScript0217
-		.word gScript0218
-		.word gScript0219
-		.word gScript0220
-		.word gScript0221
+		.word gScriptReloc0209
+		.word gScriptReloc0210
+		.word gScriptReloc0211
+		.word gScriptReloc0212
+		.word gScriptReloc0213
+		.word gScriptReloc0214
+		.word gScriptReloc0215
+		.word gScriptReloc0216
+		.word gScriptReloc0217
+		.word gScriptReloc0218
+		.word gScriptReloc0219
+		.word gScriptReloc0220
+		.word gScriptReloc0221
 		.word gScript0222
-		.word gScript0223
-		.word gScript0224
-		.word gScript0225
+		.word gScriptReloc0223
+		.word gScriptReloc0224
+		.word gScriptReloc0225
 		.word gScript0226
 		.word gScript0227
-		.word gScript0228
-		.word gScript0229
-		.word gScript0230
-		.word gScript0231
-		.word gScript0232
+		.word gScriptReloc0228
+		.word gScriptReloc0229
+		.word gScriptReloc0230
+		.word gScriptReloc0231
+		.word gScriptReloc0232
 		.word gScript0233
-		.word gScript0234
-		.word gScript0235
-		.word gScript0236
-		.word gScript0237
+		.word gScriptReloc0234
+		.word gScriptReloc0235
+		.word gScriptReloc0236
+		.word gScriptReloc0237
 		.word gScript0238
 		.word gScript0239
 		.word gScript0240
-		.word gScript0241
-		.word gScript0242
+		.word gScriptReloc0241
+		.word gScriptReloc0242
 		.word gScript0243
 		.word gScript0244
 		.word gScript0245
-		.word gScript0246
-		.word gScript0247
+		.word gScriptReloc0246
+		.word gScriptReloc0247
 		.word gScript0248
-		.word gScript0249
+		.word gScriptReloc0249
 		.word gScript0250
 		.word gScript0251
 		.word gScript0252
-		.word gScript0253
-		.word gScript0254
+		.word gScriptReloc0253
+		.word gScriptReloc0254
 		.word gScript0255
 		.word gScript0256
-		.word gScript0257
+		.word gScriptReloc0257
 		.word gScript0258
 		.word gScript0259
-		.word gScript0260
+		.word gScriptReloc0260
 		.word gScript0261
-		.word gScript0262
-		.word gScript0263
-		.word gScript0264
-		.word gScript0265
-		.word gScript0266
+		.word gScriptReloc0262
+		.word gScriptReloc0263
+		.word gScriptReloc0264
+		.word gScriptReloc0265
+		.word gScriptReloc0266
 		.word gScript0267
 		.word gScript0268
-		.word gScript0269
+		.word gScriptReloc0269
 		.word gScript0270
 		.word gScript0271
-		.word gScript0272
+		.word gScriptReloc0272
 		.word gScript0273
 		.word gScript0274
 		.word gScript0275
-		.word gScript0276
+		.word gScriptReloc0276
 		.word gScript0277
 		.word gScript0278
-		.word gScript0279
-		.word gScript0280
+		.word gScriptReloc0279
+		.word gScriptReloc0280
 		.word gScript0281
 		.word gScript0282
-		.word gScript0283
+		.word gScriptReloc0283
 		.word gScript0284
-		.word gScript0285
+		.word gScriptReloc0285
 		.word gScript0286
-		.word gScript0287
-		.word gScript0288
-		.word gScript0289
-		.word gScript0290
+		.word gScriptReloc0287
+		.word gScriptReloc0288
+		.word gScriptReloc0289
+		.word gScriptReloc0290
 		.word gScript0291
-		.word gScript0292
+		.word gScriptReloc0292
 		.word gScript0293
-		.word gScript0294
-		.word gScript0295
+		.word gScriptReloc0294
+		.word gScriptReloc0295
 		.word gScript0296
-		.word gScript0297
-		.word gScript0298
-		.word gScript0299
+		.word gScriptReloc0297
+		.word gScriptReloc0298
+		.word gScriptReloc0299
 		.word gScript0300
 		.word gScript0301
-		.word gScript0302
+		.word gScriptReloc0302
 		.word gScript0303
 		.word gScript0304
-		.word gScript0305
+		.word gScriptReloc0305
 		.word gScript0306
 		.word gScript0307
 		.word gScript0308
@@ -316,60 +316,60 @@
 		.word gScript0313
 		.word gScript0314
 		.word gScript0315
-		.word gScript0316
-		.word gScript0317
+		.word gScriptReloc0316
+		.word gScriptReloc0317
 		.word gScript0318
 		.word gScript0319
-		.word gScript0320
-		.word gScript0321
-		.word gScript0322
-		.word gScript0323
+		.word gScriptReloc0320
+		.word gScriptReloc0321
+		.word gScriptReloc0322
+		.word gScriptReloc0323
 		.word gScript0324
-		.word gScript0325
-		.word gScript0326
-		.word gScript0327
+		.word gScriptReloc0325
+		.word gScriptReloc0326
+		.word gScriptReloc0327
 		.word gScript0328
 		.word gScript0329
-		.word gScript0330
-		.word gScript0331
+		.word gScriptReloc0330
+		.word gScriptReloc0331
 		.word gScript0332
-		.word gScript0333
-		.word gScript0334
-		.word gScript0335
-		.word gScript0336
+		.word gScriptReloc0333
+		.word gScriptReloc0334
+		.word gScriptReloc0335
+		.word gScriptReloc0336
 		.word gScript0337
 		.word gScript0338
 		.word gScript0339
-		.word gScript0340
-		.word gScript0341
-		.word gScript0342
-		.word gScript0343
-		.word gScript0344
+		.word gScriptReloc0340
+		.word gScriptReloc0341
+		.word gScriptReloc0342
+		.word gScriptReloc0343
+		.word gScriptReloc0344
 		.word gScript0345
 		.word gScript0346
-		.word gScript0347
+		.word gScriptReloc0347
 		.word gScript0348
-		.word gScript0349
-		.word gScript0350
+		.word gScriptReloc0349
+		.word gScriptReloc0350
 		.word gScript0351
 		.word gScript0352
 		.word gScript0353
-		.word gScript0354
+		.word gScriptReloc0354
 		.word gScript0355
-		.word gScript0356
+		.word gScriptReloc0356
 		.word gScript0357
-		.word gScript0358
-		.word gScript0359
+		.word gScriptReloc0358
+		.word gScriptReloc0359
 		.word gScript0360
 		.word gScript0361
 		.word gScript0362
 		.word gScript0363
-		.word gScript0364
-		.word gScript0365
-		.word gScript0366
+		.word gScriptReloc0364
+		.word gScriptReloc0365
+		.word gScriptReloc0366
 		.word gScript0367
-		.word gScript0368
-		.word gScript0369
+		.word gScriptReloc0368
+		.word gScriptReloc0369
 		.word gScript0370
 		.word gScript0371
 		.word gScript0372
@@ -384,145 +384,145 @@
 		.word gScript0381
 		.word gScript0382
 		.word gScript0383
-		.word gScript0384
-		.word gScript0385
-		.word gScript0386
-		.word gScript0387
+		.word gScriptReloc0384
+		.word gScriptReloc0385
+		.word gScriptReloc0386
+		.word gScriptReloc0387
 		.word gScript0388
 		.word gScript0389
-		.word gScript0390
-		.word gScript0391
-		.word gScript0392
-		.word gScript0393
+		.word gScriptReloc0390
+		.word gScriptReloc0391
+		.word gScriptReloc0392
+		.word gScriptReloc0393
 		.word gScript0394
 		.word gScript0395
-		.word gScript0396
-		.word gScript0397
+		.word gScriptReloc0396
+		.word gScriptReloc0397
 		.word gScript0398
 		.word gScript0399
 		.word gScript0400
 		.word gScript0401
 		.word gScript0402
-		.word gScript0403
-		.word gScript0404
+		.word gScriptReloc0403
+		.word gScriptReloc0404
 		.word gScript0405
-		.word gScript0406
-		.word gScript0407
-		.word gScript0408
-		.word gScript0409
-		.word gScript0410
-		.word gScript0411
+		.word gScriptReloc0406
+		.word gScriptReloc0407
+		.word gScriptReloc0408
+		.word gScriptReloc0409
+		.word gScriptReloc0410
+		.word gScriptReloc0411
 		.word gScript0412
 		.word gScript0413
-		.word gScript0414
+		.word gScriptReloc0414
 		.word gScript0415
-		.word gScript0416
-		.word gScript0417
-		.word gScript0418
-		.word gScript0419
-		.word gScript0420
-		.word gScript0421
+		.word gScriptReloc0416
+		.word gScriptReloc0417
+		.word gScriptReloc0418
+		.word gScriptReloc0419
+		.word gScriptReloc0420
+		.word gScriptReloc0421
 		.word gScript0422
-		.word gScript0423
+		.word gScriptReloc0423
 		.word gScript0424
-		.word gScript0425
+		.word gScriptReloc0425
 		.word gScript0426
-		.word gScript0427
+		.word gScriptReloc0427
 		.word gScript0428
-		.word gScript0429
-		.word gScript0430
-		.word gScript0431
+		.word gScriptReloc0429
+		.word gScriptReloc0430
+		.word gScriptReloc0431
 		.word gScript0432
-		.word gScript0433
+		.word gScriptReloc0433
 		.word gScript0434
-		.word gScript0435
+		.word gScriptReloc0435
 		.word gScript0436
-		.word gScript0437
-		.word gScript0438
+		.word gScriptReloc0437
+		.word gScriptReloc0438
 		.word gScript0439
 		.word gScript0440
-		.word gScript0441
-		.word gScript0442
-		.word gScript0443
-		.word gScript0444
-		.word gScript0445
-		.word gScript0446
-		.word gScript0447
-		.word gScript0448
-		.word gScript0449
-		.word gScript0450
-		.word gScript0451
-		.word gScript0452
-		.word gScript0453
-		.word gScript0454
-		.word gScript0455
-		.word gScript0456
-		.word gScript0457
-		.word gScript0458
-		.word gScript0459
-		.word gScript0460
-		.word gScript0461
+		.word gScriptReloc0441
+		.word gScriptReloc0442
+		.word gScriptReloc0443
+		.word gScriptReloc0444
+		.word gScriptReloc0445
+		.word gScriptReloc0446
+		.word gScriptReloc0447
+		.word gScriptReloc0448
+		.word gScriptReloc0449
+		.word gScriptReloc0450
+		.word gScriptReloc0451
+		.word gScriptReloc0452
+		.word gScriptReloc0453
+		.word gScriptReloc0454
+		.word gScriptReloc0455
+		.word gScriptReloc0456
+		.word gScriptReloc0457
+		.word gScriptReloc0458
+		.word gScriptReloc0459
+		.word gScriptReloc0460
+		.word gScriptReloc0461
 		.word gScript0462
-		.word gScript0463
-		.word gScript0464
-		.word gScript0465
-		.word gScript0466
-		.word gScript0467
-		.word gScript0468
-		.word gScript0469
-		.word gScript0470
-		.word gScript0471
-		.word gScript0472
-		.word gScript0473
-		.word gScript0474
-		.word gScript0475
-		.word gScript0476
-		.word gScript0477
-		.word gScript0478
-		.word gScript0479
-		.word gScript0480
-		.word gScript0481
-		.word gScript0482
-		.word gScript0483
-		.word gScript0484
-		.word gScript0485
-		.word gScript0486
-		.word gScript0487
-		.word gScript0488
-		.word gScript0489
-		.word gScript0490
-		.word gScript0491
-		.word gScript0492
-		.word gScript0493
-		.word gScript0494
-		.word gScript0495
-		.word gScript0496
-		.word gScript0497
-		.word gScript0498
-		.word gScript0499
-		.word gScript0500
-		.word gScript0501
-		.word gScript0502
-		.word gScript0503
-		.word gScript0504
-		.word gScript0505
-		.word gScript0506
-		.word gScript0507
-		.word gScript0508
-		.word gScript0509
-		.word gScript0510
-		.word gScript0511
-		.word gScript0512
+		.word gScriptReloc0463
+		.word gScriptReloc0464
+		.word gScriptReloc0465
+		.word gScriptReloc0466
+		.word gScriptReloc0467
+		.word gScriptReloc0468
+		.word gScriptReloc0469
+		.word gScriptReloc0470
+		.word gScriptReloc0471
+		.word gScriptReloc0472
+		.word gScriptReloc0473
+		.word gScriptReloc0474
+		.word gScriptReloc0475
+		.word gScriptReloc0476
+		.word gScriptReloc0477
+		.word gScriptReloc0478
+		.word gScriptReloc0479
+		.word gScriptReloc0480
+		.word gScriptReloc0481
+		.word gScriptReloc0482
+		.word gScriptReloc0483
+		.word gScriptReloc0484
+		.word gScriptReloc0485
+		.word gScriptReloc0486
+		.word gScriptReloc0487
+		.word gScriptReloc0488
+		.word gScriptReloc0489
+		.word gScriptReloc0490
+		.word gScriptReloc0491
+		.word gScriptReloc0492
+		.word gScriptReloc0493
+		.word gScriptReloc0494
+		.word gScriptReloc0495
+		.word gScriptReloc0496
+		.word gScriptReloc0497
+		.word gScriptReloc0498
+		.word gScriptReloc0499
+		.word gScriptReloc0500
+		.word gScriptReloc0501
+		.word gScriptReloc0502
+		.word gScriptReloc0503
+		.word gScriptReloc0504
+		.word gScriptReloc0505
+		.word gScriptReloc0506
+		.word gScriptReloc0507
+		.word gScriptReloc0508
+		.word gScriptReloc0509
+		.word gScriptReloc0510
+		.word gScriptReloc0511
+		.word gScriptReloc0512
 		.word gScript0513
 		.word gScript0514
 		.word gScript0515
 		.word gScript0516
-		.word gScript0517
+		.word gScriptReloc0517
 		.word gScript0518
 		.word gScript0519
-		.word gScript0520
+		.word gScriptReloc0520
 		.word gScript0521
-		.word gScript0522
+		.word gScriptReloc0522
 		.word gScript0523
 		.word gScript0524
 		.word gScript0525
@@ -531,310 +531,310 @@
 		.word gScript0528
 		.word gScript0529
 		.word gScript0530
-		.word gScript0531
-		.word gScript0532
-		.word gScript0533
+		.word gScriptReloc0531
+		.word gScriptReloc0532
+		.word gScriptReloc0533
 		.word gScript0534
 		.word gScript0535
-		.word gScript0536
+		.word gScriptReloc0536
 		.word gScript0537
 		.word gScript0538
 		.word gScript0539
-		.word gScript0540
-		.word gScript0541
-		.word gScript0542
+		.word gScriptReloc0540
+		.word gScriptReloc0541
+		.word gScriptReloc0542
 		.word gScript0543
 		.word gScript0544
-		.word gScript0545
-		.word gScript0546
-		.word gScript0547
-		.word gScript0548
+		.word gScriptReloc0545
+		.word gScriptReloc0546
+		.word gScriptReloc0547
+		.word gScriptReloc0548
 		.word gScript0549
 		.word gScript0550
-		.word gScript0551
+		.word gScriptReloc0551
 		.word gScript0552
-		.word gScript0553
-		.word gScript0554
-		.word gScript0555
-		.word gScript0556
-		.word gScript0557
+		.word gScriptReloc0553
+		.word gScriptReloc0554
+		.word gScriptReloc0555
+		.word gScriptReloc0556
+		.word gScriptReloc0557
 		.word gScript0558
 		.word gScript0559
 		.word gScript0560
-		.word gScript0561
-		.word gScript0562
-		.word gScript0563
-		.word gScript0564
+		.word gScriptReloc0561
+		.word gScriptReloc0562
+		.word gScriptReloc0563
+		.word gScriptReloc0564
 		.word gScript0565
-		.word gScript0566
+		.word gScriptReloc0566
 		.word gScript0567
 		.word gScript0568
-		.word gScript0569
+		.word gScriptReloc0569
 		.word gScript0570
-		.word gScript0571
-		.word gScript0572
-		.word gScript0573
-		.word gScript0574
-		.word gScript0575
-		.word gScript0576
-		.word gScript0577
-		.word gScript0578
-		.word gScript0579
-		.word gScript0580
-		.word gScript0581
-		.word gScript0582
-		.word gScript0583
-		.word gScript0584
-		.word gScript0585
-		.word gScript0586
-		.word gScript0587
-		.word gScript0588
-		.word gScript0589
-		.word gScript0590
+		.word gScriptReloc0571
+		.word gScriptReloc0572
+		.word gScriptReloc0573
+		.word gScriptReloc0574
+		.word gScriptReloc0575
+		.word gScriptReloc0576
+		.word gScriptReloc0577
+		.word gScriptReloc0578
+		.word gScriptReloc0579
+		.word gScriptReloc0580
+		.word gScriptReloc0581
+		.word gScriptReloc0582
+		.word gScriptReloc0583
+		.word gScriptReloc0584
+		.word gScriptReloc0585
+		.word gScriptReloc0586
+		.word gScriptReloc0587
+		.word gScriptReloc0588
+		.word gScriptReloc0589
+		.word gScriptReloc0590
 		.word gScript0591
-		.word gScript0592
-		.word gScript0593
+		.word gScriptReloc0592
+		.word gScriptReloc0593
 		.word gScript0594
-		.word gScript0595
-		.word gScript0596
-		.word gScript0597
+		.word gScriptReloc0595
+		.word gScriptReloc0596
+		.word gScriptReloc0597
 		.word gScript0598
-		.word gScript0599
-		.word gScript0600
-		.word gScript0601
+		.word gScriptReloc0599
+		.word gScriptReloc0600
+		.word gScriptReloc0601
 		.word gScript0602
-		.word gScript0603
-		.word gScript0604
-		.word gScript0605
+		.word gScriptReloc0603
+		.word gScriptReloc0604
+		.word gScriptReloc0605
 		.word gScript0606
-		.word gScript0607
-		.word gScript0608
+		.word gScriptReloc0607
+		.word gScriptReloc0608
 		.word gScript0609
-		.word gScript0610
+		.word gScriptReloc0610
 		.word gScript0611
 		.word gScript0612
 		.word gScript0613
-		.word gScript0614
+		.word gScriptReloc0614
 		.word gScript0615
 		.word gScript0616
-		.word gScript0617
+		.word gScriptReloc0617
 		.word gScript0618
 		.word gScript0619
-		.word gScript0620
+		.word gScriptReloc0620
 		.word gScript0621
 		.word gScript0622
-		.word gScript0623
+		.word gScriptReloc0623
 		.word gScript0624
-		.word gScript0625
+		.word gScriptReloc0625
 		.word gScript0626
 		.word gScript0627
 		.word gScript0628
-		.word gScript0629
+		.word gScriptReloc0629
 		.word gScript0630
 		.word gScript0631
-		.word gScript0632
+		.word gScriptReloc0632
 		.word gScript0633
 		.word gScript0634
-		.word gScript0635
+		.word gScriptReloc0635
 		.word gScript0636
 		.word gScript0637
-		.word gScript0638
+		.word gScriptReloc0638
 		.word gScript0639
-		.word gScript0640
+		.word gScriptReloc0640
 		.word gScript0641
 		.word gScript0642
 		.word gScript0643
-		.word gScript0644
+		.word gScriptReloc0644
 		.word gScript0645
 		.word gScript0646
-		.word gScript0647
+		.word gScriptReloc0647
 		.word gScript0648
 		.word gScript0649
-		.word gScript0650
+		.word gScriptReloc0650
 		.word gScript0651
 		.word gScript0652
-		.word gScript0653
-		.word gScript0654
-		.word gScript0655
+		.word gScriptReloc0653
+		.word gScriptReloc0654
+		.word gScriptReloc0655
 		.word gScript0656
 		.word gScript0657
-		.word gScript0658
-		.word gScript0659
-		.word gScript0660
-		.word gScript0661
-		.word gScript0662
-		.word gScript0663
-		.word gScript0664
-		.word gScript0665
+		.word gScriptReloc0658
+		.word gScriptReloc0659
+		.word gScriptReloc0660
+		.word gScriptReloc0661
+		.word gScriptReloc0662
+		.word gScriptReloc0663
+		.word gScriptReloc0664
+		.word gScriptReloc0665
 		.word gScript0666
-		.word gScript0667
+		.word gScriptReloc0667
 		.word gScript0668
-		.word gScript0669
-		.word gScript0670
+		.word gScriptReloc0669
+		.word gScriptReloc0670
 		.word gScript0671
-		.word gScript0672
-		.word gScript0673
+		.word gScriptReloc0672
+		.word gScriptReloc0673
 		.word gScript0674
 		.word gScript0675
-		.word gScript0676
+		.word gScriptReloc0676
 		.word gScript0677
-		.word gScript0678
-		.word gScript0679
-		.word gScript0680
-		.word gScript0681
-		.word gScript0682
-		.word gScript0683
-		.word gScript0684
-		.word gScript0685
-		.word gScript0686
-		.word gScript0687
-		.word gScript0688
-		.word gScript0689
-		.word gScript0690
-		.word gScript0691
-		.word gScript0692
-		.word gScript0693
-		.word gScript0694
-		.word gScript0695
-		.word gScript0696
-		.word gScript0697
-		.word gScript0698
-		.word gScript0699
-		.word gScript0700
-		.word gScript0701
-		.word gScript0702
-		.word gScript0703
-		.word gScript0704
-		.word gScript0705
-		.word gScript0706
-		.word gScript0707
-		.word gScript0708
-		.word gScript0709
-		.word gScript0710
-		.word gScript0711
-		.word gScript0712
-		.word gScript0713
-		.word gScript0714
-		.word gScript0715
-		.word gScript0716
-		.word gScript0717
-		.word gScript0718
-		.word gScript0719
-		.word gScript0720
-		.word gScript0721
+		.word gScriptReloc0678
+		.word gScriptReloc0679
+		.word gScriptReloc0680
+		.word gScriptReloc0681
+		.word gScriptReloc0682
+		.word gScriptReloc0683
+		.word gScriptReloc0684
+		.word gScriptReloc0685
+		.word gScriptReloc0686
+		.word gScriptReloc0687
+		.word gScriptReloc0688
+		.word gScriptReloc0689
+		.word gScriptReloc0690
+		.word gScriptReloc0691
+		.word gScriptReloc0692
+		.word gScriptReloc0693
+		.word gScriptReloc0694
+		.word gScriptReloc0695
+		.word gScriptReloc0696
+		.word gScriptReloc0697
+		.word gScriptReloc0698
+		.word gScriptReloc0699
+		.word gScriptReloc0700
+		.word gScriptReloc0701
+		.word gScriptReloc0702
+		.word gScriptReloc0703
+		.word gScriptReloc0704
+		.word gScriptReloc0705
+		.word gScriptReloc0706
+		.word gScriptReloc0707
+		.word gScriptReloc0708
+		.word gScriptReloc0709
+		.word gScriptReloc0710
+		.word gScriptReloc0711
+		.word gScriptReloc0712
+		.word gScriptReloc0713
+		.word gScriptReloc0714
+		.word gScriptReloc0715
+		.word gScriptReloc0716
+		.word gScriptReloc0717
+		.word gScriptReloc0718
+		.word gScriptReloc0719
+		.word gScriptReloc0720
+		.word gScriptReloc0721
 		.word gScript0722
-		.word gScript0723
-		.word gScript0724
-		.word gScript0725
-		.word gScript0726
-		.word gScript0727
-		.word gScript0728
-		.word gScript0729
-		.word gScript0730
-		.word gScript0731
-		.word gScript0732
-		.word gScript0733
-		.word gScript0734
-		.word gScript0735
-		.word gScript0736
-		.word gScript0737
-		.word gScript0738
-		.word gScript0739
-		.word gScript0740
-		.word gScript0741
-		.word gScript0742
-		.word gScript0743
-		.word gScript0744
-		.word gScript0745
-		.word gScript0746
-		.word gScript0747
-		.word gScript0748
-		.word gScript0749
-		.word gScript0750
-		.word gScript0751
-		.word gScript0752
-		.word gScript0753
-		.word gScript0754
-		.word gScript0755
-		.word gScript0756
-		.word gScript0757
-		.word gScript0758
-		.word gScript0759
-		.word gScript0760
-		.word gScript0761
-		.word gScript0762
-		.word gScript0763
-		.word gScript0764
-		.word gScript0765
-		.word gScript0766
-		.word gScript0767
-		.word gScript0768
-		.word gScript0769
-		.word gScript0770
-		.word gScript0771
-		.word gScript0772
-		.word gScript0773
-		.word gScript0774
-		.word gScript0775
-		.word gScript0776
-		.word gScript0777
-		.word gScript0778
-		.word gScript0779
-		.word gScript0780
-		.word gScript0781
-		.word gScript0782
-		.word gScript0783
-		.word gScript0784
-		.word gScript0785
-		.word gScript0786
-		.word gScript0787
-		.word gScript0788
-		.word gScript0789
-		.word gScript0790
-		.word gScript0791
-		.word gScript0792
-		.word gScript0793
-		.word gScript0794
-		.word gScript0795
-		.word gScript0796
-		.word gScript0797
-		.word gScript0798
-		.word gScript0799
-		.word gScript0800
-		.word gScript0801
-		.word gScript0802
-		.word gScript0803
-		.word gScript0804
-		.word gScript0805
-		.word gScript0806
-		.word gScript0807
-		.word gScript0808
-		.word gScript0809
-		.word gScript0810
-		.word gScript0811
-		.word gScript0812
-		.word gScript0813
-		.word gScript0814
-		.word gScript0815
-		.word gScript0816
+		.word gScriptReloc0723
+		.word gScriptReloc0724
+		.word gScriptReloc0725
+		.word gScriptReloc0726
+		.word gScriptReloc0727
+		.word gScriptReloc0728
+		.word gScriptReloc0729
+		.word gScriptReloc0730
+		.word gScriptReloc0731
+		.word gScriptReloc0732
+		.word gScriptReloc0733
+		.word gScriptReloc0734
+		.word gScriptReloc0735
+		.word gScriptReloc0736
+		.word gScriptReloc0737
+		.word gScriptReloc0738
+		.word gScriptReloc0739
+		.word gScriptReloc0740
+		.word gScriptReloc0741
+		.word gScriptReloc0742
+		.word gScriptReloc0743
+		.word gScriptReloc0744
+		.word gScriptReloc0745
+		.word gScriptReloc0746
+		.word gScriptReloc0747
+		.word gScriptReloc0748
+		.word gScriptReloc0749
+		.word gScriptReloc0750
+		.word gScriptReloc0751
+		.word gScriptReloc0752
+		.word gScriptReloc0753
+		.word gScriptReloc0754
+		.word gScriptReloc0755
+		.word gScriptReloc0756
+		.word gScriptReloc0757
+		.word gScriptReloc0758
+		.word gScriptReloc0759
+		.word gScriptReloc0760
+		.word gScriptReloc0761
+		.word gScriptReloc0762
+		.word gScriptReloc0763
+		.word gScriptReloc0764
+		.word gScriptReloc0765
+		.word gScriptReloc0766
+		.word gScriptReloc0767
+		.word gScriptReloc0768
+		.word gScriptReloc0769
+		.word gScriptReloc0770
+		.word gScriptReloc0771
+		.word gScriptReloc0772
+		.word gScriptReloc0773
+		.word gScriptReloc0774
+		.word gScriptReloc0775
+		.word gScriptReloc0776
+		.word gScriptReloc0777
+		.word gScriptReloc0778
+		.word gScriptReloc0779
+		.word gScriptReloc0780
+		.word gScriptReloc0781
+		.word gScriptReloc0782
+		.word gScriptReloc0783
+		.word gScriptReloc0784
+		.word gScriptReloc0785
+		.word gScriptReloc0786
+		.word gScriptReloc0787
+		.word gScriptReloc0788
+		.word gScriptReloc0789
+		.word gScriptReloc0790
+		.word gScriptReloc0791
+		.word gScriptReloc0792
+		.word gScriptReloc0793
+		.word gScriptReloc0794
+		.word gScriptReloc0795
+		.word gScriptReloc0796
+		.word gScriptReloc0797
+		.word gScriptReloc0798
+		.word gScriptReloc0799
+		.word gScriptReloc0800
+		.word gScriptReloc0801
+		.word gScriptReloc0802
+		.word gScriptReloc0803
+		.word gScriptReloc0804
+		.word gScriptReloc0805
+		.word gScriptReloc0806
+		.word gScriptReloc0807
+		.word gScriptReloc0808
+		.word gScriptReloc0809
+		.word gScriptReloc0810
+		.word gScriptReloc0811
+		.word gScriptReloc0812
+		.word gScriptReloc0813
+		.word gScriptReloc0814
+		.word gScriptReloc0815
+		.word gScriptReloc0816
 		.word gScript0817
-		.word gScript0818
-		.word gScript0819
-		.word gScript0820
-		.word gScript0821
-		.word gScript0822
-		.word gScript0823
-		.word gScript0824
-		.word gScript0825
-		.word gScript0826
-		.word gScript0827
-		.word gScript0828
-		.word gScript0829
-		.word gScript0830
-		.word gScript0831
-		.word gScript0832
-		.word gScript0833
-		.word gScript0834
+		.word gScriptReloc0818
+		.word gScriptReloc0819
+		.word gScriptReloc0820
+		.word gScriptReloc0821
+		.word gScriptReloc0822
+		.word gScriptReloc0823
+		.word gScriptReloc0824
+		.word gScriptReloc0825
+		.word gScriptReloc0826
+		.word gScriptReloc0827
+		.word gScriptReloc0828
+		.word gScriptReloc0829
+		.word gScriptReloc0830
+		.word gScriptReloc0831
+		.word gScriptReloc0832
+		.word gScriptReloc0833
+		.word gScriptReloc0834
 		.word gScript0835
 		.word gScript0836
 		.word gScript0837
@@ -842,490 +842,490 @@
 		.word gScript0839
 		.word gScript0840
 		.word gScript0841
-		.word gScript0842
-		.word gScript0843
-		.word gScript0844
-		.word gScript0845
-		.word gScript0846
-		.word gScript0847
-		.word gScript0848
-		.word gScript0849
-		.word gScript0850
-		.word gScript0851
-		.word gScript0852
+		.word gScriptReloc0842
+		.word gScriptReloc0843
+		.word gScriptReloc0844
+		.word gScriptReloc0845
+		.word gScriptReloc0846
+		.word gScriptReloc0847
+		.word gScriptReloc0848
+		.word gScriptReloc0849
+		.word gScriptReloc0850
+		.word gScriptReloc0851
+		.word gScriptReloc0852
 		.word gScript0853
 		.word gScript0854
-		.word gScript0855
+		.word gScriptReloc0855
 		.word gScript0856
 		.word gScript0857
-		.word gScript0858
+		.word gScriptReloc0858
 		.word gScript0859
 		.word gScript0860
-		.word gScript0861
-		.word gScript0862
-		.word gScript0863
-		.word gScript0864
-		.word gScript0865
-		.word gScript0866
-		.word gScript0867
+		.word gScriptReloc0861
+		.word gScriptReloc0862
+		.word gScriptReloc0863
+		.word gScriptReloc0864
+		.word gScriptReloc0865
+		.word gScriptReloc0866
+		.word gScriptReloc0867
 		.word gScript0868
 		.word gScript0869
 		.word gScript0870
 		.word gScript0871
 		.word gScript0872
-		.word gScript0873
-		.word gScript0874
-		.word gScript0875
-		.word gScript0876
-		.word gScript0877
-		.word gScript0878
-		.word gScript0879
+		.word gScriptReloc0873
+		.word gScriptReloc0874
+		.word gScriptReloc0875
+		.word gScriptReloc0876
+		.word gScriptReloc0877
+		.word gScriptReloc0878
+		.word gScriptReloc0879
 		.word gScript0880
-		.word gScript0881
-		.word gScript0882
-		.word gScript0883
-		.word gScript0884
-		.word gScript0885
-		.word gScript0886
-		.word gScript0887
-		.word gScript0888
-		.word gScript0889
-		.word gScript0890
-		.word gScript0891
-		.word gScript0892
-		.word gScript0893
-		.word gScript0894
-		.word gScript0895
+		.word gScriptReloc0881
+		.word gScriptReloc0882
+		.word gScriptReloc0883
+		.word gScriptReloc0884
+		.word gScriptReloc0885
+		.word gScriptReloc0886
+		.word gScriptReloc0887
+		.word gScriptReloc0888
+		.word gScriptReloc0889
+		.word gScriptReloc0890
+		.word gScriptReloc0891
+		.word gScriptReloc0892
+		.word gScriptReloc0893
+		.word gScriptReloc0894
+		.word gScriptReloc0895
 		.word gScript0896
-		.word gScript0897
-		.word gScript0898
-		.word gScript0899
-		.word gScript0900
-		.word gScript0901
-		.word gScript0902
-		.word gScript0903
-		.word gScript0904
-		.word gScript0905
-		.word gScript0906
-		.word gScript0907
-		.word gScript0908
-		.word gScript0909
-		.word gScript0910
-		.word gScript0911
-		.word gScript0912
-		.word gScript0913
-		.word gScript0914
-		.word gScript0915
+		.word gScriptReloc0897
+		.word gScriptReloc0898
+		.word gScriptReloc0899
+		.word gScriptReloc0900
+		.word gScriptReloc0901
+		.word gScriptReloc0902
+		.word gScriptReloc0903
+		.word gScriptReloc0904
+		.word gScriptReloc0905
+		.word gScriptReloc0906
+		.word gScriptReloc0907
+		.word gScriptReloc0908
+		.word gScriptReloc0909
+		.word gScriptReloc0910
+		.word gScriptReloc0911
+		.word gScriptReloc0912
+		.word gScriptReloc0913
+		.word gScriptReloc0914
+		.word gScriptReloc0915
 		.word gScript0916
-		.word gScript0917
-		.word gScript0918
-		.word gScript0919
-		.word gScript0920
-		.word gScript0921
-		.word gScript0922
-		.word gScript0923
-		.word gScript0924
-		.word gScript0925
-		.word gScript0926
-		.word gScript0927
-		.word gScript0928
-		.word gScript0929
-		.word gScript0930
-		.word gScript0931
-		.word gScript0932
-		.word gScript0933
-		.word gScript0934
-		.word gScript0935
-		.word gScript0936
-		.word gScript0937
-		.word gScript0938
-		.word gScript0939
-		.word gScript0940
-		.word gScript0941
+		.word gScriptReloc0917
+		.word gScriptReloc0918
+		.word gScriptReloc0919
+		.word gScriptReloc0920
+		.word gScriptReloc0921
+		.word gScriptReloc0922
+		.word gScriptReloc0923
+		.word gScriptReloc0924
+		.word gScriptReloc0925
+		.word gScriptReloc0926
+		.word gScriptReloc0927
+		.word gScriptReloc0928
+		.word gScriptReloc0929
+		.word gScriptReloc0930
+		.word gScriptReloc0931
+		.word gScriptReloc0932
+		.word gScriptReloc0933
+		.word gScriptReloc0934
+		.word gScriptReloc0935
+		.word gScriptReloc0936
+		.word gScriptReloc0937
+		.word gScriptReloc0938
+		.word gScriptReloc0939
+		.word gScriptReloc0940
+		.word gScriptReloc0941
 		.word gScript0942
-		.word gScript0943
-		.word gScript0944
-		.word gScript0945
+		.word gScriptReloc0943
+		.word gScriptReloc0944
+		.word gScriptReloc0945
 		.word gScript0946
-		.word gScript0947
-		.word gScript0948
-		.word gScript0949
-		.word gScript0950
-		.word gScript0951
-		.word gScript0952
-		.word gScript0953
-		.word gScript0954
+		.word gScriptReloc0947
+		.word gScriptReloc0948
+		.word gScriptReloc0949
+		.word gScriptReloc0950
+		.word gScriptReloc0951
+		.word gScriptReloc0952
+		.word gScriptReloc0953
+		.word gScriptReloc0954
 		.word gScript0955
-		.word gScript0956
-		.word gScript0957
-		.word gScript0958
-		.word gScript0959
-		.word gScript0960
-		.word gScript0961
-		.word gScript0962
-		.word gScript0963
+		.word gScriptReloc0956
+		.word gScriptReloc0957
+		.word gScriptReloc0958
+		.word gScriptReloc0959
+		.word gScriptReloc0960
+		.word gScriptReloc0961
+		.word gScriptReloc0962
+		.word gScriptReloc0963
 		.word gScript0964
 		.word gScript0965
 		.word gScript0966
 		.word gScript0967
 		.word gScript0968
-		.word gScript0969
-		.word gScript0970
-		.word gScript0971
-		.word gScript0972
+		.word gScriptReloc0969
+		.word gScriptReloc0970
+		.word gScriptReloc0971
+		.word gScriptReloc0972
 		.word gScript0973
 		.word gScript0974
 		.word gScript0975
-		.word gScript0976
+		.word gScriptReloc0976
 		.word gScript0977
-		.word gScript0978
+		.word gScriptReloc0978
 		.word gScript0979
 		.word gScript0980
 		.word gScript0981
 		.word gScript0982
 		.word gScript0983
-		.word gScript0984
-		.word gScript0985
-		.word gScript0986
-		.word gScript0987
+		.word gScriptReloc0984
+		.word gScriptReloc0985
+		.word gScriptReloc0986
+		.word gScriptReloc0987
 		.word gScript0988
 		.word gScript0989
-		.word gScript0990
-		.word gScript0991
-		.word gScript0992
-		.word gScript0993
-		.word gScript0994
-		.word gScript0995
-		.word gScript0996
-		.word gScript0997
-		.word gScript0998
-		.word gScript0999
-		.word gScript1000
-		.word gScript1001
-		.word gScript1002
-		.word gScript1003
-		.word gScript1004
-		.word gScript1005
-		.word gScript1006
-		.word gScript1007
-		.word gScript1008
-		.word gScript1009
-		.word gScript1010
-		.word gScript1011
-		.word gScript1012
-		.word gScript1013
-		.word gScript1014
-		.word gScript1015
-		.word gScript1016
-		.word gScript1017
-		.word gScript1018
-		.word gScript1019
-		.word gScript1020
-		.word gScript1021
-		.word gScript1022
-		.word gScript1023
-		.word gScript1024
-		.word gScript1025
-		.word gScript1026
-		.word gScript1027
-		.word gScript1028
-		.word gScript1029
-		.word gScript1030
-		.word gScript1031
-		.word gScript1032
-		.word gScript1033
-		.word gScript1034
-		.word gScript1035
-		.word gScript1036
-		.word gScript1037
-		.word gScript1038
-		.word gScript1039
-		.word gScript1040
-		.word gScript1041
-		.word gScript1042
-		.word gScript1043
-		.word gScript1044
-		.word gScript1045
-		.word gScript1046
-		.word gScript1047
-		.word gScript1048
-		.word gScript1049
-		.word gScript1050
-		.word gScript1051
-		.word gScript1052
+		.word gScriptReloc0990
+		.word gScriptReloc0991
+		.word gScriptReloc0992
+		.word gScriptReloc0993
+		.word gScriptReloc0994
+		.word gScriptReloc0995
+		.word gScriptReloc0996
+		.word gScriptReloc0997
+		.word gScriptReloc0998
+		.word gScriptReloc0999
+		.word gScriptReloc1000
+		.word gScriptReloc1001
+		.word gScriptReloc1002
+		.word gScriptReloc1003
+		.word gScriptReloc1004
+		.word gScriptReloc1005
+		.word gScriptReloc1006
+		.word gScriptReloc1007
+		.word gScriptReloc1008
+		.word gScriptReloc1009
+		.word gScriptReloc1010
+		.word gScriptReloc1011
+		.word gScriptReloc1012
+		.word gScriptReloc1013
+		.word gScriptReloc1014
+		.word gScriptReloc1015
+		.word gScriptReloc1016
+		.word gScriptReloc1017
+		.word gScriptReloc1018
+		.word gScriptReloc1019
+		.word gScriptReloc1020
+		.word gScriptReloc1021
+		.word gScriptReloc1022
+		.word gScriptReloc1023
+		.word gScriptReloc1024
+		.word gScriptReloc1025
+		.word gScriptReloc1026
+		.word gScriptReloc1027
+		.word gScriptReloc1028
+		.word gScriptReloc1029
+		.word gScriptReloc1030
+		.word gScriptReloc1031
+		.word gScriptReloc1032
+		.word gScriptReloc1033
+		.word gScriptReloc1034
+		.word gScriptReloc1035
+		.word gScriptReloc1036
+		.word gScriptReloc1037
+		.word gScriptReloc1038
+		.word gScriptReloc1039
+		.word gScriptReloc1040
+		.word gScriptReloc1041
+		.word gScriptReloc1042
+		.word gScriptReloc1043
+		.word gScriptReloc1044
+		.word gScriptReloc1045
+		.word gScriptReloc1046
+		.word gScriptReloc1047
+		.word gScriptReloc1048
+		.word gScriptReloc1049
+		.word gScriptReloc1050
+		.word gScriptReloc1051
+		.word gScriptReloc1052
 		.word gScript1053
-		.word gScript1054
-		.word gScript1055
-		.word gScript1056
-		.word gScript1057
-		.word gScript1058
-		.word gScript1059
-		.word gScript1060
-		.word gScript1061
-		.word gScript1062
-		.word gScript1063
+		.word gScriptReloc1054
+		.word gScriptReloc1055
+		.word gScriptReloc1056
+		.word gScriptReloc1057
+		.word gScriptReloc1058
+		.word gScriptReloc1059
+		.word gScriptReloc1060
+		.word gScriptReloc1061
+		.word gScriptReloc1062
+		.word gScriptReloc1063
 		.word gScript1064
 		.word gScript1065
-		.word gScript1066
-		.word gScript1067
-		.word gScript1068
+		.word gScriptReloc1066
+		.word gScriptReloc1067
+		.word gScriptReloc1068
 		.word gScript1069
-		.word gScript1070
-		.word gScript1071
-		.word gScript1072
-		.word gScript1073
-		.word gScript1074
-		.word gScript1075
-		.word gScript1076
-		.word gScript1077
-		.word gScript1078
-		.word gScript1079
+		.word gScriptReloc1070
+		.word gScriptReloc1071
+		.word gScriptReloc1072
+		.word gScriptReloc1073
+		.word gScriptReloc1074
+		.word gScriptReloc1075
+		.word gScriptReloc1076
+		.word gScriptReloc1077
+		.word gScriptReloc1078
+		.word gScriptReloc1079
 		.word gScript1080
 		.word gScript1081
-		.word gScript1082
-		.word gScript1083
-		.word gScript1084
-		.word gScript1085
-		.word gScript1086
-		.word gScript1087
-		.word gScript1088
-		.word gScript1089
-		.word gScript1090
-		.word gScript1091
-		.word gScript1092
-		.word gScript1093
-		.word gScript1094
-		.word gScript1095
-		.word gScript1096
-		.word gScript1097
+		.word gScriptReloc1082
+		.word gScriptReloc1083
+		.word gScriptReloc1084
+		.word gScriptReloc1085
+		.word gScriptReloc1086
+		.word gScriptReloc1087
+		.word gScriptReloc1088
+		.word gScriptReloc1089
+		.word gScriptReloc1090
+		.word gScriptReloc1091
+		.word gScriptReloc1092
+		.word gScriptReloc1093
+		.word gScriptReloc1094
+		.word gScriptReloc1095
+		.word gScriptReloc1096
+		.word gScriptReloc1097
 		.word gScript1098
-		.word gScript1099
+		.word gScriptReloc1099
 		.word gScript1100
-		.word gScript1101
-		.word gScript1102
-		.word gScript1103
-		.word gScript1104
-		.word gScript1105
-		.word gScript1106
-		.word gScript1107
-		.word gScript1108
-		.word gScript1109
-		.word gScript1110
-		.word gScript1111
-		.word gScript1112
-		.word gScript1113
+		.word gScriptReloc1101
+		.word gScriptReloc1102
+		.word gScriptReloc1103
+		.word gScriptReloc1104
+		.word gScriptReloc1105
+		.word gScriptReloc1106
+		.word gScriptReloc1107
+		.word gScriptReloc1108
+		.word gScriptReloc1109
+		.word gScriptReloc1110
+		.word gScriptReloc1111
+		.word gScriptReloc1112
+		.word gScriptReloc1113
 		.word gScript1114
-		.word gScript1115
-		.word gScript1116
-		.word gScript1117
-		.word gScript1118
-		.word gScript1119
-		.word gScript1120
-		.word gScript1121
-		.word gScript1122
-		.word gScript1123
-		.word gScript1124
-		.word gScript1125
-		.word gScript1126
-		.word gScript1127
-		.word gScript1128
-		.word gScript1129
-		.word gScript1130
+		.word gScriptReloc1115
+		.word gScriptReloc1116
+		.word gScriptReloc1117
+		.word gScriptReloc1118
+		.word gScriptReloc1119
+		.word gScriptReloc1120
+		.word gScriptReloc1121
+		.word gScriptReloc1122
+		.word gScriptReloc1123
+		.word gScriptReloc1124
+		.word gScriptReloc1125
+		.word gScriptReloc1126
+		.word gScriptReloc1127
+		.word gScriptReloc1128
+		.word gScriptReloc1129
+		.word gScriptReloc1130
 		.word gScript1131
-		.word gScript1132
-		.word gScript1133
-		.word gScript1134
-		.word gScript1135
-		.word gScript1136
-		.word gScript1137
-		.word gScript1138
-		.word gScript1139
-		.word gScript1140
-		.word gScript1141
-		.word gScript1142
-		.word gScript1143
-		.word gScript1144
-		.word gScript1145
-		.word gScript1146
-		.word gScript1147
-		.word gScript1148
+		.word gScriptReloc1132
+		.word gScriptReloc1133
+		.word gScriptReloc1134
+		.word gScriptReloc1135
+		.word gScriptReloc1136
+		.word gScriptReloc1137
+		.word gScriptReloc1138
+		.word gScriptReloc1139
+		.word gScriptReloc1140
+		.word gScriptReloc1141
+		.word gScriptReloc1142
+		.word gScriptReloc1143
+		.word gScriptReloc1144
+		.word gScriptReloc1145
+		.word gScriptReloc1146
+		.word gScriptReloc1147
+		.word gScriptReloc1148
 		.word gScript1149
-		.word gScript1150
-		.word gScript1151
-		.word gScript1152
-		.word gScript1153
-		.word gScript1154
-		.word gScript1155
-		.word gScript1156
-		.word gScript1157
-		.word gScript1158
-		.word gScript1159
-		.word gScript1160
+		.word gScriptReloc1150
+		.word gScriptReloc1151
+		.word gScriptReloc1152
+		.word gScriptReloc1153
+		.word gScriptReloc1154
+		.word gScriptReloc1155
+		.word gScriptReloc1156
+		.word gScriptReloc1157
+		.word gScriptReloc1158
+		.word gScriptReloc1159
+		.word gScriptReloc1160
 		.word gScript1161
-		.word gScript1162
-		.word gScript1163
-		.word gScript1164
+		.word gScriptReloc1162
+		.word gScriptReloc1163
+		.word gScriptReloc1164
 		.word gScript1165
-		.word gScript1166
-		.word gScript1167
-		.word gScript1168
-		.word gScript1169
-		.word gScript1170
-		.word gScript1171
-		.word gScript1172
-		.word gScript1173
-		.word gScript1174
-		.word gScript1175
-		.word gScript1176
-		.word gScript1177
-		.word gScript1178
-		.word gScript1179
-		.word gScript1180
-		.word gScript1181
-		.word gScript1182
-		.word gScript1183
-		.word gScript1184
-		.word gScript1185
-		.word gScript1186
-		.word gScript1187
-		.word gScript1188
+		.word gScriptReloc1166
+		.word gScriptReloc1167
+		.word gScriptReloc1168
+		.word gScriptReloc1169
+		.word gScriptReloc1170
+		.word gScriptReloc1171
+		.word gScriptReloc1172
+		.word gScriptReloc1173
+		.word gScriptReloc1174
+		.word gScriptReloc1175
+		.word gScriptReloc1176
+		.word gScriptReloc1177
+		.word gScriptReloc1178
+		.word gScriptReloc1179
+		.word gScriptReloc1180
+		.word gScriptReloc1181
+		.word gScriptReloc1182
+		.word gScriptReloc1183
+		.word gScriptReloc1184
+		.word gScriptReloc1185
+		.word gScriptReloc1186
+		.word gScriptReloc1187
+		.word gScriptReloc1188
 		.word gScript1189
-		.word gScript1190
+		.word gScriptReloc1190
 		.word gScript1191
-		.word gScript1192
-		.word gScript1193
-		.word gScript1194
-		.word gScript1195
-		.word gScript1196
-		.word gScript1197
-		.word gScript1198
-		.word gScript1199
-		.word gScript1200
-		.word gScript1201
-		.word gScript1202
-		.word gScript1203
-		.word gScript1204
+		.word gScriptReloc1192
+		.word gScriptReloc1193
+		.word gScriptReloc1194
+		.word gScriptReloc1195
+		.word gScriptReloc1196
+		.word gScriptReloc1197
+		.word gScriptReloc1198
+		.word gScriptReloc1199
+		.word gScriptReloc1200
+		.word gScriptReloc1201
+		.word gScriptReloc1202
+		.word gScriptReloc1203
+		.word gScriptReloc1204
 		.word gScript1205
-		.word gScript1206
-		.word gScript1207
-		.word gScript1208
-		.word gScript1209
-		.word gScript1210
-		.word gScript1211
-		.word gScript1212
-		.word gScript1213
-		.word gScript1214
-		.word gScript1215
-		.word gScript1216
+		.word gScriptReloc1206
+		.word gScriptReloc1207
+		.word gScriptReloc1208
+		.word gScriptReloc1209
+		.word gScriptReloc1210
+		.word gScriptReloc1211
+		.word gScriptReloc1212
+		.word gScriptReloc1213
+		.word gScriptReloc1214
+		.word gScriptReloc1215
+		.word gScriptReloc1216
 		.word gScript1217
 		.word gScript1218
-		.word gScript1219
-		.word gScript1220
-		.word gScript1221
-		.word gScript1222
-		.word gScript1223
-		.word gScript1224
-		.word gScript1225
+		.word gScriptReloc1219
+		.word gScriptReloc1220
+		.word gScriptReloc1221
+		.word gScriptReloc1222
+		.word gScriptReloc1223
+		.word gScriptReloc1224
+		.word gScriptReloc1225
 		.word gScript1226
-		.word gScript1227
-		.word gScript1228
-		.word gScript1229
-		.word gScript1230
-		.word gScript1231
-		.word gScript1232
-		.word gScript1233
-		.word gScript1234
-		.word gScript1235
-		.word gScript1236
-		.word gScript1237
-		.word gScript1238
-		.word gScript1239
-		.word gScript1240
+		.word gScriptReloc1227
+		.word gScriptReloc1228
+		.word gScriptReloc1229
+		.word gScriptReloc1230
+		.word gScriptReloc1231
+		.word gScriptReloc1232
+		.word gScriptReloc1233
+		.word gScriptReloc1234
+		.word gScriptReloc1235
+		.word gScriptReloc1236
+		.word gScriptReloc1237
+		.word gScriptReloc1238
+		.word gScriptReloc1239
+		.word gScriptReloc1240
 		.word gScript1241
 		.word gScript1242
-		.word gScript1243
-		.word gScript1244
-		.word gScript1245
+		.word gScriptReloc1243
+		.word gScriptReloc1244
+		.word gScriptReloc1245
 		.word gScript1246
 		.word gScript1247
-		.word gScript1248
-		.word gScript1249
-		.word gScript1250
-		.word gScript1251
-		.word gScript1252
-		.word gScript1253
-		.word gScript1254
-		.word gScript1255
-		.word gScript1256
-		.word gScript1257
-		.word gScript1258
-		.word gScript1259
-		.word gScript1260
-		.word gScript1261
-		.word gScript1262
-		.word gScript1263
+		.word gScriptReloc1248
+		.word gScriptReloc1249
+		.word gScriptReloc1250
+		.word gScriptReloc1251
+		.word gScriptReloc1252
+		.word gScriptReloc1253
+		.word gScriptReloc1254
+		.word gScriptReloc1255
+		.word gScriptReloc1256
+		.word gScriptReloc1257
+		.word gScriptReloc1258
+		.word gScriptReloc1259
+		.word gScriptReloc1260
+		.word gScriptReloc1261
+		.word gScriptReloc1262
+		.word gScriptReloc1263
 		.word gScript1264
-		.word gScript1265
+		.word gScriptReloc1265
 		.word gScript1266
-		.word gScript1267
-		.word gScript1268
-		.word gScript1269
-		.word gScript1270
-		.word gScript1271
-		.word gScript1272
-		.word gScript1273
-		.word gScript1274
-		.word gScript1275
-		.word gScript1276
-		.word gScript1277
-		.word gScript1278
-		.word gScript1279
-		.word gScript1280
+		.word gScriptReloc1267
+		.word gScriptReloc1268
+		.word gScriptReloc1269
+		.word gScriptReloc1270
+		.word gScriptReloc1271
+		.word gScriptReloc1272
+		.word gScriptReloc1273
+		.word gScriptReloc1274
+		.word gScriptReloc1275
+		.word gScriptReloc1276
+		.word gScriptReloc1277
+		.word gScriptReloc1278
+		.word gScriptReloc1279
+		.word gScriptReloc1280
 		.word gScript1281
-		.word gScript1282
-		.word gScript1283
-		.word gScript1284
-		.word gScript1285
-		.word gScript1286
-		.word gScript1287
+		.word gScriptReloc1282
+		.word gScriptReloc1283
+		.word gScriptReloc1284
+		.word gScriptReloc1285
+		.word gScriptReloc1286
+		.word gScriptReloc1287
 		.word gScript1288
-		.word gScript1289
-		.word gScript1290
-		.word gScript1291
-		.word gScript1292
-		.word gScript1293
-		.word gScript1294
-		.word gScript1295
-		.word gScript1296
-		.word gScript1297
-		.word gScript1298
-		.word gScript1299
+		.word gScriptReloc1289
+		.word gScriptReloc1290
+		.word gScriptReloc1291
+		.word gScriptReloc1292
+		.word gScriptReloc1293
+		.word gScriptReloc1294
+		.word gScriptReloc1295
+		.word gScriptReloc1296
+		.word gScriptReloc1297
+		.word gScriptReloc1298
+		.word gScriptReloc1299
 		.word gScript1300
-		.word gScript1301
-		.word gScript1302
-		.word gScript1303
-		.word gScript1304
-		.word gScript1305
-		.word gScript1306
-		.word gScript1307
+		.word gScriptReloc1301
+		.word gScriptReloc1302
+		.word gScriptReloc1303
+		.word gScriptReloc1304
+		.word gScriptReloc1305
+		.word gScriptReloc1306
+		.word gScriptReloc1307
 		.word gScript1308
-		.word gScript1309
-		.word gScript1310
-		.word gScript1311
+		.word gScriptReloc1309
+		.word gScriptReloc1310
+		.word gScriptReloc1311
 		.word gScript1312
-		.word gScript1313
-		.word gScript1314
-		.word gScript1315
-		.word gScript1316
+		.word gScriptReloc1313
+		.word gScriptReloc1314
+		.word gScriptReloc1315
+		.word gScriptReloc1316
 		.word gScript1317
 		.word gScript1318
-		.word gScript1319
-		.word gScript1320
+		.word gScriptReloc1319
+		.word gScriptReloc1320
 		.word gScript1321
-		.word gScript1322
-		.word gScript1323
-		.word gScript1324
-		.word gScript1325
-		.word gScript1326
+		.word gScriptReloc1322
+		.word gScriptReloc1323
+		.word gScriptReloc1324
+		.word gScriptReloc1325
+		.word gScriptReloc1326
 		.word gScript1327
 		.word gScript1328

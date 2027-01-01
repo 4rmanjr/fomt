@@ -1,0 +1,5 @@
+@ rom: (script 137) size 0x4A sha256:f6ef23e32dcdff90f513dc3bcc40a7794f64792135139efe23743d9e982dd0c5
+@ CODE hex: 14000000211f000000230021230000002120000000200000
+gText_0137_0000::
+	.string "Tempat lilin\p"
+@ pad hex: 0000

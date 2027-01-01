@@ -1,0 +1,44 @@
+@ rom: (script 811) size 0x686 sha256:62cd4e85d9f2124792a9de2d6807084715f0c240ca2358c1403e21d21fcd849c
+@ CODE hex: 1c020000213f0000002301121b140000002300181600000023011b2a0000002300229201210d00000018340000002300225201210d000000231d22e40022910023012102000000231d225708210d000000230223012134000000211f0000002372212f000000231d212c000000230021210000002373212f000000230121210000002373212f000000230221210000002372212f000000230321210000002374212f000000230421210000002373212f000000230521210000002372212f000000230621210000002374212f000000230721210000002373212f000000230821210000002372212f000000230921210000002374212f000000230a21210000002372212f000000230b21210000002373212f000000230c21210000002300230d230e230f2310231121260000000116130000000018b90100002312212100000021200000002347214700000022f40121ee00000018be0100002312212100000021200000002348214700000022f40121ee00000018be0100002312212100000021200000002349214700000022f40121ee00000018be0100002374212f000000231d212c00000023132121000000212000000018be01000018be0100002400000000231d23032105000000231d225b08210d000000231d223f0123012108000000231d210c000000231d23012105000000231d23002301210a000000231d210c000000231d210f000000231d21800000002238012302213e0000002020000000
+@ JUMP hex: 010000000400000004000000ffffffff0100000035010000020000005501000003000000750100000400000095010000
+gText_0811_0000::
+	.string "Saya membawakan 3 barang langka dan \nberharga untuk Anda \nhari ini! Ini spesial\p\nuntukmu.\p"
+gText_0811_0001::
+	.string "3 jenis Apel ini\nbukan Apel biasa, \nmengerti? \p"
+gText_0811_0002::
+	.string "Ini adalah jenis yang pertama. \nNamanya SUGDW Apple. \p"
+gText_0811_0003::
+	.string "Nama aslinya sangat panjang:\nSuper Sangat Lezat\nApel Luar Biasa!\p"
+gText_0811_0004::
+	.string "Terkadang saya tidak dapat mengingat\nsemuanya...! \p"
+gText_0811_0005::
+	.string "Ini yang kedua: \nApple HMSGB! \p"
+gText_0811_0006::
+	.string "Itu kependekan dari Hyper \nMiracle Sweet Gorgeous \nApel Cantik!\p"
+gText_0811_0007::
+	.string "Yang itu juga sulit untuk \ndiingat!\p"
+gText_0811_0008::
+	.string "Akhirnya, saya punya ini. \nIni adalah Apel AEPFE!\p"
+gText_0811_0009::
+	.string "Itu kependekan dari:\nMalaikat Abadi Murni \nApel Elegan Segar. \p"
+gText_0811_0010::
+	.string "Lihat? Bahkan namanya \n sungguh luar biasa!\p"
+gText_0811_0011::
+	.string "Tentu saja, Anda harus makan\nmasing-masing untuk melihat betapa \nmenakjubkan rasanya!\p"
+gText_0811_0012::
+	.string "Harganya 500G. \nSangat murah, sangat murah. \p"
+gText_0811_0013::
+	.string "Yang manakah itu?"
+gText_0811_0014::
+	.string "SUGDW"
+gText_0811_0015::
+	.string "HMSGB"
+gText_0811_0016::
+	.string "AEPFE"
+gText_0811_0017::
+	.string "Tidak, terima kasih."
+gText_0811_0018::
+	.string "Terima kasih banyak!\nSaya tidak berpikir ada orang yang akan\npernah -- maksud saya...\p\nMata Anda bagus, Pak!\nSaya berangkat sekarang!\p"
+gText_0811_0019::
+	.string "Kamu bahkan tidak punya 500G?\nKasihan sekali kamu!\p"
+@ pad hex: 0000

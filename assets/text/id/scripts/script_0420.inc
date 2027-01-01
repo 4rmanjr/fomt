@@ -1,0 +1,5 @@
+@ rom: (script 420) size 0x47 sha256:6535ad9e0aeaa0ab80af2480c26a72b397f2c20e23d42fa6b917a4dda8291be3
+@ CODE hex: 14000000211f000000230021230000002120000000200000
+gText_0420_0000::
+	.string "Rak Anggur\p"
+@ pad hex: 00

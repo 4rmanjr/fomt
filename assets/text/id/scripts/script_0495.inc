@@ -1,0 +1,5 @@
+@ rom: (script 495) size 0x4A sha256:4b710abe387a75fbd6a207d411fcc42feb91e1bbc9efa367aae5406d7a24ff08
+@ CODE hex: 14000000211f000000230021230000002120000000200000
+gText_0495_0000::
+	.string "Gereja\n\p"
+@ pad hex: 0000
