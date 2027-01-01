@@ -5,11 +5,11 @@ gText_0695_0000::
 gText_0695_0001::
 	.string "Rick dan Popuri?\nMereka berdua bergegas \nsuatu tempat, tapi aku tidak\ntahu di mana...\p"
 gText_0695_0002::
-	.string "Terengah-engah...mengi...terkesiap...\p"
+	.string "Terengah...mengi...\p"
 gText_0695_0003::
 	.string "Rick! Ada apa! \nKe mana kamu lari?...\p"
 gText_0695_0004::
-	.string "Kamu merasa tidak enak badan, \njadi aku berlari ke Klinik untuk \nmembeli obat!\p"
+	.string "Kamu tak enak badan, jadi\naku berlari ke Klinik untuk\nbeli obat!\p"
 gText_0695_0005::
 	.string "Kamu sangat perhatian...\p"
 gText_0695_0006::
@@ -19,7 +19,7 @@ gText_0695_0007::
 gText_0695_0008::
 	.string "Kamu ikut juga, Rick?\nSepertinya kita membeli \ndua kali lipat dari \p\nyang kamu perlukan...\p\fMaaf, Bu...\p"
 gText_0695_0009::
-	.string "Jangan khawatir tentang hal itu. \nAku senang anak-anakku \nsangat memperhatikanku!\p\fTerima kasih, kalian berdua sayang...\p"
+	.string "Jangan khawatir. \nAku senang anak-anakku\nsangat peduli padaku!\p\fTerima kasih, sayang...\p"
 gText_0695_0010::
 	.string "Hati-hati ya Bu...\p"
 @ pad hex: 00

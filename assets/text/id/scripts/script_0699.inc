@@ -7,17 +7,17 @@ gText_0699_0001::
 gText_0699_0002::
 	.string "Halo, \xFF!. \p"
 gText_0699_0003::
-	.string "Apa? Kamu bilang suasana hatiku \n sedang bagus? \p\fItu karena aku!\nApakah kamu ingin tahu alasannya? \p"
+	.string "Apa? Katamu aku sedang\nbermood baik? \p\fItu karena aku!\nKamu mau tahu alasannya? \p"
 gText_0699_0004::
 	.string "Begini...tee-hee...\nAku mendapat surat dari \nsayangku hari ini...\p\fIni pertama kalinya\nseumur hidup!\p"
 gText_0699_0005::
 	.string "Apakah kamu ingin mendengar\napa yang dia tulis? \p"
 gText_0699_0006::
-	.string "Lillia sayang, \nBagaimana kabar Popuri dan Rick? \nAku baik-baik saja. Aku menulis dari\p\nsebuah gurun yang luas, di mana \npencarian bunga untuk \nmenyembuhkanmu telah menuntunku. \p\faku yakin aku akan menemukannya\nsegera, jadi jangan menyerah\nharapan. Jaga tokonya.\p\fDengan cinta, suamimu. \p"
+	.string "Lillia sayang, \nBagaimana Popuri dan Rick? \nAku baik. Aku menulis dari\p\ngurun luas, saat aku mencari\nbunga untuk menyembuhkanmu. \p\fAku yakin segera kutemukan,\njadi jangan menyerah.\nJaga tokonya.\p\fDengan cinta, suamimu. \p"
 gText_0699_0007::
 	.string "Bukankah dia luar biasa...?\p"
 gText_0699_0008::
-	.string "\x22Jaga toko\x22...\nMudah baginya untuk mengatakannya!\p"
+	.string "\x22Jaga toko\x22...\nEnak saja dia bilang begitu!\p"
 gText_0699_0009::
 	.string "Kenapa kamu tidak bisa bahagia\nseperti Ibu, Rick?\p"
 gText_0699_0010::

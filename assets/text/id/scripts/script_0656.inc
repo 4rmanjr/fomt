@@ -3,17 +3,17 @@
 gText_0656_0000::
 	.string "Sepertinya aku mungkin \nterkena sesuatu...\p\fAku merasa mual.\p\f\xFF), maukah kamu mengantar\naku ke Klinik?\p"
 gText_0656_0001::
-	.string "Terima kasih. Kamu manis sekali.\p"
+	.string "Terima kasih. Kamu manis.\p"
 gText_0656_0002::
 	.string "Istrimu tidak sakit.\p"
 gText_0656_0003::
 	.string "Kamu akan menjadi orang tua.\nSelamat!\p"
 gText_0656_0004::
-	.string "Selamat, Elli.\nKamu selalu menginginkan seorang bayi.\p"
+	.string "Selamat, Elli.\nKamu memang ingin bayi.\p"
 gText_0656_0005::
 	.string "Aku...aku mengerti.\p"
 gText_0656_0006::
-	.string "Aku tidak percaya aku sebenarnya\nhamil!\p"
+	.string "Tak percaya aku benar-benar\nhamil!\p"
 gText_0656_0007::
 	.string "Aku tak sabar memberi tahu \nNenek dan semuanya!\nAyo pulang!\p"
 gText_0656_0008::

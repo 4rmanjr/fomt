@@ -6,13 +6,13 @@ gText_0285_0000::
 gText_0285_0001::
 	.string "Ada telepon.\p"
 gText_0285_0002::
-	.string "Kamu bisa menelepon dengan 10G."
+	.string "Bisa menelepon dengan 10G."
 gText_0285_0003::
 	.string "Telepon."
 gText_0285_0004::
 	.string "Jangan menelepon."
 gText_0285_0005::
-	.string "Kamu butuh 10G untuk menelepon.\p"
+	.string "Butuh 10G untuk menelepon.\p"
 gText_0285_0006::
 	.string "Halo.\nIni Jaringan\nBelanja TV.\p\f"
 gText_0285_0007::
@@ -44,7 +44,7 @@ gText_0285_0019::
 gText_0285_0020::
 	.string "☆Karpet: 5.000G"
 gText_0285_0021::
-	.string "Tempat Tidur Besar harganya 10.000G.\nApakah kamu menginginkannya?\p"
+	.string "Tempat Tidur Besar 10.000G.\nMau beli?\p"
 gText_0285_0022::
 	.string "☆Tempat Tidur Besar: 10.000G"
 gText_0285_0023::
