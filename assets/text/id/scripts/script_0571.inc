@@ -182,13 +182,13 @@ gText_0571_0088::
 gText_0571_0089::
 	.string "Karena kamu telah datang dan \nmengunjungiku berkali-kali,\nSekarang aku akan memberimu \p\nRumput Putih sebagai tanda\n terima kasihku.\p"
 gText_0571_0090::
-	.string "Ngomong-ngomong, aku hanya \nmenyukai persembahan terakhir itu.\pSampai jumpa. \p"
+	.string "Ngomong-ngomong, aku hanya \nsuka persembahan terakhir itu.\pSampai jumpa. \p"
 gText_0571_0091::
 	.string "Ngomong-ngomong, aku sangat\nmenyukai persembahan\nterakhir itu. Sampai jumpa.\p"
 gText_0571_0092::
 	.string "Ngomong-ngomong, aku tidak terlalu \nmenyukai atau tidak menyukai \npersembahan terakhir itu. Sampai jumpa sekarang. \p"
 gText_0571_0093::
-	.string "Ngomong-ngomong, aku benar-benar tidak \nmenyukai persembahan terakhir itu.\nSampai jumpa. \p"
+	.string "Ngomong-ngomong, aku benar-benar tidak \nsuka persembahan terakhir itu.\nSampai jumpa. \p"
 gText_0571_0094::
 	.string "Ngomong-ngomong, aku\nbenar-benar benci persembahan\nterakhir itu. Sampai jumpa.\p"
 gText_0571_0095::
