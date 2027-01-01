@@ -36,7 +36,7 @@ gText_1025_0015::
 gText_1025_0016::
 	.string "Hei, bagaimana kabarmu?\p"
 gText_1025_0017::
-	.string "Penginapan ini lebih baik daripada \nPenginapan lain yang pernah aku tidur\nin! Makanannya enak, dan \p\nsangat murah. \p\fJadi, aku tinggal di sini setiap tahun.\p"
+	.string "Penginapan ini lebih baik daripada \nPenginapan lain yang pernah aku\ntiduri! Makanannya enak, dan \p\nsangat murah. \p\fJadi, aku tinggal di sini setiap tahun.\p"
 gText_1025_0018::
 	.string "Popuri sungguh \ngadis yang manis...\p"
 gText_1025_0019::

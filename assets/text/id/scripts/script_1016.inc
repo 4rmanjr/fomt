@@ -16,7 +16,7 @@ gText_1016_0005::
 gText_1016_0006::
 	.string "Apakah kamu mencoba membuat\naku marah padamu?\nItu tidak baik!\p"
 gText_1016_0007::
-	.string "Apakah kamu suka binatang?\nAku punya beberapa hewan bagus untuk\njual! Harga rahasia hanya untuk\p\nkamu. Bug langka juga!\p"
+	.string "Apakah kamu suka binatang?\nAku punya hewan-hewan bagus untuk\ndijual! Harga rahasia hanya untuk\p\nkamu. Bug langka juga!\p"
 gText_1016_0008::
 	.string "Maaf, tapi aku tidak bisa\nmenjual ini kepada siapa pun! \nCoba berikan kepada orang lain \nlainnya, oke?\p"
 gText_1016_0009::
@@ -24,7 +24,7 @@ gText_1016_0009::
 gText_1016_0010::
 	.string "Maksudmu kamu memberikan\nini kepadaku secara GRATIS?\p\fAku bisa menjual ini dengan harga banyak kepada\nwanita yang tepat...\p\fMaksudku, er...Aku akan menghargai \nitu selamanya. Terima kasih!\p"
 gText_1016_0011::
-	.string "Aku akan membelinya darimu dengan harga\nharga yang mahal!\p\fMaksudmu itu hadiah?\nKamu benar-benar orang suci!\p"
+	.string "Aku akan membelinya darimu dengan\nharga yang mahal!\p\fMaksudmu itu hadiah?\nKamu benar-benar orang suci!\p"
 gText_1016_0012::
 	.string "Semoga berhasil! Jika\ntidak berhasil, aku \nberjanji untuk membelinya kembali.\p"
 gText_1016_0013::
