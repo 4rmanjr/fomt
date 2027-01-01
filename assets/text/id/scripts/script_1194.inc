@@ -4,7 +4,7 @@
 gText_1194_0000::
 	.string "Hai, \xFF!. \nAku tidak sabar menunggu \nkembang api dimulai!\p"
 gText_1194_0001::
-	.string "Undang ke pesta kembang api?"
+	.string "Ajak menonton kembang api?"
 gText_1194_0002::
 	.string "Undang."
 gText_1194_0003::

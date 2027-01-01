@@ -3,7 +3,7 @@
 gText_1184_0000::
 	.string "Stu menimbulkan masalah \nke mana pun aku membawa \ndia!\p"
 gText_1184_0001::
-	.string "Selamat. Itu \nkarena kamu memperlakukan \nhewanmu dengan sangat baik! \p"
+	.string "Selamat. Itu\nkarena kamu memperlakukan \nhewanmu dengan sangat baik! \p"
 gText_1184_0002::
 	.string "Jika kamu memberi hewan kamu \nlebih banyak kasih sayang, kamu bisa \nmenang tahun depan. \p"
 @ pad hex: 000000
