@@ -3,9 +3,9 @@
 gText_0789_0000::
 	.string "Aku senang mereka selesai \nberkelahi. Sekarang aku bisa \nmenikmati makananku!\p"
 gText_0789_0001::
-	.string "Terima kasih telah membantu menyelesaikan \nhal, \xFF!. \p"
+	.string "Terima kasih sudah bantu\ndamai, \xFF!. \p"
 gText_0789_0002::
-	.string "Aku penasaran dengan apa mereka \nbertengkar \n...?\p"
+	.string "Aku penasaran apa yang\nmereka perdebatkan\ndari awal...?\p"
 gText_0789_0003::
-	.string "Sekarang makananku tidak terasa\nenak lagi...\nSungguh sia-sia!\p"
+	.string "Sekarang makananku tak\nenak lagi...\nSungguh sia-sia!\p"
 @ pad hex: 00

@@ -8,9 +8,9 @@ gText_0716_0001::
 gText_0716_0002::
 	.string "Aku terlalu sibuk."
 gText_0716_0003::
-	.string "Hebat! Kalau begitu, datanglah\nsekitar jam 10 pagi. \p\fKami akan membayar kamu, tentu saja. \p"
+	.string "Hebat! Kalau begitu, datang\nsekitar jam 10 pagi. \p\fTentu kami akan membayarmu. \p"
 gText_0716_0004::
-	.string "Oh ya. Kami membutuhkan satu\norang lagi, jadi undanglah seseorang \nkalau ada yang terpikir olehmu. \p"
+	.string "Oh ya. Kami butuh satu orang\nlagi, jadi undang seseorang \nkalau terpikir. \p"
 gText_0716_0005::
-	.string "Itu bisa dimengerti. \nkamu punya ladang sendiri \nuntuk diurus! \p\fMaukah kamu menanyakan seseorang tentangku,\nlalu? Kamu masih bisa datang \njuga, tentu saja!\p"
+	.string "Itu wajar. \nKamu punya peternakan sendiri \nuntuk diurus! \p\fMau tanya seseorang untukku?\nKamu juga masih bisa datang, \ntentu saja!\p"
 @ pad hex: 00

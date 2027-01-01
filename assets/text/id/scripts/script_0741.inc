@@ -3,9 +3,9 @@
 gText_0741_0000::
 	.string "Maaf mengganggumu\nsangat terlambat. \p"
 gText_0741_0001::
-	.string "Kelihatannya aku kurang sehat?\nYa, ada alasannya.\p\fSetelah berbicara denganmu, aku \nmenulis surat kepada Aja dan memberi tahu\nsemua perasaanku \p\ntentang dia. \p\fResponnya datang hari ini.\p"
+	.string "Aku kurang sehat?\nYa, ada alasannya.\p\fSetelah bicara denganmu,\naku menulis ke Aja dan bilang\nsemua perasaanku \p\npadanya. \p\fBalasannya tiba hari ini.\p"
 gText_0741_0002::
-	.string "Aja bilang dia sudah \npunya pacar \ndi kota!\p\fTidak beruntung bagiku, kurasa.\p"
+	.string "Aja bilang dia sudah\npunya pacar di kota!\p\fSayang sekali, ya.\p"
 gText_0741_0003::
-	.string "Tidak, jangan salahkan dirimu sendiri. \nBegini, sebenarnya aku sangat \nberterima kasih padamu. \p\fJika aku tidak menulis \nsurat itu, aku tidak akan pernah \nmengetahui Aja sedang jatuh cinta\p\ndengan orang lain.\p\fTapi, sekarang aku tahu\nuntuk menyerah padanya. Terima kasih \nsekali lagi, \xFF!. \p\nJangan lupa menguncimu \npintu di malam hari. \p"
+	.string "Tidak, jangan salahkan\ndirimu. Aku justru sangat\nberterima kasih padamu. \p\fKalau aku tak menulis surat\nitu, aku tak akan pernah\ntahu Aja mencintai orang \p\nlain. \p\fTapi kini aku tahu harus\nmenyerah. Terima kasih lagi, \n\xFF!. \p\nJangan lupa kunci pintu \nrumahmu malam hari. \p"
 @ pad hex: 00

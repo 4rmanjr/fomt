@@ -3,11 +3,11 @@
 gText_0799_0000::
 	.string "Aaahh...Aku hanya merasa \ntidak ingin bekerja lagi...\p"
 gText_0799_0001::
-	.string "Oh, \xFF!, \nmaaf aku tidak memperhatikanmu. \p"
+	.string "Oh, \xFF!, \nmaaf aku tak melihatmu. \p"
 gText_0799_0002::
-	.string "Apakah kamu datang untuk bertanya tentang ekspansi\n? Maaf, tapi aku \ntidak bisa melakukannya sekarang. \p"
+	.string "Kamu mau tanya soal perluasan?\nMaaf, aku tak bisa \nsekarang. \p"
 gText_0799_0003::
-	.string "Aku sungguh tidak bersemangat \ntentang hal itu sekarang. Sepertinya aku sedang\nkehilangan semangat. \p"
+	.string "Aku tak bersemangat soal\nitu sekarang. Sepertinya aku\nsedang jenuh. \p"
 gText_0799_0004::
 	.string "Aku akan bangkit tengah\nlagi, tapi tidak sekarang. \p\fMaaf. \p"
 @ pad hex: 00

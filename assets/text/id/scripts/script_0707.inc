@@ -9,7 +9,7 @@ gText_0707_0002::
 gText_0707_0003::
 	.string "....Apa itu? \p"
 gText_0707_0004::
-	.string "Yah...Ada \nkalung cantik di rumah Saibara,\ndan menurutku itu akan membuatku\p\nterlihat sangat dewasa...\p\fMaukah kamu membelikannya untukku...?\p"
+	.string "Yah...Ada kalung cantik\ndi rumah Saibara, dan\nmenurutku itu akan membuatku\p\ntampak dewasa...\p\fMaukah kamu membelikannya? \p"
 gText_0707_0005::
 	.string "Berapa harganya?\p"
 gText_0707_0006::
@@ -19,7 +19,7 @@ gText_0707_0007::
 gText_0707_0008::
 	.string "Kebanyakan, ya...?\p"
 gText_0707_0009::
-	.string "Tidak mungkin aku menghabiskan\nsebanyak itu untuk membeli sebuah kalung!\p"
+	.string "Tak mungkin aku belanja\nsebanyak itu untuk kalung!\p"
 gText_0707_0010::
 	.string "Tapi...\p"
 gText_0707_0011::
@@ -27,7 +27,7 @@ gText_0707_0011::
 gText_0707_0012::
 	.string "Aku hanya ingin itu terlihat \nlebih bagus untukmu!!\p\fKamu tidak harus \nsangat jahat padaku...\p\fHiks, hiks...\p"
 gText_0707_0013::
-	.string "Jangan menangis di depanku!\nOK, oke, aku akan membelikannya untukmu\nnanti. \p"
+	.string "Jangan menangis!\nOke, oke, nanti kubelikan\nkalungnya. \p"
 gText_0707_0014::
 	.string "Terima kasih, Kai!\p"
 gText_0707_0015::

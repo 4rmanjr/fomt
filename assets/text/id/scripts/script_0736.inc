@@ -6,15 +6,15 @@ gText_0736_0000::
 gText_0736_0001::
 	.string "Oh! Hai, \xFF!. \p"
 gText_0736_0002::
-	.string "Bagaimana kamu menyukai\n kehidupan pernikahanmu? Butuh beberapa\npenyesuaian, aku yakin!\p"
+	.string "Bagaimana kehidupan\npernikahanmu? Pasti butuh\npenyesuaian, ya!\p"
 gText_0736_0003::
-	.string "Apa yang aku lakukan? \nAku sedang mencari rumput untuk\nayahku yang dia butuhkan \p\nuntuk penelitiannya. \p"
+	.string "Apa yang kulakukan? \nAku sedang mencari rumput\nuntuk Ayah, dia butuh \p\nuntuk penelitiannya. \p"
 gText_0736_0004::
 	.string "Kamu baik sekali."
 gText_0736_0005::
 	.string "Aku mengerti."
 gText_0736_0006::
-	.string "Aku mencoba membantu ayahku. \nSelain itu, aku benar-benar menikmati\nitu!\p"
+	.string "Aku coba bantu Ayah. \nLagipula aku memang suka\nmelakukannya!\p"
 gText_0736_0007::
 	.string "Maaf mengganggu kamu. \nAku harus kembali sekarang. \p\fSemoga berhasil di ladang!\p"
 gText_0736_0008::
