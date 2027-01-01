@@ -5,11 +5,11 @@ gText_0751_0000::
 gText_0751_0001::
 	.string "Hai, apa kabarmu? \p"
 gText_0751_0002::
-	.string "Bagaimana kehidupan bertani\nmenurutmu? Beri tahu aku jika kamu \nmembutuhkan sesuatu. \p"
+	.string "Bagaimana kehidupan bertani\nmenurutmu? Bilang kalau\nbutuh sesuatu. \p"
 gText_0751_0003::
-	.string "Aku akan mencoba membantu kamu \nsemampu aku. \p"
+	.string "Aku akan bantu semampuku. \p"
 gText_0751_0004::
-	.string "Halo? Apakah ada orang di rumah?\nHalo?\p"
+	.string "Halo? Ada orang di rumah?\nHalo?\p"
 gText_0751_0005::
 	.string "Apa itu?\nTunggu sebentar. \p"
 gText_0751_0006::
@@ -37,25 +37,25 @@ gText_0751_0016::
 gText_0751_0017::
 	.string "Berapa yang akan\nkamu bayar...?\p"
 gText_0751_0018::
-	.string "Coba lihat...Aku akan membayar \n10000G per lukisan!\p"
+	.string "Coba lihat...Aku mau bayar\n10000G per lukisan!\p"
 gText_0751_0019::
 	.string "Sebanyak itu?!\p"
 gText_0751_0020::
 	.string "Kamu harus menjual!\p"
 gText_0751_0021::
-	.string ".......\nAku minta maaf, tapi aku tidak bisa\nmenjual lukisan aku kepada kamu.\p"
+	.string ".......\nMaaf, tapi aku tak bisa\nmenjual lukisanku padamu.\p"
 gText_0751_0022::
 	.string "...Mengapa tidak?\p"
 gText_0751_0023::
 	.string "Apakah kamu yakin? \nPikirkan semua \nuang itu!\p"
 gText_0751_0024::
-	.string "Maafkan aku, Sasha. \p\fAku melukis langsung dari \nhati aku. \p\fJika aku menjual lukisanku, itu \nseperti menjual \nsepotong hatiku.\p"
+	.string "Maafkan aku, Sasha. \p\fAku melukis langsung\ndari hati. \p\fMenjual lukisanku seperti\nmenjual sepotong hatiku.\p"
 gText_0751_0025::
 	.string "...\p"
 gText_0751_0026::
 	.string "Jeff...\p"
 gText_0751_0027::
-	.string "Aku tahu kamu tidak akan mengubah\npikiranmu. Sangat disayangkan \n! \p\fAku pikir ini sangat bagus\npeluang bisnis.\p\fAku mengagumi tekad kamu,\nmeskipun begitu. \p"
+	.string "Kamu tak akan berubah\npikiran. Sayang sekali \n! \p\fKukira ini peluang bisnis\nyang bagus.\p\fTapi aku kagum pada\ntekadmu. \p"
 gText_0751_0028::
 	.string "Aku bangga padamu, sayang. \p"
 gText_0751_0029::

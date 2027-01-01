@@ -6,7 +6,7 @@ gText_0750_0000::
 gText_0750_0001::
 	.string "Ada apa, Sayang? \p"
 gText_0750_0002::
-	.string "Maukah kamu membacakanku sebuah cerita?\p"
+	.string "Mau bacakan aku cerita?\p"
 gText_0750_0003::
 	.string "Jika kamu mau. \p"
 gText_0750_0004::
@@ -18,7 +18,7 @@ gText_0750_0006::
 gText_0750_0007::
 	.string "Ayo bermain!\p"
 gText_0750_0008::
-	.string "Tidak, Stu. Aku yakin\n\xFF! memiliki \npekerjaan yang harus diselesaikan. \p"
+	.string "Tidak, Stu. Aku yakin\n\xFF! masih ada \nkerjaan. \p"
 gText_0750_0009::
 	.string "Tolong...??\p"
 gText_0750_0010::
@@ -32,25 +32,25 @@ gText_0750_0013::
 gText_0750_0014::
 	.string "Ayo main lagi!\p"
 gText_0750_0015::
-	.string "Menurutku cukup, Stu.\n\xFF! memang ada\nhal lain yang harus dilakukan. \p"
+	.string "Cukup, Stu.\n\xFF! ada \nhal lain yang harus dikerjakan. \p"
 gText_0750_0016::
 	.string "...... Oke. \p"
 gText_0750_0017::
-	.string "Ucapkan terima kasih sekarang. \p"
+	.string "Bilang terima kasih sekarang. \p"
 gText_0750_0018::
 	.string "Terima kasih!\p"
 gText_0750_0019::
-	.string "Terima kasih telah membantu aku\ndengan Stu. \p"
+	.string "Terima kasih sudah bantu\naku dengan Stu. \p"
 gText_0750_0020::
 	.string "Datanglah kapan saja.\p"
 gText_0750_0021::
 	.string "Waaa.....\p"
 gText_0750_0022::
-	.string "Jangan menangis sekarang. Ini bukan salah \n\xFF!\p"
+	.string "Jangan menangis. Ini bukan\nsalah \xFF!\p"
 gText_0750_0023::
 	.string "Tapi...tapi...OK.\p"
 gText_0750_0024::
-	.string "Ayo pulang sekarang, \nStu. Aku akan memberimu hadiah. \p"
+	.string "Ayo pulang, \nStu. Nanti kuberi hadiah. \p"
 gText_0750_0025::
 	.string "Maaf... \p"
 @ pad hex: 00

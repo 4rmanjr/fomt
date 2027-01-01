@@ -5,17 +5,17 @@ gText_0745_0000::
 gText_0745_0001::
 	.string "Hore!! Ini \xFF!!\p"
 gText_0745_0002::
-	.string "Terima kasih sudah datang. Tetaplah\nsekitar untuk sementara waktu. \p"
+	.string "Terima kasih sudah datang.\nMampirlah sebentar. \p"
 gText_0745_0003::
 	.string "Apakah ladang membuatmu\nsibuk?\p"
 gText_0745_0004::
-	.string "Tidak mudah menjalankan \npertanian. Aku mengagumi seseorang \nyang dapat melakukannya sendiri!\p"
+	.string "Tak mudah mengurus lahan.\nAku kagum pada yang bisa\nsendiri!\p"
 gText_0745_0005::
 	.string "Aku bisa belajar\ndarimu, ya.\p"
 gText_0745_0006::
 	.string "Elli juga bekerja keras. \p\fIni hari liburnya, tapi dia\nmempelajari buku kedokteran\nmeski begitu. \p"
 gText_0745_0007::
-	.string "Benar sekali, dia seorang saudara perempuan. \p"
+	.string "Dia saudara yang hebat. \p"
 gText_0745_0008::
 	.string "Bukan apa-apa, sungguh...\p"
 gText_0745_0009::
@@ -25,7 +25,7 @@ gText_0745_0010::
 gText_0745_0011::
 	.string "Ada apa?\p"
 gText_0745_0012::
-	.string "Saat aku mengeluarkan bukunya,\nada surat yang keluar bersamanya!\p\fDitujukan padamu, \nNenek!\p"
+	.string "Saat kubuka bukunya, ada\nsurat ikut keluar!\p\fItu untukmu, \nNenek!\p"
 gText_0745_0013::
 	.string "Apa?\p"
 gText_0745_0014::
@@ -39,6 +39,6 @@ gText_0745_0017::
 gText_0745_0018::
 	.string "Dear Ellen,\nAku menulis ini pada \nhari cucu kami Elli\n lahir. \nAku benar-benar bahagia, dan\nbersyukur memilikimu sebagai\nistriku. Terima kasih. \nKapan kamu akan membaca\nsurat ini? Aku terlalu malu\nuntuk memberikannya kepadamu secara langsung,\njadi aku akan menyembunyikannya di sini saja.\nTolong, meskipun kamu \nmenemukan ini, jangan\nberi tahu aku kamu menemukannya.\nAkan sangat memalukan!\p"
 gText_0745_0019::
-	.string "Aku tidak percaya dia menulis\nini pada hari aku dilahirkan!...\p\fMengapa dia tidak memberikan ini\nkepadamu, Nenek?\p"
+	.string "Tak percaya dia menulis ini\nsaat aku lahir!...\p\fKenapa tak diberikannya\npadamu, Nenek?\p"
 gText_0745_0020::
-	.string "Dia sangat pemalu dan \nmudah malu. \p\fAku tidak percaya dia bahkan \nmenulis perasaannya \nseperti yang dia lakukan!\p\nDia ada di surga sekarang, jadi \nAku akan menyimpannya baik-baik...\p"
+	.string "Dia sangat pemalu dan\nmudah malu. \p\fTak percaya dia sampai\nmenulis perasaannya!\p\nDia di surga sekarang, jadi\naku akan menyimpannya\nbaik-baik...\p"

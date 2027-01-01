@@ -3,15 +3,15 @@
 gText_0764_0000::
 	.string "Selamat datang. \p"
 gText_0764_0001::
-	.string "Terima kasih atas kedatanganmu. \p"
+	.string "Terima kasih sudah datang. \p"
 gText_0764_0002::
-	.string "Aku hanya menjual barang\nberkualitas terbaik. Tidak usah buru-buru. \p"
+	.string "Aku hanya jual barang\nberkualitas. Santai saja. \p"
 gText_0764_0003::
 	.string "Hai!\p"
 gText_0764_0004::
 	.string "Halo, Karen.\nJarang-jarang melihatmu\ndi sini. \p"
 gText_0764_0005::
-	.string "Lagipula aku sedang berada di pantai,\ndan ingin mengunjungi\ntoko barumu. \p\fAku pernah mendengar rumor tentang hal itu. \p"
+	.string "Aku sedang di pantai, dan\nmau melihat toko barumu. \p\fAku pernah dengar kabarnya. \p"
 gText_0764_0006::
 	.string "Sungguh indah...!!\p"
 gText_0764_0007::
@@ -21,7 +21,7 @@ gText_0764_0008::
 gText_0764_0009::
 	.string "Namaku Won,\nseorang penjual keliling.\p"
 gText_0764_0010::
-	.string "Oh, aku pernah mendengar tentangmu!\nNamaku Karen.\p"
+	.string "Oh, aku pernah dengar\nsoal kamu! Namaku Karen.\p"
 gText_0764_0011::
 	.string "Karen...Itu nama yang sangat \nindah!\p"
 gText_0764_0012::
@@ -37,13 +37,13 @@ gText_0764_0016::
 gText_0764_0017::
 	.string "Seleramu bagus!\nSaat ini adalah waktu emas \nwaktu layanan,\p\njadi kamu bisa membawa pulang \napa saja secara gratis.\p"
 gText_0764_0018::
-	.string "Benar-benar?! Wah, terima kasih!\nAku ambil ini.\p"
+	.string "Serius?! Wah, makasih!\nAku ambil ini.\p"
 gText_0764_0019::
 	.string "Sampai jumpa lagi, oke?\p"
 gText_0764_0020::
-	.string "Aku akan datang! Sampai jumpa. \p"
+	.string "Aku akan datang! Dadah. \p"
 gText_0764_0021::
 	.string "Waktu pelayanan emas, ya? \nApa yang harus aku ambil...?\p"
 gText_0764_0022::
-	.string "Masa layanan emas sudah berakhir!\nKalau mau sesuatu, kamu\nharus bayar!\p"
+	.string "Masa layanan gratis sudah\nhabis! Mau sesuatu,\nhanya bisa bayar! \p"
 @ pad hex: 00
