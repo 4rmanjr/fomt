@@ -1,7 +1,7 @@
 @ rom: (script 959) size 0x1D7 sha256:c07d261c6f24086e437526f1522b11ca49710b915ba294401028e8f5827d51ea
 @ CODE hex: cc000000230f21830000002300121b160000002300181800000023011b24000000230f2180000000230f21820000002300121b3a0000002300183c00000023011b88000000230f2300210600000021130000002105000000211f000000233f212f000000230f212c000000230021210000002120000000230f23002105000000230f218000000018ca000000230f2300210600000021130000002105000000211f0000002340212f000000230f212c000000230121210000002120000000230f23002105000000230f21800000002000
 gText_0959_0000::
-	.string "Elli, kamu sungguh \npengantin cantik...!\p\fKamu hanya memikirkan \naku dan Stu, tapi sekarang kamu \nharus berkonsentrasi pada\p\nkeluarga barumu. \p"
+	.string "Elli, kamu pengantin yang\ncantik...!\p\fKamu selalu memikirkan\naku dan Stu, tapi sekarang\nfokus \p\npada keluarga barumu. \p"
 gText_0959_0001::
-	.string "Menyaksikan Elli menikah\nmembuatku bertekad untuk\nhidup untuk melihat Stu menikah! \p"
+	.string "Melihat Elli menikah membuatku\nbertekad hidup untuk melihat\nStu menikah! \p"
 @ pad hex: 00

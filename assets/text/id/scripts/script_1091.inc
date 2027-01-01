@@ -1,7 +1,7 @@
 @ rom: (script 1091) size 0x1AB sha256:aef49737ebe13be0a5f1e622443969b7e7e6ea8bb98e0e5e5b7105309fd83c32
 @ CODE hex: cc000000230d21830000002300121b160000002300181800000023011b24000000230d2180000000230d2300210600000021130000002105000000228801213d0000002300121b4e0000002300185000000023011b74000000211f0000002375212f000000230d212c00000023002121000000188e000000211f0000002375212f000000230d212c000000230121210000002120000000230d21810000002300121ba9000000230018ab00000023011bb9000000230d2305217d000000230d2180000000230d23002105000000200000
 gText_1091_0000::
-	.string "Di sinilah kamu memasang\ntaruhan atau menukar medali dengan\nhadiah. \p\fJuga, beritahu aku di sini\njika kamu ingin balapan. \p"
+	.string "Di sini kamu bisa pasang\ntaruhan atau tukar medali\ndengan hadiah. \p\fBeritahu aku juga kalau\nmau ikut lomba. \p"
 gText_1091_0001::
-	.string "Kamu bisa bertaruh bahkan jika kamu \nbalapan. Kebanyakan orang bertaruh pada \ndiri mereka sendiri. \p"
+	.string "Kamu bisa bertaruh walau\nikut balapan. Kebanyakan\nbertaruh pada dirinya. \p"
 @ pad hex: 00

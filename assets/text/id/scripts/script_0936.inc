@@ -5,6 +5,6 @@ gText_0936_0000::
 gText_0936_0001::
 	.string "Oh ya, aku hampir lupa \nuntuk apa aku datang ke sini! \p\fMaukah kamu datang ke \npernikahan kami? \p"
 gText_0936_0002::
-	.string "Kamu sekarang dapat mencium pengantin wanita. \p"
+	.string "Silakan cium pengantin. \p"
 gText_0936_0003::
-	.string "Bersulang untuk pengantin baru! \p"
+	.string "Bersulang buat pengantin! \p"

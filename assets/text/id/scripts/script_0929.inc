@@ -5,7 +5,7 @@ gText_0929_0000::
 gText_0929_0001::
 	.string "Halo. \p"
 gText_0929_0002::
-	.string "Terima kasih sudah datang! \nOrang lain di kota ini tidak pernah \nmembaca buku, lho. \p"
+	.string "Terima kasih sudah datang! \nOrang sini tak pernah baca\nbuku, lho. \p"
 gText_0929_0003::
 	.string "Benarkah? Tapi ada \nbanyak buku bagus di sini! \p"
 gText_0929_0004::
@@ -17,7 +17,7 @@ gText_0929_0006::
 gText_0929_0007::
 	.string "Ini bukan masalah besar.\nApakah kamu ingin membacanya?\p"
 gText_0929_0008::
-	.string "Jika kamu benar-benar ingin aku \nmembacanya, aku akan dengan senang hati melakukannya!\p"
+	.string "Kalau kamu benar-benar mau\naku membacanya, aku mau!\p"
 gText_0929_0009::
 	.string "Hebat! Aku akan membawakannya\nuntukmu nanti. \p"
 gText_0929_0010::

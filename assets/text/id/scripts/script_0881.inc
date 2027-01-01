@@ -3,5 +3,5 @@
 gText_0881_0000::
 	.string "Kenapa mengejutkan sekali\nanak-anak cepat tumbuh?!...\p"
 gText_0881_0001::
-	.string "Kalau saja aku sembuh,\nsuamiku bisa pulang...\p\fKalau dia di sini bersamaku,\nsemuanya akan baik-baik saja...\p"
+	.string "Kalau saja aku sembuh,\nsuamiku bisa pulang...\p\fKalau dia di sini bersamaku,\nsemua akan baik-baik saja...\p"
 @ pad hex: 00

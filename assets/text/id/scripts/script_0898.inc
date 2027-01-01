@@ -3,7 +3,7 @@
 gText_0898_0000::
 	.string "Hei, pernikahannya akan segera\n dimulai!\p"
 gText_0898_0001::
-	.string "Pernikahan siapa?\nMilikku dan Popuri, tentu saja!\p\fKamu belum dengar dari Rick?\nIni mulai sekarang. \nAyo pergi!\p"
+	.string "Pernikahan siapa?\nMilikku dan Popuri!\p\fKamu belum dengar dari Rick?\nIni mulai sekarang. \nAyo pergi!\p"
 gText_0898_0002::
 	.string "Silakan cium pengantin.\p"
 gText_0898_0003::
