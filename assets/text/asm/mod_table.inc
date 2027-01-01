@@ -11,18 +11,18 @@
 		.word gScriptReloc0008
 		.word gScriptReloc0009
 		.word gScript0010
-		.word gScript0011
-		.word gScript0012
-		.word gScript0013
+		.word gScriptReloc0011
+		.word gScriptReloc0012
+		.word gScriptReloc0013
 		.word gScript0014
 		.word gScript0015
-		.word gScript0016
-		.word gScript0017
-		.word gScript0018
-		.word gScript0019
-		.word gScript0020
-		.word gScript0021
-		.word gScript0022
+		.word gScriptReloc0016
+		.word gScriptReloc0017
+		.word gScriptReloc0018
+		.word gScriptReloc0019
+		.word gScriptReloc0020
+		.word gScriptReloc0021
+		.word gScriptReloc0022
 		.word gScript0023
 		.word gScript0024
 		.word gScript0025

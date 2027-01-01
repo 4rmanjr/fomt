@@ -151,6 +151,11 @@ test-tools-serial:
 
 .PHONY: test-tools test-tools-serial
 
+translation-status:
+	@python3 tools/scripts/translation_status.py
+
+.PHONY: translation-status
+
 # ===================
 # = ASET SOURCE     =
 # ===================

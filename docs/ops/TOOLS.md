@@ -1,4 +1,5 @@
 # Tool bantu (`tools/scripts/`)
+- `tools/scripts/translation_status.py` — status overlay terjemahan ID (`assets/text/id/scripts` vs source EN): jumlah script berteks, overlay terisi, daftar rentang sudah diterjemahkan, 20 script berikutnya; `--write` memperbarui blok `STATUS` di `docs/decomp/TERJEMAHAN-ID.md`, `--check` exit 1 bila blok basi. Target Make: `make translation-status`.
 
 Katalog tool + flag. Kalau perilaku tool berubah, ubah **berkas ini** (bukan
 `AGENTS.md`) dan rujuk dari sana. Aturan invarian: [`AGENTS.md`](../../AGENTS.md).

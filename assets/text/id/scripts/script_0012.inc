@@ -1,0 +1,5 @@
+@ rom: (script 12) size 0x69 sha256:d2cf997543a852981f9a074b8eb66852c5bf07a7aafb68acf2f2559ce78e8718
+@ CODE hex: 1c000000211f000000230021210000002120000000230022a900211b00000020
+gText_0012_0000::
+	.string "Bermain yang baik\ndengan \xFF#, Hannah.\n\p"
+@ pad hex: 000000

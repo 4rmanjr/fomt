@@ -37,6 +37,13 @@ make compare                  # fomt.gba: OK
 
 ## Status
 
+<!-- STATUS:BEGIN -->
+Script berteks (EN): **1167**
+Overlay ID: **19** · tersisa: **1148**
+Sudah diterjemahkan: 0001-0003, 0005-0013, 0016-0022
+Berikutnya: 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042
+<!-- STATUS:END -->
+
 - [x] Pilot overlay: `script_0002`, `script_0003`
 - [x] Batch awal: `script_0001`, `script_0005`–`script_0010`
 - [ ] Batch berikutnya (lanjutkan dari indeks setelah yang belum punya overlay;
