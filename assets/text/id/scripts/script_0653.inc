@@ -12,9 +12,9 @@ gText_0653_0003::
 gText_0653_0004::
 	.string "Hari jadi kami"
 gText_0653_0005::
-	.string "ulang tahunku"
+	.string "Ulang tahunku"
 gText_0653_0006::
-	.string "ulang tahunmu"
+	.string "Ulang tahunmu"
 gText_0653_0007::
 	.string "Ha! Terkadang kamu benar-benar\nseperti karakter dalam cerita!\nIni hari ulang tahunmu, konyol!\p\nSelamat ulang tahun!\p"
 gText_0653_0008::
@@ -28,7 +28,7 @@ gText_0653_0011::
 gText_0653_0012::
 	.string "Aku tidak percaya kamu salah mengartikan\nulang tahunmu dan ulang tahunku!\nTerkadang aku bertanya-tanya apa \p\n yang ada di kepalamu, \n\xFF).\p"
 gText_0653_0013::
-	.string "ulang tahun \xFF*"
+	.string "Ulang tahun \xFF*"
 gText_0653_0014::
 	.string "Apakah kamu lupa\nulang tahunmu sendiri, serta \n\xFF*? \p\nSebaiknya jangan lupa\ntahun depan, atau aku akan\n marah, \xFF)! \p"
 gText_0653_0015::

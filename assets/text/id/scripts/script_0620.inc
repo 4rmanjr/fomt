@@ -14,7 +14,7 @@ gText_0620_0004::
 gText_0620_0005::
 	.string "Ulang tahunmu."
 gText_0620_0006::
-	.string "ulang tahun \xFF*."
+	.string "Ulang tahun \xFF*."
 gText_0620_0007::
 	.string "Aku tidak percaya kamu akan\nbingung dengan ulang tahunmu sendiri \ndengan ulang tahun putramu!\p\fKamu benar-benar lucu, \n\xFF).\p"
 gText_0620_0008::

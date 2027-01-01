@@ -14,7 +14,7 @@ gText_0861_0004::
 gText_0861_0005::
 	.string "hari jadiku"
 gText_0861_0006::
-	.string "ulang tahunmu"
+	.string "Ulang tahunmu"
 gText_0861_0007::
 	.string "Hari jadi kita? \nHmm...\nSampai jumpa.\p"
 gText_0861_0008::
@@ -28,9 +28,9 @@ gText_0861_0011::
 gText_0861_0012::
 	.string "ulang tahunku? \nHmm...\nSampai jumpa.\p"
 gText_0861_0013::
-	.string "ulang tahunku"
+	.string "Ulang tahunku"
 gText_0861_0014::
-	.string "ulang tahun \xFF*"
+	.string "Ulang tahun \xFF*"
 gText_0861_0015::
 	.string "Kamu sekarang sudah menjadi pria dewasa.\nMeskipun begitu, kamu masih terlihat \nlebih seperti bayi bagiku...\p"
 gText_0861_0016::

@@ -12,11 +12,11 @@ gText_0632_0003::
 gText_0632_0004::
 	.string "Hari jadi kami"
 gText_0632_0005::
-	.string "ulang tahunku"
+	.string "Ulang tahunku"
 gText_0632_0006::
-	.string "ulang tahunmu"
+	.string "Ulang tahunmu"
 gText_0632_0007::
-	.string "...Ulang tahun?\nKamu bercanda kan?\nTidak ada suami yang tidak berperasaan \p\ncukup untuk melupakan ulang tahun \nistrinya, kan...?\p"
+	.string "...Hari jadi?\nKamu bercanda, kan?\nTidak ada suami yang tidak berperasaan \p\ncukup untuk melupakan ulang tahun \nistrinya, kan...?\p"
 gText_0632_0008::
 	.string "Sebaiknya aku minta maaf \nnanti...\p"
 gText_0632_0009::
@@ -24,7 +24,7 @@ gText_0632_0009::
 gText_0632_0010::
 	.string "Kamu benar-benar ingat?\nKamu tidak hanya menebak-nebak?\nAku sangat senang!\p"
 gText_0632_0011::
-	.string "Aku tidak sabar untuk memiliki bayi\n. Aku suka anak-anak. \p"
+	.string "Aku tidak sabar untuk memiliki bayi.\nAku suka anak-anak. \p"
 gText_0632_0012::
 	.string "Aku sangat bersenang-senang hari ini!\nAku akan tidur nyenyak...\p"
 gText_0632_0013::

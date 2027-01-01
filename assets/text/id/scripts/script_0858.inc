@@ -10,11 +10,11 @@ gText_0858_0002::
 gText_0858_0003::
 	.string "\xFF!, \nTahukah kamu hari apa \nhari ini? \p"
 gText_0858_0004::
-	.string "ulang tahunmu"
+	.string "Ulang tahunmu"
 gText_0858_0005::
 	.string "Hari jadi kami"
 gText_0858_0006::
-	.string "ulang tahunku"
+	.string "Ulang tahunku"
 gText_0858_0007::
 	.string "Hari jadi kita? \nHmm...\nSampai jumpa.\p"
 gText_0858_0008::
@@ -28,7 +28,7 @@ gText_0858_0011::
 gText_0858_0012::
 	.string "Aku sangat bersenang-senang hari ini!\nAku akan tidur nyenyak...\p"
 gText_0858_0013::
-	.string "ulang tahun \xFF*"
+	.string "Ulang tahun \xFF*"
 gText_0858_0014::
 	.string "Berapa umur aku...?\nSaya lupa!\p"
 gText_0858_0015::

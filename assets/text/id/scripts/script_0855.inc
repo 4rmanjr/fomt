@@ -10,11 +10,11 @@ gText_0855_0002::
 gText_0855_0003::
 	.string "\xFF!, \nTahukah kamu hari apa \nhari ini? \p"
 gText_0855_0004::
-	.string "ulang tahunku"
+	.string "Ulang tahunku"
 gText_0855_0005::
-	.string "ulang tahunmu"
+	.string "Ulang tahunmu"
 gText_0855_0006::
-	.string "ulang tahun \xFF*"
+	.string "Ulang tahun \xFF*"
 gText_0855_0007::
 	.string "ulang tahunmu? \nHmm...\nSampai jumpa.\p"
 gText_0855_0008::

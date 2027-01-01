@@ -4,11 +4,11 @@
 gText_0605_0000::
 	.string "Selamat pagi!\nApakah kamu tidur nyenyak?\nTahukah kamu hari ini apa?\p"
 gText_0605_0001::
-	.string "ulang tahunmu"
+	.string "Ulang tahunmu"
 gText_0605_0002::
 	.string "Hari jadi kami"
 gText_0605_0003::
-	.string "ulang tahunku"
+	.string "Ulang tahunku"
 gText_0605_0004::
 	.string "Ulang tahunku?!?\nIni berarti kamu tidak \nbenar-benar mengingat ulang tahun\p\n atau hari jadi kita!\p\fJadi begitu saja hadiahmu!\p"
 gText_0605_0005::
