@@ -42,4 +42,4 @@ gText_0404_0018::
 gText_0404_0019::
 	.string "Kalau begitu, beri tahu aku jika \nAnda sudah siap.\p"
 gText_0404_0020::
-	.string "Tabel\p"
+	.string "Meja\p"
