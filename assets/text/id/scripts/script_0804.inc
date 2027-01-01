@@ -11,13 +11,13 @@ gText_0804_0003::
 gText_0804_0004::
 	.string "Aku sangat lega \n mendengarnya...!\p"
 gText_0804_0005::
-	.string "Setiap kali aku mendengar kamu \nsakit, aku sangat khawatir hingga \nsulit tidur!\p"
+	.string "Tiap dengar kamu sakit, aku\nsangat khawatir sampai\nsulit tidur!\p"
 gText_0804_0006::
 	.string "Terima kasih banyak, Zack...\nAku tersentuh karena kamu\nsangat peduli. \p"
 gText_0804_0007::
-	.string "Terima kasih telah memperhatikan. \p"
+	.string "Makasih sudah perhatikan. \p"
 gText_0804_0008::
-	.string "Aku hanya harus menjadi lebih baik\ndemi kebaikanmu, \nbukan? Hee hee.\p"
+	.string "Aku harus lebih sehat\ndemi kamu,\nkan? Hee hee.\p"
 gText_0804_0009::
 	.string "...Hmm...\p"
 gText_0804_0010::
@@ -25,9 +25,9 @@ gText_0804_0010::
 gText_0804_0011::
 	.string "Tidak...Cepat sembuhlah,\nLillia...\p"
 gText_0804_0012::
-	.string "Aku akan melakukan yang terbaik. \p"
+	.string "Aku akan berusaha maksimal. \p"
 gText_0804_0013::
-	.string "Oke...aku berangkat sekarang...\p"
+	.string "Oke...aku pergi sekarang...\p"
 gText_0804_0014::
 	.string "Hati-hati!\p"
 gText_0804_0015::

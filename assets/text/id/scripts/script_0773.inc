@@ -16,18 +16,18 @@ gText_0773_0005::
 gText_0773_0006::
 	.string "Apa kabar, \n\xFF!. \p"
 gText_0773_0007::
-	.string "Apa yang aku pelajari? \nAku sedang belajar kedokteran untuk mencoba\n mencari cara untuk menyembuhkan\p\nkaki nenekku. \p"
+	.string "Apa yang kupelajari? \nAku belajar kedokteran untuk\ncari cara menyembuhkan\p\nkaki nenekku. \p"
 gText_0773_0008::
 	.string "Kamu bisa melakukannya!"
 gText_0773_0009::
-	.string "Masukkan dia ke rumah sakit besar."
+	.string "Bawa ke rumah sakit besar."
 gText_0773_0010::
-	.string "Terima kasih sudah mengatakannya!\nAku tidak akan pernah menyerah!\p"
+	.string "Terima kasih sudah bilang!\nAku tak akan menyerah!\p"
 gText_0773_0011::
 	.string "Aku punya keyakinan \npadamu, Elli.\p"
 gText_0773_0012::
 	.string "Terima kasih!\p"
 gText_0773_0013::
-	.string "Tapi Nenek tidak ingin \nmeninggalkan Kota Mineral!\nAku tidak akan pernah bisa mengirimnya \p\npergi...Dia akan sangat sedih!\p"
+	.string "Tapi Nenek tak mau \nmeninggalkan Kota Mineral!\nAku tak mungkin mengirimnya \p\npergi...Dia pasti sedih!\p"
 gText_0773_0014::
-	.string "Tidak perlu terburu-buru, Elli. \nKamu akan melakukannya pada akhirnya. \p"
+	.string "Tidak perlu buru-buru, Elli. \nAkhirnya pasti bisa. \p"

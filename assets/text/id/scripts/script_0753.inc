@@ -9,9 +9,9 @@ gText_0753_0002::
 gText_0753_0003::
 	.string "Kamu tidak bisa pergi \ndariku seperti itu!\p"
 gText_0753_0004::
-	.string "Tahukah kamu apa yang dilakukan Jeff?\nDia mengizinkan semua orang di kota\nmembeli secara kredit!\p"
+	.string "Tahu apa yang dilakukan Jeff?\nDia izinkan semua orang kota\nbeli kredit!\p"
 gText_0753_0005::
-	.string "Tahukah kamu apa arti \n itu, Jeff? Artinya kami \ntidak pernah punya uang!\p\fSatu-satunya orang di \nkota ini yang benar-benar membayar adalah \n\xFF! di sini!\p"
+	.string "Tahu artinya itu, Jeff?\nArtinya kita tak pernah\npunya uang!\p\fSatu-satunya yang benar-benar\nbayar di kota ini adalah\n\xFF! di sini!\p"
 gText_0753_0006::
 	.string "Tapi orang lain berjanji\nuntuk membayar...\p"
 gText_0753_0007::
@@ -41,7 +41,7 @@ gText_0753_0018::
 gText_0753_0019::
 	.string "Apa itu? \p"
 gText_0753_0020::
-	.string "Tidak bisakah kamu membayar tunai\nkali ini...?\p"
+	.string "Tak bisa bayar tunai\nkali ini...?\p"
 gText_0753_0021::
 	.string "Apa!?\p"
 gText_0753_0022::
@@ -49,7 +49,7 @@ gText_0753_0022::
 gText_0753_0023::
 	.string "Tidak ada kredit lagi!\p"
 gText_0753_0024::
-	.string "Baik! Aku tidak punya \nuang sekarang, \njadi aku akan datang lagi nanti!\p"
+	.string "Baik! Aku tak punya uang\nsekarang, jadi nanti\naku datang lagi!\p"
 gText_0753_0025::
 	.string "Tentu... \p"
 gText_0753_0026::
@@ -57,7 +57,7 @@ gText_0753_0026::
 gText_0753_0027::
 	.string "Ya...aku tidak bisa \npercaya aku yang melakukannya!\p"
 gText_0753_0028::
-	.string "Sekarang kamu bisa melakukan hal yang sama\nuntuk pelanggan lain\njuga...kan?\p"
+	.string "Sekarang kamu bisa lakukan\nhal sama untuk pelanggan\nlain juga... kan?\p"
 gText_0753_0029::
 	.string "Benar!\p"
 gText_0753_0030::

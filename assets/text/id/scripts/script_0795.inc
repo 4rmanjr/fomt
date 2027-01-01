@@ -5,7 +5,7 @@ gText_0795_0000::
 gText_0795_0001::
 	.string "Tidak banyak orang di sini, \nseperti biasa...\p"
 gText_0795_0002::
-	.string "Aku tidak peduli, tapi begitulah \n. \p"
+	.string "Aku tak peduli, begitulah\nadanya. \p"
 gText_0795_0003::
 	.string "Aku penasaran kenapa...?\nMenurutku masakanku enak. \p"
 gText_0795_0004::
@@ -23,15 +23,15 @@ gText_0795_0009::
 gText_0795_0010::
 	.string "Ha ha ha!! \nAku rasa kamu juga mengundang \nbanyak yang cocok!\p"
 gText_0795_0011::
-	.string "Aku tidak bisa memasak untuk begitu banyak \norang sendirian, \xFF!.\p\fMaukah kamu membantu? \p"
+	.string "Aku tak bisa masak untuk\nbanyak orang sendiri, \xFF!.\p\fMau bantu?\p"
 gText_0795_0012::
-	.string "Wah, aku capek!\p\fAku senang kamu mengundang semua\norang-orang itu untukku, tapi \ntentunya kerja keras untuk \p\nmemasak untuk mereka semua!\p"
+	.string "Wah, capek!\p\fSenang kamu mengundang\nmereka untukku, tapi\nmemasak untuk semua \p\nitu berat juga!\p"
 gText_0795_0013::
 	.string "Aku hanya ingin membantumu \n, Kai. Maaf jika\nAku berlebihan...\p"
 gText_0795_0014::
-	.string "Mungkin memiliki \npelanggan yang sangat sedikit adalah hal yang baik, \n!\p"
+	.string "Mungkin sedikit pelanggan\nitu hal baik,\nternyata!\p"
 gText_0795_0015::
-	.string "Terima kasih banyak atas bantuan kamu \nhari ini, \xFF!. \p"
+	.string "Terima kasih banyak atas\nbantuanmu hari ini, \xFF!. \p"
 gText_0795_0016::
 	.string "Aku juga capek!\nWaktunya pulang dan tidur. \p"
 @ pad hex: 00

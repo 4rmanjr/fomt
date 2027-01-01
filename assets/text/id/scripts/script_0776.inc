@@ -5,11 +5,11 @@ gText_0776_0000::
 gText_0776_0001::
 	.string "Aku pikir sebaiknya kita...\p"
 gText_0776_0002::
-	.string "Tapi aku merasa baik-baik saja!\p"
+	.string "Tapi aku baik-baik saja!\p"
 gText_0776_0003::
 	.string "Kamu demam!\p"
 gText_0776_0004::
-	.string "Kamu terlalu mengkhawatirkanku,\nKak!\p"
+	.string "Kamu terlalu khawatir,\nKak!\p"
 gText_0776_0005::
 	.string "Mau ikut aku\nke Klinik?...\p"
 gText_0776_0006::
@@ -17,11 +17,11 @@ gText_0776_0006::
 gText_0776_0007::
 	.string "Ah, \xFF!. \nWaktu yang tepat. \p"
 gText_0776_0008::
-	.string "tiba-tiba. \p\fMaukah kamu membantu aku dan\nmembawanya ke Klinik? \p\fAku akan pergi mencari Dokter. \nIni hari liburnya, tapi dia akan\nmembantu kita, aku yakin. \p"
+	.string "tiba-tiba. \p\fMau bantu aku bawa dia\nke Klinik? \p\fAku cari Dokter. Ini hari\nliburnya, tapi dia pasti\nmau bantu kita. \p"
 gText_0776_0009::
 	.string "Terima kasih banyak. \nAku berhutang budi padamu!\p"
 gText_0776_0010::
-	.string "Ini hanya flu.\nBeri dia istirahat dan banyak\ncairan, dan dia akan baik-baik saja.\p"
+	.string "Ini cuma flu.\nBeri dia istirahat dan banyak\nminum, dia akan sembuh.\p"
 gText_0776_0011::
 	.string "Benarkah? Aku sangat lega!\p"
 gText_0776_0012::
@@ -35,5 +35,5 @@ gText_0776_0015::
 gText_0776_0016::
 	.string "Terima kasih, \xFF!. \p"
 gText_0776_0017::
-	.string "Maukah kamu mengantar Stu kembali ke \n rumahnya sekarang? \p"
+	.string "Mau antar Stu pulang\nke rumahnya? \p"
 @ pad hex: 00
