@@ -42,7 +42,7 @@ gText_0737_0018::
 gText_0737_0019::
 	.string "Kamu bisa kirim apa pun yang\ntumbuh atau kau temukan di\ngunung. \p\fAtau Telur, Wol, atau Susu\ndari hewan ternak. \p"
 gText_0737_0020::
-	.string "Kerja keras, tapi jangan lebay!\p\fKalau wajahmu membiru, \nberarti kamu akan\nkolaps. \p\fKalau begitu, kamu akan \ndibawa ke Klinik, dan \ntak bisa aktivitas\p\nsementara waktu!\p"
+	.string "Kerja keras, jangan lebay!\p\fKalau wajahmu membiru, \nberarti kamu akan\nkolaps. \p\fKalau begitu, kamu akan \ndibawa ke Klinik, dan \ntak bisa aktivitas\p\nsementara waktu!\p"
 gText_0737_0021::
 	.string "Sampai jumpa. Dan ingat:\njam 5 sore tiap hari!\p"
 @ pad hex: 00

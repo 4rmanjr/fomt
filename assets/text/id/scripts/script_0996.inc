@@ -16,9 +16,9 @@ gText_0996_0005::
 gText_0996_0006::
 	.string "Apa sebenarnya\nini...?\p"
 gText_0996_0007::
-	.string "Jika kamu tidak menyukaiku, \nkamu bisa keluar dan\nmengatakan demikian, kamu tahu!\p"
+	.string "Jika kamu tidak menyukaiku, \nkamu bisa keluar dan\nbilang begitu, lho!\p"
 gText_0996_0008::
-	.string "Aku sangat menyukai binatang!\nDi mana aku tinggal, kami sering pergi \nke pegunungan untuk \p\nmenangkap serangga atau melihat rusa!\p"
+	.string "Aku sangat menyukai binatang!\nDi kampungku, kami sering \nke pegunungan untuk \p\nmenangkap serangga atau rusa!\p"
 gText_0996_0009::
 	.string "Eewwww!!...\nHal-hal itu membuatku \nmerinding!\p"
 gText_0996_0010::
@@ -26,7 +26,7 @@ gText_0996_0010::
 gText_0996_0011::
 	.string "Ahh..Jadi kamu bilang Ann\ndan yang lainnya untukku.\p\fFoto ini menunjukkan aku\nbersama ibu dan adikku.\p\f"
 gText_0996_0012::
-	.string "Aku tidak menyukai kota\ntempat kami tinggal, jadi aku meninggalkan\nibu dan adikku untuk\p\nmerantau sendiri. \p\fKetika aku kembali, \nibuku telah meninggal dan\nsaudara perempuanku telah tiada...\p\nKota ini mengingatkanku pada\nyang itu...\p"
+	.string "Aku tidak menyukai kota\nkampung kami, jadi aku pergi\nibu dan adikku untuk\p\nmerantau sendiri. \p\fKetika aku kembali, \nibuku telah meninggal dan\nsaudaraku telah tiada...\p\nKota ini mengingatkanku pada\nyang itu...\p"
 gText_0996_0013::
 	.string "Maaf! Aku yakin kamu tidak\npeduli dengan ceritaku...\nTerima kasih untuk fotonya!\p"
 gText_0996_0014::
@@ -62,7 +62,7 @@ gText_0996_0028::
 gText_0996_0029::
 	.string "Hai, \xFF!!\nApa kabarmu?\p"
 gText_0996_0030::
-	.string "Bagaimana kehidupan pernikahannya?\nAku yakin semuanya akan baik-baik saja,\ntapi kalian berdua hebat.\p"
+	.string "Bagaimana hidup pernikahannya?\nKuyakin semuanya akan baik,\ntapi kalian berdua hebat.\p"
 gText_0996_0031::
 	.string "Aku sudah memikirkan tentang\ntujuan masa depanku di \nkota ini...\p"
 gText_0996_0032::
@@ -80,15 +80,15 @@ gText_0996_0037::
 gText_0996_0038::
 	.string "Aku hanya suka \nkota ini, itu saja...\p"
 gText_0996_0039::
-	.string "Aku sangat berterima kasih kepada Ann...\p\fDia selalu \nbaik padaku dibandingkan dengan \nyang lain!\p"
+	.string "Terima kasih banyak pada Ann...\p\fDia selalu \nbaik padaku dibanding \nyang lain!\p"
 gText_0996_0040::
 	.string "Dulu aku mengira Ann\nterlihat seperti adikku,\ntapi sekarang tidak lagi...\p"
 gText_0996_0041::
 	.string "Apakah aku akan menginap di\nPenginapan ini selamanya?\p\fHa ha! Pertanyaan bagus.\p"
 gText_0996_0042::
-	.string "Ann dan aku rukun\ndengan sangat baik. Tetap saja...\nMenurutku dia juga memberiku perhatian\p\nbanyak perhatian...\p"
+	.string "Ann dan aku rukun\nsangat baik. Tapi...\nMenurutku dia juga peduli\p\nbanyak perhatian...\p"
 gText_0996_0043::
-	.string "Dulu aku pergi ke Gereja untuk \nmenyalahkan diriku sendiri...Tetapi sekarang aku \npergi mengucap syukur.\p"
+	.string "Dulu aku ke Gereja untuk \nmenyalahkan diri...Tetapi aku \npergi mengucap syukur.\p"
 gText_0996_0044::
 	.string "Aku harus \nbersyukur karena...datang ke\nkota ini, bertemu Ann...\p\n...Bahkan bertemu denganmu!\p"
 gText_0996_0045::
@@ -102,7 +102,7 @@ gText_0996_0048::
 gText_0996_0049::
 	.string "............................\p"
 gText_0996_0050::
-	.string "Aku belum menemukan pekerjaan,\njadi aku memutuskan untuk pergi.\p\fTerima kasih atas segalanya. \p"
+	.string "Aku belum menemukan pekerjaan,\njadi aku memutuskan pergi.\p\fTerima kasih atas segalanya. \p"
 gText_0996_0051::
 	.string "Apakah ini benar-benar yang \nAku inginkan...?\p"
 gText_0996_0052::
@@ -110,6 +110,6 @@ gText_0996_0052::
 gText_0996_0053::
 	.string "Ini kota yang bagus\nkarena orang-orang yang\ntinggal di dalamnya juga baik.\p"
 gText_0996_0054::
-	.string "Hei, bagaimana kabar\ndi peternakan? Jangan pernah menyerah\nup adalah kebijakan kamu, bukan?\p"
+	.string "Hei, bagaimana kabar\ndi peternakan? Jangan menyerah\nitu kebijakanmu, kan?\p"
 gText_0996_0055::
 	.string "Akhir-akhir ini, aku makan\nsemua makananku di Penginapan.\p\fSeperti yang biasa\ndibuatkan ibuku untukku!\p"

@@ -22,13 +22,13 @@ gText_1025_0008::
 gText_1025_0009::
 	.string "Astaga, terima kasih! Cewek\nmenyukai hal semacam ini.\p\fDan, mereka suka kalau\npria memberikannya kepada\nmereka bahkan lebih...\p"
 gText_1025_0010::
-	.string "Ini sungguh bagus!\nAku pikir akan kuberikan kepada\nseorang gadis dan lihat saja.\p"
+	.string "Ini sungguh bagus!\nAku pikir akan kuberi ke\nseorang gadis dan lihat saja.\p"
 gText_1025_0011::
 	.string "Bagus sekali.\nMaksudmu ini untukku?\nTerima kasih!\p"
 gText_1025_0012::
 	.string "Kamu ingin belajar cara\nmembuat popcorn?\p\fKalau mau, kuberi tahu.\nJangan lupa, sekarang!\p\fCukup Jagung dan \nPenggorengan, meskipun\nlebih enak dengan Garam \natau Mentega di atasnya. \p"
 gText_1025_0013::
-	.string "Jadi kamu akan melewati \n dengan pertaruhan besar, ya? \nSemoga beruntung, kau pasti butuh!\p"
+	.string "Jadi kamu akan melewati \n dengan pertaruhan besar, ya? \nSemoga beruntung, kau butuh itu!\p"
 gText_1025_0014::
 	.string "Hai, \xFF!.\p"
 gText_1025_0015::
@@ -36,7 +36,7 @@ gText_1025_0015::
 gText_1025_0016::
 	.string "Hei, bagaimana kabarmu?\p"
 gText_1025_0017::
-	.string "Penginapan ini lebih baik dari \npenginapan lain yang kutahu.\ntiduri! Makanannya enak, dan \p\nsangat murah. \p\fJadi aku menginap di sini tiap tahun.\p"
+	.string "Penginapan ini lebih baik \npenginapan lain yang kutahu.\ntiduri! Makanannya enak, dan \p\nsangat murah. \p\fJadi aku menginap di sini terus.\p"
 gText_1025_0018::
 	.string "Popuri sungguh \ngadis yang manis...\p"
 gText_1025_0019::
