@@ -5,11 +5,11 @@ gText_0889_0000::
 gText_0889_0001::
 	.string "Terima kasih telah menepati \njanji kamu. \p"
 gText_0889_0002::
-	.string "Aku hanya berharap hal itu memberikan \n kebaikan baginya. \p"
+	.string "Aku hanya berharap itu bermanfaat\nbaginya. \p"
 gText_0889_0003::
 	.string "Aku juga. \p"
 gText_0889_0004::
-	.string "Aku senang Rick tidak ada di rumah, \n. Dia pasti akan \n marah jika dia melihatmu \p\fdi rumahku! \p"
+	.string "Aku senang Rick tidak ada di rumah.\nDia pasti akan \n marah jika dia melihatmu \p\fdi rumahku! \p"
 gText_0889_0005::
 	.string "Ya...\p"
 gText_0889_0006::
@@ -25,7 +25,7 @@ gText_0889_0010::
 gText_0889_0011::
 	.string "Ini salahmu, Kai!\nKamu tidak boleh mendekati\nadikku, selamanya!\p"
 gText_0889_0012::
-	.string "Kamu tidak dapat berbicara dengan Kai \nseperti itu!\p"
+	.string "Kamu tak bisa bicara\nbegitu pada Kai!\p"
 gText_0889_0013::
 	.string "Popuri...\p"
 gText_0889_0014::

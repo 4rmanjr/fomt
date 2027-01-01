@@ -5,11 +5,11 @@ gText_0886_0000::
 gText_0886_0001::
 	.string "Mengapa kamu tahu begitu banyak \ntentang kota lain?\p"
 gText_0886_0002::
-	.string "Aku sangat benci dingin, jadi aku\nselalu menghabiskan musim dingin di \nselatan. \p\fJadi, aku sudah makan makanan dari \ndi seluruh dunia! \p"
+	.string "Aku sangat benci dingin, jadi aku\nselalu menghabiskan musim dingin di \nselatan. \p\fJadi, aku sudah makan makanan dari\nseluruh dunia! \p"
 gText_0886_0003::
 	.string "Sungguh...\p"
 gText_0886_0004::
-	.string "Aku ingin tahu apakah ibuku akan menjadi\nlebih baik jika dia memakan \nmasakanmu...?\p"
+	.string "Aku ingin tahu apakah ibuku akan\nsembuh jika dia memakan \nmasakanmu...?\p"
 gText_0886_0005::
 	.string "Haruskah aku membuatkan \nuntuknya?\p"
 gText_0886_0006::
