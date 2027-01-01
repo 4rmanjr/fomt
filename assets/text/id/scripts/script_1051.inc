@@ -24,13 +24,13 @@ gText_1051_0009::
 gText_1051_0010::
 	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Mixer!\nMixer ini tepat untuk\nuntuk membuat jus!\n\nHarga rendah spesial kami adalah \nhanya...1,200G!\n\nMereka cepat habis, jadi jika\nKamu menginginkannya, teleponlah sekarang!\p"
 gText_1051_0011::
-	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Kocok!\nKocok ini sempurna untuk \nmencampur sesuatu seperti omelet!\n\nHarga rendah spesial kami adalah \nhanya...500G!\n\nMereka cepat habis, jadi jika\nKamu menginginkannya, teleponlah sekarang!\p"
+	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Pengocok!\nPengocok ini sempurna untuk \nmencampur sesuatu seperti omelet!\n\nHarga rendah spesial kami adalah \nhanya...500G!\n\nMereka cepat habis, jadi jika\nKamu menginginkannya, teleponlah sekarang!\p"
 gText_1051_0012::
-	.string "Jaringan Belanja TV\n\nIni adalah produk kami yang berharga \nuntuk hari ini: Rolling Pin!\nRoling Pin ini wajib dikunjungi \nuntuk semua orang yang ingin\nmembuat pasta!\n\nHarga rendah spesial kami adalah \nonly...750G!\n\nThey're going quick, so if\nyou want one, phone in now!\p"
+	.string "Jaringan Belanja TV\n\nIni adalah produk kami yang berharga \nuntuk hari ini: Rolling Pin!\nPenggulung ini wajib \nuntuk semua orang yang ingin\nmembuat pasta!\n\nHarga rendah spesial kami adalah \nonly...750G!\n\nThey're going quick, so if\nyou want one, phone in now!\p"
 gText_1051_0013::
-	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Oven!\nOven ini wajib bagi \nkoki yang serius, terutama\nuntuk kue dan kue!\n\nHarga rendah spesial kami adalah \nhanya...2,500G!\n\nMereka melaju dengan cepat, jadi jika\nKamu menginginkannya, teleponlah sekarang!\p"
+	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Oven!\nOven ini wajib bagi \nkoki yang serius, terutama\nuntuk kue dan kue kering!\n\nHarga rendah spesial kami adalah \nhanya...2,500G!\n\nMereka melaju dengan cepat, jadi jika\nKamu menginginkannya, teleponlah sekarang!\p"
 gText_1051_0014::
-	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Set Bumbu!\nTawaran ini berisi:\nGaram, Gula, Cuka, Kedelai\nSaus, dan Miso! \nOur special low price is \nonly...2,500G!\n\nThey're going quick, so if\nyou want one, phone in now!\p"
+	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Set Bumbu!\nTawaran ini berisi:\nGaram, Gula, Cuka, Kedelai\nSaus, dan Miso! \nHarga spesial ial low price is \nonly...2,500G!\n\nThey're going quick, so if\nyou want one, phone in now!\p"
 gText_1051_0015::
 	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Power Berry!\nBuah ajaib ini akan \nmeningkatkan SR maksimum kamu.\ndengan 10 poin penuh!\n\nHarga rendah spesial kami adalah \nhanya...10,000G!\n\nMereka melaju dengan cepat, jadi jika\nKamu menginginkannya, teleponlah sekarang!\p"
 @ pad hex: 00
