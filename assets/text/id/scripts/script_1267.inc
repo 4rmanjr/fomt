@@ -3,5 +3,5 @@
 gText_1267_0000::
 	.string "Apakah hanya aku, atau\nMata domba menakutkan...?\p"
 gText_1267_0001::
-	.string "Apakah kamu akan memasukkan\na Domba? Semoga berhasil!\p"
+	.string "Apakah kamu akan memasukkan\ndomba? Semoga berhasil!\p"
 @ pad hex: 0000
