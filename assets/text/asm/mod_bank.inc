@@ -1484,7 +1484,7 @@ gScript0494:
 	.incbin "baserom.gba", 0x32924C, 0x6C
 	.global gScript0495
 gScript0495:
-	.incbin "baserom.gba", 0x3292B8, 0x4C
+	.incbin "build-mod/assets/script_0495.bin"
 	.global gScript0496
 gScript0496:
 	.incbin "baserom.gba", 0x329304, 0x74

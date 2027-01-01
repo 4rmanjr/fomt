@@ -1047,9 +1047,6 @@ gScriptReloc0493:
 	.global gScriptReloc0494
 gScriptReloc0494:
 	.incbin "build-mod/assets/script_0494.bin"
-	.global gScriptReloc0495
-gScriptReloc0495:
-	.incbin "build-mod/assets/script_0495.bin"
 	.global gScriptReloc0496
 gScriptReloc0496:
 	.incbin "build-mod/assets/script_0496.bin"

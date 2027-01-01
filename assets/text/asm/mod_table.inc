@@ -495,7 +495,7 @@
 		.word gScriptReloc0492
 		.word gScriptReloc0493
 		.word gScriptReloc0494
-		.word gScriptReloc0495
+		.word gScript0495
 		.word gScriptReloc0496
 		.word gScriptReloc0497
 		.word gScriptReloc0498
