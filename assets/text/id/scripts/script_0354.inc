@@ -6,7 +6,7 @@ gText_0354_0000::
 gText_0354_0001::
 	.string "Ada hadiah di dalamnya!\p"
 gText_0354_0002::
-	.string "Ini Misteri!\p"
+	.string "Ini Mystrile!\p"
 gText_0354_0003::
 	.string "Aku harus meletakkan \nsesuatu terlebih dahulu.\p"
 gText_0354_0004::
