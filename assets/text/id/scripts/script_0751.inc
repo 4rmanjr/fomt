@@ -7,7 +7,7 @@ gText_0751_0001::
 gText_0751_0002::
 	.string "Bagaimana kehidupan bertani\nmenurutmu? Bilang kalau\nbutuh sesuatu. \p"
 gText_0751_0003::
-	.string "Aku akan bantu semampuku. \p"
+	.string "Aku akan bantu\nsemampuku.\p"
 gText_0751_0004::
 	.string "Halo? Ada orang di rumah?\nHalo?\p"
 gText_0751_0005::
@@ -49,7 +49,7 @@ gText_0751_0022::
 gText_0751_0023::
 	.string "Apakah kamu yakin? \nPikirkan semua \nuang itu!\p"
 gText_0751_0024::
-	.string "Maafkan aku, Sasha. \p\fAku melukis langsung\ndari hati. \p\fMenjual lukisanku seperti\nmenjual sepotong hatiku.\p"
+	.string "Maafkan aku, Sasha. \p\fAku melukis langsung\ndari hati. \p\fMenjual\nlukisanku seperti\nmenjual sepotong hatiku.\p"
 gText_0751_0025::
 	.string "...\p"
 gText_0751_0026::

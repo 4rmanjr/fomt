@@ -30,7 +30,7 @@ gText_0625_0012::
 gText_0625_0013::
 	.string "Ulang tahun \xFF*"
 gText_0625_0014::
-	.string "Ayah macam apa kamu!? \p\fKok bisa lupa ultah \xFF*\ndan ultahku!?\p"
+	.string "Ayah macam\napa kamu!?\p\fKok bisa lupa\nultah \xFF*\ndan ultahku!?\p"
 gText_0625_0015::
 	.string "Cepat selesaikan.\nHari ini penting.\p"
 @ pad hex: 000000

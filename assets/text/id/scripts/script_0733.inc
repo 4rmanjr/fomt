@@ -21,7 +21,7 @@ gText_0733_0008::
 gText_0733_0009::
 	.string "Tentu saja aku peduli!\p"
 gText_0733_0010::
-	.string "Aku janji tak terlalu keras\nmenulis yang berikutnya. \p"
+	.string "Aku janji tak\nterlalu keras\nmenulis yang berikutnya. \p"
 gText_0733_0011::
 	.string "Aku akan coba bantu apa\nyang bisa juga. \p"
 gText_0733_0012::

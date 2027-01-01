@@ -13,7 +13,7 @@ gText_0699_0004::
 gText_0699_0005::
 	.string "Apakah kamu ingin mendengar\napa yang dia tulis? \p"
 gText_0699_0006::
-	.string "Lillia sayang, \nBagaimana Popuri dan Rick? \nAku baik. Aku menulis dari\p\ngurun luas, saat aku mencari\nbunga untuk menyembuhkanmu. \p\fAku yakin segera kutemukan,\njadi jangan menyerah.\nJaga tokonya.\p\fDengan cinta, suamimu. \p"
+	.string "Lillia sayang, \nBagaimana Popuri dan Rick? \nAku baik. Aku menulis dari\p\ngurun luas,\nsaat aku mencari\nbunga untuk menyembuhkanmu. \p\fAku yakin segera kutemukan,\njadi jangan menyerah.\nJaga tokonya.\p\fDengan cinta, suamimu. \p"
 gText_0699_0007::
 	.string "Bukankah dia luar biasa...?\p"
 gText_0699_0008::

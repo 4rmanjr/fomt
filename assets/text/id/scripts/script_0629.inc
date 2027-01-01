@@ -20,7 +20,7 @@ gText_0629_0007::
 gText_0629_0008::
 	.string "Sebaiknya aku minta maaf \nnanti...\p"
 gText_0629_0009::
-	.string "Kamu baik-baik saja, \n\xFF)? \p\fKalau tidak sakit, tak ada\nalasan lupa ultahku!\p"
+	.string "Kamu baik-baik saja, \n\xFF)? \p\fKalau tidak\nsakit, tak ada\nalasan lupa ultahku!\p"
 gText_0629_0010::
 	.string "Awww...Kamu ingat!\nKamu selalu sibuk, aku takut\ntak ingat.\p\fHarusnya tak ragu!\p"
 gText_0629_0011::

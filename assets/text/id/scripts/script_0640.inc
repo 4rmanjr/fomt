@@ -30,7 +30,7 @@ gText_0640_0012::
 gText_0640_0013::
 	.string "Mari kita selalu bersama,\nOK? Berapa pun umur kita\nnanti...\p"
 gText_0640_0014::
-	.string "Apaan!? Kok bisa lupa\nhari ulang tahunmu sendiri!\p\fTak percaya aku padamu...!\p"
+	.string "Apaan!? Kok bisa lupa\nhari ulang\ntahunmu sendiri!\p\fTak percaya aku padamu...!\p"
 gText_0640_0015::
 	.string "Cepat selesaikan.\nHari ini penting.\p"
 @ pad hex: 0000

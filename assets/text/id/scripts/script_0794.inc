@@ -11,7 +11,7 @@ gText_0794_0003::
 gText_0794_0004::
 	.string "Tentu saja aku menyukaimu!\p"
 gText_0794_0005::
-	.string "Kalau kamu benar-benar suka,\nterimalah aku apa adanya! \p"
+	.string "Kalau kamu\nbenar-benar suka,\nterimalah aku apa adanya! \p"
 gText_0794_0006::
 	.string "Dan kamu tak akan membanding-\nkan aku dengan kakakmu!\nKamu tak mau aku \p\nberubah!\p"
 gText_0794_0007::

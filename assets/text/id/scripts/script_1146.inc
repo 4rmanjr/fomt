@@ -15,7 +15,7 @@ gText_1146_0005::
 gText_1146_0006::
 	.string "Festival Ayam \nbesok di Rose Square.\p\fKita lihat saja siapa yang \nAyam terkuat dari semuanya!\p\fAku akan mengundangmu, \ntapi sepertinya tidak ada \nAyammu yang memenuhi syarat. \p"
 gText_1146_0007::
-	.string "Tapi seru juga mendukung\nAyam lain, jadi datanglah! \p"
+	.string "Tapi seru juga mendukung\nAyam lain,\njadi datanglah!\p"
 gText_1146_0008::
 	.string "Kalau begitu, kubawa\n\xFF% sekarang.\nMulai jam 10 pagi. \p"
 @ pad hex: 000000

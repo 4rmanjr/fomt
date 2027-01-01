@@ -13,7 +13,7 @@ gText_0703_0004::
 gText_0703_0005::
 	.string "Aku kakak laki-lakinya, jadi \nterkadang aku tahu apa yang \nterbaik untuknya! \p"
 gText_0703_0006::
-	.string "Kasihan Popuri punya\nsaudara laki-laki sepertimu! \p"
+	.string "Kasihan Popuri punya\nsaudara laki-laki\nsepertimu!\p"
 gText_0703_0007::
 	.string "Tarik ucapanmu itu!! \p\f............\p"
 gText_0703_0008::

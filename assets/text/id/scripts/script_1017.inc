@@ -44,7 +44,7 @@ gText_1017_0019::
 gText_1017_0020::
 	.string "Nah, jika bukan \n\xFF!. \p\fBagaimana kamu menikmati \nkehidupan di pertanian?\p"
 gText_1017_0021::
-	.string "Aku yakin ini butuh waktu\n untuk membiasakan diri.\p\fLagipula, peternakan rumit!\p"
+	.string "Aku yakin ini butuh waktu\n untuk membiasakan diri.\p\fLagipula,\npeternakan rumit!\p"
 gText_1017_0022::
 	.string "Hai, \xFF!!\nApakah kamu sudah menguasai\nbertani?\p"
 gText_1017_0023::

@@ -8,7 +8,7 @@ gText_0724_0001::
 gText_0724_0002::
 	.string "Kamu tahu, dulu aku pernah\nmenulis buku tentang jamur. \p\fAku baru terima surat dari\nyang salah paham bukunya,\nhingga tak sengaja makan \p\njamur beracun! Dia selamat,\nsyukurlah...\p"
 gText_0724_0003::
-	.string "Dalam suratnya dia menyalahkan\naku atas kesalahannya. \p\fMenurutmu apa yang harus\naku lakukan?\p"
+	.string "Dalam suratnya\ndia menyalahkan\naku atas kesalahannya. \p\fMenurutmu apa yang harus\naku lakukan?\p"
 gText_0724_0004::
 	.string "Jelaskan kesalahan mereka."
 gText_0724_0005::

@@ -12,5 +12,5 @@ gText_1203_0003::
 gText_1203_0004::
 	.string "Jangan terlambat besok!\p"
 gText_1203_0005::
-	.string "Kamu bisa mendengar suara\nindah Karen kalau datang. \p\fDatanglah jika ada waktu. \p"
+	.string "Kamu bisa mendengar suara\nindah Karen\nkalau datang.\p\fDatanglah jika ada waktu. \p"
 @ pad hex: 0000

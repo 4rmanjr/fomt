@@ -5,7 +5,7 @@ gText_0911_0000::
 gText_0911_0001::
 	.string "Apa?\nAda apa tiba-tiba\n? \p"
 gText_0911_0002::
-	.string "Terkadang dia tampak\nmengingat hal tak enak, kan? \p\fDia pasti pernah mengalami\nhal buruk sebelum datang\nke sini. \p\fKuharap dia bertahan,\nbiar bisa melupakannya! \p"
+	.string "Terkadang dia tampak\nmengingat hal\ntak enak, kan?\p\fDia pasti pernah mengalami\nhal buruk sebelum datang\nke sini. \p\fKuharap dia bertahan,\nbiar bisa melupakannya! \p"
 gText_0911_0003::
 	.string "Kamu benar...\p"
 gText_0911_0004::

@@ -26,7 +26,7 @@ gText_0779_0010::
 gText_0779_0011::
 	.string "Tidak"
 gText_0779_0012::
-	.string "Aku berterima kasih. \nSebagai balasannya, pintu\nbelakang ini akan kubuka \p\nuntukmu tiap hari sekitar\njam ini.\p\fKeluar-masuk sesukamu. \p"
+	.string "Aku berterima kasih. \nSebagai balasannya, pintu\nbelakang ini akan kubuka \p untukmu tiap hari sekitar\njam ini.\p\fKeluar-masuk sesukamu. \p"
 gText_0779_0013::
 	.string "Sekarang kembali ke \nJamur...\p"
 gText_0779_0014::

@@ -5,7 +5,7 @@ gText_0741_0000::
 gText_0741_0001::
 	.string "Aku kurang sehat?\nYa, ada alasannya.\p\fSetelah bicara denganmu,\naku menulis ke Aja dan bilang\nsemua perasaanku \p\npadanya. \p\fBalasannya tiba hari ini.\p"
 gText_0741_0002::
-	.string "Aja bilang dia sudah\npunya pacar di kota!\p\fSayang sekali, ya.\p"
+	.string "Aja bilang\ndia sudah\npunya pacar di kota!\p\fSayang sekali, ya.\p"
 gText_0741_0003::
 	.string "Tidak, jangan salahkan\ndirimu. Aku justru sangat\nberterima kasih padamu. \p\fKalau aku tak menulis surat\nitu, aku tak akan pernah\ntahu Aja mencintai orang \p\nlain. \p\fTapi kini aku tahu harus\nmenyerah. Terima kasih lagi, \n\xFF!. \p\nJangan lupa kunci pintu \nrumahmu malam hari. \p"
 @ pad hex: 00

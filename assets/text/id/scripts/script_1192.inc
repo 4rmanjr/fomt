@@ -11,7 +11,7 @@ gText_1192_0003::
 gText_1192_0004::
 	.string "Sayang sekali sudah berakhir!\p"
 gText_1192_0005::
-	.string "Di kota lamaku, kembang api\ndiadakan sepanjang waktu. \p\fEntah kenapa di sini terasa\npaling cantik sekali setahun. \p"
+	.string "Di kota lamaku,\nkembang api\ndiadakan sepanjang waktu. \p\fEntah kenapa di sini terasa\npaling cantik\nsekali setahun.\p"
 gText_1192_0006::
 	.string "Tak sabar menunggu\ntahun depan! \p"
 gText_1192_0007::
@@ -19,7 +19,7 @@ gText_1192_0007::
 gText_1192_0008::
 	.string "Itu menyenangkan! \nSekarang aku bisa kerja lagi\nbesok dengan segar! \p"
 gText_1192_0009::
-	.string "Setahun sekali langit jadi\nbegitu cerah dan ramai...\p\fAku penasaran apa kata\nikan tentang ini!\p"
+	.string "Setahun sekali\nlangit jadi\nbegitu cerah dan ramai...\p\fAku penasaran apa kata\nikan tentang ini!\p"
 gText_1192_0010::
 	.string "Leherku sakit karena\nmendongak terus! \nWaktunya pulang. \p"
 @ pad hex: 0000

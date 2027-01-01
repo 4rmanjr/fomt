@@ -3,7 +3,7 @@
 gText_1309_0000::
 	.string "Baiklah, ayo makan!\p"
 gText_1309_0001::
-	.string "Sepertinya ada sisa\nTepung Soba. \p\fMau bawa pulang, \xFF!?\nJangan disia-siakan!\p"
+	.string "Sepertinya ada sisa\nTepung Soba. \p\fMau bawa\npulang, \xFF!?\nJangan disia-siakan!\p"
 gText_1309_0002::
 	.string "Sepertinya ranselmu\npenuh, \xFF!. \nSayang sekali...\p"
 gText_1309_0003::

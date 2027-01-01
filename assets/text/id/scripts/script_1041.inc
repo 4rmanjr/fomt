@@ -4,7 +4,7 @@
 gText_1041_0000::
 	.string "Sekian untuk hari ini.\nSampai jumpa.\p"
 gText_1041_0001::
-	.string "Ini permainan Tahun Baru.\nPertama kutunjukkan angka,\nlalu tebak apakah angka \nberikutnya lebih tinggi\natau lebih rendah.\nMengerti?\p"
+	.string "Ini permainan Tahun Baru.\nPertama\nkutunjukkan angka,\nlalu tebak apakah angka \nberikutnya lebih tinggi\natau lebih rendah.\nMengerti?\p"
 gText_1041_0002::
 	.string "\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\n\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\n\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\p"
 gText_1041_0003::

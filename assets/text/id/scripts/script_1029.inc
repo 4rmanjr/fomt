@@ -38,7 +38,7 @@ gText_1029_0016::
 gText_1029_0017::
 	.string "Kakek selalu diam\nsaat aku membicarakan ibu...\p"
 gText_1029_0018::
-	.string "Aku ingin menangis tiap kali\nKakek marah atau sedih.\p\fTapi dia selalu menghiburkku!\p"
+	.string "Aku ingin menangis tiap kali\nKakek marah atau sedih.\p\fTapi dia selalu\nmenghiburkku!\p"
 gText_1029_0019::
 	.string "Aku benci cuaca buruk\nkarena hal ini membuatku\ntidak bisa bermain di luar!\p"
 gText_1029_0020::

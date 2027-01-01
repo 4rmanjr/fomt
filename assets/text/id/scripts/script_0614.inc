@@ -20,7 +20,7 @@ gText_0614_0007::
 gText_0614_0008::
 	.string "Sebaiknya aku minta maaf \nnanti...\p"
 gText_0614_0009::
-	.string "Kamu yakin tak kerja\nterlalu keras?\p\fKuharap kamu tak stres...\p\fTentu ini ultah \xFF* \n!\p"
+	.string "Kamu yakin tak kerja\nterlalu keras?\p\fKuharap kamu\ntak stres...\p\fTentu ini ultah \xFF* \n!\p"
 gText_0614_0010::
 	.string "Tentu saja kamu akan\nmengingat ulang tahun \xFF*\n!\p"
 gText_0614_0011::

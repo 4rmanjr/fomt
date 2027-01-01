@@ -40,7 +40,7 @@ gText_0731_0017::
 gText_0731_0018::
 	.string "Aku yakin dia sibuk, Manna. \nMengurus peternakan sendiri\nitu sulit! \p\fAku yang akan mengajarimu. \p"
 gText_0731_0019::
-	.string "Bagaimana dengan resep Kue?\nDuke suka Kue...\p"
+	.string "Bagaimana dengan\nresep Kue?\nDuke suka Kue...\p"
 gText_0731_0020::
 	.string "Oke. Pertama kamu...\p"
 @ pad hex: 0000

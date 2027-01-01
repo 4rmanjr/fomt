@@ -8,7 +8,7 @@ gText_1030_0001::
 gText_1030_0002::
 	.string "Aku menyukai ini sejak\naku adalah seorang pemuda\npencambuk- kakap sepertimu.\p"
 gText_1030_0003::
-	.string "Kamu tidak perlu mencoba\nmenjilatku, Nak! Makasih...\p"
+	.string "Kamu tidak perlu mencoba\nmenjilatku,\nNak! Makasih...\p"
 gText_1030_0004::
 	.string "Terima kasih. \nKamu anak yang bijaksana.\p"
 gText_1030_0005::

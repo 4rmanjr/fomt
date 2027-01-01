@@ -23,7 +23,7 @@ gText_0742_0009::
 gText_0742_0010::
 	.string "Bunga Putih ya?\nAku ingin menemukannya...\p"
 gText_0742_0011::
-	.string "Kalau kamu menemukannya, \n\xFF!, maukah kamu \nbawa ke Ellen untukku? \p\fAku juga akan mencarinya. \p"
+	.string "Kalau kamu menemukannya, \n\xFF!, maukah kamu \nbawa ke Ellen untukku? \p\fAku juga akan\nmencarinya.\p"
 gText_0742_0012::
 	.string "Aku akan meneliti \nlebih lanjut di rumah. \p"
 @ pad hex: 000000

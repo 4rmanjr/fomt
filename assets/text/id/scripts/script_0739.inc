@@ -34,7 +34,7 @@ gText_0739_0014::
 gText_0739_0015::
 	.string "Maaf, harus Berlian\nbiasa. \p\fBawakan cepat!\p"
 gText_0739_0016::
-	.string "Aku butuh Gelang, bukan\nsembarang perhiasan! \p\fBawakan cepat!\p"
+	.string "Aku butuh\nGelang, bukan\nsembarang perhiasan! \p\fBawakan cepat!\p"
 gText_0739_0017::
 	.string "Aku butuh Telur Emas,\nbukan sembarang telur!\p\fBawakan cepat!\p"
 gText_0739_0018::

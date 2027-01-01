@@ -21,4 +21,4 @@ gText_0777_0008::
 gText_0777_0009::
 	.string "Ayo segera ambil.\nSampai jumpa. \p"
 gText_0777_0010::
-	.string "Sepertinya suara itu benar\nsoal keberuntungan!\p\fAku harus lebih sering ke\nruang pengakuan dosa!\p"
+	.string "Sepertinya\nsuara itu benar\nsoal keberuntungan!\p\fAku harus lebih sering ke\nruang pengakuan dosa!\p"

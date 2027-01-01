@@ -11,9 +11,9 @@ gText_0710_0003::
 gText_0710_0004::
 	.string "Dia pasti punya alasan.\p"
 gText_0710_0005::
-	.string "Apa ada yang lebih penting\ndaripada putrinya?!\p\fKasihan May...\p"
+	.string "Apa ada yang\nlebih penting\ndaripada putrinya?!\p\fKasihan May...\p"
 gText_0710_0006::
-	.string "Aku ingat...\nDia pergi lama sekali,\ndan saat akhirnya \p\npulang, dia tinggalkan May\npadamu lalu pergi lagi!\p"
+	.string "Aku ingat...\nDia pergi lama sekali,\ndan saat akhirnya \p\npulang, dia\ntinggalkan May\npadamu lalu pergi lagi!\p"
 gText_0710_0007::
 	.string "Joanna memang begitu. \p\fDia mencoba menyelesaikan\nmasalahnya sendiri. \p"
 gText_0710_0008::

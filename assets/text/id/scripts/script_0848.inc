@@ -20,7 +20,7 @@ gText_0848_0007::
 gText_0848_0008::
 	.string "Lainnya"
 gText_0848_0009::
-	.string "\xFF! adalah \nnama yang manis, ya. \p"
+	.string "\xFF! adalah \nnama yang\nmanis, ya.\p"
 gText_0848_0010::
 	.string "Jadi mulai sekarang aku\nmemanggilmu \xFF!. \p"
 gText_0848_0011::
@@ -36,5 +36,5 @@ gText_0848_0015::
 gText_0848_0016::
 	.string "Sampai jumpa!\p"
 gText_0848_0017::
-	.string ".......\nKapan ya dia pulang...?\p"
+	.string ".......\nKapan ya dia\npulang...?\p"
 @ pad hex: 00

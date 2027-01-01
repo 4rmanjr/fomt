@@ -13,7 +13,7 @@ gText_0718_0004::
 gText_0718_0005::
 	.string "Riset ya?\p\fLalu kenapa kamu minum\ndarinya setiap kali \nAku pergi tidur? \p"
 gText_0718_0006::
-	.string "Kamu tak perlu mengawasiku\nterus, lho!\nMinum sedikit itu boleh, kan!?\p"
+	.string "Kamu tak perlu mengawasiku\nterus, lho!\nMinum sedikit\nitu boleh, kan!?\p"
 gText_0718_0007::
 	.string "Kamulah yang bilang mau\nberhenti minum persediaan\nkami!\p\fKamu harus menepati\njanjimu!\p\fLagi pula, Aja pergi karena\nkamu tak bisa menepati\njanji!\p\fBagaimana kalau Cliff pergi\nkarena alasan sama? \p\fTak akan kumaafkan!\p"
 gText_0718_0008::

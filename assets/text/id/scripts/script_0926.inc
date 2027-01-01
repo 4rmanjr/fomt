@@ -5,7 +5,7 @@ gText_0926_0000::
 gText_0926_0001::
 	.string "Kamu meningkatkan alatku.\nSekarang jauh lebih mudah\ndipakai. Aku ingin \p\fucapkan terima kasih. \p"
 gText_0926_0002::
-	.string "Aku tak tahu itu penting\nsekali...senang bisa bantu! \p\fDatang lagi kalau butuh\napa-apa, ya? \p"
+	.string "Aku tak tahu itu penting\nsekali...senang\nbisa bantu!\p\fDatang lagi kalau butuh\napa-apa, ya? \p"
 gText_0926_0003::
 	.string "Oke. \nTerima kasih banyak. \p"
 gText_0926_0004::

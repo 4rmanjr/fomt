@@ -21,7 +21,7 @@ gText_0660_0008::
 gText_0660_0009::
 	.string "Dia mirip banget monyet,\ntapi lucu sekali!\p\fKita kasih nama apa?\p"
 gText_0660_0010::
-	.string "\xFF*?\nItu nama yang bagus buatku!\p"
+	.string "\xFF*?\nItu nama yang\nbagus buatku!\p"
 gText_0660_0011::
 	.string "Sekarang aku sudah jadi\nayah! Aku sayang kamu, \xFF*.\p"
 @ pad hex: 0000

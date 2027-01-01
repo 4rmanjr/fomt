@@ -14,7 +14,7 @@ gText_0039_0004::
 gText_0039_0005::
 	.string "Ayah cukup berani pergi\nmencari bunga langka\nuntuk menyembuhkan Ibu.\p\nRick menyalahkannya karena\npergi, tapi menurutku itu\nburuk sekali! \p\fAyah pergi hanya karena\nsayang pada Ibu...\p"
 gText_0039_0006::
-	.string "Percaya tidak?!\nAyah pergi tanpa informasi\njelas soal \p\nbunga itu, atau rencana\nmencarinya! \p\nTak akan pernah dapat!\nDia memang tak bertanggung\njawab!\p"
+	.string "Percaya tidak?!\nAyah pergi tanpa informasi\njelas soal \p\nbunga itu, atau rencana\nmencarinya! \p Tak akan pernah dapat!\nDia memang tak bertanggung\njawab!\p"
 gText_0039_0007::
 	.string "Aku setuju dengan Popuri."
 gText_0039_0008::

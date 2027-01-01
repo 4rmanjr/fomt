@@ -10,7 +10,7 @@ gText_1213_0002::
 gText_1213_0003::
 	.string "Oke... \nSemuanya, kita mulai! \p"
 gText_1213_0004::
-	.string "Ada apa? Kalau sudah siap,\nberi tahu aku. \p"
+	.string "Ada apa? Kalau\nsudah siap,\nberi tahu aku. \p"
 gText_1213_0005::
 	.string "Kamu tak bisa main Ocarina\njika memegang sesuatu.\nLetakkan itu dulu. \p"
 gText_1213_0006::

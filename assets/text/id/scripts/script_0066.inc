@@ -50,7 +50,7 @@ gText_0066_0022::
 gText_0066_0023::
 	.string "Aku menyukaimu! \nAyo main bersama nanti. \p"
 gText_0066_0024::
-	.string "Kamu tak perlu menuruti\ntingkahnya, \xFF!.\p\fDia malah akan menggodamu. \p"
+	.string "Kamu tak perlu menuruti\ntingkahnya, \xFF!.\p\fDia malah akan\nmenggodamu.\p"
 gText_0066_0025::
 	.string "..........\nWaaah!!....\p"
 gText_0066_0026::

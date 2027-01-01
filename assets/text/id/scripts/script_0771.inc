@@ -1,4 +1,4 @@
 @ rom: (script 771) size 0x10C sha256:b9c8608bf8eb0928185d5ae6bcea4ada1c37024bff0275dc09687e3536d5f0ec
 @ CODE hex: 64000000221d01213d0000002301121b170000002300181900000023011b6000000023112300210600000021130000002105000000211f0000002346212f0000002311212c0000002300212100000021200000002311218000000023112300210500000020000000
 gText_0771_0000::
-	.string "Aku harus cerita ke Sasha\nsaat pulang nanti! \p\fDia selalu bilang aku terlalu\nbaik untuk golongan darah itu!\p"
+	.string "Aku harus cerita ke Sasha\nsaat pulang nanti! \p\fDia selalu bilang aku terlalu\nbaik untuk\ngolongan darah itu!\p"

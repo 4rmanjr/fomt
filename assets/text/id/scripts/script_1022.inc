@@ -26,7 +26,7 @@ gText_1022_0010::
 gText_1022_0011::
 	.string "Bulu yang bagus. Aku\nyakin aku bisa menjualnya\ndengan harga banyak...\p\fMaksud kamu untuk\nmelamar? Maaf...\p"
 gText_1022_0012::
-	.string "Dengar soal pertanian\p\f\xFF+ di\nLembah Lupakan-aku-jangan?\p\fKatanya mereka untung\nbesar! Apa mereka melakukan \p\nsesuatu ilegal...\p"
+	.string "Dengar soal pertanian\p\f\xFF+ di\nLembah Lupakan-aku-jangan?\p\fKatanya mereka untung\nbesar! Apa\nmereka melakukan\p\nsesuatu ilegal...\p"
 gText_1022_0013::
 	.string "Kuharap segera bisa ke\nLembah Lupakan-aku-jangan.\p"
 gText_1022_0014::

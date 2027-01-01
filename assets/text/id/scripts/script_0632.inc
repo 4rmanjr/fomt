@@ -8,7 +8,7 @@ gText_0632_0001::
 gText_0632_0002::
 	.string "Tidak"
 gText_0632_0003::
-	.string "Makanan ini berbeda dari\nyang biasa kumasak?\p\fKarena hari ini spesial!\nTahu kenapa?\p"
+	.string "Makanan ini\nberbeda dari\nyang biasa kumasak?\p\fKarena hari ini spesial!\nTahu kenapa?\p"
 gText_0632_0004::
 	.string "Hari jadi kami"
 gText_0632_0005::

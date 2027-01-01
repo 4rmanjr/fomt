@@ -36,7 +36,7 @@ gText_0732_0015::
 gText_0732_0016::
 	.string "Pelajaran terakhir kita\nadalah tentang Ice Cream.\nSemua orang menyukai Es Krim.\p\fKamu membutuhkan Susu,\nTelur, dan tentu saja Gula.\p\fKamu juga membutuhkan\nPanci dan Pengocok.\p\fSemua anak menyukai ini!\p"
 gText_0732_0017::
-	.string "Sekian kelas penutupku. \p"
+	.string "Sekian kelas\npenutupku.\p"
 gText_0732_0018::
 	.string "Sama-sama. Aku\nsenang bisa berbagi\nresep ini. \p"
 @ pad hex: 00

@@ -23,7 +23,7 @@ gText_0756_0009::
 gText_0756_0010::
 	.string "Ide bagus. \nAku khawatir kita malah\nmembuatnya makin menjauh\p\nkalau mencoba sendiri. \p"
 gText_0756_0011::
-	.string "Terima kasih, Sasha, Anna. \nAku lega sudah cerita. \p\nTeman itu memang \npenting, ya. \p"
+	.string "Terima kasih,\nSasha, Anna.\nAku lega sudah cerita. \p\nTeman itu memang \npenting, ya. \p"
 gText_0756_0012::
 	.string "Sama-sama!\nUntuk itulah kami ada di sini!\p"
 gText_0756_0013::
