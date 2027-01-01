@@ -42,7 +42,7 @@ gText_1007_0018::
 gText_1007_0019::
 	.string "Selamat datang di toko,\n\xFF!.\p\fBagaimana hidup di pertanian?\p"
 gText_1007_0020::
-	.string "Ahh...Aku ingin sekali bertemu\n\xFF*!\p\fMungkin aku bolos kerja suatu hari \nhari untuk menemuinya!\p"
+	.string "Ahh...Aku ingin sekali bertemu\n\xFF*!\p\fMungkin aku bolos kerja nanti \nhari untuk menemuinya!\p"
 gText_1007_0021::
 	.string "Ughh...Hari ini akhirnya\nberakhir! Tapi, besok \nakan sulit juga!\p"
 gText_1007_0022::
@@ -68,7 +68,7 @@ gText_1007_0031::
 gText_1007_0032::
 	.string "Ah, \xFF!.\nBagaimana kabar pertaniannya?\p\fKamu semakin terlihat \nseperti petani setiap hari!\p"
 gText_1007_0033::
-	.string "Aku terinspirasi melihat kamu\nbekerja keras dan melakukannya\npekerjaan yang baik!\p\fBagaimanapun, mengurus pertanian\nsendirian tidaklah mudah!\p"
+	.string "Aku terinspirasi melihat kamu\nbekerja keras dan melakukannya\npekerjaan yang baik!\p\fBagaimanapun, mengurus lahan\nsendirian tidaklah mudah!\p"
 gText_1007_0034::
 	.string "Aku pergi ke Gereja sekarang.\nIni tempat favorit aku di \nseluruh kota ini!\p"
 gText_1007_0035::

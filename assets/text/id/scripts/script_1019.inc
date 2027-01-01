@@ -20,7 +20,7 @@ gText_1019_0007::
 gText_1019_0008::
 	.string "Astaga! Maksudmu ini\nbenar-benar untukku?\p"
 gText_1019_0009::
-	.string "Terima kasih! Nanti kalau besar, \nakan kuberikan ke gadis \nAku suka. \p"
+	.string "Makasih! Kalau besar nanti,\nakan kuberikan ke gadis \nAku suka. \p"
 gText_1019_0010::
 	.string "Terima kasih, tapi aku tak\npakai, jadi akan kuberikan\nkepada adikku Elli.\p"
 gText_1019_0011::

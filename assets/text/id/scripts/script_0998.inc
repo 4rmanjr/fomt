@@ -30,7 +30,7 @@ gText_0998_0012::
 gText_0998_0013::
 	.string "Bulu Biru...\nAda yang aku kenal...?\p"
 gText_0998_0014::
-	.string "Pernah dengar tentang \nForget-me-not Valley?\p\fRumornya adalah \ndokter lain yang kukenal di sana.\p\fDia mungkin terlihat sedikit \naneh, tetapi keahliannya\nadalah yang terbaik. \p"
+	.string "Pernah dengar tentang \nForget-me-not Valley?\p\fRumornya adalah \ndokter lain yang kukenal.\p\fDia mungkin terlihat sedikit \naneh, tetapi keahliannya\nadalah yang terbaik. \p"
 gText_0998_0015::
 	.string "Jadi, \xFF!, bagaimana\nkehidupan pernikahannya?\p"
 gText_0998_0016::
@@ -44,7 +44,7 @@ gText_0998_0019::
 gText_0998_0020::
 	.string "Aku tidak bisa berbuat apa-apa\ndi sini tanpa \nElli, lho.\p"
 gText_0998_0021::
-	.string "Kalau saja aku bisa berbuat\nlebih banyak menyembuhkan orang...\p"
+	.string "Kalau saja aku bisa berbuat\nmenyembuhkan banyak orang...\p"
 gText_0998_0022::
 	.string "Akhir-akhir ini aku merasa\nkekuatanku sebagai dokter \ntidak cukup...\p"
 gText_0998_0023::
@@ -78,9 +78,9 @@ gText_0998_0036::
 gText_0998_0037::
 	.string "Setiap kali Klinik\ntutup, aku pergi ke \nBukit Ibu untuk mencari jamu.\p\fZack mengambilkan untukku, \ntapi aku butuh lebih dari itu.\p"
 gText_0998_0038::
-	.string "Bilang kalau kamu menemukan\ntempat bagus untuk herbal, oke?\p"
+	.string "Bilang kalau kamu menemukan\ntempat herbal bagus, oke?\p"
 gText_0998_0039::
 	.string "Carter itu sedikit aneh,\ntapi aku percaya padanya.\p"
 gText_0998_0040::
-	.string "Suatu hari aku bicara dengan Manna\ntentang sesuatu, dan \nbesoknya semua orang tahu \p\ntentang hal itu!\p"
+	.string "Aku pernah bicara dengan Manna\ntentang sesuatu, dan \nbesoknya semua orang tahu \p\ntentang hal itu!\p"
 @ pad hex: 00

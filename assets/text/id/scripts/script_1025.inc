@@ -22,13 +22,13 @@ gText_1025_0008::
 gText_1025_0009::
 	.string "Astaga, terima kasih! Cewek\nmenyukai hal semacam ini.\p\fDan, mereka suka kalau\npria memberikannya kepada\nmereka bahkan lebih...\p"
 gText_1025_0010::
-	.string "Ini sungguh bagus!\nAku pikir aku akan memberikannya kepada seorang\ngadis dan lihat apa yang terjadi.\p"
+	.string "Ini sungguh bagus!\nAku pikir akan kuberikan kepada\nseorang gadis dan lihat saja.\p"
 gText_1025_0011::
 	.string "Bagus sekali.\nMaksudmu ini untukku?\nTerima kasih!\p"
 gText_1025_0012::
-	.string "Kamu ingin belajar cara\nmembuat popcorn?\p\fJika kamu mau, aku akan memberi tahumu.\nJangan lupa, sekarang!\p\fYang kamu butuhkan hanyalah Jagung dan \nPenggorengan, meskipun\nrasanya lebih enak dengan Garam \natau Mentega di atasnya. \p"
+	.string "Kamu ingin belajar cara\nmembuat popcorn?\p\fKalau mau, kuberi tahu.\nJangan lupa, sekarang!\p\fCukup Jagung dan \nPenggorengan, meskipun\nlebih enak dengan Garam \natau Mentega di atasnya. \p"
 gText_1025_0013::
-	.string "Jadi kamu akan melewati \n dengan pertaruhan besar, ya? \nSemoga beruntung, kamu akan membutuhkannya!\p"
+	.string "Jadi kamu akan melewati \n dengan pertaruhan besar, ya? \nSemoga beruntung, kau pasti butuh!\p"
 gText_1025_0014::
 	.string "Hai, \xFF!.\p"
 gText_1025_0015::
@@ -36,7 +36,7 @@ gText_1025_0015::
 gText_1025_0016::
 	.string "Hei, bagaimana kabarmu?\p"
 gText_1025_0017::
-	.string "Penginapan ini lebih baik daripada \nPenginapan lain yang pernah aku\ntiduri! Makanannya enak, dan \p\nsangat murah. \p\fJadi, aku tinggal di sini setiap tahun.\p"
+	.string "Penginapan ini lebih baik dari \npenginapan lain yang kutahu.\ntiduri! Makanannya enak, dan \p\nsangat murah. \p\fJadi aku menginap di sini tiap tahun.\p"
 gText_1025_0018::
 	.string "Popuri sungguh \ngadis yang manis...\p"
 gText_1025_0019::
@@ -48,13 +48,13 @@ gText_1025_0021::
 gText_1025_0022::
 	.string "Hmm...\p"
 gText_1025_0023::
-	.string "Suatu hari nanti, aku akan memberikan\nRick apa yang pantas dia dapatkan!\p"
+	.string "Suatu hari nanti, akan kuberi\nRick balasan yang pantas!\p"
 gText_1025_0024::
-	.string "Sulit untuk menjadi begitu populer\ndi kalangan perempuan, tahu?\p"
+	.string "Sulit jadi begitu populer\ndi kalangan perempuan, tahu?\p"
 gText_1025_0025::
 	.string "Dia juga sangat menyukaiku...\nApa yang harus aku lakukan?\p"
 gText_1025_0026::
-	.string "Aku bertanya-tanya mengapa Popuri menjadi\nbegitu cemburu sepanjang waktu. \p\fTerkadang aku merasa lebih baik\nsaat kami hanya bertemu \nsatu kali setahun!\p"
+	.string "Aku heran kenapa Popuri jadi\ncemburu terus. \p\fKadang aku merasa enak\nsaat kami hanya bertemu \nsatu kali setahun!\p"
 gText_1025_0027::
 	.string "Aku sendiri yang menginap di\npenginapan ini , namun tidak\nsemudah yang kamu harapkan.\p\fRick datang dan mabuk,\nlalu menimbulkan masalah.\nBisakah kamu percaya?!\p"
 gText_1025_0028::
@@ -62,7 +62,7 @@ gText_1025_0028::
 gText_1025_0029::
 	.string "Sepertinya waktu berlalu lebih\nlambat di sini dibandingkan di\ntempat saya tinggal!\p"
 gText_1025_0030::
-	.string "Maaf, tapi aku sedang beristirahat\nsekarang. Kembali lagi nanti, oke?\p"
+	.string "Maaf, aku sedang istirahat\ndulu. Kembali lagi nanti, oke?\p"
 gText_1025_0031::
 	.string "Aku suka pantai ini! Lain\nkali aku ingin menghabiskan\nsepanjang tahun di sini!\p"
 gText_1025_0032::
