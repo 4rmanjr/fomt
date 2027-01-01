@@ -9,7 +9,7 @@ gText_0670_0002::
 gText_0670_0003::
 	.string "Bukankah itu luar biasa!?\p"
 gText_0670_0004::
-	.string "Dia mengambil langkah pertamanya \nhari ini. Dia terlalu dini untuk\nusianya. Dewasa sebelum waktunya, seperti kamu!\p"
+	.string "Dia mengambil langkah pertamanya \nhari ini. Dia cepat untuk\nusianya. Dewasa sebelum waktunya, seperti kamu!\p"
 gText_0670_0005::
 	.string "Atau apakah semua orang tua menganggap bayinya\nyang paling pintar...?\p"
 @ pad hex: 00

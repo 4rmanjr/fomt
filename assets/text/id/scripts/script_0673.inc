@@ -11,4 +11,4 @@ gText_0673_0003::
 gText_0673_0004::
 	.string "Aku sangat terkejut \npagi ini ketika dia mulai \nberjalan! Dia sama sekali tidak bisa berjalan \p\nkemarin!\p"
 gText_0673_0005::
-	.string "Dia tumbuh di depan mata kita\n!\p"
+	.string "Dia tumbuh begitu cepat\ndi depan mata kita!\p"
