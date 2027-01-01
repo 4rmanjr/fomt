@@ -146,7 +146,7 @@ gText_0571_0070::
 gText_0571_0071::
 	.string "Oke, Elli.\p\f"
 gText_0571_0072::
-	.string "Elli sudah menikah dengan \nDokter! \p\fIni, aku akan memberimu ini\nsebagai gantinya. Hanya saja, jangan menimbulkan\nmasalah apa pun!\p"
+	.string "Elli sudah menikah dengan \nDokter! \p\fIni, aku akan memberimu ini\ngantinya. Jangan menimbulkan\nmasalah apa pun!\p"
 gText_0571_0073::
 	.string "Aku akan membuat Elli\nmerasa lebih romantis\nterhadapmu. Satu detik...\p\f"
 gText_0571_0074::
@@ -154,25 +154,25 @@ gText_0571_0074::
 gText_0571_0075::
 	.string "Oke, Mary. \p\f"
 gText_0571_0076::
-	.string "Mary sudah menikah dengan \nGray! \p\fIni, aku akan memberimu ini\nsebagai gantinya. Hanya saja, jangan menimbulkan\nmasalah apa pun!\p"
+	.string "Mary sudah menikah dengan \nGray! \p\fIni, aku akan memberimu ini\ngantinya. Jangan menimbulkan\nmasalah apa pun!\p"
 gText_0571_0077::
 	.string "Aku akan membuat Mary\nmerasa lebih romantis\nterhadapmu. Satu detik...\p\f"
 gText_0571_0078::
 	.string "Oke, Popuri itu.\p\f"
 gText_0571_0079::
-	.string "Popuri sudah menikah dengan \nKai! \p\fIni, aku akan memberimu ini\nsebagai gantinya. Hanya saja, jangan menimbulkan\nmasalah apa pun!\p"
+	.string "Popuri sudah menikah dengan \nKai! \p\fIni, aku akan memberimu ini\ngantinya. Jangan menimbulkan\nmasalah apa pun!\p"
 gText_0571_0080::
 	.string "Aku akan membuat Popuri\nmerasa lebih romantis\nterhadapmu. Satu detik...\p\f"
 gText_0571_0081::
 	.string "Oke, Ann.\p\f"
 gText_0571_0082::
-	.string "Ann sudah menikah dengan \nCliff! \p\fIni, aku akan memberimu ini\nsebagai gantinya. Hanya saja, jangan menimbulkan\nmasalah apa pun!\p"
+	.string "Ann sudah menikah dengan \nCliff! \p\fIni, aku akan memberimu ini\ngantinya. Jangan menimbulkan\nmasalah apa pun!\p"
 gText_0571_0083::
 	.string "Aku akan membuat Ann\nmerasa lebih romantis\nterhadapmu. Satu detik...\p\f"
 gText_0571_0084::
 	.string "Oke, Karen.\p\f"
 gText_0571_0085::
-	.string "Karen sudah menikah dengan \nRick! \p\fIni, aku akan memberimu ini\nsebagai gantinya. Hanya saja, jangan menimbulkan\nmasalah apa pun!\p"
+	.string "Karen sudah menikah dengan \nRick! \p\fIni, aku akan memberimu ini\ngantinya. Jangan menimbulkan\nmasalah apa pun!\p"
 gText_0571_0086::
 	.string "Aku akan membuat Karen\nmerasa lebih romantis\nterhadapmu. Satu detik...\p\f"
 gText_0571_0087::
