@@ -122,7 +122,7 @@ gText_1018_0058::
 gText_1018_0059::
 	.string "Selamat pagi!\p\f\xFF* ingin\nbicara denganmu, lihat!\p"
 gText_1018_0060::
-	.string "Bagaimana kalau dia lancang\nseperti Stu dulu...?\p\fKuharap aku bisa besarkan dia...\p"
+	.string "Bagaimana kalau dia lancang\nseperti Stu dulu...?\p\fKuharap aku bisa besarkan dia\p"
 gText_1018_0061::
 	.string "Maaf, tapi aku terlalu lelah\nuntuk bicara sekarang...\p"
 gText_1018_0062::
@@ -140,7 +140,7 @@ gText_1018_0067::
 gText_1018_0068::
 	.string "Di lain hari, set makanan\nlagi yang harus dibuat...\p"
 gText_1018_0069::
-	.string "Kenapa kamu tak pergi kerja\nsekarang dan biarkan aku sendiri?\p"
+	.string "Kenapa kamu tak pergi kerja\nsekarang dan biarkan aku?\p"
 gText_1018_0070::
 	.string "Selamat pagi!\nBagaimana perasaanmu?\p"
 gText_1018_0071::
