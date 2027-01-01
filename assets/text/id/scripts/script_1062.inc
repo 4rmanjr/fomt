@@ -13,7 +13,7 @@ gText_1062_0004::
 gText_1062_0005::
 	.string "Jika kamu menggunakan Kuas, kamu \n juga dapat menyikatnya. \p"
 gText_1062_0006::
-	.string "Kamu juga bisa memotong Wol dari\nDombamu dengan melengkapi \nClippers. \p"
+	.string "Kamu juga bisa memotong Wol dari\nDombamu dengan memakai \nGunting. \p"
 gText_1062_0007::
 	.string "Jika kamu menggunakan Clippers, \nkamu dapat mencukur Wol dari \nDomba dewasa. \p"
 gText_1062_0008::

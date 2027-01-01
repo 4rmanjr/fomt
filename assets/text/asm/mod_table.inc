@@ -865,7 +865,7 @@
 		.word gScriptReloc0862
 		.word gScriptReloc0863
 		.word gScriptReloc0864
-		.word gScriptReloc0865
+		.word gScript0865
 		.word gScriptReloc0866
 		.word gScriptReloc0867
 		.word gScript0868
@@ -921,7 +921,7 @@
 		.word gScriptReloc0918
 		.word gScriptReloc0919
 		.word gScriptReloc0920
-		.word gScript0921
+		.word gScriptReloc0921
 		.word gScriptReloc0922
 		.word gScriptReloc0923
 		.word gScriptReloc0924
