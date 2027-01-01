@@ -6,4 +6,8 @@
 	@ text_pool (satu bin build/assets/gTextPool080F9EB8.bin; fragmen
 	@ generate assets/text/asm/pool_080f9eb8.inc). Verifikasi byte:
 	@ manifest text_pool rom-exact.
+	.ifdef PROFILE_MOD
+	.include "assets/text/asm/mod_pool_080f9eb8.inc"
+	.else
 	.include "assets/text/asm/pool_080f9eb8.inc"
+	.endif

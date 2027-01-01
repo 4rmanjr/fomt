@@ -10,4 +10,8 @@ init_array:
 	@ build/assets/gTextPool080E8610.bin; fragmen generate
 	@ assets/text/asm/pool_new_game.inc). Verifikasi byte: manifest
 	@ text_pool rom-exact (sha256 7976d6b6... atas slice ROM).
+	.ifdef PROFILE_MOD
+	.include "assets/text/asm/mod_pool_new_game.inc"
+	.else
 	.include "assets/text/asm/pool_new_game.inc"
+	.endif

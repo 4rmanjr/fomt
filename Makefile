@@ -248,7 +248,8 @@ $(BUILD_DIR)/asm/data/data_080F0348.o: $(TEXT_POOL_BINS)
 $(BUILD_DIR)/asm/data/data_080F9EB8.o: $(TEXT_POOL_BINS)
 
 ifeq ($(PROFILE),mod)
-MOD_ASM_FILES := assets/text/asm/mod_bank.inc assets/text/asm/mod_table.inc assets/text/asm/mod_reloc.inc
+MOD_ASM_FILES := assets/text/asm/mod_bank.inc assets/text/asm/mod_table.inc assets/text/asm/mod_reloc.inc \
+  assets/text/asm/mod_pool_080f0348.inc assets/text/asm/mod_pool_080f9eb8.inc assets/text/asm/mod_pool_new_game.inc
 .PHONY: FORCE
 FORCE:
 $(BUILD_DIR)/.mod-lang: FORCE
@@ -261,6 +262,9 @@ $(MOD_ASM_FILES): $(BUILD_DIR)/.mod-lang tools/assets/script_str.py assets/text/
 $(BUILD_DIR)/asm/data/data_0813B288.o: assets/text/asm/mod_bank.inc
 $(BUILD_DIR)/asm/data/data_080F1A80.o: assets/text/asm/mod_table.inc
 $(BUILD_DIR)/asm/mod/mod_scripts.o: assets/text/asm/mod_reloc.inc
+$(BUILD_DIR)/asm/data/data_080F0348.o: assets/text/asm/mod_pool_080f0348.inc
+$(BUILD_DIR)/asm/data/data_080F9EB8.o: assets/text/asm/mod_pool_080f9eb8.inc
+$(BUILD_DIR)/asm/data/data_080E8610.o: assets/text/asm/mod_pool_new_game.inc
 endif
 
 # overrides for matching

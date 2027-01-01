@@ -593,14 +593,14 @@ def encode_pool_source(meta_path, lang=None):
     return blob
 
 
-def pool_asm(meta):
+def pool_asm(meta, build_dir="build"):
     """Fragmen asm hasil generate: label per blob + .incbin irisan bin.
 
     Bin pool adalah satu berkas build/assets/<symbol>.bin; .incbin
     dengan skip/count mengambil irisan tiap blob, jadi label tetap
     menunjuk byte yang sama persis.
     """
-    binname = "build/assets/%s.bin" % meta["symbol"]
+    binname = "%s/assets/%s.bin" % (build_dir, meta["symbol"])
     lines = ["\t@ Dihasilkan `script_str.py gen-pool-asm` -- jangan sunting tangan.",
              "\t@ Satu .incbin irisan per blob dari bin pool %s;" % binname,
              "\t@ urutan & ukuran sama dengan .incbin baserom lama."]
@@ -671,6 +671,11 @@ def gen_mod_asm(rom, charmap, outdir, build_dir="build-mod", lang=None):
     for name, lines in (("mod_bank.inc", bank), ("mod_table.inc", table),
                         ("mod_reloc.inc", reloc)):
         (outdir / name).write_text("\n".join(lines) + "\n")
+    for meta_path in sorted((REPO / "assets" / "text").glob("pool_*.meta.json")):
+        meta = json.loads(meta_path.read_text())
+        pool_name = Path(meta["source"]["file"]).stem
+        (outdir / f"mod_{pool_name}.inc").write_text(
+            pool_asm(meta, build_dir=build_dir))
     return changed
 
 
@@ -765,6 +770,7 @@ def main(argv=None):
                         help="generate fragmen asm text_pool dari meta")
     ga.add_argument("--meta", required=True)
     ga.add_argument("--out", required=True)
+    ga.add_argument("--build-dir", default="build")
     ga.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
     g = sub.add_parser("gen-bank-asm",
                        help="generate bank.inc/table.inc (Task 8, label per-script)")
@@ -800,7 +806,7 @@ def main(argv=None):
             return 0 if ok else 1
         if args.cmd == "gen-pool-asm":
             meta = json.loads(Path(args.meta).read_text())
-            Path(args.out).write_text(pool_asm(meta))
+            Path(args.out).write_text(pool_asm(meta, build_dir=args.build_dir))
             print(f"gen-pool-asm: -> {args.out}")
             return 0
         if args.cmd == "gen-bank-asm":
