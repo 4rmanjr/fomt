@@ -3,5 +3,5 @@
 gText_1096_0000::
 	.string "Ada begitu banyak \nKuda cantik. \p"
 gText_1096_0001::
-	.string "\xFF\x22 \nakan berjalan juga, \nkan? \p"
+	.string "\xFF\x22 \nakan berlari juga, \nkan? \p"
 @ pad hex: 00
