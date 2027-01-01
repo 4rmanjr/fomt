@@ -16,13 +16,13 @@ gText_1030_0005::
 gText_1030_0006::
 	.string "Apa maksudnya \nmemberiku sesuatu seperti \nini?\p"
 gText_1030_0007::
-	.string "Terima kasih sudah menunjukkan\nini padaku. Kuharap May tumbuh \nsehat dan bahagia sepertimu.\p"
+	.string "Terima kasih sudah menunjukkan\nini. Kuharap May tumbuh \nsehat dan bahagia sepertimu.\p"
 gText_1030_0008::
 	.string "Rubah bisa berbahaya, \n lho. Lebih baik \nlepaskan saja. \p"
 gText_1030_0009::
-	.string "Perhiasan yang sangat bagus. \nAku pikir akan kuberikan ke May\nketika dia bertambah dewasa.\p"
+	.string "Perhiasan yang sangat bagus. \nAku pikir akan kuberi ke May\nketika dia bertambah dewasa.\p"
 gText_1030_0010::
-	.string "Akan kuberikan ini ke May saat \ndia besar nanti. Terima kasih!\p"
+	.string "Kan kuberi ini ke May saat \ndia besar nanti. Terima kasih!\p"
 gText_1030_0011::
 	.string "Ahh...Baunya harum sekali!\p"
 gText_1030_0012::
@@ -44,9 +44,9 @@ gText_1030_0019::
 gText_1030_0020::
 	.string "Hanya aku dan May yang tinggal\ndi sini, pasti bosan\nuntuk orang sepertimu. \p"
 gText_1030_0021::
-	.string "Aku memeriksa hewan setiap \ndan setiap pagi. \p\fKalau malas, kamu tak akan pernah\ntahu apa yang mungkin terjadi!\p"
+	.string "Aku memeriksa hewan setiap \ndan setiap pagi. \p\fKalau malas, kamu tak pernah\ntahu apa yang mungkin terjadi!\p"
 gText_1030_0022::
-	.string "Anjing memang pintar, \n lho. Makin sering kamu main\nmenangkap dengan anjing, makin baik \p\n. \p"
+	.string "Anjing memang pintar, \n lho. Makin sering kamu main\nmenangkap dengan anjing, makin \p\n. \p"
 gText_1030_0023::
 	.string "Apakah kamu ingat untuk \nMeletakkan Sapi dan Ayam kamu \ndi Gudang?\p"
 gText_1030_0024::
@@ -56,7 +56,7 @@ gText_1030_0025::
 gText_1030_0026::
 	.string "Datang kapan pun kamu mau!\p"
 gText_1030_0027::
-	.string "Apakah pertanian kamu berjalan\ndengan baik? Pasti \n kerja cukup berat untuk pulihkan tempat\p\n itu, tapi semoga berhasil!\p"
+	.string "Apakah pertanian kamu berjalan\ndengan baik? Pasti \n kerja berat untuk pulihkan tempat\p\n itu, tapi semoga berhasil!\p"
 gText_1030_0028::
 	.string "Aku yakin kamu bisa melakukan\napa saja jika kamu bertekad!\p"
 gText_1030_0029::
@@ -72,9 +72,9 @@ gText_1030_0033::
 gText_1030_0034::
 	.string "May bilang airnya\nterlalu panas, jadi dia\nselalu menunggu di luar.\p"
 gText_1030_0035::
-	.string "Aku sangat suka Pemandian Air Panas!\nSenang punya tempat ini \ndekat dengan rumah aku!\p"
+	.string "Aku suka Pemandian Air Panas!\nSenang punya tempat ini \ndekat dengan rumah aku!\p"
 gText_1030_0036::
-	.string "Jika aku tidak memiliki \nMusim panas untuk terus maju....\nSepertinya aku tak bisa pertahankan \p\nup lagi!\p"
+	.string "Jika aku tidak memiliki \nMusim panas tuk maju....\nSepertinya aku tak bisa jaga \p\nup lagi!\p"
 gText_1030_0037::
 	.string "Anak jaman sekarang suka \nbegadang. Mungkin benci\ntidur. \p"
 gText_1030_0038::

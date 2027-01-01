@@ -12,9 +12,9 @@ gText_0993_0003::
 gText_0993_0004::
 	.string "Aku sangat bahagia! Ulang\ntahun yang luar biasa! Aku\nsangat beruntung karena telah\plahir di\nMusim Panas!\p"
 gText_0993_0005::
-	.string "Benarkah? Hadiah ulang tahun\nuntukku? \p\fKalau aku bilang ke Ibu soal ini,\ndia akan sangat terkejut!\p"
+	.string "Benarkah? Hadiah ulang tahun\nuntukku? \p\fKalau bilang ke Ibu soal ini,\ndia akan sangat terkejut!\p"
 gText_0993_0006::
-	.string "Terima kasih, \xFF)!\nSenang sekali menikah denganmu!\p"
+	.string "Terima kasih, \xFF)!\nSenang menikah denganmu!\p"
 gText_0993_0007::
 	.string "Aku sangat menyukainya!\nTerima kasih banyak!\p"
 gText_0993_0008::
@@ -98,7 +98,7 @@ gText_0993_0046::
 gText_0993_0047::
 	.string "Dokter di Klinik mengatakan\nsemuanya berjalan baik! Aku\ntidak sabar menunggu sampai\pia\nlahir!...\p"
 gText_0993_0048::
-	.string "Jujur saja, aku sedikit\ntakut...\p\fIbu bilang proses melahirkan itu\nsangat menyakitkan!\p"
+	.string "Jujur saja, aku sedikit\ntakut...\p\fIbu bilang melahirkan itu\nsangat menyakitkan!\p"
 gText_0993_0049::
 	.string "............................\n............................\p"
 gText_0993_0050::
@@ -114,7 +114,7 @@ gText_0993_0054::
 gText_0993_0055::
 	.string "Sekarang dia membuat \nsuara bayi! \nAku sangat mencintainya...!\p"
 gText_0993_0056::
-	.string "Aku akan lakukan apa saja untuk\n\xFF*....Jangan\nKamu setuju, \xFF)?\p"
+	.string "Aku akan lakukan apa saja\n\xFF*....Jangan\nKamu setuju, \xFF)?\p"
 gText_0993_0057::
 	.string "\xFF* sudah bisa berjalan!\nDia sangat maju untuk\nseusianya, bukan begitu?\p"
 gText_0993_0058::
@@ -178,7 +178,7 @@ gText_0993_0086::
 gText_0993_0087::
 	.string "Hai, \xFF).\nAda apa?\p"
 gText_0993_0088::
-	.string "Aku sedang mencoba menyelesaikan \npekerjaan! Kamu juga harus\nbekerja!\p"
+	.string "Aku sedang coba menyelesaikan \npekerjaan! Kamu juga harus\nbekerja!\p"
 gText_0993_0089::
 	.string "Selamat datang, \xFF)!\nHee-hee...\p"
 gText_0993_0090::
@@ -202,11 +202,11 @@ gText_0993_0098::
 gText_0993_0099::
 	.string "Kamu terlihat \nsibuk seperti biasa, \xFF!.\p"
 gText_0993_0100::
-	.string "Sepertinya selalu \nMusim panas saat aku tinggal dengan\nKai. Aku terlihat cokelat, kan?\p"
+	.string "Sepertinya selalu \nMusim panas saat tinggal dengan\nKai. Aku kelihatan cokelat?\p"
 gText_0993_0101::
 	.string "Halo, \xFF!!\nBagaimana kabarmu?\p"
 gText_0993_0102::
-	.string "Kadang-kadang aku ingin datang\nkembali saat Musim Semi\natau Musim Gugur...\p\nBahkan Musim Dingin!\p\fKalau aku biarkan Kai sendiri, \nmeski begitu, sebentar lagi \ngadis lain akan jadi segalanya\p\ndi atasnya!\p"
+	.string "Kadang-kadang aku ingin datang\nkembali saat Musim Semi\natau Musim Gugur...\p\nBahkan Musim Dingin!\p\fKalau kubiarkan Kai sendiri, \nmeski begitu, sebentar lagi \ngadis lain akan jadi segalanya\p\ndi atasnya!\p"
 gText_0993_0103::
 	.string "Bagaimana peternakanmu,\n\xFF!?\p"
 gText_0993_0104::

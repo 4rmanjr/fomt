@@ -150,7 +150,7 @@ gText_1008_0072::
 gText_1008_0073::
 	.string "Menyenangkan sekali menjaga\nhewan!\p"
 gText_1008_0074::
-	.string "Akhir-akhir ini aku bahkan suka\nmerencanakan makanan kita!\p"
+	.string "Belakangan ini aku suka\nmerencanakan makanan kita!\p"
 gText_1008_0075::
 	.string "Dan, tentu saja aku \nmenikmati membuat makanan!\p"
 gText_1008_0076::
@@ -222,7 +222,7 @@ gText_1008_0108::
 gText_1008_0109::
 	.string "Maaf kami tidak memiliki\nsemua yang kamu inginkan.\p"
 gText_1008_0110::
-	.string "Namun, kami memiliki segalanya\nyang kamu perlukan di peternakan!\p"
+	.string "Namun, kami memiliki segalanya\nyang kamu perlu di peternakan!\p"
 gText_1008_0111::
 	.string "Ayah dan ibuku terlalu sering \nbertengkar...\p\fAku penasaran kenapa ayahku \nselalu kalah...\p"
 gText_1008_0112::
@@ -262,7 +262,7 @@ gText_1008_0128::
 gText_1008_0129::
 	.string "Oh, kebetulan sekali.\p"
 gText_1008_0130::
-	.string "Aku suka istirahat di sini saat\nhujan atau salju. Aku rukun\nbaik dengan penebang kayu.\p"
+	.string "Aku suka istirahat di sini\nhujan atau salju. Aku rukun\nbaik dengan penebang kayu.\p"
 gText_1008_0131::
 	.string "Halo, \xFF!.\p\fPeternakan Unggas tidak\npernah gagal membuatku lelah.\p"
 gText_1008_0132::

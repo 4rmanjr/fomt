@@ -48,7 +48,7 @@ gText_1014_0021::
 gText_1014_0022::
 	.string "Wah, terima kasih!\p\fKamu sendiri yang menemukan\nbatu ini , bukan? Itu\nmembuatnya lebih istimewa!\p"
 gText_1014_0023::
-	.string "Ini benar-benar untukku?\nSerius?\p\fKakek Gray membuat \nini, bukan? \p\fApa Gray akan pernah melakukannya?\p"
+	.string "Ini benar-benar untukku?\nSerius?\p\fKakek Gray membuat \nini, bukan? \p\fApa Gray akan melakukannya?\p"
 gText_1014_0024::
 	.string "Terima kasih banyak!...\p\fDari mana kamu mendapatkan\nstone ini? Aku belum pernah\nmelihatnya menyukainya!\p"
 gText_1014_0025::
@@ -174,7 +174,7 @@ gText_1014_0084::
 gText_1014_0085::
 	.string "Apa?\nTenang di Perpustakaan!\p"
 gText_1014_0086::
-	.string "Kamu tidak punya pekerjaan \n yang harus dikerjakan? Kalau bosan,\npergi membaca buku.\p"
+	.string "Kamu tidak punya pekerjaan \n yang dikerjakan? Bosan,\npergi membaca buku.\p"
 gText_1014_0087::
 	.string "Terima kasih sudah datang.\nBekerja itu seru, lho, kalau\nkamu suka yang kamu lakukan!\p"
 gText_1014_0088::
@@ -190,7 +190,7 @@ gText_1014_0092::
 gText_1014_0093::
 	.string "Oh, halo.\p"
 gText_1014_0094::
-	.string "Gray dan aku setuju sebagian besar\nsemuanya. Mungkin dia membaca \nbuku yang sama denganku...\p"
+	.string "Gray dan aku setuju sebagian\nsemuanya. Mungkin dia membaca \nbuku yang sama denganku...\p"
 gText_1014_0095::
 	.string "Halo, \xFF!.\p"
 gText_1014_0096::
@@ -220,7 +220,7 @@ gText_1014_0107::
 gText_1014_0108::
 	.string "Apakah kehidupan di pertanian\nsibuk akhir-akhir ini, \n\xFF!?\p"
 gText_1014_0109::
-	.string "Apa hidup menikah lebih mudah dari\nkehidupan sebagai bujangan?\p\fSekarang kamu bisa fokus pada\npekerjaan di pertanian, bukan?\p"
+	.string "Apa menikah lebih mudah dari\nkehidupan sebagai bujangan?\p\fSekarang kamu bisa fokus pada\npekerjaan di pertanian, bukan?\p"
 gText_1014_0110::
 	.string "Hai, \xFF!. \nBagaimana kabar istrimu?\p"
 gText_1014_0111::
@@ -252,7 +252,7 @@ gText_1014_0123::
 gText_1014_0124::
 	.string "Jadi kamu datang!\nTerima kasih!\p"
 gText_1014_0125::
-	.string "Aku tak bisa membayangkan berhenti \nkerjaku di sini hanya karena\nAku menikah. \p\fAku ingin lebih banyak orang \ndatang dan membaca buku!\p"
+	.string "Aku tak bisa bayangkan berhenti \nkerjaku di sini hanya karena\nAku menikah. \p\fAku ingin lebih banyak orang \ndatang dan membaca buku!\p"
 gText_1014_0126::
 	.string "Sial-ooh....\p"
 gText_1014_0127::
@@ -278,11 +278,11 @@ gText_1014_0136::
 gText_1014_0137::
 	.string "Apakah ada \nbuku tertentu yang ingin kamu \nbaca, \xFF!?\p"
 gText_1014_0138::
-	.string "Perpustakaan biasanya buka\ndari jam 10 pagi sampai 4 sore.\p\fKenapa tak datang kalau begitu?\p"
+	.string "Perpustakaan biasanya buka\ndari jam 10 pagi sampai 4.\p\fKenapa tak datang saja?\p"
 gText_1014_0139::
 	.string "Selamat pagi!\nHari yang indah!\p"
 gText_1014_0140::
-	.string "Apakah pertanian ini menyenangkan?\p"
+	.string "Pertanian ini menyenangkan?\p"
 gText_1014_0141::
 	.string "Halo.\p"
 gText_1014_0142::

@@ -18,11 +18,11 @@ gText_1024_0006::
 gText_1024_0007::
 	.string "Lucu sekali!...\p"
 gText_1024_0008::
-	.string "Aku benar-benar...benci...\p\fAku tahu mereka adalah makhluk\nDewi Panen, \ntapi aku tak bisa menahannya...\p"
+	.string "Aku benar-benar...benci...\p\fAku tahu mereka adalah makhluk\nDewi Panen, \ntapi aku tak bisa tahan...\p"
 gText_1024_0009::
 	.string "Terima kasih banyak.\p\fBolehkah menerima\nhadiah langka seperti itu...?\p"
 gText_1024_0010::
-	.string "Terima kasih banyak.\p\fAku tak yakin harus buat apa\ndengan itu, tapi akan kupikirkan \nbaik-baik...\p"
+	.string "Terima kasih banyak.\p\fAku tak yakin harus buat apa\ndengan itu, tapi kupikirkan \nbaik-baik...\p"
 gText_1024_0011::
 	.string "Aku pikir ada sesuatu yang\nberbau menyenangkan! Parfum,\nbukan? Terima kasih banyak!\p"
 gText_1024_0012::
@@ -38,11 +38,11 @@ gText_1024_0016::
 gText_1024_0017::
 	.string "Tidak erz[a]hlen."
 gText_1024_0018::
-	.string "Aku pikir Cliff butuh kerja itu\nlebih dari aku. \p\fKenapa tak bilang padanya?\p"
+	.string "Kupikir Cliff butuh kerja itu\nlebih dari aku. \p\fKenapa tak bilang padanya?\p"
 gText_1024_0019::
 	.string "Ini memang sebuah Gereja, dan\nAku adalah pendetanya, tetapi \niman aku telah banyak berubah.\p"
 gText_1024_0020::
-	.string "Sekarang aku tak menolak mereka\nyang keinginan terbesarnya\n mencari belas kasihan.\p\fJika kamu mau, datanglah ke \nconfessional untuk melihat. \p"
+	.string "Sekarang aku tak menolak\nyang keinginan terbesarnya\n mencari belas kasihan.\p\fJika kamu mau, datanglah ke \nconfessional untuk melihat. \p"
 gText_1024_0021::
 	.string "Apakah menurut kamu tubuh \n terperangkap selamanya di \nkuburan?\p\fTidak! Kita hidup di ingatan,\ninti kegembiraan.\p"
 gText_1024_0022::
@@ -66,11 +66,11 @@ gText_1024_0030::
 gText_1024_0031::
 	.string "Ini adalah kisah tentang \nkeluarga yang sangat normal.\p"
 gText_1024_0032::
-	.string "Ibu, ayah, dan\nputra kecil mereka tinggal \nbahagia. Tapi suatu hari \nibunya jatuh sakit dan \nmeninggal mendadak. \p\fAnak itu memandangi jenazah\ntubuh ibunya, dan,\nkarena terlalu muda untuk\nmengerti, bertanya kepada \nayahnya apa yang terjadi.\p\fAyahnya tak tahu harus apa\nkata, tapi bilang ke anaknya bahwa\ndia tidur sangat nyenyak. \p\fAnaknya meminta ayahnya untuk\nmemakai uang sakunya untuk beli\njam alarm besar untuk bangunin \ndia...\p\f"
+	.string "Ibu, ayah, dan\nputra kecil mereka tinggal \nbahagia. Tapi suatu hari \nibunya jatuh sakit dan \nmeninggal mendadak. \p\fAnak itu memandangi jenazah\ntubuh ibunya, dan,\nkarena terlalu muda untuk\nmengerti, bertanya kepada \nayahnya apa yang terjadi.\p\fAyahnya tak tahu harus apa\nkata, tapi bilang ke anaknya\ndia tidur sangat nyenyak. \p\fAnaknya meminta ayahnya untuk\npakai uang sakunya untuk beli\njam alarm buat bangunin \ndia...\p\f"
 gText_1024_0033::
-	.string "Menurutmu, apa yang diceritakan\n ini kepada kita?\p"
+	.string "Menurutmu, apa isi cerita\n ini kepada kita?\p"
 gText_1024_0034::
-	.string "Mungkin sang ayah belajar\nbahwa menghindari kata \n 'kematian' dengan anaknya gagal\p\nmenyelesaikan masalahnya.\p\f"
+	.string "Mungkin sang ayah belajar\nbahwa menghindari kata \n 'kematian' dengan anak gagal\p\nmenyelesaikan masalahnya.\p\f"
 gText_1024_0035::
 	.string "Sekarang coba aku lihat...\p"
 gText_1024_0036::
@@ -88,7 +88,7 @@ gText_1024_0041::
 gText_1024_0042::
 	.string "Ini adalah kisah sebelum Aku\nmenjadi pendeta. Aku tidak\npunya uang, dan tinggal di\nsebuah apartemen kecil.\p\fDari jendela, aku bisa melihat\ndi dalam apartemen sebelah.\p\fDi sana tinggal sepasang\nsuami istri, dan setiap hari\nwanita itu pergi bekerja,\nmeninggalkan suaminya.\p\f"
 gText_1024_0043::
-	.string "Lama-lama aku sadar bahwa\nsuami tidak pernah bergerak. \nDia duduk di tempat yang sama \nsetiap hari, terkadang \nbicara dengan istrinya, atau \nmenggeleng. Tapi tubuhnya\ntidak pernah bergerak. \p\fSuatu hari aku melihat api\n mulai terjadi di \napartemen itu. Aku mengira\npria itu mau lari, tapi dia tetap\nduduk di sana, tidak bergerak!\p\fDalam kepanikan, aku bergegas \nke apartemen untuk selamatkan\ndia. Saat aku membuka pintu\n, tempat itu penuh dengan \nasap, tapi pria itu menatap\nke arahku dengan ekspresi \n kosong. \p\fAku coba memindahkannya, tapi\ndia berat secara misterius!\nSaat aku melihat ke bawah ke\nlantai, aku melihat lengan \ndan kakinya tumbuh\ndari lantai!!!\p\f"
+	.string "Lama-lama aku sadar bahwa\nsuami tidak pernah bergerak. \nDia duduk di tempat yang sama \nsetiap hari, terkadang \nbicara dengan istrinya, atau \nmenggeleng. Tapi tubuhnya\ntidak pernah bergerak. \p\fSuatu hari aku melihat api\n mulai terjadi di \napartemen itu. Aku mengira\npria itu mau lari, tapi tetap\nduduk di sana, tidak bergerak!\p\fDalam kepanikan, aku bergegas \nke apartemen untuk selamatkan\ndia. Saat aku membuka pintu\n, tempat itu penuh dengan \nasap, tapi pria itu menatap\nke arahku dengan ekspresi \n kosong. \p\fAku coba memindahkannya, tapi\ndia berat secara misterius!\nSaat aku melihat ke bawah ke\nlantai, aku melihat lengan \ndan kakinya tumbuh\ndari lantai!!!\p\f"
 gText_1024_0044::
 	.string "Eeeee!!!!!\p\f"
 gText_1024_0045::
@@ -108,7 +108,7 @@ gText_1024_0051::
 gText_1024_0052::
 	.string "Kadang aku bertanya-tanya soal\nJeff.  Dia tampaknya tidak\natasi stres dengan baik...!\p"
 gText_1024_0053::
-	.string "Konyol kalau kita membangun \nstres dengan menghabiskan waktu\norang yang tak kita sukai.\p\nTidak perlu melakukan itu!\p"
+	.string "Konyol kalau kita membangun \nstres dengan banyak waktu\norang yang tak kita sukai.\p\nTidak perlu melakukan itu!\p"
 gText_1024_0054::
 	.string "Setiap kali cuaca buruk\npada hari Rabu, Dokter\n membawakanku sebotol anggur\p\ndan kami mengobrol.\p"
 gText_1024_0055::
