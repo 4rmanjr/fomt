@@ -5,4 +5,4 @@ gText_1182_0000::
 gText_1182_0001::
 	.string "Selamat atas kemenangannya.\p"
 gText_1182_0002::
-	.string "Jangan keras pada diri sendiri. \nSemua Sapi di sini hari ini \nadalah sapi kelas atas!\p"
+	.string "Jangan keras pada dirimu. \nSemua Sapi di sini hari ini \nberkelas tinggi!\p"

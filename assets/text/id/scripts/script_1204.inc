@@ -3,5 +3,5 @@
 gText_1204_0000::
 	.string "Aku sudah menunggumu.\nSemua orang sudah\nmenunggu di dalam.\p"
 gText_1204_0001::
-	.string "Maaf, tetapi kamu tidak dapat \nmembawa barang apa pun ke dalam\nGereja hari ini. \p\fTolong simpan itu\ndi dalam ranselmu.\p"
+	.string "Maaf, kamu tak boleh\nmembawa barang apa pun ke\nGereja hari ini. \p\fTolong simpan itu\ndi dalam ranselmu.\p"
 @ pad hex: 00

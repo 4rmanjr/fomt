@@ -3,4 +3,4 @@
 gText_1220_0000::
 	.string "Aku yakin ini salah Karen \nlagi! Dia mungkin memasukkan \npermen atau semacamnya...\p"
 gText_1220_0001::
-	.string "Syukurlah tidak ada seorang pun\nmemasukkan sesuatu yang aneh\nkali ini!\p"
+	.string "Syukurlah tak ada yang\nmemasukkan hal aneh\nkali ini!\p"

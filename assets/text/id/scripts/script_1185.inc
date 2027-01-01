@@ -3,7 +3,7 @@
 gText_1185_0000::
 	.string "Kak marah padaku saat aku \nmencoba menunggangi \nSapi yang cantik. \p\fDia jahat sekali...\p"
 gText_1185_0001::
-	.string "Senang sekali kamu menang!\nBolehkah aku menunggangi Sapimu sekarang? \p"
+	.string "Senang kamu menang!\nBoleh aku menunggangi Sapimu? \p"
 gText_1185_0002::
 	.string "Aku menyesal kamu kalah.\nAku yakin kamu bisa menang\ntahun depan!\p"
 @ pad hex: 0000

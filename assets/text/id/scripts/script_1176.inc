@@ -10,5 +10,5 @@ gText_1176_0002::
 gText_1176_0003::
 	.string "Mari kita mulai. \p"
 gText_1176_0004::
-	.string "Kalau begitu, beri tahu aku jika kamu sudah\nsiap. \p"
+	.string "Kalau begitu, beri tahu aku\nsaat sudah siap. \p"
 @ pad hex: 000000

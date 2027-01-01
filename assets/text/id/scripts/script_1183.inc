@@ -5,4 +5,4 @@ gText_1183_0000::
 gText_1183_0001::
 	.string "Selamat! \nSungguh pencapaian \n yang luar biasa!\p"
 gText_1183_0002::
-	.string "Aku pikir kamu seharusnya menang,\n\xFF!. \nCoba lagi tahun depan. \p"
+	.string "Kurasa kamu seharusnya\nmenang, \xFF!. \nCoba lagi tahun depan. \p"

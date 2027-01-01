@@ -10,7 +10,7 @@ gText_1194_0002::
 gText_1194_0003::
 	.string "Jangan mengundang."
 gText_1194_0004::
-	.string "Oke. Terima kasih sudah bertanya.\nLihat! Mereka mulai!\p"
+	.string "Oke. Makasih sudah tanya.\nLihat! Mereka mulai!\p"
 gText_1194_0005::
 	.string "Hai, \xFF!. \nKembang api dimulai!\p"
 @ pad hex: 000000
