@@ -3,5 +3,5 @@
 gText_1226_0000::
 	.string "Apa yang terjadi dengan \nsemua orang? Menurutku \nrasanya enak...\p"
 gText_1226_0001::
-	.string "Rasa ikannya pasti \nkuat...\p"
+	.string "Rasa ikannya memang\nkuat...\p"
 @ pad hex: 0000

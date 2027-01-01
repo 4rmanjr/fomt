@@ -3,5 +3,5 @@
 gText_1227_0000::
 	.string "\xFF!, \napakah kamu punya air?\p"
 gText_1227_0001::
-	.string "Anna-lah yang memasukkan \nherbal itu. Mereka membuat \nikan menjadi lebih harum.\nTerlalu harum, mungkin...\p"
+	.string "Anna-lah yang memasukkan \nramuan itu. Mereka membuat \nikan menjadi lebih harum.\nTerlalu harum, mungkin...\p"
 @ pad hex: 0000
