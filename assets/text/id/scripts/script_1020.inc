@@ -34,7 +34,7 @@ gText_1020_0014::
 gText_1020_0015::
 	.string "Aku tidak pergi ke Bar untuk\nminum anggur aku, kamu tahu, \ntetapi untuk berbicara dengan teman-teman.\p"
 gText_1020_0016::
-	.string "Tebing di Penginapan itu...\nDia tidak banyak minum, tapi\ndia benar-benar tahu banyak\p\ntentang anggur!\p"
+	.string "Cliff di Penginapan itu...\nDia tidak banyak minum, tapi\ndia benar-benar tahu banyak\p\ntentang anggur!\p"
 gText_1020_0017::
 	.string "Selalu menyenangkan bagi\nseluruh keluarga untuk pergi keluar \nbersama di hari libur kami!\p"
 gText_1020_0018::

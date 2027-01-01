@@ -3,7 +3,7 @@
 gText_0906_0000::
 	.string "Ha...?\p"
 gText_0906_0001::
-	.string "Halo, Tebing. \p"
+	.string "Halo, Cliff. \p"
 gText_0906_0002::
 	.string "Hai, Ann...\p"
 gText_0906_0003::

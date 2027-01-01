@@ -158,7 +158,7 @@ gText_1031_0076::
 gText_1031_0077::
 	.string "Doug"
 gText_1031_0078::
-	.string "Tebing"
+	.string "Cliff"
 gText_1031_0079::
 	.string "Kasih sayang Doug\xFF%"
 gText_1031_0080::

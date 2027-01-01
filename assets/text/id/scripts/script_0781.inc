@@ -7,7 +7,7 @@ gText_0781_0001::
 gText_0781_0002::
 	.string "Apa? Cliff!?\p"
 gText_0781_0003::
-	.string "Ayah! Ayo cepat! \nIni tentang Tebing!!\p"
+	.string "Ayah! Ayo cepat! \nIni tentang Cliff!!\p"
 gText_0781_0004::
 	.string "Syukurlah kamu kebetulan lewat\nsaat itu, \n\xFF!. \p"
 gText_0781_0005::
