@@ -8,7 +8,7 @@ gText_0036_0001::
 gText_0036_0002::
 	.string "Ayam nakal! \nJangan kabur lagi!\p"
 gText_0036_0003::
-	.string "Terima kasih sudah membantuku. \p"
+	.string "Terima kasih sudah bantu. \p"
 gText_0036_0004::
 	.string "Sepertinya aku belum\npernah melihatmu? \p\nNamaku Popuri. \nSenang bertemu.\p"
 gText_0036_0005::

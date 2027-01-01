@@ -5,5 +5,5 @@ gText_0033_0000::
 gText_0033_0001::
 	.string "Ibuku dulu bercerita soal\npernikahannya, dan aku\nbertanya kapan giliranku...\p\fTapi aku tak pernah menyangka\ndirimu. \p\fTentu saja jawabanku iya!\p"
 gText_0033_0002::
-	.string "Aku harus memberi tahu\norang tuaku sekarang. Ibuku\nsenang, tapi Ayahku mungkin menangis!\p"
+	.string "Aku harus bilang ke\norang tuaku. Ibu pasti senang,\ntapi Ayah mungkin menangis!\p"
 @ pad hex: 0000

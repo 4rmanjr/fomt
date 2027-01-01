@@ -16,5 +16,5 @@ gText_0049_0005::
 gText_0049_0006::
 	.string "Haha, kuduga!\nKutahu kamu suka!\nBagus untukmu. \p\fAyahku benci bersih-bersih, \njadi aku harus membersihkan\nsemuanya di sini. \p\fUntung aku sangat\nmenyukainya! \p"
 gText_0049_0007::
-	.string "Sayang sekali. \nCoba saja mulai. \nMungkin kamu suka!\p\fAyahku juga benci bersih-bersih.\nKenapa ya lelaki?...\p"
+	.string "Sayang sekali. \nCoba saja mulai. \nMungkin kamu suka!\p\fAyahku juga benci beres-beres.\nKenapa ya lelaki?...\p"
 @ pad hex: 000000

@@ -36,7 +36,7 @@ gText_0029_0015::
 gText_0029_0016::
 	.string "Karen, sekarang \n\xFF! sudah di sini, \nkenapa tidak biarkan dia \p\nmencoba hidangan barumu?\p"
 gText_0029_0017::
-	.string "Tapi aku ingin kalian berdua...\p"
+	.string "Kuingin kalian berdua...\p"
 gText_0029_0018::
 	.string "Jangan khawatir soal kami!\nKami bisa makan masakanmu\nyang luar biasa kapan saja!\p\nKenapa tidak beri \xFF!\ncicipan istimewa?\p"
 gText_0029_0019::

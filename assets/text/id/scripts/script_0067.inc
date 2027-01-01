@@ -1,5 +1,5 @@
 @ rom: (script 67) size 0xFB sha256:b2b64f14ab18281ff062f68e945b034f0dc38825a223dc72fb273e01b121d008
 @ CODE hex: 600000002369213d0000002301121b160000002300181800000023011b1d00000023142300210600000021130000002105000000211f0000002323212f0000002314212c0000002300212100000021200000002314230021050000002314218000000020
 gText_0067_0000::
-	.string "Tapi aku paham perasaan \nStu. \p\fSemua anak ingin banyak \nperhatian, jadi mereka mengganggu \norang yang mereka sukai. \p"
+	.string "Tapi aku paham perasaan \nStu. \p\fSemua anak ingin banyak \nperhatian, jadi mereka suka \nmengganggu orang favoritnya. \p"
 @ pad hex: 00
