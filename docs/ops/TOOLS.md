@@ -1,4 +1,5 @@
 # Tool bantu (`tools/scripts/`)
+- `tools/scripts/dialog_gallery.py` — render semua string overlay ID ke satu halaman HTML untuk QA visual tanpa emulator (`-o OUT.html`, default `~/.capy/work/dialog-gallery.html`); tiap string memakai kotak dialog 30 karakter.
 - `tools/scripts/translation_qa_queue.py` — antrean QA terjemahan ID berbasis skor: `--limit N` (default 50), `--tsv`; menandai placeholder mismatch, non-ASCII yang tidak ada di EN, susunan paragraf beda, baris yang lebar tampilannya melebihi EN + 3 karakter (minimal 30); kode kontrol/escape tidak dihitung, dan string multi-kata yang masih identik EN. Target: `make translation-qa`.
 - `tools/scripts/translation_status.py` — status overlay terjemahan ID (`assets/text/id/scripts` vs source EN): jumlah script berteks, overlay terisi, daftar rentang sudah diterjemahkan, 20 script berikutnya; `--write` memperbarui blok `STATUS` di `docs/decomp/TERJEMAHAN-ID.md`, `--check` exit 1 bila blok basi. Target Make: `make translation-status`.
 

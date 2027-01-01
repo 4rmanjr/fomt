@@ -21,6 +21,10 @@ cmp -l baserom.gba fomt-mod.gba | head
 
 # profil match tetap gerbang EN
 make compare                  # fomt.gba: OK
+
+# bunyi QA mekanis terakhir + galeri preview semua dialog
+make translation-qa
+python3 tools/scripts/dialog_gallery.py -o /tmp/dialog-gallery.html
 ```
 
 ## Aturan terjemahan
@@ -35,6 +39,16 @@ make compare                  # fomt.gba: OK
   luar peta akan ditolak encoder.
 - Gaya dialog: pronomina informal `aku`/`kamu` (bukan `Saya`/`Anda`) supaya tidak kaku; normalisasi massal sudah dilakukan untuk `Anda`/`Saya`. Istilah tetap mengikuti glossary yang disepakati.
 - Satu script satu berkas overlay; validasi dengan encode sebelum build.
+
+## Menguji dialog tanpa menamatkan game
+
+- `make translation-qa` memeriksa seluruh overlay: placeholder, lebar baris
+  (dibandingkan EN + 3 karakter, minimum 30), paragraf, dan string identik.
+- `tools/scripts/dialog_gallery.py` merender semua string ke satu halaman HTML
+  dengan kotak dialog 30 karakter. Karena font dialog monospace, string yang
+  lolos cek lebar statis tidak perlu diuji satu per satu di emulator.
+- Verifikasi di mGBA cukup untuk adegan yang dicurigai: boot ROM `PROFILE=mod
+  LANG=id`, lalu cek kotak dialog di layar.
 
 ## Status
 
