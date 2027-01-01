@@ -4560,7 +4560,7 @@ gUnk_08100458::
 	.string ""
 @ blob gUnk_08100460 off=0x100460 size=48
 gUnk_08100460::
-	.string "Kusarankan bungkus untuk\nhadiahmu! Dadah!\p"
+	.string "Kusarankan bungkus sebagai\nhadiah! Dadah!\p"
 	.string ""
 	.string ""
 	.string ""
@@ -4625,13 +4625,7 @@ gUnk_08100590::
 	.string "Tak"
 @ blob gUnk_08100594 off=0x100594 size=68
 gUnk_08100594::
-	.string "Menunggu pemain lain\nmerespons.\nTekan Tombol B batal.\p"
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
+	.string "Menunggu pemain lain\nmerespons.\nTekan Tombol B untuk batal.\p"
 	.string ""
 	.string ""
 	.string ""
