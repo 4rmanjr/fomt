@@ -108,13 +108,13 @@ gText_0571_0051::
 gText_0571_0052::
 	.string "Tidak ada yang baru\nsaat ini...\p"
 gText_0571_0053::
-	.string "Hanya beberapa peristiwa baru \nmungkin terjadi di masa depan...\p"
+	.string "Hanya beberapa peristiwa baru \nmungkin di masa depan...\p"
 gText_0571_0054::
-	.string "Beberapa peristiwa baru \nmungkin terjadi di masa depan...\p"
+	.string "Beberapa peristiwa baru \nmungkin di masa depan...\p"
 gText_0571_0055::
 	.string "Banyak peristiwa baru mungkin\nterjadi di masa depan...\p"
 gText_0571_0056::
-	.string "Sangat banyak peristiwa baru \nmungkin terjadi di masa depan...\p"
+	.string "Sangat banyak peristiwa baru \nmungkin di masa depan...\p"
 gText_0571_0057::
 	.string "Level tautan kamu sekarang\nmencapai kekuatan maksimum!\nSebagai hadiah, aku sekarang \p\nmemberi kamu Pondok di\nPantai Mineral. \p\fPergi dan lihat betapa menyenangkannya!\p"
 gText_0571_0058::
