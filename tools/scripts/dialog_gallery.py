@@ -25,6 +25,7 @@ def render(s):
         for line in page.split('\\n'):
             line = html.escape(line)
             line = re.sub(r'\\xFF%', '<span class="ph">%s</span>&thinsp;', line)
+            line = re.sub(r'\\xFF&amp;', '<span class="ph">%s</span>&thinsp;', line)
             line = re.sub(r'\\xFF&', '<span class="ph">%s</span>&thinsp;', line)
             line = re.sub(r'\\xFF\*', '<span class="ph">nama</span>&thinsp;', line)
             line = re.sub(r'\\xFF!', '<span class="ph">nama</span>&thinsp;', line)
