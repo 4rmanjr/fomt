@@ -3,6 +3,6 @@
 gText_1280_0000::
 	.string "Domba sangat lucu!\p"
 gText_1280_0001::
-	.string "Selamat!\nItu karena semua perhatian\nyang kamu berikan kepada mereka. \p"
+	.string "Selamat!\nItu karena perhatianmu\npada mereka. \p"
 gText_1280_0002::
-	.string "Jangan terlalu sedih. \nBekerja lebih keras lagi tahun depan!\p"
+	.string "Jangan sedih. \nKerja lebih keras tahun depan!\p"

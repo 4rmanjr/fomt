@@ -3,7 +3,7 @@
 gText_1285_0000::
 	.string "Aku merasa hangat hanya \nmelihat domba-domba itu!\p"
 gText_1285_0001::
-	.string "Apakah kamu menang? Maukah kamu menyimpan\nsebagian wolmu untukku?\nKelihatannya hangat sekali!\p"
+	.string "Kamu menang? Mau simpan\nsedikit wolmu untukku?\nKelihatan hangat sekali!\p"
 gText_1285_0002::
-	.string "Dombamu kalah?\nCobalah untuk tidak terlalu kesal. \p"
+	.string "Dombamu kalah?\nJangan terlalu kesal. \p"
 @ pad hex: 000000

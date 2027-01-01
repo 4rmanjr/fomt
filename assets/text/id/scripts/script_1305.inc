@@ -5,11 +5,11 @@ gText_1305_0000::
 gText_1305_0001::
 	.string "Halo! \nAyo masuk! \p"
 gText_1305_0002::
-	.string "Mary mengundangmu, ya?\nKuharap kamu menikmatinya.\p\fApakah kamu ingin mendengar tentang\ntanaman yang aku teliti?\p"
+	.string "Mary mengundangmu, ya?\nKuharap kamu menikmatinya.\p\fMau dengar tentang tanaman\nyang aku teliti?\p"
 gText_1305_0003::
 	.string "Ayah! Jangan membosankan \n\xFF!!\p"
 gText_1305_0004::
-	.string "Kalau begitu, aku ingin \nmendengar tentang pertanian ini!\p"
+	.string "Kalau begitu, aku ingin\ndengar soal pertanian ini!\p"
 gText_1305_0005::
 	.string "Menghabiskan Festival\nMalam Berbintang bersama\nkeluarga Mary menyenangkan! \p"
 @ pad hex: 00

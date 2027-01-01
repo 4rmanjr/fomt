@@ -10,11 +10,11 @@ gText_0057_0002::
 gText_0057_0003::
 	.string "Oh, kamu orang baru\ndi ladang itu...!\p\n\xFF!, kan? \nAku Mary. Senang bertemu.\p"
 gText_0057_0004::
-	.string "Hai, \xFF!. \nSelamat datang di Perpustakaan. \p"
+	.string "Hai, \xFF!. \nSelamat datang di Perpus. \p"
 gText_0057_0005::
-	.string "Tak banyak orang datang ke\nPerpustakaan, senang kamu datang!\p"
+	.string "Tak banyak yang datang ke\nPerpus, senang kamu datang!\p"
 gText_0057_0006::
-	.string "Maaf soal tadi...\nKalau aku tenggelam dalam pikiran,\naku tak sadar apa pun. \p"
+	.string "Maaf soal tadi...\nKalau aku tenggelam dalam\npikiran, aku tak sadar. \p"
 gText_0057_0007::
 	.string "Bisa kubantu?"
 gText_0057_0008::

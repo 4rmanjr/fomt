@@ -32,7 +32,7 @@ gText_0066_0013::
 gText_0066_0014::
 	.string "Jangan marah-marah ya, Kak!\p"
 gText_0066_0015::
-	.string "Stu memang susah diatur!\nMaafkan aku karena dia merepotkan!\p"
+	.string "Stu memang susah diatur!\nMaaf dia merepotkan!\p"
 gText_0066_0016::
 	.string "Jangan terlalu marah. \nAku hanya menunjukkan kepadamu\nseekor serangga!\p"
 gText_0066_0017::
@@ -50,9 +50,9 @@ gText_0066_0022::
 gText_0066_0023::
 	.string "Aku menyukaimu! \nAyo main bersama nanti. \p"
 gText_0066_0024::
-	.string "Kamu tak perlu menuruti tingkahnya,\n\xFF!.\p\fDia justru akan mulai mengerjaimu. \p"
+	.string "Kamu tak perlu menuruti\ntingkahnya, \xFF!.\p\fDia malah akan menggodamu. \p"
 gText_0066_0025::
 	.string "..........\nWaaah!!....\p"
 gText_0066_0026::
-	.string "Jangan khawatir soal \ntangisannya. Dia hanya belum terbiasa \ndimarahi orang lain, \p\nitu saja. \p\fMungkin sekarang dia berhenti \nbermain lelucon \npadaku!\p"
+	.string "Jangan khawatir dia menangis.\nDia cuma belum biasa\ndimarahi orang lain, \p\nitu saja. \p\fMungkin kini dia berhenti\nmain\nlelucon padaku!\p"
 @ pad hex: 00
