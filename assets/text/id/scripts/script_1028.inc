@@ -4,11 +4,11 @@
 gText_1028_0000::
 	.string "Siapa kamu lagi?\nOh, kamu di peternakan ya?\p\fAku Gotz, penebang kayu\ndi sekitar bagian ini. \p\fJika kamu ingin memperluas\nrumah kamu, hubungi aku saja!\p"
 gText_1028_0001::
-	.string "Tidak ada seorang pun yang memberiku \nhadiah ulang tahun selama...tahun...\p\fJangan pedulikan air mata...\nHiks...Terima kasih!\p"
+	.string "Tak ada yang memberiku \nhadiah ultah selama...tahun...\p\fJangan pedulikan air mata...\nHiks...Terima kasih!\p"
 gText_1028_0002::
-	.string "Bagaimana kamu bisa begitu baik?\p\fAku akan mengingat ini!\p"
+	.string "Kenapa kamu begitu baik?\p\fAku akan mengingat ini!\p"
 gText_1028_0003::
-	.string "Terima kasih! Aku sangat menghargai\nhadiah seperti ini!...\p"
+	.string "Terima kasih! Aku hargai\nhadiah seperti ini!...\p"
 gText_1028_0004::
 	.string "Terima kasih banyak. \nAku bisa menggunakan ini. \p"
 gText_1028_0005::
@@ -20,9 +20,9 @@ gText_1028_0007::
 gText_1028_0008::
 	.string "Apakah kamu mencoba\nmenakut-nakuti aku, atau apa!?\nAku tidak suka bermain game!\p"
 gText_1028_0009::
-	.string "Jika putriku masih\nhidup, dia akan cukup umur\nuntuk memakai ini...\p\fMengapa kamu tidak memberikannya kepada \nKaren di Supermarket?\p"
+	.string "Jika putriku masih\nhidup, dia akan cukup umur\nuntuk memakai ini...\p\fKenapa tak memberikannya ke \nKaren di Supermarket?\p"
 gText_1028_0010::
-	.string "Istriku dulu punya \nsesuatu seperti ini...\p\fMengapa kamu tidak memberikannya kepada \nKaren di Supermarket?\p"
+	.string "Istriku dulu punya \nsesuatu seperti ini...\p\fKenapa tak memberikannya ke \nKaren di Supermarket?\p"
 gText_1028_0011::
 	.string "Apa yang terjadi? Aku merasa \nagak pusing...\p"
 gText_1028_0012::
@@ -30,17 +30,17 @@ gText_1028_0012::
 gText_1028_0013::
 	.string "Yang kamu butuhkan hanyalah...\nApa itu tadi...?\p\fOh ya! Tepung, dan...Telur,\ndan...Kubis! Itu dia!\p\f"
 gText_1028_0014::
-	.string "Campur semuanya hingga rata,\nlalu masukkan ke dalam Wajan\ndengan minyak. 'Tentu saja, kamu \p\nharus memotong Kubis \ndengan Pisau terlebih dahulu. \p\fKamu juga bisa memasukkan banyak\nbarang lainnya!\p"
+	.string "Campur semuanya hingga rata,\nlalu masukkan ke dalam Wajan\ndengan minyak. 'Tentu saja, kau \p\nharus memotong Kubis \ndengan Pisau terlebih dahulu. \p\fKamu juga bisa masukkan banyak\nbarang lainnya!\p"
 gText_1028_0015::
 	.string "Jika kamu ingin \nmenikah, kamu harus menjaga\nkeluargamu selamanya!\p"
 gText_1028_0016::
 	.string "Aku mendengar bahwa\nperalatan yang mereka\ndapatkan di \xFF+ semuanya\pyang terbaik.\nKamu harus\npergi lihat.\p"
 gText_1028_0017::
-	.string "Dahulu kala, seorang pria bernama \nLouis tinggal di rumah aku.\p\fDia mempelajari serangga, dan berkata \nbahwa Kota Mineral penuh \nserangga langka. \p\fSuatu hari, dia pergi keluar untuk \nmenangkap kupu-kupu dan \ntidak pernah kembali!\p"
+	.string "Dulu ada pria bernama \nLouis tinggal di rumah aku.\p\fDia meneliti serangga, katanya \nbahwa Kota Mineral penuh \nserangga langka. \p\fSuatu hari dia keluar untuk \nmenangkap kupu-kupu dan \ntidak pernah kembali!\p"
 gText_1028_0018::
 	.string "Aku sedang beristirahat\nsekarang. Jangan ganggu\naku. Kembali lagi nanti.\p"
 gText_1028_0019::
-	.string "Jangan ganggu aku jika kamu\ntidak bertanya tentang pekerjaan.\p"
+	.string "Jangan ganggu aku jika kamu\ntak tanya soal pekerjaan.\p"
 gText_1028_0020::
 	.string "Apa yang kamu inginkan,\p\f\xFF!? Jangan pedulikan\naku, aku kasar pada\nsemua orang.\p"
 gText_1028_0021::
@@ -48,11 +48,11 @@ gText_1028_0021::
 gText_1028_0022::
 	.string "Berhati-hatilah saat mendaki\ngunung sendiri. \p"
 gText_1028_0023::
-	.string "Tidak ada beruang atau \nserigala, tapi kamu tidak boleh terlalu\nberhati-hati. Tahu maksud aku?\p"
+	.string "Tidak ada beruang atau \nserigala, tapi jangan terlalu\nberhati-hati. Tahu maksud aku?\p"
 gText_1028_0024::
 	.string "Tampaknya kamu \n tetap sibuk. Teruskan!\p"
 gText_1028_0025::
-	.string "Aku mencari pohon Lumber\n yang bagus. Lalu aku akan lihat tentang \nmenemukan sesuatu untuk dimakan.\p"
+	.string "Aku mencari pohon Lumber\n yang bagus. Lalu kulihat \nmenemukan yang bisa dimakan.\p"
 gText_1028_0026::
 	.string "Izinkan aku memberi saran \ntentang menebang pohon. \p\fJangan menebang lebih dari\nyang diperlukan.\p\fKita manusia harus menghormati\nalam lho.\p"
 gText_1028_0027::
@@ -70,9 +70,9 @@ gText_1028_0032::
 gText_1028_0033::
 	.string "Hai, \xFF!. \nKamu juga suka di sini?\p"
 gText_1028_0034::
-	.string "Sejak aku kehilangan keluarga aku \ndi sini...\p\fAku terus mengatakan kepada Basil untuk tidak\nmembawa keluarganya hiking \ndalam cuaca buruk!\p"
+	.string "Sejak kehilangan keluargaku \ndi sini...\p\fAku terus bilang ke Basil tak\nmembawa keluarganya hiking \ndalam cuaca buruk!\p"
 gText_1028_0035::
-	.string "Kamu juga berhati-hati sekarang!\p"
+	.string "Kamu juga hati-hati sekarang!\p"
 gText_1028_0036::
 	.string "Oh, itu kamu, \xFF!. \p"
 gText_1028_0037::
