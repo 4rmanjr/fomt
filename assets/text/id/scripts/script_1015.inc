@@ -4,7 +4,7 @@
 gText_1015_0000::
 	.string "Sekarang, kamu adalah wajah\nbaru di sekitar sini...Oh, aku\ntahu. kamu adalah anak baru di\p\npertanian!\p\fNamaku Anna, dan senang\nsenang bertemu denganmu!\p"
 gText_1015_0001::
-	.string "Benar-benar? Ini untukku?\p\fBiasanya hanya keluargaku \n yang beri aku hadiah...Makasih!\p"
+	.string "Benar-benar? Ini untukku?\p\fBiasanya hanya keluargaku \n yang beri hadiah...Makasih!\p"
 gText_1015_0002::
 	.string "Terima kasih banyak! Ini\nadalah hadiah ulang tahun\nkejutan yang luar biasa!\p"
 gText_1015_0003::

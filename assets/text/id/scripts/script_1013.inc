@@ -36,17 +36,17 @@ gText_1013_0015::
 gText_1013_0016::
 	.string "Jangan cerita soal kerjaan."
 gText_1013_0017::
-	.string "Terima kasih sudah bilang, tapi\ntak bisa. Aku mungkin tampak\nAku punya banyak waktu luang, \p\ftapi aku sibuk mempelajari\ntanaman!\p"
+	.string "Terima kasih sudah bilang,\ntak bisa. Aku mungkin tampak\nAku punya banyak waktu luang, \p\ftapi aku sibuk mempelajari\ntanaman!\p"
 gText_1013_0018::
 	.string "Cuaca bagus yang \nalami hari ini!\p"
 gText_1013_0019::
 	.string "Manusia itu seperti\ntanaman. Mereka butuh cahaya\natau mereka akan layu...\p"
 gText_1013_0020::
-	.string "Tumbuhan bisa merasakan yang kita\npikirkan lho.  \nItulah yang aku jelaskan di\p\nbuku baru aku.\p"
+	.string "Tumbuhan bisa merasakan kita\npikirkan lho.  \nItulah yang aku jelaskan di\p\nbuku baru aku.\p"
 gText_1013_0021::
 	.string "Hujan turun sepanjang hari!\p"
 gText_1013_0022::
-	.string "Tumbuhan memiliki kekuatan\nhidup paling menakjubkan! Kalau kau temukan \nbenih 100 tahun lalu, \p\flalu beri air dan matahari,\nitu akan mekar!\p"
+	.string "Tumbuhan memiliki kekuatan\nhidup menakjubkan! Kalau ketemu \nbenih 100 tahun lalu, \p\flalu beri air dan matahari,\nitu akan mekar!\p"
 gText_1013_0023::
 	.string "Hai, \xFF!. \nBagaimana \xFF*?\p"
 gText_1013_0024::
@@ -72,7 +72,7 @@ gText_1013_0033::
 gText_1013_0034::
 	.string "Kukira aku bisa menghabiskan\nseluruh waktuku dengan\ntanaman, tapi aku hanya bisa\pseminggu\nsekali.\p"
 gText_1013_0035::
-	.string "Kota ini memiliki\nanggur enak. Aku tak ikut serta\nsesering biasanya...\p"
+	.string "Kota ini memiliki\nanggur enak. Aku tak ikut\nsesering biasanya...\p"
 gText_1013_0036::
 	.string "Kota ini memiliki udara yang\nbagus dan air yang bagus, yang\nberarti tanamannya bahagia.\p\fKota ini juga menghasilkan\nanggur yang enak!\p"
 gText_1013_0037::

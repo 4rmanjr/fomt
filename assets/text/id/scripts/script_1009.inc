@@ -82,7 +82,7 @@ gText_1009_0038::
 gText_1009_0039::
 	.string "Stu adalah anak yang baik,\ntapi dia benar-benar membuat\ntangan Ellen tetap penuh!\p"
 gText_1009_0040::
-	.string "Namun, lebih baik memiliki \nanak yang aktif dan ingin tahu\ndaripada anak yang pasif.\p\fAnak harus punya rasa ingin tahu!\p"
+	.string "Namun, lebih baik memiliki \nanak yang aktif dan ingin tahu\ndaripada anak yang pasif.\p\fAnak harus punya rasa tahu!\p"
 gText_1009_0041::
 	.string "Tidaa...Kamu tidak bilang....?\p"
 gText_1009_0042::

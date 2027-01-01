@@ -32,7 +32,7 @@ gText_1020_0013::
 gText_1020_0014::
 	.string "Mau bantu aku dan\nbicara dengan Manna? Aku yakin\nmenghargainya!\p"
 gText_1020_0015::
-	.string "Aku tidak pergi ke Bar untuk\nminum anggur aku, kamu tahu, \ntapi buat ngobrol dengan teman.\p"
+	.string "Aku tidak pergi ke Bar untuk\nminum anggur aku, kamu tahu, \ntapi ngobrol dengan teman.\p"
 gText_1020_0016::
 	.string "Cliff di Penginapan itu...\nDia tidak banyak minum, tapi\ndia benar-benar tahu banyak\p\ntentang anggur!\p"
 gText_1020_0017::

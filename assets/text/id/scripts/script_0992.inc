@@ -68,7 +68,7 @@ gText_0992_0031::
 gText_0992_0032::
 	.string "Aku butuh istirahat\nsekali dari pekerjaan.\nAku masih muda, tahu?\p"
 gText_0992_0033::
-	.string "Popuri mengerjakan tugasnya \ndengan baik? Dia pasti mengeluh\nsetiap hari!\p"
+	.string "Popuri mengerjakan tugasnya \ndengan baik? Pasti mengeluh\nsetiap hari!\p"
 gText_0992_0034::
 	.string "Aku bisa mengunjungi adikku\nkapan saja di tempatmu!\p\fJika dia menikah dengan\nKai, aku mungkin tidak akan\npernah melihatnya lagi!\p"
 gText_0992_0035::
