@@ -3,4 +3,4 @@
 gText_0581_0000::
 	.string "Mixer yang kamu pesan \nada di sini. \p\fTidak bisa membuat Jus tanpa \nsalah satu dari ini.\nKualitasnya juga terbaik!\p"
 gText_0581_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"

@@ -3,5 +3,5 @@
 gText_0577_0000::
 	.string "Tempat Tidur Besar yang kamu pesan \nada di sini. \p\fApa yang akan kamu lakukan \ndengan tempat tidur sebesar itu? \p"
 gText_0577_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"
 @ pad hex: 000000

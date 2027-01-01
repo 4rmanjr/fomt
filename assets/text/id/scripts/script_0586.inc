@@ -3,5 +3,5 @@
 gText_0586_0000::
 	.string "Power Berry yang kamu pesan\nada di sini. \p\fIni benar-benar akan meningkatkan\nStamina kamu!\nKualitasnya juga terbaik!\p"
 gText_0586_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"
 @ pad hex: 000000

@@ -3,5 +3,5 @@
 gText_0573_0000::
 	.string "Kulkas yang kamu pesan\nada di sini. \p\fTanpa Kulkas, kamu\npasti tidak bisa menjaga makanan tetap segar.\nKualitasnya juga terbaik!\p"
 gText_0573_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"
 @ pad hex: 0000

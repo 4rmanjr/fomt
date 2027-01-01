@@ -3,5 +3,5 @@
 gText_0580_0000::
 	.string "Pot yang kamu pesan \nada di sini. \p\fTidak bisa merebus air tanpa \nsalah satu dari ini!\nKualitasnya juga terbaik!\p"
 gText_0580_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"
 @ pad hex: 0000

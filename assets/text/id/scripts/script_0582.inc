@@ -3,5 +3,5 @@
 gText_0582_0000::
 	.string "Kocokan yang kamu pesan \nada di sini. \p\fTidak bisa membuat Kue tanpa\nsalah satu dari ini.\nKualitasnya juga terbaik!\p"
 gText_0582_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"
 @ pad hex: 00

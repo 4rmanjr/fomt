@@ -3,5 +3,5 @@
 gText_0584_0000::
 	.string "Oven yang kamu pesan \nada di sini. \p\fTidak bisa memanggang apa pun tanpa\nbayi ini!\nKualitasnya juga terbaik!\p"
 gText_0584_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"
 @ pad hex: 0000

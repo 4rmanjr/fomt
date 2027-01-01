@@ -3,5 +3,5 @@
 gText_0578_0000::
 	.string "Pisau yang kamu pesan \nada di sini. \p\fTidak dapat memotong apa pun tanpa\nsalah satu dari ini!\nKualitasnya juga terbaik!\p"
 gText_0578_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"
 @ pad hex: 000000

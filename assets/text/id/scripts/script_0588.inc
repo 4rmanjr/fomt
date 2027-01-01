@@ -3,5 +3,5 @@
 gText_0588_0000::
 	.string "Hai, Jam yang kamu pesan \nakhirnya datang.\p\fKualitasnya juga terbaik!\p"
 gText_0588_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"
 @ pad hex: 0000

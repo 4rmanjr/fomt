@@ -3,5 +3,5 @@
 gText_0575_0000::
 	.string "Dapur yang kamu pesan \nada di sini. \p\fSekarang kamu bisa membuat \nhidangan yang sangat lezat!\nKualitasnya juga terbaik!\p"
 gText_0575_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"
 @ pad hex: 0000

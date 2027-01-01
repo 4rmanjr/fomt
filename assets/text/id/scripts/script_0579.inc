@@ -3,5 +3,5 @@
 gText_0579_0000::
 	.string "Wajan Penggorengan yang kamu pesan \nada di sini. \p\fTidak bisa menggoreng apa pun tanpa\nsalah satu dari ini. \nKualitasnya juga terbaik!\p"
 gText_0579_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"
 @ pad hex: 00

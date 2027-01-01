@@ -3,4 +3,4 @@
 gText_0587_0000::
 	.string "The Mirror you ordered \nis here. \p\fSeorang pria harus menjaga \npenampilannya!\nKualitasnya juga terbaik!\p"
 gText_0587_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"

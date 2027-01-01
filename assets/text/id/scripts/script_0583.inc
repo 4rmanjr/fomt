@@ -3,4 +3,4 @@
 gText_0583_0000::
 	.string "Rolling Pin yang kamu pesan \nada di sini. \p\fTidak bisa membuat mie tanpa\nbayi ini!\nKualitasnya juga terbaik!\p"
 gText_0583_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"

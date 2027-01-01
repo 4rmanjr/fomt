@@ -3,4 +3,4 @@
 gText_0574_0000::
 	.string "Rak yang kamu pesan \nada di sini. \p\fIni pasti akan membantu kamu \nmenyimpan banyak barang. \nKualitasnya juga terbaik!\p"
 gText_0574_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"

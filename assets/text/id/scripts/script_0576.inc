@@ -3,5 +3,5 @@
 gText_0576_0000::
 	.string "Karpet yang kamu pesan \nada di sini. \p\fIni benar-benar akan menyemangati \nruangan!\nKualitasnya juga terbaik!\p"
 gText_0576_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"
 @ pad hex: 0000

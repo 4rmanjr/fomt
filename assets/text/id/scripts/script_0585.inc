@@ -3,5 +3,5 @@
 gText_0585_0000::
 	.string "Set Bumbu yang kamu \npesan ada di sini. \p\fTidak bisa membuat makanan enak \ntanpa bumbu.\nKualitas terbaik juga!\p"
 gText_0585_0001::
-	.string "Dikirim dengan aman dan sehat!\p"
+	.string "Dikirim dengan selamat!\p"
 @ pad hex: 0000
