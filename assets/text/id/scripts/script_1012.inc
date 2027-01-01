@@ -12,7 +12,7 @@ gText_1012_0003::
 gText_1012_0004::
 	.string "Maaf, aku sama sekali tidak\nsuka hal seperti ini!...\p\fMungkin aku bisa memberikannya\nkepada orang lain...\p"
 gText_1012_0005::
-	.string "Apa yang telah aku lakukan hingga\nmembuatmu membenciku...?\p\fJangan pernah tunjukkan padaku\nsesuatu seperti ini lagi!\p"
+	.string "Apa yang kulakukan hingga\nmembuatmu membenciku...?\p\fJangan pernah tunjukkan padaku\nsesuatu seperti ini lagi!\p"
 gText_1012_0006::
 	.string "Awww...Imut sekali!\nSiapa namanya?\p"
 gText_1012_0007::
@@ -22,7 +22,7 @@ gText_1012_0008::
 gText_1012_0009::
 	.string "Maksudmu ini untukku?\p\fMenurutku hal-hal indah \nseperti ini cocok untukku,\nbukankah?\p"
 gText_1012_0010::
-	.string "Baunya enak sekali!\p\fTerima kasih, aku akan mengingat ini!\p"
+	.string "Baunya enak sekali!\p\fTerima kasih, akan kuingat!\p"
 gText_1012_0011::
 	.string "Sungguh bulu yang indah\nini! Maksudmu itu untuk\nmelamar seseorang?\p\fRomantis sekali! Aku\nyakin ini sangat efektif!\p"
 gText_1012_0012::
@@ -34,13 +34,13 @@ gText_1012_0014::
 gText_1012_0015::
 	.string "\xFF!, apakah kamu\nsuka memasak?\p\fCobalah resep ini.\p"
 gText_1012_0016::
-	.string "Pernahkah kamu mendengar tentang \nJus Anggur Liar?\p\fYang kamu perlukan hanya Liar\nAnggur, Anggur, dan Ungu\nRumput. \p\fMasukkan saja semuanya ke dalam\nPot, dan kamu sudah siap!\p\fMudah ya?\p"
+	.string "Pernah dengar tentang \nJus Anggur Liar?\p\fYang kamu perlukan hanya Liar\nAnggur, Anggur, dan Ungu\nRumput. \p\fMasukkan semuanya ke dalam\nPot, dan kamu sudah siap!\p\fMudah ya?\p"
 gText_1012_0017::
-	.string "Tahukah kamu cara membuat \nCorn Flakes?\p\fYang perlu kamu lakukan hanyalah memasukkan \nCorn ke dalam Oven atau Fry\nPan, lalu gunakan a\p\nRolling Pin. \p\fJika kamu menambahkan Susu atau \nbuah lainnya, rasanya akan lebih\nlebih enak!\p"
+	.string "Tahukah kamu cara membuat \nCorn Flakes?\p\fCukup masukkan \nCorn ke dalam Oven atau Fry\nPan, lalu gunakan a\p\nRolling Pin. \p\fKalau ditambah Susu atau \nbuah lain, rasanya lebih\nlebih enak!\p"
 gText_1012_0018::
 	.string "Tahukah kamu cara\nmembuat Keripik Soba?\p\fYang kamu butuhkan hanyalah\nSoba Tepung dan Panci.\p\fApa, menurutmu\nkedengarannya tidak enak?\p\fYah, menurutku kamu bisa\nmenambahkan kecap...\p"
 gText_1012_0019::
-	.string "Tahukah kamu cara membuat\nMountain Stew?\p\fBahannya adalah Wortel,\nRebung, dan Jamur.\p\fKamu membutuhkan Pisau dan \nGula dan Garam juga.\p\fAkan terasa seperti milikmu \n buatan ibu! Jika kamu ingin \nmeningkatkannya, tambahkan Ikan.\p"
+	.string "Tahukah kamu cara membuat\nMountain Stew?\p\fBahannya adalah Wortel,\nRebung, dan Jamur.\p\fKamu membutuhkan Pisau dan \nGula dan Garam juga.\p\fAkan terasa seperti milikmu \n buatan ibu! Jika kamu ingin \nsetelah matang, tambah Ikan.\p"
 gText_1012_0020::
 	.string "Tahukah kamu tentang\nKue Beras Panggang?\p\fYang kamu butuhkan hanyalah\nKue Beras dan Wajan atau Oven.\p\fSemudah itu? Kamu\njuga bisa menambahkan\nbumbu lainnya.\p"
 gText_1012_0021::
@@ -48,7 +48,7 @@ gText_1012_0021::
 gText_1012_0022::
 	.string "Kamu terlihat sangat lelah.\nKamu tahu apa penawar terbaik\nterhadap Kelelahan? Campurkan\pTurbojolt dari Klinik\ndengan Rumput Hijau\ndalam Mixer! Itu akan\nmembuat kamu\pmerasa lebih baik\ndalam sekejap!\p"
 gText_1012_0023::
-	.string "Tahukah kamu cara membuat\nJus Sayur?\p\fIni satu-satunya cara untuk membuat \nanak-anak muda jaman sekarang\nmakan sayur-sayuran mereka!\p\fMasukkan Mentimun, Wortel,\ndan Kubis ke dalam Mixer.\p\fTentu saja, kamu juga bisa menggunakan \nsayuran lainnya.\p\f"
+	.string "Tahukah kamu cara membuat\nJus Sayur?\p\fHanya ini cara membuat \nanak-anak muda jaman sekarang\nmakan sayur-sayuran mereka!\p\fMasukkan Mentimun, Wortel,\ndan Kubis ke dalam Mixer.\p\fTentu kamu juga bisa pakai \nsayuran lainnya.\p\f"
 gText_1012_0024::
 	.string "Sudahkah kamu belajar\ncara membuat Roti Kari?\p\fKamu membutuhkan Roti,\nKari Bubuk, dan Minyak.\p\fSatu-satunya yang\nlain adalah Fry Pan.\p\fKamu dapat melakukan banyak\nvariasi dengan yang satu ini.\p"
 gText_1012_0025::
@@ -64,5 +64,5 @@ gText_1012_0029::
 gText_1012_0030::
 	.string "\xFF!, apakah kamu pernah\nmendengar tentang Lembah\nLupakan-aku-tidak?\p"
 gText_1012_0031::
-	.string "Dahulu kala, aku biasa bepergian\nke seluruh dunia bersama\nsuamiku.\p\fKami bahkan menetap untuk sementara waktu\ndi Lembah Forget-me-not. \nTempatnya sangat indah!\p"
+	.string "Dulu aku biasa bepergian\nke seluruh dunia bersama\nsuamiku.\p\fKami sempat menetap beberapa\ndi Lembah Forget-me-not. \nTempatnya sangat indah!\p"
 @ pad hex: 000000

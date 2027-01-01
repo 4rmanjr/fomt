@@ -96,11 +96,11 @@ gText_1049_0045::
 gText_1049_0046::
 	.string "Hari ke-15 Musim Panas\nAcara Musim Ini\n20: Festival Sapi\n24: Festival Kembang Api\p"
 gText_1049_0047::
-	.string "Hari ke-16 Musim Panas\nFestival Sapi diadakan pada tanggal\n20. Jika kamu punya Sapi,\npertimbangkan untuk memasukkannya dalam\nkompetisi. Namun, itu harus\norang dewasa yang tidak hamil.\p"
+	.string "Hari ke-16 Musim Panas\nFestival Sapi tanggal\n20. Jika kamu punya Sapi,\npertimbangkan ikut\nkompetisi. Namun, itu harus\norang dewasa yang tidak hamil.\p"
 gText_1049_0048::
-	.string "Hari ke-17 Musim Panas\nFestival Sapi diadakan pada tanggal\n20. Jika kamu punya Sapi,\npertimbangkan untuk memasukkannya dalam\nkompetisi. Namun, itu harus\norang dewasa yang tidak hamil.\p"
+	.string "Hari ke-17 Musim Panas\nFestival Sapi tanggal\n20. Jika kamu punya Sapi,\npertimbangkan ikut\nkompetisi. Namun, itu harus\norang dewasa yang tidak hamil.\p"
 gText_1049_0049::
-	.string "Hari ke-18 Musim Panas\nFestival Sapi diadakan pada tanggal\n20. Jika kamu punya Sapi,\npertimbangkan untuk memasukkannya dalam\nkompetisi. Namun, itu harus\norang dewasa yang tidak hamil.\p"
+	.string "Hari ke-18 Musim Panas\nFestival Sapi tanggal\n20. Jika kamu punya Sapi,\npertimbangkan ikut\nkompetisi. Namun, itu harus\norang dewasa yang tidak hamil.\p"
 gText_1049_0050::
 	.string "Hari ke-19 Musim Panas\nFestival Sapi besok\npagi di Rose Square.\nJika kamu ingin berkompetisi,\ndaftarkan Sapi kamu.\p"
 gText_1049_0051::
@@ -164,7 +164,7 @@ gText_1049_0079::
 gText_1049_0080::
 	.string "Hari ke-18 Musim Gugur Pacuan\nKuda dimulai pada pagi hari\ndi Rose Square. Berkumpul\nuntuk bersenang-senang!\p"
 gText_1049_0081::
-	.string "Hari ke-19 Musim Gugur\nFestival Domba diadakan pada tanggal\n21. Jika kamu punya Domba,\npertimbangkan untuk memasukkannya ke dalam \nkompetisi. Namun, itu haruslah orang dewasa yang\ntidak hamil dengan \nmantel penuh.\p"
+	.string "Hari ke-19 Musim Gugur\nFestival Domba tanggal\n21. Jika kamu punya Domba,\npertimbangkan ikut \nlomba. Tapi harus dewasa yang\ntidak hamil dengan \nmantel penuh.\p"
 gText_1049_0082::
 	.string "Hari ke-20 Musim Gugur\nFestival Domba besok\npagi di Rose Square.\nJika kamu ingin berkompetisi,\ndaftarkan Domba kamu.\p"
 gText_1049_0083::
@@ -234,9 +234,9 @@ gText_1049_0114::
 gText_1049_0115::
 	.string "Hari ke-22 Musim Dingin Saat\nMusim Dingin membekukan\nDanau es, kamu mungkin bisa\nke tempat baru.\p"
 gText_1049_0116::
-	.string "Hari ke-23 Musim Dingin\nBesok adalah Malam Berbintang\nFestival. Semoga kamu bisa \nmenghabiskannya dengan gadis yang baik.\p"
+	.string "Hari ke-23 Musim Dingin\nBesok adalah Malam Berbintang\nFestival. Semoga kamu bisa \nmenghabiskannya berdua.\p"
 gText_1049_0117::
-	.string "Hari ke-24 Musim Dingin\nHari ini adalah Malam Berbintang\nFestival. Semoga kamu bisa \nmenghabiskannya dengan gadis yang baik.\p"
+	.string "Hari ke-24 Musim Dingin\nHari ini Malam Berbintang\nFestival. Semoga kamu bisa \nmenghabiskannya berdua.\p"
 gText_1049_0118::
 	.string "Hari ke 25 Musim Dingin Jika\nkamu gantung kaus kakimu malam\nini, kamu mungkin menerima\nhadiah Malam Berbintang.\p"
 gText_1049_0119::

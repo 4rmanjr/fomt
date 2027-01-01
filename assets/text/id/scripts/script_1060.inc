@@ -9,15 +9,15 @@ gText_1060_0002::
 gText_1060_0003::
 	.string "Tekan Tombol A tutup \nke Sapi kamu untuk berbicara \nkepada mereka. \p"
 gText_1060_0004::
-	.string "Kamu terlihat baik hari ini, Sapi. \p"
+	.string "Sapi tampak sehat hari ini. \p"
 gText_1060_0005::
 	.string "Kalau pakai Kuas, kamu\njuga bisa menyikatnya. \p"
 gText_1060_0006::
-	.string "Kamu juga bisa memerah susu Sapimu \ndengan melengkapi Milker. \p"
+	.string "Bisa juga memerah Sapimu \ndengan melengkapi Milker. \p"
 gText_1060_0007::
 	.string "Sapi dewasa yang sehat dapat \ndiperah sekali sehari. \p"
 gText_1060_0008::
-	.string "Kamu bisa menjual Susu dari \npeternakan kamu dengan menekan Tombol \nA di depan \p\nKotak pengiriman.  \p"
+	.string "Kamu bisa menjual Susu dari \npeternakanmu dengan menekan \nA di depan \p\nKotak pengiriman.  \p"
 gText_1060_0009::
 	.string "Jika Sapimu sakit, kamu\nbisa menyembuhkannya\ndengan Obat Hewan.\p\fIni dapat dibeli di\nPeternakan Unggas\natau Yodel Farm.\p"
 gText_1060_0010::
@@ -29,7 +29,7 @@ gText_1060_0012::
 gText_1060_0013::
 	.string "Gunakan Ramuan Ajaib Sapi\ndi sebelah Sapi dewasa yang\nsehat untuk menghamilinya.\p"
 gText_1060_0014::
-	.string "Sapi itu sekarang sedang hamil.\p"
+	.string "Sapi ini sekarang hamil.\p"
 gText_1060_0015::
 	.string "Tempatkan Pakan hewan bunting \ndi dalam Pakan hewan bunting \nKotak. \p"
 gText_1060_0016::
@@ -41,5 +41,5 @@ gText_1060_0018::
 gText_1060_0019::
 	.string "Kamu bisa mendorong Sapi\nkamu ke arah tertentu dengan\nberdiri di belakangnya dan\p\nbergerak. \p"
 gText_1060_0020::
-	.string "Beberapa jam setelah \ndibiarkan merumput, Sapi kamu\nakan memakan Rumput dewasa. \p\fDorong mereka menuju Gudang \nuntuk memasukkannya ke dalam lagi. \p"
+	.string "Beberapa jam setelah \ndibiarkan merumput, Sapi kamu\nakan memakan Rumput dewasa. \p\fDorong mereka menuju Gudang \nuntuk memasukkannya lagi. \p"
 @ pad hex: 000000

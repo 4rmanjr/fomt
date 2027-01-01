@@ -22,15 +22,15 @@ gText_1010_0008::
 gText_1010_0009::
 	.string "Ini untukku?\p\fJika kamu ingin memberikannya\nkepada Ann, berikan padanya\ndirimu sendiri!\p\fAku akan mengambilnya...\p"
 gText_1010_0010::
-	.string "Sepertinya aku memberikan sesuatu\nseperti ini kepada ibu Ann \nberabad yang lalu...\p\fAku akan memberikan ini kepada Ann.\p"
+	.string "Sepertinya aku pernah kasih\nseperti ini kepada ibu Ann \nberabad yang lalu...\p\fIni akan kuberikan ke Ann.\p"
 gText_1010_0011::
-	.string "Parfum ya?\nBukankah aku sudah memberikan yang sama\nkepada Ann bertahun-tahun yang lalu...?\p\fYah, aku akan memberikan ini \nkepadanya. Terima kasih.\p"
+	.string "Parfum ya?\nBukankah aku pernah memberi\nyang sama ke Ann dulu...?\p\fYah, aku akan memberikan ini \nkepadanya. Terima kasih.\p"
 gText_1010_0012::
-	.string "Sebagai ucapan terima kasih, aku akan memberi tahu\nresep Fondue Keju\nAku yang terkenal. Pernahkah kamu\p\nmendengarnya?\p\fJangan lupakan ini sekarang.\p\fBahan satu-satunya adalah \nKeju. Gunakan Pisau untuk \nmemotongnya menjadi potongan-potongan kecil.\p\fYang kamu butuhkan hanyalah Panci!\nJika kamu ingin membuatnya\nlebih baik lagi, coba tambahkan\p\nGaram atau Anggur. \p\fKamu akan menyukainya!\p"
+	.string "Sebagai balasan, kuberi tahu\nresep Fondue Keju\nFondue Kejuku. Pernah dengar?\p\nmendengarnya?\p\fJangan lupakan ini sekarang.\p\fBahan satu-satunya adalah \nKeju. Gunakan Pisau untuk \nmemotongnya kecil-kecil.\p\fKamu cuma butuh Panci!\nJika kamu ingin membuatnya\nlebih baik, coba tambahkan\p\nGaram atau Anggur. \p\fKamu akan menyukainya!\p"
 gText_1010_0013::
 	.string "Kamu memerlukan Feather\nBiru ini untuk melamar,\njadi jagalah baik-baik.\pSemoga\nberhasil!\p"
 gText_1010_0014::
-	.string "Tahukah kamu bahwa Pencinta Makanan yang\nmenilai Festival Memasak?\nDia benar-benar hebat dalam\p\ndunia memasak. \p\fDia makan masakan \ndi seluruh dunia lho!\p"
+	.string "Tahu Gourmet yang\nmenilai Festival Memasak?\nDia benar-benar hebat dalam\p\ndunia memasak. \p\fDia makan masakan \ndi seluruh dunia lho!\p"
 gText_1010_0015::
 	.string "Selamat datang! Oh, itu kamu,\n\xFF!.\p"
 gText_1010_0016::
@@ -38,9 +38,9 @@ gText_1010_0016::
 gText_1010_0017::
 	.string "Bagaimana kabar Ann?\p"
 gText_1010_0018::
-	.string "Aku harap Ann tidak menyebabkan\nbanyak masalah bagi kamu!\p"
+	.string "Kuharap Ann tak membuat\nbanyak masalah bagi kamu!\p"
 gText_1010_0019::
-	.string "Cliff adalah pria yang sangat baik.\nDia bilang dia mungkin akan tinggal \ndi sini selamanya!\p"
+	.string "Cliff pria yang sangat baik.\nKatanya dia mungkin menetap \ndi sini selamanya!\p"
 gText_1010_0020::
 	.string "Ann senang, dan sepertinya\ndia berada di surga juga!\p"
 gText_1010_0021::
