@@ -4,7 +4,7 @@
 gText_1079_0000::
 	.string "Pacuan Kuda \nbesok di Lapangan, kamu\ntahu...\p\fJika kamu punya Kuda, kamu\nharus mempertimbangkan untuk berkompetisi!\p"
 gText_1079_0001::
-	.string "Halo, \xFF!. \nApakah kamu akan berkompetisi\ndi Pacuan Kuda di \p\nSquare besok?\p"
+	.string "Halo, \xFF!. \nApakah kamu akan berkompetisi\ndi Pacuan Kuda di \p\nAlun-Alun besok?\p"
 gText_1079_0002::
 	.string "Aku akan berkompetisi."
 gText_1079_0003::

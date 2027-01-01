@@ -3,5 +3,5 @@
 gText_1083_0000::
 	.string "Aku selalu bersemangat \ntentang balapannya! \p"
 gText_1083_0001::
-	.string "Aku akan melakukan rooting \nuntuk kamu! \p"
+	.string "Aku akan mendukungmu! \p"
 @ pad hex: 0000
