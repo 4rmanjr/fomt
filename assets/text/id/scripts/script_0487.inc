@@ -78,19 +78,19 @@ gText_0487_0036::
 gText_0487_0037::
 	.string "Pembuat Benang"
 gText_0487_0038::
-	.string "\xFF%\nmu sudah selesai, jadi kamu bisa\n membawanya pulang sekarang.\p\n\p"
+	.string "\xFF%mu sudah selesai,\nbisa dibawa pulang\nsekarang.\p\n\p"
 gText_0487_0039::
 	.string "\xFF%\nyang kamu minta agar aku buat\nsudah selesai sekarang.\p\n\p"
 gText_0487_0040::
-	.string "Aku meminta Gray untuk mengirimkannya.\n\p"
+	.string "Minta Gray mengantarnya.\n\p"
 gText_0487_0041::
-	.string "\xFF%\nsudah siap.\p\fRanselmu sepertinya\npenuh.\p\fAku akan minta Grey mengantarkannya\nkepadamu nanti.\p"
+	.string "\xFF%\nsudah siap.\p\fRanselmu sepertinya\npenuh.\p\fAku minta Grey mengantarnya\nnanti.\p"
 gText_0487_0042::
-	.string "Ranselmu sepertinya\npenuh.\p\fAku akan minta Grey mengantarkan\n\xFF% kepadamu nanti.\nNantikan.\p"
+	.string "Ranselmu sepertinya\npenuh.\p\fAku minta Grey mengantar\n\xFF% nanti.\nTunggu ya.\p"
 gText_0487_0043::
 	.string "\xFF% sudah siap, \ntetapi ranselmu sudah penuh.\p\fPulang, kembalikan\nbeberapa item dan kembalilah\nuntuk mengambil alat barumu.\p"
 gText_0487_0044::
-	.string "\xFF%\nyang kamu minta untuk kubuat\nsudah selesai sekarang...\p\fTapi, sepertinya tanganmu\n sudah penuh sekarang, jadi aku akan \nmemegang kalung itu \p\nuntuk saat ini, oke?\p"
+	.string "\xFF%\nyang kamu pesan sudah\nselesai...\p\fTapi tanganmu penuh\nsekarang, jadi kalung itu\nkusimpan \p\ndulu, oke?\p"
 gText_0487_0045::
 	.string "Apa yang kamu inginkan \nhari ini? Aku selalu suka \nbicara, selama aku \p\ntidak bekerja.\p"
 gText_0487_0046::

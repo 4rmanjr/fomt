@@ -16,20 +16,20 @@ gText_0644_0005::
 gText_0644_0006::
 	.string "Ulang tahunmu"
 gText_0644_0007::
-	.string "Maaf, coba lagi.\nIni hari ulang tahunmu sendiri!\nKamu bercanda, kan?\p"
+	.string "Maaf, coba lagi.\nIni ultahmu sendiri!\nKamu bercanda, kan?\p"
 gText_0644_0008::
 	.string "Sebaiknya aku minta maaf \nnanti...\p"
 gText_0644_0009::
 	.string "Itu benar! Kamu kini bertambah\ntua, jadi kamu juga punya\nlebih banyak tanggung jawab!\p"
 gText_0644_0010::
-	.string "Maaf semua makananku\nsama seperti di Inn. \p\fAku mempelajari semuanya dari ayah!\p"
+	.string "Maaf makananku sama\nseperti di Inn. \p\fSemua kuresep dari Ayah!\p"
 gText_0644_0011::
-	.string "Aku sangat bersenang-senang hari ini!\nAku akan tidur nyenyak...\p"
+	.string "Hari ini seru sekali!\nAku akan tidur nyenyak...\p"
 gText_0644_0012::
 	.string "Ulang tahunku!?...\nSadarlah! Ini \nulang tahun KAMU!\p"
 gText_0644_0013::
 	.string "Ulang tahun \xFF*"
 gText_0644_0014::
-	.string "Berhenti membodohiku!\nAku tahu kamu tahu ini hari ulang tahunmu\nsendiri!\p"
+	.string "Berhenti membodohiku!\nAku tahu ini ultahmu\nsendiri!\p"
 gText_0644_0015::
-	.string "Cepat selesaikan.\nHari ini adalah hari yang penting.\p"
+	.string "Cepat selesaikan.\nHari ini penting.\p"

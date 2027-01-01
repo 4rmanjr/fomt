@@ -11,19 +11,19 @@ gText_0742_0003::
 gText_0742_0004::
 	.string "Hai, \xFF!. \p"
 gText_0742_0005::
-	.string "Hari ini Ellen akan bercerita\nsaya tentang tanaman yang sangat langka. \p\fKenapa kamu tidak mendengarkannya juga?\p"
+	.string "Hari ini Ellen akan cerita\nsoal tanaman langka. \p\fKamu mau ikut dengar juga?\p"
 gText_0742_0006::
 	.string "Baiklah?\p"
 gText_0742_0007::
 	.string "Aku siap, Ellen. \p"
 gText_0742_0008::
-	.string "Ketika aku masih muda, sebelum \nkalian berdua lahir...\p\fAku mendengar seseorang berbicara tentang \nbunga putih indah yang\nmekar di malam musim panas.\p"
+	.string "Saat aku muda, sebelum\nkalian berdua lahir...\p\fKudengar seseorang bercerita\nsoal bunga putih indah yang\nmekar di malam musim panas.\p"
 gText_0742_0009::
-	.string "Bunga itu disebut \nBunga Putih, dan \ntidak ada seorang pun yang masih hidup\p\nyang pernah melihatnya. \p"
+	.string "Bunga itu disebut \nBunga Putih, dan tak ada\nyang masih hidup \p\nyang pernah melihatnya. \p"
 gText_0742_0010::
-	.string "Bunga Putih ya?\nAku ingin sekali menemukannya...\p"
+	.string "Bunga Putih ya?\nAku ingin menemukannya...\p"
 gText_0742_0011::
-	.string "Jika kamu menemukannya, \n\xFF!, maukah kamu \nmembawakannya ke Ellen untukku? \p\fAku akan mencoba mencarinya \n juga. \p"
+	.string "Kalau kamu menemukannya, \n\xFF!, maukah kamu \nbawa ke Ellen untukku? \p\fAku juga akan mencarinya. \p"
 gText_0742_0012::
 	.string "Aku akan meneliti \nlebih lanjut di rumah. \p"
 @ pad hex: 000000
