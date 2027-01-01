@@ -13,7 +13,7 @@ gText_0873_0004::
 gText_0873_0005::
 	.string "Kita harus mengurus \nsemuanya sampai dia \nkembali, kan?! \p"
 gText_0873_0006::
-	.string "Ya, saya tahu...\p"
+	.string "Ya, aku tahu...\p"
 gText_0873_0007::
 	.string "Maka berhentilah menjadi\nbegitu depresi! Ayo berangkat \npulang. \p"
 gText_0873_0008::

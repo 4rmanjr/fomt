@@ -17,7 +17,7 @@ gText_0423_0006::
 gText_0423_0007::
 	.string "Bicaralah dengan orang \ndi belakang konter\n(Tombol A).\p"
 gText_0423_0008::
-	.string "Halo! \nAda yang bisa saya bantu?\p"
+	.string "Halo! \nAda yang bisa aku bantu?\p"
 gText_0423_0009::
 	.string "Ketika jendela toko\nterbuka, cukup pilih apa yang\ningin kamu beli.\p\fPeriksa untuk melihat kapan masing-masing \ntoko buka dan tutup\npada tanda di luar.\p"
 @ pad hex: 00

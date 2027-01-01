@@ -7,9 +7,9 @@ gText_1164_0001::
 gText_1164_0002::
 	.string "Festival Sapi besok\ndi Rose Square. \p\fApakah kamu akan memasukkan \nSapi dari \xFF$?\p"
 gText_1164_0003::
-	.string "saya akan melakukannya."
+	.string "aku akan melakukannya."
 gText_1164_0004::
-	.string "saya tidak akan melakukannya."
+	.string "aku tidak akan melakukannya."
 gText_1164_0005::
 	.string "Maukah kamu memilih Sapi?\p\fHarus Sapi dewasa yang\nmemberi Susu. Tapi tidak mungkin \nsakit atau hamil. \p"
 gText_1164_0006::

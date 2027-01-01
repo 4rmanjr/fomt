@@ -22,9 +22,9 @@ gText_0709_0008::
 gText_0709_0009::
 	.string "Tentu saja tidak. \nAku yakin dia akan senang\nterkejut.\p"
 gText_0709_0010::
-	.string "saya tahu. Aku tidak sabar!\p"
+	.string "aku tahu. Aku tidak sabar!\p"
 gText_0709_0011::
-	.string "Aku tahu aku tidak biasanya berada di sini,\ntapi aku ingin memesan \nhadiah untuk ibuku, tapi rahasiakan\p\nitu. \p\fItulah mengapa saya meminta Zack mail-\nmemesannya untuk saya.\p"
+	.string "Aku tahu aku tidak biasanya berada di sini,\ntapi aku ingin memesan \nhadiah untuk ibuku, tapi rahasiakan\p\nitu. \p\fItulah mengapa aku meminta Zack mail-\nmemesannya untuk aku.\p"
 gText_0709_0012::
 	.string "Apa itu?\nBisakah kamu menyimpan rahasia?\p"
 gText_0709_0013::
@@ -34,7 +34,7 @@ gText_0709_0014::
 gText_0709_0015::
 	.string "Oke. Namun, kamu harus bersumpah untuk tidak\nmemberi tahu siapa pun. \p"
 gText_0709_0016::
-	.string "Ulang tahun ibuku akan segera tiba\nsegera. \p\fSaya tidak ingin dia tahu\nSaya membelikannya sesuatu,\njadi saya menggunakan pesanan lewat pos. \p"
+	.string "Ulang tahun ibuku akan segera tiba\nsegera. \p\fSaya tidak ingin dia tahu\nSaya membelikannya sesuatu,\njadi aku menggunakan pesanan lewat pos. \p"
 gText_0709_0017::
 	.string "Hanya saja, jangan beri tahu Lillia!\p"
 gText_0709_0018::

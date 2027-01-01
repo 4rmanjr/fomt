@@ -22,7 +22,7 @@ gText_0750_0008::
 gText_0750_0009::
 	.string "Tolong...??\p"
 gText_0750_0010::
-	.string "saya akan bermain."
+	.string "aku akan bermain."
 gText_0750_0011::
 	.string "Aku terlalu sibuk!"
 gText_0750_0012::
@@ -40,7 +40,7 @@ gText_0750_0017::
 gText_0750_0018::
 	.string "Terima kasih!\p"
 gText_0750_0019::
-	.string "Terima kasih telah membantu saya\ndengan Stu. \p"
+	.string "Terima kasih telah membantu aku\ndengan Stu. \p"
 gText_0750_0020::
 	.string "Datanglah kapan saja.\p"
 gText_0750_0021::

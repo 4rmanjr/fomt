@@ -3,5 +3,5 @@
 gText_1221_0000::
 	.string "Aneh...\nAku mencicipinya beberapa waktu lalu, \ntapi...\p"
 gText_1221_0001::
-	.string "Mmm...Apa pun yang saya buat \npasti hasilnya bagus! \p"
+	.string "Mmm...Apa pun yang aku buat \npasti hasilnya bagus! \p"
 @ pad hex: 00

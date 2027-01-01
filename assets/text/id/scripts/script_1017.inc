@@ -18,13 +18,13 @@ gText_1017_0006::
 gText_1017_0007::
 	.string "Astaga!\nJauhkan dariku!\p"
 gText_1017_0008::
-	.string "Ini bagus sekali...!\nTerima kasih! Aku pikir saya akan memberikan \nkepada istri Harris ketika\p\ndia menikah!\p"
+	.string "Ini bagus sekali...!\nTerima kasih! Aku pikir aku akan memberikan \nkepada istri Harris ketika\p\ndia menikah!\p"
 gText_1017_0009::
 	.string "Ini sangat mewah!\p\fOh...Maksudmu ini untukku?\nAku tidak bisa menggunakannya,\ntapi aku akan memberikannya kepada \p\nistri Harris ketika dia\p\nmenikah.\p"
 gText_1017_0010::
 	.string "Aku yakin hewan-hewan akan\ntakut saat kamu memakai ini!\p\fOh, ini untukku? Terima kasih!\p"
 gText_1017_0011::
-	.string "Selamat!\nSiapa gadis yang beruntung, \nbolehkah saya bertanya?\p"
+	.string "Selamat!\nSiapa gadis yang beruntung, \nbolehkah aku bertanya?\p"
 gText_1017_0012::
 	.string "Pernahkah kamu mendengar tentang Lembah\nLupakan-aku-jangan?\p\fSaya mendengar ada seseorang \ndi sana bernama \xFF,\nyang sangat populer. \p\fSaya ingin bertemu dengannya...\p"
 gText_1017_0013::
@@ -36,7 +36,7 @@ gText_1017_0015::
 gText_1017_0016::
 	.string "Aku yakin itu tidak akan\n terjadi, bukan?\p"
 gText_1017_0017::
-	.string "Hmmm...Sepertinya tidak\nakan berhenti. \p\fDan saya juga akan pergi ke \nAlun-Alun!\p"
+	.string "Hmmm...Sepertinya tidak\nakan berhenti. \p\fDan aku juga akan pergi ke \nAlun-Alun!\p"
 gText_1017_0018::
 	.string "Ellen dan aku selalu makan \nApple Pie bersama di\nakhir pekan. \p\fPai Apel di \nPenginapan adalah yang terbaik!\p"
 gText_1017_0019::
@@ -52,7 +52,7 @@ gText_1017_0023::
 gText_1017_0024::
 	.string "Hai, \xFF!!\nSaya dengar kamu telah melakukan\ndengan baik di pertanian!\p"
 gText_1017_0025::
-	.string "Orang-orang seperti saya bergantung pada\norang-orang seperti kamu untuk menanam\nmakanan kami, \p\njadi saya berterima kasih kepada kamu!\p"
+	.string "Orang-orang seperti aku bergantung pada\norang-orang seperti kamu untuk menanam\nmakanan kami, \p\njadi aku berterima kasih kepada kamu!\p"
 gText_1017_0026::
 	.string "Hai, \xFF!. \nApakah kamu datang ke sini untuk \nberistirahat juga?\p"
 gText_1017_0027::

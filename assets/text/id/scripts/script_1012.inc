@@ -10,7 +10,7 @@ gText_1012_0002::
 gText_1012_0003::
 	.string "Terima kasih.\p"
 gText_1012_0004::
-	.string "Maaf, saya sama sekali tidak suka\nhal seperti ini!...\p\fMungkin saya bisa memberikannya\nkepada orang lain...\p"
+	.string "Maaf, aku sama sekali tidak suka\nhal seperti ini!...\p\fMungkin aku bisa memberikannya\nkepada orang lain...\p"
 gText_1012_0005::
 	.string "Apa yang telah aku lakukan hingga\nmembuatmu membenciku...?\p\fJangan pernah tunjukkan padaku\nsesuatu seperti ini lagi!\p"
 gText_1012_0006::
@@ -22,7 +22,7 @@ gText_1012_0008::
 gText_1012_0009::
 	.string "Maksudmu ini untukku?\p\fMenurutku hal-hal indah \nseperti ini cocok untukku,\nbukankah?\p"
 gText_1012_0010::
-	.string "Baunya enak sekali!\p\fTerima kasih, saya akan mengingat ini!\p"
+	.string "Baunya enak sekali!\p\fTerima kasih, aku akan mengingat ini!\p"
 gText_1012_0011::
 	.string "Sungguh bulu yang indah\nini! Maksudmu itu untuk \nmelamar seseorang?\p\fRomantis sekali! Aku yakin ini \nsangat efektif!\p"
 gText_1012_0012::
@@ -54,7 +54,7 @@ gText_1012_0024::
 gText_1012_0025::
 	.string "Pernahkah kamu mendengar tentang \nApple Soufle?\p\fYang kamu butuhkan hanyalah Apel\ndan Wajan Penggorengan.\p\fEnak seperti gurun pasir. \nTambahkan gula jika kamu mau.\p"
 gText_1012_0026::
-	.string "Apakah kamu membutuhkan saya?\p"
+	.string "Apakah kamu membutuhkan aku?\p"
 gText_1012_0027::
 	.string "Ada banyak makanan enak\ndi Mineral Town.\nSaya suka makan!...\p"
 gText_1012_0028::

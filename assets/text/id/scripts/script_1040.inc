@@ -34,7 +34,7 @@ gText_1040_0014::
 gText_1040_0015::
 	.string "\xFF!\nKertas        Kertas\n     Dewi Panen\p\f"
 gText_1040_0016::
-	.string "Aku kalah kali ini.\nBeri saya pertandingan ulang! \p\f"
+	.string "Aku kalah kali ini.\nBeri aku pertandingan ulang! \p\f"
 gText_1040_0017::
 	.string "Sekali lagi, lagi! \p\f"
 gText_1040_0018::

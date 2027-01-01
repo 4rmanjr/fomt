@@ -22,9 +22,9 @@ gText_0848_0008::
 gText_0848_0009::
 	.string "\xFF! adalah \nnama yang lucu, coba pikirkan \n. \p"
 gText_0848_0010::
-	.string "Jadi, mulai sekarang saya akan menelepon\nkamu \xFF!. \p"
+	.string "Jadi, mulai sekarang aku akan menelepon\nkamu \xFF!. \p"
 gText_0848_0011::
-	.string "Itu tidak terlalu menyenangkan!\nSaya rasa saya akan menelepon kamu \n\xFF! alih-alih. \p"
+	.string "Itu tidak terlalu menyenangkan!\nSaya rasa aku akan menelepon kamu \n\xFF! alih-alih. \p"
 gText_0848_0012::
 	.string "Itu membuatku agak \nmalu untuk mengatakannya! Aku pikir \n\xFF! lebih baik.\p"
 gText_0848_0013::

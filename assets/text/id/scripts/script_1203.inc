@@ -6,7 +6,7 @@ gText_1203_0000::
 gText_1203_0001::
 	.string "Aku ingin sekali."
 gText_1203_0002::
-	.string "Maaf, saya sedang sibuk."
+	.string "Maaf, aku sedang sibuk."
 gText_1203_0003::
 	.string "Dalam hal ini, kamu bisa memainkan\nOcarina. \p\fSaya akan memberikannya kepada kamu \nbesok. \p"
 gText_1203_0004::

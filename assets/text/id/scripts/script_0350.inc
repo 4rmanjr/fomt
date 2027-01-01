@@ -36,7 +36,7 @@ gText_0350_0015::
 gText_0350_0016::
 	.string "Kelelahanku bertambah\nmudah dalam cuaca buruk, tapi\nbekerja selarut ini akan melelahkan\p\naku lebih cepat lelah!\p"
 gText_0350_0017::
-	.string "Saat saya menggunakan Alat kamu\ndalam cuaca buruk, saya bertambah\nKelelahan lebih cepat, jadi \p\nhati-hati.\p"
+	.string "Saat aku menggunakan Alat kamu\ndalam cuaca buruk, aku bertambah\nKelelahan lebih cepat, jadi \p\nhati-hati.\p"
 gText_0350_0018::
 	.string "Aku tidak bisa keluar saat\nTopan. Dapatkan \ntidur ekstra.\p"
 gText_0350_0019::

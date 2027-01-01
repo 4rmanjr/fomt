@@ -3,7 +3,7 @@
 gText_0409_0000::
 	.string "\xFF!, \nmau kemana?\p\fKompetisi belum\ndimulai.\p"
 gText_0409_0001::
-	.string "Hmm...Apa yang harus saya buat?\p"
+	.string "Hmm...Apa yang harus aku buat?\p"
 gText_0409_0002::
 	.string "Penjuriannya belum\nbahkan dimulai.\p"
 gText_0409_0003::

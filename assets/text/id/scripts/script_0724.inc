@@ -6,9 +6,9 @@ gText_0724_0000::
 gText_0724_0001::
 	.string "Halo, \xFF!.  \nAku hanya bingung memikirkan \nsebuah masalah...\p"
 gText_0724_0002::
-	.string "Kamu tahu, dahulu kala saya \n menulis buku tentang Jamur. \p\fSaya baru saja menerima surat \ndari seseorang yang \n salah memahami buku dan \p\n secara tidak sengaja memakan racun \nsatu! Mereka hidup, syukurlah \nkebaikan...\p"
+	.string "Kamu tahu, dahulu kala aku \n menulis buku tentang Jamur. \p\fSaya baru saja menerima surat \ndari seseorang yang \n salah memahami buku dan \p\n secara tidak sengaja memakan racun \nsatu! Mereka hidup, syukurlah \nkebaikan...\p"
 gText_0724_0003::
-	.string "Dalam suratnya, orang tersebut \nmenyalahkan saya atas \nkesalahannya sendiri. \p\f Menurut kamu apa yang harus saya \n lakukan?\p"
+	.string "Dalam suratnya, orang tersebut \nmenyalahkan aku atas \nkesalahannya sendiri. \p\f Menurut kamu apa yang harus aku \n lakukan?\p"
 gText_0724_0004::
 	.string "Jelaskan kesalahan mereka."
 gText_0724_0005::
@@ -16,7 +16,7 @@ gText_0724_0005::
 gText_0724_0006::
 	.string "Kamu benar. Aku harus membantu \nmereka memahami dengan lebih baik. \p"
 gText_0724_0007::
-	.string "Terima kasih, \xFF!. \nSekarang saya merasa lebih percaya diri\npada diri sendiri. Sekarang ke \nsurat itu...\p"
+	.string "Terima kasih, \xFF!. \nSekarang aku merasa lebih percaya diri\npada diri sendiri. Sekarang ke \nsurat itu...\p"
 gText_0724_0008::
 	.string "Menurutmu begitu...?\nMungkin seharusnya aku menulisnya\nlebih jelas, setelah \p\nsemua...!\p\fSekarang aku merasa tidak enak.\nMaukah kamu tinggalkan aku sendiri\nsekarang tolong? \p"
 @ pad hex: 00

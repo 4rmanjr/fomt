@@ -6,9 +6,9 @@ gText_1236_0000::
 gText_1236_0001::
 	.string "Hai, \xFF!. \nApakah kamu membawa sesuatu \nuntuk campurannya? \p"
 gText_1236_0002::
-	.string "saya melakukannya."
+	.string "aku melakukannya."
 gText_1236_0003::
-	.string "saya tidak melakukannya."
+	.string "aku tidak melakukannya."
 gText_1236_0004::
 	.string "Ini yang kamu bawa?\nAyo kita masukkan dan \nmakan!\p"
 gText_1236_0005::

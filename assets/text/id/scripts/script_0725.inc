@@ -1,7 +1,7 @@
 @ rom: (script 725) size 0x11E sha256:3aa485909b8026c3efa84a1c24647b74b08db9a5259141882c64b583f6fa3d41
 @ CODE hex: 78000000230a2300210600000021130000002105000000211f000000230a212c00000022fe00213d0000002301121b360000002300183800000023011b500000002363212f00000023002121000000185e0000002366212f00000023012121000000230a21800000002120000000230a230121050000002020000000
 gText_0725_0000::
-	.string "Terima kasih telah membantu saya menjadi \npercaya diri. Sekarang saya \nharus menulis surat itu.\p"
+	.string "Terima kasih telah membantu aku menjadi \npercaya diri. Sekarang aku \nharus menulis surat itu.\p"
 gText_0725_0001::
-	.string "Aku pikir saya perlu\nsendirian sekarang. \n\p\f\p"
+	.string "Aku pikir aku perlu\nsendirian sekarang. \n\p\f\p"
 @ pad hex: 0000

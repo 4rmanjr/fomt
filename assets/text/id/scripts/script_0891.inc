@@ -13,19 +13,19 @@ gText_0891_0004::
 gText_0891_0005::
 	.string "Apa pekerjaan keluargamu, \nKai?\p"
 gText_0891_0006::
-	.string "Ya, saya sudah bertahun-tahun tidak bertemu \n orang tua saya...\p"
+	.string "Ya, aku sudah bertahun-tahun tidak bertemu \n orang tua aku...\p"
 gText_0891_0007::
 	.string "Mengapa?\p"
 gText_0891_0008::
 	.string "Orang tuaku sama sekali tidak mengerti\naku. Mereka tidak menyukai\nsaya tidak ingin \p\nhidup seperti mereka. \p\fAku benci mengikuti semua \naturan itu sepanjang waktu! Itu \nbukan aku! \p\f Selain itu...mereka bekerja sepanjang\nwaktu... Lagipula mereka tidak punya\nwaktu untukku. \p"
 gText_0891_0009::
-	.string "Jadi, saya tidak tahan lagi\nlagi dan meninggalkan rumah.\p"
+	.string "Jadi, aku tidak tahan lagi\nlagi dan meninggalkan rumah.\p"
 gText_0891_0010::
 	.string "Benarkah...?\p"
 gText_0891_0011::
-	.string "Tapi aku senang aku melakukannya. \p\fAku telah melihat semua\njenis kota, dan menjalani\nsendiri. Aku menikmati diri saya sendiri. \p"
+	.string "Tapi aku senang aku melakukannya. \p\fAku telah melihat semua\njenis kota, dan menjalani\nsendiri. Aku menikmati diri aku sendiri. \p"
 gText_0891_0012::
-	.string "Aku berharap saya bisa begitu bebas...\p"
+	.string "Aku berharap aku bisa begitu bebas...\p"
 gText_0891_0013::
 	.string "Apakah kamu serius?\p"
 gText_0891_0014::

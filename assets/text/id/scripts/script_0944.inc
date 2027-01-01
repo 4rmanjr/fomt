@@ -9,7 +9,7 @@ gText_0944_0002::
 gText_0944_0003::
 	.string "Jangan memaksakan diri terlalu \nbanyak, sekarang. \p"
 gText_0944_0004::
-	.string "Dokter...Aku tersentuh kamu \nmengkhawatirkan saya! \p"
+	.string "Dokter...Aku tersentuh kamu \nmengkhawatirkan aku! \p"
 gText_0944_0005::
 	.string "Yah, aku tidak bisa menjalankan \nClinic tanpamu! \p"
 gText_0944_0006::

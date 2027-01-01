@@ -25,7 +25,7 @@ gText_0894_0010::
 gText_0894_0011::
 	.string "Sungguh! \nFantastis!\p"
 gText_0894_0012::
-	.string "Jika itu yang benar-benar \ningin mereka lakukan, maka saya tidak\ningin menghentikan mereka. \p"
+	.string "Jika itu yang benar-benar \ningin mereka lakukan, maka aku tidak\ningin menghentikan mereka. \p"
 gText_0894_0013::
 	.string "Tapi aku punya syarat.\nKai, kamu harus membuat Popuri\nbahagia selamanya!\p"
 gText_0894_0014::

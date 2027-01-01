@@ -4,7 +4,7 @@
 gText_1213_0000::
 	.string "Aku menantikan \nmendengar kamu bermain Ocarina.\p\fApakah kamu sudah siap?\p"
 gText_1213_0001::
-	.string "saya siap."
+	.string "aku siap."
 gText_1213_0002::
 	.string "Tunggu sebentar."
 gText_1213_0003::

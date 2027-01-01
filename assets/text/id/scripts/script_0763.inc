@@ -6,7 +6,7 @@ gText_0763_0000::
 gText_0763_0001::
 	.string "Duke telah menghabiskan banyak uang\ndi Supermarket, jadi \nkami memutuskan untuk mengadakan \p\nkontes minum untuk \nmenyelesaikannya. \p"
 gText_0763_0002::
-	.string "Jika Karen menang, saya harus \nmembayar semuanya. \p\fJika saya menang, maka mereka membatalkan \nhutangnya. \p\f Kedengarannya menyenangkan ya? \p"
+	.string "Jika Karen menang, aku harus \nmembayar semuanya. \p\fJika aku menang, maka mereka membatalkan \nhutangnya. \p\f Kedengarannya menyenangkan ya? \p"
 gText_0763_0003::
 	.string "Apakah kamu akan menilai kontesnya? \p"
 gText_0763_0004::
@@ -44,7 +44,7 @@ gText_0763_0019::
 gText_0763_0020::
 	.string "Aku mendengar dari \xFF!\nbahwa kamu mengikuti pertandingan minum \n dengan Karen!\p"
 gText_0763_0021::
-	.string "Oh... benar! \nApa yang terjadi? Apakah saya menang? \p"
+	.string "Oh... benar! \nApa yang terjadi? Apakah aku menang? \p"
 gText_0763_0022::
 	.string "Tidak...Kamu kalah!!\p"
 gText_0763_0023::
@@ -68,7 +68,7 @@ gText_0763_0031::
 gText_0763_0032::
 	.string "Terima kasih, \xFF!. \nMaaf soal itu...\p"
 gText_0763_0033::
-	.string "Aku minta maaf untuk suami saya, \n\xFF!. Dia\nbenar-benar idiot. \p"
+	.string "Aku minta maaf untuk suami aku, \n\xFF!. Dia\nbenar-benar idiot. \p"
 gText_0763_0034::
 	.string "Jangan panggil aku idiot!\p"
 gText_0763_0035::

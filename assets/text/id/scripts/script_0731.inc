@@ -20,7 +20,7 @@ gText_0731_0007::
 gText_0731_0008::
 	.string "Belajar."
 gText_0731_0009::
-	.string "Maaf, saya terlalu sibuk."
+	.string "Maaf, aku terlalu sibuk."
 gText_0731_0010::
 	.string "Benar-benar? \nSaya akan dengan senang hati mengajari kamu!\p"
 gText_0731_0011::
@@ -28,7 +28,7 @@ gText_0731_0011::
 gText_0731_0012::
 	.string "Bisakah kamu mengajariku \nhal lain?\p"
 gText_0731_0013::
-	.string "Bagaimana kalau ini...\nKembalilah lagi di waktu yang sama\nini dan saya akan mengajarimu \p\nhidangan baru. \p\fIni akan menjadi miniatur sekolah memasak\n!\p"
+	.string "Bagaimana kalau ini...\nKembalilah lagi di waktu yang sama\nini dan aku akan mengajarimu \p\nhidangan baru. \p\fIni akan menjadi miniatur sekolah memasak\n!\p"
 gText_0731_0014::
 	.string "Benarkah? Kedengarannya bagus! \p"
 gText_0731_0015::

@@ -3,11 +3,11 @@
 gText_0932_0000::
 	.string "Mary, novelmu \nsangat bagus! \p"
 gText_0932_0001::
-	.string "Kamu bersungguh-sungguh?\nItu membuat saya senang saya \nmenulisnya. \p"
+	.string "Kamu bersungguh-sungguh?\nItu membuat aku senang aku \nmenulisnya. \p"
 gText_0932_0002::
 	.string "Aku rasa kamu akan menjadi \nlebih baik lagi dengan latihan! \p"
 gText_0932_0003::
-	.string "Dan saya tidak bisa berbuat apa-apa...\p"
+	.string "Dan aku tidak bisa berbuat apa-apa...\p"
 gText_0932_0004::
 	.string "Ada apa, Gray? \p"
 gText_0932_0005::
@@ -25,9 +25,9 @@ gText_0932_0010::
 gText_0932_0011::
 	.string "Aku pikir apa pun yang kamu\ncoba lakukan...\nSeorang pandai besi atau penulis.\p\fJika kamu benar-benar menyukai apa yang kamu\nlakukan, kamu akan ahli dalam hal itu.\p"
 gText_0932_0012::
-	.string "Tentu saja, saya belum bisa menulis \nnovel sungguhan. \p"
+	.string "Tentu saja, aku belum bisa menulis \nnovel sungguhan. \p"
 gText_0932_0013::
-	.string "Tapi saya ingin, lebih dari \napa pun. Jadi saya bekerja keras \n untuk itu. \p"
+	.string "Tapi aku ingin, lebih dari \napa pun. Jadi aku bekerja keras \n untuk itu. \p"
 gText_0932_0014::
 	.string "Maria...\p"
 gText_0932_0015::

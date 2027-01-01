@@ -32,7 +32,7 @@ gText_1004_0013::
 gText_1004_0014::
 	.string "Terima kasih banyak!\nApakah ini benar-benar untukku, \nbudum?\p"
 gText_1004_0015::
-	.string "Terima kasih!\nAnda tahu apa yang saya suka!\p"
+	.string "Terima kasih!\nAnda tahu apa yang aku suka!\p"
 gText_1004_0016::
 	.string "Sungguh indah \nbulu, budum!\p"
 gText_1004_0017::
@@ -40,7 +40,7 @@ gText_1004_0017::
 gText_1004_0018::
 	.string "Musim semi adalah musimnya\nPesta Teh, budum.\nSaya tidak sabar!\p"
 gText_1004_0019::
-	.string "Musim semi adalah musim untuk\nPesta Teh. Tugas saya\nmenulis undangan.\p"
+	.string "Musim semi adalah musim untuk\nPesta Teh. Tugas aku\nmenulis undangan.\p"
 gText_1004_0020::
 	.string "Musim semi adalah musim untuk\nPesta Teh. Apakah kamu \nsuka teh?\p"
 gText_1004_0021::
@@ -50,7 +50,7 @@ gText_1004_0022::
 gText_1004_0023::
 	.string "Kami hanya mengundang\nteman sejati kami ke \nPesta Teh, kawan!\p"
 gText_1004_0024::
-	.string "Saat ini saya sedang mencari\ntaplak meja yang bagus untuk \nPesta Teh kami.\p"
+	.string "Saat ini aku sedang mencari\ntaplak meja yang bagus untuk \nPesta Teh kami.\p"
 gText_1004_0025::
 	.string "Kami melakukan segala upaya \nuntuk Pesta Teh, budum.\p"
 gText_1004_0026::
@@ -72,7 +72,7 @@ gText_1004_0033::
 gText_1004_0034::
 	.string "Apakah kamu memerlukan sesuatu?\p"
 gText_1004_0035::
-	.string "Bisakah kamu membantu saya?"
+	.string "Bisakah kamu membantu aku?"
 gText_1004_0036::
 	.string "Ayo bermain."
 gText_1004_0037::
@@ -82,7 +82,7 @@ gText_1004_0038::
 gText_1004_0039::
 	.string "Aku akan membantumu jika kita menjadi\nteman baik, budum.\p"
 gText_1004_0040::
-	.string "Apa yang harus saya lakukan?\p"
+	.string "Apa yang harus aku lakukan?\p"
 gText_1004_0041::
 	.string "Penyiraman"
 gText_1004_0042::
@@ -134,13 +134,13 @@ gText_1004_0064::
 gText_1004_0065::
 	.string "Sepertinya aku menjadi \nlebih baik dari sebelumnya, kawan!\p"
 gText_1004_0066::
-	.string "Aku harap saya tidak membuat \nterlalu banyak kesalahan...\p"
+	.string "Aku harap aku tidak membuat \nterlalu banyak kesalahan...\p"
 gText_1004_0067::
 	.string "Ayo mainkan game\npanen, kawan!\p"
 gText_1004_0068::
 	.string "Ayo mainkan game\npeternakan,\nbudum!\p"
 gText_1004_0069::
-	.string "Aku khawatir saya mungkin gagal\nmerawat hewan dengan baik.\p"
+	.string "Aku khawatir aku mungkin gagal\nmerawat hewan dengan baik.\p"
 gText_1004_0070::
 	.string "Apa? Kamu tidak ingin\nbermain, kawan? \nSayang sekali...\p"
 gText_1004_0071::

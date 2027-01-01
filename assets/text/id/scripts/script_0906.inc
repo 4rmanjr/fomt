@@ -17,7 +17,7 @@ gText_0906_0006::
 gText_0906_0007::
 	.string "Tidak...aku minta maaf karena bertanya! \nItu bukan urusanku.\p"
 gText_0906_0008::
-	.string "Cukup beri tahu saya jika kamu membutuhkan\napa pun, oke? \p\fSaya harus kembali bekerja.\p"
+	.string "Cukup beri tahu aku jika kamu membutuhkan\napa pun, oke? \p\fSaya harus kembali bekerja.\p"
 gText_0906_0009::
 	.string "Oh, um...\p"
 gText_0906_0010::

@@ -23,7 +23,7 @@ gText_1299_0009::
 gText_1299_0010::
 	.string "...\xFF) tertidur.\nAku tak sabar melihat ekspresi \n di wajahnya!\p"
 gText_1299_0011::
-	.string "Sialan! Ranselnya\npenuh! Aku harap saya ingat\nuntuk memberikannya kepadanya nanti. \p"
+	.string "Sialan! Ranselnya\npenuh! Aku harap aku ingat\nuntuk memberikannya kepadanya nanti. \p"
 gText_1299_0012::
 	.string "Aku ingin tahu apakah \xFF)\nbahkan tahu bahwa hari ini adalah \nHari Thanksgiving Musim Dingin\p\nFestival?\p\fAku akan memasukkan ini ke dalam\nRucksack-nya!...\p"
 gText_1299_0013::

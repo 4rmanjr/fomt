@@ -5,7 +5,7 @@ gText_0713_0000::
 gText_0713_0001::
 	.string "Halo, Saibara.\p"
 gText_0713_0002::
-	.string "Aku baru saja lewat, jadi \nSaya pikir saya akan mampir. \p"
+	.string "Aku baru saja lewat, jadi \nSaya pikir aku akan mampir. \p"
 gText_0713_0003::
 	.string "Sama-sama kapan saja \n, Sai! \p"
 gText_0713_0004::

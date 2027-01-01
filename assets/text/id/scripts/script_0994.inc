@@ -26,7 +26,7 @@ gText_0994_0010::
 gText_0994_0011::
 	.string "Suatu kali, suamiku pergi ke\nkota untuk membelikanku Parfum\nuntuk ulang tahunku, tapi dia \p\ntidak kembali sampai\nulang tahun setelah itu!\p"
 gText_0994_0012::
-	.string "Selagi saya memikirkannya,\nbiarkan saya memberi tahu kamu resep\nTelur Orak-arik. Ini\p\fmudah. Yang kamu lakukan hanyalah memasukkan\nMinyak ke dalam Wajan, lalu\nmemasukkan Telur.\p\n Selesai!\p\fTapi, rasanya tidak akan terlalu\nenak seperti itu. \p\fGunakan Pengocok untuk mengembang \nTelur, atau tambahkan Mentega\ndan Mayones. Anak-anak suka\p\nseperti itu.\p\fBeberapa orang bilang kamu \nseharusnya hanya makan satu Telur\nper hari, tapi menurutku makan \p\nsepuasnya!\p"
+	.string "Selagi aku memikirkannya,\nbiarkan aku memberi tahu kamu resep\nTelur Orak-arik. Ini\p\fmudah. Yang kamu lakukan hanyalah memasukkan\nMinyak ke dalam Wajan, lalu\nmemasukkan Telur.\p\n Selesai!\p\fTapi, rasanya tidak akan terlalu\nenak seperti itu. \p\fGunakan Pengocok untuk mengembang \nTelur, atau tambahkan Mentega\ndan Mayones. Anak-anak suka\p\nseperti itu.\p\fBeberapa orang bilang kamu \nseharusnya hanya makan satu Telur\nper hari, tapi menurutku makan \p\nsepuasnya!\p"
 gText_0994_0013::
 	.string "Ah, Bulu Biru...\p\fSuamiku pergi mencari\nsatu untukku, tapi kemudian \ntidak kembali untuk \p\nlama!\p"
 gText_0994_0014::
@@ -36,9 +36,9 @@ gText_0994_0015::
 gText_0994_0016::
 	.string "Aku tidak bisa mengurus\nAyam, jadi setidaknya aku\nharus menjaga \p\ntoko!\p"
 gText_0994_0017::
-	.string "Toko tutup \nhari ini, karena saya harus \npergi ke Klinik.\p"
+	.string "Toko tutup \nhari ini, karena aku harus \npergi ke Klinik.\p"
 gText_0994_0018::
-	.string "Jika kamu datang untuk membeli Pakan Ayam\n, saya sarankan kamu membuatnya\n sendiri.\p\fAda Penggilingan di \npeternakan kamu, bukan? Kamu bisa \nmembuat Umpan di dalamnya.\p"
+	.string "Jika kamu datang untuk membeli Pakan Ayam\n, aku sarankan kamu membuatnya\n sendiri.\p\fAda Penggilingan di \npeternakan kamu, bukan? Kamu bisa \nmembuat Umpan di dalamnya.\p"
 gText_0994_0019::
 	.string "Bagaimana \xFF*?\nAku yakin dia sudah berkembang pesat\nsekarang!\p"
 gText_0994_0020::

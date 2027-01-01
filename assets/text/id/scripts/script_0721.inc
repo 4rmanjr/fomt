@@ -7,7 +7,7 @@ gText_0721_0001::
 gText_0721_0002::
 	.string "Apakah kamu datang untuk \nberbelanja, \xFF!? \nAku, aku datang untuk ngobrol dengan \nSasha, tapi sepertinya aku akan membeli\nbeberapa barang selagi aku di sini.\nAku butuh beberapa barang untuk \nmakan malam, kalau dipikir-pikir \nitu. \p"
 gText_0721_0003::
-	.string "Bisakah saya minta Nasi Kepal \ndan Bubuk Kari? \p"
+	.string "Bisakah aku minta Nasi Kepal \ndan Bubuk Kari? \p"
 gText_0721_0004::
 	.string "Hanya satu detik. \p"
 gText_0721_0005::
@@ -27,5 +27,5 @@ gText_0721_0011::
 gText_0721_0012::
 	.string "Aww...Sial...\p"
 gText_0721_0013::
-	.string "Aku selalu memuji Jeff\nseperti itu, dan dia selalu \nmemberi saya kesepakatan. \nTidak pernah gagal!...\p"
+	.string "Aku selalu memuji Jeff\nseperti itu, dan dia selalu \nmemberi aku kesepakatan. \nTidak pernah gagal!...\p"
 @ pad hex: 00

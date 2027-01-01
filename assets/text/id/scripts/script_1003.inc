@@ -68,13 +68,13 @@ gText_1003_0031::
 gText_1003_0032::
 	.string "Apakah kamu suka memasak?\p"
 gText_1003_0033::
-	.string "Apa yang harus saya masak\nhari ini....budum?\p"
+	.string "Apa yang harus aku masak\nhari ini....budum?\p"
 gText_1003_0034::
 	.string "Aku akan membantumu, \nkalau kamu mau, budum.\p"
 gText_1003_0035::
 	.string "Apakah kamu memerlukan sesuatu?\p"
 gText_1003_0036::
-	.string "Bisakah kamu membantu saya?"
+	.string "Bisakah kamu membantu aku?"
 gText_1003_0037::
 	.string "Ayo bermain."
 gText_1003_0038::
@@ -84,7 +84,7 @@ gText_1003_0039::
 gText_1003_0040::
 	.string "Aku akan membantumu jika kita menjadi\nteman baik, budum.\p"
 gText_1003_0041::
-	.string "Apa yang harus saya lakukan?\p"
+	.string "Apa yang harus aku lakukan?\p"
 gText_1003_0042::
 	.string "Penyiraman"
 gText_1003_0043::
@@ -136,7 +136,7 @@ gText_1003_0065::
 gText_1003_0066::
 	.string "Sepertinya aku menjadi \nlebih baik dari sebelumnya, kawan!\p"
 gText_1003_0067::
-	.string "Aku harap saya tidak membuat \nterlalu banyak kesalahan...\p"
+	.string "Aku harap aku tidak membuat \nterlalu banyak kesalahan...\p"
 gText_1003_0068::
 	.string "Ayo mainkan game\npanen, kawan!\p"
 gText_1003_0069::

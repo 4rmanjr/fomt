@@ -8,7 +8,7 @@ gText_1026_0001::
 gText_1026_0002::
 	.string "Terima kasih! Aku suka memiliki\nteman berkelas seperti kamu.\p"
 gText_1026_0003::
-	.string "Terima kasih banyak!\nKapan pun kamu ingin memberi\nsaya sesuatu, saya siap untuk\p\nmenerima!\p"
+	.string "Terima kasih banyak!\nKapan pun kamu ingin memberi\nsaya sesuatu, aku siap untuk\p\nmenerima!\p"
 gText_1026_0004::
 	.string "Terima kasih.\p"
 gText_1026_0005::
@@ -20,9 +20,9 @@ gText_1026_0007::
 gText_1026_0008::
 	.string "S-jauhkan itu dari\naku...Sekarang!\p"
 gText_1026_0009::
-	.string "Apakah kakek yang membuat ini?\p\fTerima kasih. Bukan berarti saya bisa\nmelihat karyanya atau\napa pun...\p"
+	.string "Apakah kakek yang membuat ini?\p\fTerima kasih. Bukan berarti aku bisa\nmelihat karyanya atau\napa pun...\p"
 gText_1026_0010::
-	.string "Itu sangat bagus! \nSaya pikir saya akan mengirimkannya ke \nibu saya. \p"
+	.string "Itu sangat bagus! \nSaya pikir aku akan mengirimkannya ke \nibu aku. \p"
 gText_1026_0011::
 	.string "Ini hadiah yang bagus untuk\ngadis, bukan?\p"
 gText_1026_0012::
@@ -50,7 +50,7 @@ gText_1026_0022::
 gText_1026_0023::
 	.string "Aku tidak menyangka buku itu\nsangat menyenangkan!\p"
 gText_1026_0024::
-	.string "Tahukah kamu Mary menulis \nnovel! Itu luar biasa. \p\fSaya berharap suatu hari nanti saya bisa membuat\nsesuatu juga.\p"
+	.string "Tahukah kamu Mary menulis \nnovel! Itu luar biasa. \p\fSaya berharap suatu hari nanti aku bisa membuat\nsesuatu juga.\p"
 gText_1026_0025::
 	.string "Bekerja keras, begitu. \p"
 gText_1026_0026::
@@ -84,7 +84,7 @@ gText_1026_0039::
 gText_1026_0040::
 	.string "Buku punya cerita yang sangat\nmenarik, \nkau tahu.\p"
 gText_1026_0041::
-	.string "Mary selalu menyarankan\nbuku bagus untuk saya baca.\p"
+	.string "Mary selalu menyarankan\nbuku bagus untuk aku baca.\p"
 gText_1026_0042::
 	.string "Kakek selalu membuatku pergi\nmendaki gunung di hari libur. Dia\nbilang ini latihan untuk \p\nkonsentrasi.\p"
 gText_1026_0043::

@@ -14,7 +14,7 @@ gText_1129_0004::
 gText_1129_0005::
 	.string "Manna!\p"
 gText_1129_0006::
-	.string "Masakanmu benar-benar \nenak! Izinkan saya \n memberi selamat kepada kamu sendiri!\p"
+	.string "Masakanmu benar-benar \nenak! Izinkan aku \n memberi selamat kepada kamu sendiri!\p"
 gText_1129_0007::
 	.string "Itu menyenangkan! \nSekarang, kembali bekerja...\p"
 @ pad hex: 00

@@ -4,7 +4,7 @@
 gText_0688_0000::
 	.string "\xFF), bangun!\nCepat! Bangun!\p"
 gText_0688_0001::
-	.string "Ketika saya bangun pagi ini,\n\xFF* terjatuh \ndari tempat tidur dan terluka.\p\nApa yang harus kami lakukan?!...\p"
+	.string "Ketika aku bangun pagi ini,\n\xFF* terjatuh \ndari tempat tidur dan terluka.\p\nApa yang harus kami lakukan?!...\p"
 gText_0688_0002::
 	.string "Waaa...!!!!\p"
 gText_0688_0003::
@@ -22,7 +22,7 @@ gText_0688_0008::
 gText_0688_0009::
 	.string "Dia baik-baik saja kali ini, tapi kamu\nharus sangat\nwaspada di usia ini.\p"
 gText_0688_0010::
-	.string "saya mengerti. \nSaya akan lebih berhati-hati.\p"
+	.string "aku mengerti. \nSaya akan lebih berhati-hati.\p"
 gText_0688_0011::
 	.string "Da-!\p"
 @ pad hex: 00

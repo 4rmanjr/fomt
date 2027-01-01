@@ -3,7 +3,7 @@
 gText_0926_0000::
 	.string "Apakah ada sesuatu yang kamu butuhkan?\p"
 gText_0926_0001::
-	.string "Kamu meningkatkan alat\nuntuk saya. Jauh lebih mudah \nuntuk digunakan sekarang. Aku ingin \p\f mengucapkan terima kasih. \p"
+	.string "Kamu meningkatkan alat\nuntuk aku. Jauh lebih mudah \nuntuk digunakan sekarang. Aku ingin \p\f mengucapkan terima kasih. \p"
 gText_0926_0002::
 	.string "Aku tidak tahu itu sangat penting \n...Aku senang kami \ndapat membantu! \p\fDatang lagi kalau butuh \napa lagi ya? \p"
 gText_0926_0003::

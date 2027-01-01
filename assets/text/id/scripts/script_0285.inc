@@ -84,11 +84,11 @@ gText_0285_0039::
 gText_0285_0040::
 	.string "Kekuatan Berry: 10.000G"
 gText_0285_0041::
-	.string "...Tetapi, saya tidak\nmenjual apa pun saat ini.\p"
+	.string "...Tetapi, aku tidak\nmenjual apa pun saat ini.\p"
 gText_0285_0042::
 	.string "Terima kasih banyak.\nSaya akan mengirimkannya dalam \n2-3 hari.\p"
 gText_0285_0043::
 	.string "Sepertinya kamu tidak\nmemiliki cukup emas. Aku akan\nmenunda jika aku jadi kamu.\p"
 gText_0285_0044::
-	.string "Telepon saja saya jika kamu\nmemutuskan kamu menginginkannya \nbagaimanapun juga.\p"
+	.string "Telepon saja aku jika kamu\nmemutuskan kamu menginginkannya \nbagaimanapun juga.\p"
 @ pad hex: 00

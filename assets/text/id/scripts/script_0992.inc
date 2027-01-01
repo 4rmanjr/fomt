@@ -32,7 +32,7 @@ gText_0992_0013::
 gText_0992_0014::
 	.string "Hei, bagaimana kabar Karen?\p"
 gText_0992_0015::
-	.string "Bisakah saya datang ke tempat kamu\nnanti? Terima kasih!\p"
+	.string "Bisakah aku datang ke tempat kamu\nnanti? Terima kasih!\p"
 gText_0992_0016::
 	.string "Datanglah ke Toko nanti.\nSemua Ayam kami menghasilkan \ntelur lezat!\p"
 gText_0992_0017::
@@ -98,7 +98,7 @@ gText_0992_0046::
 gText_0992_0047::
 	.string "Cuaca bagus hari ini, \n bukan?\p"
 gText_0992_0048::
-	.string "Supermarket tutup pada\nSelasa, jadi saya tidak sempat\npergi ke sana. \p\fMengapa hari Selasa \nselalu cerah?\p"
+	.string "Supermarket tutup pada\nSelasa, jadi aku tidak sempat\npergi ke sana. \p\fMengapa hari Selasa \nselalu cerah?\p"
 gText_0992_0049::
 	.string "Selesai dengan semua pekerjaanmu?\p"
 gText_0992_0050::

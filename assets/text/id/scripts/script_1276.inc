@@ -4,11 +4,11 @@
 gText_1276_0000::
 	.string "Saatnya penjurian \n dimulai! \nApakah kamu siap?\p"
 gText_1276_0001::
-	.string "saya siap."
+	.string "aku siap."
 gText_1276_0002::
 	.string "Tunggu sebentar."
 gText_1276_0003::
 	.string "Mari kita mulai. \p"
 gText_1276_0004::
-	.string "Beri tahu saya \nbila kamu sudah siap. \p"
+	.string "Beri tahu aku \nbila kamu sudah siap. \p"
 @ pad hex: 00

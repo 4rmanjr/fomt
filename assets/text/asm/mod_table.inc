@@ -75,7 +75,7 @@
 		.word gScriptReloc0072
 		.word gScriptReloc0073
 		.word gScriptReloc0074
-		.word gScriptReloc0075
+		.word gScript0075
 		.word gScriptReloc0076
 		.word gScriptReloc0077
 		.word gScriptReloc0078

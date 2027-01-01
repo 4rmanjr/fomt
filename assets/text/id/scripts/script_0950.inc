@@ -9,11 +9,11 @@ gText_0950_0002::
 gText_0950_0003::
 	.string "Mengapa kamu tidak mengambil \n hari libur? \p"
 gText_0950_0004::
-	.string "Aku tidak akan pernah mengecewakan \norang-orang yang membutuhkan saya! \p"
+	.string "Aku tidak akan pernah mengecewakan \norang-orang yang membutuhkan aku! \p"
 gText_0950_0005::
 	.string "Tapi...\p"
 gText_0950_0006::
-	.string "Jangan khawatirkan aku. \nSaya tahu cara menjaga \ndiri saya sendiri. \p\f Selain itu, aku punya kamu bersamaku.\p"
+	.string "Jangan khawatirkan aku. \nSaya tahu cara menjaga \ndiri aku sendiri. \p\f Selain itu, aku punya kamu bersamaku.\p"
 gText_0950_0007::
 	.string "Jika kamu berkata demikian, Dokter.\nJangan berlebihan! \p"
 gText_0950_0008::

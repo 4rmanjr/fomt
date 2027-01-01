@@ -69,13 +69,13 @@ gText_0343_0032::
 gText_0343_0033::
 	.string "Kamu benar-benar terlihat lelah!\nTidurlah sekarang. \p"
 gText_0343_0034::
-	.string "Beri tahu saya jika kamu \nbermimpi tentang saya!\p"
+	.string "Beri tahu aku jika kamu \nbermimpi tentang aku!\p"
 gText_0343_0035::
 	.string "Aku suka begadang di \nmalam, terutama membaca. \nTerkadang aku terbangun dengan\p\nwajahku ada di buku!\p"
 gText_0343_0036::
 	.string "Aku berharap kita bisa bangun\nbersama, tapi aku tahu betapa \nkerasnya kamu harus bekerja.\p"
 gText_0343_0037::
-	.string "Maaf, tapi saya lelah dan \ntidak ingin bicara. \p"
+	.string "Maaf, tapi aku lelah dan \ntidak ingin bicara. \p"
 gText_0343_0038::
 	.string ".........\p"
 gText_0343_0039::

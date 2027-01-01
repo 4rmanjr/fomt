@@ -204,9 +204,6 @@ gScriptReloc0073:
 	.global gScriptReloc0074
 gScriptReloc0074:
 	.incbin "build-mod/assets/script_0074.bin"
-	.global gScriptReloc0075
-gScriptReloc0075:
-	.incbin "build-mod/assets/script_0075.bin"
 	.global gScriptReloc0076
 gScriptReloc0076:
 	.incbin "build-mod/assets/script_0076.bin"

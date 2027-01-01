@@ -52,7 +52,7 @@ gText_1015_0023::
 gText_1015_0024::
 	.string "Aku penasaran apa yang harus kulakukan \nsaat aku pulang...\p\fBasil tidak mau bermain denganku\nlagi pula...Hmmph!\p"
 gText_1015_0025::
-	.string "Sebagian besar istri di kota\nberkumpul di Rose Square \nsekitar tengah hari.\p\fTapi saya tidak membawa Basil.\nDia hanya berbicara tentang tanaman!\p"
+	.string "Sebagian besar istri di kota\nberkumpul di Rose Square \nsekitar tengah hari.\p\fTapi aku tidak membawa Basil.\nDia hanya berbicara tentang tanaman!\p"
 gText_1015_0026::
 	.string "Halo, \xFF!. \nSaya senang melihat kamu \ntampak bahagia dan sehat!\p"
 gText_1015_0027::

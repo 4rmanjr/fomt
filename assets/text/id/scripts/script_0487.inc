@@ -80,7 +80,7 @@ gText_0487_0037::
 gText_0487_0038::
 	.string "\xFF%\nmu sudah selesai, jadi kamu bisa\n membawanya pulang sekarang.\p\n\p"
 gText_0487_0039::
-	.string "\xFF%\nyang kamu minta agar saya buat\nsudah selesai sekarang.\p\n\p"
+	.string "\xFF%\nyang kamu minta agar aku buat\nsudah selesai sekarang.\p\n\p"
 gText_0487_0040::
 	.string "Aku meminta Gray untuk mengirimkannya.\n\p"
 gText_0487_0041::
@@ -92,7 +92,7 @@ gText_0487_0043::
 gText_0487_0044::
 	.string "\xFF%\nyang kamu minta untuk kubuat\nsudah selesai sekarang...\p\fTapi, sepertinya tanganmu\n sudah penuh sekarang, jadi aku akan \nmemegang kalung itu \p\nuntuk saat ini, oke?\p"
 gText_0487_0045::
-	.string "Apa yang kamu inginkan \nhari ini? Aku selalu suka \nbicara, selama saya \p\ntidak bekerja.\p"
+	.string "Apa yang kamu inginkan \nhari ini? Aku selalu suka \nbicara, selama aku \p\ntidak bekerja.\p"
 gText_0487_0046::
 	.string "Penghitung\p"
 @ pad hex: 0000

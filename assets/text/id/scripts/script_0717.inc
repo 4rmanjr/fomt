@@ -6,7 +6,7 @@ gText_0717_0000::
 gText_0717_0001::
 	.string "Tentu saja."
 gText_0717_0002::
-	.string "Maaf, saya tidak bisa."
+	.string "Maaf, aku tidak bisa."
 gText_0717_0003::
 	.string "Kamu tidak dapat bekerja dengan \nsesuatu di tangan kamu, \nAnda tahu!\p"
 gText_0717_0004::
@@ -32,7 +32,7 @@ gText_0717_0013::
 gText_0717_0014::
 	.string "Ini semua berkat kamu, \n\xFF!. \p"
 gText_0717_0015::
-	.string "Aku senang kamu \nbersama kami, Cliff.\p\fSekarang, izinkan saya menunjukkan kepada kamu bagaimana\nbeberapa hal lain \ndilakukan di sekitar sini...\p"
+	.string "Aku senang kamu \nbersama kami, Cliff.\p\fSekarang, izinkan aku menunjukkan kepada kamu bagaimana\nbeberapa hal lain \ndilakukan di sekitar sini...\p"
 gText_0717_0016::
 	.string "Aku kira kembali bekerja!\p"
 gText_0717_0017::

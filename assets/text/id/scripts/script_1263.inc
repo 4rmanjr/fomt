@@ -3,4 +3,4 @@
 gText_1263_0000::
 	.string "Aku menantikan \nhari ini setiap tahun. \p"
 gText_1263_0001::
-	.string "Kamu sedang balapan? Saran saya\nadalah bersenang-senang saja. \p"
+	.string "Kamu sedang balapan? Saran aku\nadalah bersenang-senang saja. \p"

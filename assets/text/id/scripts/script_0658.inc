@@ -13,7 +13,7 @@ gText_0658_0004::
 gText_0658_0005::
 	.string "Hmmm...Aku tidak yakin bagaimana\nPerasaanku...\p"
 gText_0658_0006::
-	.string "Ini adalah berita yang tiba-tiba,\ntapi saya bersemangat!\p"
+	.string "Ini adalah berita yang tiba-tiba,\ntapi aku bersemangat!\p"
 gText_0658_0007::
 	.string "Orang tuaku akan sangat senang!\nAku tidak sabar untuk memberitahu mereka!\nAyo pulang, oke?\p"
 gText_0658_0008::

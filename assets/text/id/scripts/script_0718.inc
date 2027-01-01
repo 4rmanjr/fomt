@@ -9,7 +9,7 @@ gText_0718_0002::
 gText_0718_0003::
 	.string "Err.......\x22\p"
 gText_0718_0004::
-	.string "Aku hanya ingin meneliti\napakah saya bisa membuatnya \nlebih baik, itu saja...\p"
+	.string "Aku hanya ingin meneliti\napakah aku bisa membuatnya \nlebih baik, itu saja...\p"
 gText_0718_0005::
 	.string "Riset ya?\p\fLalu kenapa kamu minum\ndarinya setiap kali \nAku pergi tidur? \p"
 gText_0718_0006::

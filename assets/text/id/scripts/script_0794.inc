@@ -3,7 +3,7 @@
 gText_0794_0000::
 	.string "Kenapa kamu tidak bisa bersikap lebih\nseperti perempuan?\p"
 gText_0794_0001::
-	.string "Aku adalah saya!\p"
+	.string "Aku adalah aku!\p"
 gText_0794_0002::
 	.string "Adikku lebih \nseperti gadis daripada kamu...\p"
 gText_0794_0003::

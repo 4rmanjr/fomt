@@ -30,7 +30,7 @@ gText_0858_0012::
 gText_0858_0013::
 	.string "\xFF* ulang tahun"
 gText_0858_0014::
-	.string "Berapa umur saya...?\nSaya lupa!\p"
+	.string "Berapa umur aku...?\nSaya lupa!\p"
 gText_0858_0015::
 	.string "\xFF* ulang tahun? \nHmm...\nSampai jumpa.\p"
 gText_0858_0016::

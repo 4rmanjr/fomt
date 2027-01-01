@@ -13,7 +13,7 @@ gText_0876_0004::
 gText_0876_0005::
 	.string "Itu benar. \p"
 gText_0876_0006::
-	.string "saya senang. Aku harap kamu \ntetap sehat selamanya!\p"
+	.string "aku senang. Aku harap kamu \ntetap sehat selamanya!\p"
 gText_0876_0007::
 	.string "Ini bukan kesehatanku, tapi \nAku khawatir tentang \nsesuatu akhir-akhir ini...\p"
 gText_0876_0008::

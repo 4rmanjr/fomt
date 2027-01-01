@@ -14,21 +14,21 @@ gText_1027_0004::
 gText_1027_0005::
 	.string "Wajib sekali.\p"
 gText_1027_0006::
-	.string "Maaf, tapi saya tidak pernah membutuhkan\nhal seperti ini. \p"
+	.string "Maaf, tapi aku tidak pernah membutuhkan\nhal seperti ini. \p"
 gText_1027_0007::
 	.string "Apa yang kamu pikirkan!?\nAnak-anak muda jaman sekarang \nmemiliki perilaku yang paling buruk!\p"
 gText_1027_0008::
 	.string "Si kecil ini kecil,\ntapi keinginannya untuk hidup \nbesar. Kita semua bisa belajar\p\ndarinya!\p"
 gText_1027_0009::
-	.string "Maaf, tapi saya sedang sibuk \nsaat ini. Tunjukkan itu kepada\norang lain. \p"
+	.string "Maaf, tapi aku sedang sibuk \nsaat ini. Tunjukkan itu kepada\norang lain. \p"
 gText_1027_0010::
 	.string "Apa ini? Apakah ada \nsesuatu yang salah dengan \npengerjaan? \p\fBelum pernah ada orang yang mencoba\nmemberikan sesuatu kembali...\p"
 gText_1027_0011::
-	.string "Sekarang apa yang kamu \nharapkan saya lakukan dengan ini?\p"
+	.string "Sekarang apa yang kamu \nharapkan aku lakukan dengan ini?\p"
 gText_1027_0012::
-	.string "Parfum? Aku tidak melihat ini \nbanyak dalam pekerjaan saya!\p\fMengapa memberikan ini kepada saya?\p"
+	.string "Parfum? Aku tidak melihat ini \nbanyak dalam pekerjaan aku!\p\fMengapa memberikan ini kepada aku?\p"
 gText_1027_0013::
-	.string "Kamu sebaiknya makan makanan yang sederhana,\n lho. Kamu akan hidup \nlebih lama, seperti saya.\p\fJika kamu setuju, saya akan memberi tahu kamu\nresep yang bagus untuk Acar\nLobak. Enak!\p\fYang kamu perlukan hanya lobak,\nCuka, dan Pisau.\p\fAnak muda sepertimu mungkin \ningin membumbuinya dengan \nGula, Garam, dan Kecap.\p"
+	.string "Kamu sebaiknya makan makanan yang sederhana,\n lho. Kamu akan hidup \nlebih lama, seperti aku.\p\fJika kamu setuju, aku akan memberi tahu kamu\nresep yang bagus untuk Acar\nLobak. Enak!\p\fYang kamu perlukan hanya lobak,\nCuka, dan Pisau.\p\fAnak muda sepertimu mungkin \ningin membumbuinya dengan \nGula, Garam, dan Kecap.\p"
 gText_1027_0014::
 	.string "Bulu Biru, ya?\nKuharap itu bukan untukku!!...\p"
 gText_1027_0015::
@@ -46,7 +46,7 @@ gText_1027_0020::
 gText_1027_0021::
 	.string "Selamat pagi! Kami telah \ndiberkati dengan hari yang cerah!\p"
 gText_1027_0022::
-	.string "Maaf, tapi saya akan \nkeluar berbelanja sekarang.\p"
+	.string "Maaf, tapi aku akan \nkeluar berbelanja sekarang.\p"
 gText_1027_0023::
 	.string "Aku mau keluar sekarang,\ntapi kenapa kamu tidak ikut\nbersamaku?\p\fMereka yang bekerja keras \nbisa bermain keras!\p"
 gText_1027_0024::
@@ -56,9 +56,9 @@ gText_1027_0025::
 gText_1027_0026::
 	.string "Kamu menyukai barang-barang buatan tangan, \nbukan? Nah, apa yang\nkamu inginkan sekarang?\p"
 gText_1027_0027::
-	.string "Maaf, \xFF!,\ntapi saya berangkat membeli \nbahan untuk makan malam!\p"
+	.string "Maaf, \xFF!,\ntapi aku berangkat membeli \nbahan untuk makan malam!\p"
 gText_1027_0028::
-	.string "Ketika istri saya meninggal,\nSaya tidak tahu bagaimana melakukan \napa pun di sekitar rumah.\p\fSekarang, saya bisa melakukannya juga\nseperti orang lain!\p"
+	.string "Ketika istri aku meninggal,\nSaya tidak tahu bagaimana melakukan \napa pun di sekitar rumah.\p\fSekarang, aku bisa melakukannya juga\nseperti orang lain!\p"
 gText_1027_0029::
 	.string "Pernahkah kamu mencicipi \nwine dari sekitar sini?\p\f Patut dicoba. \p"
 gText_1027_0030::

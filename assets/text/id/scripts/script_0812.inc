@@ -4,7 +4,7 @@
 gText_0812_0000::
 	.string "Ini adalah rumah \n yang sangat indah! Layak mendapatkan \nsesuatu yang istimewa...\p"
 gText_0812_0001::
-	.string "Yang kurang dari rumah ini adalah \nVas! Percayalah, saya tahu \ntentang hal-hal seperti itu! \p\fSaya kebetulan punya satu di sini \nSaya bisa menjualnya hanya dengan 5000G.\p"
+	.string "Yang kurang dari rumah ini adalah \nVas! Percayalah, aku tahu \ntentang hal-hal seperti itu! \p\fSaya kebetulan punya satu di sini \nSaya bisa menjualnya hanya dengan 5000G.\p"
 gText_0812_0002::
 	.string "Beli Vas."
 gText_0812_0003::

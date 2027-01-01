@@ -7,5 +7,5 @@ gText_0810_0001::
 gText_0810_0002::
 	.string "Aku punya banyak Benih langka!\nAnda akan sangat senang\nmembelinya. \p\fSaya menginap di tempat Zack,\njadi datanglah kapan saja untuk \nmelihat!\p"
 gText_0810_0003::
-	.string "Aku harus melakukan \n putaran saya sekarang. \nAku menunggumu. \p"
+	.string "Aku harus melakukan \n putaran aku sekarang. \nAku menunggumu. \p"
 @ pad hex: 000000

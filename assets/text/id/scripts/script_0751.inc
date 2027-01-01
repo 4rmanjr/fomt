@@ -5,9 +5,9 @@ gText_0751_0000::
 gText_0751_0001::
 	.string "Hai, apa kabarmu? \p"
 gText_0751_0002::
-	.string "Bagaimana kehidupan bertani memperlakukan \nAnda? Beri tahu saya jika kamu \nmembutuhkan sesuatu. \p"
+	.string "Bagaimana kehidupan bertani memperlakukan \nAnda? Beri tahu aku jika kamu \nmembutuhkan sesuatu. \p"
 gText_0751_0003::
-	.string "Aku akan mencoba membantu kamu \nsemampu saya. \p"
+	.string "Aku akan mencoba membantu kamu \nsemampu aku. \p"
 gText_0751_0004::
 	.string "Halo? Apakah ada orang di rumah?\nHalo?\p"
 gText_0751_0005::
@@ -27,7 +27,7 @@ gText_0751_0011::
 gText_0751_0012::
 	.string "Kamu membuat lukisan, bukan?\p"
 gText_0751_0013::
-	.string "Ya, saya melukis sebagai hobi. \p"
+	.string "Ya, aku melukis sebagai hobi. \p"
 gText_0751_0014::
 	.string "Aku kebetulan melihat\nlukisan kamu. \p\fMenurutku indah, \nMaukah kamu menjual \nme lukisan...?\p"
 gText_0751_0015::
@@ -43,13 +43,13 @@ gText_0751_0019::
 gText_0751_0020::
 	.string "Kamu harus menjual!\p"
 gText_0751_0021::
-	.string ".......\nSaya minta maaf, tapi saya tidak bisa\nmenjual lukisan saya kepada kamu.\p"
+	.string ".......\nSaya minta maaf, tapi aku tidak bisa\nmenjual lukisan aku kepada kamu.\p"
 gText_0751_0022::
 	.string "...Mengapa tidak?\p"
 gText_0751_0023::
 	.string "Apakah kamu yakin? \nPikirkan semua \nuang itu!\p"
 gText_0751_0024::
-	.string "Maafkan aku, Sasha. \p\fSaya melukis langsung dari \nhati saya. \p\fJika aku menjual lukisanku, itu \nseperti menjual \nsepotong hatiku.\p"
+	.string "Maafkan aku, Sasha. \p\fSaya melukis langsung dari \nhati aku. \p\fJika aku menjual lukisanku, itu \nseperti menjual \nsepotong hatiku.\p"
 gText_0751_0025::
 	.string "...\p"
 gText_0751_0026::

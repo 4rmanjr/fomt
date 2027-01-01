@@ -17,7 +17,7 @@ gText_0742_0006::
 gText_0742_0007::
 	.string "Aku siap, Ellen. \p"
 gText_0742_0008::
-	.string "Ketika saya masih muda, sebelum \nkalian berdua lahir...\p\fSaya mendengar seseorang berbicara tentang \nbunga putih indah yang\nmekar di malam musim panas.\p"
+	.string "Ketika aku masih muda, sebelum \nkalian berdua lahir...\p\fSaya mendengar seseorang berbicara tentang \nbunga putih indah yang\nmekar di malam musim panas.\p"
 gText_0742_0009::
 	.string "Bunga itu disebut \nBunga Putih, dan \ntidak ada seorang pun yang masih hidup\p\nyang pernah melihatnya. \p"
 gText_0742_0010::

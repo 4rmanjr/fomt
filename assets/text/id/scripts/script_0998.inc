@@ -28,9 +28,9 @@ gText_0998_0011::
 gText_0998_0012::
 	.string "Terima kasih banyak!\p\fSebagai ucapan terima kasih, aku akan mengajarimu\nresep bagus untuk campuran \njus buah dan sayuran.\p\fAku tidak punya apa-apa untuk \nmenulisnya, tapi \ningat saja ya?\p\fBahan-bahannya yang kamu butuhkan\nadalah Stroberi, Nanas,\nAnggur, Wortel, Mentimun,\p\fKubis, dan Apel. Jika kamu\nlupa salah satu dari ini, \nresep tidak akan berfungsi.\p\fAnda memerlukan Mixer, dan \nPisau jika ada.\p\fJika kamu menambahkan Gula dan Garam,\nrasanya juga akan lebih enak. \p\fAnda dapat menambahkan \nbuah atau sayuran lain yang kamu\ninginkan.\p\fSaya harap kamu menyukainya!\p"
 gText_0998_0013::
-	.string "Bulu Biru...\nAda yang saya kenal...?\p"
+	.string "Bulu Biru...\nAda yang aku kenal...?\p"
 gText_0998_0014::
-	.string "Pernahkah kamu mendengar tentang \nForget-me-not Valley?\p\fRumornya adalah \ndokter lain yang saya kenal tinggal di sana.\p\fDia mungkin terlihat sedikit \naneh, tetapi keahliannya\nadalah yang terbaik. \p"
+	.string "Pernahkah kamu mendengar tentang \nForget-me-not Valley?\p\fRumornya adalah \ndokter lain yang aku kenal tinggal di sana.\p\fDia mungkin terlihat sedikit \naneh, tetapi keahliannya\nadalah yang terbaik. \p"
 gText_0998_0015::
 	.string "Jadi, \xFF!, \nbagaimana kehidupan pernikahannya?\p"
 gText_0998_0016::
@@ -44,7 +44,7 @@ gText_0998_0019::
 gText_0998_0020::
 	.string "Aku tidak bisa berbuat apa-apa\ndi sini tanpa \nElli, lho.\p"
 gText_0998_0021::
-	.string "Kalau saja saya bisa berbuat\nlebih banyak untuk menyembuhkan orang...\p"
+	.string "Kalau saja aku bisa berbuat\nlebih banyak untuk menyembuhkan orang...\p"
 gText_0998_0022::
 	.string "Akhir-akhir ini aku merasa\nkekuatanku sebagai dokter \ntidak cukup...\p"
 gText_0998_0023::
@@ -56,7 +56,7 @@ gText_0998_0025::
 gText_0998_0026::
 	.string "Jika Elli bersamaku,\nkita bisa saling mendukung\ndengan baik.\p"
 gText_0998_0027::
-	.string "Menjadi dokter itu sangat\nmenuntut! \p\fJika saya punya anak, saya harap\nmereka tidak masuk ke \nkedokteran...\p"
+	.string "Menjadi dokter itu sangat\nmenuntut! \p\fJika aku punya anak, aku harap\nmereka tidak masuk ke \nkedokteran...\p"
 gText_0998_0028::
 	.string "Stu adalah anak yang baik,\ntapi dia mendapat banyak masalah\nmasalah!\p"
 gText_0998_0029::
@@ -72,15 +72,15 @@ gText_0998_0033::
 gText_0998_0034::
 	.string "Jika tidak ada apa-apa,\nSaya lebih memilih istirahat...\p"
 gText_0998_0035::
-	.string "Terkadang saya melihat Basil di dekat\nMother's Hill. Dia mengajari\nsaya tentang herbal.\p\fDia pria yang sangat baik.\p"
+	.string "Terkadang aku melihat Basil di dekat\nMother's Hill. Dia mengajari\nsaya tentang herbal.\p\fDia pria yang sangat baik.\p"
 gText_0998_0036::
 	.string "Buku Basil sangat \nberguna bagi dokter!\p"
 gText_0998_0037::
 	.string "Setiap kali Klinik\ntutup, aku pergi ke \nBukit Ibu untuk mencari jamu.\p\fZack mengambilkan beberapa untukku, \ntapi aku butuh lebih dari itu.\p"
 gText_0998_0038::
-	.string "Beritahu saya jika kamu menemukan\ntempat yang bagus untuk tanaman herbal, oke?\p"
+	.string "Beritahu aku jika kamu menemukan\ntempat yang bagus untuk tanaman herbal, oke?\p"
 gText_0998_0039::
-	.string "Carter itu sedikit\naneh, tapi saya percaya padanya.\p"
+	.string "Carter itu sedikit\naneh, tapi aku percaya padanya.\p"
 gText_0998_0040::
 	.string "Suatu saat aku berbicara dengan Manna\ntentang sesuatu, dan \nhari berikutnya semua orang tahu \p\ntentang hal itu!\p"
 @ pad hex: 00

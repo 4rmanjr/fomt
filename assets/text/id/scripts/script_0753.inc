@@ -35,7 +35,7 @@ gText_0753_0015::
 gText_0753_0016::
 	.string "T-luangkan waktumu...\p"
 gText_0753_0017::
-	.string "Hanya ini yang saya perlukan.\nTaruh di tab saya!\p"
+	.string "Hanya ini yang aku perlukan.\nTaruh di tab aku!\p"
 gText_0753_0018::
 	.string "Umm...baiklah...\p"
 gText_0753_0019::
@@ -49,7 +49,7 @@ gText_0753_0022::
 gText_0753_0023::
 	.string "Tidak ada kredit lagi!\p"
 gText_0753_0024::
-	.string "Baik! Aku tidak punya \nuang sekarang, \njadi saya akan datang lagi nanti!\p"
+	.string "Baik! Aku tidak punya \nuang sekarang, \njadi aku akan datang lagi nanti!\p"
 gText_0753_0025::
 	.string "Tentu... \p"
 gText_0753_0026::

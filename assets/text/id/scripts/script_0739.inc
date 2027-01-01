@@ -26,7 +26,7 @@ gText_0739_0010::
 gText_0739_0011::
 	.string "Aku memintamu \nKue Beras, ingat? \nBawakan satu dengan cepat!\p"
 gText_0739_0012::
-	.string "Inilah yang \nsaya inginkan. Terima kasih!\p\fSekarang saya harus menunjukkannya kepada\nWalikota dari \nkota berikutnya. \p\fIni adalah ungkapan \n terima kasihku. Ambillah. \p"
+	.string "Inilah yang \nsaya inginkan. Terima kasih!\p\fSekarang aku harus menunjukkannya kepada\nWalikota dari \nkota berikutnya. \p\fIni adalah ungkapan \n terima kasihku. Ambillah. \p"
 gText_0739_0013::
 	.string "Ini disebut Emas \nLumber. Ini sangat berharga. \p\fSimpan di dalam rumah kamu. \nJika kamu menaruhnya di luar, \nsemua orang akan mengira kamu\p\npamer. \p"
 gText_0739_0014::
@@ -40,7 +40,7 @@ gText_0739_0017::
 gText_0739_0018::
 	.string "Apa yang harus aku lakukan \ndengan hidangan Telur!?\p\fBawakan aku Telur Emas segera!\p"
 gText_0739_0019::
-	.string "Maaf, tapi ini bukan \njenis Rumput yang saya butuhkan!\p"
+	.string "Maaf, tapi ini bukan \njenis Rumput yang aku butuhkan!\p"
 gText_0739_0020::
 	.string "Bawakan aku Rumput Hitam\ncepat!\p"
 gText_0739_0021::
@@ -48,13 +48,13 @@ gText_0739_0021::
 gText_0739_0022::
 	.string "Aku butuh Truffle, bukan \nTruffle Rice! \p\fBawakan satu untukku secepatnya!\p"
 gText_0739_0023::
-	.string "Aku butuh Truffle, bukan \nJamur biasa!\p\fBawakan saya secepatnya!\p"
+	.string "Aku butuh Truffle, bukan \nJamur biasa!\p\fBawakan aku secepatnya!\p"
 gText_0739_0024::
-	.string "Aku memerlukan Apple AEPFE, \nbukan yang biasa!\p\fBawakan saya secepatnya!\p"
+	.string "Aku memerlukan Apple AEPFE, \nbukan yang biasa!\p\fBawakan aku secepatnya!\p"
 gText_0739_0025::
-	.string "Kelihatannya enak, tapi saya \nmembutuhkan AEPFE Apple, bukan \nbiasa! \p\fBawakan satu untukku secepatnya!\p"
+	.string "Kelihatannya enak, tapi aku \nmembutuhkan AEPFE Apple, bukan \nbiasa! \p\fBawakan satu untukku secepatnya!\p"
 gText_0739_0026::
-	.string "Aku butuh AEPFE Apple, bukan\nMasakan apel!\p\fBawakan satu untuk saya secepatnya!\p"
+	.string "Aku butuh AEPFE Apple, bukan\nMasakan apel!\p\fBawakan satu untuk aku secepatnya!\p"
 gText_0739_0027::
-	.string "Aku butuh Kue Beras biasa, \nbukan yang sudah dimasak!\p\fBawakan saya secepatnya!\p"
+	.string "Aku butuh Kue Beras biasa, \nbukan yang sudah dimasak!\p\fBawakan aku secepatnya!\p"
 @ pad hex: 00

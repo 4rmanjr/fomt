@@ -16,17 +16,17 @@ gText_1030_0005::
 gText_1030_0006::
 	.string "Apa maksudnya \nmemberiku sesuatu seperti \nini?\p"
 gText_1030_0007::
-	.string "Terima kasih telah menunjukkan ini\nkepada saya. Aku harap May tumbuh \nsehat dan bahagia seperti kamu.\p"
+	.string "Terima kasih telah menunjukkan ini\nkepada aku. Aku harap May tumbuh \nsehat dan bahagia seperti kamu.\p"
 gText_1030_0008::
 	.string "Rubah bisa berbahaya, \n lho. Lebih baik atur \nyang itu gratis. \p"
 gText_1030_0009::
-	.string "Perhiasan yang sangat bagus. \nSaya pikir saya akan memberikannya kepada May\nketika dia bertambah dewasa.\p"
+	.string "Perhiasan yang sangat bagus. \nSaya pikir aku akan memberikannya kepada May\nketika dia bertambah dewasa.\p"
 gText_1030_0010::
 	.string "Aku akan memberikan ini pada May saat \ndia bertambah besar. Terima kasih!\p"
 gText_1030_0011::
 	.string "Ahh...Baunya harum sekali!\p"
 gText_1030_0012::
-	.string "Ingin belajar cara \nmembuat es krim?\p\fMungkin aku akan membuatkannya untuk\ndia sepanjang waktu.\p\fYang kamu butuhkan hanyalah Gula, \nSusu, dan Telur, dan tentu saja \ntentu saja Kocokan dan \p\na Pot.\p\fMungkin suka saat saya mengiris \nNanas dan Apel dengan\npisauku dan menambahkannya ke \p\ndengan Madu. Aku sendiri suka \n dengan Wild Grapes. Kamu \nharus mencobanya.\p"
+	.string "Ingin belajar cara \nmembuat es krim?\p\fMungkin aku akan membuatkannya untuk\ndia sepanjang waktu.\p\fYang kamu butuhkan hanyalah Gula, \nSusu, dan Telur, dan tentu saja \ntentu saja Kocokan dan \p\na Pot.\p\fMungkin suka saat aku mengiris \nNanas dan Apel dengan\npisauku dan menambahkannya ke \p\ndengan Madu. Aku sendiri suka \n dengan Wild Grapes. Kamu \nharus mencobanya.\p"
 gText_1030_0013::
 	.string "Bulu Biru, ya?\nSiapa gadis yang beruntung?\nJangan kehilangan keberanian sekarang!\p"
 gText_1030_0014::
@@ -38,7 +38,7 @@ gText_1030_0016::
 gText_1030_0017::
 	.string "Aku selalu merasa \nlebih baik setelah beberapa waktu di \nPemandian Air Panas!\p"
 gText_1030_0018::
-	.string "Dan saya akan pergi ke \nPemandian Air Panas hari ini! Selalu\nhujan di saat terburuk!\p"
+	.string "Dan aku akan pergi ke \nPemandian Air Panas hari ini! Selalu\nhujan di saat terburuk!\p"
 gText_1030_0019::
 	.string "Apa yang kamu lakukan di sini?\p"
 gText_1030_0020::
@@ -72,7 +72,7 @@ gText_1030_0033::
 gText_1030_0034::
 	.string "May bilang airnya \nterlalu panas, jadi dia selalu \nmenunggu di luar.\p"
 gText_1030_0035::
-	.string "Aku sangat menyukai Pemandian Air Panas!\nSenang rasanya memilikinya begitu \ndekat dengan rumah saya!\p"
+	.string "Aku sangat menyukai Pemandian Air Panas!\nSenang rasanya memilikinya begitu \ndekat dengan rumah aku!\p"
 gText_1030_0036::
 	.string "Jika aku tidak memiliki \nMusim semi yang panas untuk membuatku terus maju....\nAku rasa aku tidak bisa mempertahankan \p\nup lagi!\p"
 gText_1030_0037::

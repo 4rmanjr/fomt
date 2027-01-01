@@ -32,9 +32,9 @@ gText_1014_0013::
 gText_1014_0014::
 	.string "Aku alergi terhadap ini, tapi\ntapi aku akan memberikannya pada \norang lain, oke?\p"
 gText_1014_0015::
-	.string "Aku berharap saya dapat mengatakan\nbahwa saya menyukai ini...\p"
+	.string "Aku berharap aku dapat mengatakan\nbahwa aku menyukai ini...\p"
 gText_1014_0016::
-	.string "...Aku rasa saya tidak bisa\nmembawanya pulang!...\p"
+	.string "...Aku rasa aku tidak bisa\nmembawanya pulang!...\p"
 gText_1014_0017::
 	.string "Umm...Apa sebenarnya ini?\p"
 gText_1014_0018::
@@ -114,7 +114,7 @@ gText_1014_0054::
 gText_1014_0055::
 	.string "Aku sangat mencintai \ndia...\p\fDia sangat menggemaskan!...\p"
 gText_1014_0056::
-	.string "Membesarkan anak \nlebih sulit dari yang saya kira!\p"
+	.string "Membesarkan anak \nlebih sulit dari yang aku kira!\p"
 gText_1014_0057::
 	.string "Memang benar apa yang mereka katakan, \nbahwa anak-anak terlihat seperti \nmalaikat ketika mereka tertidur.\p"
 gText_1014_0058::
@@ -142,7 +142,7 @@ gText_1014_0068::
 gText_1014_0069::
 	.string "Menurutku aku lebih baik dalam\nbekerja di Perpustakaan...\p"
 gText_1014_0070::
-	.string "Aku tidak tahu apa yang kamu\npikirkan tentang hal ini, tetapi saya \nsangat menghargai pekerjaan saya...\p"
+	.string "Aku tidak tahu apa yang kamu\npikirkan tentang hal ini, tetapi aku \nsangat menghargai pekerjaan aku...\p"
 gText_1014_0071::
 	.string "Selamat pagi.\nApakah tidurmu nyenyak?\p"
 gText_1014_0072::
@@ -150,7 +150,7 @@ gText_1014_0072::
 gText_1014_0073::
 	.string "Sejak menikahimu, \nAku telah memikirkan sepenuhnya\nide yang berbeda untuk novel!\p"
 gText_1014_0074::
-	.string "Aku tidak akan memberi tahu kamu sekarang, \ntapi mungkin saya akan menunjukkannya kepada kamu\n setelah selesai!\p"
+	.string "Aku tidak akan memberi tahu kamu sekarang, \ntapi mungkin aku akan menunjukkannya kepada kamu\n setelah selesai!\p"
 gText_1014_0075::
 	.string "Selamat pagi, \xFF)!\nTerkadang aku sangat senang \nAku menikah denganmu!\p"
 gText_1014_0076::
@@ -212,7 +212,7 @@ gText_1014_0103::
 gText_1014_0104::
 	.string "Hai \xFF!!\nPasti kamu datang untuk \nmembaca buku, ya?\p"
 gText_1014_0105::
-	.string "Aku menyukaimu karena kamu \nsuka membaca, \xFF!. \p\fSaya suka jika lebih banyak orang\nmembaca buku saya!\p"
+	.string "Aku menyukaimu karena kamu \nsuka membaca, \xFF!. \p\fSaya suka jika lebih banyak orang\nmembaca buku aku!\p"
 gText_1014_0106::
 	.string "Hai, \xFF!. \nBagaimana kabarmu hari ini?\p"
 gText_1014_0107::
@@ -230,7 +230,7 @@ gText_1014_0112::
 gText_1014_0113::
 	.string "Aku tidak sabar untuk \nmenikah! Sejak aku masih\ngadis kecil, aku bermimpi \p\ndiriku mengenakan gaun pengantin...\p"
 gText_1014_0114::
-	.string "Hai. \p\fKami membangun Perpustakaan ini agar \npenduduk kota dapat\nakses ke buku ayah saya.\p"
+	.string "Hai. \p\fKami membangun Perpustakaan ini agar \npenduduk kota dapat\nakses ke buku ayah aku.\p"
 gText_1014_0115::
 	.string "Kami mendapatkan buku baru di \nsepanjang waktu, jadi kamu harus\nsering kembali!\p"
 gText_1014_0116::
@@ -252,7 +252,7 @@ gText_1014_0123::
 gText_1014_0124::
 	.string "Jadi kamu datang!\nTerima kasih!\p"
 gText_1014_0125::
-	.string "Aku tidak dapat membayangkan berhenti \npekerjaan saya di sini hanya karena\nSaya menikah. \p\fSaya ingin lebih banyak orang \ndatang ke sini dan membaca buku!\p"
+	.string "Aku tidak dapat membayangkan berhenti \npekerjaan aku di sini hanya karena\nSaya menikah. \p\fSaya ingin lebih banyak orang \ndatang ke sini dan membaca buku!\p"
 gText_1014_0126::
 	.string "Sial-ooh....\p"
 gText_1014_0127::
@@ -262,7 +262,7 @@ gText_1014_0128::
 gText_1014_0129::
 	.string "Aku suka pergi ke puncak\nBukit Ibu saat \nhari cerah sekitar tengah hari.\p\fSaibara kadang-kadang ada di sana,\njuga, tapi entah kenapa\nAbu-abu tidak pernah datang!\p"
 gText_1014_0130::
-	.string "Pada hari Kamis ketika \ncuaca tidak bagus, Gray\ndan saya biasanya mengunjungi kakeknya\p\n. \p"
+	.string "Pada hari Kamis ketika \ncuaca tidak bagus, Gray\ndan aku biasanya mengunjungi kakeknya\p\n. \p"
 gText_1014_0131::
 	.string "Hai, \xFF!. \nApakah kamu datang menemui Gray?\p"
 gText_1014_0132::

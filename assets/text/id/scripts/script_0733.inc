@@ -21,9 +21,9 @@ gText_0733_0008::
 gText_0733_0009::
 	.string "Tentu saja aku tahu!\p"
 gText_0733_0010::
-	.string "Dalam hal ini, saya berjanji tidak \nbekerja terlalu keras untuk menulis\nyang berikutnya. \p"
+	.string "Dalam hal ini, aku berjanji tidak \nbekerja terlalu keras untuk menulis\nyang berikutnya. \p"
 gText_0733_0011::
-	.string "Aku akan mencoba melakukan apa yang saya bisa \nuntuk membantu juga. \p"
+	.string "Aku akan mencoba melakukan apa yang aku bisa \nuntuk membantu juga. \p"
 gText_0733_0012::
 	.string "Aku senang aku menikah \nkamu, Gray!\p"
 gText_0733_0013::

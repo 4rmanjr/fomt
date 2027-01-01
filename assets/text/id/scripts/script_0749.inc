@@ -9,4 +9,4 @@ gText_0749_0002::
 gText_0749_0003::
 	.string "Aku senang kamu menyukainya.\nSaya akan meminta Stu mengirimkannya\nkepada kamu nanti.\p"
 gText_0749_0004::
-	.string "Aku akan menggantung kaus kaki ini\ndi dinding saya mulai sekarang...\p"
+	.string "Aku akan menggantung kaus kaki ini\ndi dinding aku mulai sekarang...\p"

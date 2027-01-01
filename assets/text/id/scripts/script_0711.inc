@@ -17,7 +17,7 @@ gText_0711_0006::
 gText_0711_0007::
 	.string "Apakah kamu sedang berbicara dengan Joanna?\p"
 gText_0711_0008::
-	.string "Ya, saya suka berbicara dengan\nibu saya!\p"
+	.string "Ya, aku suka berbicara dengan\nibu aku!\p"
 gText_0711_0009::
 	.string "Apakah begitu? \nItu bagus, menurutku. \p"
 gText_0711_0010::

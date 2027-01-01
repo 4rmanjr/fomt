@@ -22,7 +22,7 @@ gText_1025_0008::
 gText_1025_0009::
 	.string "Astaga, terima kasih! Cewek\nmenyukai hal semacam ini.\p\fDan, mereka suka kalau \npria memberikannya kepada mereka\nbahkan lebih...\p"
 gText_1025_0010::
-	.string "Ini sungguh bagus!\nSaya pikir saya akan memberikannya kepada seorang\ngadis dan lihat apa yang terjadi.\p"
+	.string "Ini sungguh bagus!\nSaya pikir aku akan memberikannya kepada seorang\ngadis dan lihat apa yang terjadi.\p"
 gText_1025_0011::
 	.string "Bagus sekali.\nMaksudmu ini untukku?\nTerima kasih!\p"
 gText_1025_0012::
@@ -36,7 +36,7 @@ gText_1025_0015::
 gText_1025_0016::
 	.string "Hei, bagaimana kabarmu?\p"
 gText_1025_0017::
-	.string "Penginapan ini lebih baik daripada \nPenginapan lain yang pernah saya tidur\nin! Makanannya enak, dan \p\nsangat murah. \p\fJadi, saya tinggal di sini setiap tahun.\p"
+	.string "Penginapan ini lebih baik daripada \nPenginapan lain yang pernah aku tidur\nin! Makanannya enak, dan \p\nsangat murah. \p\fJadi, aku tinggal di sini setiap tahun.\p"
 gText_1025_0018::
 	.string "Popuri sungguh \ngadis yang manis...\p"
 gText_1025_0019::
@@ -62,9 +62,9 @@ gText_1025_0028::
 gText_1025_0029::
 	.string "Sepertinya waktu berlalu \nlebih lambat di sini dibandingkan di tempat\nsaya tinggal!\p"
 gText_1025_0030::
-	.string "Maaf, tapi saya sedang beristirahat\nsekarang. Kembali lagi nanti, oke?\p"
+	.string "Maaf, tapi aku sedang beristirahat\nsekarang. Kembali lagi nanti, oke?\p"
 gText_1025_0031::
-	.string "Aku suka pantai ini!\nLain kali saya ingin menghabiskan\nsepanjang tahun di sini!\p"
+	.string "Aku suka pantai ini!\nLain kali aku ingin menghabiskan\nsepanjang tahun di sini!\p"
 gText_1025_0032::
 	.string "Hai, \xFF!.\nSelamat datang.\p"
 gText_1025_0033::

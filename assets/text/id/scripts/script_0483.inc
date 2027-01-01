@@ -6,7 +6,7 @@ gText_0483_0000::
 gText_0483_0001::
 	.string "Pemeriksaannya 10G."
 gText_0483_0002::
-	.string "Tolong periksa saya."
+	.string "Tolong periksa aku."
 gText_0483_0003::
 	.string "Tidak, terima kasih."
 gText_0483_0004::

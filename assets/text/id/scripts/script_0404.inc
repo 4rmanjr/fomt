@@ -40,6 +40,6 @@ gText_0404_0017::
 gText_0404_0018::
 	.string "Bagus. Mari kita mulai,\nlalu!\p"
 gText_0404_0019::
-	.string "Kalau begitu, beri tahu saya jika \nAnda sudah siap.\p"
+	.string "Kalau begitu, beri tahu aku jika \nAnda sudah siap.\p"
 gText_0404_0020::
 	.string "Tabel\p"

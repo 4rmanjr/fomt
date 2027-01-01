@@ -5,19 +5,19 @@ gText_0776_0000::
 gText_0776_0001::
 	.string "Aku pikir sebaiknya kita...\p"
 gText_0776_0002::
-	.string "Tapi saya merasa baik-baik saja!\p"
+	.string "Tapi aku merasa baik-baik saja!\p"
 gText_0776_0003::
 	.string "Kamu demam!\p"
 gText_0776_0004::
 	.string "Kamu terlalu mengkhawatirkanku,\nKak!\p"
 gText_0776_0005::
-	.string "Silakan ikut saya \nke Klinik?...\p"
+	.string "Silakan ikut aku \nke Klinik?...\p"
 gText_0776_0006::
 	.string "Nah, karena kamu \nmemohon seperti itu...OK. \p"
 gText_0776_0007::
 	.string "Ah, \xFF!. \nWaktu yang tepat. \p"
 gText_0776_0008::
-	.string "tiba-tiba. \p\fMaukah kamu membantu saya dan\nmembawanya ke Klinik? \p\fSaya akan pergi mencari Dokter. \nIni hari liburnya, tapi dia akan\nmembantu kita, saya yakin. \p"
+	.string "tiba-tiba. \p\fMaukah kamu membantu aku dan\nmembawanya ke Klinik? \p\fSaya akan pergi mencari Dokter. \nIni hari liburnya, tapi dia akan\nmembantu kita, aku yakin. \p"
 gText_0776_0009::
 	.string "Terima kasih banyak. \nAku berhutang budi padamu!\p"
 gText_0776_0010::

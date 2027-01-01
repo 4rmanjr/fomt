@@ -3,5 +3,5 @@
 gText_0682_0000::
 	.string "Ini belum pernah terjadi pada \nsaya sebelumnya...Aku sangat malu!\p"
 gText_0682_0001::
-	.string "Aku rasa saya akan berangkat\nlebih awal malam ini, \n\xFF).\p"
+	.string "Aku rasa aku akan berangkat\nlebih awal malam ini, \n\xFF).\p"
 @ pad hex: 00

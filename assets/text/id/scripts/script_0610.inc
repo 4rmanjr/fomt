@@ -20,7 +20,7 @@ gText_0610_0007::
 gText_0610_0008::
 	.string "Sebaiknya aku minta maaf \nnanti...\p"
 gText_0610_0009::
-	.string "Tentu saja!\nApa, kamu bilang dia belum bisa makan\nini? \p\fJangan khawatir, saya akan \n mengurusnya!\p"
+	.string "Tentu saja!\nApa, kamu bilang dia belum bisa makan\nini? \p\fJangan khawatir, aku akan \n mengurusnya!\p"
 gText_0610_0010::
 	.string "Dia tampaknya menjadi\nlebih besar dan lebih kuat pada\nhari!...\p"
 gText_0610_0011::

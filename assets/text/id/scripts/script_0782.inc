@@ -7,4 +7,4 @@ gText_0782_0001::
 gText_0782_0002::
 	.string "Aku tidak menyukai kota\ntempat kami tinggal, jadi aku meninggalkan\nibu dan adikku untuk\p\n berangkat sendiri. \p\fKetika aku kembali, \nibuku telah meninggal dan\nsaudara perempuanku telah tiada...\p\nKota ini mengingatkanku pada\nyang itu...\p"
 gText_0782_0003::
-	.string "Maaf! Aku yakin kamu tidak\npeduli dengan cerita saya...\nTerima kasih untuk fotonya!\p"
+	.string "Maaf! Aku yakin kamu tidak\npeduli dengan cerita aku...\nTerima kasih untuk fotonya!\p"

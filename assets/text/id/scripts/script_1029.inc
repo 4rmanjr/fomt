@@ -30,7 +30,7 @@ gText_1029_0012::
 gText_1029_0013::
 	.string "Cantik sekali!\nApa itu?\p"
 gText_1029_0014::
-	.string "Beberapa hari yang lalu, saya \nberbicara dengan ibu saya di\ntelepon! Senang rasanya mendengar \p\nsuaranya, tapi kuharap dia \nbisa segera pulang...\p"
+	.string "Beberapa hari yang lalu, aku \nberbicara dengan ibu aku di\ntelepon! Senang rasanya mendengar \p\nsuaranya, tapi kuharap dia \nbisa segera pulang...\p"
 gText_1029_0015::
 	.string "Hai!\p"
 gText_1029_0016::
@@ -48,7 +48,7 @@ gText_1029_0021::
 gText_1029_0022::
 	.string "Ini waktunya tidurku!\p"
 gText_1029_0023::
-	.string "Terkadang saya suka \ntidur dengan kambing. Mereka \nmerasa hangat dan berbulu, \p\ndan saya bermimpi indah.\p"
+	.string "Terkadang aku suka \ntidur dengan kambing. Mereka \nmerasa hangat dan berbulu, \p\ndan aku bermimpi indah.\p"
 gText_1029_0024::
 	.string "Kamu harus mencobanya \n juga! \n...Selamat malam!\p"
 gText_1029_0025::

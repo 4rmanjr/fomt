@@ -10,7 +10,7 @@ gText_0811_0002::
 gText_0811_0003::
 	.string "Nama aslinya sangat panjang:\nSuper Sangat Lezat\nApel Luar Biasa!\p"
 gText_0811_0004::
-	.string "Terkadang saya tidak dapat mengingat\nsemuanya...! \p"
+	.string "Terkadang aku tidak dapat mengingat\nsemuanya...! \p"
 gText_0811_0005::
 	.string "Ini yang kedua: \nApple HMSGB! \p"
 gText_0811_0006::
@@ -18,7 +18,7 @@ gText_0811_0006::
 gText_0811_0007::
 	.string "Yang itu juga sulit untuk \ndiingat!\p"
 gText_0811_0008::
-	.string "Akhirnya, saya punya ini. \nIni adalah Apel AEPFE!\p"
+	.string "Akhirnya, aku punya ini. \nIni adalah Apel AEPFE!\p"
 gText_0811_0009::
 	.string "Itu kependekan dari:\nMalaikat Abadi Murni \nApel Elegan Segar. \p"
 gText_0811_0010::
@@ -38,7 +38,7 @@ gText_0811_0016::
 gText_0811_0017::
 	.string "Tidak, terima kasih."
 gText_0811_0018::
-	.string "Terima kasih banyak!\nSaya tidak berpikir ada orang yang akan\npernah -- maksud saya...\p\nMata kamu bagus, Pak!\nSaya berangkat sekarang!\p"
+	.string "Terima kasih banyak!\nSaya tidak berpikir ada orang yang akan\npernah -- maksud aku...\p\nMata kamu bagus, Pak!\nSaya berangkat sekarang!\p"
 gText_0811_0019::
 	.string "Kamu bahkan tidak punya 500G?\nKasihan sekali kamu!\p"
 @ pad hex: 0000

@@ -4,9 +4,9 @@
 gText_1292_0000::
 	.string "Menurutku tidak adil jika \nhanya anak-anak yang mendapatkan permen di\nFestival Labu.\p\fJadi, aku juga datang untuk membeli permen!\p"
 gText_1292_0001::
-	.string "Bisakah saya minta sedikit?\p"
+	.string "Bisakah aku minta sedikit?\p"
 gText_1292_0002::
 	.string "Terima kasih banyak, \n\xFF!. \p"
 gText_1292_0003::
-	.string "Apakah kamu mencoba menipu saya?\p"
+	.string "Apakah kamu mencoba menipu aku?\p"
 @ pad hex: 0000

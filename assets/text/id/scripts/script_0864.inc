@@ -11,5 +11,5 @@ gText_0864_0003::
 gText_0864_0004::
 	.string "Bagus!\p"
 gText_0864_0005::
-	.string "Nah, karena \n\xFF* sudah \nberdiri, saya berangkat. \p"
+	.string "Nah, karena \n\xFF* sudah \nberdiri, aku berangkat. \p"
 @ pad hex: 0000

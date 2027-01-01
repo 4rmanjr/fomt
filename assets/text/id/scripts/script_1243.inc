@@ -26,7 +26,7 @@ gText_1243_0010::
 gText_1243_0011::
 	.string "Cahayanya membuat segalanya\nberbeda. \p"
 gText_1243_0012::
-	.string "Kelihatannya sangat dekat...\nSeolah-olah saya bisa menjangkau \ndan menyentuhnya. \p"
+	.string "Kelihatannya sangat dekat...\nSeolah-olah aku bisa menjangkau \ndan menyentuhnya. \p"
 gText_1243_0013::
 	.string "Ayah bilang dia akan ikut dengan\nIbu, tapi mungkin mereka menemukan\ntempat yang lebih baik. \p\fAtau, mungkin Ibu memutuskan untuk tidak\nuntuk datang semuanya. Dia benci \ngunung di malam hari. \p"
 gText_1243_0014::
@@ -36,11 +36,11 @@ gText_1243_0015::
 gText_1243_0016::
 	.string "Wah! Lihat ini!\nKelihatannya enak. \nTerima kasih banyak karena \p\nmembuatnya! \p"
 gText_1243_0017::
-	.string "Kamu membuat ini untuk \nberbagi dengan saya? Terima kasih!\p\fMmmm...Bagus sekali!\p"
+	.string "Kamu membuat ini untuk \nberbagi dengan aku? Terima kasih!\p\fMmmm...Bagus sekali!\p"
 gText_1243_0018::
 	.string "Kamu membuatkan Moon Dumplings\nuntukku? Kamu manis sekali!\p\fMmmm...Enak sekali!\p"
 gText_1243_0019::
-	.string "Pangsit Bulan? Untuk saya?\p\fTerima kasih banyak! Aku suka\nmakan ini sambil \nmelihat bulan! \p\nEnak sekali! \p"
+	.string "Pangsit Bulan? Untuk aku?\p\fTerima kasih banyak! Aku suka\nmakan ini sambil \nmelihat bulan! \p\nEnak sekali! \p"
 gText_1243_0020::
 	.string "Pangsit Bulan! \nAku mencoba membuatnya sendiri\nhari ini, tapi hasilnya tidak \p\n bagus...\p\fMaksudmu aku bisa pesan punyamu?\p\fMmmm...Enak sekali! \p"
 gText_1243_0021::

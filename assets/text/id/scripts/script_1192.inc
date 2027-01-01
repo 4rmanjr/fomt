@@ -11,13 +11,13 @@ gText_1192_0003::
 gText_1192_0004::
 	.string "Sayang sekali semuanya sudah berakhir!\p"
 gText_1192_0005::
-	.string "Di kota tempat saya dulu tinggal, \nmereka mengadakan kembang api sepanjang \nwaktu. \p\fEntah kenapa mereka terlihat paling \ncantik di sini sekali dalam \ntahun. \p"
+	.string "Di kota tempat aku dulu tinggal, \nmereka mengadakan kembang api sepanjang \nwaktu. \p\fEntah kenapa mereka terlihat paling \ncantik di sini sekali dalam \ntahun. \p"
 gText_1192_0006::
 	.string "Aku tidak sabar menunggu hingga \ntahun depan! \p"
 gText_1192_0007::
 	.string "Aku dulu takut dengan \nkembang api ketika aku masih kecil.\p\fSekarang menurutku kembang api itu cantik,\ntapi sepertinya \nakan jatuh ke \p\ndi atasku!\p"
 gText_1192_0008::
-	.string "Itu menyenangkan! \nSekarang saya bisa kembali bekerja \nbesok semuanya segar! \p"
+	.string "Itu menyenangkan! \nSekarang aku bisa kembali bekerja \nbesok semuanya segar! \p"
 gText_1192_0009::
 	.string "Hanya setahun sekali \nlangit menjadi begitu cerah dan \nkeras...\p\fSaya selalu bertanya-tanya apa yang menurut \nikan sedang terjadi!\p"
 gText_1192_0010::

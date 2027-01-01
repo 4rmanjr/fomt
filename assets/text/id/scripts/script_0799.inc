@@ -3,9 +3,9 @@
 gText_0799_0000::
 	.string "Aaahh...Aku hanya merasa \ntidak ingin bekerja lagi...\p"
 gText_0799_0001::
-	.string "Oh, \xFF!, \nmaaf saya tidak memperhatikanmu. \p"
+	.string "Oh, \xFF!, \nmaaf aku tidak memperhatikanmu. \p"
 gText_0799_0002::
-	.string "Apakah kamu datang untuk bertanya tentang ekspansi\n? Maaf, tapi saya \ntidak bisa melakukannya sekarang. \p"
+	.string "Apakah kamu datang untuk bertanya tentang ekspansi\n? Maaf, tapi aku \ntidak bisa melakukannya sekarang. \p"
 gText_0799_0003::
 	.string "Aku sungguh tidak bersemangat \ntentang hal itu sekarang. Sepertinya aku sedang dalam kondisi \n. \p"
 gText_0799_0004::

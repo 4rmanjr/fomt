@@ -12,7 +12,7 @@ gText_0406_0003::
 gText_0406_0004::
 	.string "Baiklah, mari kita mulai.\n\n\p"
 gText_0406_0005::
-	.string "Baiklah, beri tahu saya jika\nAnda sudah siap.\n\p"
+	.string "Baiklah, beri tahu aku jika\nAnda sudah siap.\n\p"
 gText_0406_0006::
 	.string "Bagaimana kalau kita mulai\nperayaan tahun baru?\p"
 gText_0406_0007::
@@ -24,7 +24,7 @@ gText_0406_0009::
 gText_0406_0010::
 	.string "Kalau begitu, ayo makan!\n\n\p"
 gText_0406_0011::
-	.string "Beri tahu saya jika kamu\nsiap makan.\n\p"
+	.string "Beri tahu aku jika kamu\nsiap makan.\n\p"
 gText_0406_0012::
 	.string "Meja panjang\p"
 @ pad hex: 0000

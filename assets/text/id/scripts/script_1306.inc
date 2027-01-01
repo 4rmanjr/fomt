@@ -31,7 +31,7 @@ gText_1306_0013::
 gText_1306_0014::
 	.string "Ini adalah pemandangan bintang yang sempurna\ncuaca, bukan?\p\fAyo kita lihat nanti. \p"
 gText_1306_0015::
-	.string "Ingin pergi ke \npuncak gunung untuk melihat \nbintang terbaik tahun ini \p\nbersama saya? \p"
+	.string "Ingin pergi ke \npuncak gunung untuk melihat \nbintang terbaik tahun ini \p\nbersama aku? \p"
 gText_1306_0016::
 	.string "Aku tidak pernah bosan \nmelihat bintang\ndari sini. \p\fMereka sangat cantik...\p"
 gText_1306_0017::
@@ -53,7 +53,7 @@ gText_1306_0024::
 gText_1306_0025::
 	.string "Dia bilang aku bisa datang\nke sini kapan saja aku mau dan\nbersama orang tuaku lagi.\p"
 gText_1306_0026::
-	.string "Sepertinya saya selalu \nmenatap ke bawah.\p\fSenang rasanya menatap \nke langit sesekali!\p"
+	.string "Sepertinya aku selalu \nmenatap ke bawah.\p\fSenang rasanya menatap \nke langit sesekali!\p"
 gText_1306_0027::
 	.string "Aku ingin tetap di sini\nbersamamu selamanya, \n\xFF!.\p\fTapi, tugas Harvest\nDewi tidak pernah berakhir.\p\fAku butuh liburan! \p"
 gText_1306_0028::

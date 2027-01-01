@@ -19,7 +19,7 @@ gText_0764_0007::
 gText_0764_0008::
 	.string "Umm...Ini...\p"
 gText_0764_0009::
-	.string "Nama saya Won,\nseorang penjual keliling.\p"
+	.string "Nama aku Won,\nseorang penjual keliling.\p"
 gText_0764_0010::
 	.string "Oh, aku pernah mendengar tentangmu!\nNamaku Karen.\p"
 gText_0764_0011::
@@ -41,9 +41,9 @@ gText_0764_0018::
 gText_0764_0019::
 	.string "Baru saja kembali, oke?\p"
 gText_0764_0020::
-	.string "saya akan melakukannya! Sampai jumpa sekarang. \p"
+	.string "aku akan melakukannya! Sampai jumpa sekarang. \p"
 gText_0764_0021::
-	.string "Waktu pelayanan emas, ya? \nApa yang harus saya ambil...?\p"
+	.string "Waktu pelayanan emas, ya? \nApa yang harus aku ambil...?\p"
 gText_0764_0022::
 	.string "Waktu layanan emas telah berakhir!\nAnda menginginkan sesuatu, kamu \nharus membayar!\p"
 @ pad hex: 00

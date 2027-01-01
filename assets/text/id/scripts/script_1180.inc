@@ -3,7 +3,7 @@
 gText_1180_0000::
 	.string "Jika seekor Sapi menginjak\nkakimu, jangan mencoba menarik \nkeluar. Itu hanya akan memperburuk \p\n. \p"
 gText_1180_0001::
-	.string "\xFF% sepertinya \nsepertinya dia memberikan Susu yang enak. \nBisakah saya minum lagi nanti? \p"
+	.string "\xFF% sepertinya \nsepertinya dia memberikan Susu yang enak. \nBisakah aku minum lagi nanti? \p"
 gText_1180_0002::
 	.string "Aku pikir \xFF% \n pasti menang. \nCoba lagi tahun depan. \p"
 @ pad hex: 0000

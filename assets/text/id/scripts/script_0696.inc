@@ -1,6 +1,6 @@
 @ rom: (script 696) size 0x108 sha256:4850e02142e9059914c8316747785869ed24e2eb1a434e3f847279bdcde68c51
 @ CODE hex: 5400000023022300210600000021130000002105000000211f0000002302212c0000002300212f000000230021210000002303212f0000002301212100000021200000002302218000000023022302210500000020200000
 gText_0696_0000::
-	.string "Kesehatan ibu selalu\ngoyah...Itulah mengapa saya mempunyai \nbegitu banyak tanggung jawab!\p"
+	.string "Kesehatan ibu selalu\ngoyah...Itulah mengapa aku mempunyai \nbegitu banyak tanggung jawab!\p"
 gText_0696_0001::
 	.string "Kalau saja dia bisa menjadi \nlebih baik untuk selamanya...\p"

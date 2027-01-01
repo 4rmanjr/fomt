@@ -24,7 +24,7 @@ gText_1022_0009::
 gText_1022_0010::
 	.string "Parfum ini kelas atas.\p\fMaksudmu ini hadiah?\nBetapa murah hati kamu!\p"
 gText_1022_0011::
-	.string "Bulu yang bagus. \nSaya yakin saya bisa menjualnya dengan harga \nbanyak...\p\fMaksud kamu untuk \nmelamar? Maaf...\p"
+	.string "Bulu yang bagus. \nSaya yakin aku bisa menjualnya dengan harga \nbanyak...\p\fMaksud kamu untuk \nmelamar? Maaf...\p"
 gText_1022_0012::
 	.string "Pernahkah kamu mendengar tentang pertanian\p\f\xFF+ di\nForget-me-not Valley?\p\fSaya dengar mereka menghasilkan \nuntung besar! Aku ingin tahu apakah \nmereka melakukan sesuatu \p\nilegal...\p"
 gText_1022_0013::

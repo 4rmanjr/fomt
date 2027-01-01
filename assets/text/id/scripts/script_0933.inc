@@ -15,13 +15,13 @@ gText_0933_0005::
 gText_0933_0006::
 	.string "Aku baru saja berpikir bahwa \nAku berhutang segalanya padamu. \p"
 gText_0933_0007::
-	.string "saya? Tapi saya belum \nmelakukan apa pun! \p"
+	.string "aku? Tapi aku belum \nmelakukan apa pun! \p"
 gText_0933_0008::
 	.string "Berbicara denganmu di puncak\ngunung membuatku\nmenyadari apa yang salah \p\ndenganku.\p"
 gText_0933_0009::
-	.string "Oh ya...\nSaya senang apa pun yang saya katakan \nbermanfaat...\p"
+	.string "Oh ya...\nSaya senang apa pun yang aku katakan \nbermanfaat...\p"
 gText_0933_0010::
-	.string "Jika kamu tidak mengatakan itu,\nmaka saya mungkin sudah menyerah!\p"
+	.string "Jika kamu tidak mengatakan itu,\nmaka aku mungkin sudah menyerah!\p"
 gText_0933_0011::
 	.string "Saibara bilang dia akan memberi \naku tes kemampuanku. \p\fJika aku lulus, ada sesuatu-\nhal yang ingin kutanyakan padamu. \p"
 gText_0933_0012::

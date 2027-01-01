@@ -4,9 +4,9 @@
 gText_1124_0000::
 	.string "Apakah kamu membawa makanan, \n\xFF!? \p"
 gText_1124_0001::
-	.string "saya punya."
+	.string "aku punya."
 gText_1124_0002::
-	.string "saya belum."
+	.string "aku belum."
 gText_1124_0003::
 	.string "Aku melihat kamu tidak membawa \n apa pun. \p"
 gText_1124_0004::

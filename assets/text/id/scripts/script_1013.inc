@@ -42,7 +42,7 @@ gText_1013_0018::
 gText_1013_0019::
 	.string "Manusia itu seperti\ntanaman. Mereka membutuhkan sinar matahari\natau mereka akan layu...\p"
 gText_1013_0020::
-	.string "Tumbuhan bisa merasakan apa yang kita\npikirkan lho.  \nItulah yang saya jelaskan di\p\nbuku baru saya.\p"
+	.string "Tumbuhan bisa merasakan apa yang kita\npikirkan lho.  \nItulah yang aku jelaskan di\p\nbuku baru aku.\p"
 gText_1013_0021::
 	.string "Hujan turun sepanjang hari!\p"
 gText_1013_0022::
@@ -58,7 +58,7 @@ gText_1013_0026::
 gText_1013_0027::
 	.string "Kamu bercocok tanam, bukan?\p\fSungguh usaha yang luar biasa \nyang pasti berhasil!\p"
 gText_1013_0028::
-	.string "Aku sangat sibuk menulis \nbuku saya sehingga saya hampir tidak punya waktu \nuntuk kerja lapangan!\p"
+	.string "Aku sangat sibuk menulis \nbuku aku sehingga aku hampir tidak punya waktu \nuntuk kerja lapangan!\p"
 gText_1013_0029::
 	.string "Betapa bagusnya cuaca yang kita\nhari ini!\p"
 gText_1013_0030::
@@ -68,11 +68,11 @@ gText_1013_0031::
 gText_1013_0032::
 	.string "Tanaman banyak berubah hanya dalam\nsatu minggu lho. \nTerutama jika hujan atau \p\nsalju!\p"
 gText_1013_0033::
-	.string "Aku sangat menyukai pekerjaan saya!\p"
+	.string "Aku sangat menyukai pekerjaan aku!\p"
 gText_1013_0034::
 	.string "Kukira aku bisa\n menghabiskan seluruh waktuku dengan \ntanaman, tapi aku hanya bisa \p\n seminggu sekali. \p"
 gText_1013_0035::
-	.string "Kota ini memiliki\nanggur yang enak. Aku seharusnya tidak ikut serta\nsering seperti yang saya lakukan...\p"
+	.string "Kota ini memiliki\nanggur yang enak. Aku seharusnya tidak ikut serta\nsering seperti yang aku lakukan...\p"
 gText_1013_0036::
 	.string "Kota ini memiliki udara yang bagus\ndan air yang bagus, yang\nberarti tanamannya bahagia.\p\fKota ini juga menghasilkan\nanggur yang enak!\p"
 gText_1013_0037::

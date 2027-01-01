@@ -9,7 +9,7 @@ gText_1146_0002::
 gText_1146_0003::
 	.string "Ya, benar."
 gText_1146_0004::
-	.string "Tidak, saya tidak melakukannya."
+	.string "Tidak, aku tidak melakukannya."
 gText_1146_0005::
 	.string "Maukah kamu memilih \nAyam mana yang ingin kamu tandingi?\p"
 gText_1146_0006::

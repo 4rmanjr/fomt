@@ -8,5 +8,5 @@ gText_1291_0001::
 gText_1291_0002::
 	.string "Terima kasih banyak! \nSampai jumpa. \p"
 gText_1291_0003::
-	.string "Kamu tidak bisa membodohi saya! \nIni bukan permen!\p"
+	.string "Kamu tidak bisa membodohi aku! \nIni bukan permen!\p"
 @ pad hex: 00

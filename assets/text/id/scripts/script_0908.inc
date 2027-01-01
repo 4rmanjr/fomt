@@ -47,4 +47,4 @@ gText_0908_0021::
 gText_0908_0022::
 	.string "Sampai jumpa sekarang!\p"
 gText_0908_0023::
-	.string "...Sampai jumpa, saya rasa...\p"
+	.string "...Sampai jumpa, aku rasa...\p"

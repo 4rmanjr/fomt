@@ -26,7 +26,7 @@ gText_0999_0010::
 gText_0999_0011::
 	.string "......!!\p"
 gText_0999_0012::
-	.string "Teman kecil bagiku!\nAku suka bekerja, kawan. Cukup \nberi tahu saya jika kamu memerlukan\p\nbantuan saya, budum.\p"
+	.string "Teman kecil bagiku!\nAku suka bekerja, kawan. Cukup \nberi tahu aku jika kamu memerlukan\p\nbantuan aku, budum.\p"
 gText_0999_0013::
 	.string "Astaga!\nKau membuatku takut, budum.\p"
 gText_0999_0014::
@@ -74,7 +74,7 @@ gText_0999_0034::
 gText_0999_0035::
 	.string "Apakah kamu memerlukan sesuatu?\p"
 gText_0999_0036::
-	.string "Bisakah kamu membantu saya?"
+	.string "Bisakah kamu membantu aku?"
 gText_0999_0037::
 	.string "Ayo bermain."
 gText_0999_0038::
@@ -84,7 +84,7 @@ gText_0999_0039::
 gText_0999_0040::
 	.string "Aku akan membantumu jika kita menjadi\nteman baik, budum.\p"
 gText_0999_0041::
-	.string "Apa yang harus saya lakukan?\p"
+	.string "Apa yang harus aku lakukan?\p"
 gText_0999_0042::
 	.string "Penyiraman"
 gText_0999_0043::
@@ -136,7 +136,7 @@ gText_0999_0065::
 gText_0999_0066::
 	.string "Sepertinya aku menjadi \nlebih baik dari sebelumnya, kawan!\p"
 gText_0999_0067::
-	.string "Aku harap saya tidak membuat \nterlalu banyak kesalahan...\p"
+	.string "Aku harap aku tidak membuat \nterlalu banyak kesalahan...\p"
 gText_0999_0068::
 	.string "Ayo mainkan game\npanen, kawan!\p"
 gText_0999_0069::

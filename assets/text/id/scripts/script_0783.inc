@@ -7,7 +7,7 @@ gText_0783_0001::
 gText_0783_0002::
 	.string "Apa yang kamu bicarakan?\nApa salahnya menyukai\ndi sini...?\p"
 gText_0783_0003::
-	.string "Sampaikan terima kasih kepada semua orang \nuntuk saya lagi. \p"
+	.string "Sampaikan terima kasih kepada semua orang \nuntuk aku lagi. \p"
 gText_0783_0004::
 	.string "Ann akan sangat sedih. \nDia sangat menyukaimu...\p"
 gText_0783_0005::

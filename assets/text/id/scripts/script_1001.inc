@@ -74,7 +74,7 @@ gText_1001_0034::
 gText_1001_0035::
 	.string "Apakah kamu memerlukan sesuatu?\p"
 gText_1001_0036::
-	.string "Bisakah kamu membantu saya?"
+	.string "Bisakah kamu membantu aku?"
 gText_1001_0037::
 	.string "Ayo bermain."
 gText_1001_0038::
@@ -84,7 +84,7 @@ gText_1001_0039::
 gText_1001_0040::
 	.string "Aku akan membantumu jika kita menjadi\nteman baik, budum.\p"
 gText_1001_0041::
-	.string "Apa yang harus saya lakukan?\p"
+	.string "Apa yang harus aku lakukan?\p"
 gText_1001_0042::
 	.string "Penyiraman"
 gText_1001_0043::
@@ -136,7 +136,7 @@ gText_1001_0065::
 gText_1001_0066::
 	.string "Sepertinya aku menjadi \nlebih baik dari sebelumnya, kawan!\p"
 gText_1001_0067::
-	.string "Aku harap saya tidak membuat \nterlalu banyak kesalahan...\p"
+	.string "Aku harap aku tidak membuat \nterlalu banyak kesalahan...\p"
 gText_1001_0068::
 	.string "Ayo mainkan game panen.\p"
 gText_1001_0069::

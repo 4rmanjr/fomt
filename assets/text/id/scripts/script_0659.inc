@@ -15,7 +15,7 @@ gText_0659_0005::
 gText_0659_0006::
 	.string "Wanita memang lebih kuat\ndaripada pria!...\p"
 gText_0659_0007::
-	.string "Sekarang saya akhirnya menjadi\nseorang nenek!\p"
+	.string "Sekarang aku akhirnya menjadi\nseorang nenek!\p"
 gText_0659_0008::
 	.string "Itu anak yang sehat. \nKamu harus bersama \nPopuri sekarang.\p"
 gText_0659_0009::

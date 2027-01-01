@@ -7,7 +7,7 @@ gText_1309_0001::
 gText_1309_0002::
 	.string "Sepertinya Rucksack\nmu penuh, \xFF!. \nSayang sekali...\p"
 gText_1309_0003::
-	.string "Itu bagus!\nSayang sekali saya tidak bisa membawa\npulang bersamaku...\p"
+	.string "Itu bagus!\nSayang sekali aku tidak bisa membawa\npulang bersamaku...\p"
 gText_1309_0004::
 	.string "Bagus sekali!\nAku bahkan harus membawa pulang\n!\p"
 @ pad hex: 00

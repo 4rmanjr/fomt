@@ -16,7 +16,7 @@ gText_0773_0005::
 gText_0773_0006::
 	.string "Apa kabar, \n\xFF!. \p"
 gText_0773_0007::
-	.string "Apa yang saya pelajari? \nSaya sedang belajar kedokteran untuk mencoba\n mencari cara untuk menyembuhkan\p\nkaki nenek saya. \p"
+	.string "Apa yang aku pelajari? \nSaya sedang belajar kedokteran untuk mencoba\n mencari cara untuk menyembuhkan\p\nkaki nenek aku. \p"
 gText_0773_0008::
 	.string "Kamu bisa melakukannya!"
 gText_0773_0009::

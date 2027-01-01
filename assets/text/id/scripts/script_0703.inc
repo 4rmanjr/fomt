@@ -11,7 +11,7 @@ gText_0703_0003::
 gText_0703_0004::
 	.string "Apa yang membuatmu berpikir kamu\nbisa mengatur hidupnya?\p\fDia bisa melakukan apa yang dia mau!\p"
 gText_0703_0005::
-	.string "Aku kakaknya, jadi \nterkadang saya tahu apa yang \nterbaik untuknya! \p"
+	.string "Aku kakaknya, jadi \nterkadang aku tahu apa yang \nterbaik untuknya! \p"
 gText_0703_0006::
 	.string "Aku merasa kasihan pada Popuri,\nbahwa dia mempunyai saudara laki-laki seperti\nkamu! \p"
 gText_0703_0007::

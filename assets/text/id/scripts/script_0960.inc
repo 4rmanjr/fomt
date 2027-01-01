@@ -3,4 +3,4 @@
 gText_0960_0000::
 	.string "Aku selalu jatuh cinta \ndengan Dokter...Tapi, aku\ntidak tahu bagaimana perasaannya\p\n terhadapku...! \p\fSaya sangat bahagia sekarang...\p"
 gText_0960_0001::
-	.string "Aku akan berkonsentrasi pada\nstudiku bersamanya. \p\fMungkin saya bahkan bisa menyembuhkan \nkaki nenek! \p"
+	.string "Aku akan berkonsentrasi pada\nstudiku bersamanya. \p\fMungkin aku bahkan bisa menyembuhkan \nkaki nenek! \p"

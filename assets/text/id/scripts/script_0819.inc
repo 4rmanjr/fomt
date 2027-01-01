@@ -37,7 +37,7 @@ gText_0819_0016::
 gText_0819_0017::
 	.string "Aku bahkan pernah mendengar tentangmu \ndi kota tempat tinggalku!\p\fKamu seharusnya malu pada\ndirimu sendiri, lho!\p"
 gText_0819_0018::
-	.string "Kamu telah berhasil membangkitkan\nbahkan kemarahan saya. Segera perbaiki \ncaramu!\p"
+	.string "Kamu telah berhasil membangkitkan\nbahkan kemarahan aku. Segera perbaiki \ncaramu!\p"
 gText_0819_0019::
 	.string "Apakah kamu masih menggunakan Golden\nLumber? \p\fSungguh orang yang mengerikan!\nIni merupakan penghinaan bagi semua orang,\njadi segera hapus!\p"
 @ pad hex: 000000

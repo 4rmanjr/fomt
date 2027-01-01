@@ -3,4 +3,4 @@
 gText_0680_0000::
 	.string "Aku tidak percaya aku pingsan \nseperti itu! Aku tidak pernah sakit!\p"
 gText_0680_0001::
-	.string "Aku pikir saya bisa tidur\noff dan merasa lebih baik di \npagi hari.\p"
+	.string "Aku pikir aku bisa tidur\noff dan merasa lebih baik di \npagi hari.\p"

@@ -17,7 +17,7 @@ gText_0929_0006::
 gText_0929_0007::
 	.string "Ini bukan masalah besar.\nApakah kamu ingin membacanya?\p"
 gText_0929_0008::
-	.string "Jika kamu benar-benar ingin saya \nmembacanya, saya akan dengan senang hati melakukannya!\p"
+	.string "Jika kamu benar-benar ingin aku \nmembacanya, aku akan dengan senang hati melakukannya!\p"
 gText_0929_0009::
 	.string "Hebat! Aku akan membawakannya \nkepada kamu nanti. \p"
 gText_0929_0010::

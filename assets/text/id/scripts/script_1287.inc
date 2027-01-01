@@ -3,7 +3,7 @@
 gText_1287_0000::
 	.string "Domba pemenang tahun ini\nmemiliki bulu yang bagus, dan\nsangat sehat...\p"
 gText_1287_0001::
-	.string "Bahkan saya merasa bersemangat \ntahun ini. \p"
+	.string "Bahkan aku merasa bersemangat \ntahun ini. \p"
 gText_1287_0002::
 	.string "Sayang sekali bagimu.\nNamun, jangan marah. \nBerusaha lebih keras lagi tahun depan!\p"
 @ pad hex: 00

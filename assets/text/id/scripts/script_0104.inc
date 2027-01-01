@@ -4,12 +4,12 @@
 gText_0104_0000::
 	.string "Apakah kamu siap untuk\nTurnamen Frisbee?\p"
 gText_0104_0001::
-	.string "saya siap."
+	.string "aku siap."
 gText_0104_0002::
 	.string "Tunggu satu detik."
 gText_0104_0003::
 	.string "Baiklah, ayo berangkat!\p"
 gText_0104_0004::
-	.string "Cukup beri tahu saya kapan kamu ingin\nmemulai Turnamen Frisbee\n.\p"
+	.string "Cukup beri tahu aku kapan kamu ingin\nmemulai Turnamen Frisbee\n.\p"
 gText_0104_0005::
 	.string "Penghitung\p"
