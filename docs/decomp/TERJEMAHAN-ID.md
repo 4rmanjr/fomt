@@ -61,7 +61,8 @@ string; setiap batch wajib lolos cek mekanis + review gaya sebelum lanjut.
 
 - [x] Batch 1: `pool_new_game`, `pool_080f0348`, dan `pool_080f9eb8` indeks 0–199
 - [x] Batch 2: `pool_080f9eb8` indeks 200–249
-- [ ] Batch berikutnya: `pool_080f9eb8` indeks 250–299
+- [x] Batch 3: `pool_080f9eb8` indeks 250–299
+- [ ] Batch berikutnya: `pool_080f9eb8` indeks 300–349
 
 ## Status
 

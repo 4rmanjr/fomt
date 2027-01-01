@@ -1825,7 +1825,8 @@ gUnk_080FBF80::
 @ hex: 47200000
 @ blob gUnk_080FBF84 off=0xFBF84 size=28
 gUnk_080FBF84::
-	.string "Hewan terlama ■■"
+	.string "Hewan tertua ■■"
+	.string ""
 	.string ""
 	.string ""
 	.string ""
@@ -1862,8 +1863,7 @@ gUnk_080FBFC8::
 @ hex: 44200000
 @ blob gUnk_080FBFCC off=0xFBFCC size=28
 gUnk_080FBFCC::
-	.string "Level Dasar Tambang■■■"
-	.string ""
+	.string "Level Terdalam Tambang■■"
 	.string ""
 @ blob gUnk_080FBFE8 off=0xFBFE8 size=8
 gUnk_080FBFE8::
@@ -1914,7 +1914,7 @@ gUnk_080FC082::
 	.string "Kayoko Isozaki"
 	.string "Suara"
 	.string "Ai Yamashita"
-	.string "Programer"
+	.string "Pemrogram"
 	.string "Kazutoshi Satoda"
 	.string "Kazumasa Hirata"
 	.string "Kouhichi Ohashi"
