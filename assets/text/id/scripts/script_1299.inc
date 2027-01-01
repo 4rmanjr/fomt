@@ -5,7 +5,7 @@ gText_1299_0000::
 gText_1299_0001::
 	.string "Aku tidak percaya ransel\nnya begitu penuh. Ini\nbahkan tidak akan muat!\p"
 gText_1299_0002::
-	.string "Sekarang apa yang harus kulakukan...?\nKenapa dia memakai \nranselnya bahkan saat dia \p\ftidur? Besar! Cocok!\p"
+	.string "Sekarang apa...?\nKenapa dia pakai ransel\nbahkan saat \p\ftidur? Besar! Cocok!\p"
 gText_1299_0003::
 	.string "Hmm...raba...raba....\p"
 gText_1299_0004::
@@ -15,11 +15,11 @@ gText_1299_0005::
 gText_1299_0006::
 	.string "Raba...raba....\p"
 gText_1299_0007::
-	.string "Sial! Aku tidak pernah memikirkan \napa yang harus dilakukan jika ranselnya\npenuh...!\p"
+	.string "Sial! Tak terpikir olehku\napa yang harus kulakukan\nkalau ranselnya penuh...!\p"
 gText_1299_0008::
 	.string "...?? \nSyukurlah dia tidak \nbangun!\p"
 gText_1299_0009::
-	.string "Sialan! Ranselnya \nsudah penuh! \p\fAku juga tidak bisa mengeluarkan apa pun\n...Oh, aku menyerah!!\p"
+	.string "Sialan! Ranselnya\npenuh! \p\fAku juga tak bisa keluarkan\napa pun...Ah, menyerah!!\p"
 gText_1299_0010::
 	.string "...\xFF) tertidur.\nAku tak sabar melihat\nekspresi di wajahnya!\p"
 gText_1299_0011::

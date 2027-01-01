@@ -48,13 +48,13 @@ gText_1001_0021::
 gText_1001_0022::
 	.string "Musim semi adalah musimnya\nPesta Teh, budum. Jika\nkita mengadakan Pesta Teh\psetiap hari, maukah\nkamu datang?\p"
 gText_1001_0023::
-	.string "Saat musim semi tiba, \n Pesta Teh menjadi satu-satunya hal yang \n terpikirkan olehku, kawan!\p"
+	.string "Kalau musim semi tiba, yang\nkupikirkan cuma Pesta Teh,\nkawan!\p"
 gText_1001_0024::
 	.string "Kami mengirimkan undangan\npaty teh ke teman-teman kami.\p"
 gText_1001_0025::
-	.string "Aku bertanggung jawab atas dekorasi\nuntuk Pesta Teh, budum.\p"
+	.string "Aku yang urus dekorasi\nPesta Teh, budum.\p"
 gText_1001_0026::
-	.string "Kalau musim semi sepanjang \ntahun... Kita bisa mengadakan Teh\nPesta sepanjang waktu, kawan!\p"
+	.string "Kalau musim semi sepanjang\ntahun... kita bisa Pesta Teh\nterus, budum!\p"
 gText_1001_0027::
 	.string "Oh, selamat datang, kawan.\p"
 gText_1001_0028::
@@ -68,7 +68,7 @@ gText_1001_0031::
 gText_1001_0032::
 	.string "Aku akan bermain-main\nbekerja kapan saja, kawan!\p"
 gText_1001_0033::
-	.string "Apa yang harus kita mainkan\nhari ini? Aku sangat bersemangat!\p"
+	.string "Main apa kita hari ini?\nAku bersemangat sekali!\p"
 gText_1001_0034::
 	.string "Kamu adalah teman bermain\nfavoritku, budum!\p"
 gText_1001_0035::

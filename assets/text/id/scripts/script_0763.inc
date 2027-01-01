@@ -8,7 +8,7 @@ gText_0763_0001::
 gText_0763_0002::
 	.string "Jika Karen menang, aku\nharus membayar semuanya.\p\fJika aku menang, maka mereka\nmembatalkan hutangnya.\p\fKedengarannya menyenangkan ya?\p"
 gText_0763_0003::
-	.string "Apakah kamu akan menilai kontesnya? \p"
+	.string "Kamu mau jadi juri lomba? \p"
 gText_0763_0004::
 	.string "Kamu pasti bercanda."
 gText_0763_0005::
@@ -20,7 +20,7 @@ gText_0763_0007::
 gText_0763_0008::
 	.string "Ini dia!\p"
 gText_0763_0009::
-	.string "Aku tahu kami bisa mengandalkanmu,\n\xFF!. Terima kasih!\p"
+	.string "Aku tahu bisa diandalkan,\n\xFF!. Terima kasih!\p"
 gText_0763_0010::
 	.string "Ha! Sudah kubilang padamu, aku\nakan menang tangan dowwwn!\p"
 gText_0763_0011::
@@ -28,7 +28,7 @@ gText_0763_0011::
 gText_0763_0012::
 	.string "Maaf menanyakan hal ini, \n\xFF!, tetapi apakah \nkamu akan membawa Duke pulang?\p\fAku rasa dia tak bisa pulang\nsendiri. \p"
 gText_0763_0013::
-	.string "Terima kasih. Kamu seorang teman. \p"
+	.string "Terima kasih, teman. \p"
 gText_0763_0014::
 	.string "Terima kasih....\nAku sudah mendahuluinya...\p"
 gText_0763_0015::
