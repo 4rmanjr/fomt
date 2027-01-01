@@ -12,17 +12,17 @@ gText_0732_0003::
 gText_0732_0004::
 	.string "Dengarkan sekarang...\p"
 gText_0732_0005::
-	.string "Kelas hari ini akan membahas \nCookies. Kalian semua yang \nsuka manisan pasti suka yang ini.\p\fBahannya Telur, \nTepung, Mentega, dan Gula.\p\fKamu juga butuh Rolling Pin\ndan Oven. \p\fRasanya juga lebih enak \njika ditambahkan Madu. \p\fJuga, jika kamu menambahkan Cokelat,\nkamu dapat membuat Cokelat\nKue yang sempurna\p\nuntuk Musim Semi \nFestival Thanksgiving. \p"
+	.string "Kelas hari ini akan membahas \nKue Kering. Kalian semua yang \nsuka manisan pasti suka yang ini.\p\fBahannya Telur, \nTepung, Mentega, dan Gula.\p\fKamu juga butuh Rolling Pin\ndan Oven. \p\fRasanya juga lebih enak \njika ditambahkan Madu. \p\fJuga, jika kamu menambahkan Cokelat,\nkamu dapat membuat Cokelat\nKue yang sempurna\p\nuntuk Festival Syukur Musim Semi. \p"
 gText_0732_0006::
 	.string "Terima kasih, Guru!\p"
 gText_0732_0007::
-	.string "Jangan sebutkan itu. \nSampai waktu berikutnya. \p"
+	.string "Sama-sama. \nSampai jumpa lagi. \p"
 gText_0732_0008::
-	.string "Menurutku Puding adalah mata pelajaran \n yang bagus untuk kelas hari ini. \p\fYang kamu butuhkan hanyalah Telur, Susu, \nGula, dan Oven untuk \nmemasak semuanya. \p\fRasanya lebih enak dengan\nFruit atau Corn Flakes. \nCobalah!\p"
+	.string "Menurutku Puding adalah mata pelajaran \n yang bagus untuk kelas hari ini. \p\fYang kamu butuhkan hanyalah Telur, Susu, \nGula, dan Oven untuk \nmemasak semuanya. \p\fRasanya lebih enak dengan\nBuah atau Corn Flakes. \nCobalah!\p"
 gText_0732_0009::
-	.string "Pelajaran hari ini adalah \nKue Keju. \nMakanan penutup yang cukup canggih \p\n, bukan?\p\fTerbuat dari Keju, \nTelur, dan Susu, serta \nGula sebagai pemanisnya. \p\fKamu memerlukan Panci, Pengocok, \ndan Oven. \p\fAnda juga dapat menambahkan Madu \npada acara-acara khusus. \p"
+	.string "Pelajaran hari ini adalah \nKue Keju. \nMakanan penutup yang cukup canggih \p\n, bukan?\p\fTerbuat dari Keju, \nTelur, dan Susu, serta \nGula sebagai pemanisnya. \p\fKamu memerlukan Panci, Pengocok, \ndan Oven. \p\fkamu juga bisa menambah Madu \npada acara-acara khusus. \p"
 gText_0732_0010::
-	.string "Pelajaran hari ini akan membahas \nApple Pie. \p\fSaya tahu Ellen sangat menyukai \nresep ini. \p\fDia akan senang jika kamu \nmembawakannya beberapa. \p\fBahannya adalah Telur, Tepung, \ndan Mentega. \nKamu memerlukan Pisau, Panci, \p\nA Rolling Pin, dan Oven.\p\fIni tidak mudah, tapi \nsangat lezat. \p"
+	.string "Pelajaran hari ini akan membahas \nApple Pie. \p\fAku tahu Ellen sangat menyukai \nresep ini. \p\fDia akan senang jika kamu \nmembawakannya beberapa. \p\fBahannya adalah Telur, Tepung, \ndan Mentega. \nKamu memerlukan Pisau, Panci, \p\nPenggulung, dan Oven.\p\fIni tidak mudah, tapi \nsangat lezat. \p"
 gText_0732_0011::
 	.string "Aku khawatir lain kali akan menjadi\npelajaran terakhir kita. \p"
 gText_0732_0012::
@@ -36,7 +36,7 @@ gText_0732_0015::
 gText_0732_0016::
 	.string "Pelajaran terakhir kita adalah tentang \nIce Cream. \nSemua orang menyukai Es Krim. \p\fKamu membutuhkan Susu, Telur, \ndan tentu saja Gula. \p\fKamu juga membutuhkan Panci \ndan Pengocok. \p\fSemua anak menyukai ini!\p"
 gText_0732_0017::
-	.string "Itu saja untuk Makanan penutup aku \nKelas. \p"
+	.string "Sekian kelas makanan penutupku. \p"
 gText_0732_0018::
-	.string "Jangan sebutkan itu. Aku \nsenang bisa berbagi\nresep ini. \p"
+	.string "Sama-sama. Aku\nsenang bisa berbagi\nresep ini. \p"
 @ pad hex: 00

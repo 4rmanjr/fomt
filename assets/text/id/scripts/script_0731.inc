@@ -22,13 +22,13 @@ gText_0731_0008::
 gText_0731_0009::
 	.string "Maaf, aku terlalu sibuk."
 gText_0731_0010::
-	.string "Benar-benar? \nSaya akan dengan senang hati mengajari kamu!\p"
+	.string "Benarkah? \nDengan senang hati aku akan mengajarimu!\p"
 gText_0731_0011::
-	.string "Kalau begitu, kamu berdua \nmendengarkan resep Kue sederhana dan \nmudah ini. \p\fBahannya adalah Telur, Tepung, \ndan Mentega. \p\fBumbu adalah Gula, tentu saja \n. \nPertama, campurkan Telur dan \p\nMentega dengan Kocokan, lalu\ntambahkan Tepung dan masukkan semuanya ke dalam\nOven. \p\fTidak terlalu keras, bukan? \nKamu juga bisa menambahkan semua jenis\n buah-buahan agar \p\nlebih enak. Atau, kamu bisa menambahkan \nCokelat untuk menjadikannya \nKue Cokelat!\p"
+	.string "Kalau begitu, kamu berdua \nmendengarkan resep Kue sederhana dan \nmudah ini. \p\fBahannya adalah Telur, Tepung, \ndan Mentega. \p\fBumbunya adalah Gula, tentu saja \n. \nPertama, campurkan Telur dan \p\nMentega dengan Pengocok, lalu\ntambahkan Tepung dan masukkan semuanya ke dalam\nOven. \p\fTidak terlalu sulit, kan? \nKamu juga bisa menambahkan semua jenis\n buah-buahan agar \p\nlebih enak. Atau, kamu bisa menambahkan \nCokelat untuk menjadikannya \nKue Cokelat!\p"
 gText_0731_0012::
 	.string "Bisakah kamu mengajariku \nhal lain?\p"
 gText_0731_0013::
-	.string "Bagaimana kalau ini...\nKembalilah lagi di waktu yang sama\nini dan aku akan mengajarimu \p\nhidangan baru. \p\fIni akan menjadi miniatur sekolah memasak\n!\p"
+	.string "Bagaimana kalau ini...\nKembalilah lagi di waktu yang sama\nini dan aku akan mengajarimu \p\nhidangan baru. \p\fIni akan menjadi sekolah memasak mini!\p"
 gText_0731_0014::
 	.string "Benarkah? Kedengarannya bagus! \p"
 gText_0731_0015::
@@ -38,9 +38,9 @@ gText_0731_0016::
 gText_0731_0017::
 	.string "Aww...Kamu tidak menyenangkan!\nTahukah kamu bahwa wanita \nmencintai pria yang tahu\p\ncara memasak?\p"
 gText_0731_0018::
-	.string "Aku yakin dia sibuk, Manna. \nMenjalankan pertanian sendirian itu sulit \nsemuanya sendirian! \p\fAku akan mengajarimu. \p"
+	.string "Aku yakin dia sibuk, Manna. \nMenjalankan ladang sendirian itu sulit! \p\fAku akan mengajarimu. \p"
 gText_0731_0019::
-	.string "Bagaimana dengan resep untuk a\nCake? Duke menyukai \nKue...\p"
+	.string "Bagaimana dengan resep Kue? Duke menyukai \nKue...\p"
 gText_0731_0020::
 	.string "Oke. Pertama kamu...\p"
 @ pad hex: 0000

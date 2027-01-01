@@ -7,7 +7,7 @@ gText_0733_0001::
 gText_0733_0002::
 	.string "Hmm....\p"
 gText_0733_0003::
-	.string "Mengapa kamu tidak tampak \nsenang dengan hal itu, Gray?\nApakah kamu tidak senang denganku? \p"
+	.string "Mengapa kamu tidak tampak \nsenang dengan hal itu, Gray?\nBukankah kamu senang untukku? \p"
 gText_0733_0004::
 	.string "Bukan seperti itu...\nHanya saja ya...\p"
 gText_0733_0005::
@@ -15,17 +15,17 @@ gText_0733_0005::
 gText_0733_0006::
 	.string "Oke...Aku khawatir tentang \nkesehatan kamu!\p"
 gText_0733_0007::
-	.string "Saat kamu menulis buku\nterakhir, kamu begadang \nsetiap malam mengerjakannya.\p\fKamu sangat lelah sepanjang\nsaat ini aku tidak bisa menahan diri untuk tidak\nkhawatir!\p\fAku tidak ingin menghentikanmu \ndari melakukan apa yang kamu lakukan \ndiinginkan. \p"
+	.string "Saat kamu menulis buku\nterakhir, kamu begadang \nsetiap malam mengerjakannya.\p\fKamu selalu sangat lelah,\naku jadi tak bisa berhenti\nkhawatir!\p\fAku tak ingin menghalangimu\nmelakukan apa yang kamu\ninginkan. \p"
 gText_0733_0008::
 	.string "Terima kasih sudah begitu peduli padaku\n, Gray. \p"
 gText_0733_0009::
-	.string "Tentu saja aku tahu!\p"
+	.string "Tentu saja aku peduli!\p"
 gText_0733_0010::
 	.string "Dalam hal ini, aku berjanji tidak \nbekerja terlalu keras untuk menulis\nyang berikutnya. \p"
 gText_0733_0011::
 	.string "Aku akan mencoba melakukan apa yang aku bisa \nuntuk membantu juga. \p"
 gText_0733_0012::
-	.string "Aku senang aku menikah \nkamu, Gray!\p"
+	.string "Aku senang menikah\ndenganmu, Gray!\p"
 gText_0733_0013::
 	.string "Sekarang kamu membuatku\nmalu...!\p"
 @ pad hex: 00

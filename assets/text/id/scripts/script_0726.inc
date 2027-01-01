@@ -15,7 +15,7 @@ gText_0726_0005::
 gText_0726_0006::
 	.string "Yah, tidak terlalu \nbergengsi...\p"
 gText_0726_0007::
-	.string "Itu tidak benar. \nIni masalah besar. Kami \nsemua sangat bangga. \p"
+	.string "Itu tidak benar. \nIni luar biasa. Kami\nsemua sangat bangga. \p"
 gText_0726_0008::
 	.string "Tepat sekali! Kami semua \nbangga padamu, Ayah.\p"
 gText_0726_0009::
