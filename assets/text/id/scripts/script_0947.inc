@@ -13,7 +13,7 @@ gText_0947_0004::
 gText_0947_0005::
 	.string "Aku hanya melakukan tugasku. \nBagaimana perasaan kakimu? \p"
 gText_0947_0006::
-	.string "Kaki ini sakit, seperti biasa. \p"
+	.string "Sakit, seperti biasa. \p"
 gText_0947_0007::
 	.string ".........\p"
 gText_0947_0008::
@@ -21,7 +21,7 @@ gText_0947_0008::
 gText_0947_0009::
 	.string "Jangan minta maaf, Dokter. \p"
 gText_0947_0010::
-	.string "Kamu melakukan lebih dari cukup\nuntuk kami semua! \p"
+	.string "Kamu sudah berbuat lebih\ndari cukup untuk kami! \p"
 gText_0947_0011::
 	.string "......Terima kasih. \p"
 gText_0947_0012::
@@ -29,4 +29,4 @@ gText_0947_0012::
 gText_0947_0013::
 	.string "Kamu benar. \nHati-hati sekarang. \p"
 gText_0947_0014::
-	.string "Sekali lagi terima kasih, Dokter. \p"
+	.string "Terima kasih lagi, Dokter. \p"

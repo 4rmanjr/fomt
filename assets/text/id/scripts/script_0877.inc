@@ -3,9 +3,9 @@
 gText_0877_0000::
 	.string "Karen dan aku akan \nmenikah, lho.\p\fKami selalu bersama,\njadi menikah tidak akan \nmenjadi banyak perubahan! \p"
 gText_0877_0001::
-	.string "Pernikahan kami hari ini. \nAku berharap dapat bertemu kamu di sana. \p"
+	.string "Pernikahan kami hari ini. \nKuharap bisa bertemu di sana. \p"
 gText_0877_0002::
-	.string "Kamu sekarang dapat mencium pengantin wanita. \p"
+	.string "Silakan cium pengantin. \p"
 gText_0877_0003::
-	.string "Bersulang untuk pengantin baru! \p"
+	.string "Bersulang buat pengantin! \p"
 @ pad hex: 0000

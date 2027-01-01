@@ -7,7 +7,7 @@ gText_0906_0001::
 gText_0906_0002::
 	.string "Hai, Ann...\p"
 gText_0906_0003::
-	.string "Kita belum punya banyak kesempatan \nuntuk ngobrol lho. \p"
+	.string "Kita belum banyak waktu\nuntuk ngobrol, lho. \p"
 gText_0906_0004::
 	.string "...Aku kira.\p"
 gText_0906_0005::
@@ -15,9 +15,9 @@ gText_0906_0005::
 gText_0906_0006::
 	.string "...Aku sebenarnya tidak ingin \nmengatakan...\n...Maaf...\p"
 gText_0906_0007::
-	.string "Tidak...aku minta maaf karena bertanya! \nItu bukan urusanku.\p"
+	.string "Tidak...maaf sudah bertanya! \nItu bukan urusanku.\p"
 gText_0906_0008::
-	.string "Cukup beri tahu aku jika kamu membutuhkan\napa pun, oke? \p\fAku harus kembali bekerja.\p"
+	.string "Bilang saja kalau butuh\napa pun, oke? \p\fAku harus kembali bekerja.\p"
 gText_0906_0009::
 	.string "Oh, um...\p"
 gText_0906_0010::
