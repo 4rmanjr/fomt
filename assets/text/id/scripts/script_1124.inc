@@ -4,19 +4,19 @@
 gText_1124_0000::
 	.string "Apakah kamu membawa makanan, \n\xFF!? \p"
 gText_1124_0001::
-	.string "aku punya."
+	.string "Aku punya."
 gText_1124_0002::
-	.string "aku belum."
+	.string "Aku belum."
 gText_1124_0003::
 	.string "Aku melihat kamu tidak membawa \n apa pun. \p"
 gText_1124_0004::
-	.string "Tempatkan piring kamu bersama dengan \n milik orang lain. \p\fMakanan akan mencobanya\nsemuanya dan mengumumkan pemenangnya.\p\fBisakah kita mulai sekarang?\p"
+	.string "Tempatkan piring kamu bersama dengan \n milik orang lain. \p\fGourmet akan mencoba\nsemuanya dan mengumumkan pemenangnya.\p\fBisakah kita mulai sekarang?\p"
 gText_1124_0005::
 	.string "Ya."
 gText_1124_0006::
 	.string "Tidak."
 gText_1124_0007::
-	.string "Biarkan penjurian dimulai!\nMakanan, ayo!\p"
+	.string "Biarkan penjurian dimulai!\nGourmet, silakan!\p"
 gText_1124_0008::
 	.string "Nah, jika kamu sudah siap \nberi tahu kami. \p"
 gText_1124_0009::

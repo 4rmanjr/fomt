@@ -6,7 +6,7 @@ gText_1128_0000::
 gText_1128_0001::
 	.string "Yang pertama adalah...Doug!\p"
 gText_1128_0002::
-	.string "Kamu telah melakukan pekerjaan yang baik dalam\nmenyisir banyak bahan \nmenjadi satu kesatuan yang utuh. \p\fEnak sekali!\p"
+	.string "Kamu telah melakukan pekerjaan yang baik dalam\nmenggabungkan banyak bahan \nmenjadi satu kesatuan yang utuh. \p\fEnak sekali!\p"
 gText_1128_0003::
 	.string "Tekstur di lidah \nbercampur dengan karamel \nsaus dalam harmoni\p\n yang menggugah selera. \p\fEnak sekali!\p"
 gText_1128_0004::
@@ -28,7 +28,7 @@ gText_1128_0011::
 gText_1128_0012::
 	.string "Enak sekali...\nTelurnya tercampur sempurna dengan\nNasinya. \p"
 gText_1128_0013::
-	.string "Berikutnya adalah Lilia! \p"
+	.string "Berikutnya adalah Lillia! \p"
 gText_1128_0014::
 	.string "Rasa buah dari hidangan\nini benar-benar\nenak! \p"
 gText_1128_0015::
@@ -46,7 +46,7 @@ gText_1128_0020::
 gText_1128_0021::
 	.string "Jumlah \nmanisnya pas, dan teksturnya \n juga enak!\p"
 gText_1128_0022::
-	.string "Apple Jam yang segar menghadirkan\n kehangatan \nRoti segar. Ilahi!\p"
+	.string "Apple Jam yang segar menghadirkan\n kehangatan \nRoti segar. Mantap!\p"
 gText_1128_0023::
 	.string "Sederhana, namun mendalam. \nEnak!\p"
 gText_1128_0024::
@@ -56,7 +56,7 @@ gText_1128_0025::
 gText_1128_0026::
 	.string "Berikutnya adalah Karen!\p"
 gText_1128_0027::
-	.string "Aku pikir...Aku pikir aku akan\nmenyimpan komentar aku di \nhidangan ini...\p"
+	.string "Aku pikir...Aku pikir aku akan\nmenahan komentar tentang\nhidangan ini...\p"
 gText_1128_0028::
 	.string "Apakah ini semacam \nlelucon? \nTidak ada komentar!\p"
 gText_1128_0029::
