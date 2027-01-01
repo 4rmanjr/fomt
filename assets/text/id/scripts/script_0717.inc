@@ -12,17 +12,17 @@ gText_0717_0003::
 gText_0717_0004::
 	.string "Bekerjalah dengan baik, ya!\p"
 gText_0717_0005::
-	.string "Bekerjalah dengan baik, kalian berdua!\p"
+	.string "Kerja bagus, kalian berdua!\p"
 gText_0717_0006::
 	.string "Jangan malas, ya!\p"
 gText_0717_0007::
 	.string "Terima kasih telah membantu. \nAku sudah menyetorkan upahmu.\p"
 gText_0717_0008::
-	.string "Terima kasih atas semua bantuanmu.\nIni jus anggur segar.\p"
+	.string "Terima kasih bantuannya.\nIni jus anggur segar.\p"
 gText_0717_0009::
-	.string "Nantikan untuk mencicipi\nanggur yang dibuat dari\nbuah anggur yang kalian petik! \p"
+	.string "Nantikan anggur yang\ndibuat dari buah yang\nkalian petik! \p"
 gText_0717_0010::
-	.string "Cliff, apa pendapatmu \ntentang bekerja penuh waktu di Aja\nWinery? \p\fPanen sudah selesai, tapi \nPembuatan anggur adalah pekerjaan yang memakan waktu \nsepanjang tahun!\p"
+	.string "Cliff, bagaimana kalau\nkerja penuh waktu di\nAja Winery? \p\fPanen sudah selesai, tapi\npembuatan anggur kerja\nsepanjang tahun!\p"
 gText_0717_0011::
 	.string "Benarkah!?...\nKamu serius?\p"
 gText_0717_0012::
@@ -32,7 +32,7 @@ gText_0717_0013::
 gText_0717_0014::
 	.string "Ini semua berkat kamu, \n\xFF!. \p"
 gText_0717_0015::
-	.string "Aku senang kamu \nbersama kami, Cliff.\p\fSekarang, izinkan aku menunjukkan kepada kamu bagaimana\nbeberapa hal lain \ndilakukan di sekitar sini...\p"
+	.string "Senang kamu bergabung,\nCliff.\p\fSekarang, kuperlihatkan\nbagaimana hal lain\ndikerjakan di sini...\p"
 gText_0717_0016::
 	.string "Aku kira kembali bekerja!\p"
 gText_0717_0017::
@@ -40,5 +40,5 @@ gText_0717_0017::
 gText_0717_0018::
 	.string "Sekarang...Kembali bekerja!\p"
 gText_0717_0019::
-	.string "Senang melihat Cliff \nbegitu senang dengan pekerjaannya. \p"
+	.string "Senang lihat Cliff begitu\nsenang dengan kerjanya. \p"
 @ pad hex: 00
