@@ -3,5 +3,5 @@
 gText_1097_0000::
 	.string "Aku menunggu hari ini \nsepanjang tahun! \p"
 gText_1097_0001::
-	.string "Jadi, kamu berkompetisi? \nSantai saja dan kamu akan \nbaik-baik saja. \p"
+	.string "Jadi, kamu berkompetisi? \nSantai saja, kamu pasti\nbisa. \p"
 @ pad hex: 0000

@@ -8,7 +8,7 @@ gText_1105_0001::
 gText_1105_0002::
 	.string "Tema tahun ini adalah\nRoti! Buatlah \nRoti segar yang enak! \p"
 gText_1105_0003::
-	.string "Tema tahun ini adalah \nMie! Buatlah Mie \ntidak ada yang bisa menolak! \p"
+	.string "Tema tahun ini adalah \nMie! Buat Mie yang \ntak bisa ditolak siapa pun! \p"
 gText_1105_0004::
 	.string "Tema tahun ini adalah \nBeras. Ayo buatkan hidangan nasi yang kreatif\nuntuk kami! \p"
 @ pad hex: 000000
