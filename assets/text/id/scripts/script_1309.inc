@@ -3,9 +3,9 @@
 gText_1309_0000::
 	.string "Baiklah, ayo makan!\p"
 gText_1309_0001::
-	.string "Sepertinya ada \nTambahan Tepung Soba. \p\fKenapa kamu tidak membawa pulang \n, \xFF!?\nKita tidak bisa menyia-nyiakannya!\p"
+	.string "Sepertinya ada \nsisa Tepung Soba. \p\fKenapa kamu tidak membawa pulang \n, \xFF!?\nKita tidak bisa menyia-nyiakannya!\p"
 gText_1309_0002::
-	.string "Sepertinya Rucksack\nmu penuh, \xFF!. \nSayang sekali...\p"
+	.string "Sepertinya ranselmu\npenuh, \xFF!. \nSayang sekali...\p"
 gText_1309_0003::
 	.string "Itu bagus!\nSayang sekali aku tidak bisa membawa\npulang bersamaku...\p"
 gText_1309_0004::

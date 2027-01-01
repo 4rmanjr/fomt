@@ -13,5 +13,5 @@ gText_1304_0004::
 gText_1304_0005::
 	.string "Yang aku katakan hanyalah \nmungkin kamu lupa!\p"
 gText_1304_0006::
-	.string "Menghabiskan Malam Berbintang\nFestival bersama keluarga \n Karen sungguh menyenangkan. \p"
+	.string "Menghabiskan Festival Malam Berbintang bersama keluarga \n Karen sungguh menyenangkan. \p"
 @ pad hex: 000000

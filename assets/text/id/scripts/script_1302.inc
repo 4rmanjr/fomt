@@ -3,9 +3,9 @@
 gText_1302_0000::
 	.string "Terima kasih sudah datang. \nKami baru saja memulai \npesta. \p"
 gText_1302_0001::
-	.string "Kamu bisa datang kapan saja,\nKamu tahu. Kamu bahkan harus \nberpikir untuk menikahi Ann...\p"
+	.string "Kamu bisa datang kapan saja,\nlho. Kamu bahkan harus \nberpikir untuk menikahi Ann...\p"
 gText_1302_0002::
 	.string "Ayah! Jika kamu terus berbicara \nseperti itu, dia tidak akan pernah \ningin datang lagi!\p"
 gText_1302_0003::
-	.string "Menghabiskan Malam Berbintang \nFestival bersama keluarga Ann\npasti menyenangkan.\p"
+	.string "Menghabiskan Festival Malam Berbintang bersama keluarga Ann\npasti menyenangkan.\p"
 @ pad hex: 000000

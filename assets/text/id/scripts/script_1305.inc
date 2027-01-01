@@ -7,9 +7,9 @@ gText_1305_0001::
 gText_1305_0002::
 	.string "Mary mengundangmu, ya?\nKuharap kamu menikmatinya.\p\fApakah kamu ingin mendengar tentang\ntanaman yang aku teliti?\p"
 gText_1305_0003::
-	.string "Ayah! Jangan bosan \n\xFF!!\p"
+	.string "Ayah! Jangan membosankan \n\xFF!!\p"
 gText_1305_0004::
-	.string "Kalau begitu, aku ingin \nmendengar tentang peternakan ini!\p"
+	.string "Kalau begitu, aku ingin \nmendengar tentang pertanian ini!\p"
 gText_1305_0005::
-	.string "Menghabiskan Malam Berbintang \nFestival bersama keluarga Mary\ntentunya menyenangkan! \p"
+	.string "Menghabiskan Festival Malam Berbintang bersama keluarga Mary\ntentunya menyenangkan! \p"
 @ pad hex: 00
