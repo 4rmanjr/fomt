@@ -11,11 +11,11 @@ gText_0915_0003::
 gText_0915_0004::
 	.string "Maaf mengganggumu, Duke. \p"
 gText_0915_0005::
-	.string "Apa tugasmu?\p"
+	.string "Ada perlu apa?\p"
 gText_0915_0006::
 	.string "Aku lupa makan siangku, jadi Ann \n membawakannya untukku. \p"
 gText_0915_0007::
-	.string "Kamu baik sekali, Ann. \nKalian berdua hampir seperti \npasangan tua yang sudah menikah! \p"
+	.string "Kamu baik sekali, Ann. \nKalian berdua hampir seperti \npasangan suami istri! \p"
 gText_0915_0008::
 	.string "..........\p"
 gText_0915_0009::
