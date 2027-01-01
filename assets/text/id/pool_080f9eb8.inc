@@ -1121,11 +1121,7 @@ gUnk_080FB53C::
 	.string ""
 @ blob gUnk_080FB544 off=0xFB544 size=52
 gUnk_080FB544::
-	.string "\fKamu diam sekali sampai\nkupikir kamu mati!\p"
-	.string ""
-	.string ""
-	.string ""
-	.string ""
+	.string "\fKamu diam saja sampai\nkupikir kamu sudah mati!\p"
 	.string ""
 	.string ""
 @ blob gUnk_080FB578 off=0xFB578 size=92
