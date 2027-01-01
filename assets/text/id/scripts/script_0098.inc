@@ -5,5 +5,5 @@ gText_0098_0000::
 gText_0098_0001::
 	.string "Di dalam tangki air terdapat\nPermata Kebenaran.\p"
 gText_0098_0002::
-	.string "Di dalam tangki air ada\nPermata Kebenaran.\p\f...Tapi, tanganmu penuh,\njadi kamu tidak bisa memegangnya.\p"
+	.string "Di dalam tangki air ada\nPermata Kebenaran.\p\f...Tapi, tanganmu penuh,\njadi tak bisa kaupegang.\p"
 @ pad hex: 00

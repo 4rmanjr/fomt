@@ -5,5 +5,5 @@ gText_0087_0000::
 gText_0087_0001::
 	.string "...Tapi tanganmu\nsudah penuh, jadi kamu \ntidak bisa memegangnya.\p"
 gText_0087_0002::
-	.string "Tidak ada apa pun di sini sekarang.\n\p"
+	.string "Tidak ada apa-apa di sini.\n\p"
 @ pad hex: 00

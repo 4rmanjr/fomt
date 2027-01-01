@@ -5,4 +5,4 @@ gText_0155_0000::
 gText_0155_0001::
 	.string "Ada Permata Kebenaran di rumah\n\xFF#.\p"
 gText_0155_0002::
-	.string "Ada Permata Kebenaran di rumah\n\xFF#.\p\f...Tetapi kamu tidak dapat memegangnya,\nkarena tanganmu penuh.\n"
+	.string "Ada Permata Kebenaran di\nrumah \xFF#.\p\f...Tapi kamu tak bisa\nmemegangnya, tanganmu penuh.\n"
