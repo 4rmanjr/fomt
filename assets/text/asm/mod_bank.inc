@@ -845,7 +845,7 @@ gScript0281:
 	.incbin "build-mod/assets/script_0281.bin"
 	.global gScript0282
 gScript0282:
-	.incbin "build-mod/assets/script_0282.bin"
+	.incbin "baserom.gba", 0x2D534C, 0x44
 	.global gScript0283
 gScript0283:
 	.incbin "baserom.gba", 0x2D5390, 0x44
@@ -1052,7 +1052,7 @@ gScript0350:
 	.incbin "baserom.gba", 0x2DD0B0, 0xB04
 	.global gScript0351
 gScript0351:
-	.incbin "build-mod/assets/script_0351.bin"
+	.incbin "baserom.gba", 0x2DDBB4, 0x210
 	.global gScript0352
 gScript0352:
 	.incbin "build-mod/assets/script_0352.bin"
@@ -1064,7 +1064,7 @@ gScript0354:
 	.incbin "baserom.gba", 0x2DDE5C, 0x3B4
 	.global gScript0355
 gScript0355:
-	.incbin "build-mod/assets/script_0355.bin"
+	.incbin "baserom.gba", 0x2DE210, 0x44
 	.global gScript0356
 gScript0356:
 	.incbin "baserom.gba", 0x2DE254, 0xAAC
@@ -1163,7 +1163,7 @@ gScript0387:
 	.incbin "baserom.gba", 0x2EB71C, 0x50
 	.global gScript0388
 gScript0388:
-	.incbin "build-mod/assets/script_0388.bin"
+	.incbin "baserom.gba", 0x2EB76C, 0x44
 	.global gScript0389
 gScript0389:
 	.incbin "build-mod/assets/script_0389.bin"
@@ -1193,7 +1193,7 @@ gScript0397:
 	.incbin "baserom.gba", 0x2EBBFC, 0x44
 	.global gScript0398
 gScript0398:
-	.incbin "build-mod/assets/script_0398.bin"
+	.incbin "baserom.gba", 0x2EBC40, 0x44
 	.global gScript0399
 gScript0399:
 	.incbin "build-mod/assets/script_0399.bin"
@@ -1205,7 +1205,7 @@ gScript0401:
 	.incbin "build-mod/assets/script_0401.bin"
 	.global gScript0402
 gScript0402:
-	.incbin "build-mod/assets/script_0402.bin"
+	.incbin "baserom.gba", 0x2EBDD8, 0x4C
 	.global gScript0403
 gScript0403:
 	.incbin "baserom.gba", 0x2EBE24, 0xD9C
@@ -1316,7 +1316,7 @@ gScript0438:
 	.incbin "baserom.gba", 0x2F3580, 0x50
 	.global gScript0439
 gScript0439:
-	.incbin "build-mod/assets/script_0439.bin"
+	.incbin "baserom.gba", 0x2F35D0, 0x44
 	.global gScript0440
 gScript0440:
 	.incbin "build-mod/assets/script_0440.bin"
@@ -1553,7 +1553,7 @@ gScript0517:
 	.incbin "baserom.gba", 0x329D24, 0x44
 	.global gScript0518
 gScript0518:
-	.incbin "build-mod/assets/script_0518.bin"
+	.incbin "baserom.gba", 0x329D68, 0x44
 	.global gScript0519
 gScript0519:
 	.incbin "build-mod/assets/script_0519.bin"
@@ -1616,7 +1616,7 @@ gScript0538:
 	.incbin "build-mod/assets/script_0538.bin"
 	.global gScript0539
 gScript0539:
-	.incbin "build-mod/assets/script_0539.bin"
+	.incbin "baserom.gba", 0x32E008, 0x44
 	.global gScript0540
 gScript0540:
 	.incbin "baserom.gba", 0x32E04C, 0x4A0
@@ -1646,7 +1646,7 @@ gScript0548:
 	.incbin "baserom.gba", 0x32E864, 0x48
 	.global gScript0549
 gScript0549:
-	.incbin "build-mod/assets/script_0549.bin"
+	.incbin "baserom.gba", 0x32E8AC, 0x44
 	.global gScript0550
 gScript0550:
 	.incbin "build-mod/assets/script_0550.bin"
@@ -1673,7 +1673,7 @@ gScript0557:
 	.incbin "baserom.gba", 0x32ECFC, 0x44
 	.global gScript0558
 gScript0558:
-	.incbin "build-mod/assets/script_0558.bin"
+	.incbin "baserom.gba", 0x32ED40, 0x44
 	.global gScript0559
 gScript0559:
 	.incbin "build-mod/assets/script_0559.bin"
@@ -1700,7 +1700,7 @@ gScript0566:
 	.incbin "baserom.gba", 0x32F25C, 0x44
 	.global gScript0567
 gScript0567:
-	.incbin "build-mod/assets/script_0567.bin"
+	.incbin "baserom.gba", 0x32F2A0, 0x44
 	.global gScript0568
 gScript0568:
 	.incbin "build-mod/assets/script_0568.bin"

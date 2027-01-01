@@ -4,28 +4,28 @@
 gText_0403_0000::
 	.string "Hei, \xFF!!\nJangan gunakan Golden Lumber\ndi peternakanmu!\p"
 gText_0403_0001::
-	.string "Festival Tahun Baru\nHari pertama Musim Semi, pukul 18.00\nDi Rose Square\p\fAyo, ayo semuanya!\n Walikota\n\p"
+	.string "☆Festival Tahun Baru\nHari pertama Musim Semi, pukul 18.00\nDi Rose Square\p\fAyo, ayo semuanya!\n Walikota\n\p"
 gText_0403_0002::
-	.string "Pacuan Kuda Musim Semi\nHari ke-18 Musim Semi, pukul 10.00\nDi Rose Square\p\fAyo, semuanya!\n Walikota\n\p"
+	.string "☆Pacuan Kuda Musim Semi\nHari ke-18 Musim Semi, pukul 10.00\nDi Rose Square\p\fAyo, semuanya!\n Walikota\n\p"
 gText_0403_0003::
-	.string "Festival Memasak\nHari ke-22 Musim Semi, pukul 10.00\nDi Rose Square\p\f Meriahkan suasana!\n Walikota\n\p"
+	.string "☆Festival Memasak\nHari ke-22 Musim Semi, pukul 10.00\nDi Rose Square\p\f Meriahkan suasana!\n Walikota\n\p"
 gText_0403_0004::
 	.string "Festival Renang\nHari pertama Musim Panas, pukul 10.00\nDi Pantai Mineral\p\fBawa Anjing ke Frisbee\nTurnamen!          Walikota\n\p"
 gText_0403_0005::
-	.string "Festival Ayam\nHari ke-7 Musim Panas, pukul 10.00\nDi Rose Square\p\fBawakan Ayam terkuatmu\n!           Walikota\n\p"
+	.string "☆Festival Ayam\nHari ke-7 Musim Panas, pukul 10.00\nDi Rose Square\p\fBawakan Ayam terkuatmu\n!           Walikota\n\p"
 gText_0403_0006::
-	.string "Festival Sapi\nHari ke-20 Musim Panas, pukul 10.00\nDi Rose Square\p\fBawakan Sapi terbaik kamu!\n Walikota\n\p"
+	.string "☆Festival Sapi\nHari ke-20 Musim Panas, pukul 10.00\nDi Rose Square\p\fBawakan Sapi terbaik kamu!\n Walikota\n\p"
 gText_0403_0007::
-	.string "Festival Kembang Api\nHari ke-24 Musim Panas, pukul 18.00\nPantai Mineral\p\fAyo rayakan akhir\nMusim Panas!              Walikota\n\p"
+	.string "☆Festival Kembang Api\nHari ke-24 Musim Panas, pukul 18.00\nPantai Mineral\p\fAyo rayakan akhir\nMusim Panas!              Walikota\n\p"
 gText_0403_0008::
-	.string "Festival Musik\nhari ke-3 Musim Gugur, pukul 18.00\nDi Gereja\p\fAyo rayakan Musim Gugur\nEquinox!             Walikota\n\p"
+	.string "☆Festival Musik\nhari ke-3 Musim Gugur, pukul 18.00\nDi Gereja\p\fAyo rayakan Musim Gugur\nEquinox!             Walikota\n\p"
 gText_0403_0009::
-	.string "Harvest Festival\nHari ke-9 Musim Gugur, pukul 10.00\nDi Rose Square\p\fAyo ambil bagian bersama!\n Walikota\n\p"
+	.string "☆Harvest Festival\nHari ke-9 Musim Gugur, pukul 10.00\nDi Rose Square\p\fAyo ambil bagian bersama!\n Walikota\n\p"
 gText_0403_0010::
-	.string "Pacuan Kuda Musim Gugur\nHari ke-18 Musim Gugur, pukul 10.00\nDi Rose Square\p\fAyo, semuanya!\n Walikota\n\p"
+	.string "☆Pacuan Kuda Musim Gugur\nHari ke-18 Musim Gugur, pukul 10.00\nDi Rose Square\p\fAyo, semuanya!\n Walikota\n\p"
 gText_0403_0011::
-	.string "Festival Domba\nHari ke-21 Musim Gugur, pukul 10.00\nDi Peternakan Yodel\p\fBawakan Wol yang Dicelup\nDomba!               Walikota\n\p"
+	.string "☆Festival Domba\nHari ke-21 Musim Gugur, pukul 10.00\nDi Peternakan Yodel\p\fBawakan Domba yang Berbulu Wol!               Walikota\n\p"
 gText_0403_0012::
-	.string "Festival Akhir Tahun dan\nMie Akhir Tahun\p\fAyo rayakan akhir\ntahun lama dan \nawal tahun baru!\p\fFestival Akhir Tahun\nhari ke-30 Musim Dingin,\nTengah malam, pukul Bukit Ibu\nPuncak.\p\fMie Akhir Tahun\nHari ke-30 Musim Dingin, pukul 18.00\nDi Rose Square\p\fSemua orang datang merayakannya!\n Walikota\n\p"
+	.string "☆Festival Akhir Tahun dan\nMie Akhir Tahun\p\fAyo rayakan akhir\ntahun lama dan \nawal tahun baru!\p\fFestival Akhir Tahun\nhari ke-30 Musim Dingin,\nTengah malam, pukul Bukit Ibu\nPuncak.\p\fMie Akhir Tahun\nHari ke-30 Musim Dingin, pukul 18.00\nDi Rose Square\p\fSemua orang datang merayakannya!\n Walikota\n\p"
 gText_0403_0013::
-	.string "Festival Akhir Tahun,\nMie Akhir Tahun, dan \nFestival Tahun Baru\p\fAyo rayakan akhir\ntahun lama dan \nawal tahun baru!\p\fFestival Akhir Tahun\nhari ke-30 Musim Dingin,\nTengah Malam, di Bukit Ibu\nPuncak.\p\fMie Akhir Tahun\nHari ke-30 Musim Dingin, pukul 18.00\nDi Rose Square\p\fFestival Tahun Baru\nhari pertama Musim semi, 18.00\nDi Rose Square\p\fSemua orang datang merayakannya!\n Walikota\n\p"
+	.string "☆Festival Akhir Tahun,\nMie Akhir Tahun, dan \nFestival Tahun Baru\p\fAyo rayakan akhir\ntahun lama dan \nawal tahun baru!\p\fFestival Akhir Tahun\nhari ke-30 Musim Dingin,\nTengah malam, di Puncak\nBukit Ibu.\p\fMie Akhir Tahun\nHari ke-30 Musim Dingin, pukul 18.00\nDi Rose Square\p\fFestival Tahun Baru\nhari pertama Musim semi, 18.00\nDi Rose Square\p\fSemua orang datang merayakannya!\n Walikota\n\p"

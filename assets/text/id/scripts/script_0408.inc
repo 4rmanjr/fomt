@@ -1,5 +1,5 @@
 @ rom: (script 408) size 0x52 sha256:7b04a6aa3b8768b3283c7ea38f3190219b17d6b054ab9b819c90dbc56ae6a256
 @ CODE hex: 14000000211f000000230021230000002120000000200000
 gText_0408_0000::
-	.string "Lampu jalan persegi\p"
+	.string "Lampu jalan Alun-Alun\p"
 @ pad hex: 0000

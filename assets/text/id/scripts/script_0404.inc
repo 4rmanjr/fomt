@@ -22,7 +22,7 @@ gText_0404_0008::
 gText_0404_0009::
 	.string "Jadi kamu belum siap\n ya?\p"
 gText_0404_0010::
-	.string "Baiklah. Tekan PILIH PADA \nLayar Taruhan untuk melihat\ndeskripsi cara \p\nmelakukannya. \p"
+	.string "Baiklah. Tekan SELECT di \nLayar Taruhan untuk melihat\ndeskripsi cara \p\nmelakukannya. \p"
 gText_0404_0011::
 	.string "Jadi kamu akan menukarkan\nmedalimu ya?\p"
 gText_0404_0012::
@@ -40,6 +40,6 @@ gText_0404_0017::
 gText_0404_0018::
 	.string "Bagus. Mari kita mulai,\nlalu!\p"
 gText_0404_0019::
-	.string "Kalau begitu, beri tahu aku jika \nAnda sudah siap.\p"
+	.string "Kalau begitu, beri tahu aku jika \nkamu sudah siap.\p"
 gText_0404_0020::
 	.string "Meja\p"

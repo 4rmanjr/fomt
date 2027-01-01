@@ -12,7 +12,7 @@ gText_0406_0003::
 gText_0406_0004::
 	.string "Baiklah, mari kita mulai.\n\n\p"
 gText_0406_0005::
-	.string "Baiklah, beri tahu aku jika\nAnda sudah siap.\n\p"
+	.string "Baiklah, beri tahu aku jika\nkamu sudah siap.\n\p"
 gText_0406_0006::
 	.string "Bagaimana kalau kita mulai\nperayaan tahun baru?\p"
 gText_0406_0007::
