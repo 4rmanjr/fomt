@@ -3,7 +3,7 @@
 gText_0926_0000::
 	.string "Apakah ada sesuatu yang kamu butuhkan?\p"
 gText_0926_0001::
-	.string "Kamu meningkatkan alat\nuntuk aku. Jauh lebih mudah \nuntuk digunakan sekarang. Aku ingin \p\f mengucapkan terima kasih. \p"
+	.string "Kamu meningkatkan alat untukku. Jauh lebih mudah \nuntuk digunakan sekarang. Aku ingin \p\f mengucapkan terima kasih. \p"
 gText_0926_0002::
 	.string "Aku tidak tahu itu sangat penting \n...Aku senang kami \ndapat membantu! \p\fDatang lagi kalau butuh \napa lagi ya? \p"
 gText_0926_0003::
@@ -31,7 +31,7 @@ gText_0926_0013::
 gText_0926_0014::
 	.string "...Te-Terima kasih. \p"
 gText_0926_0015::
-	.string "Jangan sebutkan itu. \p"
+	.string "Sama-sama. \p"
 gText_0926_0016::
 	.string "Baiklah...Aku akan kembali ke \nPerpustakaan sekarang. Datanglah \n kapan saja! \p"
 gText_0926_0017::
@@ -39,5 +39,5 @@ gText_0926_0017::
 gText_0926_0018::
 	.string "Sampai jumpa di sana! \p"
 gText_0926_0019::
-	.string "Sampai jumpa sekarang! \p"
+	.string "Sampai jumpa! \p"
 @ pad hex: 0000

@@ -19,6 +19,6 @@ gText_0929_0007::
 gText_0929_0008::
 	.string "Jika kamu benar-benar ingin aku \nmembacanya, aku akan dengan senang hati melakukannya!\p"
 gText_0929_0009::
-	.string "Hebat! Aku akan membawakannya \nkepada kamu nanti. \p"
+	.string "Hebat! Aku akan membawakannya\nuntukmu nanti. \p"
 gText_0929_0010::
 	.string "Oke. \p"

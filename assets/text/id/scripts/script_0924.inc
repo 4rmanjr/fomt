@@ -5,5 +5,5 @@ gText_0924_0000::
 gText_0924_0001::
 	.string "Tetap saja, Cliff sudah seperti \nanakku sendiri, jadi itu berarti \nAnn akan menjadi seperti \nputri kita! \p"
 gText_0924_0002::
-	.string "Tetap saja...Kuharap Aja segera pulang \nkembali...\nKupikir dia akan pulang-\nsakit dan kembali lebih cepat.\p"
+	.string "Tetap saja...Kuharap Aja segera pulang \nkembali...\nKupikir dia akan rindu rumah\ndan segera kembali.\p"
 @ pad hex: 000000
