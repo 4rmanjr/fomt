@@ -8,7 +8,7 @@ gText_0786_0001::
 gText_0786_0002::
 	.string "Jangan coba-coba menghentikanku, Ann!\p"
 gText_0786_0003::
-	.string "\xFF!! Tolong \nhentikan pertarungan ini untukku!\p"
+	.string "\xFF!! Tolong \nhentikan perkelahian ini untukku!\p"
 gText_0786_0004::
 	.string "Hentikan pertarungan."
 gText_0786_0005::
@@ -28,7 +28,7 @@ gText_0786_0011::
 gText_0786_0012::
 	.string "Sekarang kenapa aku begitu marah...?\p"
 gText_0786_0013::
-	.string "Aku tidak percaya kalian berdua \norang tua bahkan tidak dapat mengingat\napa yang kalian perebutkan!\p"
+	.string "Aku tidak percaya kalian berdua \norang tua sampai tidak dapat mengingat\napa yang kalian perebutkan!\p"
 gText_0786_0014::
 	.string "Maaf, \xFF!. \nKami tidak akan bertengkar lagi. \p"
 gText_0786_0015::

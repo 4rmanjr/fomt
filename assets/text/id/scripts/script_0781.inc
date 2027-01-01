@@ -5,11 +5,11 @@ gText_0781_0000::
 gText_0781_0001::
 	.string "Selamat datang. Hari yang cukup bersalju\n, bukan?\p"
 gText_0781_0002::
-	.string "Apa? Tebing!?\p"
+	.string "Apa? Cliff!?\p"
 gText_0781_0003::
 	.string "Ayah! Ayo cepat! \nIni tentang Tebing!!\p"
 gText_0781_0004::
-	.string "Syukurlah kamu\n terjadi ketika kamu melakukannya, \n\xFF!. \p"
+	.string "Syukurlah kamu kebetulan lewat\nsaat itu, \n\xFF!. \p"
 gText_0781_0005::
 	.string "Syukurlah dia \naman! Apa yang dia lakukan \ndi sana? \p"
 gText_0781_0006::

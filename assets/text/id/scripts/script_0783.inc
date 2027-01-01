@@ -13,7 +13,7 @@ gText_0783_0004::
 gText_0783_0005::
 	.string "...Sampai jumpa.\nSudah waktunya aku pergi. \p"
 gText_0783_0006::
-	.string "Semoga berhasil!\p"
+	.string "Semoga sukses!\p"
 gText_0783_0007::
 	.string "Sekali lagi terima kasih untuk \nsemuanya. \p"
 gText_0783_0008::
