@@ -3,4 +3,4 @@
 gText_0939_0000::
 	.string "Aku belum pernah bertemu orang seperti \nGray sebelumnya. Dia sangat blak-blakan \ndan jujur, tapi dalam cara yang baik\p\n... \p"
 gText_0939_0001::
-	.string "Di dalam hatinya dia sangat lembut, \n. \p\fAku sangat senang ketika dia \nmelamarku! \p"
+	.string "Di dalam hatinya dia sangat lembut. \p\fAku sangat senang ketika dia \nmelamarku! \p"

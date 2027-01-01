@@ -13,9 +13,9 @@ gText_0933_0004::
 gText_0933_0005::
 	.string "...?\nAda apa?\p"
 gText_0933_0006::
-	.string "Aku baru saja berpikir bahwa \nAku berhutang segalanya padamu. \p"
+	.string "Aku baru saja berpikir bahwa \naku berutang segalanya padamu. \p"
 gText_0933_0007::
-	.string "aku? Tapi aku belum \nmelakukan apa pun! \p"
+	.string "Aku? Tapi aku belum \nmelakukan apa pun! \p"
 gText_0933_0008::
 	.string "Berbicara denganmu di puncak\ngunung membuatku\nmenyadari apa yang salah \p\ndenganku.\p"
 gText_0933_0009::
