@@ -2,25 +2,25 @@
 @ CODE hex: f8010000230021140000002302121b16000000230018180000002301231c21140000002302121b2e0000002300183000000023010c1bf601000023012176000000211f000000231c212c00000023002145010000011613000000001b9e000000130000000022204e121a710000002300187300000023011b8b000000231f212f0000002300212100000018990000002320212f0000002301212100000018ea0100002321212f00000023022121000000224d02213d00000018e50100002320212f00000023032121000000224d02224d02213d000000230107213e00000018ea010000231f212f00000023042121000000224d02224d02213d000000230107213e00000018ea010000231f212f00000023052121000000224d02224d02213d000000230107213e00000018ea0100002322212f00000023062121000000224d02224d02213d000000230107213e00000018ea0100002320212f00000023072121000000224d02224d02213d000000230107213e00000018ea010000231f212f00000023082121000000224d02224d02213d000000230107213e00000018ea010000231f212f00000023092121000000224d02224d02213d000000230107213e00000018ea010000231f212f000000230a2121000000224d022300213e00000018ea01000018ea01000024000000002120000000230021760000002000
 @ JUMP hex: 010000000400000008000000ffffffff00000000b900000001000000df0000000200000005010000030000002b01000004000000510100000500000077010000060000009d01000007000000c3010000
 gText_0987_0000::
-	.string "Aku akan menerima kiriman hari ini!\p"
+	.string "Aku terima kiriman hari ini!\p"
 gText_0987_0001::
-	.string "Kamu mengirim banyak barang hari ini!\nTeruskan kerja bagus!\p"
+	.string "Kamu kirim banyak barang hari\nini! Kerja bagus terus!\p"
 gText_0987_0002::
 	.string "Apa? Kamu tidak punya apa-apa\nuntuk dikirimkan hari ini?\p"
 gText_0987_0003::
-	.string "Mengapa kamu tidak memelihara ayam?\nJika kamu memberi mereka makan setiap hari,\nmereka akan bertelur.\p"
+	.string "Kenapa tak pelihara ayam?\nKalau diberi makan tiap hari,\nmereka akan bertelur.\p"
 gText_0987_0004::
-	.string "Mengapa kamu tidak memelihara sapi?\nJika kamu merawatnya dengan baik\nmereka akan tumbuh besar dan\p\nmenghasilkan susu.\p"
+	.string "Kenapa tak pelihara sapi?\nKalau dirawat baik, mereka\nakan tumbuh dan \p\nmenghasilkan susu.\p"
 gText_0987_0005::
-	.string "Mengapa kamu tidak memelihara domba?\nJika kamu merawatnya dengan baik\nmereka, mereka akan tumbuh dan\p\nmemberimu wol.\p"
+	.string "Kenapa tak pelihara domba?\nKalau dirawat baik, mereka\nakan tumbuh dan \p\nmemberi wol.\p"
 gText_0987_0006::
 	.string "Ada beberapa bijih dari\ntambang yang bisa kamu jual.\nMengapa kamu tidak menggali\p\nbeberapa?\p"
 gText_0987_0007::
-	.string "Kamu bisa sampai ke danau tambang\ndi musim dingin. Aku dengar\nada permata di dalamnya.\p\nAyo gali.\p"
+	.string "Kamu bisa ke tambang danau\ndi musim dingin. Katanya\nada permata di sana.\p\nAyo gali.\p"
 gText_0987_0008::
-	.string "Kamu bisa menjual beberapa item dari\npegunungan dan hutan.\nCarilah mereka.\p"
+	.string "Kamu bisa menjual barang dari\npegunungan dan hutan.\nCarilah.\p"
 gText_0987_0009::
-	.string "Mengapa kamu tidak menanam beberapa\ntanaman? Benih ada di\nsupermarket.\p"
+	.string "Kenapa tak menanam?\nBenih ada di\nsupermarket.\p"
 gText_0987_0010::
-	.string "Apakah kamu memancing? Menjual ikan\nakan menghasilkan uang.\p"
+	.string "Kamu memancing? Menjual ikan\nbisa dapat uang.\p"
 @ pad hex: 00

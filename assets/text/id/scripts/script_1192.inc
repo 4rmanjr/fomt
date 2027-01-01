@@ -3,23 +3,23 @@
 gText_1192_0000::
 	.string "Aku suka kembang api. \nMereka cantik sekali, tapi\ncepat menghilang. \p\fWarnanya cantik sekali, \njuga. Ini seperti sihir. \p"
 gText_1192_0001::
-	.string "Bukankah finalnya megah? \nTidak ada yang bisa mengalihkan \nmata mereka dari hal itu. \p"
+	.string "Finalnya megah, kan? \nTak ada yang bisa mengalihkan\npandangan dari situ. \p"
 gText_1192_0002::
 	.string "Aku suka menonton kembang api\ndari Mineral Beach. \p"
 gText_1192_0003::
-	.string "Aku penasaran bagaimana mereka membuat \nsemua warna dan bentuk itu! \p"
+	.string "Bagaimana mereka membuat\nsemua warna dan bentuk itu!\p"
 gText_1192_0004::
-	.string "Sayang sekali semuanya sudah berakhir!\p"
+	.string "Sayang sekali sudah berakhir!\p"
 gText_1192_0005::
-	.string "Di kota tempat aku dulu tinggal, \nmereka mengadakan kembang api sepanjang \nwaktu. \p\fEntah kenapa mereka terlihat paling \ncantik di sini sekali dalam \ntahun. \p"
+	.string "Di kota lamaku, kembang api\ndiadakan sepanjang waktu. \p\fEntah kenapa di sini terasa\npaling cantik sekali setahun. \p"
 gText_1192_0006::
-	.string "Aku tidak sabar menunggu hingga \ntahun depan! \p"
+	.string "Tak sabar menunggu\ntahun depan! \p"
 gText_1192_0007::
-	.string "Aku dulu takut dengan \nkembang api ketika aku masih kecil.\p\fSekarang menurutku kembang api itu cantik,\ntapi sepertinya \nakan jatuh ke \p\ndi atasku!\p"
+	.string "Dulu aku takut kembang api\nwaktu masih kecil.\p\fSekarang kulihat indah, tapi\nsepertinya \nakan jatuh \p\nke atasku!\p"
 gText_1192_0008::
-	.string "Itu menyenangkan! \nSekarang aku bisa kembali bekerja \nbesok semuanya segar! \p"
+	.string "Itu menyenangkan! \nSekarang aku bisa kerja lagi\nbesok dengan segar! \p"
 gText_1192_0009::
-	.string "Hanya setahun sekali \nlangit menjadi begitu cerah dan \nkeras...\p\fAku selalu bertanya-tanya apa yang menurut \nikan sedang terjadi!\p"
+	.string "Setahun sekali langit jadi\nbegitu cerah dan ramai...\p\fAku penasaran apa kata\nikan tentang ini!\p"
 gText_1192_0010::
-	.string "Leherku sakit karena \nterlalu sering melihat ke atas! \nWaktunya pulang. \p"
+	.string "Leherku sakit karena\nmendongak terus! \nWaktunya pulang. \p"
 @ pad hex: 0000

@@ -20,19 +20,19 @@ gText_0737_0007::
 gText_0737_0008::
 	.string "Berhenti"
 gText_0737_0009::
-	.string "Apakah kamu yakin? Kamu tidak perlu\nsegan padaku. \p\fNah, jika ingin mendengar lebih lanjut \nnanti, kamu cukup menekan \nSTART kapan saja. Mengerti? \p"
+	.string "Kamu yakin? Tak perlu\nsegan padaku. \p\fKalau mau dengar lebih lanjut,\ntekan START kapan saja.\nMengerti? \p"
 gText_0737_0010::
 	.string "Ini adalah peternakanmu, dan kamu bisa \nmelakukan apapun yang kamu suka. \p\fTetapi, tujuan pertama kamu seharusnya\nadalah menghasilkan uang untuk\nhidup. \p\fMisalnya, kamu bisa \nmengumpulkan berbagai barang di \ngunung untuk dijual. \p"
 gText_0737_0011::
 	.string "Setelah kamu memahami \npertanian, cobalah menjelajahi \nkota. \p\fBelok kanan di jalan \n di luar peternakanmu, \ndan kamu akan melihat Peternakan Yodel\p\ndan Peternakan Unggas.\p\fCoba tanyakan di sana. \p"
 gText_0737_0012::
-	.string "Oh ya, aku meninggalkan \nPedometer lamaku di Kotak Alat \ndi peternakanmu. \p\fSelalu berguna untuk mengetahui\nseberapa jauh kamu telah berjalan, \nbukankah begitu? \p"
+	.string "Oh ya, kutinggalkan\nPedometer lamaku di Kotak\nAlat di peternakanmu. \p\fBerguna untuk tahu berapa\njauh kamu berjalan, kan? \p"
 gText_0737_0013::
 	.string "Sampai jumpa lagi!\p"
 gText_0737_0014::
-	.string "Namanya Zack. Aku mengenakan \nbiaya pengiriman untuk \nKota Mineral. \p\fIzinkan aku menunjukkan cara kamu\nmengirimkan barang untuk dijual.\p"
+	.string "Namaku Zack. Aku yang\nmengurus pengiriman untuk\nKota Mineral. \p\fKutunjukkan cara mengirim\nbarang untuk dijual.\p"
 gText_0737_0015::
-	.string "Ini adalah Kotak Pengiriman kamu. \p\nTaruh barang yang ingin kamu\njual di sini, dan aku akan datang mengambil \npada jam 5 sore setiap hari. \p\fAku akan membayarmu saat\nmengambilnya nanti. \p"
+	.string "Ini Kotak Pengirimanmu. \p\nTaruh barang yang mau dijual\ndi sini, aku ambil tiap\njam 5 sore. \p\fAku akan bayar saat\nmengambilnya. \p"
 gText_0737_0016::
 	.string "Tapi aku tidak bekerja pada \nliburan! \p\fIngat, aku perlu istirahat \nsesekali juga!\p"
 gText_0737_0017::
@@ -40,9 +40,9 @@ gText_0737_0017::
 gText_0737_0018::
 	.string "Kamu juga memiliki Ayam\nKandang untuk Ayam kamu dan\nLumbung untuk Sapi dan Domba. \p"
 gText_0737_0019::
-	.string "Kamu bisa mengirimkan apa pun yang \ntumbuh atau temukan di\ngunung. \p\fAtau, tentu saja, Telur, Wol\natau Susu dari hewan ternak. \p"
+	.string "Kamu bisa kirim apa pun yang\ntumbuh atau kau temukan di\ngunung. \p\fAtau Telur, Wol, atau Susu\ndari hewan ternak. \p"
 gText_0737_0020::
 	.string "Bekerja keras, tapi jangan terlalu keras!\p\fJika wajahmu membiru, \nitu berarti kamu akan\nkolaps. \p\fJika itu terjadi, kamu akan \ndikirim ke Klinik, dan \nkamu tak bisa beraktivitas\p\nuntuk sementara waktu!\p"
 gText_0737_0021::
-	.string "Sampai jumpa sekarang. Dan ingat:\n5PM setiap hari!\p"
+	.string "Sampai jumpa. Dan ingat:\njam 5 sore tiap hari!\p"
 @ pad hex: 00
