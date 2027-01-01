@@ -94,7 +94,8 @@ string; setiap batch wajib lolos cek mekanis + review gaya sebelum lanjut.
 - [x] Batch 33: `pool_080f9eb8` indeks 1750–1799 (dinilai sudah layak)
 - [x] Batch 34: `pool_080f9eb8` indeks 1800–1849 (dinilai sudah layak)
 - [x] Batch 35: `pool_080f9eb8` indeks 1850–1899 (dinilai sudah layak)
-- [ ] Batch berikutnya: `pool_080f9eb8` indeks 1900–1949
+- [x] Batch 36: `pool_080f9eb8` indeks 1900–1949 (dinilai sudah layak)
+- [ ] Batch berikutnya: `pool_080f9eb8` indeks 1950–1999
 
 ## Status
 
