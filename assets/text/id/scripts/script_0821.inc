@@ -10,5 +10,5 @@ gText_0821_0002::
 gText_0821_0003::
 	.string "Pengiriman dengan harga tinggi."
 gText_0821_0004::
-	.string "Aku harap keinginan aku \n menjadi kenyataan...\p"
+	.string "Aku harap keinginanku \nmenjadi kenyataan...\p"
 @ pad hex: 0000
