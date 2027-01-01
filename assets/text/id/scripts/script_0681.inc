@@ -3,5 +3,5 @@
 gText_0681_0000::
 	.string "Aku malu karena aku belum \nmenjaga kesehatanku\n dengan cukup...!\p"
 gText_0681_0001::
-	.string "Aku pikir aku hanya akan tidur selama \n sepanjang hari. \nSelamat malam.\p"
+	.string "Aku rasa aku akan tidur\nsepanjang hari. \nSelamat malam.\p"
 @ pad hex: 0000

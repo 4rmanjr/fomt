@@ -14,15 +14,15 @@ gText_0685_0004::
 gText_0685_0005::
 	.string "Apa yang kamu bicarakan!?\nBagaimana jika dia terluka!?\p"
 gText_0685_0006::
-	.string "Aku akan ke Klinik sekarang.\nSaya tidak peduli jam berapa \nsekarang!\p\fAyo, \xFF*!\p"
+	.string "Aku akan ke Klinik sekarang.\naku tidak peduli jam berapa \nsekarang!\p\fAyo, \xFF*!\p"
 gText_0685_0007::
-	.string "Jangan khawatir, ini hanya \nsebuah goresan. \p"
+	.string "Jangan khawatir, ini hanya \ngoresan kecil. \p"
 gText_0685_0008::
 	.string "Syukurlah!\p"
 gText_0685_0009::
 	.string "Dia baik-baik saja kali ini, tapi kamu\nharus sangat\nwaspada di usia ini.\p"
 gText_0685_0010::
-	.string "aku mengerti. \nMaaf, \xFF*.\p"
+	.string "Aku mengerti. \nMaaf, \xFF*.\p"
 gText_0685_0011::
 	.string "Da-!\p"
 @ pad hex: 000000
