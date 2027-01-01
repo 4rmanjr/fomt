@@ -10,7 +10,7 @@ gText_1079_0002::
 gText_1079_0003::
 	.string "Menurutku tidak."
 gText_1079_0004::
-	.string "Kalau begitu, bawa\n\xFF\x22 ke \nAlun-Alun sebelum jam 10 pagi. \p"
+	.string "Kalau begitu, bawa\n\xFF\x22 ke \nAlun-Alun jam 10 pagi. \p"
 gText_1079_0005::
 	.string "Benarkah?...\nYah, kamu masih bisa \nbertaruh di Lomba.\p\nSeru, lho - datang ya!\p"
 @ pad hex: 000000

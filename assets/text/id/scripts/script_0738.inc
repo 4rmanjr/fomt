@@ -4,7 +4,7 @@
 gText_0738_0000::
 	.string "\xFF!, aku harap \nkamu bisa membantuku.\p"
 gText_0738_0001::
-	.string "Begini...\nAku terseret dalam taruhan gengsi\ndengan Walikota \p\nkota sebelah, dan...\p"
+	.string "Begini...\nAku terseret taruhan gengsi\ndengan Wali Kota \p\nkota sebelah, dan...\p"
 gText_0738_0002::
 	.string "Aku harus membawakan Berlian\nkepadanya hari ini.  \p"
 gText_0738_0003::
@@ -26,7 +26,7 @@ gText_0738_0010::
 gText_0738_0011::
 	.string "Aku harus membawakan Beras\nKue untuknya hari ini.  \p"
 gText_0738_0012::
-	.string "Aku minta maaf karena menanyakan hal ini padamu\nsecara tiba-tiba, tapi kamu\nsatu-satunya orang yang bisa aku \p\nberpaling!\p\fAku mengandalkanmu!\nAku tidak ingin kehilangan muka!\p"
+	.string "Maaf menanyakan ini tiba-tiba,\ntapi hanya kamu yang bisa\nkuandalkan \p\nuntuk hal ini!\p\fKuharap kamu bisa!\nAku tak mau kehilangan muka!\p"
 gText_0738_0013::
 	.string "Bisakah aku mengandalkan kamu\nuntuk ini? \p"
 gText_0738_0014::
@@ -34,7 +34,7 @@ gText_0738_0014::
 gText_0738_0015::
 	.string "Maaf..."
 gText_0738_0016::
-	.string "Aku tahu kamu adalah tipe pria \n yang bisa aku andalkan! \p\fAku akan datang sekitar jam 7 malam untuk \nmengambilnya, oke? \nAku sangat berterima kasih!\p"
+	.string "Kamu memang pria yang\nbisa kuandalkan! \p\fAku datang sekitar jam 7 malam\nuntuk mengambilnya, oke? \nTerima kasih banyak!\p"
 gText_0738_0017::
-	.string "Benarkah...? \nAku melebih-lebihkanmu, sepertinya \n...\p\fAku harus melakukannya sendiri, \nSepertinya...\p"
+	.string "Benarkah...? \nSepertinya aku salah menilai\nkamu...\p\fYa sudahlah, aku lakukan\nsendiri saja...\p"
 @ pad hex: 0000

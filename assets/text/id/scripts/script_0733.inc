@@ -11,19 +11,19 @@ gText_0733_0003::
 gText_0733_0004::
 	.string "Bukan seperti itu...\nHanya saja ya...\p"
 gText_0733_0005::
-	.string "Bukan kebiasaanmu untuk tidak\nmengatakan apa yang kamu pikirkan, Gray. \p"
+	.string "Tak biasanya kamu diam soal\npikiranmu, Gray. \p"
 gText_0733_0006::
 	.string "Oke...Aku khawatir tentang \nkesehatan kamu!\p"
 gText_0733_0007::
 	.string "Saat kamu menulis buku\nterakhir, kamu begadang \nsetiap malam mengerjakannya.\p\fKamu selalu sangat lelah,\naku jadi tak bisa berhenti\nkhawatir!\p\fAku tak ingin menghalangimu\nmelakukan apa yang kamu\ninginkan. \p"
 gText_0733_0008::
-	.string "Terima kasih sudah begitu peduli padaku\n, Gray. \p"
+	.string "Terima kasih sudah peduli\npadaku, Gray. \p"
 gText_0733_0009::
 	.string "Tentu saja aku peduli!\p"
 gText_0733_0010::
-	.string "Dalam hal ini, aku berjanji tidak \nbekerja terlalu keras untuk menulis\nyang berikutnya. \p"
+	.string "Aku janji tak terlalu keras\nmenulis yang berikutnya. \p"
 gText_0733_0011::
-	.string "Aku akan mencoba melakukan apa yang aku bisa \nuntuk membantu juga. \p"
+	.string "Aku akan coba bantu apa\nyang bisa juga. \p"
 gText_0733_0012::
 	.string "Aku senang menikah\ndenganmu, Gray!\p"
 gText_0733_0013::

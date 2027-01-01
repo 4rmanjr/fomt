@@ -7,18 +7,18 @@ gText_0703_0001::
 gText_0703_0002::
 	.string "Apa! Sebenarnya siapa yang \nkamu pikir kamu ini!?\p"
 gText_0703_0003::
-	.string "Aku kakak laki-laki Popuri, dan\naku tak suka dia berpacaran\ndenganmu, Kai! \p"
+	.string "Aku kakak Popuri, dan tak\nsuka dia pacaran\ndenganmu, Kai! \p"
 gText_0703_0004::
-	.string "Apa yang membuatmu berpikir kamu\nbisa mengatur hidupnya?\p\fDia bisa melakukan apa yang dia mau!\p"
+	.string "Kamu pikir bisa mengatur\nhidupnya?\p\fDia bisa lakukan sesukanya!\p"
 gText_0703_0005::
 	.string "Aku kakak laki-lakinya, jadi \nterkadang aku tahu apa yang \nterbaik untuknya! \p"
 gText_0703_0006::
-	.string "Aku merasa kasihan pada Popuri,\nbahwa dia mempunyai saudara laki-laki seperti\nkamu! \p"
+	.string "Kasihan Popuri punya\nsaudara laki-laki sepertimu! \p"
 gText_0703_0007::
 	.string "Tarik ucapanmu itu!! \p\f............\p"
 gText_0703_0008::
 	.string "Mulai sekarang, aku melarangmu\nmelihat adikku!\p"
 gText_0703_0009::
-	.string "Oh iya, bagaimana kalau dia \n tetap datang dan mengunjungiku? \p"
+	.string "Oh ya, bagaimana kalau dia\ntetap datang menengokku? \p"
 gText_0703_0010::
 	.string "Grr...\p"

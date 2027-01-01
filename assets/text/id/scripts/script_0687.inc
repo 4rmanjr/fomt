@@ -4,7 +4,7 @@
 gText_0687_0000::
 	.string "\xFF), bangun!\nTolong, sekarang!\p"
 gText_0687_0001::
-	.string "Ketika aku bangun pagi ini,\n\xFF* terjatuh \ndari tempat tidur dan terluka.\p\nApa yang harus kami lakukan?!...\p"
+	.string "Waktu bangun pagi ini,\n\xFF* jatuh dari tempat tidur\ndan terluka.\p\nApa yang harus kami lakukan?!...\p"
 gText_0687_0002::
 	.string "Waaa...!!!!\p"
 gText_0687_0003::
@@ -12,15 +12,15 @@ gText_0687_0003::
 gText_0687_0004::
 	.string "Ayo pergi ke Klinik."
 gText_0687_0005::
-	.string "Apa!?\nApakah kamu tidak khawatir tentang\n\xFF)?\p"
+	.string "Apa!?\nKamu tak khawatir pada\n\xFF)?\p"
 gText_0687_0006::
-	.string "Tidak, aku akan pergi ke Klinik\nsekarang> aku tidak peduli jika aku harus\nmengusir Dokter dari \p\ntempat tidur!.\p"
+	.string "Tidak, aku ke Klinik sekarang>\nAku tak peduli harus menyeret\nDokter dari \p\ntempat tidur!.\p"
 gText_0687_0007::
 	.string "Jangan khawatir, ini hanya \ngoresan kecil. \p"
 gText_0687_0008::
 	.string "Syukurlah!\p"
 gText_0687_0009::
-	.string "Dia baik-baik saja kali ini, tapi kamu\nharus sangat\nwaspada di usia ini.\p"
+	.string "Kali ini dia baik-baik saja,\ntapi kamu harus sangat\nwaspada di usia ini.\p"
 gText_0687_0010::
 	.string "Aku mengerti. \nMaaf, \xFF*.\p"
 gText_0687_0011::

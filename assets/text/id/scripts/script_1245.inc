@@ -12,7 +12,7 @@ gText_1245_0003::
 gText_1245_0004::
 	.string "Tidak."
 gText_1245_0005::
-	.string "Kalau begitu, kubawa\n\xFF\x22 sekarang.\nDatang ke sana jam 10 pagi besok!\p"
+	.string "Kalau begitu, kubawa\n\xFF\x22 sekarang.\nDatang jam 10 pagi besok!\p"
 gText_1245_0006::
 	.string "Sayang sekali. \nKamu tetap harus datang dan \nbertaruh pada balapannya. \nMenyenangkan!\p"
 @ pad hex: 0000
