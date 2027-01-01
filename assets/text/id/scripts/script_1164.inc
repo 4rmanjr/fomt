@@ -5,11 +5,11 @@ gText_1164_0000::
 gText_1164_0001::
 	.string "Festival Sapi besok\ndi Rose Square. \p\fJika kamu memiliki Sapi dewasa yang sehat dan tidak hamil \n, kamu\ndapat memasukinya. \p\fAku yakin kamu akan bisa \nmasuk tahun depan.\p\nSampai jumpa besok! \p"
 gText_1164_0002::
-	.string "Festival Sapi besok\ndi Rose Square. \p\fApakah kamu akan memasukkan \nSapi dari \xFF$?\p"
+	.string "Festival Sapi besok\ndi Rose Square. \p\fApakah kamu akan mendaftarkan\nSapi dari \xFF$?\p"
 gText_1164_0003::
-	.string "aku akan melakukannya."
+	.string "Aku akan melakukannya."
 gText_1164_0004::
-	.string "aku tidak akan melakukannya."
+	.string "Aku tidak akan melakukannya."
 gText_1164_0005::
 	.string "Maukah kamu memilih Sapi?\p\fHarus Sapi dewasa yang\nmemberi Susu. Tapi tidak mungkin \nsakit atau hamil. \p"
 gText_1164_0006::

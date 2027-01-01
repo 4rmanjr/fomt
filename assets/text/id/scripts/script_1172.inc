@@ -3,5 +3,5 @@
 gText_1172_0000::
 	.string "Semua sapinya lucu sekali. \nAku suka cara mereka mengunyah!\p"
 gText_1172_0001::
-	.string "Aku yakin Sapi milik kamu\n pasti menjadi pemenang!\p"
+	.string "Aku yakin Sapimu pasti menjadi pemenang!\p"
 @ pad hex: 00

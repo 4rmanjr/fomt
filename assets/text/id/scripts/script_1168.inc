@@ -3,5 +3,5 @@
 gText_1168_0000::
 	.string "Kamu harus minum Susu \nsetiap hari lho. \p"
 gText_1168_0001::
-	.string "Apakah menurut kamu kamu mempunyai peluang \n untuk menang? \p"
+	.string "Apakah menurutmu kamu punya peluang \n untuk menang? \p"
 @ pad hex: 000000
