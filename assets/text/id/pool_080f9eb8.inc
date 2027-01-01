@@ -3108,13 +3108,7 @@ gUnk_080FE66C::
 	.string ""
 @ blob gUnk_080FE6B0 off=0xFE6B0 size=52
 gUnk_080FE6B0::
-	.string "Mau beli yang lain?\nKubuat murah...\p"
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
+	.string "Mau beli yang lain?\nKubuat lebih murah...\p"
 	.string ""
 	.string ""
 	.string ""
