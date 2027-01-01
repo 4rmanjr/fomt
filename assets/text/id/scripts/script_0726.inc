@@ -11,7 +11,7 @@ gText_0726_0003::
 gText_0726_0004::
 	.string "Halo, \xFF!.\nAyo masuk. \p"
 gText_0726_0005::
-	.string "Dengarkan ini, \n\xFF!.\nSalah satu buku ayahku memenangkan\p\npenghargaan besar!\p"
+	.string "Dengar ini, \n\xFF!.\nSalah satu buku ayahku menang\p\npenghargaan besar!\p"
 gText_0726_0006::
 	.string "Yah, tidak terlalu \nbergengsi...\p"
 gText_0726_0007::
@@ -19,7 +19,7 @@ gText_0726_0007::
 gText_0726_0008::
 	.string "Tepat sekali! Kami semua \nbangga padamu, Ayah.\p"
 gText_0726_0009::
-	.string "Terima kasih telah mengatakannya. \p"
+	.string "Terima kasih sudah bilang. \p"
 gText_0726_0010::
 	.string "Aku siap untuk jatuh cinta\ndenganmu lagi, \nsayang!\p"
 gText_0726_0011::

@@ -15,11 +15,11 @@ gText_0714_0005::
 gText_0714_0006::
 	.string "Kamu bilang tidak biasa bagiku\nberada di tempat Kai? \p\fAku kira begitu, tapi dia \nmengundang aku. \p"
 gText_0714_0007::
-	.string "Gray adalah satu-satunya orang \ndi sekitar sini yang mengetahui \nmakanan di kota ini rasanya \p\nseperti apa. \p\fJadi, aku menghargai pendapatnya. \p"
+	.string "Gray satu-satunya orang\ndi sini yang tahu rasa\nmakanan kota \p\nseperti apa. \p\fJadi aku menghargai\npendapatnya. \p"
 gText_0714_0008::
 	.string "Harus kukatakan aku \n terkesan dengan \nketerampilanmu, Kai!\p"
 gText_0714_0009::
-	.string "Terima kasih. Mendengar itu dari \nkamu membuatku percaya diri. \p"
+	.string "Terima kasih. Omonganmu\nmembuatku percaya diri. \p"
 gText_0714_0010::
 	.string "Sebaiknya aku kembali \nbekerja sebelum kakek mulai \nmengeluh. \p"
 gText_0714_0011::

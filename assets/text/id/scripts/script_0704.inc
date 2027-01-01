@@ -11,9 +11,9 @@ gText_0704_0003::
 gText_0704_0004::
 	.string "Popuri sudah menikah dan tidak\ntinggal di sini lagi...\p\fAku khawatir dengan tokonya.\p"
 gText_0704_0005::
-	.string "Jangan khawatir! Kamu lupa\npada aku!\p\fAku akan bekerja lebih dari yang pernah dilakukan Popuri\n!\p"
+	.string "Jangan khawatir! Jangan\nlupakan aku!\p\fAku akan bekerja lebih\nkeras dari Popuri!\p"
 gText_0704_0006::
 	.string "Wah Karen...Terima kasih!\p"
 gText_0704_0007::
-	.string "Kamu tidak perlu berterima kasih padaku!\nKita sudah menikah, bukan?\nItu yang biasanya dilakukan suami istri.\p"
+	.string "Tak perlu berterima kasih!\nKita kan sudah menikah.\nItu biasa dilakukan suami istri.\p"
 @ pad hex: 00

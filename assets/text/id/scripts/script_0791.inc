@@ -3,9 +3,9 @@
 gText_0791_0000::
 	.string "Aku mulai khawatir \ndi sana!...\p"
 gText_0791_0001::
-	.string "Ketika keduanya mulai \nbertengkar, bahkan aku tidak bisa menghentikan\nmereka sendirian. \p\fTerima kasih, \xFF!. \p"
+	.string "Saat mereka berdua mulai\nbertengkar, aku pun tak bisa\nmenghentikan mereka sendirian. \p\fTerima kasih, \xFF!. \p"
 gText_0791_0002::
 	.string "Aku harus menghentikan ini. \p"
 gText_0791_0003::
-	.string "Tapi, aku tidak bisa menghentikan \n keduanya sendirian...\p"
+	.string "Tapi aku tak bisa menghentikan\nkeduanya sendirian...\p"
 @ pad hex: 000000

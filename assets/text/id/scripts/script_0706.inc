@@ -5,6 +5,6 @@ gText_0706_0000::
 gText_0706_0001::
 	.string "Hentikan...!\p"
 gText_0706_0002::
-	.string "Aku sangat senang bisa menikah denganmu, \nKaren. \p"
+	.string "Aku senang menikah denganmu,\nKaren. \p"
 gText_0706_0003::
-	.string "Maukah kamu berhenti mempermalukanku\ndi depan \xFF!?\p"
+	.string "Kamu berhenti mempermalukanku\ndi depan \xFF!?\p"

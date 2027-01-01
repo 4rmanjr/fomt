@@ -3,8 +3,8 @@
 gText_0782_0000::
 	.string "!!...Di mana kamu \nmenemukan ini...?\p"
 gText_0782_0001::
-	.string "Ahh..Jadi kamu bilang \nAnn dan yang lainnya untukku.\p\fFoto ini menunjukkan aku bersama\nibu dan adikku.\p\f"
+	.string "Ahh..Jadi kamu sudah bilang\nke Ann dan yang lain.\p\fFoto ini aku bersama\nIbu dan adikku.\p\f"
 gText_0782_0002::
-	.string "Aku tidak menyukai kota\ntempat kami tinggal, jadi aku meninggalkan\nibu dan adikku untuk\p\n berangkat sendiri. \p\fKetika aku kembali, \nibuku telah meninggal dan\nsaudara perempuanku telah tiada...\p\nKota ini mengingatkanku pada\nyang itu...\p"
+	.string "Aku tak suka kota tempat\ntinggal kami, jadi aku pergi\nmeninggalkan ibu dan adikku\p\nuntuk mandiri. \p\fSaat aku kembali, \nIbu sudah meninggal dan\nadikku pun telah pergi...\p\nKota ini mengingatkanku pada\nsemua itu...\p"
 gText_0782_0003::
 	.string "Maaf! Aku yakin kamu tidak\npeduli dengan ceritaku...\nTerima kasih untuk fotonya!\p"

@@ -13,9 +13,9 @@ gText_0658_0004::
 gText_0658_0005::
 	.string "Hmmm...Aku tidak tahu\nbagaimana perasaanku...\p"
 gText_0658_0006::
-	.string "Ini adalah berita yang tiba-tiba,\ntapi aku bersemangat!\p"
+	.string "Ini berita mendadak,\ntapi aku senang!\p"
 gText_0658_0007::
-	.string "Orang tuaku akan sangat senang!\nAku tak sabar memberi tahu mereka!\nAyo pulang, oke?\p"
+	.string "Mereka pasti senang!\nAku tak sabar cerita!\nAyo pulang, oke?\p"
 gText_0658_0008::
 	.string "Aku tidak percaya aku akan\nmenjadi seorang ayah...\nIni luar biasa!\p"
 @ pad hex: 000000

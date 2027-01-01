@@ -13,9 +13,9 @@ gText_0711_0004::
 gText_0711_0005::
 	.string "...Kamu tidak akan pulang\nsekarang?\p\fOK...ya...aku tahu...\nIni Kakek...\p"
 gText_0711_0006::
-	.string "Begitu...Kalau kamu bilang begitu.\n...Baiklah, berhati-hatilah.\p\fAku akan menelepon lagi minggu depan.\p"
+	.string "Begitu...Kalau begitu.\n...Baiklah, jaga diri.\p\fAku akan telepon lagi minggu depan.\p"
 gText_0711_0007::
-	.string "Apakah kamu sedang berbicara dengan Joanna?\p"
+	.string "Kamu bicara dengan Joanna?\p"
 gText_0711_0008::
 	.string "Ya, aku suka berbicara dengan\nibuku!\p"
 gText_0711_0009::
