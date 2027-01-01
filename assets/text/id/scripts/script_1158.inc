@@ -5,5 +5,5 @@ gText_1158_0000::
 gText_1158_0001::
 	.string "Itu luar biasa! \nBagaimana kamu melatih \nAyammu menjadi begitu galak? \p"
 gText_1158_0002::
-	.string "Mungkin kamu harus menghabiskan lebih banyak\nwaktu merawat\nAyammu...?\p"
+	.string "Mungkin kamu perlu lebih\nbanyak waktu merawat\nAyammu...?\p"
 @ pad hex: 00

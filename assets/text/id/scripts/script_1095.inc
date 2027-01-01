@@ -3,5 +3,5 @@
 gText_1095_0000::
 	.string "Yang penting adalah \nmenjadi satu dengan Kuda!\p"
 gText_1095_0001::
-	.string "Percaya saja pada diri sendiri \ndan percaya pada Kuda. \p"
+	.string "Percaya pada diri sendiri\ndan pada Kuda. \p"
 @ pad hex: 000000

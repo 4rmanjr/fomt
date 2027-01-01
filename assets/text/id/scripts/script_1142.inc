@@ -3,7 +3,7 @@
 gText_1142_0000::
 	.string "Semoga beruntung lain kali. \n\xFF# menyenangkan \nuntuk ditonton!\p"
 gText_1142_0001::
-	.string "Selamat, \n\xFF!. \nAku kira kamu akan selalu menang \p\n!\p"
+	.string "Selamat, \n\xFF!. \nKupikir kamu akan menang \p\njuga!\p"
 gText_1142_0002::
 	.string "Itu menyenangkan. \nIni adalah favoritku\nFestival! \p"
 @ pad hex: 000000

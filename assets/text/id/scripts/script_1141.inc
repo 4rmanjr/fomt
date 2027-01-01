@@ -5,5 +5,5 @@ gText_1141_0000::
 gText_1141_0001::
 	.string "Aku sangat terkesan karena\nkamu menang! Kerja bagus!\p"
 gText_1141_0002::
-	.string "Aku belum menyadari betapa pintarnya\nAnjing! Sekarang aku ingin satu\nmilikku sendiri...\p"
+	.string "Aku tak sadar Anjing\nbisa sepintar itu! Sekarang\naku ingin punya satu...\p"
 @ pad hex: 00
