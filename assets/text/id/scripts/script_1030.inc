@@ -8,7 +8,7 @@ gText_1030_0001::
 gText_1030_0002::
 	.string "Aku menyukai ini sejak aku\nadalah seorang pemuda pencambuk-\nkakap sepertimu. \p"
 gText_1030_0003::
-	.string "Kamu tidak perlu mencoba\nmenjilatku, anak muda\nman! Terima kasih...\p"
+	.string "Kamu tidak perlu mencoba\nmenjilatku, anak muda! Terima kasih...\p"
 gText_1030_0004::
 	.string "Terima kasih. \nKamu anak yang bijaksana.\p"
 gText_1030_0005::
@@ -18,7 +18,7 @@ gText_1030_0006::
 gText_1030_0007::
 	.string "Terima kasih telah menunjukkan ini\nkepada aku. Aku harap May tumbuh \nsehat dan bahagia seperti kamu.\p"
 gText_1030_0008::
-	.string "Rubah bisa berbahaya, \n lho. Lebih baik atur \nyang itu gratis. \p"
+	.string "Rubah bisa berbahaya, \n lho. Lebih baik \nlepaskan saja. \p"
 gText_1030_0009::
 	.string "Perhiasan yang sangat bagus. \nAku pikir aku akan memberikannya kepada May\nketika dia bertambah dewasa.\p"
 gText_1030_0010::
@@ -26,7 +26,7 @@ gText_1030_0010::
 gText_1030_0011::
 	.string "Ahh...Baunya harum sekali!\p"
 gText_1030_0012::
-	.string "Ingin belajar cara \nmembuat es krim?\p\fMungkin aku akan membuatkannya untuk\ndia sepanjang waktu.\p\fYang kamu butuhkan hanyalah Gula, \nSusu, dan Telur, dan tentu saja \ntentu saja Kocokan dan \p\na Pot.\p\fMungkin suka saat aku mengiris \nNanas dan Apel dengan\npisauku dan menambahkannya ke \p\ndengan Madu. Aku sendiri suka \n dengan Wild Grapes. Kamu \nharus mencobanya.\p"
+	.string "Ingin belajar cara \nmembuat es krim?\p\fMay selalu memintaku\nmembuatkannya.\p\fYang kamu butuhkan hanyalah Gula, \nSusu, dan Telur, dan tentu saja \ntentu saja Pengocok dan \p\nPanci.\p\fMay suka saat aku mengiris \nNanas dan Apel dengan\npisauku dan menambahkannya ke \p\ndengan Madu. Aku sendiri suka \n dengan Anggur Liar. Kamu \nharus mencobanya.\p"
 gText_1030_0013::
 	.string "Bulu Biru, ya?\nSiapa gadis yang beruntung?\nJangan kehilangan keberanian sekarang!\p"
 gText_1030_0014::

@@ -4,7 +4,7 @@
 gText_1028_0000::
 	.string "Siapa kamu lagi?\nOh, kamu di peternakan ya?\p\fAku Gotz, penebang kayu\ndi sekitar bagian ini. \p\fJika kamu ingin memperluas\nrumah kamu, hubungi aku saja!\p"
 gText_1028_0001::
-	.string "Tidak ada seorang pun yang memberiku \nhadiah ulang tahun selama...tahun...\p\fJangan pedulikan air mata...\nSniff...Terima kasih!\p"
+	.string "Tidak ada seorang pun yang memberiku \nhadiah ulang tahun selama...tahun...\p\fJangan pedulikan air mata...\nHiks...Terima kasih!\p"
 gText_1028_0002::
 	.string "Bagaimana kamu bisa begitu baik?\p\fAku akan mengingat ini!\p"
 gText_1028_0003::
@@ -14,7 +14,7 @@ gText_1028_0004::
 gText_1028_0005::
 	.string "Untuk apa ini?\nApa yang kamu harapkan dari aku \nlakukan dengan ini?!...\p"
 gText_1028_0006::
-	.string "Kamu menganggapku untuk apa, \norang bodoh?!\p\fBawa ini kembali ke tempat kamu \nmengerti!\p"
+	.string "Kamu menganggapku apa,\norang bodoh?!\p\fKembalikan ini ke tempat\nasalnya!\p"
 gText_1028_0007::
 	.string "Ha...Aku melihat hal-hal \nseperti ini setiap hari di \ngunung. \p"
 gText_1028_0008::

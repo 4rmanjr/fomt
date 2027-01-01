@@ -42,7 +42,7 @@ gText_1029_0018::
 gText_1029_0019::
 	.string "Aku benci cuaca buruk karena\nhal ini membuatku tidak bisa bermain\ndi luar!\p"
 gText_1029_0020::
-	.string "Suatu kali aku masuk angin ketika \nAku bermain di luar saat \nhujan, jadi sekarang kakekku\p\nselalu membuatku tetap di\nsaat hari hujan. Aduh!\p"
+	.string "Suatu kali aku masuk angin ketika \nAku bermain di luar saat \nhujan, jadi sekarang kakekku\p\nselalu menyuruhku tetap\ndi dalam saat hujan. Aduh!\p"
 gText_1029_0021::
 	.string "Aku harap besok cerah!\p"
 gText_1029_0022::
@@ -52,7 +52,7 @@ gText_1029_0023::
 gText_1029_0024::
 	.string "Kamu harus mencobanya \n juga! \n...Selamat malam!\p"
 gText_1029_0025::
-	.string "Hari ini adalah \nHari Musim Semi Panas.\p Kakek"
+	.string "Hari ini hari Pemandian\nAir Panas Kakek.\p"
 gText_1029_0026::
 	.string "Aku benci Pemandian Air Panas!\nTerlalu panas!\p"
 gText_1029_0027::
