@@ -3,6 +3,8 @@
 Aturan invarian: [`AGENTS.md`](../../AGENTS.md). Perintah: [`COMMANDS.md`](./COMMANDS.md).
 Tool: [`TOOLS.md`](./TOOLS.md).
 
+Pekerjaan banyak wajib per batch + QA; aturan dan progres tracker: [`BATCH-QA.md`](./BATCH-QA.md).
+
 ## Kapan apa dijalankan
 
 | perubahan | bukti minimal |

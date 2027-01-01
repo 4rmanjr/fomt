@@ -54,6 +54,14 @@ python3 tools/scripts/dialog_gallery.py -o /tmp/dialog-gallery.html
   Nama orang, kode internal, dan beberapa istilah seperti `Orichalc`/`Supermarket`
   sengaja dibiarkan sama dengan EN.
 
+## QA per batch
+
+Aturan umum: [`docs/ops/BATCH-QA.md`](../ops/BATCH-QA.md). Batch default 30–50
+string; setiap batch wajib lolos cek mekanis + review gaya sebelum lanjut.
+
+- [x] Batch 1: `pool_new_game`, `pool_080f0348`, dan `pool_080f9eb8` indeks 0–199
+- [ ] Batch berikutnya: `pool_080f9eb8` indeks 200–249
+
 ## Status
 
 <!-- STATUS:BEGIN -->

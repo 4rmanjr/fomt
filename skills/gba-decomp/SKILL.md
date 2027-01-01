@@ -19,6 +19,7 @@ Work on pret-style decompilation projects: asm functions are drafted from machin
 2. `docs/decomp/POLA-DIFF.md` — katalog pola DIFF (codegen m2c→agbcc) + fungsi pembukti.
 3. `docs/decomp/MIGRATE.md` — gerbang `migrate.py` (guard signature, SKIP permanen, dll).
 4. Skill ini — urutan kerja & jebakan proses (jangan duplikat isi 2–3; cukup tunjuk).
+5. `docs/ops/BATCH-QA.md` — pekerjaan banyak wajib per batch dan QA; tracker posisi batch ada di dokumen pekerjaan terkait.
 
 Pola/temuan baru masuk ke (2) atau (3), **bukan** ke skill ini dan **bukan** ke AGENTS.md.
 

@@ -9,7 +9,7 @@ invarian + peta rute; detail per topik ada di berkas rujukan, baca yang relevan.
 |---|---|
 | perintah `fomt`, `--loop`, letak state/draf/log, provenance draf | `docs/ops/COMMANDS.md` |
 | tool bantu (engine, probe, width, audit, thunks) + flag | `docs/ops/TOOLS.md` |
-| verifikasi, `make compare`, tutup sesi, format laporan | `docs/ops/VERIFIKASI.md` |
+| verifikasi, `make compare`, tutup sesi, format laporan, batch & QA wajib | `docs/ops/VERIFIKASI.md`, `docs/ops/BATCH-QA.md` |
 | judge DIFF / gagal kompilasi (pola codegen + pembukti) | `docs/decomp/POLA-DIFF.md` |
 | migrate SKIP/GAGAL, signature, blok duplikat, drift | `docs/decomp/MIGRATE.md` |
 | urutan kerja, jebakan proses, parkir; rencana translasi; arsitektur & migrasi aset | `skills/gba-decomp/SKILL.md`, `docs/RENCANA-TRANSLASI.md`, `docs/decomp/ARSITEKTUR-ASET.md` |
