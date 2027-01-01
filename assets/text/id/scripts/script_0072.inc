@@ -4,19 +4,19 @@
 gText_0072_0000::
 	.string "\xFF!, \nterima kasih sudah datang. \p"
 gText_0072_0001::
-	.string "Selamat datang di rumah kami...\p"
+	.string "Selamat datang di rumah...\p"
 gText_0072_0002::
 	.string "Semangat, Elli! \p"
 gText_0072_0003::
 	.string "Kalau kamu bilang begitu...\p"
 gText_0072_0004::
-	.string "Elli sudah membuatkan makan malam untuk Stu, \ntapi dia bilang tidak mau\nmemakannya lalu kabur!\p.........\p"
+	.string "Elli buatkan makan malam\nuntuk Stu, tapi dia tak mau\nmakan lalu kabur!\p.........\p"
 gText_0072_0005::
 	.string "...............\p"
 gText_0072_0006::
-	.string "Kalau saja kakiku bisa kupakai, akan\nkuseret dia kembali ke sini\nsendiri, tapi...\p"
+	.string "Kalau kakiku bisa kupakai,\nakan kuseret dia ke sini,\ntapi...\p"
 gText_0072_0007::
-	.string "Aku tahu! Maukah kamu menjemputnya\nuntuk kami, \xFF!? \p\fDia mungkin ada di dekat \nGereja. Ya?\p"
+	.string "Aku tahu! Mau jemput dia\nuntuk kami, \xFF!? \p\fDia mungkin di dekat \nGereja. Ya?\p"
 gText_0072_0008::
 	.string "Maaf, tidak."
 gText_0072_0009::
@@ -32,7 +32,7 @@ gText_0072_0013::
 gText_0072_0014::
 	.string "Aku memaafkanmu, Stu. \p"
 gText_0072_0015::
-	.string "Elli bilang dia memaafkanmu,\njadi kamu bisa berhenti menangis sekarang,\nStu. \p"
+	.string "Elli bilang dia memaafkanmu,\njadi berhenti menangis\nsekarang, Stu. \p"
 gText_0072_0016::
 	.string "...Oke.\p"
 gText_0072_0017::
@@ -40,7 +40,7 @@ gText_0072_0017::
 gText_0072_0018::
 	.string "Halo!\p"
 gText_0072_0019::
-	.string "Aku membuat adikku sedih?\nKalau begitu, sebaiknya aku kembali.\p"
+	.string "Aku bikin adikku sedih?\nKalau begitu, aku kembali.\p"
 gText_0072_0020::
 	.string "Maafkan aku, Kak. \p"
 gText_0072_0021::
@@ -52,7 +52,7 @@ gText_0072_0023::
 gText_0072_0024::
 	.string "Ini dia!\p"
 gText_0072_0025::
-	.string "Aku membuat bunga kering ini. \nMaukah kamu menerimanya sebagai\ntanda terima kasihku \p\nkarena sudah membantu kami hari ini?\p"
+	.string "Aku membuat bunga kering ini. \nMau terima ini sebagai tanda\nterima kasihku \p\nkarena sudah bantu kami hari ini?\p"
 gText_0072_0026::
 	.string "Syukurlah. \p"
 gText_0072_0027::
