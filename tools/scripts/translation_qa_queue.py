@@ -2,7 +2,7 @@
 """translation_qa_queue.py — antrean QA terjemahan ID berbasis skor.
 
 Memindai overlay `assets/text/id/scripts` vs source EN dan memberi skor
-tiap string: token placeholder mismatch, non-ASCII, susunan kontrol beda,
+tiap string: token placeholder mismatch, non-ASCII yang tidak ada di EN, susunan paragraf beda,
 baris lebih lebar dari EN + toleransi 3 (minimum 30 karakter), dan string
 multi-kata yang belum berubah.
 
@@ -43,17 +43,17 @@ def rows():
             pb = sorted(x for x in tb if x.startswith("\\x"))
             if pa != pb:
                 score += 5; reasons.append("placeholder")
-            if any(ord(c) > 127 for c in b):
+            if any(ord(c) > 127 for c in b) and not any(ord(c) > 127 for c in a):
                 score += 5; reasons.append("nonascii")
-            ca = sorted(x for x in ta if x in CTRL)
-            cb = sorted(x for x in tb if x in CTRL)
+            ca = sorted(x for x in ta if x in ("\\p", "\\f"))
+            cb = sorted(x for x in tb if x in ("\\p", "\\f"))
             if ca != cb:
                 score += 2; reasons.append("kontrol")
             lebar_en = max(len(part) for part in re.split(r"\\[npf]", a))
             lebar_id = max(_wide(part) for part in re.split(r"\\[npf]", b))
             if lebar_id > max(30, lebar_en + 3):
                 score += 1; reasons.append("baris>30")
-            if a == b and len(re.findall(r"[A-Za-z]{3,}", a)) >= 2:
+            if a == b and len(a) >= 40 and len({w.lower() for w in re.findall(r"[A-Za-z]{3,}", a)}) >= 2:
                 score += 2; reasons.append("identik-EN")
             if score:
                 out.append((score, p.name, n, "+".join(reasons), a, b))

@@ -48,7 +48,7 @@ gText_0763_0021::
 gText_0763_0022::
 	.string "Tidak...Kamu kalah!!\p"
 gText_0763_0023::
-	.string "Oh iya... Siapa sangka\nKaren bisa menenggak\nsebanyak itu...?\p"
+	.string "Oh iya... Siapa sangka\nKaren bisa menenggak\nsebanyak itu\p\n...?\p"
 gText_0763_0024::
 	.string "Ini tidak lucu! Sekarang\nkami harus membayar\nsemua uang hutangmu!\p"
 gText_0763_0025::
