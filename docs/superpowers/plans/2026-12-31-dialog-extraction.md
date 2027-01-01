@@ -214,9 +214,9 @@ Files: tools/assets/script_str.py (mode --profile mod), fomt.lds (section reloka
 
 ### Task 10: Terjemahan massal
 
-- [ ] Script yang terjemahannya mengubah ukuran direlokasi per Task 9; yang ukurannya sama tetap di tempat — encoder yang memutuskan per script.
-- [ ] Regenerate tabel penuh; audit jumlah entri = inventory, tidak ada alamat >= 0x0A000000.
-- [ ] Gerbang profil mod penuh + assets-check + test-tools. Profil match harus tetap hijau tanpa perubahan.
+- [x] Script yang terjemahannya mengubah ukuran direlokasi per Task 9; yang ukurannya sama tetap di tempat — encoder yang memutuskan per script.
+- [x] Regenerate tabel penuh; audit jumlah entri = inventory, tidak ada alamat >= 0x0A000000.
+- [x] Gerbang profil mod penuh + assets-check + test-tools. Profil match harus tetap hijau tanpa perubahan.
 
 ### Task 11: Dokumentasi jalur mod
 
