@@ -6,29 +6,29 @@ gText_0072_0000::
 gText_0072_0001::
 	.string "Selamat datang di rumah kami...\p"
 gText_0072_0002::
-	.string "Bergembiralah, Elli! \p"
+	.string "Semangat, Elli! \p"
 gText_0072_0003::
-	.string "Jika kamu berkata begitu...\p"
+	.string "Kalau kamu bilang begitu...\p"
 gText_0072_0004::
-	.string "Elli membuatkan makan malam untuk Stu, \ntapi dia bilang dia tidak mau\nmemakannya dan kehabisan!\p.........\p"
+	.string "Elli sudah membuatkan makan malam untuk Stu, \ntapi dia bilang tidak mau\nmemakannya lalu kabur!\p.........\p"
 gText_0072_0005::
 	.string "...............\p"
 gText_0072_0006::
-	.string "Jika aku bisa menggunakan kakiku, aku sendiri yang akan\nmenyeretnya kembali ke sini\n, tapi...\p"
+	.string "Kalau saja kakiku bisa kupakai, akan\nkuseret dia kembali ke sini\nsendiri, tapi...\p"
 gText_0072_0007::
-	.string "Aku tahu! Maukah kamu mengambilkannya\nuntuk kami, \xFF!? \p\fDia mungkin berada di dekat \nGereja. Ya?\p"
+	.string "Aku tahu! Maukah kamu menjemputnya\nuntuk kami, \xFF!? \p\fDia mungkin ada di dekat \nGereja. Ya?\p"
 gText_0072_0008::
 	.string "Maaf, tidak."
 gText_0072_0009::
-	.string "Tentu, saya akan melakukannya."
+	.string "Tentu, akan kulakukan."
 gText_0072_0010::
-	.string "Tidak apa-apa. Aku tahu \ntidak ada hasil yang bagus, \nbagaimanapun juga...\p"
+	.string "Tak apa. Aku tahu \napa pun yang kubuat tak enak, \nlagipula...\p"
 gText_0072_0011::
-	.string "Itu tidak benar!\nSaya yakin Stu akan kembali\nsegera!\p"
+	.string "Itu tidak benar!\nAku yakin Stu akan kembali\nsegera!\p"
 gText_0072_0012::
 	.string "............\p"
 gText_0072_0013::
-	.string "Hiks...hiks....\nMaafkan aku Kak...\p"
+	.string "Hiks...hiks....\nMaaf, Kak...\p"
 gText_0072_0014::
 	.string "Aku memaafkanmu, Stu. \p"
 gText_0072_0015::
@@ -52,10 +52,10 @@ gText_0072_0023::
 gText_0072_0024::
 	.string "Ini dia!\p"
 gText_0072_0025::
-	.string "Aku membuat bunga kering ini. \nMengapa kamu tidak menganggapnya sebagai\n terima kasih saya telah membantu kami \p\nkeluar hari ini?\p"
+	.string "Aku membuat bunga kering ini. \nMaukah kamu menerimanya sebagai\ntanda terima kasihku \p\nkarena sudah membantu kami hari ini?\p"
 gText_0072_0026::
 	.string "Syukurlah. \p"
 gText_0072_0027::
 	.string "Sekarang kamu sudah kembali, \nStu, aku akan membuatkanmu \nmakanan besar lagi!\p"
 gText_0072_0028::
-	.string "Ugh! Tidak lagi! Nggak\nharus Kak...\p"
+	.string "Ugh! Jangan lagi! Kamu tak\nperlu repot, Kak...\p"

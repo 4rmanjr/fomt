@@ -3,6 +3,6 @@
 gText_0063_0000::
 	.string "Aku rasa kita tidak akan \ndiganggu di sini. \p"
 gText_0063_0001::
-	.string "Ah...Jadi seperti inilah rasanya \ndiusulkan. \p\nSaya hanya pernah membacanya \ndi buku. Tentu saja aku akan \nmenikahimu!\p"
+	.string "Ah...Jadi seperti inilah rasanya \ndilamar. \p\nAku hanya pernah membacanya \ndi buku. Tentu saja aku akan \nmenikahimu!\p"
 gText_0063_0002::
-	.string "Aku harus memberitahu \norang tuaku. Aku yakin mereka akan\nterkejut. \p"
+	.string "Aku harus memberi tahu \norang tuaku. Aku yakin mereka akan\nterkejut. \p"
