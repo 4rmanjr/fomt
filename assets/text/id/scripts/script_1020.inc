@@ -8,7 +8,7 @@ gText_1020_0001::
 gText_1020_0002::
 	.string "Terima kasih! Aku senang bisa \nmakan makanan enak \nsaat bekerja!\p"
 gText_1020_0003::
-	.string "Terima kasih banyak! \nAku pikir aku akan menyembunyikan ini dari\nManna dan memakannya sendiri!\p"
+	.string "Terima kasih banyak! \nKayaknya akan kusembunyikan dari\nManna dan memakannya sendiri!\p"
 gText_1020_0004::
 	.string "Terima kasih banyak!\nAku akan mengingat ini.\p"
 gText_1020_0005::
@@ -20,7 +20,7 @@ gText_1020_0007::
 gText_1020_0008::
 	.string "Orang-orang ini membuat hidup\nsulit bagiku \nsepanjang waktu!\p"
 gText_1020_0009::
-	.string "Apakah kamu benar-benar memberikan \nini padaku? Tapi \nbagus sekali!...\p\fMungkin aku akan mengirimkannya ke Aja?\nAtau haruskah aku memberikannya ke \nManna?\p"
+	.string "Kamu benar-benar memberi \nini padaku? Tapi \nbagus sekali!...\p\fMungkin akan kukirim ke Aja?\nAtau kuberikan saja ke \nManna?\p"
 gText_1020_0010::
 	.string "Apakah kamu benar-benar\nmemberikan ini padaku?\nAgak aneh...\p\fMungkin aku kirim ke\nAja. Aku ragu Manna\nakan menyukainya!\p"
 gText_1020_0011::
@@ -32,11 +32,11 @@ gText_1020_0013::
 gText_1020_0014::
 	.string "Mau bantu aku dan\nbicara dengan Manna? Aku yakin\nmenghargainya!\p"
 gText_1020_0015::
-	.string "Aku tidak pergi ke Bar untuk\nminum anggur aku, kamu tahu, \ntetapi untuk berbicara dengan teman-teman.\p"
+	.string "Aku tidak pergi ke Bar untuk\nminum anggur aku, kamu tahu, \ntapi untuk ngobrol dengan teman.\p"
 gText_1020_0016::
 	.string "Cliff di Penginapan itu...\nDia tidak banyak minum, tapi\ndia benar-benar tahu banyak\p\ntentang anggur!\p"
 gText_1020_0017::
-	.string "Selalu menyenangkan bagi\nseluruh keluarga untuk pergi keluar \nbersama di hari libur kami!\p"
+	.string "Selalu menyenangkan bagi\nseluruh keluarga pergi keluar \nbersama di hari libur kami!\p"
 gText_1020_0018::
 	.string "Bagaimana kabarmu\ndi peternakan, \xFF!?\p"
 gText_1020_0019::
@@ -48,7 +48,7 @@ gText_1020_0021::
 gText_1020_0022::
 	.string "Apa yang kamu lakukan di sini\npada jam segini? Aku hanya\nmenjual anggur di siang hari.\p"
 gText_1020_0023::
-	.string "Hanya Manna dan aku yang tinggal\ndi sini sendirian, jadi kami senang\nsaat ada tamu yang datang!\p"
+	.string "Cuma Manna dan aku yang tinggal\ndi sini, jadi kami senang\nsaat ada tamu yang datang!\p"
 gText_1020_0024::
 	.string "Jika kamu ingin membeli \nwine, bicaralah dengan Manna. \nDia yang bertanggung jawab. \p"
 gText_1020_0025::
@@ -68,19 +68,19 @@ gText_1020_0031::
 gText_1020_0032::
 	.string "Sepertinya kamu \nbekerja cukup keras.\nCliff juga menghabiskan banyak\p\njam.\p"
 gText_1020_0033::
-	.string "Doug selalu mengatakan bahwa \nCliff adalah pria yang sangat baik.\p\fDia tidak terlihat seperti itu, \ntapi dia pelanggan yang keren!\p"
+	.string "Doug selalu mengatakan bahwa \nCliff pria yang sangat baik.\p\fDia tak tampak seperti itu, \ntapi dia pelanggan yang keren!\p"
 gText_1020_0034::
 	.string "Hai, \xFF!!\nSelesai bekerja?\p"
 gText_1020_0035::
-	.string "Aku bekerja keras setiap \nhari, lho! \p\fSeorang pria tidak dapat disalahkan karena \nminum sedikit...!\p"
+	.string "Aku bekerja keras setiap \nhari, lho! \p\fPria tak bisa disalahkan karena \nminum sedikit...!\p"
 gText_1020_0036::
-	.string "Pekerjaan aku jauh lebih mudah, \nsekarang Cliff membantu.\p\fTerima kasih banyak, \xFF!.\p"
+	.string "Kerjaku jauh lebih mudah, \nsekarang Cliff membantu.\p\fTerima kasih banyak, \xFF!.\p"
 gText_1020_0037::
-	.string "Cliff juga berterima kasih padamu, \n. Jika dia tidak memiliki\npekerjaan ini, dia harus \p\nmeninggalkan kota!\p"
+	.string "Cliff juga berterima kasih, \n. Jika dia tidak memiliki\npekerjaan ini, dia harus \p\nmeninggalkan kota!\p"
 gText_1020_0038::
 	.string "Apa yang kamu lakukan di\nsini di ruang bawah tanah?\p\fJika kamu ingin membeli\nanggur, beli di rumah.\p"
 gText_1020_0039::
-	.string "Ruang bawah tanahnya menyenangkan, \n bukan? Apakah kamu mendengarnya?\nSuara anggur menua?\p\fAnggur juga hidup, lho.\p"
+	.string "Ruang bawah tanahnya seru, \n bukan? Kamu dengar itu?\nSuara anggur menua?\p\fAnggur juga hidup, lho.\p"
 gText_1020_0040::
 	.string "Kamu tahu, \xFF!,\nAku pikir kamu dan Carter\nadalah orang yang sangat baik!\p"
 gText_1020_0041::

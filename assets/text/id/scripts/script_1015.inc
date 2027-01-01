@@ -4,7 +4,7 @@
 gText_1015_0000::
 	.string "Sekarang, kamu adalah wajah\nbaru di sekitar sini...Oh, aku\ntahu. kamu adalah anak baru di\p\npertanian!\p\fNamaku Anna, dan senang\nsenang bertemu denganmu!\p"
 gText_1015_0001::
-	.string "Benar-benar? Ini untukku?\p\fBiasanya hanya keluargaku \n yang memberiku hadiah...Terima kasih!\p"
+	.string "Benar-benar? Ini untukku?\p\fBiasanya hanya keluargaku \n yang memberiku hadiah...Makasih!\p"
 gText_1015_0002::
 	.string "Terima kasih banyak! Ini\nadalah hadiah ulang tahun\nkejutan yang luar biasa!\p"
 gText_1015_0003::
@@ -12,7 +12,7 @@ gText_1015_0003::
 gText_1015_0004::
 	.string "Terima kasih! Aku suka ini!\p"
 gText_1015_0005::
-	.string "Aku benci mengatakannya padamu, tapi...\nAku sangat benci ini!\p\f Tetap saja, ini hadiah, jadi\nAku akan mengambilnya...\p"
+	.string "Aku tak suka bilang ini, tapi...\nAku sangat benci ini!\p\f Tetap saja, ini hadiah, jadi\nAku akan mengambilnya...\p"
 gText_1015_0006::
 	.string "Kotor! Ada apa...?\p"
 gText_1015_0007::
@@ -22,7 +22,7 @@ gText_1015_0008::
 gText_1015_0009::
 	.string "Betapa indahnya! Apakah\nini merek desainer...?\p\fCuma bercanda, aku yakin\nSaibara berhasil, kan?\p\f"
 gText_1015_0010::
-	.string "Terima kasih! Aku baru saja berpikir\nAku menginginkan salah satu dari ini...\p\fTidak seperti suamiku, kamu \ntahu apa yang diinginkan wanita!\p"
+	.string "Terima kasih! Aku baru berpikir\nAku ingin salah satu ini...\p\fTidak seperti suamiku, kamu \ntahu apa yang wanita mau!\p"
 gText_1015_0011::
 	.string "Wanginya enak sekali!\nWanita suka sekali menerima\nParfum lho. \p"
 gText_1015_0012::
@@ -52,25 +52,25 @@ gText_1015_0023::
 gText_1015_0024::
 	.string "Aku penasaran apa yang harus\nkulakukan saat aku pulang...\p\fBasil tidak mau bermain\ndenganku lagi pula...Hmmph!\p"
 gText_1015_0025::
-	.string "Sebagian besar istri di kota\nberkumpul di Rose Square \nsekitar tengah hari.\p\fTapi aku tidak membawa Basil.\nDia hanya berbicara tentang tanaman!\p"
+	.string "Sebagian besar istri di kota\nberkumpul di Rose Square \nsekitar tengah hari.\p\fTapi aku tidak membawa Basil.\nDia cuma bicara soal tanaman!\p"
 gText_1015_0026::
 	.string "Halo, \xFF!. \nAku senang melihat kamu \ntampak bahagia dan sehat!\p"
 gText_1015_0027::
-	.string "Hari ini adalah hari belanjaku. \p\fAku suka pergi ke \nSupermarket untuk membeli sesuatu.\p"
+	.string "Hari ini hari belanjaku. \p\fAku suka pergi ke \nSupermarket untuk belanja.\p"
 gText_1015_0028::
-	.string "Pernahkah kamu menonton\nTV Shopping Network?\p\fAku menyarankan Pot. Kamu tidak bisa\nmemasak apa pun tanpanya!\p"
+	.string "Pernahkah kamu menonton\nTV Shopping Network?\p\fAku sarankan Pot. Kamu tak bisa\nmemasak apa pun tanpanya!\p"
 gText_1015_0029::
-	.string "Jeff juga bekerja sangat keras.\p\fPasti sulit, \nmenjalankan toko!\p"
+	.string "Jeff juga kerja sangat keras.\p\fPasti sulit, \nmenjalankan toko!\p"
 gText_1015_0030::
 	.string "Aku tidak kehabisan tab!\nTapi...Terkadang aku \nlupa dompetku...\p"
 gText_1015_0031::
 	.string "Pak......melakukan....\n...Bisakah kamu percaya....\nlalu...istrinya...\p"
 gText_1015_0032::
-	.string "Untuk menyembuhkannya, \nSuami Lillia pergi\nuntuk mencari bunga yang hanya\p\nmekar di gurun sekali\nsetiap sepuluh tahun.\p\fMenurutku dia kesepian \ndia...\p\fMungkin sebaiknya aku tidak melakukannya telah memberi tahu\ndia tentang bunga itu!...\p"
+	.string "Untuk menyembuhkannya, \nSuami Lillia pergi\nuntuk mencari bunga yang hanya\p\nmekar di gurun sekali\nsetiap sepuluh tahun.\p\fMenurutku dia kesepian \ndia...\p\fMungkin aku tak usah bilang\ndia tentang bunga itu!...\p"
 gText_1015_0033::
-	.string "Hari pendakian hari Senin kami\nadalah waktu utama bersama keluarga. \p"
+	.string "Hari pendakian hari Senin kami\nadalah waktu utama keluarga. \p"
 gText_1015_0034::
-	.string "Tapi, yang kami lakukan hanyalah membicarakan\ntentang tanaman! Aku khawatir \nMary tidak akan tahu tentang\p\nhal-hal normal!\p"
+	.string "Tapi kami hanya membicarakan\ntentang tanaman! Aku khawatir \nMary tidak akan tahu tentang\p\nhal-hal normal!\p"
 gText_1015_0035::
 	.string "Tetap saja, Bukit Ibu\ntetap menyenangkan karena\nbanyak hal tumbuh di sana.\p"
 gText_1015_0036::
