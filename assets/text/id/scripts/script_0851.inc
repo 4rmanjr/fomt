@@ -3,5 +3,5 @@
 gText_0851_0000::
 	.string "Ya.\p"
 gText_0851_0001::
-	.string "Aku ingin memberimu hadiah,\njadi singkirkan apa yang \npegang. \p"
+	.string "Aku ingin memberimu hadiah,\njadi singkirkan apa yang \nsedang kamu pegang. \p"
 @ pad hex: 0000

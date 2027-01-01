@@ -778,7 +778,7 @@
 		.word gScriptReloc0775
 		.word gScriptReloc0776
 		.word gScriptReloc0777
-		.word gScriptReloc0778
+		.word gScript0778
 		.word gScriptReloc0779
 		.word gScriptReloc0780
 		.word gScriptReloc0781
@@ -813,7 +813,7 @@
 		.word gScriptReloc0810
 		.word gScriptReloc0811
 		.word gScriptReloc0812
-		.word gScriptReloc0813
+		.word gScript0813
 		.word gScriptReloc0814
 		.word gScriptReloc0815
 		.word gScriptReloc0816
@@ -850,7 +850,7 @@
 		.word gScriptReloc0847
 		.word gScriptReloc0848
 		.word gScriptReloc0849
-		.word gScriptReloc0850
+		.word gScript0850
 		.word gScriptReloc0851
 		.word gScriptReloc0852
 		.word gScript0853

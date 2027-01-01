@@ -4,27 +4,27 @@
 gText_0848_0000::
 	.string "Kamu menikah dengan \nDewi Panen!!\nSelamat!\p"
 gText_0848_0001::
-	.string "Aku cinta kamu, \n\xFF!. \p"
+	.string "Aku mencintaimu, \n\xFF!. \p"
 gText_0848_0002::
 	.string "Aku pikir kamu akan selalu bahagia \nbersama. \p"
 gText_0848_0003::
-	.string "Kita sudah menikah sekarang, jadi \nkamu harus memberi tahuku\nharus memanggilmu apa. \p"
+	.string "Kita sudah menikah sekarang, jadi \nkamu harus memberi tahu\nbagaimana harus memanggilmu. \p"
 gText_0848_0004::
 	.string "Nah, \xFF!, bagaimana\nkamu ingin dipanggil? \p"
 gText_0848_0005::
-	.string "Hanya namaku"
+	.string "Namaku saja"
 gText_0848_0006::
-	.string "Sayang"
+	.string "Cintaku"
 gText_0848_0007::
 	.string "Sayang"
 gText_0848_0008::
 	.string "Lainnya"
 gText_0848_0009::
-	.string "\xFF! adalah \nnama yang lucu, coba pikirkan \n. \p"
+	.string "\xFF! adalah \nnama yang lucu, kalau dipikir-pikir. \p"
 gText_0848_0010::
-	.string "Jadi, mulai sekarang aku akan menelepon\nkamu \xFF!. \p"
+	.string "Jadi, mulai sekarang aku akan memanggilmu\n\xFF!. \p"
 gText_0848_0011::
-	.string "Itu tidak terlalu menyenangkan!\nAku rasa aku akan menelepon kamu \n\xFF! alih-alih. \p"
+	.string "Itu tidak terlalu menyenangkan!\nAku rasa aku akan memanggilmu\n\xFF! saja. \p"
 gText_0848_0012::
 	.string "Itu membuatku agak \nmalu untuk mengatakannya! Aku pikir \n\xFF! lebih baik.\p"
 gText_0848_0013::
@@ -32,9 +32,9 @@ gText_0848_0013::
 gText_0848_0014::
 	.string "Entah kenapa menurutku itu\ncocok untukmu. Bagaimana dengan \n\xFF! sebagai gantinya?\p"
 gText_0848_0015::
-	.string "Aku lupa memberi tahumu, tapi\nAku sangat sibuk dengan tugas Harvest\nDewi. \p\fAku tidak akan bisa pulang\nsering, jadi kamu harus\nmelakukan semuanya, oke? \p"
+	.string "Aku lupa memberi tahumu, tapi\nAku sangat sibuk dengan tugas Dewi\nPanen. \p\fAku tidak akan bisa pulang\nsering, jadi kamu harus\nmelakukan semuanya, oke? \p"
 gText_0848_0016::
-	.string "Sampai jumpa sekarang!\p"
+	.string "Sampai jumpa!\p"
 gText_0848_0017::
 	.string ".......\nAku ingin tahu kapan dia akan datang \npulang...?\p"
 @ pad hex: 00
