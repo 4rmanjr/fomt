@@ -20,7 +20,7 @@ gText_1021_0007::
 gText_1021_0008::
 	.string "Tahu apa yang akan kulakukan? \nAku akan menukarnya dengan \nsesuatu yang aku inginkan. \p\fDuke tak akan sadar karena \ndia tidak akan tahu apa yang \ndi dalamnya!... \p"
 gText_1021_0009::
-	.string "Pokoknya, makasih banyak! \nkamu selalu memberi hadiah\nkepada penduduk kota seperti\njika kamu ingin memberikannya\nke beberapa orang, kamu harus memberi \nkepada semua orang, sekarang! \nBukan cuma gadis cantik, \nkamu dengar?! Ha ha... \nPokoknya, terima kasih lagi! \p"
+	.string "Pokoknya, makasih banyak!\nkamu selalu memberi hadiah\nkepada penduduk kota seperti\njika kamu ingin memberikannya\nke beberapa orang, kamu harus\nmemberi kepada semua orang,\nsekarang! Bukan cuma gadis\ncantik, kamu dengar?! Ha ha...\nPokoknya, terima kasih lagi!\p"
 gText_1021_0010::
 	.string "Terima kasih! Kamu\nadalah anak yang sangat\nbaik! Sungguh hal yang\nmenyegarkan setelah sekian\nlama bertahan dengan\nseseorang seperti Duke ...!\p"
 gText_1021_0011::
@@ -64,7 +64,7 @@ gText_1021_0029::
 gText_1021_0030::
 	.string "Percayakah kamu dengan waktu?!\nHari sepertinya berlalu \nbegitu cepat! Aku tak bisa buang\nwaktu lebih untuk bicara dengan Duke!\p"
 gText_1021_0031::
-	.string "Kamu bangun pagi,\n\xFF!. Aku kira kamu\ntak bisa tidur kalau kamu mengurus\npertanian sendirian!\nApa? Katamu kamu kadang\nmelakukannya?! Ya, sekali dalam \nsementara kamu perlu istirahat!\nJangan terlalu keras pada\ndiri sendiri - itulah yang \nAku selalu katakan!\p"
+	.string "Kamu bangun pagi, \xFF!. Aku\nkira kamu tak bisa tidur\nkalau kamu mengurus pertanian\nsendirian! Apa? Katamu kamu\nkadang melakukannya?! Ya,\nsekali dalam sementara kamu\nperlu istirahat! Jangan\nterlalu keras pada diri\nsendiri - itulah yang Aku\nselalu katakan!\p"
 gText_1021_0032::
 	.string "Hai, \xFF!. Apakah kamu\nmasih di sini? Kamu bekerja\nterlalu keras, hanya seperti\nElli, cucu Ellen. Dia tidak\nhanya bekerja untuk Dokter,\ntapi dia juga mencoba\nmembantu membesarkan Stu!\nSungguh gadis yang\nmalang!... Stu juga sering\nkesepian. Anak yang\nmalang!...Tidakkah kamu\nberpikir begitu, \xFF!?\p"
 gText_1021_0033::
@@ -72,9 +72,9 @@ gText_1021_0033::
 gText_1021_0034::
 	.string "Aku merasa sangat kesepian,\naku akhirnya berbicara dengan\nbanyak orang, tapi pada\nakhirnya hanya membuatku\nsemakin merindukan putriku\nbahkan lebih!... Kamu datang\nke kota ini oleh sendiri,\nbukan? Betapa beraninya!\p"
 gText_1021_0035::
-	.string "Hai, \xFF!!\nKamu sudah banyak bicara dengan Kai\n? Dia baru pertama ke kota\nketika dia masih remaja.\nDia meminta Gotz - dia adalah \npenebang kayu yang tinggal di\npegunungan - membangunkan pondok \n di Pantai Mineral.\p"
+	.string "Hai, \xFF!! Kamu sudah\nbanyak bicara dengan Kai ?\nDia baru pertama ke kota\nketika dia masih remaja. Dia\nmeminta Gotz - dia adalah\npenebang kayu yang tinggal\ndi pegunungan - membangunkan\npondok di Pantai Mineral.\p"
 gText_1021_0036::
-	.string "Lalu, Kai mengecat \nrumah barunya yang putih! Sungguh\nhal yang aneh untuk dilakukan!\nCarter adalah topik besar \npercakapan saat dia pertama \ndatang ke kota juga, tapi \nKai tampak mengganggu semua \npria lain.\nKalau aku bilang suka Kai, \nDuke-ku akan meledak!\nPria konyol sekali saat mereka\nterlalu sombong!\p"
+	.string "Lalu, Kai mengecat rumah\nbarunya yang putih! Sungguh\nhal yang aneh untuk\ndilakukan! Carter adalah\ntopik besar percakapan saat\ndia pertama datang ke kota\njuga, tapi Kai tampak\nmengganggu semua pria lain.\nKalau aku bilang suka Kai,\nDuke-ku akan meledak! Pria\nkonyol sekali saat mereka\nterlalu sombong!\p"
 gText_1021_0037::
 	.string "Hai, \xFF!. Bagaimana\nkehidupan di pertanian?\nBerbicara tentang pertanian,\ngadis dari Peternakan Yodel\nmeninggalkan kota ini pada\nwaktu yang sama sebagai putri\naku sendiri. Barley sudah\nsangat tua, dan dia sendirian!\nAku merasa sangat kasihan\npadanya... Dan, ketika dia\nakhirnya kembali, setelah 10\ntahun, Joanna membawa kembali\ngadis kecil bersamanya! Barley\npasti sangat kaget! Lalu,\nsebagai tambahan off, Joanna\nmeninggalkan gadis kecilnya ,\nMay, dan berangkat lagi! Aku\nmerasa kasihan pada gadis\nkecil yang malang...!\p"
 gText_1021_0038::
@@ -84,7 +84,7 @@ gText_1021_0039::
 gText_1021_0040::
 	.string "Kamu belum pernah mendengar\ntentang Rod, bukan? Dia suami\nLillian, dan orang yang\nmembawa pengirim Zack ke kota\nini. Ketika Rod bertemu Zack\ndalam perjalanannya, dan\nmendengar bahwa dia tidak\npunya keluarga atau pekerjaan,\ndia segera membawanya kembali\nke rumahnya sendiri. Segala\nsesuatunya pasti banyak\nbergerak lebih lancar di sini\ndengan Zack yang sedang\nbekerja, itu pasti!\p"
 gText_1021_0041::
-	.string "Tapi tahukah kamu?\nZack jatuh cinta pada \nLillia! Dia adalah istri dari \norang yang menyelamatkannya, jadi\ndia tak bisa menindaklanjuti, tapi\ntak bisa melupakan cintanya, \njuga! Oh, kemanusiaan!\nLillian bukan tipe \norang yang akan \nsadar, dan tentu saja aku\ntak akan pernah bilang padanya.\n\x22Jangan bikin masalah\x22,\nitu yang selalu aku katakan!\p"
+	.string "Tapi tahukah kamu? Zack\njatuh cinta pada Lillia! Dia\nadalah istri dari orang yang\nmenyelamatkannya, jadi dia\ntak bisa menindaklanjuti,\ntapi tak bisa melupakan\ncintanya, juga! Oh,\nkemanusiaan! Lillian bukan\ntipe orang yang akan sadar,\ndan tentu saja aku tak akan\npernah bilang padanya.\n\x22Jangan bikin masalah\x22,\nitu yang selalu aku katakan!\p"
 gText_1021_0042::
 	.string "Dan bagaimana kabarmu hari\nini, \xFF!? Aku baru saja\nselesai berbicara dengan Anna.\nDia dulu tinggal dekat tempat\ntinggal putriku sekarang. Aku\ningin tahu kehidupan seperti\napa yang dia jalani...\p"
 gText_1021_0043::
@@ -106,7 +106,7 @@ gText_1021_0050::
 gText_1021_0051::
 	.string "Percayakah kamu! Duke\nmembuka tab lain di\nSupermarket! 5000G! Aku\nsangat malu! Dia bahkan\ntidak memberi tahuku!\p"
 gText_1021_0052::
-	.string "Jeff bahkan tak boleh membiarkan\nDuke beli barang kredit\nlagi! Lagi pula,\naku yang harus bayar \nsemua! Doug juga bilang \nbahwa Duke menelepon Aja dari\nPenginapan hampir setiap hari!\nBayangkan saja tagihan telepon\n! Apa yang harus kulakukan?!\p"
+	.string "Jeff bahkan tak boleh\nmembiarkan Duke beli barang\nkredit lagi! Lagi pula, aku\nyang harus bayar semua!\nDoug juga bilang bahwa Duke\nmenelepon Aja dari Penginapan\nhampir setiap hari! Bayangkan\nsaja tagihan telepon ! Apa\nyang harus kulakukan?!\p"
 gText_1021_0053::
 	.string "Halo, \xFF!.\nSejak Cliff mulai \ndatang, kami semua makan \ndi Penginapan pada hari Sabtu\nsebelum pergi ke Gereja.\nIni hampir seperti\nkeluarga sungguhan!\p"
 gText_1021_0054::

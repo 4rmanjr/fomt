@@ -31,7 +31,7 @@ gText_0819_0013::
 gText_0819_0014::
 	.string "Para dewa pasti akan\nmenghukum kamu jika kamu\nmelanjutkan ini kebodohan!\p"
 gText_0819_0015::
-	.string "Kamu terlalu bodoh untuk pikir \napa yang membuat orang \nsangat marah!?...\p"
+	.string "Kamu terlalu bodoh untuk\npikir apa yang membuat\norang sangat marah!?...\p"
 gText_0819_0016::
 	.string "Apakah kamu tidak malu \npada dirimu sendiri? \nKamu seharusnya begitu!\p"
 gText_0819_0017::

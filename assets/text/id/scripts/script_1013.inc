@@ -46,7 +46,7 @@ gText_1013_0020::
 gText_1013_0021::
 	.string "Hujan turun sepanjang hari!\p"
 gText_1013_0022::
-	.string "Tumbuhan memiliki kekuatan\nhidup menakjubkan! Kalau ketemu \nbenih 100 tahun lalu, \p\flalu beri air dan matahari,\nitu akan mekar!\p"
+	.string "Tumbuhan memiliki kekuatan\nhidup menakjubkan! Kalau\nketemu benih 100 tahun lalu,\p\flalu beri air dan\nmatahari, itu akan mekar!\p"
 gText_1013_0023::
 	.string "Hai, \xFF!. \nBagaimana \xFF*?\p"
 gText_1013_0024::

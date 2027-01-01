@@ -62,7 +62,7 @@ gText_1027_0028::
 gText_1027_0029::
 	.string "Pernahkah kamu mencicipi \nwine dari sekitar sini?\p\f Patut dicoba. \p"
 gText_1027_0030::
-	.string "Aku sudah coba arak beras, tapi\nAku tak bisa memastikan \nmana yang lebih enak. \p"
+	.string "Aku sudah coba arak beras,\ntapi Aku tak bisa memastikan\nmana yang lebih enak.\p"
 gText_1027_0031::
 	.string "Hai, \xFF!. \nMalam yang menyenangkan \nmalam ini, ya?\p"
 gText_1027_0032::

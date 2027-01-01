@@ -36,7 +36,7 @@ gText_1028_0015::
 gText_1028_0016::
 	.string "Aku mendengar bahwa\nperalatan yang mereka\ndapatkan di \xFF+ semuanya\pyang terbaik.\nKamu harus\npergi lihat.\p"
 gText_1028_0017::
-	.string "Dulu ada pria bernama \nLouis tinggal di rumah aku.\p\fDia meneliti serangga, katanya \nbahwa Kota Mineral penuh \nserangga langka. \p\fSuatu hari dia keluar untuk \nmenangkap kupu-kupu dan \ntidak pernah kembali!\p"
+	.string "Dulu ada pria bernama Louis\ntinggal di rumah aku.\p\fDia meneliti serangga,\nkatanya bahwa Kota Mineral\npenuh serangga langka.\p\fSuatu hari dia keluar\nuntuk menangkap kupu-kupu\ndan tidak pernah kembali!\p"
 gText_1028_0018::
 	.string "Aku sedang beristirahat\nsekarang. Jangan ganggu\naku. Kembali lagi nanti.\p"
 gText_1028_0019::

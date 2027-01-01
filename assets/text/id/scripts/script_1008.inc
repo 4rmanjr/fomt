@@ -108,7 +108,7 @@ gText_1008_0051::
 gText_1008_0052::
 	.string "Apa!!!....\p"
 gText_1008_0053::
-	.string "Bayinya selalu membuat\nterjaga di malam hari sambil menangis,\njadi aku kurang tidur\p\ntidur!\p\fAku lihat kamu tidak punya\nmasalah yang sama!\p"
+	.string "Bayinya selalu membuat terjaga\ndi malam hari sambil menangis,\njadi aku kurang tidur\p\ntidur!\p\fAku lihat kamu tidak\npunya masalah yang sama!\p"
 gText_1008_0054::
 	.string "Apakah menurutmu dia \nmendapatkan kenakalan ini dari\npihak keluargamu\p\natau keluargaku?\p"
 gText_1008_0055::
@@ -274,7 +274,7 @@ gText_1008_0134::
 gText_1008_0135::
 	.string "Bagaimana kabarmu,\n\xFF!?\p"
 gText_1008_0136::
-	.string "Kuharap aku punya seseorang\n yang bisa diandalkan sepertimu\nsuami, \xFF!.\p"
+	.string "Kuharap aku punya seseorang\nyang bisa diandalkan\nsepertimu suami, \xFF!.\p"
 gText_1008_0137::
 	.string "Puncak pagi ini\nuntukmu, \xFF!. \p"
 gText_1008_0138::
