@@ -9,7 +9,7 @@ gText_0976_0002::
 gText_0976_0003::
 	.string "Kamu memancing \xFF%.\nBesarnya \xFF&m\xFF'cm.\p"
 gText_0976_0004::
-	.string "Itu adalah Raja Sungai!\p"
+	.string "Itu Raja Sungai!\p"
 gText_0976_0005::
 	.string "Ini adalah ukuran maksimum\nuntuk \xFF%.\p"
 gText_0976_0006::
