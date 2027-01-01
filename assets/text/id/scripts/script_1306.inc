@@ -11,7 +11,7 @@ gText_1306_0003::
 gText_1306_0004::
 	.string "Kenapa kamu tampak terkejut?\nBahkan aku bisa membuat\nsesuatu yang enak untuk \p\nFestival Malam Berbintang. \p\fAyo makan!\p"
 gText_1306_0005::
-	.string "Aku membuat pesta lezat\nuntuk Festival Malam\nBerbintang.\p\fAyo makan bersama, \nbaiklah?\p"
+	.string "Aku buat pesta lezat untuk\nFestival Malam Berbintang.\p\fAyo makan bersama, \nbaiklah?\p"
 gText_1306_0006::
 	.string "Butuh seharian membuat\npesta ini untuk Festival\nMalam Berbintang. \p\fAyo kita bertiga makan!\p"
 gText_1306_0007::
