@@ -3,6 +3,6 @@
 gText_0800_0000::
 	.string "Yo, \xFF!!\p"
 gText_0800_0001::
-	.string "Aku akhirnya merasa ingin \n mulai bekerja. Maaf sudah membuatmu\nmenunggu. \p"
+	.string "Aku akhirnya siap bekerja.\nMaaf sudah membuatmu\nmenunggu. \p"
 gText_0800_0002::
-	.string "Apakah kamu datang untuk bertanya tentang \nan ekspansi? Aku ingin\nmelakukannya! \p"
+	.string "Kamu datang untuk tanya\nsoal perluasan? Aku mau\nmelakukannya! \p"

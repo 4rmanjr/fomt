@@ -6,9 +6,9 @@ gText_0821_0000::
 gText_0821_0001::
 	.string "Hewan yang sehat."
 gText_0821_0002::
-	.string "Bertemanlah dengan penduduk kota."
+	.string "Berteman dengan warga kota."
 gText_0821_0003::
-	.string "Pengiriman dengan harga tinggi."
+	.string "Kirim dengan harga mahal."
 gText_0821_0004::
 	.string "Aku harap keinginanku \nmenjadi kenyataan...\p"
 @ pad hex: 0000

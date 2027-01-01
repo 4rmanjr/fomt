@@ -3,9 +3,9 @@
 gText_0898_0000::
 	.string "Hei, pernikahannya akan segera\n dimulai!\p"
 gText_0898_0001::
-	.string "Pernikahan siapa?\n Milikku dan Popuri, tentu saja \n!\p\fKamu belum mendengar kabar dari Rick?\nIni dimulai sekarang. \nAyo pergi!\p"
+	.string "Pernikahan siapa?\nMilikku dan Popuri, tentu saja!\p\fKamu belum dengar dari Rick?\nIni mulai sekarang. \nAyo pergi!\p"
 gText_0898_0002::
-	.string "Kamu sekarang dapat mencium pengantin wanita.\p"
+	.string "Silakan cium pengantin.\p"
 gText_0898_0003::
 	.string "Untuk pengantin baru!\p"
 @ pad hex: 000000

@@ -12,11 +12,11 @@ gText_0849_0003::
 gText_0849_0004::
 	.string "Ulang tahunku? \nHmm...\nSampai jumpa.\p"
 gText_0849_0005::
-	.string "Aku tidak menyangka kamu akan lupa.\nIni hadiah untukmu. \p"
+	.string "Tak kusangka kamu lupa.\nIni hadiah untukmu. \p"
 gText_0849_0006::
 	.string "Ini dia. \p"
 gText_0849_0007::
-	.string "Aku akan memberimu \nhadiah sekarang, jadi singkirkan \napa yang kamu pegang. \p"
+	.string "Aku mau memberimu hadiah,\njadi singkirkan dulu\napa yang kamu pegang. \p"
 gText_0849_0008::
 	.string "Ulang tahunmu? \nHmm...\nSampai jumpa.\p"
 @ pad hex: 0000

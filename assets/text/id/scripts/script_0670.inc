@@ -9,7 +9,7 @@ gText_0670_0002::
 gText_0670_0003::
 	.string "Bukankah itu luar biasa!?\p"
 gText_0670_0004::
-	.string "Dia melangkah sendiri\nhari ini. Cepat untuk usianya.\nDewasa sebelum waktunya, sepertimu!\p"
+	.string "Dia melangkah sendiri\nhari ini. Cepat untuk usianya.\nDewasa duluan, sepertimu!\p"
 gText_0670_0005::
 	.string "Atau semua orang tua merasa\nbayinya paling pintar...?\p"
 @ pad hex: 00

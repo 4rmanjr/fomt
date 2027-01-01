@@ -15,5 +15,5 @@ gText_0704_0005::
 gText_0704_0006::
 	.string "Wah Karen...Terima kasih!\p"
 gText_0704_0007::
-	.string "Tak perlu berterima kasih!\nKita kan sudah menikah.\nItu biasa dilakukan suami istri.\p"
+	.string "Tak perlu berterima kasih!\nKita kan sudah menikah.\nItu biasa suami istri.\p"
 @ pad hex: 00

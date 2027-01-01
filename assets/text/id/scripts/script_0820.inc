@@ -3,7 +3,7 @@
 gText_0820_0000::
 	.string "Kamu telah menemukan \nPermata Kebenaran terakhir. \p\fSilakan ikuti aku.\p"
 gText_0820_0001::
-	.string "Kamu sekarang dapat menukarkan semua \nPermata Kebenaran dengan \nPermata Kebenaran Agung. \p"
+	.string "Sekarang kamu bisa menukar\nsemua Permata Kebenaran\ndengan Permata Agung. \p"
 gText_0820_0002::
-	.string "...Tapi, sepertinya kamu tidak bisa \nmembawanya lagi. \p\fKembalilah ketika \nbebanmu lebih ringan. \p"
+	.string "...Tapi sepertinya kamu tak\nbisa membawa lagi. \p\fKembali saat bebanmu\nlebih ringan. \p"
 @ pad hex: 00
