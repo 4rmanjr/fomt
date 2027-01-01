@@ -6,7 +6,7 @@ gText_0536_0000::
 gText_0536_0001::
 	.string "Musim panas"
 gText_0536_0002::
-	.string "Jatuh"
+	.string "Musim gugur"
 gText_0536_0003::
 	.string "Musim dingin"
 gText_0536_0004::
