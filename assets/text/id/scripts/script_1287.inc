@@ -5,5 +5,5 @@ gText_1287_0000::
 gText_1287_0001::
 	.string "Bahkan aku merasa bersemangat \ntahun ini. \p"
 gText_1287_0002::
-	.string "Sayang sekali bagimu.\nNamun, jangan marah. \nBerusaha lebih keras lagi tahun depan!\p"
+	.string "Sayang sekali bagimu.\nNamun, jangan kesal. \nBerusaha lebih keras lagi tahun depan!\p"
 @ pad hex: 00

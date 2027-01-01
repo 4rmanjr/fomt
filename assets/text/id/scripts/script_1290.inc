@@ -6,7 +6,7 @@ gText_1290_0000::
 gText_1290_0001::
 	.string "Aku menunggu!\p"
 gText_1290_0002::
-	.string "Terima kasih banyak!\nSekarang. \p"
+	.string "Terima kasih banyak!\nSampai jumpa. \p"
 gText_1290_0003::
 	.string "Ini bukan hadiah!\p"
 @ pad hex: 00
