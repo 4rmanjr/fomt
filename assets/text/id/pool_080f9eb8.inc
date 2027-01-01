@@ -17109,8 +17109,7 @@ gUnk_081179AC::
 	.string "Permata Sakti\n"
 @ blob gUnk_081179BC off=0x1179BC size=8
 gUnk_081179BC::
-	.string "Energi"
-	.string ""
+	.string "Energi "
 @ blob gUnk_081179C4 off=0x1179C4 size=4
 gUnk_081179C4::
 @ hex: 2F000000
