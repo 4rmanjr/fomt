@@ -39,9 +39,9 @@ make compare                  # fomt.gba: OK
 
 <!-- STATUS:BEGIN -->
 Script berteks (EN): **1167**
-Overlay ID: **49** · tersisa: **1118**
-Sudah diterjemahkan: 0001-0003, 0005-0013, 0016-0052
-Berikutnya: 0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072
+Overlay ID: **59** · tersisa: **1108**
+Sudah diterjemahkan: 0001-0003, 0005-0013, 0016-0062
+Berikutnya: 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0085, 0087, 0094
 <!-- STATUS:END -->
 
 - [x] Pilot overlay: `script_0002`, `script_0003`
