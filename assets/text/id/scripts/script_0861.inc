@@ -12,7 +12,7 @@ gText_0861_0003::
 gText_0861_0004::
 	.string "Hari jadi kami"
 gText_0861_0005::
-	.string "hari jadiku"
+	.string "Hari jadiku"
 gText_0861_0006::
 	.string "Ulang tahunmu"
 gText_0861_0007::
@@ -26,7 +26,7 @@ gText_0861_0010::
 gText_0861_0011::
 	.string "Aku sangat bersenang-senang hari ini!\nAku akan tidur nyenyak...\p"
 gText_0861_0012::
-	.string "ulang tahunku? \nHmm...\nSampai jumpa.\p"
+	.string "Ulang tahunku? \nHmm...\nSampai jumpa.\p"
 gText_0861_0013::
 	.string "Ulang tahunku"
 gText_0861_0014::
@@ -34,7 +34,7 @@ gText_0861_0014::
 gText_0861_0015::
 	.string "Kamu sekarang sudah menjadi pria dewasa.\nMeskipun begitu, kamu masih terlihat \nlebih seperti bayi bagiku...\p"
 gText_0861_0016::
-	.string "ulang tahun \xFF*? \nHmm...\nSampai jumpa.\p"
+	.string "Ulang tahun \xFF*? \nHmm...\nSampai jumpa.\p"
 gText_0861_0017::
 	.string "Cepat selesaikan pekerjaan. \p"
 @ pad hex: 0000

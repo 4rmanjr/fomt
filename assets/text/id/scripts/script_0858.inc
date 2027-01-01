@@ -20,7 +20,7 @@ gText_0858_0007::
 gText_0858_0008::
 	.string "Lebih baik aku minta maaf nanti.\p"
 gText_0858_0009::
-	.string "ulang tahunmu? \nHmm...\nSampai jumpa.\p"
+	.string "Ulang tahunmu? \nHmm...\nSampai jumpa.\p"
 gText_0858_0010::
 	.string "Ya, ini hari ulang tahunku!\p\fKamu belum bilang apa-apa, \njadi kupikir kamu lupa. \p"
 gText_0858_0011::
@@ -32,6 +32,6 @@ gText_0858_0013::
 gText_0858_0014::
 	.string "Berapa umur aku...?\nAku lupa!\p"
 gText_0858_0015::
-	.string "ulang tahun \xFF*? \nHmm...\nSampai jumpa.\p"
+	.string "Ulang tahun \xFF*? \nHmm...\nSampai jumpa.\p"
 gText_0858_0016::
 	.string "Cepat selesaikan pekerjaan. \p"

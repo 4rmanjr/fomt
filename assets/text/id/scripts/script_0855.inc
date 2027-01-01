@@ -16,13 +16,13 @@ gText_0855_0005::
 gText_0855_0006::
 	.string "Ulang tahun \xFF*"
 gText_0855_0007::
-	.string "ulang tahunmu? \nHmm...\nSampai jumpa.\p"
+	.string "Ulang tahunmu? \nHmm...\nSampai jumpa.\p"
 gText_0855_0008::
 	.string "Lebih baik aku minta maaf nanti.\p"
 gText_0855_0009::
-	.string "ulang tahunku? \nHmm...\nSampai jumpa.\p"
+	.string "Ulang tahunku? \nHmm...\nSampai jumpa.\p"
 gText_0855_0010::
-	.string "Aku tidak berpikir kamu akan lupa! \nIni hidangan spesial\nAku buat.\p"
+	.string "Tidak kusangka kamu lupa! \nIni hidangan spesial\nAku buat.\p"
 gText_0855_0011::
 	.string "Aku ingin tahu apakah \xFF*\n akan bisa terbang seperti\naku ketika dia bertambah dewasa...?\p"
 gText_0855_0012::

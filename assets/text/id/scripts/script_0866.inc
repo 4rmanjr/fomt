@@ -13,11 +13,11 @@ gText_0866_0004::
 gText_0866_0005::
 	.string "Hhhrrr...\nWaaa!!....\p"
 gText_0866_0006::
-	.string "Ini dia...\nSemua sudah diperbaiki!\p"
+	.string "Ini dia...\nSudah beres!\p"
 gText_0866_0007::
-	.string "Bagus!\p"
+	.string "Goo!\p"
 gText_0866_0008::
-	.string "Sekarang \xFF*'s\nboo-boo telah disembuhkan, \nAku akan pergi sekarang. Sampai jumpa.\p"
+	.string "Sekarang luka \xFF*\nsudah sembuh, \naku pergi dulu. Sampai jumpa.\p"
 gText_0866_0009::
 	.string "Dia benar-benar bisa \nmelakukan apa saja...\p"
 @ pad hex: 0000
