@@ -13,5 +13,5 @@ gText_0815_0004::
 gText_0815_0005::
 	.string "Jadi, kami punya hadiah \nuntuk kamu. \p"
 gText_0815_0006::
-	.string "Datang lagi tahun depan, kawan!\p"
+	.string "Datang lagi tahun depan!\p"
 @ pad hex: 0000

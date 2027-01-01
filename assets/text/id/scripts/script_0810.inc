@@ -5,7 +5,7 @@ gText_0810_0000::
 gText_0810_0001::
 	.string "Namaku Won, \ndan penjual pengembara\ndari Timur. \p\fSenang berkenalan. \p"
 gText_0810_0002::
-	.string "Aku punya banyak Benih langka!\nKamu akan sangat senang\nmembelinya. \p\fAku menginap di tempat Zack,\njadi datanglah kapan saja untuk \nmelihat!\p"
+	.string "Aku punya banyak Benih langka!\nKamu akan sangat senang\nmembelinya. \p\fAku menginap di tempat Zack,\njadi datang kapan saja untuk\nmelihat!\p"
 gText_0810_0003::
 	.string "Aku harus berkeliling\nsekarang. \nAku menunggumu. \p"
 @ pad hex: 000000

@@ -9,7 +9,7 @@ gText_0801_0002::
 gText_0801_0003::
 	.string "Seharusnya aku yang \n berpatroli di gunung, \nbukan kamu. \p\fTerima kasih telah membantu, \nGotz. \p"
 gText_0801_0004::
-	.string "Jangan khawatir tentang hal itu. \nAku tahu lebih banyak tentang \ngunung daripada kamu.\p\f Selain itu, berpatroli adalah\nide aku. \p"
+	.string "Jangan khawatir. \nAku tahu lebih banyak soal \ngunung darimu.\p\fLagipula, berpatroli itu\nide aku. \p"
 gText_0801_0005::
 	.string "...........\p\fSudah cukup lama\n sejak istri dan \nputrimu meninggal di \p\ngunung. \p"
 gText_0801_0006::

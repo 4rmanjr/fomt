@@ -17,7 +17,7 @@ gText_0661_0006::
 gText_0661_0007::
 	.string "Itu anak yang sehat. \nKamu harus pergi bersama \nElli sekarang.\p"
 gText_0661_0008::
-	.string "Sudah banyak kelahiran yang\nkusaksikan, tapi bayiku sendiri\nyang pasti paling lucu!\p\fSudah pikirkan nama yang\nbagus, \xFF)?\p"
+	.string "Banyak kelahiran yang sudah\nkusaksikan, tapi bayiku\npasti yang paling lucu!\p\fSudah pikirkan nama\nbagus, \xFF)?\p"
 gText_0661_0009::
 	.string "\xFF*...\nMenurutku itu cocok untuknya!\p"
 gText_0661_0010::

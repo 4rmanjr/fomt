@@ -1,5 +1,5 @@
 @ rom: (script 843) size 0xF3 sha256:76451cd63eb95c6bebddc0633eb49dbc0d5cdd74bbe19dd59be7e75c84ab3c2c
 @ CODE hex: 74000000226e012301213e000000230123002135000000230123002135000000230123012133000000230022be00211b000000211f000000231f212c0000002339212f000000230021210000002120000000231f2180000000231f22b80b2187000000226e012302213e0000002301230121340000002000
 gText_0843_0000::
-	.string "Ta-daaaa!\nKamu telah mencapai B200.\p\fItu saja.\nMasih ada lagi.\nSemoga berhasil.  Sampai jumpa.\p"
+	.string "Ta-daaaa!\nKamu sudah mencapai B200.\p\fItu saja.\nMasih ada lagi.\nSemoga berhasil. Sampai jumpa.\p"
 @ pad hex: 00

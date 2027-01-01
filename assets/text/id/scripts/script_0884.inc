@@ -3,5 +3,5 @@
 gText_0884_0000::
 	.string "Berapa lama Jeff akan\nterus menangis seperti ini?\p\fDia sudah seperti ini sejak\nkemarin!\p"
 gText_0884_0001::
-	.string "Jeff menangis ketika Karen berkata \ndia akan menikahi Rick\nsaat masih kecil juga!...\p\fKamu pasti mengira dia sudah terbiasa \ndengan gagasan itu sekarang...\p"
+	.string "Jeff menangis saat Karen bilang\ndia mau menikahi Rick\nsejak kecil dulu!...\p\fKau pasti kira dia sudah biasa\ndengan gagasan itu...\p"
 @ pad hex: 0000

@@ -1,4 +1,4 @@
 @ rom: (script 814) size 0x1F4 sha256:4cd1e825e1e711687ced9007bc16b526e1efca2c496856d49b0260044bb2add4
 @ CODE hex: d0000000213f0000002301121b140000002300181600000023011b2a0000002300229201210d00000018340000002300225201210d000000232222e40022910023012102000000232222f207210d000000230223012134000000211f000000235f212f0000002322212c000000230021210000002120000000232223032105000000232222f607210d0000002322223f01230121080000002322210c000000232223012105000000232223002301210a0000002322210c0000002322210f00000023222180000000223e012302213e0000002020
 gText_0814_0000::
-	.string "Halo. \p\fNamaku Lou. Aku datang ke \nKota Mineral setiap minggu \nuntuk membeli makanan. \p\fMakanan dari Kota Mineral \nsangat lezat, aku \nmemutuskan untuk menggunakannya di \p\npenginapanku sendiri! \p\fAku ada di Penginapan di sini setiap \nSenin, jadi datanglah jika kamu\ningin menjual sesuatu! \p"
+	.string "Halo. \p\fNamaku Lou. Aku ke\nKota Mineral tiap minggu \nuntuk beli makanan. \p\fMakanan Kota Mineral \nsangat lezat, aku \nmemakai itu di \p\npenginapanku sendiri! \p\fAku ada di Penginapan tiap \nSenin, jadi mampirlah jika\nmau menjual sesuatu! \p"
