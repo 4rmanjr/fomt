@@ -26,17 +26,17 @@ gText_0998_0010::
 gText_0998_0011::
 	.string "Ibuku selalu\nmemakai Parfum ini...\p\fAyahku akan membawanya \nkembali dari kota...\p"
 gText_0998_0012::
-	.string "Terima kasih banyak!\p\fSebagai ucapan terima kasih, aku akan mengajarimu\nresep bagus untuk campuran \njus buah dan sayuran.\p\fAku tidak punya apa-apa untuk \nmenulisnya, tapi \ningat saja ya?\p\fBahan-bahannya yang kamu butuhkan\nadalah Stroberi, Nanas,\nAnggur, Wortel, Mentimun,\p\fKubis, dan Apel. Jika kamu\nlupa salah satu dari ini, \nresep tidak akan berfungsi.\p\fKamu memerlukan Mixer, dan \nPisau jika ada.\p\fJika kamu menambahkan Gula dan Garam,\nrasanya juga akan lebih enak. \p\fKamu dapat menambahkan \nbuah atau sayuran lain yang kamu\ninginkan.\p\fKuharap kamu menyukainya!\p"
+	.string "Terima kasih banyak!\p\fSebagai balasan, kuajari\nresep bagus untuk campuran \njus buah dan sayuran.\p\fAku tidak punya apa-apa untuk \nmenulisnya, tapi \ningat saja ya?\p\fBahan yang kamu butuhkan\nadalah Stroberi, Nanas,\nAnggur, Wortel, Mentimun,\p\fKubis, dan Apel. Jika kamu\nlupa salah satu dari ini, \nresep tidak akan berfungsi.\p\fKamu memerlukan Mixer, dan \nPisau jika ada.\p\fKalau ditambah Gula dan Garam,\nrasanya juga akan lebih enak. \p\fKamu dapat menambahkan \nbuah atau sayur lain yang kamu\ninginkan.\p\fKuharap kamu menyukainya!\p"
 gText_0998_0013::
 	.string "Bulu Biru...\nAda yang aku kenal...?\p"
 gText_0998_0014::
-	.string "Pernahkah kamu mendengar tentang \nForget-me-not Valley?\p\fRumornya adalah \ndokter lain yang aku kenal tinggal di sana.\p\fDia mungkin terlihat sedikit \naneh, tetapi keahliannya\nadalah yang terbaik. \p"
+	.string "Pernah dengar tentang \nForget-me-not Valley?\p\fRumornya adalah \ndokter lain yang kukenal di sana.\p\fDia mungkin terlihat sedikit \naneh, tetapi keahliannya\nadalah yang terbaik. \p"
 gText_0998_0015::
 	.string "Jadi, \xFF!, bagaimana\nkehidupan pernikahannya?\p"
 gText_0998_0016::
 	.string "Kesehatan memang yang paling\npenting lho.\nDatanglah kapan saja jika kamu\p\nmerasa tidak enak badan.\p"
 gText_0998_0017::
-	.string "Bagaimana perasaanmu akhir-akhir ini?\p"
+	.string "Apa kabar akhir-akhir ini?\p"
 gText_0998_0018::
 	.string "Datanglah kapan pun kamu\n merasa tidak enak badan. \p\fTentu saja, biayanya \nsedikit, tapi \nsepadan!\p"
 gText_0998_0019::
@@ -44,7 +44,7 @@ gText_0998_0019::
 gText_0998_0020::
 	.string "Aku tidak bisa berbuat apa-apa\ndi sini tanpa \nElli, lho.\p"
 gText_0998_0021::
-	.string "Kalau saja aku bisa berbuat\nlebih banyak untuk menyembuhkan orang...\p"
+	.string "Kalau saja aku bisa berbuat\nlebih banyak menyembuhkan orang...\p"
 gText_0998_0022::
 	.string "Akhir-akhir ini aku merasa\nkekuatanku sebagai dokter \ntidak cukup...\p"
 gText_0998_0023::
@@ -62,7 +62,7 @@ gText_0998_0028::
 gText_0998_0029::
 	.string "Tidak terjadi apa-apa\npada Elli, kan?!\p"
 gText_0998_0030::
-	.string "Kamu di sini hanya untuk \nkunjungan sosial? Kamu benar-benar\nharus kembali ke rumah!\p"
+	.string "Kamu di sini hanya untuk \nkunjungan sosial? Kamu memang\nharus kembali ke rumah!\p"
 gText_0998_0031::
 	.string "Ada apa...?\p"
 gText_0998_0032::
@@ -76,11 +76,11 @@ gText_0998_0035::
 gText_0998_0036::
 	.string "Buku Basil sangat \nberguna bagi dokter!\p"
 gText_0998_0037::
-	.string "Setiap kali Klinik\ntutup, aku pergi ke \nBukit Ibu untuk mencari jamu.\p\fZack mengambilkan beberapa untukku, \ntapi aku butuh lebih dari itu.\p"
+	.string "Setiap kali Klinik\ntutup, aku pergi ke \nBukit Ibu untuk mencari jamu.\p\fZack mengambilkan untukku, \ntapi aku butuh lebih dari itu.\p"
 gText_0998_0038::
-	.string "Beritahu aku jika kamu menemukan\ntempat yang bagus untuk tanaman herbal, oke?\p"
+	.string "Bilang kalau kamu menemukan\ntempat bagus untuk herbal, oke?\p"
 gText_0998_0039::
 	.string "Carter itu sedikit aneh,\ntapi aku percaya padanya.\p"
 gText_0998_0040::
-	.string "Suatu saat aku berbicara dengan Manna\ntentang sesuatu, dan \nhari berikutnya semua orang tahu \p\ntentang hal itu!\p"
+	.string "Suatu hari aku bicara dengan Manna\ntentang sesuatu, dan \nbesoknya semua orang tahu \p\ntentang hal itu!\p"
 @ pad hex: 00
