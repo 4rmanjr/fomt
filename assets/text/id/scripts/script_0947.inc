@@ -13,7 +13,7 @@ gText_0947_0004::
 gText_0947_0005::
 	.string "Aku hanya melakukan tugasku. \nBagaimana perasaan kakimu? \p"
 gText_0947_0006::
-	.string "Mereka terluka, seperti biasa. \p"
+	.string "Kaki ini sakit, seperti biasa. \p"
 gText_0947_0007::
 	.string ".........\p"
 gText_0947_0008::

@@ -11,7 +11,7 @@ gText_0944_0003::
 gText_0944_0004::
 	.string "Dokter...Aku tersentuh kamu \nmengkhawatirkan aku! \p"
 gText_0944_0005::
-	.string "Yah, aku tidak bisa menjalankan \nClinic tanpamu! \p"
+	.string "Yah, aku tidak bisa menjalankan \nKlinik tanpamu! \p"
 gText_0944_0006::
 	.string "Apakah hanya itu...?\p"
 gText_0944_0007::
