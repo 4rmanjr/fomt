@@ -3,6 +3,6 @@
 gText_1178_0000::
 	.string "Aku pikir Sapi akan \nmenang. Giginya paling bagus!\p"
 gText_1178_0001::
-	.string "Sapi kamu memiliki gigi yang bagus, \n juga. Aku pikir itu bisa menang.\p"
+	.string "Sapimu juga punya gigi yang bagus. Aku pikir itu bisa menang.\p"
 gText_1178_0002::
 	.string "Sayang sekali tahun ini,\ntetapi kamu harus mencoba lagi \ntahun depan. \p"
