@@ -11,7 +11,7 @@ gText_0874_0003::
 gText_0874_0004::
 	.string "Tak ingat aku dulu menangis\nsaat kamu melemparku ke\ntanah?\p"
 gText_0874_0005::
-	.string "Sudah kubilang tak ingat,\njadi tak ingat!\nAku pulang sekarang!\p"
+	.string "Sudah kubilang, aku tak\ningat, jadi tak ingat!\nAku pulang sekarang!\p"
 gText_0874_0006::
 	.string "Apa yang membuatmu marah?\nTunggu!\p"
 @ pad hex: 000000
