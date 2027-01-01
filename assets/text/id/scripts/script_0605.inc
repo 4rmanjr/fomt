@@ -10,7 +10,7 @@ gText_0605_0002::
 gText_0605_0003::
 	.string "Ulang tahunku"
 gText_0605_0004::
-	.string "Ulang tahunku?!?\nIni berarti kamu tidak \nbenar-benar mengingat ulang tahun\p\n atau hari jadi kita!\p\fJadi begitu saja hadiahmu!\p"
+	.string "Ulang tahunku?!?\nBerarti kamu tak ingat\nulang tahun \p\natau hari jadi kita!\p\fJadi tak ada hadiahmu!\p"
 gText_0605_0005::
 	.string "Tentu saja! Aku tahu \nkamu akan ingat! Kamu sangat\n perhatian, \xFF).\p\fIni hadiah untukmu!\p"
 gText_0605_0006::
@@ -18,4 +18,4 @@ gText_0605_0006::
 gText_0605_0007::
 	.string "Aku akan memberimu \nhadiah, jadi kosongkan \ntanganmu, oke?\p"
 gText_0605_0008::
-	.string "Ulang tahunmu!?\nItu \nhal paling tidak peka yang pernah kudengar!\p\fSekarang kamu tidak mendapatkan\nhadiahmu lagi!\p"
+	.string "Ulang tahunmu!?\nItu hal paling tak peka\nyang pernah kudengar!\p\fSekarang kamu tak dapat\nhadiahmu lagi!\p"

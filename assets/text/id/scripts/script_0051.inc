@@ -34,7 +34,7 @@ gText_0051_0014::
 gText_0051_0015::
 	.string "Dia benar-benar baik, \nDokter? \p"
 gText_0051_0016::
-	.string "Tidak perlu dikhawatirkan.\nDia hanya makan terlalu banyak. \p"
+	.string "Tak perlu dikhawatirkan.\nDia cuma makan kebanyakan. \p"
 gText_0051_0017::
 	.string "Makan terlalu banyak...!?!\p"
 gText_0051_0018::
@@ -58,7 +58,7 @@ gText_0051_0026::
 gText_0051_0027::
 	.string "Aku jauh lebih baik sekarang.\nMaaf sudah membuat heboh...\p"
 gText_0051_0028::
-	.string "Terima kasih sudah menolongku, \n\xFF!. \p\fKamu sangat hebat\nmerawatku... \p\fTunggu sebentar...\p"
+	.string "Terima kasih sudah menolong,\n\xFF!. \p\fKamu hebat sekali\nmerawatku... \p\fTunggu sebentar...\p"
 gText_0051_0029::
 	.string "Ini rusak, tapi barang ini\nselalu kusimpan \nbaik-baik. \p\nMau kamu terima? \nHanya tanda terima kasihku, \ntidak lebih. \p"
 gText_0051_0030::

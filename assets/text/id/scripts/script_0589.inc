@@ -10,7 +10,7 @@ gText_0589_0002::
 gText_0589_0003::
 	.string "Ulang tahunku"
 gText_0589_0004::
-	.string "Ulang tahunku?!...\nKuharap kamu bercanda!\nBagaimanapun, sekarang kamu \p\ntidak mendapatkan hadiah hari jadi\n yang telah kusiapkan untukmu!\p"
+	.string "Ulang tahunku?!...\nKuharap kamu bercanda!\nSekarang kamu \p\ntak dapat hadiah hari jadi\nyang sudah kusiapkan!\p"
 gText_0589_0005::
 	.string "Aku tersentuh kamu\nmasih ingat! Seharusnya aku \ntidak meragukanmu sejak awal. \nKamu hebat!\p"
 gText_0589_0006::

@@ -10,9 +10,9 @@ gText_0061_0002::
 gText_0061_0003::
 	.string "Aku menemukan buku ini\nsaat merapikan \nrak buku. \p"
 gText_0061_0004::
-	.string "Aku ingin membacanya di \ntempat dengan pemandangan indah. \p\nTernyata ceritanya\nbagus sekali!\p"
+	.string "Aku ingin membacanya di\ntempat yang indah. \p\nTernyata ceritanya\nbagus sekali!\p"
 gText_0061_0005::
-	.string "Terima kasih sudah \nkhawatir padaku. Kamu pernah\nmenangis begitu saat baca buku? \p"
+	.string "Terima kasih sudah \nkhawatir padaku. Pernah\nmenangis begitu baca buku? \p"
 gText_0061_0006::
 	.string "Kadang."
 gText_0061_0007::

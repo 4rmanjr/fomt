@@ -7,5 +7,5 @@ gText_0767_0001::
 gText_0767_0002::
 	.string "Mereka sangat sibuk hingga\ntak banyak waktu untukku\nsaat aku kecil. \p\fAku kesepian, dan menyalahkan\nmereka karena kurang\nmemberi perhatian padaku. \p"
 gText_0767_0003::
-	.string "Tapi, kini aku sendiri\nseorang dokter, aku paham\nmereka jauh lebih baik. \p\fTugas suci memikul\ntanggung jawab atas hidup\nseseorang! \p\fAndai dulu aku tak\nbegitu memberontak pada\nmereka! Betapa bodohnya aku!...\p"
+	.string "Tapi, kini aku sendiri\nseorang dokter, aku paham\nmereka jauh lebih baik. \p\fTugas suci memikul\ntanggung jawab atas hidup\nseseorang! \p\fAndai dulu aku tak\nbegitu memberontak pada\nmereka! Aku bodoh sekali!...\p"
 @ pad hex: 0000

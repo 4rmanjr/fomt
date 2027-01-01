@@ -19,7 +19,7 @@ gText_0660_0007::
 gText_0660_0008::
 	.string "Itu anak yang sehat. \nKamu harus pergi bersama \nAnn sekarang.\p"
 gText_0660_0009::
-	.string "Dia terlihat seperti \nmonyet, tapi dia lucu sekali!\p\fKita harus memberinya nama apa?\p"
+	.string "Dia mirip banget monyet,\ntapi lucu sekali!\p\fKita kasih nama apa?\p"
 gText_0660_0010::
 	.string "\xFF*?\nItu nama yang bagus buatku!\p"
 gText_0660_0011::

@@ -34,11 +34,11 @@ gText_0069_0014::
 gText_0069_0015::
 	.string "Aku tak percaya membuat \nkesalahan yang sama lagi!...\p\fSemoga aku masih bisa \nmenjadi perawat yang baik...\p"
 gText_0069_0016::
-	.string "Kamu akan jadi perawat yang hebat."
+	.string "Kamu jadi perawat hebat."
 gText_0069_0017::
 	.string "Hmm..."
 gText_0069_0018::
-	.string "Terima kasih sudah menghiburku. \nAku harus kembali \nbekerja sekarang. \p"
+	.string "Terima kasih sudah hiburku. \nAku harus kembali \nbekerja sekarang. \p"
 gText_0069_0019::
 	.string "Aku tahu aku memang tidak \ncocok untuk itu...\p"
 @ pad hex: 0000

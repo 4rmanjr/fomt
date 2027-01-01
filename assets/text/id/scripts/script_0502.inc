@@ -1,6 +1,6 @@
 @ rom: (script 502) size 0xF8 sha256:d880216da0f9795bcc797476cd7325c8d737d0155760d600deceb7f113317ba5
 @ CODE hex: 58000000211f000000228e00213d0000002302121b1c0000002300181e0000002301228f00213d0000002302121b350000002300183700000023010d1b49000000230021230000001850000000230121230000002120000000200000
 gText_0502_0000::
-	.string "Perpustakaan Mary\nBuka: 10.00\nTutup: 16.00 Tutup pada hari Kamis\p"
+	.string "Perpustakaan Mary\nBuka: 10.00\nTutup: 16.00 Tutup Kamis\p"
 gText_0502_0001::
-	.string "Perpustakaan Mary\nBuka: 10.00\nTutup: 16.00 Tutup pada hari Senin\p"
+	.string "Perpustakaan Mary\nBuka: 10.00\nTutup: 16.00 Tutup Senin\p"
