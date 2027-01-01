@@ -24,23 +24,23 @@ gText_0709_0009::
 gText_0709_0010::
 	.string "Aku tahu. Aku tidak sabar!\p"
 gText_0709_0011::
-	.string "Aku tahu aku tidak biasanya berada di sini,\ntapi aku ingin memesan \nhadiah untuk ibuku, tapi rahasiakan\p\nitu. \p\fItulah mengapa aku meminta Zack memesannya\nlewat pos untukku.\p"
+	.string "Aku tak biasanya di sini,\ntapi aku mau pesan hadiah\nuntuk Ibu, dan rahasiakan\p\nitu. \p\fMakanya kuminta Zack\nmemesannya lewat pos.\p"
 gText_0709_0012::
-	.string "Apa itu?\nBisakah kamu menyimpan rahasia?\p"
+	.string "Apa itu?\nBisa jaga rahasia?\p"
 gText_0709_0013::
 	.string "Tentu saja!"
 gText_0709_0014::
 	.string "Menurutku tidak."
 gText_0709_0015::
-	.string "Oke. Namun, kamu harus bersumpah untuk tidak\nmemberi tahu siapa pun. \p"
+	.string "Oke. Tapi kamu harus\nbersumpah tak bilang ke\nsiapa pun. \p"
 gText_0709_0016::
-	.string "Ulang tahun ibuku akan segera tiba. \p\fAku tidak ingin dia tahu\naku membelikannya sesuatu,\njadi aku menggunakan pesanan lewat pos. \p"
+	.string "Ulang tahun Ibu akan segera\ntiba. \p\fAku tak mau dia tahu aku\nmembelikannya sesuatu,\njadi kulewatkan via pos. \p"
 gText_0709_0017::
-	.string "Hanya saja, jangan beri tahu Lillia!\p"
+	.string "Jangan bilang Lillia!\p"
 gText_0709_0018::
 	.string "Kalau begitu aku tidak akan \nmemberi tahumu!\p"
 gText_0709_0019::
-	.string "Aku tidak bisa memberi tahu seseorang yang \ntidak bisa menjaga bibirnya \ntersegel!\x09\x09\x09\x09\x09\p"
+	.string "Aku tak bisa cerita pada\nyang tak bisa jaga\nrahasia!\x09\x09\x09\x09\x09\p"
 gText_0709_0020::
 	.string "Aku pulang sekarang.\nTerima kasih, Zack. \p"
 gText_0709_0021::

@@ -4,7 +4,7 @@
 gText_1041_0000::
 	.string "Sekian untuk hari ini.\nSampai jumpa.\p"
 gText_1041_0001::
-	.string "Ini adalah pertunjukan permainan \n Tahun Baru. \nPertama aku akan menunjukkan angka \n, lalu tebak \napakah angka berikutnya \n akan lebih tinggi atau lebih rendah.\nMengerti?\p"
+	.string "Ini permainan Tahun Baru.\nPertama kutunjukkan angka,\nlalu tebak apakah angka \nberikutnya lebih tinggi\natau lebih rendah.\nMengerti?\p"
 gText_1041_0002::
 	.string "\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\n\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\n\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\xFF&\p"
 gText_1041_0003::
@@ -16,9 +16,9 @@ gText_1041_0005::
 gText_1041_0006::
 	.string "\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\n\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\n\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\p"
 gText_1041_0007::
-	.string "Angka pertama adalah \xFF&,\ndan angka kedua adalah \xFF%.\nKamu memilih \x22Lebih besar,\x22 jadi...\p"
+	.string "Angka pertama \xFF&,\nkedua \xFF%.\nKamu pilih \x22Lebih besar,\x22 jadi...\p"
 gText_1041_0008::
-	.string "Angka pertama adalah \xFF&,\ndan angka kedua adalah \xFF%.\nKamu memilih \x22Lebih kecil,\x22 jadi...\p"
+	.string "Angka pertama \xFF&,\nkedua \xFF%.\nKamu pilih \x22Lebih kecil,\x22 jadi...\p"
 gText_1041_0009::
 	.string "Benar! \p\fSekali lagi, sekarang.\p"
 gText_1041_0010::
@@ -36,5 +36,5 @@ gText_1041_0015::
 gText_1041_0016::
 	.string "Aku akan memberimu ini \nsebagai hadiah. \p"
 gText_1041_0017::
-	.string "Tadinya aku akan memberimu \nsesuatu sebagai hadiah, tapi \ntanganmu penuh. \p\fSayang sekali, tapi kamu harus \nmenunggu sampai waktu berikutnya....\p\f"
+	.string "Tadinya mau kuberi sesuatu\nsebagai hadiah, tapi\ntanganmu penuh. \p\fSayang, kamu harus menunggu\nsampai lain kali....\p\f"
 @ pad hex: 0000

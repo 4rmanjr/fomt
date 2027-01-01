@@ -4,19 +4,19 @@
 gText_0076_0000::
 	.string "Halo, \xFF!. \p"
 gText_0076_0001::
-	.string "Kaget melihatku \ndi Pantai? \p\fDulu kami sering ke sini \nselagi orang tuaku masih hidup. \p\fBanyak kenangan\nbagiku di sini...\p"
+	.string "Kaget melihatku di\nPantai? \p\fDulu kami sering ke sini \nsaat orang tuaku masih hidup. \p\fBanyak kenangan\nbagiku di sini...\p"
 gText_0076_0002::
 	.string "Aku datang saat aku punya\nbanyak pikiran. \p\fAku merasa orang tuaku bisa \nmendengarku di sini.\p"
 gText_0076_0003::
-	.string "Hari ini aku datang untuk bicara soal Stu...\p"
+	.string "Aku datang untuk bicara\nsoal Stu...\p"
 gText_0076_0004::
-	.string "Stu selalu bikin masalah, \ndan dia sama sekali tak mengurusku!\p\fAku sudah mencoba jadi ibu \nbaginya, tapi kurasa aku belum\nberhasil.\p"
+	.string "Stu selalu bikin masalah\ndan tak peduli padaku!\p\fAku sudah coba jadi ibu\nbaginya, tapi sepertinya\nbelum berhasil.\p"
 gText_0076_0005::
 	.string "Kamu sudah memanjakannya."
 gText_0076_0006::
-	.string "Kamu sudah melakukannya dengan baik!"
+	.string "Kamu hebat!"
 gText_0076_0007::
-	.string "Aku tahu seharusnya aku\nlebih tegas padanya...\p\fSemua orang di kota \nmungkin juga berpikir begitu...\nAhh...Aku pulang sekarang.\p"
+	.string "Aku tahu harusnya lebih\ntegas padanya...\p\fSemua orang kota mungkin\njuga berpikir begitu...\nAhh...Aku pulang sekarang.\p"
 gText_0076_0008::
-	.string "Terima kasih, \xFF!!\nKalau kamu bilang begitu, aku jadi\nyakin aku sudah melakukan\p\nhal yang benar. \p"
+	.string "Terima kasih, \xFF!!\nKalau begitu, aku yakin\ntindakanku \p\nsudah benar. \p"
 @ pad hex: 0000
