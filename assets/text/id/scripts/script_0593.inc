@@ -4,19 +4,19 @@
 gText_0593_0000::
 	.string "Selamat pagi!!\nTahukah kamu hari ini apa?\p"
 gText_0593_0001::
-	.string "ulang tahunmu"
+	.string "Ulang tahunmu"
 gText_0593_0002::
 	.string "Hari jadi kami"
 gText_0593_0003::
-	.string "ulang tahunku"
+	.string "Ulang tahunku"
 gText_0593_0004::
-	.string "ulang tahunku? \nNo, it's our anniversary, \nsilly! I can't believe you\p\nforgot! Aku sudah tidak sabar\nuntuk memberimu hadiah!\p\fYah, aku tidak akan memberikannya \nkepadamu lagi!\p"
+	.string "Ulang tahunku? \nBukan, ini hari jadi kita, \nbodoh! Aku tak percaya kamu\p\nlupa! Aku sudah tidak sabar\nuntuk memberimu hadiah!\p\fYah, aku tidak akan memberikannya \nkepadamu lagi!\p"
 gText_0593_0005::
-	.string "Kamu benar!\nKamu sungguh \nsuami yang manis! Here's a gift \p\nfor you!\p"
+	.string "Kamu benar!\nKamu suami \nyang manis! Ini hadiah \p\nuntukmu!\p"
 gText_0593_0006::
 	.string "Ini dia, \xFF).\p"
 gText_0593_0007::
 	.string "Aku akan memberimu \nhadiah, jadi kosongkan \ntanganmu, oke?\p"
 gText_0593_0008::
-	.string "Apa!?\nAku tidak percaya kamu tidak akan \nbahkan mengingat \p\n hari jadi kita!\p\fTadinya aku akan memberimu \nhadiah, tapi tidak lagi!\p"
+	.string "Apa!?\nAku tak percaya kamu bahkan\ntidak ingat \p\nhari jadi kita!\p\fTadinya aku akan memberimu \nhadiah, tapi tidak lagi!\p"
 @ pad hex: 0000

@@ -4,13 +4,13 @@
 gText_0597_0000::
 	.string "Selamat pagi!!\nTahukah kamu apa yang membuat\nhari ini spesial?\p"
 gText_0597_0001::
-	.string "ulang tahunmu"
+	.string "Ulang tahunmu"
 gText_0597_0002::
 	.string "Hari jadi kami"
 gText_0597_0003::
-	.string "ulang tahunku"
+	.string "Ulang tahunku"
 gText_0597_0004::
-	.string "ulang tahunku? \nNo, it's our anniversary, \nsilly! I can't believe you \p\nforgot! Aku sudah tidak sabar\nuntuk memberimu hadiah!\p\fAku tidak akan memberikannya kepada \nseseorang yang begitu ceroboh!\p"
+	.string "Ulang tahunku? \nBukan, ini hari jadi kita, \nbodoh! Aku tak percaya kamu \p\nlupa! Aku sudah tidak sabar\nuntuk memberimu hadiah!\p\fAku tidak akan memberikannya kepada \nseseorang yang begitu ceroboh!\p"
 gText_0597_0005::
 	.string "Kamu benar!\nAku takut kamu lupa,\ntapi kamu sangat luar biasa \p\nkamu selalu mengejutkanku!\p\fAku mencintaimu, \xFF)!\p"
 gText_0597_0006::
@@ -18,4 +18,4 @@ gText_0597_0006::
 gText_0597_0007::
 	.string "Aku akan memberimu \nhadiah, jadi kosongkan \ntanganmu, oke?\p"
 gText_0597_0008::
-	.string "Kamu bercanda ya?!\nApakah kamu demam,\nkarena jika tidak \p\ntidak ada alasan untuk ini!\p\fIni hari jadi kita, bodoh!\p"
+	.string "Kamu bercanda ya?!\nKamu demam?\nKalau tidak, \p\ntak ada alasan untuk ini!\p\fIni hari jadi kita, bodoh!\p"
