@@ -5,7 +5,7 @@ gText_0721_0000::
 gText_0721_0001::
 	.string "Oh, hai \xFF!. \p"
 gText_0721_0002::
-	.string "Apakah kamu ke sini untuk\nbelanja, \xFF!? \nAku datang ngobrol dengan \nSasha, tapi mungkin beli\nbeberapa barang selagi di sini.\nAku butuh barang untuk \nmakan malam, ternyata \nperlu juga. \p"
+	.string "Apakah kamu ke sini untuk\nbelanja, \xFF!? \nAku datang ngobrol dengan \nSasha, tapi mungkin beli\nbeberapa barang di sini.\nAku butuh barang untuk \nmakan malam, ternyata \nperlu juga. \p"
 gText_0721_0003::
 	.string "Bisakah aku minta Nasi Kepal \ndan Bubuk Kari? \p"
 gText_0721_0004::

@@ -18,7 +18,7 @@ gText_0779_0006::
 gText_0779_0007::
 	.string "Jangan menatapku begitu!\nOke, aku berhenti bohong. \p\fAku sedang cari \njamur, lho. \p"
 gText_0779_0008::
-	.string "Daerah ini selalu\nbagus untuk berburu Jamur.\p\fPada Musim Gugur Jamur \n keluar, dan bahkan seseorang\n seperti aku yang tidak punya uang dapat \p\nmenikmati makanan lezat. \p\fKamu tidak akan memberi tahu siapa pun \ntentang tempat ini, bukan?\p"
+	.string "Daerah ini selalu\nbagus untuk berburu Jamur.\p\fPada Musim Gugur Jamur \n keluar, dan bahkan seseorang\n seperti aku yang tak punya uang \p\nmenikmati makanan lezat. \p\fTak akan kubilang ke siapa pun \ntentang tempat ini, bukan?\p"
 gText_0779_0009::
 	.string "Maukah kamu merahasiakan \nini, \n\xFF!? \p"
 gText_0779_0010::

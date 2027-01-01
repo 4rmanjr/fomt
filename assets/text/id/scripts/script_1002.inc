@@ -38,7 +38,7 @@ gText_1002_0016::
 gText_1002_0017::
 	.string "Aku akan selalu menghargainya,\nbudum!\p"
 gText_1002_0018::
-	.string "Bulu yang indah sekali!\nHanya dengan melihatnya saja sudah membuat\nsaya terkagum-kagum, budum...\p"
+	.string "Bulu yang indah sekali!\nMelihatnya saja sudah membuat\nsaya terkagum-kagum, budum...\p"
 gText_1002_0019::
 	.string "Aku mendengar rumor bahwa \nada teman kita di\nLembah Lupakan Aku, kawan?\p"
 gText_1002_0020::
@@ -56,7 +56,7 @@ gText_1002_0025::
 gText_1002_0026::
 	.string "Serahkan saja Pesta Teh \nrencananya padaku!\p"
 gText_1002_0027::
-	.string "Kalau musim semi sepanjang \ntahun... Kita bisa mengadakan Teh\nPesta sepanjang tahun, kawan!\p"
+	.string "Kalau musim semi sepanjang \ntahun... Kita bisa bikin Teh\nPesta sepanjang tahun, kawan!\p"
 gText_1002_0028::
 	.string "Aku benci orang jahat, kawan!\p"
 gText_1002_0029::
