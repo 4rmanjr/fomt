@@ -1168,16 +1168,7 @@ gUnk_080FB5D4::
 	.string ""
 @ blob gUnk_080FB634 off=0xFB634 size=140
 gUnk_080FB634::
-	.string "\fKamu senang? \p\fAku senang bermain\ndenganmu.\nAku tak punya cucu\nsendiri, tahu...\p\fYah, kau harus pergi.\nSelamat tinggal!...\p"
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
+	.string "\fKamu senang? \p\fAku senang bermain\ndenganmu.\nAku tak punya cucu,\nseperti yang kau tahu...\p\fYah, kau harus pergi.\nSelamat tinggal!...\p"
 	.string ""
 	.string ""
 @ blob gUnk_080FB6C0 off=0xFB6C0 size=80
