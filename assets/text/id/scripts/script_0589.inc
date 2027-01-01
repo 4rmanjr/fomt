@@ -4,19 +4,19 @@
 gText_0589_0000::
 	.string "Selamat pagi!\nTahukah kamu hari ini apa?\nAku sangat bersemangat...!!\p"
 gText_0589_0001::
-	.string "ulang tahunmu"
+	.string "Ulang tahunmu"
 gText_0589_0002::
 	.string "Hari jadi kami"
 gText_0589_0003::
-	.string "ulang tahunku"
+	.string "Ulang tahunku"
 gText_0589_0004::
-	.string "Ulang tahunku?!...\nKuharap kamu bercanda!\nBagaimanapun, sekarang kamu \p\ntidak mendapatkan hadiah ulang tahun\n yang kuberikan untukmu!\p"
+	.string "Ulang tahunku?!...\nKuharap kamu bercanda!\nBagaimanapun, sekarang kamu \p\ntidak mendapatkan hadiah hari jadi\n yang telah kusiapkan untukmu!\p"
 gText_0589_0005::
-	.string "I'm so touched you\nremembered! Seharusnya aku \nmeragukanmu sejak awal \n. Kamu hebat!\p"
+	.string "Aku tersentuh kamu\nmasih ingat! Seharusnya aku \ntidak meragukanmu sejak awal. \nKamu hebat!\p"
 gText_0589_0006::
 	.string "Ini dia, \xFF).\p"
 gText_0589_0007::
 	.string "Aku akan memberimu \nhadiah, jadi kosongkan \ntanganmu, oke?\p"
 gText_0589_0008::
-	.string "Hah? Suami\n macam apa yang menganggap hari jadi \n adalah hari ulang tahunnya yang \p\n!?\p"
+	.string "Hah? Suami\nmacam apa yang menganggap hari jadi\nsama dengan ulang tahunnya sendiri!?\p"
 @ pad hex: 00
