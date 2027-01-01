@@ -7,7 +7,7 @@ gText_0799_0001::
 gText_0799_0002::
 	.string "Apakah kamu datang untuk bertanya tentang ekspansi\n? Maaf, tapi aku \ntidak bisa melakukannya sekarang. \p"
 gText_0799_0003::
-	.string "Aku sungguh tidak bersemangat \ntentang hal itu sekarang. Sepertinya aku sedang dalam kondisi \n. \p"
+	.string "Aku sungguh tidak bersemangat \ntentang hal itu sekarang. Sepertinya aku sedang\nkehilangan semangat. \p"
 gText_0799_0004::
-	.string "Aku akan menghentikannya \n pada akhirnya, tetapi tidak sekarang. \p\fMaaf. \p"
+	.string "Aku akan bangkit tengah\nlagi, tapi tidak sekarang. \p\fMaaf. \p"
 @ pad hex: 00

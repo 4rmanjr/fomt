@@ -1,7 +1,7 @@
 @ rom: (script 802) size 0x152 sha256:91ab11fafab5e568719711f456236564b8461b8b7324eb70befdc76cf8607a95
 @ CODE hex: 78000000230e2300210600000021130000002105000000211f000000230e212c000000230e21820000002300121b350000002300183700000023011b50000000229400212f00000023002121000000185f000000229100212f000000230121210000002120000000230e2180000000230e2303210500000020200000
 gText_0802_0000::
-	.string "Sejak dia kehilangan istri \ndan putrinya di \npegunungan, Gotz mengambil \p\n untuk berpatroli \nmereka di waktu luangnya. \p"
+	.string "Sejak dia kehilangan istri \ndan putrinya di \npegunungan, Gotz mengambil tugas\p\nberpatroli di gunung\ndi waktu luangnya. \p"
 gText_0802_0001::
-	.string "Aku sangat berterima kasih kepada \ndia untuk itu. \p"
+	.string "Aku sangat berterima kasih\nkepadanya untuk itu. \p"
 @ pad hex: 0000

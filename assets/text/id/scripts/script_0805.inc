@@ -1,7 +1,7 @@
 @ rom: (script 805) size 0x111 sha256:0b5829792579a8bc723929a80c06c25622d7133d60bbd0db863d5612d919ef9e
 @ CODE hex: 6800000023012300210600000021130000002105000000211f0000002301212c000000230e212f000000230121820000002300121b3c0000002300183e00000023011b4f00000023002121000000185600000023012121000000212000000023012302210500000020200000
 gText_0805_0000::
-	.string "Zack sepertinya sedih\n harus pergi...\nAku penasaran kenapa? \p"
+	.string "Zack tampak sedih\nharus pergi...\nAku penasaran kenapa? \p"
 gText_0805_0001::
 	.string "Zack sepertinya selalu \ngugup saat berada di dekatku. \nAku penasaran kenapa...\p"
 @ pad hex: 000000

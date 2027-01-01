@@ -7,13 +7,13 @@ gText_0804_0001::
 gText_0804_0002::
 	.string "Bagaimana perasaanmu...?\p"
 gText_0804_0003::
-	.string "Baiklah akhir-akhir ini, \nterima kasih banyak!\p"
+	.string "Sangat baik akhir-akhir ini, \nterima kasih banyak!\p"
 gText_0804_0004::
 	.string "Aku sangat lega \n mendengarnya...!\p"
 gText_0804_0005::
 	.string "Setiap kali aku mendengar kamu \nsakit, aku sangat khawatir hingga \nsulit tidur!\p"
 gText_0804_0006::
-	.string "Terima kasih banyak, Zack...\nAku tersentuh kamu sangat peduli\n. \p"
+	.string "Terima kasih banyak, Zack...\nAku tersentuh karena kamu\nsangat peduli. \p"
 gText_0804_0007::
 	.string "Terima kasih telah memperhatikan. \p"
 gText_0804_0008::
@@ -23,7 +23,7 @@ gText_0804_0009::
 gText_0804_0010::
 	.string "Apakah ada masalah sekarang?\p"
 gText_0804_0011::
-	.string "Tidak...Kau menjadi lebih baik \nsegera, Lillia...\p"
+	.string "Tidak...Cepat sembuhlah,\nLillia...\p"
 gText_0804_0012::
 	.string "Aku akan melakukan yang terbaik. \p"
 gText_0804_0013::

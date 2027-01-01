@@ -3,7 +3,7 @@
 gText_0801_0000::
 	.string "Bagaimana patrolinya, Harris?\p"
 gText_0801_0001::
-	.string "Mineral Town aman \ndan damai, seperti biasa. \p"
+	.string "Kota Mineral aman \ndan damai, seperti biasa. \p"
 gText_0801_0002::
 	.string "Senang mendengarnya...\nTidak ada yang salah di \ngunung juga. \p"
 gText_0801_0003::
@@ -11,7 +11,7 @@ gText_0801_0003::
 gText_0801_0004::
 	.string "Jangan khawatir tentang hal itu. \nAku tahu lebih banyak tentang \ngunung daripada kamu.\p\f Selain itu, berpatroli adalah\nide aku. \p"
 gText_0801_0005::
-	.string "...........\p\fSudah cukup lama\n sejak istri dan \nputri kamu meninggal di \p\ngunung. \p"
+	.string "...........\p\fSudah cukup lama\n sejak istri dan \nputrimu meninggal di \p\ngunung. \p"
 gText_0801_0006::
 	.string "...Aku pikir jika aku \ndapat mencegah orang lain\nmengalami nasib yang sama...\p\fKeduanya akan beristirahat \nsedikit lagi \ndengan damai...\p"
 gText_0801_0007::
