@@ -4,11 +4,11 @@
 gText_1105_0000::
 	.string "Tema tahun ini adalah\nJus! Aku tidak sabar untuk \nmencicipi usaha semua orang! \p"
 gText_1105_0001::
-	.string "Tema tahun ini adalah \nMakanan penutup! Buatlah \nMakanan Penutup yang tak tertahankan! \p"
+	.string "Tema tahun ini adalah \nmakanan penutup! Buat yang\ntak bisa ditolak! \p"
 gText_1105_0002::
 	.string "Tema tahun ini adalah\nRoti! Buatlah \nRoti segar yang enak! \p"
 gText_1105_0003::
 	.string "Tema tahun ini adalah \nMie! Buat Mie yang \ntak bisa ditolak siapa pun! \p"
 gText_1105_0004::
-	.string "Tema tahun ini adalah \nBeras. Ayo buatkan hidangan nasi yang kreatif\nuntuk kami! \p"
+	.string "Tema tahun ini adalah \nberas. Buat hidangan nasi\nyang kreatif untuk kami! \p"
 @ pad hex: 000000

@@ -1,6 +1,6 @@
 @ rom: (script 1093) size 0x200 sha256:4e4697b319e5056cf89ab22d012613585035919fd7c9e5265f1f07a84c1fcc2a
 @ CODE hex: cc000000230921830000002300121b160000002300181800000023011b240000002309218000000023092300210600000021130000002105000000228801213d0000002300121b4e0000002300185000000023011b75000000211f000000228900212f0000002309212c000000230021220000001890000000211f000000228a00212f0000002309212c000000230121210000002120000000230921810000002300121bab000000230018ad00000023011bbb00000023092305217d0000002309218000000023092303210500000020
 gText_1093_0000::
-	.string "Aku selalu kalah di \nbalapan ini! Sepertinya aku tidak pernah bisa \nmemilih pemenangnya.\p\fYah, ini hanya untuk \nbersenang-senang, jadi siapa yang peduli!\p"
+	.string "Aku selalu kalah di\nbalapan ini! Tak pernah bisa\nmemilih pemenang.\p\fYah, ini cuma untuk\nsenang-senang, siapa peduli!\p"
 gText_1093_0001::
-	.string "Aku akan bertaruh padamu, \n\xFF!! \nAku mengandalkan kamu untuk \p\nmemberi aku keberuntungan. \p\fAku tidak pernah tahu harus bertaruh pada siapa \n, jadi aku hanya bertaruh pada orang\nyang tahu. \p"
+	.string "Aku bertaruh padamu, \n\xFF!! \nKuharap kamu \p\nmemberiku keberuntungan. \p\fAku tak pernah tahu siapa\nyang akan menang, jadi\nbertaruh saja. \p"

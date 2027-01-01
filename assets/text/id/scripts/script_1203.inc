@@ -8,9 +8,9 @@ gText_1203_0001::
 gText_1203_0002::
 	.string "Maaf, aku sedang sibuk."
 gText_1203_0003::
-	.string "Kalau begitu, kamu bisa memainkan\nOcarina. \p\fAku akan memberikannya kepadamu\nbesok. \p"
+	.string "Kalau begitu, kamu bisa\nmain Ocarina. \p\fAku akan memberikannya\nbesok. \p"
 gText_1203_0004::
 	.string "Jangan terlambat besok!\p"
 gText_1203_0005::
-	.string "Kamu akan bisa mendengar\nsuara indah Karen jika\nkamu datang. \p\fDatanglah jika kamu punya waktu. \p"
+	.string "Kamu bisa mendengar suara\nindah Karen kalau datang. \p\fDatanglah jika ada waktu. \p"
 @ pad hex: 0000
