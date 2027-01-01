@@ -3,11 +3,11 @@
 gText_1309_0000::
 	.string "Baiklah, ayo makan!\p"
 gText_1309_0001::
-	.string "Sepertinya ada \nsisa Tepung Soba. \p\fKenapa kamu tidak membawa pulang \n, \xFF!?\nKita tidak bisa menyia-nyiakannya!\p"
+	.string "Sepertinya ada sisa\nTepung Soba. \p\fMau bawa pulang, \xFF!?\nJangan disia-siakan!\p"
 gText_1309_0002::
 	.string "Sepertinya ranselmu\npenuh, \xFF!. \nSayang sekali...\p"
 gText_1309_0003::
-	.string "Itu bagus!\nSayang sekali aku tidak bisa membawa\npulang bersamaku...\p"
+	.string "Itu enak!\nSayang aku tak bisa bawa\npulang...\p"
 gText_1309_0004::
-	.string "Bagus sekali!\nAku bahkan harus membawa pulang\n!\p"
+	.string "Bagus sekali!\nAku sampai bisa bawa\npulang!\p"
 @ pad hex: 00

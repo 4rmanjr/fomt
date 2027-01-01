@@ -52,10 +52,10 @@ gText_1050_0023::
 gText_1050_0024::
 	.string "Selamat!\nKamu menjawab semua \n soal dengan benar!\p"
 gText_1050_0025::
-	.string "Tapi aku sudah memberimu \na Permata Kebenaran. \nJadi, kali ini tidak ada hadiah. \p"
+	.string "Tapi aku sudah memberimu\na Permata Kebenaran. \nJadi, kali ini tanpa hadiah. \p"
 gText_1050_0026::
 	.string "Hadiah kamu adalah \nPermata Kebenaran. \p"
 gText_1050_0027::
-	.string "Tadinya aku akan memberimu \nPermata Kebenaran sebagai hadiah,\ntapi tanganmu penuh,\p\nsayang sekali. \p"
+	.string "Tadinya mau kuberi Permata\nKebenaran, tapi tanganmu\npenuh, \p\nsayang sekali. \p"
 gText_1050_0028::
-	.string "Kamu melewatkan semuanya!\nBukankah seharusnya kamu belajar,\nsebagai gantinya?\p"
+	.string "Kamu melewatkan semua!\nSeharusnya kamu belajar,\nkan?\p"

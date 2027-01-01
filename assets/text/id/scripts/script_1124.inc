@@ -8,9 +8,9 @@ gText_1124_0001::
 gText_1124_0002::
 	.string "Aku belum."
 gText_1124_0003::
-	.string "Aku melihat kamu tidak membawa \n apa pun. \p"
+	.string "Sepertinya kamu tak membawa\napa pun. \p"
 gText_1124_0004::
-	.string "Tempatkan piring kamu bersama dengan \n milik orang lain. \p\fGourmet akan mencoba\nsemuanya dan mengumumkan pemenangnya.\p\fBisakah kita mulai sekarang?\p"
+	.string "Taruh piringmu bersama milik\nyang lain. \p\fSang Gourmet akan mencoba\nsemua dan mengumumkan\npemenangnya.\p\fBisa kita mulai sekarang?\p"
 gText_1124_0005::
 	.string "Ya."
 gText_1124_0006::
@@ -24,5 +24,5 @@ gText_1124_0009::
 gText_1124_0010::
 	.string "Bisakah kita memulai penjurian\n sekarang? \p"
 gText_1124_0011::
-	.string "Kami tidak bisa memulai penjurian \njika kamu masih menahan\nentri kamu, lho! \p"
+	.string "Kami tak bisa mulai menilai\nkalau kamu masih menahan\nhidanganmu, lho! \p"
 @ pad hex: 0000
