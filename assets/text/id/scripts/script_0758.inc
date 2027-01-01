@@ -3,5 +3,5 @@
 gText_0758_0000::
 	.string "Putri kamu juga berada pada usia \nsulit, bukan?\p"
 gText_0758_0001::
-	.string "Dengan seorang putri aku sendiri, \nAku tahu betapa kamu rindu\nagar dia kembali. \p"
+	.string "Aku pun punya putri sendiri,\njadi aku tahu betapa kamu\nmerindukannya. \p"
 @ pad hex: 00

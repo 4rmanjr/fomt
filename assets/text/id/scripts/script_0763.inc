@@ -20,13 +20,13 @@ gText_0763_0007::
 gText_0763_0008::
 	.string "Ini dia!\p"
 gText_0763_0009::
-	.string "Aku tahu kami dapat mengandalkan \nAnda, \xFF!. Terima kasih!\p"
+	.string "Aku tahu kami bisa mengandalkanmu,\n\xFF!. Terima kasih!\p"
 gText_0763_0010::
 	.string "Ha! Sudah kubilang padamu, aku akan \nmenang tangan dowwwn! \p"
 gText_0763_0011::
 	.string "Aku akan pergi sekarangwww.\nJangan lupa tabbbnya!...\p"
 gText_0763_0012::
-	.string "Maaf menanyakan hal ini, \n\xFF!, tetapi apakah \nkamu akan membawa Duke pulang?\p\fAku rasa dia tidak bisa membuat\nitu sendiri. \p"
+	.string "Maaf menanyakan hal ini, \n\xFF!, tetapi apakah \nkamu akan membawa Duke pulang?\p\fAku rasa dia tak bisa pulang\nsendiri. \p"
 gText_0763_0013::
 	.string "Terima kasih. Kamu seorang teman. \p"
 gText_0763_0014::
@@ -34,7 +34,7 @@ gText_0763_0014::
 gText_0763_0015::
 	.string "Ughh....\p"
 gText_0763_0016::
-	.string "Adipati!\p"
+	.string "Duke!\p"
 gText_0763_0017::
 	.string "A...apa?\p"
 gText_0763_0018::
@@ -48,7 +48,7 @@ gText_0763_0021::
 gText_0763_0022::
 	.string "Tidak...Kamu kalah!!\p"
 gText_0763_0023::
-	.string "Oh iya...\nSiapa sangka \nKaren bisa mengusir mereka\p\nseperti itu...? \p"
+	.string "Oh iya...\nSiapa sangka \nKaren bisa menenggak sebanyak itu...? \p"
 gText_0763_0024::
 	.string "Ini tidak lucu!\nSekarang kami harus membayar semua\nuang hutangmu!\p"
 gText_0763_0025::
@@ -68,7 +68,7 @@ gText_0763_0031::
 gText_0763_0032::
 	.string "Terima kasih, \xFF!. \nMaaf soal itu...\p"
 gText_0763_0033::
-	.string "Aku minta maaf untuk suami aku, \n\xFF!. Dia\nbenar-benar idiot. \p"
+	.string "Maafkan suamiku, \n\xFF!. Dia\nbenar-benar idiot. \p"
 gText_0763_0034::
 	.string "Jangan panggil aku idiot!\p"
 gText_0763_0035::

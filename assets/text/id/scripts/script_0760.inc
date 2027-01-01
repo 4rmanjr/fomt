@@ -19,7 +19,7 @@ gText_0760_0007::
 gText_0760_0008::
 	.string "Tetap saja, aku berterima kasih padanya\nuntuk segalanya.\p\fDia adalah suami yang hebat\ndan ayah yang baik bagi Karen.\p"
 gText_0760_0009::
-	.string "Huh, terima kasih untuk cerita lembeknya.\n. Hee hee hee! \p"
+	.string "Huh, terima kasih untuk cerita manisnya. Hee hee hee! \p"
 gText_0760_0010::
 	.string "Datanglah kapan saja. \p"
 @ pad hex: 000000
