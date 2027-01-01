@@ -17,7 +17,7 @@ gText_0769_0006::
 gText_0769_0007::
 	.string "Kamu tahu, hari ini kami menemukan\nsesuatu yang sangat \npenting tentang Jeff. \p"
 gText_0769_0008::
-	.string "Dahulu kala aku meminta \nDokter memeriksa golongan darahku \n, tapi sekarang dia memberi tahuku\p\nitu salah!\p"
+	.string "Dahulu kala aku meminta \nDokter memeriksa golongan darahku \n, tapi sekarang dia memberi tahu\p\nitu salah!\p"
 gText_0769_0009::
 	.string "Aku sangat menyesal. \nPasti ada semacam \nkesalahan administrasi. \p"
 gText_0769_0010::

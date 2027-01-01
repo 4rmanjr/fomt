@@ -8,15 +8,15 @@ gText_0773_0001::
 gText_0773_0002::
 	.string "Aku mengerti sekarang! \nTerima kasih, Dokter!\p"
 gText_0773_0003::
-	.string "Tanyakan saja padaku apa saja \nkamu tidak mengerti. \p"
+	.string "Tanyakan saja padaku apa saja\nyang tidak kamu mengerti. \p"
 gText_0773_0004::
 	.string "Kamu baik sekali. \p"
 gText_0773_0005::
-	.string "Hai, itu. \p"
+	.string "Halo. \p"
 gText_0773_0006::
 	.string "Apa kabar, \n\xFF!. \p"
 gText_0773_0007::
-	.string "Apa yang aku pelajari? \nAku sedang belajar kedokteran untuk mencoba\n mencari cara untuk menyembuhkan\p\nkaki nenek aku. \p"
+	.string "Apa yang aku pelajari? \nAku sedang belajar kedokteran untuk mencoba\n mencari cara untuk menyembuhkan\p\nkaki nenekku. \p"
 gText_0773_0008::
 	.string "Kamu bisa melakukannya!"
 gText_0773_0009::

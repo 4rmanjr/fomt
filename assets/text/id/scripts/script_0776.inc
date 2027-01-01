@@ -11,9 +11,9 @@ gText_0776_0003::
 gText_0776_0004::
 	.string "Kamu terlalu mengkhawatirkanku,\nKak!\p"
 gText_0776_0005::
-	.string "Silakan ikut aku \nke Klinik?...\p"
+	.string "Mau ikut aku\nke Klinik?...\p"
 gText_0776_0006::
-	.string "Nah, karena kamu \nmemohon seperti itu...OK. \p"
+	.string "Nah, karena kamu \nminta seperti itu...Oke. \p"
 gText_0776_0007::
 	.string "Ah, \xFF!. \nWaktu yang tepat. \p"
 gText_0776_0008::
