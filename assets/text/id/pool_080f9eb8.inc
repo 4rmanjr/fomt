@@ -8150,7 +8150,7 @@ gUnk_0810828C::
 	.string "→Saat memegang Barang,"
 	.string "tekan Tombol B sambil"
 	.string "tahan Tombol L."
-	.string "◆ Pakai Barang yang dipakai"
+	.string "◆ Gunakan Barang yang dipakai"
 	.string "→Tombol B"
 	.string "Tahan untuk mengisi daya"
 	.string "Jika Barang sudah di-upgrade."
@@ -8209,8 +8209,6 @@ gUnk_0810828C::
 	.string ""
 	.string ""
 	.string ""
-	.string ""
-	.string ""
 @ blob - off=0x109A0C size=193
 @ hex: 34971008FC841008409710084C97100868971008FC841008849710089C971008B4971008FC841008C0971008D8971008F4971008FC8410080498100820981008F4971008FC8410083C981008509810086898100884981008FC841008A0981008B8981008C4981008E0981008FC841008F8981008109910086898100884981008FC8410082C991008409910081099100850991008649910087499100890991008AC991008C4991008FC841008CC991008E4991008FC841008F0991008049A100800
 @ blob - off=0x109ACD size=467
@@ -8226,7 +8224,7 @@ gUnk_0810828C::
 	.string "acara yang tak bisa"
 	.string "diganti salurannya."
 	.string "Atas: Ramalan cuaca"
-	.string "Bawah: Kehidupan Ladang"
+	.string "Bawah: Kehidupan di Ladang"
 	.string "Kanan: Berita"
 	.string "Kiri: Acara varietas"
 	.string "・Tombol B"
@@ -8237,9 +8235,6 @@ gUnk_0810828C::
 	.string "Maju cepat pesan."
 	.string "Saat acara selesai,"
 	.string "matikan TV."
-	.string ""
-	.string ""
-	.string ""
 	.string ""
 	.string ""
 	.string ""
