@@ -4,7 +4,7 @@
 gText_1017_0000::
 	.string "Oh, aku lupa! Terima\nkasih atas hadiah ulang\ntahunnya yang luar biasa!\p"
 gText_1017_0001::
-	.string "Hadiah yang luar biasa!\nBagaimana kamu tahu aku menyukainya\nini? Terima kasih!\p"
+	.string "Hadiah yang luar biasa!\nKok kamu tahu aku menyukainya\nini? Terima kasih!\p"
 gText_1017_0002::
 	.string "Ini untukku? Wah, terima\nkasih...Aku suka ini!\p"
 gText_1017_0003::
@@ -18,7 +18,7 @@ gText_1017_0006::
 gText_1017_0007::
 	.string "Astaga!\nJauhkan dariku!\p"
 gText_1017_0008::
-	.string "Ini bagus sekali...!\nTerima kasih! Aku akan memberikan \nkepada istri Harris ketika\p\ndia menikah!\p"
+	.string "Ini bagus sekali...!\nTerima kasih! Akan kuberikan \nkepada istri Harris ketika\p\ndia menikah!\p"
 gText_1017_0009::
 	.string "Ini sangat mewah!\p\fOh...Maksudmu ini untukku?\nAku tidak bisa menggunakannya,\ntapi akan kuberikan kepada \p\nistri Harris ketika dia\p\nmenikah.\p"
 gText_1017_0010::
@@ -44,15 +44,15 @@ gText_1017_0019::
 gText_1017_0020::
 	.string "Nah, jika bukan \n\xFF!. \p\fBagaimana kamu menikmati \nkehidupan di pertanian?\p"
 gText_1017_0021::
-	.string "Aku yakin ini butuh waktu\n untuk membiasakan diri.\p\fLagipula, peternakan itu rumit!\p"
+	.string "Aku yakin ini butuh waktu\n untuk membiasakan diri.\p\fLagipula, peternakan rumit!\p"
 gText_1017_0022::
 	.string "Hai, \xFF!!\nApakah kamu sudah menguasai\nbertani?\p"
 gText_1017_0023::
-	.string "Aku sendiri tahu lebih banyak soal\nurus kota daripada bertani!\p"
+	.string "Aku lebih tahu soal\nurus kota daripada bertani!\p"
 gText_1017_0024::
 	.string "Hai, \xFF!! Aku dengar\nkamu telah melakukan\ndengan baik di pertanian!\p"
 gText_1017_0025::
-	.string "Orang sepertiku bergantung pada\norang sepertimu untuk menanam\nmakanan kami, \p\njadi aku berterima kasih!\p"
+	.string "Orang sepertiku butuh\norang sepertimu untuk menanam\nmakanan kami, \p\njadi aku berterima kasih!\p"
 gText_1017_0026::
 	.string "Hai, \xFF!. Apakah kamu\ndatang ke sini untuk\nberistirahat juga?\p"
 gText_1017_0027::
