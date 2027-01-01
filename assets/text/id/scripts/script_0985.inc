@@ -5,7 +5,7 @@ gText_0985_0000::
 gText_0985_0001::
 	.string "Kehidupan hewan-hewan\nbergantung pada kamu!\p\fKamu harus merawat mereka dengan lebih baik\ndaripada ini!\p"
 gText_0985_0002::
-	.string "Aku tahu mereka harus\nmati suatu saat...\nTetap saja...hiks...mendengus...\p\fAku benci kalau itu terjadi!\p"
+	.string "Aku tahu mereka harus\nmati suatu saat...\nTetap saja...hiks...hiks...\p\fAku benci kalau itu terjadi!\p"
 gText_0985_0003::
-	.string "Jangan terlalu kesal sekarang.\nKamu sudah melakukan pekerjaan dengan baik\nmengurusnya.\p"
+	.string "Jangan terlalu sedih, ya.\nKamu sudah melakukan pekerjaan dengan baik\nmengurusnya.\p"
 @ pad hex: 000000

@@ -8,7 +8,7 @@ gText_0993_0001::
 gText_0993_0002::
 	.string "Terima kasih banyak!\nSungguh ulang tahun yang luar biasa!\p"
 gText_0993_0003::
-	.string "Benarkah? Ini hadiah ulang tahun\n untukku?\p\fAku sangat terkejut! Aku akan\nmenghargainya selamanya!\p"
+	.string "Benarkah? Ini hadiah ulang tahun\n untukku?\p\fAku sangat terkejut! Aku akan\nmenyimpannya selamanya!\p"
 gText_0993_0004::
 	.string "Aku sangat bahagia!\nUlang tahun yang luar biasa!\nAku sangat beruntung karena telah\p\nlahir di Musim Panas!\p"
 gText_0993_0005::

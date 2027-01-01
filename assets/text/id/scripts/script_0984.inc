@@ -3,7 +3,7 @@
 gText_0984_0000::
 	.string "Ini akan segera lahir...\p"
 gText_0984_0001::
-	.string "Seekor Bayi Cewek telah lahir.\nBeri nama untuk \nkehidupan ini.\p"
+	.string "Seekor Anak Ayam telah lahir.\nBeri nama untuk \nkehidupan ini.\p"
 gText_0984_0002::
 	.string "Seekor anak sapi telah lahir.\nBeri nama untuk \nkehidupan ini.\p"
 gText_0984_0003::
