@@ -5,6 +5,7 @@
 # ==================
 
 BUILD_NAME := fomt
+PROFILE ?= match
 
 INCLUDE_DIRS := \
   tools/agbcc/include \
@@ -15,6 +16,10 @@ SRC_DIR = src
 ASM_DIR = asm
 DATA_ASM_DIR = asm/data
 BUILD_DIR = build
+ifeq ($(PROFILE),mod)
+  BUILD_NAME := fomt-mod
+  BUILD_DIR := build-mod
+endif
 
 # ====================
 # = TOOL DEFINITIONS =
@@ -59,11 +64,17 @@ CPPFLAGS := $(INCFLAGS) -iquote . -iquote include -Wno-trigraphs -fno-exceptions
 CFLAGS   := -g -mthumb-interwork -Wimplicit -Wparentheses -Werror -O2 -fhex-asm
 CXXFLAGS := -quiet -fno-exceptions -fno-rtti -fvtable-thunks $(CFLAGS)
 ASFLAGS  := $(INCFLAGS) -I . -I include -mcpu=arm7tdmi
+ifeq ($(PROFILE),mod)
+  ASFLAGS += --defsym PROFILE_MOD=1
+endif
 
 ROM := $(BUILD_NAME).gba
 ELF := $(ROM:.gba=.elf)
 MAP := $(ROM:.gba=.map)
-LDS := $(BUILD_NAME).lds
+LDS := fomt.lds
+ifeq ($(PROFILE),mod)
+  LDS := fomt-mod.lds
+endif
 
 C_SRCS := $(wildcard $(SRC_DIR)/*.c $(SRC_DIR)/rt/*.c)
 C_OBJS := $(C_SRCS:%.c=$(BUILD_DIR)/%.o)
@@ -78,6 +89,9 @@ DATA_ASM_SRCS := $(wildcard $(DATA_ASM_DIR)/*.s)
 DATA_ASM_OBJS := $(DATA_ASM_SRCS:%.s=$(BUILD_DIR)/%.o)
 
 ALL_OBJS := $(C_OBJS) $(CXX_OBJS) $(ASM_OBJS) $(DATA_ASM_OBJS)
+ifeq ($(PROFILE),mod)
+  ALL_OBJS += $(BUILD_DIR)/asm/mod/mod_scripts.o
+endif
 ALL_DEPS := $(ALL_OBJS:%.o=%.d)
 
 SUBDIRS := $(sort $(dir $(ALL_OBJS)))
@@ -94,12 +108,19 @@ $(shell mkdir -p $(SUBDIRS))
 # byte yang belum lolos gate hash.
 include gfx_rules.mk
 
+.DEFAULT_GOAL := compare
+
 # ===========
 # = RECIPES =
 # ===========
 
+ifeq ($(PROFILE),mod)
+compare: $(ROM)
+	@echo "PROFILE=mod: $(ROM) dibangun (sha1 tidak digerbang — gerbang match pakai PROFILE=match)"
+else
 compare: $(ROM)
 	sha1sum -c $(BUILD_NAME).sha1
+endif
 
 .PHONY: compare
 
@@ -184,7 +205,7 @@ $(BUILD_DIR)/%.d: %.cc
 # intro_scene: agbcp -O2 meng-inline memcpy kecil bila prototipe <string.h>
 # terlihat; ref memakai `bl memcpy` (judge memakai deklarasi palsu yang tak
 # dikenali sebagai builtin). Matikan builtin khusus TU ini.
-build/src/intro_scene.o: CXXFLAGS += -fno-builtin
+$(BUILD_DIR)/src/intro_scene.o: CXXFLAGS += -fno-builtin
 $(BUILD_DIR)/%.o: %.cc $(BUILD_DIR)/%.d
 	@echo "CP $<"
 	@$(CPP) $(CPPFLAGS) $< | ($(CC1PLUS) $(CXXFLAGS) -o $(BUILD_DIR)/$*.s || false)
@@ -213,6 +234,15 @@ $(BUILD_DIR)/asm/data/data_080F1A80.o: $(SCRIPT_BINS)
 $(BUILD_DIR)/asm/data/data_080E8610.o: $(TEXT_POOL_BINS)
 $(BUILD_DIR)/asm/data/data_080F0348.o: $(TEXT_POOL_BINS)
 $(BUILD_DIR)/asm/data/data_080F9EB8.o: $(TEXT_POOL_BINS)
+
+ifeq ($(PROFILE),mod)
+MOD_ASM_FILES := assets/text/asm/mod_bank.inc assets/text/asm/mod_table.inc assets/text/asm/mod_reloc.inc
+$(MOD_ASM_FILES): tools/assets/script_str.py assets/text/charmap.txt $(wildcard assets/text/scripts/script_*.inc)
+	@python3 tools/assets/script_str.py gen-mod-asm --rom baserom.gba --outdir assets/text/asm --build-dir $(BUILD_DIR)
+$(BUILD_DIR)/asm/data/data_0813B288.o: assets/text/asm/mod_bank.inc
+$(BUILD_DIR)/asm/data/data_080F1A80.o: assets/text/asm/mod_table.inc
+$(BUILD_DIR)/asm/mod/mod_scripts.o: assets/text/asm/mod_reloc.inc
+endif
 
 # overrides for matching
 $(BUILD_DIR)/src/m4a.o: CC1 := $(OLD_CC1)

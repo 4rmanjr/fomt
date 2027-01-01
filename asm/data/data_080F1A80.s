@@ -135,4 +135,8 @@ gUnk_080F89D4:
 	@ Tabel pointer hasil generate (Task 8): entri 0 null, 1..1328
 	@ menunjuk label gScript<idx> di bank (data_0813B288.s), byte sama
 	@ dengan .incbin baserom lama di alamat yang sama.
+	.ifdef PROFILE_MOD
+	.include "assets/text/asm/mod_table.inc"
+	.else
 	.include "assets/text/asm/table.inc"
+	.endif

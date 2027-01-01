@@ -17,6 +17,7 @@
 *.sav
 
 build/
+build-mod/
 
 __pycache__/
 *.pyc

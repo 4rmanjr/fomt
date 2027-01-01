@@ -190,5 +190,46 @@ class PoolT1T3(unittest.TestCase):
                 self.assertEqual(globals_, syms)
 
 
+
+class ModProfile(unittest.TestCase):
+    """Task 9: script lebih panjang/pendek dipisah ke relokasi mod."""
+
+    def test_dua_script_relokasi(self):
+        import json, shutil, tempfile
+        import pathlib
+        if not ROM:
+            self.skipTest("baserom.gba tidak ada")
+        charmap = script_str.load_charmap(REPO / "assets" / "text" / "charmap.txt")
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            src = root / "assets" / "text" / "scripts"
+            shutil.copytree(REPO / "assets" / "text" / "scripts", src)
+            (src / "script_0002.inc").write_text(
+                (src / "script_0002.inc").read_text().replace(
+                    "The sickness is gone!", "The sickness has completely gone!"))
+            (src / "script_0003.inc").write_text(
+                (src / "script_0003.inc").read_text().replace(
+                    "Nothing happened.", "Nope."))
+            out = root / "asm"
+            old_repo = script_str.REPO
+            script_str.REPO = root
+            try:
+                changed = script_str.gen_mod_asm(
+                    ROM, charmap, out, "build-mod")
+            finally:
+                script_str.REPO = old_repo
+            self.assertEqual(sorted(changed), [(2, "reloc"), (3, "reloc")])
+            table = (out / "mod_table.inc").read_text()
+            reloc = (out / "mod_reloc.inc").read_text()
+            bank = (out / "mod_bank.inc").read_text()
+            for idx in (2, 3):
+                self.assertIn(f".word gScriptReloc{idx:04d}", table)
+                self.assertIn(
+                    f'.incbin "build-mod/assets/script_{idx:04d}.bin"',
+                    reloc)
+            self.assertIn('.incbin "baserom.gba", 0x2AC154, 0x54', bank)
+
+
 if __name__ == "__main__":
     unittest.main()
+

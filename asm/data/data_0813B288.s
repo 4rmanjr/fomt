@@ -10,7 +10,11 @@
 	@ satu .incbin per script hasil generate assets/text/asm/bank.inc;
 	@ isi gabungan byte-identik blob bank Task 5). Verifikasi byte:
 	@ manifest script_bank rom-exact (sha256 e7924bc7... atas slice ROM).
+	.ifdef PROFILE_MOD
+	.include "assets/text/asm/mod_bank.inc"
+	.else
 	.include "assets/text/asm/bank.inc"
+	.endif
 
 	.global gUnk_084F90CC
 gUnk_084F90CC:

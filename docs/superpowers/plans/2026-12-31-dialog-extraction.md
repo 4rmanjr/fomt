@@ -208,9 +208,9 @@ Mekanisme per script yang berubah ukuran:
 
 Files: tools/assets/script_str.py (mode --profile mod), fomt.lds (section relokasi profil mod), assets/text/scripts/ entri pilot, tabel data_080F1A80.s hasil generate.
 
-- [ ] Step 1: Terjemahkan satu string pilot lebih panjang dan satu lebih pendek; encode profil mod; entri tabel pilot menunjuk alamat baru, entri lain tak berubah, byte lokasi lama tak berubah.
-- [ ] Step 2: Gerbang mod: make PROFILE=mod; cmp -l build mod vs baserom.gba hanya boleh beda di rentang script direlokasi, entri tabel berubah, dan perluasan luar 8 MB. make compare TIDAK untuk build mod (SHA1 memang beda — definisi profil mod, dinyatakan eksplisit).
-- [ ] Step 3: Commit pilot.
+- [x] Step 1: Terjemahkan satu string pilot lebih panjang dan satu lebih pendek; encode profil mod; entri tabel pilot menunjuk alamat baru, entri lain tak berubah, byte lokasi lama tak berubah. (bukti: `make PROFILE=mod` dengan script 2/3 diubah panjang → `cmp` baserom vs fomt-mod.gba beda hanya di 2 entri tabel + 161 B relokasi setelah 8 MB; pilot dikembalikan agar match tetap hijau)
+- [x] Step 2: Gerbang mod: `make PROFILE=mod`; `cmp` baserom vs `fomt-mod.gba` hanya beda di rentang script direlokasi, entri tabel berubah, dan perluasan luar 8 MB. `make compare` TIDAK untuk build mod (SHA1 memang beda — definisi profil mod, dinyatakan eksplisit).
+- [x] Step 3: Commit pilot. (infrastruktur + tes relokasi; pilot teks dikembalikan)
 
 ### Task 10: Terjemahan massal
 
@@ -220,5 +220,5 @@ Files: tools/assets/script_str.py (mode --profile mod), fomt.lds (section reloka
 
 ### Task 11: Dokumentasi jalur mod
 
-- [ ] ARSITEKTUR-ASET.md: cara menerjemahkan, batas 32 MB, pernyataan make compare = gerbang profil match bukan mod.
-- [ ] Tutup sesi: gerbang profil match + satu baris bukti profil mod (log cmp).
+- [x] ARSITEKTUR-ASET.md: cara menerjemahkan, batas 32 MB, pernyataan make compare = gerbang profil match bukan mod.
+- [x] Tutup sesi: gerbang profil match + satu baris bukti profil mod (log cmp).

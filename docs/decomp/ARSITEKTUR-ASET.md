@@ -389,6 +389,32 @@ didukung profil `match`. Itu wilayah profil `mod` — script yang berubah
 ukuran direlokasi per-script ke area baru dan entri tabelnya digenerate
 ulang (rencana: `docs/superpowers/plans/2026-12-31-dialog-extraction.md`
 Task 9–11). Jangan memaksa teks panjang masuk profil match.
+
+
+### 7.2 Dialog: profil `mod` (teks berubah panjang)
+
+Untuk perubahan teks yang mengubah ukuran string, pakai profil `mod`:
+
+```bash
+# edit assets/text/scripts/script_<idx>.inc (string/escape seperti §7.1)
+make PROFILE=mod        # menulis fomt-mod.gba, build di build-mod/
+```
+
+- Script yang berubah ukuran direlokasi ke section `.mod_scripts` setelah
+  batas 8 MB (`fomt-mod.lds`); script yang ukurannya sama tetap di tempat.
+  `script_str.py gen-mod-asm` menghasilkan `mod_bank.inc`, `mod_table.inc`,
+  dan `mod_reloc.inc` (dijalankan otomatis oleh Makefile profil mod).
+- Slot lama script yang direlokasi tetap memakai byte ROM asli (byte mati),
+  sehingga alamat script lain tidak bergeser. Hanya entri tabel
+  `gUnk_080F89D4` milik script relokasi yang berubah.
+- Ruang kartu GBA 32 MB: alamat relokasi wajib tetap < `0x0A000000`
+  (batas keras; encoder menolak/relayout bila melewati 0x1FFFFFF offset).
+- `make compare` selalu gerbang profil `match` (SHA1 vs `fomt.sha1`); ROM
+  profil `mod` memang sengaja tidak sama. Verifikasi mod memakai
+  `cmp -l baserom.gba fomt-mod.gba` dan memeriksa beda hanya di entri tabel,
+  rentang relokasi, serta perluasan luar 8 MB.
+- Profil `match` tidak berubah: `make compare` tetap HIJAU tanpa
+  `PROFILE=mod`.
 Permukaan teks EN lain yang masih `.incbin` (T1–T3) dan aturan
 pengerjaannya per permukaan tercatat di `docs/decomp/EKSTRAKSI-TEKS-EN.md`.
 

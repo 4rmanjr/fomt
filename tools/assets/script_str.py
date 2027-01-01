@@ -608,6 +608,60 @@ def pool_asm(meta):
     return "\n".join(lines) + "\n"
 
 
+
+
+MOD_SCRIPT_SYMBOL = "gScriptReloc{:04d}"
+
+
+def gen_mod_asm(rom, charmap, outdir, build_dir="build-mod"):
+    """Tulis mod_bank.inc, mod_table.inc, mod_reloc.inc untuk PROFIL=mod.
+
+    Script yang ukurannya tetap di tempat (label gScript<idx>); script
+    yang berubah ukuran direlokasi ke section .mod_scripts dengan label
+    gScriptReloc<idx>, sedangkan slot lamanya tetap memakai byte ROM
+    asli (`.incbin baserom`). Tabel mengarah ke label relokasi hanya
+    untuk script yang berubah ukuran.
+    """
+    entries = bank_entries(rom)
+    outdir = Path(outdir)
+    outdir.mkdir(parents=True, exist_ok=True)
+    bank = ["\t@ Dihasilkan `script_str.py gen-mod-asm` — jangan sunting tangan.",
+            "\t@ PROFIL=mod: script yang berubah ukuran memakai byte ROM asli di slot lama."]
+    table = ["\t@ Dihasilkan `script_str.py gen-mod-asm` — jangan sunting tangan.",
+             "\t@ PROFIL=mod: entri script relokasi menunjuk gScriptReloc<idx>."]
+    reloc = ["\t@ Dihasilkan `script_str.py gen-mod-asm` — jangan sunting tangan.",
+             "\t@ PROFIL=mod: script yang berubah ukuran."]
+    table.append("\t\t.word 0")
+    changed = []
+    for idx, off, blob in entries:
+        path = REPO / "assets" / "text" / "scripts" / f"script_{idx:04d}.inc"
+        encoded = encode_script(path.read_text(), charmap=charmap)
+        orig = bytes(blob)
+        label = SCRIPT_SYMBOL.format(idx)
+        if encoded == orig or len(encoded) == len(orig):
+            bank.append(f"\t.global {label}")
+            bank.append(f"{label}:")
+            bank.append(f'\t.incbin "{build_dir}/assets/script_{idx:04d}.bin"')
+            table.append(f"\t\t.word {label}")
+            if encoded != orig:
+                changed.append((idx, "in-place"))
+        else:
+            bank.append(f"\t.global {label}")
+            bank.append(f"{label}:")
+            bank.append(f'\t.incbin "baserom.gba", 0x{off:X}, 0x{len(orig):X}')
+            rlabel = MOD_SCRIPT_SYMBOL.format(idx)
+            table.append(f"\t\t.word {rlabel}")
+            reloc.append(f"\t.global {rlabel}")
+            reloc.append(f"{rlabel}:")
+            reloc.append(f'\t.incbin "{build_dir}/assets/script_{idx:04d}.bin"')
+            changed.append((idx, "reloc"))
+    for name, lines in (("mod_bank.inc", bank), ("mod_table.inc", table),
+                        ("mod_reloc.inc", reloc)):
+        (outdir / name).write_text("\n".join(lines) + "\n")
+    return changed
+
+
+
 def _parse_inc(text):
     lines = [l for l in text.splitlines() if l.strip()]
     return lines
@@ -702,6 +756,12 @@ def main(argv=None):
     g.add_argument("--rom", default="baserom.gba")
     g.add_argument("--outdir", default=str(REPO / "assets" / "text" / "asm"))
     g.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
+    gm = sub.add_parser("gen-mod-asm",
+                        help="generate mod_bank/mod_table/mod_reloc untuk PROFIL=mod")
+    gm.add_argument("--rom", default="baserom.gba")
+    gm.add_argument("--outdir", default=str(REPO / "assets" / "text" / "asm"))
+    gm.add_argument("--build-dir", default="build-mod")
+    gm.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
     v = sub.add_parser("verify")
     v.add_argument("--json", help="berkas .inc (wajib kecuali --bank)")
     v.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
@@ -732,6 +792,13 @@ def main(argv=None):
                 raise ScriptError("bank .inc repo tidak cocok ROM; generate dibatalkan")
             paths = gen_bank_asm(Path(args.rom).read_bytes(), args.outdir)
             print(f"gen-bank-asm: {len(paths)} berkas -> {args.outdir}")
+            return 0
+        if args.cmd == "gen-mod-asm":
+            changed = gen_mod_asm(Path(args.rom).read_bytes(), charmap,
+                                  args.outdir, args.build_dir)
+            reloc = sum(1 for _i, kind in changed if kind == "reloc")
+            print(f"gen-mod-asm: {len(changed)} script berubah "
+                  f"({reloc} relokasi, {len(changed)-reloc} in-place) -> {args.outdir}")
             return 0
         if args.cmd == "decode" and args.bank:
             rom = Path(args.rom).read_bytes()
