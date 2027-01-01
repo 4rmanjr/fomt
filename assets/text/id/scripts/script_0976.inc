@@ -13,17 +13,17 @@ gText_0976_0004::
 gText_0976_0005::
 	.string "Ini adalah ukuran maksimum\nuntuk \xFF%.\p"
 gText_0976_0006::
-	.string "Selamat!\p\fKamu sekarang telah memancing\n10.000 ikan!\p\fItu saja. Kamu tidak mendapatkan \nhadiah, atau apa pun\nseperti itu. Sampai jumpa sekarang.\p"
+	.string "Selamat!\p\fKamu sudah memancing\n10.000 ikan!\p\fItu saja. Kamu tak dapat\nhadiah, atau apa pun.\nSampai jumpa.\p"
 gText_0976_0007::
-	.string "Selamat!\p\fKamu kini telah memancing\n100.000 ikan!\p\fItu saja. Kamu tidak mendapatkan \nhadiah, atau apa pun\nseperti itu. Sampai jumpa sekarang.\p"
+	.string "Selamat!\p\fKamu sudah memancing\n100.000 ikan!\p\fItu saja. Kamu tak dapat\nhadiah, atau apa pun.\nSampai jumpa.\p"
 gText_0976_0008::
-	.string "Selamat!\p\fKamu kini telah memancing\n1.000.000 ikan!\p\fItu saja. Kamu tidak mendapatkan \nhadiah, atau apa pun\nseperti itu. Sampai jumpa sekarang.\p"
+	.string "Selamat!\p\fKamu sudah memancing\n1.000.000 ikan!\p\fItu saja. Kamu tak dapat\nhadiah, atau apa pun.\nSampai jumpa.\p"
 gText_0976_0009::
-	.string "Selamat!\p\fKamu kini telah memancing\n10.000.000 ikan!\p\fItu saja. Kamu tidak mendapatkan \nhadiah, atau apa pun\nseperti itu. Sampai jumpa sekarang.\p"
+	.string "Selamat!\p\fKamu sudah memancing\n10.000.000 ikan!\p\fItu saja. Kamu tak dapat\nhadiah, atau apa pun.\nSampai jumpa.\p"
 gText_0976_0010::
-	.string "Selamat!\p\fKamu kini telah memancing\n100.000.000 ikan!\p\fItu saja. Kamu tidak mendapatkan \nhadiah, atau apa pun\nseperti itu. Sampai jumpa sekarang.\p"
+	.string "Selamat!\p\fKamu sudah memancing\n100.000.000 ikan!\p\fItu saja. Kamu tak dapat\nhadiah, atau apa pun.\nSampai jumpa.\p"
 gText_0976_0011::
-	.string "Selamat!\p\fKamu kini telah memancing\n1.000.000.000 ikan!\p\fItu saja. Kamu tidak mendapatkan \nhadiah, atau apa pun\nseperti itu. Sampai jumpa sekarang.\p"
+	.string "Selamat!\p\fKamu sudah memancing\n1.000.000.000 ikan!\p\fItu saja. Kamu tak dapat\nhadiah, atau apa pun.\nSampai jumpa.\p"
 gText_0976_0012::
-	.string "Selamat!\p\fKamu kini telah memancing\nsetiap spesies!\p\fItu saja. Kamu tidak mendapatkan \nhadiah, atau apa pun\nseperti itu. Sampai jumpa sekarang.\p"
+	.string "Selamat!\p\fKamu sudah memancing\nsemua spesies!\p\fItu saja. Kamu tak dapat\nhadiah, atau apa pun.\nSampai jumpa.\p"
 @ pad hex: 000000

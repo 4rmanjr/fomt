@@ -6,7 +6,7 @@ gText_1057_0000::
 gText_1057_0001::
 	.string "Ini ramalan cuaca besok!\nMalam ini akan berawan, \ndengan hujan sepanjang hari \nbesok. \p"
 gText_1057_0002::
-	.string "Ini prakiraan cuaca besok!\nTopan akan lewat\n, jadi kunci semua\npintu dan jendelamu, dan letakkan\nhewanmu di Gudang!\p"
+	.string "Ini prakiraan cuaca besok!\nTopan akan lewat, jadi kunci\nsemua pintu dan jendela,\ndan taruh hewanmu di\nKandang!\p"
 gText_1057_0003::
 	.string "Salju \p"
 gText_1057_0004::
@@ -14,25 +14,25 @@ gText_1057_0004::
 gText_1057_0005::
 	.string "Ini ramalan cuaca besok!\nPagi akan cerah\nlangit di seluruh\nwilayah. \p"
 gText_1057_0006::
-	.string "Ini prakiraan cuaca besok!\nHujan akan mulai turun pada \npagi hari dan tidak akan berhenti\nsepanjang hari. \p"
+	.string "Ini prakiraan cuaca besok!\nHujan mulai pagi hari\ndan tak berhenti\nsepanjang hari. \p"
 gText_1057_0007::
 	.string "Topan!\p"
 gText_1057_0008::
-	.string "Ini ramalan cuaca besok!\nIni akan menjadi hari musim gugur yang cerah \ndan cerah. \p"
+	.string "Ini ramalan cuaca besok!\nHari musim gugur yang\ncerah dan segar. \p"
 gText_1057_0009::
 	.string "Ini ramalan cuaca besok!\nPagi akan turun hujan, dan\nhari akan dingin.\p"
 gText_1057_0010::
 	.string "Guntur dan kilat lebat!\nMalam ini akan berawan, \ndengan hujan sepanjang hari \nbesok. \p"
 gText_1057_0011::
-	.string "Ini prakiraan cuaca besok!\nTopan akan lewat\n, jadi kunci semua\npintu dan jendela, dan letakkan\nhewanmu di Gudang!\p"
+	.string "Ini prakiraan cuaca besok!\nTopan akan lewat, jadi kunci\nsemua pintu dan jendela,\ndan taruh hewanmu di\nKandang!\p"
 gText_1057_0012::
-	.string "Ini ramalan cuaca besok!\nIni akan menjadi \nawal musim semi yang menyenangkan. \p"
+	.string "Ini ramalan cuaca besok!\nAwal musim semi yang\nmenyenangkan. \p"
 gText_1057_0013::
 	.string "Hujan!\p"
 gText_1057_0014::
 	.string "Topan! \p"
 gText_1057_0015::
-	.string "Ini ramalan cuaca besok!\nAkan turun salju, jadi berhati-hatilah\njangan sampai masuk angin. \p"
+	.string "Ini ramalan cuaca besok!\nAkan turun salju, jadi\njangan sampai masuk angin. \p"
 gText_1057_0016::
-	.string "Ini ramalan cuaca besok!\nBadai salju akan melanda, jadi \nkunci semua pintu dan \njendela, dan letakkan\nhewanmu di Gudang!\p"
+	.string "Ini ramalan cuaca besok!\nBadai salju akan melanda,\njadi kunci semua pintu dan\njendela, taruh hewanmu di\nKandang!\p"
 @ pad hex: 000000

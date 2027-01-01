@@ -5,13 +5,13 @@ gText_0932_0000::
 gText_0932_0001::
 	.string "Kamu bersungguh-sungguh?\nItu membuat aku senang aku \nmenulisnya. \p"
 gText_0932_0002::
-	.string "Aku rasa kamu akan menjadi \nlebih baik lagi dengan latihan! \p"
+	.string "Kurasa kamu akan makin\nbaik dengan latihan! \p"
 gText_0932_0003::
-	.string "Dan aku tidak bisa berbuat apa-apa...\p"
+	.string "Dan aku tak bisa apa-apa...\p"
 gText_0932_0004::
 	.string "Ada apa, Gray? \p"
 gText_0932_0005::
-	.string "Aku hanya tidak menjadi lebih baik \nmenjadi pandai besi! \p\fAku tidak punya bakat apa pun, \ntidak seperti kamu...\p"
+	.string "Aku tak makin mahir jadi\npandai besi! \p\fAku tak punya bakat,\nberbeda denganmu...\p"
 gText_0932_0006::
 	.string "Itu salah, Gray! \p"
 gText_0932_0007::
@@ -23,15 +23,15 @@ gText_0932_0009::
 gText_0932_0010::
 	.string "Apakah kamu suka atau tidak?\p"
 gText_0932_0011::
-	.string "Aku pikir apa pun yang kamu\ncoba lakukan...\nSeorang pandai besi atau penulis.\p\fJika kamu benar-benar menyukai apa yang kamu\nlakukan, kamu akan ahli dalam hal itu.\p"
+	.string "Apa pun yang kamu coba...\npandai besi atau penulis.\p\fKalau kamu benar-benar cinta\npekerjaanmu, kamu akan mahir.\p"
 gText_0932_0012::
-	.string "Tentu saja, aku belum bisa menulis \nnovel sungguhan. \p"
+	.string "Tentu aku belum bisa menulis\nnovel sungguhan. \p"
 gText_0932_0013::
-	.string "Tapi aku ingin, lebih dari \napa pun. Jadi aku bekerja keras \n untuk itu. \p"
+	.string "Tapi aku ingin, lebih dari\napa pun. Jadi aku berusaha\nkeras untuk itu. \p"
 gText_0932_0014::
 	.string "Maria...\p"
 gText_0932_0015::
-	.string "Jadi, jika kamu benar-benar senang menjadi\npandai besi, maka \npada akhirnya kamu akan meningkat.\p"
+	.string "Jadi kalau kamu benar-benar\nsuka jadi pandai besi,\nkamu pasti akan makin mahir.\p"
 gText_0932_0016::
 	.string "Bisakah kita kembali sekarang?\p"
 gText_0932_0017::
