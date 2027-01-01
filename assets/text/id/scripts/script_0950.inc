@@ -3,25 +3,25 @@
 gText_0950_0000::
 	.string "Batuk...batuk...\p"
 gText_0950_0001::
-	.string "Dokter, apakah kamu baik-baik saja?\p"
+	.string "Dokter, kamu baik-baik saja?\p"
 gText_0950_0002::
 	.string "Aku baik-baik saja...\p"
 gText_0950_0003::
 	.string "Kenapa kamu tidak\nambil cuti? \p"
 gText_0950_0004::
-	.string "Aku tidak akan pernah mengecewakan \norang-orang yang membutuhkan aku! \p"
+	.string "Aku tak akan mengecewakan\norang yang butuh aku! \p"
 gText_0950_0005::
 	.string "Tapi...\p"
 gText_0950_0006::
-	.string "Jangan khawatir padaku. \nAku tahu cara menjaga \ndiriku sendiri. \p\f Selain itu, aku punya kamu bersamaku.\p"
+	.string "Jangan khawatir padaku. \nAku tahu cara menjaga \ndiriku sendiri. \p\fLagipula, ada kamu bersamaku.\p"
 gText_0950_0007::
-	.string "Kalau kamu bilang begitu, Dokter.\nJangan berlebihan! \p"
+	.string "Kalau begitu, Dokter.\nJangan berlebihan! \p"
 gText_0950_0008::
-	.string "Jika kamu melakukannya, aku akan marah \npadamu! \p"
+	.string "Kalau kamu lakukan itu,\naku akan marah! \p"
 gText_0950_0009::
 	.string "Ha ha!\nKamu terdengar seperti ibuku,\ntahu. \p"
 gText_0950_0010::
-	.string "Kamu akan menjadi istri yang baik bagi \nseseorang, Elli. \p"
+	.string "Kamu akan jadi istri yang\nbaik bagi seseorang, Elli. \p"
 gText_0950_0011::
 	.string "Apakah kamu menggodaku...? \p"
 @ pad hex: 0000

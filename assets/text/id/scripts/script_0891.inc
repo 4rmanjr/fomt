@@ -3,7 +3,7 @@
 gText_0891_0000::
 	.string "Aku penasaran kenapa kakakku\nsangat benci kalau aku bertemu\ndenganmu? \p"
 gText_0891_0001::
-	.string "Dia mungkin berpikir aku adalah \npengaruh buruk.\p"
+	.string "Dia mungkin menganggapku\npengaruh buruk.\p"
 gText_0891_0002::
 	.string "Itu sangat konyol! Mengapa \ndia berpikir seperti itu...?\p"
 gText_0891_0003::
@@ -13,7 +13,7 @@ gText_0891_0004::
 gText_0891_0005::
 	.string "Apa pekerjaan keluargamu, \nKai?\p"
 gText_0891_0006::
-	.string "Ya, aku sudah bertahun-tahun tidak bertemu\norang tuaku...\p"
+	.string "Ya, sudah bertahun-tahun\naku tak bertemu orang tuaku...\p"
 gText_0891_0007::
 	.string "Mengapa?\p"
 gText_0891_0008::
@@ -23,15 +23,15 @@ gText_0891_0009::
 gText_0891_0010::
 	.string "Benarkah...?\p"
 gText_0891_0011::
-	.string "Tapi aku senang aku melakukannya. \p\fAku sudah melihat berbagai\nkota, dan menjalani hidup\ndengan caraku sendiri. Aku menikmatinya. \p"
+	.string "Tapi aku senang melakukannya. \p\fAku sudah lihat berbagai\nkota, dan hidup dengan\ncaraku. Aku menikmatinya. \p"
 gText_0891_0012::
-	.string "Aku berharap aku bisa begitu bebas...\p"
+	.string "Kuharap aku bisa bebas...\p"
 gText_0891_0013::
 	.string "Apakah kamu serius?\p"
 gText_0891_0014::
 	.string "...Ya. \p"
 gText_0891_0015::
-	.string "ibumu dan Rick?\p\fMereka terlalu baik untuk ditinggalkan,\nMenurutku...\p"
+	.string "ibumu dan Rick?\p\fTerlalu baik untuk ditinggalkan,\nsepertinya...\p"
 gText_0891_0016::
 	.string "...\p"
 @ pad hex: 0000

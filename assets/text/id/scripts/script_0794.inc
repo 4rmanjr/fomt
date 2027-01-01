@@ -1,25 +1,25 @@
 @ rom: (script 794) size 0x4FE sha256:984206531439020b4ff41377eaf9ea97b631e33289d93dcad476abe1ca8d8990
 @ CODE hex: 58020000213f0000002301121b140000002300181600000023011b2a0000002300229201210d00000018340000002300225201210d0000002319237c22c00023022102000000231922be07210d0000002317236822c000230321020000002317227b02210d000000230223012134000000237222c000230221170000002118000000211f000000231b212f0000002317212c000000230021210000002120000000211f0000002359212f0000002319212c000000230121210000002120000000211f000000231b212f0000002317212c0000002302212100000021200000002319230023002111000000233c2136000000211f0000002359212f0000002319212c000000230321210000002120000000211f0000002319212f0000002317212c000000230421210000002120000000211f000000235a212f0000002319212c0000002305212100000021200000002317230623002111000000233c2136000000211f0000002359212f0000002319212c000000230621210000002120000000211f000000231a212f0000002317212c000000230721210000002120000000211f000000235b212f0000002319212c000000230821210000002357212f000000230921210000002120000000211f0000002317212f0000002317212c000000230a21210000002120000000231923012105000000231723012105000000231922c207210d0000002317227f02210d000000231923482301210a000000231723482301210a0000002319210c0000002319210f0000002317210f00000022b800224001230221170000002118000000222b012302213e0000002020000000
 gText_0794_0000::
-	.string "Kenapa kamu tidak bisa bersikap lebih\nseperti perempuan?\p"
+	.string "Kenapa tak bisa bersikap\nlebih seperti perempuan?\p"
 gText_0794_0001::
 	.string "Aku adalah aku!\p"
 gText_0794_0002::
 	.string "Adikku lebih \nseperti gadis daripada kamu...\p"
 gText_0794_0003::
-	.string "Aku bukan adikmu! \nApakah kamu tidak menyukaiku?...\p"
+	.string "Aku bukan adikmu! \nKamu tak suka padaku?...\p"
 gText_0794_0004::
 	.string "Tentu saja aku menyukaimu!\p"
 gText_0794_0005::
-	.string "Jika kamu benar-benar menyukaiku, \nkamu hanya akan menyukaiku\nbagaimana diriku! \p"
+	.string "Kalau kamu benar-benar suka,\nterimalah aku apa adanya! \p"
 gText_0794_0006::
-	.string "Dan kamu juga tidak akan membandingkanku\ndengan kakakmu!\nKamu tidak ingin aku \p\nberubah!\p"
+	.string "Dan kamu tak akan membanding-\nkan aku dengan kakakmu!\nKamu tak mau aku \p\nberubah!\p"
 gText_0794_0007::
-	.string "Maafkan aku...\nKamu benar, Ann. \p\fAku tidak bermaksud menyakiti\nperasaanmu. \p\fAku benar-benar menyukaimu hanya \napa adanya!\p"
+	.string "Maaf...\nKamu benar, Ann. \p\fAku tak mau menyakiti\nperasaanmu. \p\fAku sungguh suka kamu\napa adanya!\p"
 gText_0794_0008::
 	.string "...Aku juga minta maaf. \nAku tidak bermaksud \nbegitu marah.\p"
 gText_0794_0009::
-	.string "Dan...Aku bahkan akan mencoba bersikap \nsedikit lebih seperti gadis \nuntukmu. Sesekali...\p"
+	.string "Dan...aku akan coba bersikap\nsedikit lebih gadis\nuntukmu. Sesekali...\p"
 gText_0794_0010::
 	.string "Tidak apa-apa...\p"
 @ pad hex: 0000
