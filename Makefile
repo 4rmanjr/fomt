@@ -190,6 +190,9 @@ clean-assets:
 # ROM from ELF
 %.gba: %.elf
 	$(OBJCOPY) -O binary $< $@
+ifeq ($(PROFILE),mod)
+	@python3 tools/assets/pool_reloc.py --rom $@ --lang $(TEXT_LANG)
+endif
 
 # ELF
 $(ELF): $(ALL_OBJS) $(LDS)
