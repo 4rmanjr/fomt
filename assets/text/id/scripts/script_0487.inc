@@ -10,9 +10,9 @@ gText_0487_0002::
 gText_0487_0003::
 	.string "Sabit Emas"
 gText_0487_0004::
-	.string "Sabit Misteri"
+	.string "Sabit Mystrile"
 gText_0487_0005::
-	.string "Sabit Mitos"
+	.string "Sabit Mythic"
 gText_0487_0006::
 	.string "Cangkul Tembaga"
 gText_0487_0007::
@@ -20,9 +20,9 @@ gText_0487_0007::
 gText_0487_0008::
 	.string "Cangkul Emas"
 gText_0487_0009::
-	.string "Cangkul Misteri"
+	.string "Cangkul Mystrile"
 gText_0487_0010::
-	.string "Cangkul Mitos"
+	.string "Cangkul Mythic"
 gText_0487_0011::
 	.string "Kapak Tembaga"
 gText_0487_0012::
@@ -30,9 +30,9 @@ gText_0487_0012::
 gText_0487_0013::
 	.string "Kapak Emas"
 gText_0487_0014::
-	.string "Kapak Misteri"
+	.string "Kapak Mystrile"
 gText_0487_0015::
-	.string "Kapak Mitos"
+	.string "Kapak Mythic"
 gText_0487_0016::
 	.string "Palu Tembaga"
 gText_0487_0017::
@@ -40,9 +40,9 @@ gText_0487_0017::
 gText_0487_0018::
 	.string "Palu Emas"
 gText_0487_0019::
-	.string "Palu Misteri"
+	.string "Palu Mystrile"
 gText_0487_0020::
-	.string "Palu Mitos"
+	.string "Palu Mythic"
 gText_0487_0021::
 	.string "Kaleng Penyiraman Tembaga"
 gText_0487_0022::
@@ -50,9 +50,9 @@ gText_0487_0022::
 gText_0487_0023::
 	.string "Kaleng Penyiraman Emas"
 gText_0487_0024::
-	.string "Kaleng Penyiraman Misteri"
+	.string "Kaleng Penyiraman Mystrile"
 gText_0487_0025::
-	.string "Kaleng Penyiram Mitos"
+	.string "Kaleng Penyiram Mythic"
 gText_0487_0026::
 	.string "Pancing Tembaga"
 gText_0487_0027::
@@ -60,9 +60,9 @@ gText_0487_0027::
 gText_0487_0028::
 	.string "Pancing Emas"
 gText_0487_0029::
-	.string "Pancing Misteri"
+	.string "Pancing Mystrile"
 gText_0487_0030::
-	.string "Pancing Mitos"
+	.string "Pancing Mythic"
 gText_0487_0031::
 	.string "Gelang"
 gText_0487_0032::
@@ -70,7 +70,7 @@ gText_0487_0032::
 gText_0487_0033::
 	.string "Anting"
 gText_0487_0034::
-	.string "Brosur"
+	.string "Bros"
 gText_0487_0035::
 	.string "Pembuat Mayones"
 gText_0487_0036::
@@ -84,9 +84,9 @@ gText_0487_0039::
 gText_0487_0040::
 	.string "Aku meminta Gray untuk mengirimkannya.\n\p"
 gText_0487_0041::
-	.string "\xFF%\nsudah siap.\p\fRanselmu sepertinya\npenuh.\p\fAku akan minta Gray mengantarkannya\nkepadamu nanti.\p"
+	.string "\xFF%\nsudah siap.\p\fRanselmu sepertinya\npenuh.\p\fAku akan minta Grey mengantarkannya\nkepadamu nanti.\p"
 gText_0487_0042::
-	.string "Ruchsackmu sepertinya\npenuh.\p\fAku akan minta Gray mengantarkan\n\xFF% kepadamu nanti.\nNantikan.\p"
+	.string "Ranselmu sepertinya\npenuh.\p\fAku akan minta Grey mengantarkan\n\xFF% kepadamu nanti.\nNantikan.\p"
 gText_0487_0043::
 	.string "\xFF% sudah siap, \ntetapi ranselmu sudah penuh.\p\fPulang, kembalikan\nbeberapa item dan kembalilah\nuntuk mengambil alat barumu.\p"
 gText_0487_0044::

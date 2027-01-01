@@ -14,17 +14,17 @@ gText_0483_0004::
 gText_0483_0005::
 	.string "........Hmm.....\p\f...Mungkinkah?....Tidak...\p\n...Sangat menarik...\p\f"
 gText_0483_0006::
-	.string "Oke, ujian sudah selesai!\nBerikut beritanya.\p\f"
+	.string "Oke, pemeriksaan sudah selesai!\nBerikut beritanya.\p\f"
 gText_0483_0007::
 	.string "Staminamu baik-baik saja, dan\nkamu tidak merasa lelah.\p\f"
 gText_0483_0008::
 	.string "Staminamu baik-baik saja, tapi\nkamu memang sedikit lelah.\p\f"
 gText_0483_0009::
-	.string "Staminamu baik-baik saja, tapi\nKelelahanmu tinggi.\p\f"
+	.string "Staminamu baik-baik saja, tapi\nkelelahanmu tinggi.\p\f"
 gText_0483_0010::
 	.string "Staminamu baik-baik saja, tapi\nKelelahanmu terlalu \ntinggi. Kamu bisa \nruntuh kapan saja.\p\f"
 gText_0483_0011::
-	.string "Staminamu sedikit\nrendah, tapi kamu tidak memiliki\nKelelahan, jadi kamu seharusnya\p\nbaik-baik saja.\p\f"
+	.string "Staminamu sedikit\nrendah, tapi kamu tidak memiliki\nKelelahan, jadi kamu mestinya\p\nbaik-baik saja.\p\f"
 gText_0483_0012::
 	.string "Staminamu sedikit\nrendah, dan kamu memiliki \nsedikit Kelelahan.\p\f"
 gText_0483_0013::

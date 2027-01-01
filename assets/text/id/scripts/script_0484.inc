@@ -5,5 +5,5 @@ gText_0484_0000::
 gText_0484_0001::
 	.string "Selamat datang!\nSemua makanan tidak bisa \ndikeluarkan dari toko ini.\p"
 gText_0484_0002::
-	.string "Selamat datang!\nAnda menahan\nterlalu banyak untuk dimakan!\p"
+	.string "Selamat datang!\nKamu membawa terlalu\nbanyak makanan!\p"
 @ pad hex: 000000

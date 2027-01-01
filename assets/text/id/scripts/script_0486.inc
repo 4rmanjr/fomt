@@ -5,5 +5,5 @@ gText_0486_0000::
 gText_0486_0001::
 	.string "Hai...\nButuh sesuatu untuk dimakan?\p"
 gText_0486_0002::
-	.string "Hai...\nKamu menahan terlalu \nbanyak untuk dimakan!\p"
+	.string "Hai...\nKamu membawa terlalu \nbanyak makanan!\p"
 @ pad hex: 00
