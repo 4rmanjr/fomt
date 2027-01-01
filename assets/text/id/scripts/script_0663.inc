@@ -7,7 +7,7 @@ gText_0663_0001::
 gText_0663_0002::
 	.string "Kamu melakukannya dengan baik!\nDorong sekali lagi!\p"
 gText_0663_0003::
-	.string "Dia baik-baik saja.\nHampir habis...\p"
+	.string "Dia baik-baik saja.\nHampir keluar...\p"
 gText_0663_0004::
 	.string "Sakit...!!\p"
 gText_0663_0005::
@@ -21,6 +21,6 @@ gText_0663_0008::
 gText_0663_0009::
 	.string "Hidup sungguh ajaib...\nSenang bertemu denganmu, anakku...\p\fKita harus memikirkan sebuah nama!\nApakah kamu punya ide?\p"
 gText_0663_0010::
-	.string "\xFF*......\nMenurutku itu cocok untuknya \nsangat cocok!\p"
+	.string "\xFF*......\nMenurutku itu cocok untuknya!\p"
 gText_0663_0011::
 	.string "Sekarang aku seorang ayah!\nAku mencintaimu, \xFF*.\p"

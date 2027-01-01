@@ -7,7 +7,7 @@ gText_0664_0001::
 gText_0664_0002::
 	.string "Goo-goo.\p"
 gText_0664_0003::
-	.string "Bisakah kamu mempercayainya?\p"
+	.string "Percayakah kamu?\p"
 gText_0664_0004::
 	.string "Dia mulai berjalan\npagi ini! Aku hampir menangis!\p"
 gText_0664_0005::

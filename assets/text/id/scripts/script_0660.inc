@@ -15,13 +15,13 @@ gText_0660_0005::
 gText_0660_0006::
 	.string "Wanita memang lebih kuat\ndaripada pria!...\p"
 gText_0660_0007::
-	.string "Laki-laki! \nSaya sangat senang!\p"
+	.string "Laki-laki! \nAku sangat senang!\p"
 gText_0660_0008::
 	.string "Itu anak yang sehat. \nKamu harus pergi bersama \nAnn sekarang.\p"
 gText_0660_0009::
 	.string "Dia terlihat seperti \nmonyet, tapi dia lucu sekali!\p\fKita harus memberinya nama apa?\p"
 gText_0660_0010::
-	.string "\xFF*?\nKedengarannya seperti nama \n yang bagus bagiku!\p"
+	.string "\xFF*?\nKedengarannya nama yang bagus untukku!\p"
 gText_0660_0011::
 	.string "Sekarang aku seorang ayah!\nAku mencintaimu, \xFF*.\p"
 @ pad hex: 0000

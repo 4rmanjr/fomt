@@ -11,7 +11,7 @@ gText_0658_0003::
 gText_0658_0004::
 	.string "Mary, kamu akan punya \na bayi. Selamat!\p"
 gText_0658_0005::
-	.string "Hmmm...Aku tidak yakin bagaimana\nPerasaanku...\p"
+	.string "Hmmm...Aku tidak tahu\nbagaimana perasaanku...\p"
 gText_0658_0006::
 	.string "Ini adalah berita yang tiba-tiba,\ntapi aku bersemangat!\p"
 gText_0658_0007::
