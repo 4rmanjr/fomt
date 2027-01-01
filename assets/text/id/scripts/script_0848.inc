@@ -6,9 +6,9 @@ gText_0848_0000::
 gText_0848_0001::
 	.string "Aku mencintaimu, \n\xFF!. \p"
 gText_0848_0002::
-	.string "Aku pikir kamu akan selalu bahagia \nbersama. \p"
+	.string "Kurasa kamu akan selalu\nbahagia bersama. \p"
 gText_0848_0003::
-	.string "Kita sudah menikah sekarang, jadi \nkamu harus memberi tahu\nbagaimana harus memanggilmu. \p"
+	.string "Kita sudah menikah, jadi\nkamu harus bilang harus\nmemanggilmu apa. \p"
 gText_0848_0004::
 	.string "Nah, \xFF!, bagaimana\nkamu ingin dipanggil? \p"
 gText_0848_0005::
@@ -20,21 +20,21 @@ gText_0848_0007::
 gText_0848_0008::
 	.string "Lainnya"
 gText_0848_0009::
-	.string "\xFF! adalah \nnama yang manis, kalau dipikir-pikir. \p"
+	.string "\xFF! adalah \nnama yang manis, ya. \p"
 gText_0848_0010::
-	.string "Jadi, mulai sekarang aku akan memanggilmu\n\xFF!. \p"
+	.string "Jadi mulai sekarang aku\nmemanggilmu \xFF!. \p"
 gText_0848_0011::
-	.string "Itu tidak terlalu menyenangkan!\nAku rasa aku akan memanggilmu\n\xFF! saja. \p"
+	.string "Kurang seru ah!\nSepertinya aku memanggilmu\n\xFF! saja. \p"
 gText_0848_0012::
-	.string "Itu membuatku agak \nmalu untuk mengatakannya! Aku pikir \n\xFF! lebih baik.\p"
+	.string "Itu agak memalukan! \nMenurutku \xFF! \nlebih baik.\p"
 gText_0848_0013::
 	.string "Ada hal lain yang lebih baik? \nSeperti apa?\p"
 gText_0848_0014::
-	.string "Entah kenapa menurutku itu\ncocok untukmu. Bagaimana dengan \n\xFF! sebagai gantinya?\p"
+	.string "Kayaknya itu tak cocok\nuntukmu. Bagaimana dengan \n\xFF! saja?\p"
 gText_0848_0015::
-	.string "Aku lupa memberi tahumu, tapi\nAku sangat sibuk dengan tugas Dewi\nPanen. \p\fAku tidak akan bisa pulang\nsering, jadi kamu harus\nmelakukan semuanya, oke? \p"
+	.string "Aku lupa bilang, aku sangat\nsibuk dengan tugas Dewi\nPanen. \p\fAku tak bisa sering pulang,\njadi kamu harus lakukan\nsemuanya, oke? \p"
 gText_0848_0016::
 	.string "Sampai jumpa!\p"
 gText_0848_0017::
-	.string ".......\nAku ingin tahu kapan dia akan datang \npulang...?\p"
+	.string ".......\nKapan ya dia pulang...?\p"
 @ pad hex: 00
