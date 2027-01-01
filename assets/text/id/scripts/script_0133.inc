@@ -1,5 +1,5 @@
 @ rom: (script 133) size 0x43 sha256:b3ae25b655ee8cfe6f702b24bea753a52d9661e39067321b244ac9ab67c157f0
 @ CODE hex: 14000000211f000000230021230000002120000000200000
 gText_0133_0000::
-	.string "Tabel\p"
+	.string "Meja\p"
 @ pad hex: 00
