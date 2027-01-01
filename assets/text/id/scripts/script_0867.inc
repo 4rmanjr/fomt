@@ -11,7 +11,7 @@ gText_0867_0003::
 gText_0867_0004::
 	.string "Mau cerita bagaimana kamu\nbertemu orang tua itu...?\p"
 gText_0867_0005::
-	.string "Kalian menulis surat kepada \nsatu sama lain, ya?\p\fDan saat dia berhenti membalas\n, kamu datang untuk memeriksa \ndia, bukan? \p"
+	.string "Kalian saling menulis surat,\nkan?\p\fDan saat dia berhenti\nmembalas, kamu datang untuk\nmemeriksa dia, kan? \p"
 gText_0867_0006::
 	.string "Karena dia mewariskan\npeternakan ini, itu milikmu\nkalau mau. \p\fJadi, bagaimana? \p"
 gText_0867_0007::
