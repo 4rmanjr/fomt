@@ -4,7 +4,7 @@
 gText_1276_0000::
 	.string "Saatnya penjurian \n dimulai! \nApakah kamu siap?\p"
 gText_1276_0001::
-	.string "aku siap."
+	.string "Aku siap."
 gText_1276_0002::
 	.string "Tunggu sebentar."
 gText_1276_0003::

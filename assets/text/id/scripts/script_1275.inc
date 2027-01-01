@@ -3,5 +3,5 @@
 gText_1275_0000::
 	.string "Aku punya selimut wol, \n lho. Kakekku membuatkan\nuntukku!\p"
 gText_1275_0001::
-	.string "Jika Dombamu tidak \nmenang, aku akan menangis!\p"
+	.string "Jika dombamu tidak \nmenang, aku akan menangis!\p"
 @ pad hex: 00
