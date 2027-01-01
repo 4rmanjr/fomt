@@ -56,7 +56,7 @@ gText_0139_0025::
 gText_0139_0026::
 	.string "Jangan lupa bahwa\nhewanmu memberimu\nsusu, telur, dan wol untuk digunakan!\p\fUngkapkan rasa terima kasihmu \ndengan merawat mereka dengan baik!\p\fDewi Panen telah\nsekarang memaafkanmu.\p"
 gText_0139_0027::
-	.string "For apa Dewi Panen\nmempercayakan hewan-hewan itu\nkepadamu?!\p\fMereka memberikan dirinya untukmu,\njadi balaslah dengan merawat mereka\nsebaik mungkin! Kasihan hewan-hewan itu!\p\fDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggung akibatnya!\p"
+	.string "Kenapa Dewi Panen\nmempercayakan hewan-hewan itu\nkepadamu?!\p\fMereka memberikan dirinya untukmu,\njadi balaslah dengan merawat mereka\nsebaik mungkin! Kasihan hewan-hewan itu!\p\fDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggung akibatnya!\p"
 gText_0139_0028::
 	.string "Keinginanmu bekerja keras\nsangat mengagumkan. Namun, \ntubuhmu punya batas.\p\fJika kamu bekerja sampai tumbang,\nkamu mengabaikan batas\nyang ditetapkan Dewi Panen \p\nbagi kita.\p\fLain kali, makan dan istirahatlah \ndulu sebelum bekerja keras.\p\fDewi Panen kini\nsudah memaafkanmu.\p"
 gText_0139_0029::

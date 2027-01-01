@@ -5,7 +5,7 @@ gText_0796_0000::
 gText_0796_0001::
 	.string "Selamat datang kembali, Kai. \nSaat Kai datang, kita tahu \nmusim panas telah resmi \p\n dimulai!\p"
 gText_0796_0002::
-	.string "Beach House akan\nbuka mulai lusa, jadi datanglah.\p"
+	.string "Pondok Pantai akan\nbuka mulai lusa, jadi datanglah.\p"
 gText_0796_0003::
 	.string "Hebat!\p"
 gText_0796_0004::

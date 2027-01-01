@@ -20,7 +20,7 @@ gText_0848_0007::
 gText_0848_0008::
 	.string "Lainnya"
 gText_0848_0009::
-	.string "\xFF! adalah \nnama yang lucu, kalau dipikir-pikir. \p"
+	.string "\xFF! adalah \nnama yang manis, kalau dipikir-pikir. \p"
 gText_0848_0010::
 	.string "Jadi, mulai sekarang aku akan memanggilmu\n\xFF!. \p"
 gText_0848_0011::

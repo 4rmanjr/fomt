@@ -12,7 +12,7 @@ gText_0732_0003::
 gText_0732_0004::
 	.string "Dengarkan sekarang...\p"
 gText_0732_0005::
-	.string "Kelas hari ini akan membahas \nKue Kering. Kalian semua yang \nsuka manisan pasti suka yang ini.\p\fBahannya Telur, \nTepung, Mentega, dan Gula.\p\fKamu juga butuh Rolling Pin\ndan Oven. \p\fRasanya juga lebih enak \njika ditambahkan Madu. \p\fJuga, jika kamu menambahkan Cokelat,\nkamu dapat membuat Cokelat\nKue yang sempurna\p\nuntuk Festival Syukur Musim Semi. \p"
+	.string "Kelas hari ini akan membahas \nKue Kering. Kalian semua yang \nsuka manisan pasti suka yang ini.\p\fBahannya Telur, \nTepung, Mentega, dan Gula.\p\fKamu juga butuh Penggiling Adonan\ndan oven. \p\fRasanya juga lebih enak \njika ditambahkan Madu. \p\fJuga, jika kamu menambahkan Cokelat,\nkamu dapat membuat Kue\nCokelat yang sempurna\p\nuntuk Festival Syukur Musim Semi. \p"
 gText_0732_0006::
 	.string "Terima kasih, Guru!\p"
 gText_0732_0007::

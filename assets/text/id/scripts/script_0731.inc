@@ -38,7 +38,7 @@ gText_0731_0016::
 gText_0731_0017::
 	.string "Aww...Kamu tidak menyenangkan!\nTahukah kamu bahwa wanita \nmencintai pria yang tahu\p\ncara memasak?\p"
 gText_0731_0018::
-	.string "Aku yakin dia sibuk, Manna. \nMenjalankan ladang sendirian itu sulit! \p\fAku akan mengajarimu. \p"
+	.string "Aku yakin dia sibuk, Manna. \nMenjalankan peternakan sendirian itu sulit! \p\fAku akan mengajarimu. \p"
 gText_0731_0019::
 	.string "Bagaimana dengan resep Kue? Duke menyukai \nKue...\p"
 gText_0731_0020::

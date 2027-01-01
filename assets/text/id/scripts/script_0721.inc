@@ -11,7 +11,7 @@ gText_0721_0003::
 gText_0721_0004::
 	.string "Tunggu sebentar. \p"
 gText_0721_0005::
-	.string "Kamu terlihat sangat tampan\nakhir-akhir ini, Jeff. Kamu berolahraga? \p"
+	.string "Kamu terlihat sangat tampan\nakhir-akhir ini, Jeff. Kamu rajin olahraga? \p"
 gText_0721_0006::
 	.string "Hah? \p"
 gText_0721_0007::
