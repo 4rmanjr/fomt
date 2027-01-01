@@ -5,5 +5,5 @@ gText_1156_0000::
 gText_1156_0001::
 	.string "Aku tahu Ayam kamu adalah \nyang terkuat dari \nTelur yang dihasilkannya! \p"
 gText_1156_0002::
-	.string "Apakah Ayammu sedang libur \n? Apakah dia benar-benar \nterkuat di peternakanmu? \p"
+	.string "Apakah Ayammu sedang tidak fit\n? Apakah dia benar-benar \nterkuat di peternakanmu? \p"
 @ pad hex: 000000

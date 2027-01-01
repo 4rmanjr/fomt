@@ -5,4 +5,4 @@ gText_1160_0000::
 gText_1160_0001::
 	.string "Kerja bagus.\nMenyenangkan untuk ditonton.\p"
 gText_1160_0002::
-	.string "Apakah ayammu baik-baik saja?\p"
+	.string "Apakah Ayammu baik-baik saja?\p"
