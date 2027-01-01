@@ -54,7 +54,7 @@ gText_0763_0024::
 gText_0763_0025::
 	.string "Aku sudah lupa tentang itu...\p"
 gText_0763_0026::
-	.string "Apa yang kamu beli tanpa\nmemberitahuku?!\p"
+	.string "Apa yang kamu beli tanpa\nmemberi tahuku?!\p"
 gText_0763_0027::
 	.string "Umm...Apakah itu benar-benar \npenting lagi? \p"
 gText_0763_0028::

@@ -9,7 +9,7 @@ gText_0867_0002::
 gText_0867_0003::
 	.string "Apa? Kamu bilang \nkamu \xFF!? \p"
 gText_0867_0004::
-	.string "Maukah kamu memberitahuku bagaimana kamu\nbertemu dengan lelaki tua itu...?\p"
+	.string "Maukah kamu memberi tahuku bagaimana kamu\nbertemu dengan lelaki tua itu...?\p"
 gText_0867_0005::
 	.string "Kalian menulis surat kepada \nsatu sama lain, ya?\p\fDan saat dia berhenti membalas\n, kamu datang untuk memeriksa \ndia, bukan? \p"
 gText_0867_0006::

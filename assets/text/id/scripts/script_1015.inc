@@ -66,7 +66,7 @@ gText_1015_0030::
 gText_1015_0031::
 	.string "Pak......melakukan....\n...Bisakah kamu percaya....\nlalu...istrinya...\p"
 gText_1015_0032::
-	.string "Untuk menyembuhkannya, \nSuami Lillia pergi\nuntuk mencari bunga yang hanya\p\nmekar di gurun sekali\nsetiap sepuluh tahun.\p\fMenurutku dia kesepian \ndia...\p\fMungkin sebaiknya aku tidak melakukannya telah memberitahu\ndia tentang bunga itu!...\p"
+	.string "Untuk menyembuhkannya, \nSuami Lillia pergi\nuntuk mencari bunga yang hanya\p\nmekar di gurun sekali\nsetiap sepuluh tahun.\p\fMenurutku dia kesepian \ndia...\p\fMungkin sebaiknya aku tidak melakukannya telah memberi tahu\ndia tentang bunga itu!...\p"
 gText_1015_0033::
 	.string "Hari pendakian hari Senin kami\nadalah waktu utama bersama keluarga. \p"
 gText_1015_0034::

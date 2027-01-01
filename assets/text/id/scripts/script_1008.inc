@@ -96,7 +96,7 @@ gText_1008_0045::
 gText_1008_0046::
 	.string "Rasanya tidak seperti\nada bayi di sini!\p\fAku masih merasa mual, \nmeskipun...\p"
 gText_1008_0047::
-	.string "Beberapa hari yang lalu, ibu memberitahuku\nwajahku telah berubah.\p\fDia memberitahuku bahwa aku tampak \nlebih seperti seorang ibu. \p"
+	.string "Beberapa hari yang lalu, ibu memberi tahuku\nwajahku telah berubah.\p\fDia memberi tahuku bahwa aku tampak \nlebih seperti seorang ibu. \p"
 gText_1008_0048::
 	.string "Huff...puff...\nBerjalan saja membuatku lelah,\nakhir-akhir ini.\p"
 gText_1008_0049::

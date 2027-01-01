@@ -26,7 +26,7 @@ gText_0997_0010::
 gText_0997_0011::
 	.string "Parfum ya?\nTerima kasih!\p"
 gText_0997_0012::
-	.string "Oh, benar!\nTadinya aku akan memberitahumu \ncara membuat \p\nMie Goreng yang lezat!\p\fYang kamu lakukan hanyalah memasukkan Minyak ke dalam \na Wajan, lalu goreng\nmie! Selesai!\p\fAnda bahkan dapat menambahkan Telur atau\nSayuran untuk membuatnya\nrasanya lebih enak.\p"
+	.string "Oh, benar!\nTadinya aku akan memberi tahumu \ncara membuat \p\nMie Goreng yang lezat!\p\fYang kamu lakukan hanyalah memasukkan Minyak ke dalam \na Wajan, lalu goreng\nmie! Selesai!\p\fAnda bahkan dapat menambahkan Telur atau\nSayuran untuk membuatnya\nrasanya lebih enak.\p"
 gText_0997_0013::
 	.string "Hmm! Kamu beruntung \nberuntung, kamu tahu itu!?...\p\fGadis yang ingin kunikahi\nup dan menikah dengan orang lain \nlain! Dan kupikir dia \p\fakan menunggu sampai aku \nlebih tua...\p"
 gText_0997_0014::

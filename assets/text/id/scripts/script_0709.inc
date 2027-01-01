@@ -38,7 +38,7 @@ gText_0709_0016::
 gText_0709_0017::
 	.string "Hanya saja, jangan beri tahu Lillia!\p"
 gText_0709_0018::
-	.string "Kalau begitu aku tidak akan \nmemberitahumu!\p"
+	.string "Kalau begitu aku tidak akan \nmemberi tahumu!\p"
 gText_0709_0019::
 	.string "Aku tidak bisa memberi tahu seseorang yang \ntidak bisa menjaga bibirnya \ntersegel!\x09\x09\x09\x09\x09\p"
 gText_0709_0020::

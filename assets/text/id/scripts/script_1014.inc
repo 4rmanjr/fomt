@@ -100,7 +100,7 @@ gText_1014_0047::
 gText_1014_0048::
 	.string "Perutku semakin\nmembesar sepanjang waktu, \n bukan?\p\fEntah kenapa \nterasa seperti laki-laki...\p"
 gText_1014_0049::
-	.string "Ibu memberitahuku bahwa dia\nsebesar ini ketika dia melahirkanku!\p"
+	.string "Ibu memberi tahuku bahwa dia\nsebesar ini ketika dia melahirkanku!\p"
 gText_1014_0050::
 	.string "Menurutku hari besarnya\nmungkin besok!\p"
 gText_1014_0051::

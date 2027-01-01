@@ -8,7 +8,7 @@ gText_0848_0001::
 gText_0848_0002::
 	.string "Aku pikir kamu akan selalu bahagia \nbersama. \p"
 gText_0848_0003::
-	.string "Kita sudah menikah sekarang, jadi \nkamu harus memberitahuku\nharus memanggilmu apa. \p"
+	.string "Kita sudah menikah sekarang, jadi \nkamu harus memberi tahuku\nharus memanggilmu apa. \p"
 gText_0848_0004::
 	.string "Nah, \xFF!, bagaimana\nkamu ingin dipanggil? \p"
 gText_0848_0005::
@@ -32,7 +32,7 @@ gText_0848_0013::
 gText_0848_0014::
 	.string "Entah kenapa menurutku itu\ncocok untukmu. Bagaimana dengan \n\xFF! sebagai gantinya?\p"
 gText_0848_0015::
-	.string "Aku lupa memberitahumu, tapi\nAku sangat sibuk dengan tugas Harvest\nDewi. \p\fAku tidak akan bisa pulang\nsering, jadi kamu harus\nmelakukan semuanya, oke? \p"
+	.string "Aku lupa memberi tahumu, tapi\nAku sangat sibuk dengan tugas Harvest\nDewi. \p\fAku tidak akan bisa pulang\nsering, jadi kamu harus\nmelakukan semuanya, oke? \p"
 gText_0848_0016::
 	.string "Sampai jumpa sekarang!\p"
 gText_0848_0017::

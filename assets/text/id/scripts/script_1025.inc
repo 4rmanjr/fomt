@@ -26,7 +26,7 @@ gText_1025_0010::
 gText_1025_0011::
 	.string "Bagus sekali.\nMaksudmu ini untukku?\nTerima kasih!\p"
 gText_1025_0012::
-	.string "Kamu ingin belajar cara\nmembuat popcorn?\p\fJika kamu mau, aku akan memberitahumu.\nJangan lupa, sekarang!\p\fYang kamu butuhkan hanyalah Jagung dan \nPenggorengan, meskipun\nrasanya lebih enak dengan Garam \natau Mentega di atasnya. \p"
+	.string "Kamu ingin belajar cara\nmembuat popcorn?\p\fJika kamu mau, aku akan memberi tahumu.\nJangan lupa, sekarang!\p\fYang kamu butuhkan hanyalah Jagung dan \nPenggorengan, meskipun\nrasanya lebih enak dengan Garam \natau Mentega di atasnya. \p"
 gText_1025_0013::
 	.string "Jadi kamu akan melewati \n dengan pertaruhan besar, ya? \nSemoga beruntung, kamu akan membutuhkannya!\p"
 gText_1025_0014::

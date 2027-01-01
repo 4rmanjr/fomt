@@ -15,7 +15,7 @@ gText_0656_0005::
 gText_0656_0006::
 	.string "Aku tidak percaya aku sebenarnya\nhamil!\p"
 gText_0656_0007::
-	.string "Aku tidak sabar untuk memberi tahu \nNenek dan semuanya!\nAyo pulang!\p"
+	.string "Aku tak sabar memberi tahu \nNenek dan semuanya!\nAyo pulang!\p"
 gText_0656_0008::
 	.string "Aku tidak percaya aku akan\nmenjadi seorang ayah...\nIni luar biasa!\p"
 @ pad hex: 00

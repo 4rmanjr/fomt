@@ -17,7 +17,7 @@ gText_0710_0006::
 gText_0710_0007::
 	.string "Joanna selalu seperti itu. \p\fDia mencoba menyelesaikan semua \nmasalahnya sendiri. \p"
 gText_0710_0008::
-	.string "Tapi aku tidak bisa memaafkannya \nkali ini!\p\fMeninggalkan May bersamaku dan \npergi ke kota...\nsemuanya tanpa memberitahuku alasannya!\p\fMay mencoba bersikap berani, \ntapi dia merindukan ibunya. \p\fItu membuatku sangat marah...!!\p"
+	.string "Tapi aku tidak bisa memaafkannya \nkali ini!\p\fMeninggalkan May bersamaku dan \npergi ke kota...\nsemuanya tanpa memberi tahuku alasannya!\p\fMay mencoba bersikap berani, \ntapi dia merindukan ibunya. \p\fItu membuatku sangat marah...!!\p"
 gText_0710_0009::
 	.string "Dia masih di usia \nsaat dia membutuhkan ibunya, \nbukankah dia...?\p"
 gText_0710_0010::

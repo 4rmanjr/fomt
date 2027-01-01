@@ -38,7 +38,7 @@ gText_1024_0016::
 gText_1024_0017::
 	.string "Tidak erz[a]hlen."
 gText_1024_0018::
-	.string "Aku pikir Cliff membutuhkan pekerjaan itu\nlebih dari aku. \p\fMengapa kamu tidak memberitahunya?\p"
+	.string "Aku pikir Cliff membutuhkan pekerjaan itu\nlebih dari aku. \p\fMengapa kamu tidak memberi tahunya?\p"
 gText_1024_0019::
 	.string "Ini memang sebuah Gereja, dan\nSaya adalah pendetanya, tetapi \niman aku telah banyak berubah.\p"
 gText_1024_0020::

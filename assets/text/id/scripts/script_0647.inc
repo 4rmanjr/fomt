@@ -16,7 +16,7 @@ gText_0647_0005::
 gText_0647_0006::
 	.string "Ulang tahunmu"
 gText_0647_0007::
-	.string "...Ulang tahun kita?\nKamu hanya bercanda, \nkan? Aku harap kamu\p\nmengingat hari ulang tahunmu sendiri!\p"
+	.string "...Hari jadi kita?\nKamu hanya bercanda, \nkan? Aku harap kamu\p\nmengingat hari ulang tahunmu sendiri!\p"
 gText_0647_0008::
 	.string "Sebaiknya aku minta maaf \nnanti...\p"
 gText_0647_0009::

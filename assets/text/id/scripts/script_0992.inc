@@ -50,7 +50,7 @@ gText_0992_0022::
 gText_0992_0023::
 	.string "Tapi, jangan bilang padanya aku bilang\nitu! Aku akan sangat\nmalu!\p"
 gText_0992_0024::
-	.string "Namun akhir-akhir ini, Karen nampaknya\nsangat pendiam...Tapi dia \ntidak mau memberitahuku alasannya.\p"
+	.string "Namun akhir-akhir ini, Karen nampaknya\nsangat pendiam...Tapi dia \ntidak mau memberi tahuku alasannya.\p"
 gText_0992_0025::
 	.string "Hanya Karen yang \nbenar-benar memahamiku, \p\f lho. Yang dilakukan Popuri\nadalah menyuruhku diam!\p"
 gText_0992_0026::

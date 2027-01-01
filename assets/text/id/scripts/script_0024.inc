@@ -18,7 +18,7 @@ gText_0024_0006::
 gText_0024_0007::
 	.string "Dengar ini! Ayah minta\nDoug membuatkan Anggur\nuntukku saat aku\p\nlahir! Hebat, kan?!\p"
 gText_0024_0008::
-	.string "Jeff memang punya ide bagus,\nkan?\p\fSekarang anggurnya hampir\nmatang, jadi kami mampir\nuntuk memberitahumu. \p"
+	.string "Jeff memang punya ide bagus,\nkan?\p\fSekarang anggurnya hampir\nmatang, jadi kami mampir\nuntuk memberi tahumu. \p"
 gText_0024_0009::
 	.string "\xFF!, \nkamu pergi dengan Karen\nuntuk mengambilnya? \p"
 gText_0024_0010::

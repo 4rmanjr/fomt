@@ -32,7 +32,7 @@ gText_1027_0013::
 gText_1027_0014::
 	.string "Bulu Biru, ya?\nKuharap itu bukan untukku!!...\p"
 gText_1027_0015::
-	.string "Ayahku sering memberitahuku \nterbit saat fajar adalah \nkunci menuju umur panjang. \p"
+	.string "Ayahku sering memberi tahuku \nterbit saat fajar adalah \nkunci menuju umur panjang. \p"
 gText_1027_0016::
 	.string "Pekerjaan paling penting di pertanian\n dilakukan pada pagi hari \n. Tidurlah dan kamu \p\ngagal, Nak.\p"
 gText_1027_0017::

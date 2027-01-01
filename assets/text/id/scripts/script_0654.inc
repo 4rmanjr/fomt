@@ -15,7 +15,7 @@ gText_0654_0005::
 gText_0654_0006::
 	.string "Aku tidak percaya kita \nakan punya bayi!\p"
 gText_0654_0007::
-	.string "Aku tidak sabar untuk memberi tahu\nkeluarga aku! Ayo pulang,\n\xFF)!\p"
+	.string "Aku tak sabar memberi tahu\nkeluarga aku! Ayo pulang,\n\xFF)!\p"
 gText_0654_0008::
 	.string "Aku tidak percaya aku akan\nmenjadi seorang ayah...\nIni luar biasa!\p"
 @ pad hex: 000000

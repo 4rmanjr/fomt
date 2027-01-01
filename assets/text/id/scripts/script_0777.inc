@@ -5,7 +5,7 @@ gText_0777_0000::
 gText_0777_0001::
 	.string "Aku sedang berlutut di ruang \npengakuan dosa, seperti yang \nselalu kulakukan, dan kupikir\p\nAku mendengar sebuah suara. \p"
 gText_0777_0002::
-	.string "Ia memberitahuku bahwa aku akan \nbertemu dengan keberuntungan. \p\fAku ingin tahu apakah itu \nmimpi, atau apa...?\p"
+	.string "Ia memberi tahuku bahwa aku akan \nbertemu dengan keberuntungan. \p\fAku ingin tahu apakah itu \nmimpi, atau apa...?\p"
 gText_0777_0003::
 	.string "Apakah kamu sudah bangun, Carter? \p"
 gText_0777_0004::

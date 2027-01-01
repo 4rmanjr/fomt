@@ -4,7 +4,7 @@
 gText_1013_0000::
 	.string "Hai? Apakah kamu seorang \nturis? Tidak, kamu baru di\nkota?\p\fKota ini indah, dan\norang-orangnya baik, jadi \nSaya yakin kamu akan suka di sini. \p\fSaya? Oh, maaf, namanya\nBasil. Aku sedang mempelajari \nflora di area ini. \p\f"
 gText_1013_0001::
-	.string "Ini adalah hadiah yang luar biasa.\nSiapa yang memberitahumu hari ulang tahunku?\p"
+	.string "Ini adalah hadiah yang luar biasa.\nSiapa yang memberi tahumu hari ulang tahunku?\p"
 gText_1013_0002::
 	.string "Terima kasih banyak!\nApakah seleraku \njelas?\p"
 gText_1013_0003::
@@ -26,7 +26,7 @@ gText_1013_0010::
 gText_1013_0011::
 	.string "Baunya harum...\nHampir seperti tanaman!\p"
 gText_1013_0012::
-	.string "Aku sudah lama ingin memberitahu\nkamu resep ini...Ini untuk \nFruit Latte yang lezat.\p\fAmbil buah seperti Nanas, \nApel, Anggur Liar, atau\nbuah lainnya dan masukkan ke dalam \p\nMixer dengan Susu.\p\fRasanya juga enak \ndengan Stroberi, Anggur \nJus, atau Madu. \p"
+	.string "Aku sudah lama ingin memberi tahu\nkamu resep ini...Ini untuk \nFruit Latte yang lezat.\p\fAmbil buah seperti Nanas, \nApel, Anggur Liar, atau\nbuah lainnya dan masukkan ke dalam \p\nMixer dengan Susu.\p\fRasanya juga enak \ndengan Stroberi, Anggur \nJus, atau Madu. \p"
 gText_1013_0013::
 	.string "Hmm....\nSungguh kebiasaan yang menarik \nini!...\p"
 gText_1013_0014::
@@ -36,7 +36,7 @@ gText_1013_0015::
 gText_1013_0016::
 	.string "Jangan ceritakan tentang pekerjaan."
 gText_1013_0017::
-	.string "Terima kasih sudah memberitahuku, tapi aku\ntidak bisa. Aku mungkin terlihat seperti\nAku punya banyak waktu luang, \p\ftapi aku sangat sibuk mempelajari\ntanaman!\p"
+	.string "Terima kasih sudah memberi tahuku, tapi aku\ntidak bisa. Aku mungkin terlihat seperti\nAku punya banyak waktu luang, \p\ftapi aku sangat sibuk mempelajari\ntanaman!\p"
 gText_1013_0018::
 	.string "Cuaca bagus yang \nalami hari ini!\p"
 gText_1013_0019::

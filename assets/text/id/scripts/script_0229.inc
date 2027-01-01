@@ -3,7 +3,7 @@
 gText_0229_0000::
 	.string "Hei!! Di mana kamu\nmenemukan ini!?\p"
 gText_0229_0001::
-	.string "Oh...begitu...\nKamu memberitahu Ann dan\nyang lain untukku.\p\fFoto ini menunjukkan \nibuku dan saudara perempuanku...\p"
+	.string "Oh...begitu...\nKamu memberi tahu Ann dan\nyang lain untukku.\p\fFoto ini menunjukkan \nibuku dan saudara perempuanku...\p"
 gText_0229_0002::
 	.string "Begini...Aku...\p\fAku tidak suka tempat tinggalku,\njadi aku meninggalkan ibuku dan \nsaudara perempuanku untuk merantau \p\nsendiri.\p\fSaat aku kembali, ibuku\ntelah meninggal dan saudara perempuanku\npergi di suatu tempat...\p\fDi mana, aku tidak tahu...\p\fKota ini mengingatkanku pada\nkota lain itu, dahulu kala...\p"
 gText_0229_0003::

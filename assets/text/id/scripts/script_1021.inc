@@ -46,9 +46,9 @@ gText_1021_0020::
 gText_1021_0021::
 	.string "Bukankah itu enak!\nBaunya harum sekali. Aku yakin \nkamu populer di kalangan \npara gadis!\p"
 gText_1021_0022::
-	.string "Apakah kamu memasak? \nAku akan memberitahumu \nresep Bayam Rebus yang enak?\nJangan lupa, sekarang.\nYang harus kamu lakukan hanyalah merebus\nBayam dalam panci lalu\ntaruh kecap asin di atasnya.\nSesederhana itu!\nApakah kamu yakin tidak? perlu\nuntuk menuliskannya? Ya, \nkalau kamu bilang begitu!\p"
+	.string "Apakah kamu memasak? \nAku akan memberi tahumu \nresep Bayam Rebus yang enak?\nJangan lupa, sekarang.\nYang harus kamu lakukan hanyalah merebus\nBayam dalam panci lalu\ntaruh kecap asin di atasnya.\nSesederhana itu!\nApakah kamu yakin tidak? perlu\nuntuk menuliskannya? Ya, \nkalau kamu bilang begitu!\p"
 gText_1021_0023::
-	.string "Itu bukan untukku, kan?\nYah, itu melegakan!\nNah, maukah kamu memberitahuku siapa\ngadis yang beruntung itu?\nAtau, apakah kamu terlalu gugup untuk\nberi tahu aku? Hee-hee...\p"
+	.string "Itu bukan untukku, kan?\nYah, itu melegakan!\nNah, maukah kamu memberi tahuku siapa\ngadis yang beruntung itu?\nAtau, apakah kamu terlalu gugup untuk\nberi tahu aku? Hee-hee...\p"
 gText_1021_0024::
 	.string "Dengarkan ini, \xFF!.\nHari-hari ini putriku\nmenulis surat kepadaku\nmiliknya seminggu sekali! \p\fDia tidak pernah menulis sama sekali\nsemuanya, tapi Sasha meyakinkan \ndia. Syukurlah untuk \nteman, itulah yang aku katakan!\p"
 gText_1021_0025::
@@ -84,7 +84,7 @@ gText_1021_0039::
 gText_1021_0040::
 	.string "Kamu belum pernah mendengar tentang \nRod, bukan? \nDia suami Lillian, \ndan orang yang membawa\npengirim Zack ke kota ini.\nKetika Rod bertemu Zack dalam \nperjalanannya, dan mendengar bahwa dia\ntidak punya keluarga atau pekerjaan, dia\nsegera membawanya\nkembali ke rumahnya sendiri. \nSegala sesuatunya pasti banyak bergerak\nlebih lancar di sini\ndengan Zack yang sedang bekerja,\nitu pasti!\p"
 gText_1021_0041::
-	.string "Tapi tahukah kamu?\nZack jatuh cinta pada \nLillia! Dia adalah istri dari \nseseorang yang menyelamatkannya, jadi\ndia tidak bisa menindaklanjutinya, tapi dia\ntidak bisa melupakan cintanya, \njuga! Oh, kemanusiaan!\nLillian bukan tipe \norang yang akan \nmenyadarinya, dan tentu saja aku\ntidak akan pernah memberitahunya.\n\x22Jangan membuat masalah\x22,\nadalah apa yang selalu aku katakan!\p"
+	.string "Tapi tahukah kamu?\nZack jatuh cinta pada \nLillia! Dia adalah istri dari \nseseorang yang menyelamatkannya, jadi\ndia tidak bisa menindaklanjutinya, tapi dia\ntidak bisa melupakan cintanya, \njuga! Oh, kemanusiaan!\nLillian bukan tipe \norang yang akan \nmenyadarinya, dan tentu saja aku\ntidak akan pernah memberi tahunya.\n\x22Jangan membuat masalah\x22,\nadalah apa yang selalu aku katakan!\p"
 gText_1021_0042::
 	.string "Dan bagaimana kabarmu\nhari ini, \xFF!?\nAku baru saja selesai berbicara \ndengan Anna. Dia dulu tinggal\ndekat tempat tinggal putriku\n sekarang. Aku ingin tahu\nkehidupan seperti apa yang dia jalani...\p"
 gText_1021_0043::
@@ -104,9 +104,9 @@ gText_1021_0049::
 gText_1021_0050::
 	.string "Halo, \xFF!.\nMendengar gosip menarik \nakhir-akhir ini?\p"
 gText_1021_0051::
-	.string "Percayakah kamu!\nDuke membuka tab lain di\nSupermarket!\n5000G! Aku sangat malu!\nDia bahkan tidak memberitahuku!\p"
+	.string "Percayakah kamu!\nDuke membuka tab lain di\nSupermarket!\n5000G! Aku sangat malu!\nDia bahkan tidak memberi tahuku!\p"
 gText_1021_0052::
-	.string "Jeff bahkan tidak boleh membiarkan\nDuke membeli barang secara kredit\nlagi! Lagi pula,\nsayalah yang harus membayarnya \nsemua! Doug juga memberitahuku \nbahwa Duke menelepon Aja dari\nPenginapan hampir setiap hari!\nBayangkan saja tagihan telepon\n! Apa yang harus dilakukan seorang istri?!\p"
+	.string "Jeff bahkan tidak boleh membiarkan\nDuke membeli barang secara kredit\nlagi! Lagi pula,\nsayalah yang harus membayarnya \nsemua! Doug juga memberi tahuku \nbahwa Duke menelepon Aja dari\nPenginapan hampir setiap hari!\nBayangkan saja tagihan telepon\n! Apa yang harus dilakukan seorang istri?!\p"
 gText_1021_0053::
 	.string "Halo, \xFF!.\nSejak Cliff mulai \ndatang, kami semua makan \ndi Penginapan pada hari Sabtu\nsebelum pergi ke Gereja.\nIni hampir seperti\nkeluarga sungguhan!\p"
 gText_1021_0054::

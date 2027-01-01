@@ -20,7 +20,7 @@ gText_0740_0007::
 gText_0740_0008::
 	.string "Kamu benar! Aku \nterlalu banyak memikirkannya,\nSepertinya. Sederhana adalah yang terbaik. \p"
 gText_0740_0009::
-	.string "Terima kasih atas saranmu, \nAku memutuskan untuk mengambil \nkesempatan dan hanya memberitahu \p\nAja bagaimana perasaanku. \p\fTerima kasih banyak!\p"
+	.string "Terima kasih atas saranmu, \nAku memutuskan untuk mengambil \nkesempatan dan hanya memberi tahu \p\nAja bagaimana perasaanku. \p\fTerima kasih banyak!\p"
 gText_0740_0010::
 	.string "Oke...Maaf\nmengganggumu...\p"
 gText_0740_0011::
