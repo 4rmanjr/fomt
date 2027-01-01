@@ -20,11 +20,11 @@ gText_1031_0007::
 gText_1031_0008::
 	.string "Elli"
 gText_1031_0009::
-	.string "Maria"
+	.string "Mary"
 gText_1031_0010::
 	.string "Karen"
 gText_1031_0011::
-	.string "H.Dewi"
+	.string "Dewi Panen"
 gText_1031_0012::
 	.string "Cinta Popuri\xFF%"
 gText_1031_0013::
@@ -44,7 +44,7 @@ gText_1031_0019::
 gText_1031_0020::
 	.string "RA-1000"
 gText_1031_0021::
-	.string "Cinta Maria\xFF%"
+	.string "Cinta Mary\xFF%"
 gText_1031_0022::
 	.string "Cinta Karen\xFF%"
 gText_1031_0023::
@@ -54,9 +54,9 @@ gText_1031_0024::
 gText_1031_0025::
 	.string "Sebelumnya halaman"
 gText_1031_0026::
-	.string "Lilia"
+	.string "Lillia"
 gText_1031_0027::
-	.string "rik"
+	.string "Rick"
 gText_1031_0028::
 	.string "Halaman berikutnya"
 gText_1031_0029::
@@ -92,9 +92,9 @@ gText_1031_0043::
 gText_1031_0044::
 	.string " 3/11"
 gText_1031_0045::
-	.string "jeff"
+	.string "Jeff"
 gText_1031_0046::
-	.string "Sash"
+	.string "Sasha"
 gText_1031_0047::
 	.string "Kasih sayang Karen\xFF%"
 gText_1031_0048::
@@ -104,13 +104,13 @@ gText_1031_0049::
 gText_1031_0050::
 	.string " 4/11"
 gText_1031_0051::
-	.string "jelai"
+	.string "Barley"
 gText_1031_0052::
-	.string "Mei"
+	.string "May"
 gText_1031_0053::
 	.string "Saibara"
 gText_1031_0054::
-	.string "Abu-abu"
+	.string "Gray"
 gText_1031_0055::
 	.string "Kasih sayang Barley\xFF%"
 gText_1031_0056::
@@ -122,13 +122,13 @@ gText_1031_0058::
 gText_1031_0059::
 	.string " 5/11"
 gText_1031_0060::
-	.string "Adipati"
+	.string "Duke"
 gText_1031_0061::
 	.string "Manna"
 gText_1031_0062::
-	.string "Tomas"
+	.string "Thomas"
 gText_1031_0063::
-	.string "Haris"
+	.string "Harris"
 gText_1031_0064::
 	.string "Kasih sayang Duke\xFF%"
 gText_1031_0065::
@@ -140,17 +140,17 @@ gText_1031_0067::
 gText_1031_0068::
 	.string " 6/11"
 gText_1031_0069::
-	.string "kemangi"
+	.string "Basil"
 gText_1031_0070::
 	.string "Anna"
 gText_1031_0071::
-	.string "Tukang gerobak"
+	.string "Carter"
 gText_1031_0072::
 	.string "Kasih sayang Basil\xFF%"
 gText_1031_0073::
 	.string "Kasih sayang Anna\xFF%"
 gText_1031_0074::
-	.string "Kasih sayang Maria\xFF%"
+	.string "Kasih sayang Mary\xFF%"
 gText_1031_0075::
 	.string "Kasih sayang Carter\xFF%"
 gText_1031_0076::
@@ -168,11 +168,11 @@ gText_1031_0081::
 gText_1031_0082::
 	.string " 8/11"
 gText_1031_0083::
-	.string "Menang"
+	.string "Won"
 gText_1031_0084::
-	.string "Masakan"
+	.string "Gourmet"
 gText_1031_0085::
-	.string "mengerti"
+	.string "Gotz"
 gText_1031_0086::
 	.string "Zack"
 gText_1031_0087::
@@ -188,15 +188,15 @@ gText_1031_0091::
 gText_1031_0092::
 	.string "Tenang"
 gText_1031_0093::
-	.string "popok"
+	.string "Nappy"
 gText_1031_0094::
 	.string "Berani"
 gText_1031_0095::
-	.string "Kasih sayang dewi\xFF%"
+	.string "Kasih sayang Dewi Panen\xFF%"
 gText_1031_0096::
 	.string "Kasih sayang Staid\xFF%"
 gText_1031_0097::
-	.string "Kasih sayang popok\xFF%"
+	.string "Kasih sayang Nappy\xFF%"
 gText_1031_0098::
 	.string "Kasih sayang yang berani\xFF%"
 gText_1031_0099::
@@ -204,7 +204,7 @@ gText_1031_0099::
 gText_1031_0100::
 	.string "Koki"
 gText_1031_0101::
-	.string "air"
+	.string "Aqua"
 gText_1031_0102::
 	.string "Hoggy"
 gText_1031_0103::
@@ -216,13 +216,13 @@ gText_1031_0105::
 gText_1031_0106::
 	.string "Kasih sayang Hoggy\xFF%"
 gText_1031_0107::
-	.string "Kasih sayang pemalu\xFF%"
+	.string "Kasih sayang Timid\xFF%"
 gText_1031_0108::
 	.string "11/11"
 gText_1031_0109::
-	.string "mobil van"
+	.string "Van"
 gText_1031_0110::
-	.string "rubi"
+	.string "Ruby"
 gText_1031_0111::
 	.string "Anak"
 gText_1031_0112::
