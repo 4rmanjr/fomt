@@ -4,11 +4,11 @@
 gText_1005_0000::
 	.string "Err...Halo, budum...\nKamu \xFF!?\p\fNamaku Hoggy. \nSenang sekali, kawan.\p"
 gText_1005_0001::
-	.string "Pesta Teh kita sedang berlangsung \nMusim Semi, budum.\p"
+	.string "Pesta Teh Musim Semi sedang\nberlangsung, budum.\p"
 gText_1005_0002::
 	.string "Apakah kamu membawa undangan?\nSemuanya! Siapkan Set Teh\n!...\p"
 gText_1005_0003::
-	.string "Maaf, tapi tidak semua orang\nada di sini, kawan, jadi kami tidak bisa \nmengadakan Pesta Teh sekarang.\p"
+	.string "Maaf, tak semua orang ada\ndi sini, kawan, jadi kami\ntak bisa Pesta Teh sekarang.\p"
 gText_1005_0004::
 	.string "Sekarang bukan waktunya untuk\nPesta Teh, kawan.\nDatanglah di waktu yang tepat!\p"
 gText_1005_0005::
@@ -30,7 +30,7 @@ gText_1005_0012::
 gText_1005_0013::
 	.string "Ke-kenapa...kelihatannya\nseperti ingin makan\naku, kawan...?\p"
 gText_1005_0014::
-	.string "Terima kasih banyak!\nApakah ini benar-benar untukku, \nbudum?\p"
+	.string "Terima kasih banyak!\nIni benar-benar untukku, \nbudum?\p"
 gText_1005_0015::
 	.string "Terima kasih!\nAku senang!"
 gText_1005_0016::
@@ -70,7 +70,7 @@ gText_1005_0032::
 gText_1005_0033::
 	.string "Jika itu untukmu,\n\xFF!, aku akan bersedia\nbekerja meskipun aku \nlapar!\p"
 gText_1005_0034::
-	.string "Apakah kamu memerlukan sesuatu?\p"
+	.string "Ada yang kamu butuhkan?\p"
 gText_1005_0035::
 	.string "Bisakah kamu membantu aku?"
 gText_1005_0036::
@@ -80,7 +80,7 @@ gText_1005_0037::
 gText_1005_0038::
 	.string "Aku akan mulai \nbesok, budum.\p"
 gText_1005_0039::
-	.string "Aku akan membantumu jika kita menjadi\nteman baik, budum.\p"
+	.string "Aku bantu kalau kita jadi\nteman baik, budum.\p"
 gText_1005_0040::
 	.string "Apa yang harus aku lakukan?\p"
 gText_1005_0041::
@@ -100,11 +100,11 @@ gText_1005_0047::
 gText_1005_0048::
 	.string "1 minggu"
 gText_1005_0049::
-	.string "Mengerti.\nAku akan menyiram selama 1 hari, budum.\p"
+	.string "Mengerti.\nAku menyiram 1 hari, budum.\p"
 gText_1005_0050::
-	.string "Mengerti.\nAku akan menyiram selama 3 hari, \nbudum.\p"
+	.string "Mengerti.\nAku menyiram 3 hari, \nbudum.\p"
 gText_1005_0051::
-	.string "Mengerti.\nAku akan menyiram selama 1 minggu, \nbudum.\p"
+	.string "Mengerti.\nAku menyiram 1 minggu, \nbudum.\p"
 gText_1005_0052::
 	.string "Berapa hari kamu\ningin aku panen \nuntuk, budum?\p"
 gText_1005_0053::
@@ -120,19 +120,19 @@ gText_1005_0057::
 gText_1005_0058::
 	.string "Mengerti.\nAku akan menjaga binatang\nselama 3 hari, budum.\p"
 gText_1005_0059::
-	.string "Mengerti.\nAku akan menjaga hewan-hewan itu\nselama 1 minggu, budum.\p"
+	.string "Mengerti.\nAku jaga hewan itu\nselama 1 minggu, budum.\p"
 gText_1005_0060::
 	.string "Beneran, budum?\nBegitukah...?\p"
 gText_1005_0061::
 	.string "Kita sudah main hari ini!\nAyo main besok, kawan.\p"
 gText_1005_0062::
-	.string "Aku akan bermain jika kita menjadi\nteman baik, budum.\p"
+	.string "Aku akan bermain kalau kita\nteman baik, budum.\p"
 gText_1005_0063::
-	.string "Bagaimana sebaiknya kita bermain?\p"
+	.string "Bagaimana kita bermain?\p"
 gText_1005_0064::
 	.string "Ayo mainkan permainan\nmenyiram, kawan!\p"
 gText_1005_0065::
-	.string "Sepertinya aku menjadi \nlebih baik dari sebelumnya, kawan!\p"
+	.string "Sepertinya aku makin baik\ndari sebelumnya, kawan!\p"
 gText_1005_0066::
 	.string "Aku harap aku tidak membuat \nterlalu banyak kesalahan...\p"
 gText_1005_0067::
@@ -154,19 +154,19 @@ gText_1005_0074::
 gText_1005_0075::
 	.string "Sekarang aku ahli pemanen!\nSerahkan saja padaku, budum!\p"
 gText_1005_0076::
-	.string "Menyiram itu menyenangkan, kawan!\nAyo berbuat lebih banyak!\p"
+	.string "Menyiram itu seru, kawan!\nAyo lakukan lebih banyak!\p"
 gText_1005_0077::
-	.string "Sekarang aku ahli dalam menyiram!\nSerahkan saja padaku, kawan!\p"
+	.string "Sekarang aku ahli menyiram!\nSerahkan padaku, kawan!\p"
 gText_1005_0078::
 	.string "Merawat hewan\nmenyenangkan, kawan!\nAyo berbuat lebih banyak!\p"
 gText_1005_0079::
 	.string "Sekarang aku hebat dalam\nmerawat hewan!\nSerahkan saja padaku, kawan!\p"
 gText_1005_0080::
-	.string "Ayo lakukan lebih banyak besok!"
+	.string "Ayo lebih banyak besok!"
 gText_1005_0081::
-	.string "Pekerjaan kamu sudah selesai untuk saat ini."
+	.string "Kerjaanmu sudah selesai."
 gText_1005_0082::
-	.string "Aku akan melakukan yang terbaik, kawan.\p"
+	.string "Aku akan berusaha terbaik.\p"
 gText_1005_0083::
 	.string "Oke. Besok aku istirahat,\nbudum.\p"
 @ pad hex: 000000

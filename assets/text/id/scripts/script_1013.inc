@@ -34,7 +34,7 @@ gText_1013_0014::
 gText_1013_0015::
 	.string "Ceritakan tentang pekerjaan."
 gText_1013_0016::
-	.string "Jangan ceritakan tentang pekerjaan."
+	.string "Jangan cerita soal kerjaan."
 gText_1013_0017::
 	.string "Terima kasih sudah memberi tahuku, tapi aku\ntidak bisa. Aku mungkin terlihat seperti\nAku punya banyak waktu luang, \p\ftapi aku sangat sibuk mempelajari\ntanaman!\p"
 gText_1013_0018::

@@ -32,7 +32,7 @@ gText_1026_0013::
 gText_1026_0014::
 	.string "Ceritakan tentang pekerjaan."
 gText_1026_0015::
-	.string "Jangan ceritakan tentang pekerjaan."
+	.string "Jangan cerita soal kerjaan."
 gText_1026_0016::
 	.string "Ha! Jika aku mendapat pekerjaan di tempat lain\nlainnya, kakek akan \nmenanam kulitku!\p"
 gText_1026_0017::
@@ -68,7 +68,7 @@ gText_1026_0031::
 gText_1026_0032::
 	.string "Aku bertanya-tanya berapa umur \nkakekku...\p\fBagaimana dia bisa tetap \nkuat!?...\p"
 gText_1026_0033::
-	.string "Halo. \nApakah kamu memerlukan sesuatu?\p"
+	.string "Halo. \nAda yang kamu butuhkan?\p"
 gText_1026_0034::
 	.string "Bukankah seharusnya kamu \nkembali ke peternakan sekarang?\p"
 gText_1026_0035::

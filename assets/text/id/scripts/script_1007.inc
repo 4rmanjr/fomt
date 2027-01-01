@@ -30,9 +30,9 @@ gText_1007_0012::
 gText_1007_0013::
 	.string "Jadi kamu sudah mencapai usia\nitu, kan?\p\fSemoga berhasil! Aku akan \n mendukung kamu!\p"
 gText_1007_0014::
-	.string "Apakah kamu memerlukan sesuatu?\p"
+	.string "Ada yang kamu butuhkan?\p"
 gText_1007_0015::
-	.string "Ceritakan tentang pekerjaan paruh waktu."
+	.string "Cerita soal kerja paruh waktu."
 gText_1007_0016::
 	.string "Jangan katakan apa pun."
 gText_1007_0017::

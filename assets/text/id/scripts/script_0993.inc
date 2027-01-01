@@ -100,7 +100,7 @@ gText_0993_0047::
 gText_0993_0048::
 	.string "Jujur saja, aku sedikit\ntakut...\p\fIbu bilang kepadaku bahwa proses melahirkan itu\nsangat menyakitkan!\p"
 gText_0993_0049::
-	.string "................................\n................................\p"
+	.string "................................\n............................\p"
 gText_0993_0050::
 	.string "\xFF)!!!\nElli di Klinik berkata\nbayinya akan lahir\p\nbesok! Aku sangat bersemangat!!\p"
 gText_0993_0051::
@@ -124,7 +124,7 @@ gText_0993_0059::
 gText_0993_0060::
 	.string "Siapa yang lebih kamu sukai, \nsaya atau \xFF*?\p"
 gText_0993_0061::
-	.string "................................\p"
+	.string "............................\p"
 gText_0993_0062::
 	.string "Aku muak dengan ini!\nAku hanya ingin pulang!\p"
 gText_0993_0063::
@@ -244,7 +244,7 @@ gText_0993_0119::
 gText_0993_0120::
 	.string "...Halo!\p"
 gText_0993_0121::
-	.string "Apakah kamu memerlukan sesuatu?\p"
+	.string "Ada yang kamu butuhkan?\p"
 gText_0993_0122::
 	.string "Apakah kamu bersenang-senang\ndi peternakanmu?\nAku sangat bosan...\p"
 gText_0993_0123::

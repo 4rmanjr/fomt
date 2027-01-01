@@ -40,7 +40,7 @@ gText_0996_0017::
 gText_0996_0018::
 	.string "Ada apa?\p"
 gText_0996_0019::
-	.string "Ceritakan tentang pekerjaan paruh waktu."
+	.string "Cerita soal kerja paruh waktu."
 gText_0996_0020::
 	.string "Jangan bilang."
 gText_0996_0021::

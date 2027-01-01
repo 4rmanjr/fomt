@@ -21,7 +21,7 @@ gText_0343_0008::
 gText_0343_0009::
 	.string "Aku tidak sabar menunggu sampai pagi!\nTidur sangat membosankan...!\p"
 gText_0343_0010::
-	.string "................................\p"
+	.string "............................\p"
 gText_0343_0011::
 	.string "Aku tidak tahan lagi!\naku ingin pulang ke rumah!\p"
 gText_0343_0012::

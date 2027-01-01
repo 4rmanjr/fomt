@@ -44,7 +44,7 @@ gText_1014_0019::
 gText_1014_0020::
 	.string "A-apa itu...?\p"
 gText_1014_0021::
-	.string "...!\n.................................\n.................................\p"
+	.string "...!\n.................................\n.............................\p"
 gText_1014_0022::
 	.string "Wah, terima kasih!\p\fKamu sendiri yang menemukan batu ini\n, bukan? Itu \nmembuatnya lebih istimewa!\p"
 gText_1014_0023::

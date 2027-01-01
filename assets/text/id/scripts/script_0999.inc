@@ -4,11 +4,11 @@
 gText_0999_0000::
 	.string "Halo...\nNamamu \xFF!?\p\fNamaku Staid, budum.\nSelamat datang, budum.\p"
 gText_0999_0001::
-	.string "Pesta Teh kita sedang berlangsung \nMusim Semi, budum.\p"
+	.string "Pesta Teh Musim Semi sedang\nberlangsung, budum.\p"
 gText_0999_0002::
 	.string "Apakah kamu membawa undangan?\nSemuanya! Siapkan Set Teh\n!...\p"
 gText_0999_0003::
-	.string "Maaf, tapi tidak semua orang\nada di sini, kawan, jadi kami tidak bisa \nmengadakan Pesta Teh sekarang.\p"
+	.string "Maaf, tak semua orang ada\ndi sini, kawan, jadi kami\ntak bisa Pesta Teh sekarang.\p"
 gText_0999_0004::
 	.string "Sekarang bukan waktunya untuk\nPesta Teh, kawan.\nDatanglah di waktu yang tepat!\p"
 gText_0999_0005::
@@ -72,7 +72,7 @@ gText_0999_0033::
 gText_0999_0034::
 	.string "Aku tidak sabar untuk pergi ke\npertanianmu, budum!\p"
 gText_0999_0035::
-	.string "Apakah kamu memerlukan sesuatu?\p"
+	.string "Ada yang kamu butuhkan?\p"
 gText_0999_0036::
 	.string "Bisakah kamu membantu aku?"
 gText_0999_0037::
@@ -82,7 +82,7 @@ gText_0999_0038::
 gText_0999_0039::
 	.string "Aku akan mulai \nbesok, budum.\p"
 gText_0999_0040::
-	.string "Aku akan membantumu jika kita menjadi\nteman baik, budum.\p"
+	.string "Aku bantu kalau kita jadi\nteman baik, budum.\p"
 gText_0999_0041::
 	.string "Apa yang harus aku lakukan?\p"
 gText_0999_0042::
@@ -102,11 +102,11 @@ gText_0999_0048::
 gText_0999_0049::
 	.string "1 minggu"
 gText_0999_0050::
-	.string "Mengerti.\nAku akan menyiram selama 1 hari, budum.\p"
+	.string "Mengerti.\nAku menyiram 1 hari, budum.\p"
 gText_0999_0051::
-	.string "Mengerti. Aku akan menyiram selama\n3 hari, budum.\p"
+	.string "Mengerti. Aku menyiram\n3 hari, budum.\p"
 gText_0999_0052::
-	.string "Mengerti. Aku akan menyiram selama\n1 minggu, budum.\p"
+	.string "Mengerti. Aku menyiram\n1 minggu, budum.\p"
 gText_0999_0053::
 	.string "Berapa hari kamu\ningin aku panen \nuntuk, budum?\p"
 gText_0999_0054::
@@ -122,19 +122,19 @@ gText_0999_0058::
 gText_0999_0059::
 	.string "Mengerti.\nAku akan menjaga binatang\nselama 3 hari, budum.\p"
 gText_0999_0060::
-	.string "Mengerti.\nAku akan menjaga hewan-hewan itu\nselama 1 minggu, budum.\p"
+	.string "Mengerti.\nAku jaga hewan itu\nselama 1 minggu, budum.\p"
 gText_0999_0061::
 	.string "Beneran, budum?\nBegitukah...?\p"
 gText_0999_0062::
 	.string "Kita sudah main hari ini!\nAyo main besok, kawan.\p"
 gText_0999_0063::
-	.string "Aku akan bermain jika kita menjadi\nteman baik, budum.\p"
+	.string "Aku akan bermain kalau kita\nteman baik, budum.\p"
 gText_0999_0064::
-	.string "Bagaimana sebaiknya kita bermain?\p"
+	.string "Bagaimana kita bermain?\p"
 gText_0999_0065::
 	.string "Ayo mainkan permainan\nmenyiram, kawan!\p"
 gText_0999_0066::
-	.string "Sepertinya aku menjadi \nlebih baik dari sebelumnya, kawan!\p"
+	.string "Sepertinya aku makin baik\ndari sebelumnya, kawan!\p"
 gText_0999_0067::
 	.string "Aku harap aku tidak membuat \nterlalu banyak kesalahan...\p"
 gText_0999_0068::
@@ -156,19 +156,19 @@ gText_0999_0075::
 gText_0999_0076::
 	.string "Sekarang aku ahli pemanen!\nSerahkan saja padaku, budum!\p"
 gText_0999_0077::
-	.string "Menyiram itu menyenangkan, kawan!\nAyo berbuat lebih banyak!\p"
+	.string "Menyiram itu seru, kawan!\nAyo lakukan lebih banyak!\p"
 gText_0999_0078::
-	.string "Sekarang aku ahli dalam menyiram!\nSerahkan saja padaku, kawan!\p"
+	.string "Sekarang aku ahli menyiram!\nSerahkan padaku, kawan!\p"
 gText_0999_0079::
 	.string "Merawat hewan\nmenyenangkan, kawan!\nAyo berbuat lebih banyak!\p"
 gText_0999_0080::
 	.string "Sekarang aku hebat dalam\nmerawat hewan!\nSerahkan saja padaku, kawan!\p"
 gText_0999_0081::
-	.string "Ayo lakukan lebih banyak besok!"
+	.string "Ayo lebih banyak besok!"
 gText_0999_0082::
-	.string "Pekerjaan kamu sudah selesai untuk saat ini."
+	.string "Kerjaanmu sudah selesai."
 gText_0999_0083::
-	.string "Aku akan melakukan yang terbaik, kawan.\p"
+	.string "Aku akan berusaha terbaik.\p"
 gText_0999_0084::
 	.string "Oke. Besok aku istirahat,\nbudum.\p"
 @ pad hex: 00

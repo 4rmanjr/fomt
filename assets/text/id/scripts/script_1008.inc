@@ -200,7 +200,7 @@ gText_1008_0097::
 gText_1008_0098::
 	.string "Hai, \xFF!.\p"
 gText_1008_0099::
-	.string "Apakah kamu memerlukan sesuatu?\p"
+	.string "Ada yang kamu butuhkan?\p"
 gText_1008_0100::
 	.string "Menyibukkan diri, \nBegitu. Semuanya\nberjalan dengan baik?\p"
 gText_1008_0101::
