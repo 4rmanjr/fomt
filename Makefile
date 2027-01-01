@@ -154,7 +154,10 @@ test-tools-serial:
 translation-status:
 	@python3 tools/scripts/translation_status.py
 
-.PHONY: translation-status
+translation-qa:
+	@python3 tools/scripts/translation_qa_queue.py --limit 50
+
+.PHONY: translation-status translation-qa
 
 # ===================
 # = ASET SOURCE     =
