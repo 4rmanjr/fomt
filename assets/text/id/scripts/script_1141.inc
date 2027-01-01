@@ -3,7 +3,7 @@
 gText_1141_0000::
 	.string "Jangan terlalu kesal!\nAku yakin jika kamu berlatih\nlebih keras kamu bisa menang \p\ntahun depan. \p"
 gText_1141_0001::
-	.string "Aku sangat terkesan karena\nKamu menang! Kerja bagus!\p"
+	.string "Aku sangat terkesan karena\nkamu menang! Kerja bagus!\p"
 gText_1141_0002::
 	.string "Aku belum menyadari betapa pintarnya\nAnjing! Sekarang aku ingin satu\nmilikku sendiri...\p"
 @ pad hex: 00
