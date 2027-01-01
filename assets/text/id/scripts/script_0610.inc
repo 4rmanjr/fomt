@@ -10,19 +10,19 @@ gText_0610_0002::
 gText_0610_0003::
 	.string "Kamu tahu hari apa ini,\nbukan?\p"
 gText_0610_0004::
-	.string "ulang tahunku."
+	.string "Ulang tahunku."
 gText_0610_0005::
-	.string "ulang tahunmu."
+	.string "Ulang tahunmu."
 gText_0610_0006::
-	.string "\xFF* ulang tahun."
+	.string "Ulang tahun \xFF*."
 gText_0610_0007::
-	.string "Kamu bercanda...kan?\nIni \xFF* ulang tahun \n, bodoh!\p"
+	.string "Kamu bercanda...kan?\nIni ulang tahun \xFF*,\nbodoh!\p"
 gText_0610_0008::
 	.string "Sebaiknya aku minta maaf \nnanti...\p"
 gText_0610_0009::
 	.string "Tentu saja!\nApa, kamu bilang dia belum bisa makan\nini? \p\fJangan khawatir, aku akan \n mengurusnya!\p"
 gText_0610_0010::
-	.string "Dia tampaknya menjadi\nlebih besar dan lebih kuat pada\nhari!...\p"
+	.string "Dia tampaknya makin\nbesar dan kuat tiap\nhari!...\p"
 gText_0610_0011::
 	.string "Aku sangat bersenang-senang hari ini!\nAku akan tidur nyenyak...\p"
 gText_0610_0012::
