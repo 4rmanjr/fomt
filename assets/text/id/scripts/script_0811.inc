@@ -8,7 +8,7 @@ gText_0811_0001::
 gText_0811_0002::
 	.string "Ini adalah jenis yang pertama. \nNamanya SUGDW Apple. \p"
 gText_0811_0003::
-	.string "Nama aslinya sangat panjang:\nSuper Sangat Lezat\nApel Luar Biasa!\p"
+	.string "Nama aslinya sangat panjang:\nSuper Ultra Lezat\nApel Luar Biasa!\p"
 gText_0811_0004::
 	.string "Terkadang aku tidak dapat mengingat\nsemuanya...! \p"
 gText_0811_0005::

@@ -5,4 +5,4 @@ gText_0077_0000::
 gText_0077_0001::
 	.string "Aku akan merasa terhormat!\p"
 gText_0077_0002::
-	.string "Aku akan memberi tahu nenekku\ntentang pernikahan ini. \p\fAku yakin dia dan Stu akan\nsangat bahagia untukku! \p\fAndai saja ibu dan ayahku\nmasih hidup...\p"
+	.string "Aku akan memberi tahu nenekku\ntentang pernikahan ini. \p\fAku yakin dia dan Stu akan\nsangat bahagia untukku! \p\fkamui saja ibu dan ayahku\nmasih hidup...\p"

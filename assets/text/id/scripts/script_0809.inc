@@ -1,5 +1,5 @@
 @ rom: (script 809) size 0x1B3 sha256:1ace8948bf313ef42d51061de8d6db256dc571b302ecc161040eadadbffd3f52
 @ CODE hex: d8000000213f0000002301121b140000002300181600000023011b2a0000002300229201210d00000018340000002300225201210d000000231c22e40022910023012102000000231c221803210d000000230223012134000000211f0000002320212f000000231c212c000000230021210000002120000000231c23032105000000231c221c03210d000000231c223f0123012108000000231c210c000000231c23012105000000231c23002301210a000000231c210c000000231c210f000000231c230a217d0000002236012302213e000000231c218000000020
 gText_0809_0000::
-	.string "Halo, \xFF!!\nAku dengar kamu memancing \nsemua anak ikan!\p\fBagus sekali! Aku tahu kamu \nadalah orang yang tepat untuk\nmemberikan Tongkat itu!\p\fTeruskan, sekarang!\nTemanku pasti akan sangat iri.\p"
+	.string "Halo, \xFF!!\nAku dengar kamu memancing \nsegala jenis ikan!\p\fBagus sekali! Aku tahu kamu \nadalah orang yang tepat untuk\nmemberikan Pancing itu!\p\fTeruskan, sekarang!\nTemanku pasti akan sangat iri.\p"
 @ pad hex: 00

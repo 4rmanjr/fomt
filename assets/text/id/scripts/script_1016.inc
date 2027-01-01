@@ -16,7 +16,7 @@ gText_1016_0005::
 gText_1016_0006::
 	.string "Apakah kamu mencoba membuat\naku marah padamu?\nItu tidak baik!\p"
 gText_1016_0007::
-	.string "Apakah kamu suka binatang?\nAku punya beberapa hewan bagus untuk\njual! Harga rahasia hanya untuk\p\nAnda. Bug langka juga!\p"
+	.string "Apakah kamu suka binatang?\nAku punya beberapa hewan bagus untuk\njual! Harga rahasia hanya untuk\p\nkamu. Bug langka juga!\p"
 gText_1016_0008::
 	.string "Maaf, tapi aku tidak bisa\nmenjual ini kepada siapa pun! \nCoba berikan kepada orang lain \nlainnya, oke?\p"
 gText_1016_0009::

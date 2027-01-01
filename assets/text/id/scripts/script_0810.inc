@@ -3,9 +3,9 @@
 gText_0810_0000::
 	.string "Selamat siang!\p"
 gText_0810_0001::
-	.string "Namaku Won, \ndan penjual pengembara\ndari Timur. \p\fBagaimana kabarmu. \p"
+	.string "Namaku Won, \ndan penjual pengembara\ndari Timur. \p\fSenang berkenalan. \p"
 gText_0810_0002::
 	.string "Aku punya banyak Benih langka!\nKamu akan sangat senang\nmembelinya. \p\fAku menginap di tempat Zack,\njadi datanglah kapan saja untuk \nmelihat!\p"
 gText_0810_0003::
-	.string "Aku harus melakukan \n putaran aku sekarang. \nAku menunggumu. \p"
+	.string "Aku harus berkeliling\nsekarang. \nAku menunggumu. \p"
 @ pad hex: 000000

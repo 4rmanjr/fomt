@@ -78,7 +78,7 @@ gText_1024_0036::
 gText_1024_0037::
 	.string "Suatu ketika, ada seorang gadis cantik\n. Dia mempunyai bibir semerah \nseperti ceri, dan kulit\nputih seperti salju. \p\fIbu tiri gadis itu adalah seorang\npenyihir, yang memiliki cermin \nyang dapat menjawab \npertanyaan apa pun.\p\f"
 gText_1024_0038::
-	.string "Suatu hari, ibu tiri \nbertanya ke cermin siapa \norang tercantik di \ndunia. \n\x22Anda, tentu saja\x22, berkata \ncermin, tanpa ragu-ragu,\ndan penyihir itu senang.\p\f"
+	.string "Suatu hari, ibu tiri \nbertanya ke cermin siapa \norang tercantik di \ndunia. \n\x22kamu, tentu saja\x22, berkata \ncermin, tanpa ragu-ragu,\ndan penyihir itu senang.\p\f"
 gText_1024_0039::
 	.string "Jika cermin menjawab\nbahwa gadis kecil itu \nyang paling cantik dari semuanya,\npasti penyihir itu akan\nmembunuhnya karena cemburu.\p\f"
 gText_1024_0040::

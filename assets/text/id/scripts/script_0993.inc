@@ -232,7 +232,7 @@ gText_0993_0113::
 gText_0993_0114::
 	.string "Apa yang kamu lakukan disini?\nKamu sudah menikah sekarang.\p\fMengapa kamu tidak kembali \npulang ke istrimu yang cantik?\p"
 gText_0993_0115::
-	.string "Bagaimana kehidupan pertanian memperlakukan\nAnda, \xFF!?\p"
+	.string "Bagaimana kehidupan pertanian memperlakukan\nkamu, \xFF!?\p"
 gText_0993_0116::
 	.string "Kamu memperlakukan istrimu dengan sangat\nbaik! aku iri...\p"
 gText_0993_0117::

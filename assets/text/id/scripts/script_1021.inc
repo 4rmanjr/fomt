@@ -24,7 +24,7 @@ gText_1021_0009::
 gText_1021_0010::
 	.string "Terima kasih! Kamu adalah anak yang \nsangat baik! \nSungguh hal yang menyegarkan \nsetelah sekian lama bertahan dengan \nseseorang seperti Duke \n...! \p"
 gText_1021_0011::
-	.string "Terima kasih. \nOh ya, apakah kamu memberi \norang apa yang mereka sukai? \nOrang yang berbeda menyukai \nhal yang berbeda, \njadi pastikan untuk memperhatikan \nreaksi mereka. \nMereka belum tentu langsung memberi tahu \nAnda, tetapi \njika kamu mengamatinya \ndengan cermat, kamu akan dapat\nmengetahui apakah mereka senang atau \ntidak. \p"
+	.string "Terima kasih. \nOh ya, apakah kamu memberi \norang apa yang mereka sukai? \nOrang yang berbeda menyukai \nhal yang berbeda, \njadi pastikan untuk memperhatikan \nreaksi mereka. \nMereka belum tentu langsung memberi tahu \nkamu, tetapi \njika kamu mengamatinya \ndengan cermat, kamu akan dapat\nmengetahui apakah mereka senang atau \ntidak. \p"
 gText_1021_0012::
 	.string "Maaf, tapi aku benar-benar \ntidak suka ini! \nAku akan menerimanya, tentu saja,\nkarena aku tahu maksud kamu baik.\nTetap saja, aku lebih memilih \nsesuatu yang sebenarnya aku \nsuka...\p"
 gText_1021_0013::

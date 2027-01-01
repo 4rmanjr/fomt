@@ -12,7 +12,7 @@ gText_0812_0003::
 gText_0812_0004::
 	.string "Ini adalah vas yang sangat langka dari\n Dinasti Ming!\p"
 gText_0812_0005::
-	.string "Tentu saja, kamu harus \nmenemukan bunga untuk itu \nsendiri. \p"
+	.string "Tentu saja, kamu harus \nmencari bunganya\nsendiri. \p"
 gText_0812_0006::
-	.string "Baik bagi jiwa kamu untuk\nmengelilingi diri kamu dengan \nkecantikan!\p"
+	.string "Baik bagi jiwa kamu untuk\ndikelilingi kecantikan!\p"
 @ pad hex: 000000
