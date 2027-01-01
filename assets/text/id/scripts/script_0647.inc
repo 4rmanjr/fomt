@@ -8,7 +8,7 @@ gText_0647_0001::
 gText_0647_0002::
 	.string "Tidak"
 gText_0647_0003::
-	.string "Menurutmu makanan ini \nberbeda dengan yang \nbiasanya aku masak?\p\fItu karena hari ini \nspesial! Tahukah kamu alasannya?\p"
+	.string "Makanan ini berbeda dari\nyang biasa kumasak?\p\fKarena hari ini spesial!\nTahu kenapa?\p"
 gText_0647_0004::
 	.string "Hari jadi kami"
 gText_0647_0005::
@@ -16,23 +16,23 @@ gText_0647_0005::
 gText_0647_0006::
 	.string "Ulang tahunmu"
 gText_0647_0007::
-	.string "...Hari jadi kita?\nKamu hanya bercanda, \nkan? Aku harap kamu\p\nmengingat hari ulang tahunmu sendiri!\p"
+	.string "...Hari jadi kita?\nKamu cuma bercanda,\nkan? Kuharap kamu\p\ningat ultahmu sendiri!\p"
 gText_0647_0008::
 	.string "Sebaiknya aku minta maaf \nnanti...\p"
 gText_0647_0009::
 	.string "Selamat ulang tahun!\nApakah kamu terkejut?\p"
 gText_0647_0010::
-	.string "Aku tidak sabar untuk memiliki bayi\n. Aku suka anak-anak. \p"
+	.string "Tak sabar punya bayi.\nAku suka anak-anak. \p"
 gText_0647_0011::
-	.string "Aku sangat bersenang-senang hari ini!\nAku akan tidur nyenyak...\p"
+	.string "Hari ini seru sekali!\nAku akan tidur nyenyak...\p"
 gText_0647_0012::
-	.string "Yah, mungkin aku seharusnya tidak\nmengharapkanmu mengingat ulang tahunku\n, tapi setidaknya \p\ningatlah hari ulang tahunmu SENDIRI!\p"
+	.string "Yah, mungkin aku tak\nboleh berharap kamu ingat\nultahku, tapi setidaknya \p\ningat ultahmu SENDIRI!\p"
 gText_0647_0013::
 	.string "Ulang tahun \xFF*"
 gText_0647_0014::
-	.string "Sekarang kamu setahun lebih tua dan\nseorang ayah juga, jadi inilah waktunya\nuntuk berhenti bermain-main!\p"
+	.string "Sekarang kamu lebih tua dan\nsudah jadi ayah, jadi\nberhenti bermain-main!\p"
 gText_0647_0015::
-	.string "Kamu benar-benar orang yang aneh,\nbukan?\p\fBerapa banyak orang yang lupa\nulang tahunnya sendiri dan ulang tahun anaknya\n...?\p"
+	.string "Kamu memang orang aneh,\nkan?\p\fBerapa orang yang lupa\nultah sendiri dan ultah\nanaknya...?\p"
 gText_0647_0016::
-	.string "Cepat selesaikan.\nHari ini adalah hari yang penting.\p"
+	.string "Cepat selesaikan.\nHari ini penting.\p"
 @ pad hex: 000000

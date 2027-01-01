@@ -6,17 +6,17 @@ gText_0779_0000::
 gText_0779_0001::
 	.string "Pintunya terbuka. \nSebaiknya masuk...\p"
 gText_0779_0002::
-	.string "Aku suka Musim Gugur, karena dengan begitu \nbahkan aku bisa mendapat sedikit \nsuguhan...\p"
+	.string "Aku suka Musim Gugur, karena\nbahkan aku bisa dapat suguhan\nkecil...\p"
 gText_0779_0003::
-	.string "Aku tidak bisa membiarkan siapa pun\nmencari tahu tentang ini!\p\nMmm...Kelihatannya enak!\p"
+	.string "Aku tak bisa biarkan siapa pun\ntahu soal ini!\p\nMmm...Kelihatan enak!\p"
 gText_0779_0004::
-	.string "\xFF!, \napa yang kamu lakukan di sini? \p"
+	.string "\xFF!, \nsedang apa kamu di sini? \p"
 gText_0779_0005::
 	.string "Pintunya terbuka, jadi kamu\nmasuk saja...\nTidak apa-apa...\p"
 gText_0779_0006::
-	.string "Apa yang kulakukan...?\p\fAku baru saja...um...membersihkan\ndi sekitar sini. \p"
+	.string "Apa yang kulakukan...?\p\fAku cuma...um...bersih-bersih\ndi sini. \p"
 gText_0779_0007::
-	.string "Jangan melihatku seperti itu!\nOK, aku akan berhenti berbohong. \p\fAku sedang berburu \nJamur, kamu tahu. \p"
+	.string "Jangan menatapku begitu!\nOke, aku berhenti bohong. \p\fAku sedang cari \njamur, lho. \p"
 gText_0779_0008::
 	.string "Daerah ini selalu\nbagus untuk berburu Jamur.\p\fPada Musim Gugur Jamur \n keluar, dan bahkan seseorang\n seperti aku yang tidak punya uang dapat \p\nmenikmati makanan lezat. \p\fKamu tidak akan memberi tahu siapa pun \ntentang tempat ini, bukan?\p"
 gText_0779_0009::
@@ -26,11 +26,11 @@ gText_0779_0010::
 gText_0779_0011::
 	.string "Tidak"
 gText_0779_0012::
-	.string "Aku berterima kasih padamu. \nSebagai ucapan terima kasih, aku akan membiarkan \npintu belakang ini terbuka untukmu\p\n sekitar waktu ini setiap hari.\p\fDatang dan pergi sesukamu. \p"
+	.string "Aku berterima kasih. \nSebagai balasannya, pintu\nbelakang ini akan kubuka \p\nuntukmu tiap hari sekitar\njam ini.\p\fKeluar-masuk sesukamu. \p"
 gText_0779_0013::
 	.string "Sekarang kembali ke \nJamur...\p"
 gText_0779_0014::
 	.string "Jangan lupa tentang \npintu ini!\p"
 gText_0779_0015::
-	.string "Aku rasa kamu benar...\nTidak benar menyimpan \ntempat seperti ini untuk \p\ndiriku sendiri. Itu terlalu egois. \p\fMulai sekarang, aku akan membiarkan \npintu belakang ini terbuka untukmu\nsekitar waktu ini setiap hari.\p\fDatang dan pergi sesukamu. \p"
+	.string "Kamu benar...\nTak benar menyimpan\ntempat seperti ini untuk \p\ndiriku. Terlalu egois. \p\fMulai sekarang, pintu belakang\nini akan kubuka untukmu\nsekitar jam ini tiap hari.\p\fKeluar-masuk sesukamu. \p"
 @ pad hex: 000000
