@@ -11,7 +11,7 @@ gText_0695_0003::
 gText_0695_0004::
 	.string "Kamu merasa tidak enak badan, \njadi aku berlari ke Klinik untuk \nmembeli obat!\p"
 gText_0695_0005::
-	.string "Kamu sangat bijaksana...\p"
+	.string "Kamu sangat perhatian...\p"
 gText_0695_0006::
 	.string "Terengah-engah...\nAku membawakanmu \nobat, Bu!\p"
 gText_0695_0007::
@@ -19,7 +19,7 @@ gText_0695_0007::
 gText_0695_0008::
 	.string "Kamu ikut juga, Rick?\nSepertinya kita membeli \ndua kali lipat dari \p\nyang kamu perlukan...\p\fMaaf, Bu...\p"
 gText_0695_0009::
-	.string "Jangan khawatir tentang hal itu. \nAku senang anak-anakku \nsangat memperhatikanku!\p\fTerima kasih keduanya sayang...\p"
+	.string "Jangan khawatir tentang hal itu. \nAku senang anak-anakku \nsangat memperhatikanku!\p\fTerima kasih, kalian berdua sayang...\p"
 gText_0695_0010::
 	.string "Hati-hati ya Bu...\p"
 @ pad hex: 00

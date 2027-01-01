@@ -3,4 +3,4 @@
 gText_0696_0000::
 	.string "Kesehatan ibu selalu\ngoyah...Itulah mengapa aku mempunyai \nbegitu banyak tanggung jawab!\p"
 gText_0696_0001::
-	.string "Kalau saja dia bisa menjadi \nlebih baik untuk selamanya...\p"
+	.string "Kalau saja dia bisa\nsembuh total...\p"

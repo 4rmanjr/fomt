@@ -16,13 +16,13 @@ gText_0688_0005::
 gText_0688_0006::
 	.string "Aku sendiri yang akan membawanya ke Klinik\n, \xFF).\nAyo, \xFF*.\p"
 gText_0688_0007::
-	.string "Jangan khawatir, ini hanya \nsebuah goresan. \p"
+	.string "Jangan khawatir, ini hanya \ngoresan kecil. \p"
 gText_0688_0008::
 	.string "Ini semua salahku...!\p"
 gText_0688_0009::
 	.string "Dia baik-baik saja kali ini, tapi kamu\nharus sangat\nwaspada di usia ini.\p"
 gText_0688_0010::
-	.string "aku mengerti. \nSaya akan lebih berhati-hati.\p"
+	.string "Aku mengerti. \naku akan lebih berhati-hati.\p"
 gText_0688_0011::
 	.string "Da-!\p"
 @ pad hex: 00

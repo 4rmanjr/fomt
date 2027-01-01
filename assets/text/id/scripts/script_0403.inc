@@ -20,7 +20,7 @@ gText_0403_0007::
 gText_0403_0008::
 	.string "☆Festival Musik\nhari ke-3 Musim Gugur, pukul 18.00\nDi Gereja\p\fAyo rayakan Musim Gugur\nEquinox!             Walikota\n\p"
 gText_0403_0009::
-	.string "☆Harvest Festival\nHari ke-9 Musim Gugur, pukul 10.00\nDi Rose Square\p\fAyo ambil bagian bersama!\n Walikota\n\p"
+	.string "☆Festival Panen\nHari ke-9 Musim Gugur, pukul 10.00\nDi Rose Square\p\fAyo ambil bagian bersama!\n Walikota\n\p"
 gText_0403_0010::
 	.string "☆Pacuan Kuda Musim Gugur\nHari ke-18 Musim Gugur, pukul 10.00\nDi Rose Square\p\fAyo, semuanya!\n Walikota\n\p"
 gText_0403_0011::

@@ -11,7 +11,7 @@ gText_0690_0003::
 gText_0690_0004::
 	.string "Festival Sapi diadakan hari ini\ndi sini mulai pukul 10 pagi. \p\fSaat ini aku sedang bersiap-siap\nuntuk itu.\p\fKamu juga harus datang. \p"
 gText_0690_0005::
-	.string "Harvest Festival diadakan \nhari ini mulai pukul 10 pagi. \p\fSaat ini aku sedang bersiap-siap\nuntuk itu.\p\fKamu juga harus ikut. \p"
+	.string "Festival Panen diadakan \nhari ini mulai pukul 10 pagi. \p\fSaat ini aku sedang bersiap-siap\nuntuk itu.\p\fKamu juga harus ikut. \p"
 gText_0690_0006::
 	.string "Pacuan Kuda Musim Gugur diadakan hari ini\ndi sini mulai pukul 10 pagi. \p\fSaat ini aku sedang bersiap-siap\nuntuk itu.\p\fKamu juga harus datang. \p"
 gText_0690_0007::
