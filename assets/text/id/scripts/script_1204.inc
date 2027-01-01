@@ -1,7 +1,7 @@
 @ rom: (script 1204) size 0x157 sha256:0fa838cfb8d8772fcd05e1500ea68a413f57069c0b441205b7aa84db9e6b7d0b
 @ CODE hex: 70000000211f0000002316212c000000213f0000001b51000000229600212f0000002300212100000021200000002316218000000023022301213300000022a2012301213e00000022b5042137000000186c000000229500212f0000002301212100000021200000002316218000000020000000
 gText_1204_0000::
-	.string "Aku sudah menunggumu.\nSemua orang sudah\ndi dalam menunggu.\p"
+	.string "Aku sudah menunggumu.\nSemua orang sudah\nmenunggu di dalam.\p"
 gText_1204_0001::
-	.string "Maaf, tetapi kamu tidak dapat \nmembawa barang apa pun ke dalam\nGereja hari ini. \p\fTolong masukkan itu\n ke dalam ranselmu?\p"
+	.string "Maaf, tetapi kamu tidak dapat \nmembawa barang apa pun ke dalam\nGereja hari ini. \p\fTolong simpan itu\ndi dalam ranselmu.\p"
 @ pad hex: 00

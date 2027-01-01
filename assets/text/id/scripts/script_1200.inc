@@ -4,7 +4,7 @@
 gText_1200_0000::
 	.string "Selamat malam, \n\xFF!. \nAku senang aku berhasil tepat waktu!\p"
 gText_1200_0001::
-	.string "Undang ke pesta kembang api?"
+	.string "Ajak menonton kembang api?"
 gText_1200_0002::
 	.string "Undang."
 gText_1200_0003::

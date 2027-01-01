@@ -4,7 +4,7 @@
 gText_1199_0000::
 	.string "Selamat malam. Aku pikir \nmereka akan segera memulai. \p"
 gText_1199_0001::
-	.string "Undang ke pesta kembang api?"
+	.string "Ajak menonton kembang api?"
 gText_1199_0002::
 	.string "Undang."
 gText_1199_0003::

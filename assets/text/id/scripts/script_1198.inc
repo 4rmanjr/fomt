@@ -4,7 +4,7 @@
 gText_1198_0000::
 	.string "Aku suka kembang api \nlebih dari apa pun!\p"
 gText_1198_0001::
-	.string "Undang ke pesta kembang api?"
+	.string "Ajak menonton kembang api?"
 gText_1198_0002::
 	.string "Undang."
 gText_1198_0003::

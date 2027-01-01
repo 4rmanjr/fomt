@@ -6,7 +6,7 @@ gText_1197_0000::
 gText_1197_0001::
 	.string "Apakah kamu mencari seseorang\nuntuk menonton kembang api \nbersama? \p"
 gText_1197_0002::
-	.string "Undang ke pesta kembang api?"
+	.string "Ajak menonton kembang api?"
 gText_1197_0003::
 	.string "Undang."
 gText_1197_0004::
