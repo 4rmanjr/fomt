@@ -3,5 +3,5 @@
 gText_0923_0000::
 	.string "Aku menganggap Cliff seperti \nanak aku sendiri. \p\fAku sangat senang untuknya. \p"
 gText_0923_0001::
-	.string "Ann adalah gadis yang baik, jadi aku juga\nbahagia. \nDoug adalah pria yang baik. \p"
+	.string "Ann gadis yang baik, jadi\naku juga senang. \nDoug pria yang baik. \p"
 @ pad hex: 0000

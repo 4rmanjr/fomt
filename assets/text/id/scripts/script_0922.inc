@@ -3,5 +3,5 @@
 gText_0922_0000::
 	.string "Aku agak malu \nberdandan lengkap \nseperti ini!\p"
 gText_0922_0001::
-	.string "Ayah juga turut berbahagia untukku,\nbukankah ayah? \p"
+	.string "Ayah juga ikut\nberbahagia untukku, kan? \p"
 @ pad hex: 000000

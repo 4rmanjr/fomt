@@ -178,7 +178,7 @@ gText_1031_0086::
 gText_1031_0087::
 	.string "Kasih sayang Won\xFF%"
 gText_1031_0088::
-	.string "Kasih sayang para pecinta kuliner\xFF%"
+	.string "Kasih sayang kuliner\xFF%"
 gText_1031_0089::
 	.string "Kasih sayang Gotz\xFF%"
 gText_1031_0090::

@@ -3,5 +3,5 @@
 gText_0942_0000::
 	.string "Hari ini Mary dan aku \n menikah! \p\fKamu sudah tahu ya? \nKamu diundang! \p"
 gText_0942_0001::
-	.string "Jika kamu punya waktu, datanglah \ndan saksikan! \p"
+	.string "Kalau ada waktu, datanglah\ndan saksikan! \p"
 @ pad hex: 0000
