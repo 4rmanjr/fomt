@@ -3,7 +3,7 @@
 gText_0691_0000::
 	.string "Festival Tahun Baru hari ini\ndi sini mulai jam 6 sore. \p\fSekarang aku sedang bersiap\nuntuk itu.\p\fKamu juga harus datang. \p"
 gText_0691_0001::
-	.string "Pacuan Kuda Musim Semi hari ini\ndi sini mulai pukul 10 pagi. \p\fSekarang aku bersiap\nuntuk itu.\p\fKamu juga harus datang. \p"
+	.string "Pacuan Kuda Musim Semi\nhari ini mulai pukul 10 pagi. \p\fSekarang aku bersiap\nuntuk itu.\p\fKamu juga harus datang. \p"
 gText_0691_0002::
 	.string "Pengumuman tema \nLomba Memasak \ndi sini pukul 10 pagi. \p\fSekarang aku sedang bersiap\nuntuk itu.\p\fKamu juga harus ikut. \p"
 gText_0691_0003::

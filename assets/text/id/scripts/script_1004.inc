@@ -68,7 +68,7 @@ gText_1004_0031::
 gText_1004_0032::
 	.string "Biru langit ini adalah warna\nfavoritku, budum. Tidak\nbanyak orang yang menyadari\pbetapa\nhebatnya warna\nitu, budum!\p"
 gText_1004_0033::
-	.string "Aku akan membuat pertanian bersih!\p"
+	.string "Aku akan bersihkan pertanian!\p"
 gText_1004_0034::
 	.string "Ada yang kamu butuhkan?\p"
 gText_1004_0035::

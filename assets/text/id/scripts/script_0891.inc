@@ -17,7 +17,7 @@ gText_0891_0006::
 gText_0891_0007::
 	.string "Mengapa?\p"
 gText_0891_0008::
-	.string "Orang tuaku sama sekali tidak mengerti\naku. Mereka tak suka\nkalau aku tak mau \p\nhidup seperti mereka. \p\fAku benci mengikuti semua \naturan itu sepanjang waktu! Itu \nbukan aku! \p\f Selain itu...mereka bekerja sepanjang\nwaktu... Lagipula mereka tidak punya\nwaktu untukku. \p"
+	.string "Orang tuaku tak mengerti\naku. Mereka tak suka\nkalau aku tak mau \p\nhidup seperti mereka. \p\fAku benci ikuti semua \naturan itu terus! Itu \nbukan aku! \p\fSelain itu...mereka kerja\nterus... Lagipula tak punya\nwaktu untukku. \p"
 gText_0891_0009::
 	.string "Jadi, aku tak tahan lagi\ndan pergi dari rumah.\p"
 gText_0891_0010::

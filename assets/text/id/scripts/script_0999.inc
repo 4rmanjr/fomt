@@ -36,7 +36,7 @@ gText_0999_0015::
 gText_0999_0016::
 	.string "Baunya enak sekali!\nHutannya tidak berbau \nseperti ini, budum!\p"
 gText_0999_0017::
-	.string "Aduh!  Sungguh \nbulu yang cantik!  Aku yakin dia punya\nkekuatan khusus, budum!\p"
+	.string "Wah!  Bulu yang cantik!  \nAku yakin ini punya kekuatan\nkhusus, budum!\p"
 gText_0999_0018::
 	.string "Aku mendengar rumor bahwa ada\nada teman kita di \nLembah Lupakan Aku, kawan?\p"
 gText_0999_0019::

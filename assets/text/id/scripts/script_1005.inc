@@ -52,7 +52,7 @@ gText_1005_0023::
 gText_1005_0024::
 	.string "Kami hanya mengundang\nteman sejati kami ke \nPesta Teh, kawan!\p"
 gText_1005_0025::
-	.string "Aku berharap setiap hari adalah\nMusim semi sehingga kita dapat mengadakan\npesta teh setiap hari.\p"
+	.string "Kuharap tiap hari musim semi,\nbiar bisa pesta teh tiap hari.\p"
 gText_1005_0026::
 	.string "Aku jadi lapar, kawan...\p"
 gText_1005_0027::
