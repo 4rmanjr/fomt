@@ -2,7 +2,7 @@
 	@ PROFIL=mod: script yang berubah ukuran memakai byte ROM asli di slot lama.
 	.global gScript0001
 gScript0001:
-	.incbin "build-mod/assets/script_0001.bin"
+	.incbin "baserom.gba", 0x2AC0B0, 0xA4
 	.global gScript0002
 gScript0002:
 	.incbin "baserom.gba", 0x2AC154, 0x54
@@ -14,19 +14,19 @@ gScript0004:
 	.incbin "build-mod/assets/script_0004.bin"
 	.global gScript0005
 gScript0005:
-	.incbin "build-mod/assets/script_0005.bin"
+	.incbin "baserom.gba", 0x2AC220, 0x868
 	.global gScript0006
 gScript0006:
-	.incbin "build-mod/assets/script_0006.bin"
+	.incbin "baserom.gba", 0x2ACA88, 0x654
 	.global gScript0007
 gScript0007:
-	.incbin "build-mod/assets/script_0007.bin"
+	.incbin "baserom.gba", 0x2AD0DC, 0x39C
 	.global gScript0008
 gScript0008:
-	.incbin "build-mod/assets/script_0008.bin"
+	.incbin "baserom.gba", 0x2AD478, 0x27C
 	.global gScript0009
 gScript0009:
-	.incbin "build-mod/assets/script_0009.bin"
+	.incbin "baserom.gba", 0x2AD6F4, 0xA4
 	.global gScript0010
 gScript0010:
 	.incbin "build-mod/assets/script_0010.bin"

@@ -421,6 +421,7 @@ make PROFILE=mod        # menulis fomt-mod.gba, build di build-mod/
   `make PROFILE=mod LANG=id`. `gfx_rules.mk` dan `gen-mod-asm` menerima
   `--lang`; `charmap.txt` tetap dipakai bersama. Source EN tetap kanonik
   sehingga profil `match` tetap hijau.
+  Tracker kerja: `docs/decomp/TERJEMAHAN-ID.md`.
 Permukaan teks EN lain yang masih `.incbin` (T1–T3) dan aturan
 pengerjaannya per permukaan tercatat di `docs/decomp/EKSTRAKSI-TEKS-EN.md`.
 

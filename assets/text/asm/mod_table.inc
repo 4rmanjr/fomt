@@ -1,15 +1,15 @@
 	@ Dihasilkan `script_str.py gen-mod-asm` — jangan sunting tangan.
 	@ PROFIL=mod: entri script relokasi menunjuk gScriptReloc<idx>.
 		.word 0
-		.word gScript0001
+		.word gScriptReloc0001
 		.word gScriptReloc0002
 		.word gScriptReloc0003
 		.word gScript0004
-		.word gScript0005
-		.word gScript0006
-		.word gScript0007
-		.word gScript0008
-		.word gScript0009
+		.word gScriptReloc0005
+		.word gScriptReloc0006
+		.word gScriptReloc0007
+		.word gScriptReloc0008
+		.word gScriptReloc0009
 		.word gScript0010
 		.word gScript0011
 		.word gScript0012
