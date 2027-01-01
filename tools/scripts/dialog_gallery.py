@@ -23,7 +23,7 @@ def render(s):
     for page in re.split(r'\\[pf]', s):
         lines = []
         for line in page.split('\\n'):
-            line = html.escape(line)
+            line = html.escape(line, quote=False)
             line = re.sub(r'\\xFF%', '<span class="ph">%s</span>&thinsp;', line)
             line = re.sub(r'\\xFF&amp;', '<span class="ph">%s</span>&thinsp;', line)
             line = re.sub(r'\\xFF&', '<span class="ph">%s</span>&thinsp;', line)
@@ -33,6 +33,7 @@ def render(s):
             line = re.sub(r'\\xFF\)', '<span class="ph">kota</span>&thinsp;', line)
             line = re.sub(r'\\xFF\$', '<span class="ph">peternakan</span>&thinsp;', line)
             line = re.sub(r'\\xFF\x22', '<span class="ph">hewan</span>&thinsp;', line)
+            line = re.sub(r'\\xFF.', '<span class="ph">?</span>&thinsp;', line)
             line = re.sub(r'\\x[0-9A-Fa-f]{2}', '', line)
             lines.append(line)
         pages.append('<pre class="dlg">' + '\n'.join(lines) + '</pre>')

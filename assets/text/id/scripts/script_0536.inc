@@ -30,7 +30,7 @@ gText_0536_0012::
 gText_0536_0013::
 	.string "\xFF%:\xFF& pagi\p"
 gText_0536_0014::
-	.string "\xFF%:0\xFF& PM\p"
+	.string "\xFF%:0\xFF& sore\p"
 gText_0536_0015::
-	.string "\xFF%:\xFF& PM\p"
+	.string "\xFF%:\xFF& sore\p"
 @ pad hex: 00
