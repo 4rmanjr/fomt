@@ -18,5 +18,5 @@ gText_0589_0006::
 gText_0589_0007::
 	.string "Aku akan memberimu \nhadiah, jadi kosongkan \ntanganmu, oke?\p"
 gText_0589_0008::
-	.string "Hah? Suami\nmacam apa yang menganggap hari jadi\nsama dengan ulang tahunnya sendiri!?\p"
+	.string "Hah? Suami seperti apa\nyang mengira ulang tahunnya \p\nsama dengan hari jadi!?\p"
 @ pad hex: 00

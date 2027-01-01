@@ -3,5 +3,5 @@
 gText_0940_0000::
 	.string "Dan menurutku Mary belum \ntertarik pada laki-laki! \p"
 gText_0940_0001::
-	.string "Tapi aku senang dia melakukannya.\nLagipula itu menyehatkan! \p"
+	.string "Tapi aku senang dia begitu.\nItu memang sehat! \p"
 @ pad hex: 0000

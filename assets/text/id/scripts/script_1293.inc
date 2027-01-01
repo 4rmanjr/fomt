@@ -27,7 +27,7 @@ gText_1293_0011::
 gText_1293_0012::
 	.string "Hari ini Festival\nLabu. \p\fAku membuat banyak camilan\nuntuk \xFF* dan \nkamu. Makanlah!\p"
 gText_1293_0013::
-	.string "Hari ini Festival Labu. \p\fAku membuat banyak camilan\nuntuk kalian berdua! Ayo kita makan!\p"
+	.string "Hari ini Festival Labu. \p\fAku membuat banyak camilan\nuntuk kalian berdua! Makan!\p"
 gText_1293_0014::
 	.string "Hari ini Festival\nLabu.\p\fAku membuat kue pastel.\nMau sedikit?\p"
 gText_1293_0015::

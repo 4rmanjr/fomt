@@ -3,7 +3,7 @@
 gText_1144_0000::
 	.string "Jangan terlalu kesal.\nSelalu ada tahun depan!\p"
 gText_1144_0001::
-	.string "Kerja bagus! Kamu pasti sudah\nbanyak berlatih! Aku menantikan\nbertemu kamu tahun depan juga! \p"
+	.string "Kerja bagus! Kamu pasti\nbanyak berlatih! Aku tak\nsabar ketemu tahun depan \p\njuga! \p"
 gText_1144_0002::
-	.string "Turnamen ini selalu\nmenyenangkan untuk ditonton. Ayo datang\ntahun depan juga! \p"
+	.string "Turnamen ini selalu seru\nditonton. Datang lagi\ntahun depan juga! \p"
 @ pad hex: 0000

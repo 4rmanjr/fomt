@@ -5,11 +5,11 @@ gText_0796_0000::
 gText_0796_0001::
 	.string "Selamat datang kembali, Kai. \nSaat Kai datang, kita tahu \nmusim panas telah resmi \p\n dimulai!\p"
 gText_0796_0002::
-	.string "Pondok Pantai akan\nbuka mulai lusa, jadi datanglah.\p"
+	.string "Pondok Pantai buka\nmulai lusa, jadi mampirlah.\p"
 gText_0796_0003::
 	.string "Hebat!\p"
 gText_0796_0004::
 	.string "Sampai jumpa. \p"
 gText_0796_0005::
-	.string "Aku rasa kamu tidak berada di sini\nmusim panas lalu. \p\fNamanya Kai. \p\fTahukah pondok kecil di \npantai itu? Aku yang mengelolanya selama\nmusim panas. \p\fDatanglah berkunjung suatu saat nanti. \p\fSampai jumpa. \p"
+	.string "Aku rasa tahun lalu kamu\ntak ada di sini. \p\fNamaku Kai. \p\fTahu pondok kecil di pantai?\nAku mengelolanya setiap\nmusim panas. \p\fMampirlah kapan-kapan. \p\fSampai jumpa. \p"
 @ pad hex: 0000

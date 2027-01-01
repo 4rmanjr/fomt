@@ -3,5 +3,5 @@
 gText_1094_0000::
 	.string "Aku hanya suka \nmelihat \nKuda semua orang. \p"
 gText_1094_0001::
-	.string "Sepertinya ini akan segera dimulai. Semoga beruntung! \p"
+	.string "Kayaknya mau mulai. Semoga\nberuntung! \p"
 @ pad hex: 00
