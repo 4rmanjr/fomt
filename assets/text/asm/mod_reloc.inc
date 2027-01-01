@@ -1587,9 +1587,6 @@ gScriptReloc0744:
 	.global gScriptReloc0745
 gScriptReloc0745:
 	.incbin "build-mod/assets/script_0745.bin"
-	.global gScriptReloc0746
-gScriptReloc0746:
-	.incbin "build-mod/assets/script_0746.bin"
 	.global gScriptReloc0747
 gScriptReloc0747:
 	.incbin "build-mod/assets/script_0747.bin"
@@ -2049,9 +2046,6 @@ gScriptReloc0919:
 	.global gScriptReloc0920
 gScriptReloc0920:
 	.incbin "build-mod/assets/script_0920.bin"
-	.global gScriptReloc0921
-gScriptReloc0921:
-	.incbin "build-mod/assets/script_0921.bin"
 	.global gScriptReloc0922
 gScriptReloc0922:
 	.incbin "build-mod/assets/script_0922.bin"

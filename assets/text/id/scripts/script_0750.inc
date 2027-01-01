@@ -4,7 +4,7 @@
 gText_0750_0000::
 	.string "Nenek?...\p"
 gText_0750_0001::
-	.string "Apa sayang? \p"
+	.string "Ada apa, Sayang? \p"
 gText_0750_0002::
 	.string "Maukah kamu membacakanku sebuah cerita?\p"
 gText_0750_0003::
@@ -22,11 +22,11 @@ gText_0750_0008::
 gText_0750_0009::
 	.string "Tolong...??\p"
 gText_0750_0010::
-	.string "aku akan bermain."
+	.string "Aku akan bermain."
 gText_0750_0011::
 	.string "Aku terlalu sibuk!"
 gText_0750_0012::
-	.string "Itu bukan pemaksaan?\p"
+	.string "Tidak merepotkan, kan?\p"
 gText_0750_0013::
 	.string "Benarkah?! \nFantastis!\p"
 gText_0750_0014::
@@ -44,7 +44,7 @@ gText_0750_0019::
 gText_0750_0020::
 	.string "Datanglah kapan saja.\p"
 gText_0750_0021::
-	.string "Apaaaa.....\p"
+	.string "Waaa.....\p"
 gText_0750_0022::
 	.string "Jangan menangis sekarang. Ini bukan salah \n\xFF!\p"
 gText_0750_0023::

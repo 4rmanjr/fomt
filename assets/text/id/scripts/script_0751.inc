@@ -5,7 +5,7 @@ gText_0751_0000::
 gText_0751_0001::
 	.string "Hai, apa kabarmu? \p"
 gText_0751_0002::
-	.string "Bagaimana kehidupan bertani memperlakukan \nAnda? Beri tahu aku jika kamu \nmembutuhkan sesuatu. \p"
+	.string "Bagaimana kehidupan bertani\nmenurutmu? Beri tahu aku jika kamu \nmembutuhkan sesuatu. \p"
 gText_0751_0003::
 	.string "Aku akan mencoba membantu kamu \nsemampu aku. \p"
 gText_0751_0004::
@@ -29,13 +29,13 @@ gText_0751_0012::
 gText_0751_0013::
 	.string "Ya, aku melukis sebagai hobi. \p"
 gText_0751_0014::
-	.string "Aku kebetulan melihat\nlukisan kamu. \p\fMenurutku indah, \nMaukah kamu menjual \nme lukisan...?\p"
+	.string "Aku kebetulan melihat\nlukisan kamu. \p\fMenurutku indah, \nMaukah kamu menjual\nlukisanmu kepadaku...?\p"
 gText_0751_0015::
 	.string "Benarkah!? \nAku tidak percaya ini!\p"
 gText_0751_0016::
 	.string "Suamimu memiliki \nbakat hebat!\p"
 gText_0751_0017::
-	.string "Berapa\nKamu membayar...?\p"
+	.string "Berapa yang akan\nkamu bayar...?\p"
 gText_0751_0018::
 	.string "Coba lihat...Aku akan membayar \n10000G per lukisan!\p"
 gText_0751_0019::
@@ -55,7 +55,7 @@ gText_0751_0025::
 gText_0751_0026::
 	.string "Jeff...\p"
 gText_0751_0027::
-	.string "Aku tahu kamu tidak akan mengubah\npikiran kamu. Sangat disayangkan \n! \p\fAku pikir ini sangat bagus\npeluang bisnis.\p\fAku mengagumi tekad kamu,\nmeskipun begitu. \p"
+	.string "Aku tahu kamu tidak akan mengubah\npikiranmu. Sangat disayangkan \n! \p\fAku pikir ini sangat bagus\npeluang bisnis.\p\fAku mengagumi tekad kamu,\nmeskipun begitu. \p"
 gText_0751_0028::
 	.string "Aku bangga padamu, sayang. \p"
 gText_0751_0029::

@@ -746,7 +746,7 @@
 		.word gScriptReloc0743
 		.word gScriptReloc0744
 		.word gScriptReloc0745
-		.word gScriptReloc0746
+		.word gScript0746
 		.word gScriptReloc0747
 		.word gScriptReloc0748
 		.word gScriptReloc0749
@@ -921,7 +921,7 @@
 		.word gScriptReloc0918
 		.word gScriptReloc0919
 		.word gScriptReloc0920
-		.word gScriptReloc0921
+		.word gScript0921
 		.word gScriptReloc0922
 		.word gScriptReloc0923
 		.word gScriptReloc0924

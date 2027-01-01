@@ -21,11 +21,11 @@ gText_0756_0008::
 gText_0756_0009::
 	.string "Aku punya ide. Aku akan mencoba \nmeyakinkan Aja untuk datang\nkembali ke rumah.\p\fTerkadang hal-hal ini berhasil\nlebih baik jika bukan \norang tua yang berbicara. \p"
 gText_0756_0010::
-	.string "Itu ide yang bagus. \nAku pikir kita akan mengantarnya\nlebih jauh jika kita mencoba\p\nmeyakinkannya sendiri. \p"
+	.string "Itu ide yang bagus. \nAku justru khawatir kita akan\nmembuatnya makin menjauh jika kita mencoba\p\nmeyakinkannya sendiri. \p"
 gText_0756_0011::
-	.string "Terima kasih, Sasha dan Anna. \nAku senang bisa melepaskan ini dari \n dadaku. \p\nTeman memang \npenting ya. \p"
+	.string "Terima kasih, Sasha dan Anna. \nAku lega sudah menceritakannya. \p\nTeman memang \npenting ya. \p"
 gText_0756_0012::
-	.string "Jangan sebutkan itu!\nUntuk itulah kami ada di sini!\p"
+	.string "Sama-sama!\nUntuk itulah kami ada di sini!\p"
 gText_0756_0013::
 	.string "Ya. Kami senang membantu. \p"
 gText_0756_0014::
