@@ -8,7 +8,7 @@ gText_1006_0001::
 gText_1006_0002::
 	.string "Hadiah, untukku?\p\fYa ampun! Sungguh \nkejutan, menerima\nhadiah dari remaja putra\p\npada usia aku! Tee-hee...\p"
 gText_1006_0003::
-	.string "Aku sangat berterima kasih.\nDatanglah kapan saja, ya?\p"
+	.string "Aku sangat berterima kasih.\nDatanglah kapan saja,\nya?\p"
 gText_1006_0004::
 	.string "Terima kasih banyak!\nSungguh kejutan yang menyenangkan!\p"
 gText_1006_0005::

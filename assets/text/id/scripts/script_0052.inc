@@ -22,7 +22,7 @@ gText_0052_0008::
 gText_0052_0009::
 	.string "Ann, ke sini di samping\n\xFF!. \p"
 gText_0052_0010::
-	.string "Kenapa? Ada masalah?\p"
+	.string "Kenapa? Ada \nmasalah?\p"
 gText_0052_0011::
 	.string "Sini saja!...\p"
 gText_0052_0012::

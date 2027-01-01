@@ -18,7 +18,7 @@ gText_0035_0006::
 gText_0035_0007::
 	.string "Kamu tak bisa memikirkan\nnama yang bagus?\p\nIni untuk seumur hidup\nkita, tahu!\p"
 gText_0035_0008::
-	.string "Oke, mulai sekarang\n\xFF).  \p"
+	.string "Oke, \n\xFF) \nmulai sekarang, ya. \p"
 gText_0035_0009::
 	.string "\xFF)...\nAda sesuatu yang ingin\nkutanyakan...\p\nMeski sudah menikah, aku\ntetap ingin bantu ayahku\ndi toko. \p\nBoleh, kan?\p"
 gText_0035_0010::

@@ -38,7 +38,7 @@ gText_0350_0016::
 gText_0350_0017::
 	.string "Saat aku menggunakan Alat kamu\ndalam cuaca buruk, aku bertambah\nKelelahan lebih cepat, jadi \p\nhati-hati.\p"
 gText_0350_0018::
-	.string "Aku tidak bisa keluar saat\nTopan. Tidurlah lebih lama.\p"
+	.string "Aku tidak bisa keluar saat\nTopan. Tidurlah lebih\nlama.\p"
 gText_0350_0019::
 	.string "Angin di luar\npraktisnya kencang. Aku harap\nRumah bisa menahan ini.\p"
 gText_0350_0020::

@@ -25,7 +25,7 @@ gText_0764_0010::
 gText_0764_0011::
 	.string "Karen...Itu nama yang sangat \nindah!\p"
 gText_0764_0012::
-	.string "Terima kasih! \p\fCoba tunjukkan daganganmu!\p"
+	.string "Terima kasih! \p\fCoba tunjukkan\nbarang daganganmu!\p"
 gText_0764_0013::
 	.string "Ide bagus!\p"
 gText_0764_0014::

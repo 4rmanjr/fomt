@@ -19,7 +19,7 @@ gText_0795_0007::
 gText_0795_0008::
 	.string "Masuklah semuanya!\p"
 gText_0795_0009::
-	.string "Masih banyak yang datang!\p"
+	.string "Masih banyak yang\ndatang!\p"
 gText_0795_0010::
 	.string "Ha ha ha!! \nAku rasa kamu juga mengundang \nbanyak yang cocok!\p"
 gText_0795_0011::

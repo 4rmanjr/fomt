@@ -8,7 +8,7 @@ gText_0039_0001::
 gText_0039_0002::
 	.string "Kalian berdua berhenti!\nTolong jangan bertengkar\nsoal ayahmu! \p"
 gText_0039_0003::
-	.string "\xFF!, kamu \ndatang tepat waktu. \p"
+	.string "\xFF!, kamu \ndatang tepat \nwaktu. \p"
 gText_0039_0004::
 	.string "Popuri dan Rick bertengkar\nsoal ayah mereka, tahu. \p\fMereka tak mau dengar\npadaku...\p\fMaukah kamu menasehati\nmereka untukku?\p"
 gText_0039_0005::

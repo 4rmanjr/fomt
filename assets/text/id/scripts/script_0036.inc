@@ -12,7 +12,7 @@ gText_0036_0003::
 gText_0036_0004::
 	.string "Sepertinya aku belum\npernah melihatmu? \p\nNamaku Popuri. \nSenang bertemu.\p"
 gText_0036_0005::
-	.string "Ah, kamu orang baru di\nladang itu, kan?\p\fNamamu \xFF!? Senang bertemu! \p"
+	.string "Ah, kamu orang baru\ndi peternakan itu, kan?\p\fNamamu \xFF!, ya?\nSenang berkenalan! \p"
 gText_0036_0006::
 	.string "Aduh. Aku biarkan \nayamnya lepas lagi!\p"
 gText_0036_0007::

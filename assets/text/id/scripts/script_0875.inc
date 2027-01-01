@@ -3,7 +3,7 @@
 gText_0875_0000::
 	.string "Kamu bodoh sekali!...\p"
 gText_0875_0001::
-	.string "Tak perlu diungkit lagi, lho. \p"
+	.string "Tak perlu diungkit\nlagi, lho. \p"
 gText_0875_0002::
 	.string "Terluka saat\nmelindungiku dari \nanjing liar itu...Bodoh!\p"
 gText_0875_0003::

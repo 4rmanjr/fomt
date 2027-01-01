@@ -8,7 +8,7 @@ gText_0717_0001::
 gText_0717_0002::
 	.string "Maaf, aku tidak bisa."
 gText_0717_0003::
-	.string "Kamu tidak bisa bekerja sambil\nmembawa sesuatu, kan!\p"
+	.string "Kamu tidak bisa bekerja\nsambil membawa sesuatu,\nlho!\p"
 gText_0717_0004::
 	.string "Bekerjalah dengan baik, ya!\p"
 gText_0717_0005::

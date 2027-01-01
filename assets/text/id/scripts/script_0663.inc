@@ -21,6 +21,6 @@ gText_0663_0008::
 gText_0663_0009::
 	.string "Hidup sungguh ajaib...\nSenang bertemu denganmu, anakku...\p\fKita harus memikirkan sebuah nama!\nApakah kamu punya ide?\p"
 gText_0663_0010::
-	.string "\xFF*......\nMenurutku itu cocok untuknya!\p"
+	.string "\xFF*......\nMenurutku itu sangat\ncocok untuknya!\p"
 gText_0663_0011::
 	.string "Sekarang aku seorang ayah!\nAku mencintaimu, \xFF*.\p"

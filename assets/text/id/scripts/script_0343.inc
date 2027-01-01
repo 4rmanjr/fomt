@@ -87,7 +87,7 @@ gText_0343_0041::
 gText_0343_0042::
 	.string "Tidurlah lebih awal, \nagar kamu segar \nbesok. \p"
 gText_0343_0043::
-	.string "Cepat tidur!\p"
+	.string "Cepat tidur\nsekarang!\p"
 gText_0343_0044::
 	.string "Selamat malam, \xFF). \p"
 gText_0343_0045::

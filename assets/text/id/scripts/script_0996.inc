@@ -14,7 +14,7 @@ gText_0996_0004::
 gText_0996_0005::
 	.string "Terima kasih!\p"
 gText_0996_0006::
-	.string "Apa sebenarnya ini...?\p"
+	.string "Apa sebenarnya\nini...?\p"
 gText_0996_0007::
 	.string "Jika kamu tidak menyukaiku, \nkamu bisa keluar dan\nmengatakan demikian, kamu tahu!\p"
 gText_0996_0008::

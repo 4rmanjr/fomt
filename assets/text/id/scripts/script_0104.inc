@@ -10,6 +10,6 @@ gText_0104_0002::
 gText_0104_0003::
 	.string "Baiklah, ayo berangkat!\p"
 gText_0104_0004::
-	.string "Beri tahu aku kalau kamu mau\nmemulai Turnamen Frisbee.\p"
+	.string "Beri tahu aku kalau mau\nmemulai Turnamen\nFrisbee.\p"
 gText_0104_0005::
 	.string "Konter\p"

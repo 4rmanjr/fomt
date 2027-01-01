@@ -14,5 +14,5 @@ gText_0812_0004::
 gText_0812_0005::
 	.string "Tentu saja, kamu harus \nmencari bunganya\nsendiri. \p"
 gText_0812_0006::
-	.string "Baik bagi jiwa kamu untuk\ndikelilingi kecantikan!\p"
+	.string "Baik bagi jiwamu untuk\ndikelilingi\nkecantikan!\p"
 @ pad hex: 000000

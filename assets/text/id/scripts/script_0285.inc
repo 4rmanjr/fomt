@@ -90,5 +90,5 @@ gText_0285_0042::
 gText_0285_0043::
 	.string "Sepertinya emasmu tidak\ncukup. Kalau aku jadi kamu,\naku akan menundanya.\p"
 gText_0285_0044::
-	.string "Telepon saja aku kalau kamu\njadi menginginkannya.\p"
+	.string "Telepon saja aku\nkalau kamu jadi\nmenginginkannya.\p"
 @ pad hex: 00

@@ -3,5 +3,5 @@
 gText_0466_0000::
 	.string "Konter\p"
 gText_0466_0001::
-	.string "Oh...halo.\nAda yang bisa kubantu?\p"
+	.string "Oh...halo.\nAda yang bisa kubantu\nuntukmu?\p"
 @ pad hex: 0000
