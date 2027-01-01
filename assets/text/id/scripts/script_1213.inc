@@ -4,13 +4,13 @@
 gText_1213_0000::
 	.string "Aku menantikan \nmendengar kamu bermain Ocarina.\p\fApakah kamu sudah siap?\p"
 gText_1213_0001::
-	.string "aku siap."
+	.string "Aku siap."
 gText_1213_0002::
 	.string "Tunggu sebentar."
 gText_1213_0003::
-	.string "Oke... \nSemuanya, kita berangkat! \p"
+	.string "Oke... \nSemuanya, kita mulai! \p"
 gText_1213_0004::
-	.string "Ada apa? Jika kamu\n bersiap-siap, cukup \nberi tahu aku. \p"
+	.string "Ada apa? Kalau kamu sudah siap,\ncukup beri tahu aku. \p"
 gText_1213_0005::
 	.string "Kamu tidak bisa memainkan Ocarina\njika kamu memegang sesuatu.\nTolong letakkan itu terlebih dahulu. \p"
 gText_1213_0006::
