@@ -300,7 +300,7 @@ gText_1014_0147::
 gText_1014_0148::
 	.string "Ibu selalu membeli \nterlalu banyak di\nSupermarket!\p"
 gText_1014_0149::
-	.string "Aku tidak menyangka akan\nmenemukan kamu di sini, \xFF!.\p\fApakah kamu juga\nmencari tanaman?\p"
+	.string "Aku tidak menyangka akan\nmenemukanmu, \xFF!.\p\fApakah kamu juga\nmencari tanaman?\p"
 gText_1014_0150::
 	.string "Papa menyeret kami ke gunung\nbahkan di Musim Dingin!\p\fDia mengizinkan kami tinggal\ndi rumah jika turun salju.\p"
 gText_1014_0151::

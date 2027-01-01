@@ -192,13 +192,13 @@ gText_1031_0093::
 gText_1031_0094::
 	.string "Berani"
 gText_1031_0095::
-	.string "Kasih sayang Dewi Panen\xFF%"
+	.string "Kasih sayang Dewi\xFF%"
 gText_1031_0096::
 	.string "Kasih sayang Staid\xFF%"
 gText_1031_0097::
 	.string "Kasih sayang Nappy\xFF%"
 gText_1031_0098::
-	.string "Kasih sayang yang berani\xFF%"
+	.string "Kasih sayang berani\xFF%"
 gText_1031_0099::
 	.string "10/11"
 gText_1031_0100::

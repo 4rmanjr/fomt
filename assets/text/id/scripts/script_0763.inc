@@ -42,7 +42,7 @@ gText_0763_0018::
 gText_0763_0019::
 	.string "Ohh....Kepalaku sakit...\nTolong jangan berteriak...\p"
 gText_0763_0020::
-	.string "Aku mendengar dari \xFF! bahwa\nkamu mengikuti pertandingan\nminum dengan Karen!\p"
+	.string "Kudengar dari \xFF! bahwa\nkamu mengikuti pertandingan\nminum dengan Karen!\p"
 gText_0763_0021::
 	.string "Oh... benar! Apa yang\nterjadi? Apakah aku menang?\p"
 gText_0763_0022::

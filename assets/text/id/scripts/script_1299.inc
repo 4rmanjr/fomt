@@ -25,7 +25,7 @@ gText_1299_0010::
 gText_1299_0011::
 	.string "Sialan! Ranselnya penuh!\nAku harap aku ingat untuk\nmemberikannya kepadanya nanti.\p"
 gText_1299_0012::
-	.string "Aku ingin tahu apakah \xFF)\nbahkan tahu bahwa hari ini\nadalah Festival Syukur\pMusim\nDingin?\p\fAku akan memasukkan ini\nke dalam ranselnya!...\p"
+	.string "Aku penasaran, \xFF)\nbahkan tahu bahwa hari ini\nadalah Festival Syukur\pMusim\nDingin?\p\fAku akan memasukkan ini\nke dalam ranselnya!...\p"
 gText_1299_0013::
 	.string "Apa...? Dia tertidur? \p"
 gText_1299_0014::

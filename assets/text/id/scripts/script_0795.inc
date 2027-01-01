@@ -23,7 +23,7 @@ gText_0795_0009::
 gText_0795_0010::
 	.string "Ha ha ha!! \nAku rasa kamu juga mengundang \nbanyak yang cocok!\p"
 gText_0795_0011::
-	.string "Aku tak bisa masak untuk\nbanyak orang sendiri, \xFF!.\p\fMau bantu?\p"
+	.string "Aku tak bisa masak untuk\nbanyak orang, \xFF!.\p\fMau bantu?\p"
 gText_0795_0012::
 	.string "Wah, capek!\p\fSenang kamu mengundang\nmereka untukku, tapi\nmemasak untuk semua \p\nitu berat juga!\p"
 gText_0795_0013::
@@ -31,7 +31,7 @@ gText_0795_0013::
 gText_0795_0014::
 	.string "Mungkin sedikit pelanggan\nitu hal baik,\nternyata!\p"
 gText_0795_0015::
-	.string "Terima kasih banyak atas\nbantuanmu hari ini, \xFF!. \p"
+	.string "Terima kasih banyak atas\nbantuanmu, \xFF!. \p"
 gText_0795_0016::
 	.string "Aku juga capek!\nWaktunya pulang dan tidur. \p"
 @ pad hex: 00

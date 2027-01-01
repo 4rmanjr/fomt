@@ -40,7 +40,7 @@ gText_0994_0017::
 gText_0994_0018::
 	.string "Jika kamu datang untuk membeli\nPakan Ayam , aku sarankan kamu\nmembuatnya sendiri.\p\fAda Penggilingan di peternakan\nkamu, bukan? Kamu bisa membuat\nUmpan di dalamnya.\p"
 gText_0994_0019::
-	.string "Bagaimana \xFF*? Aku yakin\ndia sudah berkembang pesat\nsekarang!\p"
+	.string "Bagaimana \xFF*? Kuyakin\ndia sudah berkembang pesat\nsekarang!\p"
 gText_0994_0020::
 	.string "Sasha bilang aku terlihat\nsangat muda untuk usiaku dan\ntidak terlihat seperti nenek.\p"
 gText_0994_0021::
@@ -60,5 +60,5 @@ gText_0994_0027::
 gText_0994_0028::
 	.string "Seru juga melakukan\nsesuatu yang menyenangkan\nuntuk variasi...\p"
 gText_0994_0029::
-	.string "Jika aku terlahir kembali, aku\nberharap Aku menjadi seseorang\nyang sehat sepertimu, \xFF!!\p"
+	.string "Jika aku terlahir kembali, aku\nberharap Aku menjadi seseorang\nsehat sepertimu, \xFF!!\p"
 @ pad hex: 00

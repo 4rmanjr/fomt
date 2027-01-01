@@ -66,7 +66,7 @@ gText_1000_0030::
 gText_1000_0031::
 	.string "...Aku lelah\nbekerja, kawan...\p"
 gText_1000_0032::
-	.string "Aku percaya padamu, \xFF!.\p"
+	.string "Aku percaya, \xFF!.\p"
 gText_1000_0033::
 	.string "Kamu baik sekali, \xFF!.\p"
 gText_1000_0034::

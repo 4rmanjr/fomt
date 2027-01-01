@@ -22,7 +22,7 @@ gText_0614_0008::
 gText_0614_0009::
 	.string "Kamu yakin tak kerja\nterlalu keras?\p\fKuharap kamu\ntak stres...\p\fTentu ini ultah \xFF* \n!\p"
 gText_0614_0010::
-	.string "Tentu saja kamu akan\nmengingat ulang tahun \xFF*\n!\p"
+	.string "Tentu saja kamu akan\ningat ultah \xFF*\n!\p"
 gText_0614_0011::
 	.string "Setahun cepat sekali...\nKira-kira setahun lagi\n dia jadi apa ya!...\p"
 gText_0614_0012::

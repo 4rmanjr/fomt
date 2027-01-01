@@ -3,5 +3,5 @@
 gText_1260_0000::
 	.string "Aku merengek pada kakek\nsupaya boleh ikut hari ini! \nSekarang, bertaruh siapa ya...\p"
 gText_1260_0001::
-	.string "Kamu sedang balapan, \xFF!?\nHebat! Aku bertaruh padamu,\nkalau begitu! \p"
+	.string "Kamu balapan, \xFF!?\nHebat! Aku bertaruh padamu,\nkalau begitu! \p"
 @ pad hex: 0000

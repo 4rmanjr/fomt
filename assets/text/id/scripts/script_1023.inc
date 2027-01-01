@@ -32,7 +32,7 @@ gText_1023_0013::
 gText_1023_0014::
 	.string "Aku hampir selesai hari ini!\nTidak ada yang lebih baik\ndaripada hari yang lancar\p\nsegera!\p"
 gText_1023_0015::
-	.string "Kamu juga sampai di rumah\nsekarang, \xFF!. Anjing liar\nkeluar pada malam hari.\p"
+	.string "Kamu juga sampai di rumah\nkini, \xFF!. Anjing liar\nkeluar pada malam hari.\p"
 gText_1023_0016::
 	.string "Hari ini hujan, tapi aku \ntidak mengubah patroli aku \nuntuk cuaca!\p"
 gText_1023_0017::
@@ -60,5 +60,5 @@ gText_1023_0027::
 gText_1023_0028::
 	.string "Ada masalah di mana pun!?\nHa! Tentu tak ada!\p"
 gText_1023_0029::
-	.string "Sebaiknya pulang,ret>\xFF!.\nAnjing liar keluar malam. \p"
+	.string "Pulang,ret>\xFF!.\nAnjing liar keluar malam. \p"
 @ pad hex: 000000

@@ -48,7 +48,7 @@ gText_0997_0021::
 gText_0997_0022::
 	.string "Aku ingin tahu kapan Rod \nkembali...\nIni membuatku khawatir!\p"
 gText_0997_0023::
-	.string "Hei, \xFF!! Jangan bekerja\nterlalu keras sekarang!\p"
+	.string "Hei, \xFF!! Jangan kerja\nterlalu keras sekarang!\p"
 gText_0997_0024::
 	.string "Bagaimana kabar\nkirimanmu?\nAku mengandalkanmu sekarang!\p"
 gText_0997_0025::

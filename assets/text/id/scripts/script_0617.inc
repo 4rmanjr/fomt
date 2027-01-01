@@ -22,7 +22,7 @@ gText_0617_0008::
 gText_0617_0009::
 	.string "Aku tersanjung kamu \nmemikirkanku, tapi ini \p\nulang tahun putramu, \nbukan ulang tahunku, konyol!\p"
 gText_0617_0010::
-	.string "Tentu kamu ingat ultah \xFF*!\nSiapa yang lupa ultah\nanaknya sendiri\p\n!\p"
+	.string "Kamu ingat ultah \xFF*!\nSiapa yang lupa ultah\nanaknya sendiri\p\n!\p"
 gText_0617_0011::
 	.string "Aku senang melihatnya \ntumbuh, bukan?\p"
 gText_0617_0012::

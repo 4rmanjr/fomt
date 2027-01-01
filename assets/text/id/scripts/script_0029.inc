@@ -70,7 +70,7 @@ gText_0029_0032::
 gText_0029_0033::
 	.string "Dia sudah sadar! \p"
 gText_0029_0034::
-	.string "Kamu baik-baik saja, \xFF!?\nKamu pingsan di rumah\nKaren. Istirahat di sini. \p"
+	.string "Kamu baik-baik, \xFF!?\nKamu pingsan di rumah\nKaren. Istirahat di sini. \p"
 gText_0029_0035::
 	.string "Mungkin kamu tak sadar\nsedang sakit, dan tiba-tiba\nkambuh. \p"
 gText_0029_0036::

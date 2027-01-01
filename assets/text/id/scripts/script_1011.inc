@@ -14,7 +14,7 @@ gText_1011_0004::
 gText_1011_0005::
 	.string "...Terima kasih!\p\fIni adalah ulang tahun\nterbaik yang pernah ada!...\p"
 gText_1011_0006::
-	.string "Kamu benar-benar pria yang\nhebat, \xFF). Aku cinta kamu!\p"
+	.string "Kamu benar-benar pria yang\nhebat, \xFF). Aku sayang!\p"
 gText_1011_0007::
 	.string "Ya! Bolehkah aku mengambil\nsesuatu yang begitu bagus...?\p"
 gText_1011_0008::

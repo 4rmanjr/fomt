@@ -122,9 +122,9 @@ gText_1008_0058::
 gText_1008_0059::
 	.string "Aku tidak bisa mengalihkan \nmataku dari bayi itu selama \ndetik! \p\f\xFF* hanya \nsuka mendapat masalah!\p"
 gText_1008_0060::
-	.string "Aku tidak percaya betapa\ncepatnya \xFF* tumbuh dewasa!\p\fSepertinya baru kemarin\ndia masih bayi!\p"
+	.string "Aku tidak percaya betapa\ncepat \xFF* besar!\p\fSepertinya baru kemarin\ndia masih bayi!\p"
 gText_1008_0061::
-	.string "Sepertinya aku akhirnya dapat\npemahaman jadi ibu...\p\fAku sangat dicintai \xFF* \n!...\p"
+	.string "Sepertinya aku akhirnya dapat\npemahaman jadi ibu...\p\fDicintai \xFF* \n!...\p"
 gText_1008_0062::
 	.string "Maaf, tapi aku sedang tidak\nbersemangat untuk bicara\nsaat ini...\p"
 gText_1008_0063::
@@ -166,9 +166,9 @@ gText_1008_0080::
 gText_1008_0081::
 	.string "Terima kasih sudah\nmengkhawatirkan aku, tapi\nsebenarnya kamu tidak harus!\p"
 gText_1008_0082::
-	.string "Ah, selamat datang, \xFF)!\p"
+	.string "Selamat datang, \xFF)!\p"
 gText_1008_0083::
-	.string "Bagaimana \xFF*? Saat kamu\nsampai di rumah, beritahu dia\nbahwa aku akan segera pulang.\p"
+	.string "Bagaimana \xFF*? Kamu\nsampai di rumah, beritahu dia\nbahwa aku akan segera pulang.\p"
 gText_1008_0084::
 	.string "Aku hanya tidak ingin \nbicara sekarang.\p"
 gText_1008_0085::
@@ -206,7 +206,7 @@ gText_1008_0100::
 gText_1008_0101::
 	.string "Bagaimana kabarmu\nhari ini, \xFF!?\p"
 gText_1008_0102::
-	.string "Keberhasilan kamu dalam\nmenjalankan pertanian\nsungguh mengesankan, \xFF!.\p"
+	.string "Keberhasilan kamu dalam\nmenjalankan pertanian\nmengesankan, \xFF!.\p"
 gText_1008_0103::
 	.string "Ah, \xFF!.\nApa yang kamu butuhkan?\p"
 gText_1008_0104::
@@ -286,7 +286,7 @@ gText_1008_0140::
 gText_1008_0141::
 	.string "Halo, \xFF!. \p"
 gText_1008_0142::
-	.string "Jika kamu tidak pulang\nsekarang, kamu akan\nmenyesalinya besok, \xFF!!\p"
+	.string "Jika kamu tidak pulang\nsekarang, kamu akan\nmenyesal nanti, \xFF!!\p"
 gText_1008_0143::
 	.string "Berhati-hatilah sekarang, \n\xFF!.\p"
 @ pad hex: 0000

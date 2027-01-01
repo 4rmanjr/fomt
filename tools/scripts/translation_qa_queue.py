@@ -22,7 +22,7 @@ VIS = re.compile(r'(\\xFF\\x22|\\xFF[%&#)]?|\\x[0-9A-Fa-f]{2})')
 
 
 def _wide(part):
-    part = re.sub(r"\\xFF[%!*#)]", "XXXXX", part)
+    part = re.sub(r"\\xFF[%!*#)]", "XXXXXXXXXX", part)
     return len(VIS.sub("", part))
 
 

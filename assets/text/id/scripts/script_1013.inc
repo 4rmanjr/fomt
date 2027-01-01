@@ -50,7 +50,7 @@ gText_1013_0022::
 gText_1013_0023::
 	.string "Hai, \xFF!. \nBagaimana \xFF*?\p"
 gText_1013_0024::
-	.string "Aku tidak sabar untuk membawa\n\xFF* hiking! Apakah menurut\nkamu dia akan menyukainya?\p"
+	.string "Aku tidak sabar untuk membawa\n\xFF* hiking! Menurut\nkamu dia akan menyukainya?\p"
 gText_1013_0025::
 	.string "Bukit Ibu rumah bagi banyak\nspesies flora yang berbeda.\p\fItulah mengapa kami datang ke\nkota ini sejak awal!\p"
 gText_1013_0026::

@@ -116,7 +116,7 @@ gText_0993_0055::
 gText_0993_0056::
 	.string "Aku akan lakukan apa saja\n\xFF*....Jangan\nKamu setuju, \xFF)?\p"
 gText_0993_0057::
-	.string "\xFF* sudah bisa berjalan!\nDia sangat maju untuk\nseusianya, bukan begitu?\p"
+	.string "\xFF* bisa berjalan!\nDia sangat maju untuk\nseusianya, bukan begitu?\p"
 gText_0993_0058::
 	.string "Ketika dia bertambah dewasa,\ndia akan ambil alih pertanian.\p\fBukankah itu luar biasa?\p"
 gText_0993_0059::
@@ -200,7 +200,7 @@ gText_0993_0097::
 gText_0993_0098::
 	.string "Aku hanya bisa datang di\nMusim panas, jadi aku rindu \norang-orang di sini!\p"
 gText_0993_0099::
-	.string "Kamu terlihat \nsibuk seperti biasa, \xFF!.\p"
+	.string "Kamu terlihat \nsibuk biasa, \xFF!.\p"
 gText_0993_0100::
 	.string "Sepertinya selalu \nMusim panas tinggal dengan\nKai. Aku kelihatan cokelat?\p"
 gText_0993_0101::
@@ -232,7 +232,7 @@ gText_0993_0113::
 gText_0993_0114::
 	.string "Apa yang kamu lakukan disini?\nKamu sudah menikah sekarang.\p\fMengapa kamu tidak kembali \npulang ke istrimu yang cantik?\p"
 gText_0993_0115::
-	.string "Bagaimana kehidupan pertanian\nmemperlakukan kamu, \xFF!?\p"
+	.string "Bagaimana kehidupan pertanian\nmemperlakukanmu, \xFF!?\p"
 gText_0993_0116::
 	.string "Kamu memperlakukan istrimu\ndengan sangat baik! aku iri...\p"
 gText_0993_0117::

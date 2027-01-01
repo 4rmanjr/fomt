@@ -74,7 +74,7 @@ gText_1020_0034::
 gText_1020_0035::
 	.string "Aku bekerja keras setiap \nhari, lho! \p\fPria tak bisa disalahkan bila \nminum sedikit...!\p"
 gText_1020_0036::
-	.string "Kerjaku jauh lebih mudah, \nsekarang Cliff membantu.\p\fTerima kasih banyak, \xFF!.\p"
+	.string "Kerjaku jauh lebih mudah, \nsekarang Cliff membantu.\p\fMakasih banyak, \xFF!.\p"
 gText_1020_0037::
 	.string "Cliff juga berterima kasih, \n. Jika dia tidak memiliki\npekerjaan ini, dia harus \p\nmeninggalkan kota!\p"
 gText_1020_0038::

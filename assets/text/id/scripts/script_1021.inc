@@ -64,7 +64,7 @@ gText_1021_0029::
 gText_1021_0030::
 	.string "Percayakah kamu dengan waktu?!\nHari sepertinya berlalu \nbegitu cepat! Aku tak buang\nwaktu buat bicara dengan Duke!\p"
 gText_1021_0031::
-	.string "Kamu bangun pagi, \xFF!. Aku\nkira kamu tak bisa tidur\nkalau kamu mengurus pertanian\nsendirian! Apa? Katamu kamu\nkadang melakukannya?! Ya,\nsekali dalam sementara kamu\nperlu istirahat! Jangan\nterlalu keras pada diri\nsendiri - itulah yang Aku\nselalu katakan!\p"
+	.string "Kamu bangun pagi, \xFF!.\nkira kamu tak bisa tidur\nkalau kamu mengurus pertanian\nsendirian! Apa? Katamu kamu\nkadang melakukannya?! Ya,\nsekali dalam sementara kamu\nperlu istirahat! Jangan\nterlalu keras pada diri\nsendiri - itulah yang Aku\nselalu katakan!\p"
 gText_1021_0032::
 	.string "Hai, \xFF!. Apakah kamu\nmasih di sini? Kamu bekerja\nterlalu keras, hanya seperti\nElli, cucu Ellen. Dia tidak\nhanya bekerja untuk Dokter,\ntapi dia juga mencoba\nmembantu membesarkan Stu!\nSungguh gadis yang\nmalang!... Stu juga sering\nkesepian. Anak yang\nmalang!...Tidakkah kamu\nberpikir begitu, \xFF!?\p"
 gText_1021_0033::

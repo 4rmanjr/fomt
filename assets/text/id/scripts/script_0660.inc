@@ -23,5 +23,5 @@ gText_0660_0009::
 gText_0660_0010::
 	.string "\xFF*?\nItu nama yang\nbagus buatku!\p"
 gText_0660_0011::
-	.string "Sekarang aku sudah jadi\nayah! Aku sayang kamu, \xFF*.\p"
+	.string "Sekarang aku sudah jadi\nayah! Sayangku, \xFF*.\p"
 @ pad hex: 0000
