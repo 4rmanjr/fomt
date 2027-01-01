@@ -8,33 +8,33 @@ gText_1030_0001::
 gText_1030_0002::
 	.string "Aku menyukai ini sejak\naku adalah seorang pemuda\npencambuk- kakap sepertimu.\p"
 gText_1030_0003::
-	.string "Kamu tidak perlu mencoba\nmenjilatku, anak muda! Terima kasih...\p"
+	.string "Kamu tidak perlu mencoba\nmenjilatku, Nak! Makasih...\p"
 gText_1030_0004::
 	.string "Terima kasih. \nKamu anak yang bijaksana.\p"
 gText_1030_0005::
-	.string "Terima kasih, tapi aku benar-benar tidak \nmembutuhkan hal-hal seperti ini, \napalagi di usiaku yang sekarang. \p"
+	.string "Terima kasih, tapi aku tak \nbutuh hal seperti ini, \napalagi di usiaku sekarang. \p"
 gText_1030_0006::
 	.string "Apa maksudnya \nmemberiku sesuatu seperti \nini?\p"
 gText_1030_0007::
-	.string "Terima kasih telah menunjukkan ini\nkepada aku. Aku harap May tumbuh \nsehat dan bahagia seperti kamu.\p"
+	.string "Terima kasih sudah menunjukkan\nini padaku. Kuharap May tumbuh \nsehat dan bahagia sepertimu.\p"
 gText_1030_0008::
 	.string "Rubah bisa berbahaya, \n lho. Lebih baik \nlepaskan saja. \p"
 gText_1030_0009::
-	.string "Perhiasan yang sangat bagus. \nAku pikir aku akan memberikannya kepada May\nketika dia bertambah dewasa.\p"
+	.string "Perhiasan yang sangat bagus. \nAku pikir akan kuberikan ke May\nketika dia bertambah dewasa.\p"
 gText_1030_0010::
-	.string "Aku akan memberikan ini pada May saat \ndia bertambah besar. Terima kasih!\p"
+	.string "Akan kuberikan ini ke May saat \ndia besar nanti. Terima kasih!\p"
 gText_1030_0011::
 	.string "Ahh...Baunya harum sekali!\p"
 gText_1030_0012::
-	.string "Ingin belajar cara \nmembuat es krim?\p\fMay selalu memintaku\nmembuatkannya.\p\fYang kamu butuhkan hanyalah Gula, \nSusu, dan Telur, dan tentu saja \ntentu saja Pengocok dan \p\nPanci.\p\fMay suka saat aku mengiris \nNanas dan Apel dengan\npisauku dan menambahkannya ke \p\ndengan Madu. Aku sendiri suka \n dengan Anggur Liar. Kamu \nharus mencobanya.\p"
+	.string "Ingin belajar cara \nmembuat es krim?\p\fMay selalu memintaku\nmembuatkannya.\p\fKamu cuma butuh Gula, \nSusu, Telur, dan tentu saja \ntentu saja Pengocok dan \p\nPanci.\p\fMay suka saat aku mengiris \nNanas dan Apel dengan\npisauku dan menambahkannya ke \p\ndengan Madu. Aku sendiri suka \n dengan Anggur Liar. Kamu \nharus mencobanya.\p"
 gText_1030_0013::
-	.string "Bulu Biru, ya?\nSiapa gadis yang beruntung?\nJangan kehilangan keberanian sekarang!\p"
+	.string "Bulu Biru, ya?\nSiapa gadis yang beruntung?\nJangan kehilangan semangat!\p"
 gText_1030_0014::
 	.string "Pernah dengar tempat bernama\nLembah Lupakan-aku-jangan?\p\fAku dengar \xFF,\ndi sana ada \nyang bagus dengan kuda.\p"
 gText_1030_0015::
 	.string "Aku suka mengunjungi Rumah\nWalikota pada hari Senin.\p"
 gText_1030_0016::
-	.string "Hari ini adalah hari Pemandian Air Panasku.\nSyukurlah cuacanya cerah.\p"
+	.string "Aku ke pemandian air panas.\nSyukurlah cuacanya cerah.\p"
 gText_1030_0017::
 	.string "Aku selalu merasa lebih\nbaik setelah beberapa waktu\ndi Pemandian Air Panas!\p"
 gText_1030_0018::
@@ -42,21 +42,21 @@ gText_1030_0018::
 gText_1030_0019::
 	.string "Apa yang kamu lakukan di sini?\p"
 gText_1030_0020::
-	.string "Hanya aku dan May yang tinggal\ndi sini, jadi pasti membosankan\nuntuk orang sepertimu. \p"
+	.string "Hanya aku dan May yang tinggal\ndi sini, pasti bosan\nuntuk orang sepertimu. \p"
 gText_1030_0021::
-	.string "Aku memeriksa hewan setiap \ndan setiap pagi. \p\fJika kamu malas, kamu tidak akan pernah\ntahu apa yang mungkin terjadi!\p"
+	.string "Aku memeriksa hewan setiap \ndan setiap pagi. \p\fKalau malas, kamu tak akan pernah\ntahu apa yang mungkin terjadi!\p"
 gText_1030_0022::
-	.string "Anjing memang pintar, \n lho. Semakin sering kamu bermain\nmenangkap dengan seekor anjing, semakin baik \p\n. \p"
+	.string "Anjing memang pintar, \n lho. Makin sering kamu main\nmenangkap dengan anjing, makin baik \p\n. \p"
 gText_1030_0023::
 	.string "Apakah kamu ingat untuk \nMeletakkan Sapi dan Ayam kamu \ndi Gudang?\p"
 gText_1030_0024::
 	.string "Kamu akan masuk angin jika\nkamu tidak berhati-hati!\p"
 gText_1030_0025::
-	.string "Apakah kamu datang untuk bermain?\p"
+	.string "Kamu datang untuk main?\p"
 gText_1030_0026::
-	.string "Datanglah kapan pun kamu mau, sekarang!\p"
+	.string "Datang kapan pun kamu mau!\p"
 gText_1030_0027::
-	.string "Apakah pertanian kamu berjalan\ndengan baik? Pasti \n pekerjaan yang cukup berat untuk memulihkan tempat\p\n itu, tapi semoga berhasil!\p"
+	.string "Apakah pertanian kamu berjalan\ndengan baik? Pasti \n kerja cukup berat untuk pulihkan tempat\p\n itu, tapi semoga berhasil!\p"
 gText_1030_0028::
 	.string "Aku yakin kamu bisa melakukan\napa saja jika kamu bertekad!\p"
 gText_1030_0029::
@@ -72,9 +72,9 @@ gText_1030_0033::
 gText_1030_0034::
 	.string "May bilang airnya\nterlalu panas, jadi dia\nselalu menunggu di luar.\p"
 gText_1030_0035::
-	.string "Aku sangat menyukai Pemandian Air Panas!\nSenang rasanya memilikinya begitu \ndekat dengan rumah aku!\p"
+	.string "Aku sangat suka Pemandian Air Panas!\nSenang punya tempat ini \ndekat dengan rumah aku!\p"
 gText_1030_0036::
-	.string "Jika aku tidak memiliki \nMusim semi yang panas untuk membuatku terus maju....\nAku rasa aku tidak bisa mempertahankan \p\nup lagi!\p"
+	.string "Jika aku tidak memiliki \nMusim panas untuk terus maju....\nSepertinya aku tak bisa pertahankan \p\nup lagi!\p"
 gText_1030_0037::
 	.string "Anak jaman sekarang suka \nbegadang. Mungkin benci\ntidur. \p"
 gText_1030_0038::
