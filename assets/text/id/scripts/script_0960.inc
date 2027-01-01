@@ -1,6 +1,6 @@
 @ rom: (script 960) size 0x1CC sha256:809efcf8027b3b177431c6287a64e248d8c2224efbd5a753734ed93f4ce14f5f
 @ CODE hex: cc000000231521830000002300121b160000002300181800000023011b2400000023152180000000231521820000002300121b3a0000002300183c00000023011b8800000023152300210600000021130000002105000000211f000000237f212f0000002315212c0000002300212100000021200000002315230021050000002315218000000018ca00000023152300210600000021130000002105000000211f000000237f212f0000002315212c000000230121210000002120000000231523002105000000231521800000002000
 gText_0960_0000::
-	.string "Aku selalu jatuh cinta \ndengan Dokter...Tapi, aku\ntidak tahu bagaimana perasaannya\p\n terhadapku...! \p\fAku sangat bahagia sekarang...\p"
+	.string "Aku selalu mencintai\nDokter...Tapi, aku\ntidak tahu bagaimana perasaannya\p\n terhadapku...! \p\fAku sangat bahagia sekarang...\p"
 gText_0960_0001::
-	.string "Aku akan berkonsentrasi pada\nstudiku bersamanya. \p\fMungkin aku bahkan bisa menyembuhkan \nkaki nenek! \p"
+	.string "Aku akan berkonsentrasi pada\nstudiku bersamanya. \p\fMungkin aku bahkan bisa menyembuhkan \nkaki nenekku! \p"
