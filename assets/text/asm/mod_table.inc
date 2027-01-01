@@ -722,7 +722,7 @@
 		.word gScriptReloc0719
 		.word gScriptReloc0720
 		.word gScriptReloc0721
-		.word gScript0722
+		.word gScriptReloc0722
 		.word gScriptReloc0723
 		.word gScriptReloc0724
 		.word gScriptReloc0725

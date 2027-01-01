@@ -3,7 +3,7 @@
 gText_0718_0000::
 	.string "Kamu sudah minum \njus dan anggur kami\nlagi, bukan!?!\p"
 gText_0718_0001::
-	.string "Aku belum!\p"
+	.string "Aku tidak!\p"
 gText_0718_0002::
 	.string "Jangan berbohong padaku!\p\fBagaimana dengan botol-botol itu \ndi bawah tempat tidur!\p"
 gText_0718_0003::
@@ -15,11 +15,11 @@ gText_0718_0005::
 gText_0718_0006::
 	.string "Kamu tidak perlu memeriksaku\nterlalu sering, lho!\nTidak apa-apa untuk minum sedikit, \nbukan!?\p"
 gText_0718_0007::
-	.string "Kamulah yang bilang\nkamu akan berhenti minum\npenjualan kami!\p\fKamu harus menepati janjimu\n!\p\fLagi pula, Aja pergi karena\nkamu tidak bisa menepati janji\nmu!\p\fBagaimana jika Cliff pergi karena\nalasan yang sama? \p\fAku tidak akan pernah memaafkanmu!\p"
+	.string "Kamulah yang bilang\nkamu akan berhenti meminum\npersediaan kami!\p\fKamu harus menepati janjimu\n!\p\fLagi pula, Aja pergi karena\nkamu tidak bisa menepati janji\nmu!\p\fBagaimana jika Cliff pergi karena\nalasan yang sama? \p\fAku tidak akan pernah memaafkanmu!\p"
 gText_0718_0008::
 	.string "............\n\p"
 gText_0718_0009::
-	.string "Aku tidak pernah bilang aku ingin kamu \ntidak minum sama sekali, Duke. \p\fAku hanya ingin kamu mengurangi \nsedikit, itu saja. \p\fAku hanya karena aku khawatir \ntentangmu, itu saja...\p"
+	.string "Aku tidak pernah bilang aku ingin kamu \ntidak minum sama sekali, Duke. \p\fAku hanya ingin kamu mengurangi \nsedikit, itu saja. \p\fAku begini karena khawatir\npadamu, itu saja...\p"
 gText_0718_0010::
 	.string "...Oke.\p"
 gText_0718_0011::

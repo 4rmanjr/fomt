@@ -9,9 +9,9 @@ gText_0721_0002::
 gText_0721_0003::
 	.string "Bisakah aku minta Nasi Kepal \ndan Bubuk Kari? \p"
 gText_0721_0004::
-	.string "Hanya satu detik. \p"
+	.string "Tunggu sebentar. \p"
 gText_0721_0005::
-	.string "Kamu terlihat sangat tampan\nakhir-akhir ini, Jeff. Apakah kamu sudah\nberolahraga? \p"
+	.string "Kamu terlihat sangat tampan\nakhir-akhir ini, Jeff. Kamu berolahraga? \p"
 gText_0721_0006::
 	.string "Hah? \p"
 gText_0721_0007::
@@ -25,7 +25,7 @@ gText_0721_0010::
 gText_0721_0011::
 	.string "Benarkah? Kamu \nmanis, Jeff!\nAku harap Duke-ku \nmengambil pelajaran darimu! \p"
 gText_0721_0012::
-	.string "Aww...Sial...\p"
+	.string "Aww...Ah...\p"
 gText_0721_0013::
-	.string "Aku selalu memuji Jeff\nseperti itu, dan dia selalu \nmemberi aku kesepakatan. \nTidak pernah gagal!...\p"
+	.string "Aku selalu memuji Jeff\nseperti itu, dan dia selalu \nmemberi diskon. \nTidak pernah gagal!...\p"
 @ pad hex: 00

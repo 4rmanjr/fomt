@@ -2165,7 +2165,7 @@ gScript0721:
 	.incbin "baserom.gba", 0x3568E0, 0x6B4
 	.global gScript0722
 gScript0722:
-	.incbin "build-mod/assets/script_0722.bin"
+	.incbin "baserom.gba", 0x356F94, 0x9C
 	.global gScript0723
 gScript0723:
 	.incbin "baserom.gba", 0x357030, 0x90

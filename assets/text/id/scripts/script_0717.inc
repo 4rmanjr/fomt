@@ -8,19 +8,19 @@ gText_0717_0001::
 gText_0717_0002::
 	.string "Maaf, aku tidak bisa."
 gText_0717_0003::
-	.string "Kamu tidak dapat bekerja dengan \nsesuatu di tangan kamu, \nAnda tahu!\p"
+	.string "Kamu tidak bisa bekerja sambil\nmembawa sesuatu, kan!\p"
 gText_0717_0004::
-	.string "Lakukan pekerjaan dengan baik sekarang!\p"
+	.string "Bekerjalah dengan baik, ya!\p"
 gText_0717_0005::
-	.string "Lakukan pekerjaan dengan baik, kalian berdua!\p"
+	.string "Bekerjalah dengan baik, kalian berdua!\p"
 gText_0717_0006::
-	.string "Jangan sampai terkelupas, sekarang!\p"
+	.string "Jangan malas, ya!\p"
 gText_0717_0007::
-	.string "Terima kasih telah membantu. \nSaya sudah menyetorkan gaji kamu.\p"
+	.string "Terima kasih telah membantu. \nAku sudah menyetorkan upahmu.\p"
 gText_0717_0008::
-	.string "Terima kasih atas semua bantuan kamu.\nIni jus anggur segar.\p"
+	.string "Terima kasih atas semua bantuanmu.\nIni jus anggur segar.\p"
 gText_0717_0009::
-	.string "Nantikan untuk mencicipi\nAnggur yang terbuat dari\nAnggur yang kamu pilih! \p"
+	.string "Nantikan untuk mencicipi\nanggur yang dibuat dari\nbuah anggur yang kalian petik! \p"
 gText_0717_0010::
 	.string "Cliff, apa pendapatmu \ntentang bekerja penuh waktu di Aja\nWinery? \p\fPanen sudah selesai, tapi \nPembuatan anggur adalah pekerjaan yang memakan waktu \nsepanjang tahun!\p"
 gText_0717_0011::
