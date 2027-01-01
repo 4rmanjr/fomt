@@ -14,7 +14,7 @@ gText_0593_0004::
 gText_0593_0005::
 	.string "Kamu benar!\nKamu sungguh \nsuami yang manis! Here's a gift \p\nfor you!\p"
 gText_0593_0006::
-	.string "Here you are, \xFF).\p"
+	.string "Ini dia, \xFF).\p"
 gText_0593_0007::
 	.string "Aku akan memberimu \nhadiah, jadi kosongkan \ntanganmu, oke?\p"
 gText_0593_0008::

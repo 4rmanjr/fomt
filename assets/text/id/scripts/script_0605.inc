@@ -14,7 +14,7 @@ gText_0605_0004::
 gText_0605_0005::
 	.string "Tentu saja! Saya tahu \nAnda akan mengingatnya! Kamu sangat\n perhatian, \xFF).\p\fIni hadiah untukmu!\p"
 gText_0605_0006::
-	.string "Here you are, \xFF).\p"
+	.string "Ini dia, \xFF).\p"
 gText_0605_0007::
 	.string "Aku akan memberimu \nhadiah, jadi kosongkan \ntanganmu, oke?\p"
 gText_0605_0008::

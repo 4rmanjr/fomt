@@ -14,7 +14,7 @@ gText_0597_0004::
 gText_0597_0005::
 	.string "Kamu benar!\nAku takut kamu lupa,\ntapi kamu sangat luar biasa \p\nkamu selalu mengejutkanku!\p\fAku mencintaimu, \xFF)!\p"
 gText_0597_0006::
-	.string "Here you are, \xFF).\p"
+	.string "Ini dia, \xFF).\p"
 gText_0597_0007::
 	.string "Aku akan memberimu \nhadiah, jadi kosongkan \ntanganmu, oke?\p"
 gText_0597_0008::

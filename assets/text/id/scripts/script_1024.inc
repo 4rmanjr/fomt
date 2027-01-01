@@ -32,9 +32,9 @@ gText_1024_0013::
 gText_1024_0014::
 	.string "Saya kebetulan mendengar bahwa\npasangan yang menjalankan \n\xFF+ sangat akrab\n. \p\fSetidaknya, itulah rumor yang beredar.\p"
 gText_1024_0015::
-	.string "Ein Teilzeitjob auf dem\nWeingut h[o]rt sich nach\neiner Menge Spa[b] an.\p"
+	.string "Pekerjaan paruh waktu di\npenggilingan anggur terdengar\nmenyenangkan sekali.\p"
 gText_1024_0016::
-	.string "Von Job erz[a]hlen."
+	.string "Ceritakan soal pekerjaan."
 gText_1024_0017::
 	.string "Tidak erz[a]hlen."
 gText_1024_0018::

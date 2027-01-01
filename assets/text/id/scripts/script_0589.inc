@@ -14,7 +14,7 @@ gText_0589_0004::
 gText_0589_0005::
 	.string "I'm so touched you\nremembered! Seharusnya aku \nmeragukanmu sejak awal \n. Kamu hebat!\p"
 gText_0589_0006::
-	.string "Here you are, \xFF).\p"
+	.string "Ini dia, \xFF).\p"
 gText_0589_0007::
 	.string "Aku akan memberimu \nhadiah, jadi kosongkan \ntanganmu, oke?\p"
 gText_0589_0008::
