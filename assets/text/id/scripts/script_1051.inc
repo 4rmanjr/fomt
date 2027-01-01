@@ -6,9 +6,9 @@ gText_1051_0000::
 gText_1051_0001::
 	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Cermin!\nCermin ini akan membantu kamu\ntampil terbaik setiap hari!\n\nHarga rendah spesial kami adalah \nhanya...1.000G!\n\nMereka pergi dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
 gText_1051_0002::
-	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Kulkas!\nAkhirnya kamu akan dapat \nmenyimpan banyak makanan tanpa\nmembawanya kemana-mana!\n\nHarga rendah spesial kami adalah \nhanya...2,500G!\n\nMereka melaju dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
+	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Kulkas!\nAkhirnya kamu akan dapat \nmenyimpan banyak makanan tanpa\nmembawanya ke mana-mana!\n\nHarga rendah spesial kami adalah \nhanya...2,500G!\n\nMereka melaju dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
 gText_1051_0003::
-	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Rak!\nAkhirnya kamu akan dapat \nmenyimpan banyak Item tanpa\nmembawanya kemana-mana!\n\nHarga rendah spesial kami adalah \nhanya...2,500G!\n\nMereka melaju dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
+	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Rak!\nAkhirnya kamu akan dapat \nmenyimpan banyak Item tanpa\nmembawanya ke mana-mana!\n\nHarga rendah spesial kami adalah \nhanya...2,500G!\n\nMereka melaju dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
 gText_1051_0004::
 	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Dapur!\nBeli saja ini dan beberapa\nPeralatan, dan kamu siap\nuntuk memasak dengan cepat!\n\nHarga rendah spesial kami adalah \nhanya...4,000G!\n\nMereka melaju dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
 gText_1051_0005::

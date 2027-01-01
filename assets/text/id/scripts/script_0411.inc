@@ -9,7 +9,7 @@ gText_0411_0002::
 gText_0411_0003::
 	.string "Itu menyenangkan!\nSekarang kembali bekerja...\p"
 gText_0411_0004::
-	.string "Mau kemana?\nFestival Tahun Baru \nbelum dimulai!\p"
+	.string "Mau ke mana?\nFestival Tahun Baru \nbelum dimulai!\p"
 gText_0411_0005::
 	.string "Apa yang kamu lakukan?\nKami belum makan \nmie akhir tahun!\p"
 gText_0411_0006::

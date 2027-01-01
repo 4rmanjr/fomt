@@ -8,4 +8,4 @@ gText_0358_0001::
 gText_0358_0002::
 	.string "\xFF),\nmau ke mana?\p"
 gText_0358_0003::
-	.string "\xFF!,\nmau kemana?\p"
+	.string "\xFF!,\nmau ke mana?\p"

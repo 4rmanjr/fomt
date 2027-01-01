@@ -15,7 +15,7 @@ gText_0889_0005::
 gText_0889_0006::
 	.string "Popuri!\p"
 gText_0889_0007::
-	.string "Kemana kamu \npikir kamu akan pergi dengan \nadikku, Kai?! \p"
+	.string "Ke mana kamu \npikir kamu akan pergi dengan \nadikku, Kai?! \p"
 gText_0889_0008::
 	.string "Jangan terlalu marah! \nKami baru saja berbicara, dan\nitu bukan urusanmu!\p"
 gText_0889_0009::

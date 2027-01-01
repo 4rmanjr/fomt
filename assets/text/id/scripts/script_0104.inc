@@ -12,4 +12,4 @@ gText_0104_0003::
 gText_0104_0004::
 	.string "Beri tahu aku kalau kamu mau\nmemulai Turnamen Frisbee.\p"
 gText_0104_0005::
-	.string "Penghitung\p"
+	.string "Konter\p"

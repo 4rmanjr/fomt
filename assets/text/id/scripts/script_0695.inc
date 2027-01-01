@@ -7,7 +7,7 @@ gText_0695_0001::
 gText_0695_0002::
 	.string "Terengah-engah...mengi...terkesiap...\p"
 gText_0695_0003::
-	.string "Rick! Ada apa! \nKemana kamu lari?...\p"
+	.string "Rick! Ada apa! \nKe mana kamu lari?...\p"
 gText_0695_0004::
 	.string "Kamu merasa tidak enak badan, \njadi aku berlari ke Klinik untuk \nmembeli obat!\p"
 gText_0695_0005::
