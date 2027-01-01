@@ -10,7 +10,7 @@ gText_1011_0002::
 gText_1011_0003::
 	.string "...\xFF)...\nTerima kasih banyak...!\nAku sangat senang!\p"
 gText_1011_0004::
-	.string "Untukku? Kejutan yang luar biasa!\nHadiah ulang tahun yang luar biasa!\p"
+	.string "Untukku? Kejutan luar biasa!\nHadiah ultah luar biasa!\p"
 gText_1011_0005::
 	.string "...Terima kasih!\p\fIni adalah ulang tahun\nterbaik yang pernah ada!...\p"
 gText_1011_0006::
@@ -48,7 +48,7 @@ gText_1011_0021::
 gText_1011_0022::
 	.string "Maksudmu sesuatu yang sangat\nbaik benar-benar untukku...?\p\fTerima kasih banyak!...\nKamu yakin, sekarang...?\p"
 gText_1011_0023::
-	.string "Kamu benar-benar ingin memberi aku\nsesuatu yang sangat berharga?\p\fTerima kasih! Maksudku itu.\p"
+	.string "Kamu benar-benar mau memberi\nsesuatu yang sangat berharga?\p\fTerima kasih! Maksudku itu.\p"
 gText_1011_0024::
 	.string "Ini membuatku sangat bahagia, \n\xFF). Terima kasih!\p"
 gText_1011_0025::
@@ -62,11 +62,11 @@ gText_1011_0028::
 gText_1011_0029::
 	.string "Aku benar-benar tidak punya \nuntuk Parfum...\p"
 gText_1011_0030::
-	.string "Tapi kamu benar-benar ingin \nmemberikannya kepada aku? Dalam \nkasus itu...Terima kasih!\p"
+	.string "Tapi kamu benar-benar ingin \nmemberikannya padaku? Dalam \nkasus itu...Terima kasih!\p"
 gText_1011_0031::
 	.string "kue? Untuk \nFestival Thanksgiving? \nBetapa bijaksananya kamu!\p"
 gText_1011_0032::
-	.string "Ini tampak hebat!\nAku sangat menyukai Musim Semi \nFestival Thanksgiving!\p\fMereka terlihat lebih bagus \ndaripada yang bisa aku hasilkan!\p"
+	.string "Ini tampak hebat!\nAku sangat suka Musim Semi \nFestival Thanksgiving!\p\fMereka terlihat lebih bagus \ndari yang bisa aku hasilkan!\p"
 gText_1011_0033::
 	.string "Wow, Kue Kering!\p\fApakah ini untuk Musim Semi\nFestival Thanksgiving?\p\fDan aku tidak memberimu apa\npun pada Musim Dingin yang\nlalu! Aku merasa tidak enak!\p"
 gText_1011_0034::
@@ -76,7 +76,7 @@ gText_1011_0035::
 gText_1011_0036::
 	.string "Apakah itu berarti apa yang\naku pikirkan artinya? Selamat!\p\fAku yakin dia\nmenunggu untuk kamu!\p"
 gText_1011_0037::
-	.string "Ha ha ha! \nLelucon yang lucu!\p\fSekarang...Untuk siapa kamu sebenarnya\nberarti seperti itu?\p"
+	.string "Ha ha ha! \nLelucon yang lucu!\p\fSekarang...Untuk siapa sebenarnya\nberarti seperti itu?\p"
 gText_1011_0038::
 	.string "Datanglah ke rumahku \nbesok untuk Malam Berbintang \nFestival, oke?\p"
 gText_1011_0039::
@@ -88,21 +88,21 @@ gText_1011_0041::
 gText_1011_0042::
 	.string "Baiklah, \njika kamu sudah sibuk,\nAku mengerti...Aku rasa...\p"
 gText_1011_0043::
-	.string "Kami akan membuatkanmu pesta yang luar biasa\nkamu tidak akan menyesalinya!\nDatanglah sekitar tengah hari, oke?\p"
+	.string "Kami akan buatkan pesta luar biasa\nkamu tidak akan menyesalinya!\nDatang sekitar tengah hari, oke?\p"
 gText_1011_0044::
 	.string "Sekarang aku menjadi \nmalu...\p"
 gText_1011_0045::
-	.string "Saat aku bilang pada Elli, aku pikir aku\nmakan terlalu banyak, dia\nhanya menertawakanku!\p"
+	.string "Saat bilang ke Elli, aku pikir aku\nmakan terlalu banyak, dia\nhanya menertawakanku!\p"
 gText_1011_0046::
 	.string "Selamat pagi! Aku merasa\njauh lebih baik hari ini!\p"
 gText_1011_0047::
-	.string "Aku baik-baik saja, aku baik-baik saja...\p\f"
+	.string "Aku baik-baik saja, baik-baik saja...\p\f"
 gText_1011_0048::
 	.string "Ugghh...\p"
 gText_1011_0049::
 	.string "Lihat seberapa besar \nperutku!\p"
 gText_1011_0050::
-	.string "Aku tidak gugup, tapi \nmenyenangkan melihat bagaimana tubuhku \nberubah seiring berjalannya waktu...\p"
+	.string "Aku tidak gugup, tapi \nseru melihat bagaimana tubuhku \nberubah seiring waktu...\p"
 gText_1011_0051::
 	.string "Hari ini di Klinik, mereka \nmengatakan bayinya akan \nlahir besok!\p"
 gText_1011_0052::
@@ -120,7 +120,7 @@ gText_1011_0057::
 gText_1011_0058::
 	.string "Jangan khawatir, dia masih\n paling menyukaimu!\p"
 gText_1011_0059::
-	.string "Aku tidak sabar menunggu sampai kita bisa \n pergi piknik keluarga!\p"
+	.string "Tak sabar menunggu kita bisa \n pergi piknik keluarga!\p"
 gText_1011_0060::
 	.string "Aku ingin membawanya ke gunung\ndan menunjukkan kepadanya\nsemua jenis binatang!\p"
 gText_1011_0061::
@@ -138,7 +138,7 @@ gText_1011_0066::
 gText_1011_0067::
 	.string "Aku selalu merasa bad\nsaat aku lapar!\p"
 gText_1011_0068::
-	.string "Kamu tidak peduli apa yang \nbuat untuk makan malam, kan?\nAku hampir tidak punya waktu...\p"
+	.string "Kamu tidak peduli apa yang \nbuat untuk makan malam, kan?\nAku hampir tak punya waktu...\p"
 gText_1011_0069::
 	.string "Selamat pagi! Sepertinya\nhari yang menyenangkan!\p"
 gText_1011_0070::
@@ -146,13 +146,13 @@ gText_1011_0070::
 gText_1011_0071::
 	.string "Tingkatkan nafsu makan \n sekarang!\p"
 gText_1011_0072::
-	.string "Bekerjalah sedikit lebih lama lagi!\p"
+	.string "Kerja sedikit lebih lama lagi!\p"
 gText_1011_0073::
-	.string "Selamat pagi!ret>Ingin melakukan \npekerjaan yang menyenangkan?\p"
+	.string "Selamat pagi!ret>Mau melakukan \npekerjaan yang menyenangkan?\p"
 gText_1011_0074::
-	.string "Makan, tidur, bekerja!\nAh, kehidupan bertani menyenangkan!\p"
+	.string "Makan, tidur, bekerja!\nAh, hidup bertani menyenangkan!\p"
 gText_1011_0075::
-	.string "Kamu mau makan malam apa?\nAku masih harus belajar beberapa\nlebih banyak masakan dari ayahku!\p"
+	.string "Kamu mau makan malam apa?\nAku masih harus belajar\nlebih banyak masakan Ayah!\p"
 gText_1011_0076::
 	.string "Kamu tidak bisa tetap sehat \ntanpa tiga kali makan enak\nsehari!\p"
 gText_1011_0077::
@@ -172,7 +172,7 @@ gText_1011_0083::
 gText_1011_0084::
 	.string "Selamat datang, \xFF).\p"
 gText_1011_0085::
-	.string "Ayahku ingin kita semua tinggal\ndi Penginapan. Aku terus bilang\ndia itu tidak mungkin. Benar?\p"
+	.string "Ayah ingin kita semua tinggal\ndi Penginapan. Aku bilang\ndia itu tidak mungkin. Benar?\p"
 gText_1011_0086::
 	.string "............\p"
 gText_1011_0087::
@@ -212,7 +212,7 @@ gText_1011_0103::
 gText_1011_0104::
 	.string "Selamat datang, \xFF!.\p"
 gText_1011_0105::
-	.string "Dengarkan ini! Aku terlibat\nbertarung dengan Cliff!\p\fDia menyuruhku bertingkah seperti\nseorang gadis! Percayakah kamu?\p"
+	.string "Dengarkan ini! Aku terlibat\nbertarung dengan Cliff!\p\fDia suruhku bertingkah seperti\ngadis! Percaya kamu?\p"
 gText_1011_0106::
 	.string "Cliff benci kalau aku bicara\nkepadamu seperti ini.\p\fMenurutku dia cemburu!\p"
 gText_1011_0107::
@@ -224,9 +224,9 @@ gText_1011_0109::
 gText_1011_0110::
 	.string "Sulit untuk mengurus\nhal-hal ketika ayah aku tidak \ndi sini. \p"
 gText_1011_0111::
-	.string "Ini adalah hari kematian \nibuku. \p\fAku sama sekali tidak mengingatnya \n, tapi ayahku menjadi sangat sedih\ndi saat seperti ini...\p"
+	.string "Ini adalah hari kematian \nibuku. \p\fAku sama sekali tak ingat \n, tapi Ayah jadi sangat sedih\ndi saat seperti ini...\p"
 gText_1011_0112::
-	.string "Sudahkah kamu menyesuaikan diri dengan kehidupan pernikahan\n, \xFF!?\p"
+	.string "Sudah menyesuaikan diri dengan hidup menikah\n, \xFF!?\p"
 gText_1011_0113::
 	.string "Tidakkah kamu menantikan \npulang, bersama istrimu\nmenunggumu di sana?\p"
 gText_1011_0114::
@@ -244,7 +244,7 @@ gText_1011_0119::
 gText_1011_0120::
 	.string "Selamat datang!\p"
 gText_1011_0121::
-	.string "Jika kamu ingin memesan \nsesuatu, bicaralah dengan ayahku.\p"
+	.string "Jika kamu ingin memesan \nsesuatu, bicara dengan Ayah.\p"
 gText_1011_0122::
 	.string "Luangkan waktumu.\p"
 gText_1011_0123::
@@ -262,11 +262,11 @@ gText_1011_0128::
 gText_1011_0129::
 	.string "Selamat datang.\p"
 gText_1011_0130::
-	.string "Akhir-akhir ini, aku banyak berpikir.\nItu bagus...tapi akhirnya aku\nmemecahkan banyak piring!\p"
+	.string "Belakangan ini aku banyak berpikir.\nItu bagus...tapi akhirnya aku\nmemecahkan banyak piring!\p"
 gText_1011_0131::
 	.string "...Oh, maaf!\nApa yang kamu inginkan?\p"
 gText_1011_0132::
-	.string "Terkadang kami tidak punya\ntamu yang menginap di sini sama sekali!\nBisnis bisa menjadi sangat lambat.\p"
+	.string "Terkadang kami tidak punya\ntamu yang menginap di sini!\nBisnis bisa sangat lambat.\p"
 gText_1011_0133::
 	.string "Ketika aku masih kecil, aku \nsuka tidur di \nkamar tamu yang kosong. \p\fSegalanya lebih menyenangkan, \nsaat itu...\p"
 gText_1011_0134::
@@ -284,7 +284,7 @@ gText_1011_0139::
 gText_1011_0140::
 	.string "Aku hampir tidak bisa\nbertahan tanpa ayahku di\nsini! Kami tutup tepat jam 5!\p"
 gText_1011_0141::
-	.string "Hari ini adalah peringatan\nkematian ibuku. \p\fAku sama sekali tidak mengingatnya\ntapi ayahku jadi sedih.\p"
+	.string "Hari ini adalah peringatan\nkematian ibuku. \p\fAku sama sekali tak ingat\ntapi ayahku jadi sedih.\p"
 gText_1011_0142::
 	.string "Aku benar-benar tidak\nkeberatan membersihkan, lho.\nAku suka menjadi kotor lalu\pmandi air panas\ndalam waktu lama!\p"
 gText_1011_0143::
