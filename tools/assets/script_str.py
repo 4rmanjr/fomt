@@ -388,7 +388,7 @@ def gen_bank_asm(rom, outdir):
     return paths
 
 
-def encode_source(meta_path):
+def encode_source(meta_path, lang=None):
     """Kontrak encoder manifest: metadata bank -> byte bank hasil encode.
 
     Membaca `source.dir` (relatif repo) + `source.file_pattern`
@@ -400,7 +400,7 @@ def encode_source(meta_path):
     meta_path = Path(meta_path)
     meta = json.loads(meta_path.read_text())
     if meta.get("kind") == "text_pool":
-        return encode_pool_source(meta_path)
+        return encode_pool_source(meta_path, lang=lang)
     source = meta.get("source") or {}
     bank_dir = source.get("dir")
     if not bank_dir:
@@ -570,7 +570,7 @@ def encode_pool_inc(text, charmap=None):
     return bytes(out)
 
 
-def encode_pool_source(meta_path):
+def encode_pool_source(meta_path, lang=None):
     """Kontrak encoder manifest untuk kind text_pool (satu .inc)."""
     meta_path = Path(meta_path)
     meta = json.loads(meta_path.read_text())
@@ -580,6 +580,10 @@ def encode_pool_source(meta_path):
     path = REPO / rel
     if not path.exists():
         path = meta_path.parent / rel
+    if lang and lang != "en":
+        alt = REPO / "assets" / "text" / lang / path.name
+        if alt.exists():
+            path = alt
     charmap = load_charmap(REPO / "assets" / "text" / "charmap.txt")
     blob = encode_pool_inc(path.read_text(), charmap=charmap)
     size = int(str(meta.get("rom", {}).get("size", 0)))
@@ -850,7 +854,7 @@ def main(argv=None):
         if args.cmd == "encode" and args.json.endswith(".json"):
             # kontrak manifest/gfx_rules: encode --json <meta bank> --out <bin>
             try:
-                blob = encode_source(args.json)
+                blob = encode_source(args.json, getattr(args, "lang", None))
             except SystemExit as exc:
                 raise ScriptError(str(exc))
             Path(args.out).write_bytes(blob)

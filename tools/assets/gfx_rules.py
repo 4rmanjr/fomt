@@ -165,12 +165,17 @@ def render(rows):
         target = f"$(BUILD_DIR)/assets/{row['symbol']}.bin"
         out.append(f"{target}: \\")
         deps = [f"    {dep}" for dep in row["deps"]]
+        if row.get("kind") == TEXT_POOL_ASM:
+            pool_name = Path((row["_meta"].get("source") or {}).get("file", "")).name
+            if pool_name:
+                deps.append(f"    $(wildcard assets/text/*/{pool_name})")
         # baris dependensi terakhir tanpa `\\`, kalau tidak recipe ikut
         # tersambung ke daftar prasyarat.
         out.append(" \\\n".join(deps))
         out.append(f"\t@echo \"ASSET $@\"")
+        lang_arg = " --lang $(TEXT_LANG)" if row.get("kind") == TEXT_POOL_ASM else ""
         out.append(f"\t@python3 tools/assets/{row['tool']} encode "
-                   f"--json {row['json']} --out $@")
+                   f"--json {row['json']}{lang_arg} --out $@")
         out.append("")
     return "\n".join(out).rstrip("\n") + "\n"
 

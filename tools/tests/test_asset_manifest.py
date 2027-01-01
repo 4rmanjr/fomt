@@ -79,7 +79,7 @@ class AssetManifest(unittest.TestCase):
             # `assets/0x70/png/`).
             if entry["kind"] not in ("tilemap", "tilemap_bank", "table",
                                      "glyph_index", "compressed_bank",
-                                     "stream_bank", "script_bank"):
+                                     "stream_bank", "script_bank", "text_pool"):
                 self.assertTrue(entry["source"].get("png")
                                 or entry["source"].get("pal"))
             self.assertRegex(entry["rom"]["sha256"], r"^[0-9a-f]{64}$")

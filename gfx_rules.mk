@@ -3822,25 +3822,28 @@ $(BUILD_DIR)/assets/gTextPool080F0348.bin: \
     assets/text/pool_080f0348.meta.json \
     assets/text/pool_080f0348.inc \
     assets/text/charmap.txt \
-    tools/assets/script_str.py
+    tools/assets/script_str.py \
+    $(wildcard assets/text/*/pool_080f0348.inc)
 	@echo "ASSET $@"
-	@python3 tools/assets/script_str.py encode --json assets/text/pool_080f0348.meta.json --out $@
+	@python3 tools/assets/script_str.py encode --json assets/text/pool_080f0348.meta.json --lang $(TEXT_LANG) --out $@
 
 $(BUILD_DIR)/assets/gTextPool080F9EB8.bin: \
     assets/text/pool_080f9eb8.meta.json \
     assets/text/pool_080f9eb8.inc \
     assets/text/charmap.txt \
-    tools/assets/script_str.py
+    tools/assets/script_str.py \
+    $(wildcard assets/text/*/pool_080f9eb8.inc)
 	@echo "ASSET $@"
-	@python3 tools/assets/script_str.py encode --json assets/text/pool_080f9eb8.meta.json --out $@
+	@python3 tools/assets/script_str.py encode --json assets/text/pool_080f9eb8.meta.json --lang $(TEXT_LANG) --out $@
 
 $(BUILD_DIR)/assets/gTextPool080E8610.bin: \
     assets/text/pool_new_game.meta.json \
     assets/text/pool_new_game.inc \
     assets/text/charmap.txt \
-    tools/assets/script_str.py
+    tools/assets/script_str.py \
+    $(wildcard assets/text/*/pool_new_game.inc)
 	@echo "ASSET $@"
-	@python3 tools/assets/script_str.py encode --json assets/text/pool_new_game.meta.json --out $@
+	@python3 tools/assets/script_str.py encode --json assets/text/pool_new_game.meta.json --lang $(TEXT_LANG) --out $@
 
 $(BUILD_DIR)/assets/script_0001.bin: assets/text/scripts/script_0001.inc assets/text/charmap.txt tools/assets/script_str.py $(wildcard assets/text/*/scripts/script_0001.inc)
 	@mkdir -p $(dir $@)

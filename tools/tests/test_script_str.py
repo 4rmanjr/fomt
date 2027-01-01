@@ -239,7 +239,7 @@ class OverlayBahasa(unittest.TestCase):
         self.assertEqual(id_path.name, "script_0002.inc")
         self.assertIn("assets/text/id/scripts", id_path.as_posix())
         self.assertIn("Sudah sembuh!", id_path.read_text())
-        en_path = script_str.script_source_path(1, "id")
+        en_path = script_str.script_source_path(9999, "id")
         self.assertIn("assets/text/scripts", en_path.as_posix())
 
 
