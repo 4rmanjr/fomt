@@ -5628,7 +5628,7 @@ gUnk_08104122::
 	.string "Zack"
 	.string "Won"
 	.string "Gourmet"
-	.string "H. Goddess"
+	.string "Dewi Panen"
 	.string "Kappa"
 	.string "Lou"
 	.string "Lu"
