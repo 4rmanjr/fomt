@@ -3,7 +3,7 @@
 gText_1066_0000::
 	.string "Ayo makan! \p"
 gText_1066_0001::
-	.string "Sepertinya kami menghasilkan terlalu banyak \nbanyak lagi tahun ini! \p\fMari kita masing-masing membawa pulang. \nBantu dirimu sendiri, \n\xFF!. \p"
+	.string "Sepertinya kami menghasilkan terlalu banyak\nlagi tahun ini! \p\fMari kita masing-masing membawa pulang. \nBantu dirimu sendiri, \n\xFF!. \p"
 gText_1066_0002::
 	.string "Sepertinya Ranselmu\npenuh, \xFF!. \nSayang sekali! \p"
 gText_1066_0003::
