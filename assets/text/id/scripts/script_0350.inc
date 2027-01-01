@@ -24,7 +24,7 @@ gText_0350_0009::
 gText_0350_0010::
 	.string "Siang\n\p"
 gText_0350_0011::
-	.string "Ini masih malam. Aku\nharus kembali bekerja.\p"
+	.string "Ini masih sore. Aku\nharus kembali bekerja.\p"
 gText_0350_0012::
 	.string "Sore\n\p"
 gText_0350_0013::
@@ -34,13 +34,13 @@ gText_0350_0014::
 gText_0350_0015::
 	.string "Hari sudah gelap, jadi aku\nharus berhenti bekerja.\p"
 gText_0350_0016::
-	.string "Kelelahanku bertambah\nmudah dalam cuaca buruk, tapi\nbekerja selarut ini akan melelahkan\p\naku lebih cepat lelah!\p"
+	.string "Kelelahanku bertambah\nmudah dalam cuaca buruk, tapi\nbekerja selarut ini akan melelahkan\p\nmembuatku lebih cepat lelah!\p"
 gText_0350_0017::
 	.string "Saat aku menggunakan Alat kamu\ndalam cuaca buruk, aku bertambah\nKelelahan lebih cepat, jadi \p\nhati-hati.\p"
 gText_0350_0018::
-	.string "Aku tidak bisa keluar saat\nTopan. Dapatkan \ntidur ekstra.\p"
+	.string "Aku tidak bisa keluar saat\nTopan. Tidurlah lebih lama.\p"
 gText_0350_0019::
-	.string "Angin di luar\npraktisnya kencang. Aku harap\n DPR bisa menerima ini.\p"
+	.string "Angin di luar\npraktisnya kencang. Aku harap\nRumah bisa menahan ini.\p"
 gText_0350_0020::
-	.string "Aku tidak bisa keluar rumah di tengah \nbegitu banyak salju. Dapatkan \ntidur ekstra.\p"
+	.string "Aku tidak bisa keluar rumah di tengah \nbegitu banyak salju. Tidurlah\nlebih lama.\p"
 @ pad hex: 0000

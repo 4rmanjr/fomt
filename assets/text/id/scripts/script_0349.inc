@@ -10,5 +10,5 @@ gText_0349_0002::
 gText_0349_0003::
 	.string "Kamu belum membuat apa pun.\p"
 gText_0349_0004::
-	.string "Masak di sini.\nAnda tidak bisa memasak sambil \nmemegang sesuatu.\p"
+	.string "Masak di sini.\nkamu tidak bisa memasak sambil \nmemegang sesuatu.\p"
 @ pad hex: 00

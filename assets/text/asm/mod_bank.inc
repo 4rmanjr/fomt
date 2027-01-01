@@ -560,7 +560,7 @@ gScript0186:
 	.incbin "baserom.gba", 0x2CE928, 0x50
 	.global gScript0187
 gScript0187:
-	.incbin "build-mod/assets/script_0187.bin"
+	.incbin "baserom.gba", 0x2CE978, 0x44
 	.global gScript0188
 gScript0188:
 	.incbin "build-mod/assets/script_0188.bin"
@@ -578,7 +578,7 @@ gScript0192:
 	.incbin "build-mod/assets/script_0192.bin"
 	.global gScript0193
 gScript0193:
-	.incbin "build-mod/assets/script_0193.bin"
+	.incbin "baserom.gba", 0x2CECA4, 0x44
 	.global gScript0194
 gScript0194:
 	.incbin "baserom.gba", 0x2CECE8, 0x4C
@@ -599,7 +599,7 @@ gScript0199:
 	.incbin "baserom.gba", 0x2CEE5C, 0x48
 	.global gScript0200
 gScript0200:
-	.incbin "build-mod/assets/script_0200.bin"
+	.incbin "baserom.gba", 0x2CEEA4, 0x44
 	.global gScript0201
 gScript0201:
 	.incbin "build-mod/assets/script_0201.bin"
@@ -680,7 +680,7 @@ gScript0226:
 	.incbin "build-mod/assets/script_0226.bin"
 	.global gScript0227
 gScript0227:
-	.incbin "build-mod/assets/script_0227.bin"
+	.incbin "baserom.gba", 0x2D2ABC, 0x44
 	.global gScript0228
 gScript0228:
 	.incbin "baserom.gba", 0x2D2B00, 0x1D0
@@ -734,7 +734,7 @@ gScript0244:
 	.incbin "build-mod/assets/script_0244.bin"
 	.global gScript0245
 gScript0245:
-	.incbin "build-mod/assets/script_0245.bin"
+	.incbin "baserom.gba", 0x2D3A14, 0x44
 	.global gScript0246
 gScript0246:
 	.incbin "baserom.gba", 0x2D3A58, 0x44
@@ -743,7 +743,7 @@ gScript0247:
 	.incbin "baserom.gba", 0x2D3A9C, 0x44
 	.global gScript0248
 gScript0248:
-	.incbin "build-mod/assets/script_0248.bin"
+	.incbin "baserom.gba", 0x2D3AE0, 0x44
 	.global gScript0249
 gScript0249:
 	.incbin "baserom.gba", 0x2D3B24, 0x44
@@ -767,7 +767,7 @@ gScript0255:
 	.incbin "build-mod/assets/script_0255.bin"
 	.global gScript0256
 gScript0256:
-	.incbin "build-mod/assets/script_0256.bin"
+	.incbin "baserom.gba", 0x2D3D34, 0x44
 	.global gScript0257
 gScript0257:
 	.incbin "baserom.gba", 0x2D3D78, 0x48
@@ -800,7 +800,7 @@ gScript0266:
 	.incbin "baserom.gba", 0x2D432C, 0x48
 	.global gScript0267
 gScript0267:
-	.incbin "build-mod/assets/script_0267.bin"
+	.incbin "baserom.gba", 0x2D4374, 0x44
 	.global gScript0268
 gScript0268:
 	.incbin "build-mod/assets/script_0268.bin"
@@ -809,7 +809,7 @@ gScript0269:
 	.incbin "baserom.gba", 0x2D4464, 0x44
 	.global gScript0270
 gScript0270:
-	.incbin "build-mod/assets/script_0270.bin"
+	.incbin "baserom.gba", 0x2D44A8, 0x44
 	.global gScript0271
 gScript0271:
 	.incbin "build-mod/assets/script_0271.bin"
@@ -833,7 +833,7 @@ gScript0277:
 	.incbin "build-mod/assets/script_0277.bin"
 	.global gScript0278
 gScript0278:
-	.incbin "build-mod/assets/script_0278.bin"
+	.incbin "baserom.gba", 0x2D523C, 0x44
 	.global gScript0279
 gScript0279:
 	.incbin "baserom.gba", 0x2D5280, 0x44
@@ -872,7 +872,7 @@ gScript0290:
 	.incbin "baserom.gba", 0x2D68F8, 0x50
 	.global gScript0291
 gScript0291:
-	.incbin "build-mod/assets/script_0291.bin"
+	.incbin "baserom.gba", 0x2D6948, 0x44
 	.global gScript0292
 gScript0292:
 	.incbin "baserom.gba", 0x2D698C, 0x33C
@@ -887,7 +887,7 @@ gScript0295:
 	.incbin "baserom.gba", 0x2D6DD0, 0x48
 	.global gScript0296
 gScript0296:
-	.incbin "build-mod/assets/script_0296.bin"
+	.incbin "baserom.gba", 0x2D6E18, 0x44
 	.global gScript0297
 gScript0297:
 	.incbin "baserom.gba", 0x2D6E5C, 0x44
@@ -908,7 +908,7 @@ gScript0302:
 	.incbin "baserom.gba", 0x2D7014, 0x48
 	.global gScript0303
 gScript0303:
-	.incbin "build-mod/assets/script_0303.bin"
+	.incbin "baserom.gba", 0x2D705C, 0x44
 	.global gScript0304
 gScript0304:
 	.incbin "build-mod/assets/script_0304.bin"
@@ -983,7 +983,7 @@ gScript0327:
 	.incbin "baserom.gba", 0x2D9AB0, 0x44
 	.global gScript0328
 gScript0328:
-	.incbin "build-mod/assets/script_0328.bin"
+	.incbin "baserom.gba", 0x2D9AF4, 0x44
 	.global gScript0329
 gScript0329:
 	.incbin "build-mod/assets/script_0329.bin"
@@ -1010,7 +1010,7 @@ gScript0336:
 	.incbin "baserom.gba", 0x2D9ECC, 0x50
 	.global gScript0337
 gScript0337:
-	.incbin "build-mod/assets/script_0337.bin"
+	.incbin "baserom.gba", 0x2D9F1C, 0x44
 	.global gScript0338
 gScript0338:
 	.incbin "build-mod/assets/script_0338.bin"

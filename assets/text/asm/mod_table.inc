@@ -187,20 +187,20 @@
 		.word gScriptReloc0184
 		.word gScriptReloc0185
 		.word gScriptReloc0186
-		.word gScript0187
+		.word gScriptReloc0187
 		.word gScript0188
 		.word gScriptReloc0189
 		.word gScriptReloc0190
 		.word gScriptReloc0191
 		.word gScript0192
-		.word gScript0193
+		.word gScriptReloc0193
 		.word gScriptReloc0194
 		.word gScriptReloc0195
 		.word gScriptReloc0196
 		.word gScriptReloc0197
 		.word gScriptReloc0198
 		.word gScriptReloc0199
-		.word gScript0200
+		.word gScriptReloc0200
 		.word gScript0201
 		.word gScriptReloc0202
 		.word gScriptReloc0203
@@ -227,7 +227,7 @@
 		.word gScriptReloc0224
 		.word gScriptReloc0225
 		.word gScript0226
-		.word gScript0227
+		.word gScriptReloc0227
 		.word gScriptReloc0228
 		.word gScriptReloc0229
 		.word gScriptReloc0230
@@ -245,10 +245,10 @@
 		.word gScriptReloc0242
 		.word gScript0243
 		.word gScript0244
-		.word gScript0245
+		.word gScriptReloc0245
 		.word gScriptReloc0246
 		.word gScriptReloc0247
-		.word gScript0248
+		.word gScriptReloc0248
 		.word gScriptReloc0249
 		.word gScript0250
 		.word gScript0251
@@ -256,7 +256,7 @@
 		.word gScriptReloc0253
 		.word gScriptReloc0254
 		.word gScript0255
-		.word gScript0256
+		.word gScriptReloc0256
 		.word gScriptReloc0257
 		.word gScript0258
 		.word gScript0259
@@ -267,10 +267,10 @@
 		.word gScriptReloc0264
 		.word gScriptReloc0265
 		.word gScriptReloc0266
-		.word gScript0267
+		.word gScriptReloc0267
 		.word gScript0268
 		.word gScriptReloc0269
-		.word gScript0270
+		.word gScriptReloc0270
 		.word gScript0271
 		.word gScriptReloc0272
 		.word gScript0273
@@ -278,7 +278,7 @@
 		.word gScript0275
 		.word gScriptReloc0276
 		.word gScript0277
-		.word gScript0278
+		.word gScriptReloc0278
 		.word gScriptReloc0279
 		.word gScriptReloc0280
 		.word gScript0281
@@ -291,19 +291,19 @@
 		.word gScriptReloc0288
 		.word gScriptReloc0289
 		.word gScriptReloc0290
-		.word gScript0291
+		.word gScriptReloc0291
 		.word gScriptReloc0292
 		.word gScript0293
 		.word gScriptReloc0294
 		.word gScriptReloc0295
-		.word gScript0296
+		.word gScriptReloc0296
 		.word gScriptReloc0297
 		.word gScriptReloc0298
 		.word gScriptReloc0299
 		.word gScript0300
 		.word gScript0301
 		.word gScriptReloc0302
-		.word gScript0303
+		.word gScriptReloc0303
 		.word gScript0304
 		.word gScriptReloc0305
 		.word gScript0306
@@ -328,7 +328,7 @@
 		.word gScriptReloc0325
 		.word gScriptReloc0326
 		.word gScriptReloc0327
-		.word gScript0328
+		.word gScriptReloc0328
 		.word gScript0329
 		.word gScriptReloc0330
 		.word gScriptReloc0331
@@ -337,7 +337,7 @@
 		.word gScriptReloc0334
 		.word gScriptReloc0335
 		.word gScriptReloc0336
-		.word gScript0337
+		.word gScriptReloc0337
 		.word gScript0338
 		.word gScript0339
 		.word gScriptReloc0340

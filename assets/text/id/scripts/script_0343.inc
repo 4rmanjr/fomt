@@ -23,17 +23,17 @@ gText_0343_0009::
 gText_0343_0010::
 	.string "................................\p"
 gText_0343_0011::
-	.string "Aku tidak tahan lagi!\nSaya ingin pulang ke rumah!\p"
+	.string "Aku tidak tahan lagi!\naku ingin pulang ke rumah!\p"
 gText_0343_0012::
 	.string "Aku begadang\nmenunggumu lho.\p"
 gText_0343_0013::
-	.string "Aku mau tidur sekarang, \n. Aku lelah!\p"
+	.string "Aku mau tidur sekarang. \nAku lelah!\p"
 gText_0343_0014::
-	.string "Aku mudah lelah, \n lho. \p"
+	.string "Aku gampang lelah, \nlho. \p"
 gText_0343_0015::
 	.string "Lihat, tanganku sudah \nhangat!\p"
 gText_0343_0016::
-	.string "Kamu kelihatannya kalah!\nHari yang berat di pertanian, \n\xFF)?\p"
+	.string "Kamu kelihatan kelelahan!\nHari yang berat di pertanian, \n\xFF)?\p"
 gText_0343_0017::
 	.string "Hal terbaik untuk bekerja keras\nsehari adalah tidur \nmalam yang nyenyak!\p"
 gText_0343_0018::
@@ -47,7 +47,7 @@ gText_0343_0021::
 gText_0343_0022::
 	.string "Kamu harus tidur sekarang,\nagar kamu tidak lelah di\npagi. \p"
 gText_0343_0023::
-	.string "Lebih baik tidur sekarang\nagar kamu tidak tidur \nbesok!\p"
+	.string "Lebih baik tidur sekarang\nagar besok kamu tidak\nkesiangan!\p"
 gText_0343_0024::
 	.string "Selamat malam. Kamu punya \nsehari penuh menunggumu \nbesok, ingat.\p"
 gText_0343_0025::
@@ -87,7 +87,7 @@ gText_0343_0041::
 gText_0343_0042::
 	.string "Tidurlah lebih awal, \nagar kamu segar \nbesok. \p"
 gText_0343_0043::
-	.string "Cepat pergi ke \ntidur!\p"
+	.string "Cepat tidur!\p"
 gText_0343_0044::
 	.string "Selamat malam, \xFF). \p"
 gText_0343_0045::
