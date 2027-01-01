@@ -24,7 +24,7 @@ gText_0406_0009::
 gText_0406_0010::
 	.string "Kalau begitu, ayo makan!\n\n\p"
 gText_0406_0011::
-	.string "Beri tahu saya jika Anda\nsiap makan.\n\p"
+	.string "Beri tahu saya jika kamu\nsiap makan.\n\p"
 gText_0406_0012::
 	.string "Meja panjang\p"
 @ pad hex: 0000

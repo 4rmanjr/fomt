@@ -3,5 +3,5 @@
 gText_1085_0000::
 	.string "Gray ingin ikut juga, \ntapi Saibara tidak \nmengizinkannya. \p"
 gText_1085_0001::
-	.string "Anda akan balapan? \nSemoga berhasil!\p"
+	.string "Kamu akan balapan? \nSemoga berhasil!\p"
 @ pad hex: 0000

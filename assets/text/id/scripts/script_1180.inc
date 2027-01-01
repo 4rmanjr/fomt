@@ -5,5 +5,5 @@ gText_1180_0000::
 gText_1180_0001::
 	.string "\xFF% sepertinya \nsepertinya dia memberikan Susu yang enak. \nBisakah saya minum lagi nanti? \p"
 gText_1180_0002::
-	.string "Saya pikir \xFF% \n pasti menang. \nCoba lagi tahun depan. \p"
+	.string "Aku pikir \xFF% \n pasti menang. \nCoba lagi tahun depan. \p"
 @ pad hex: 0000

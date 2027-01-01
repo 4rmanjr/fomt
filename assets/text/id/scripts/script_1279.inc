@@ -3,7 +3,7 @@
 gText_1279_0000::
 	.string "Domba sangat lembut \ndan tenang...\p"
 gText_1279_0001::
-	.string "Saya tahu kamu \nberusaha keras dalam beternak\nDombamu. \p"
+	.string "Aku tahu kamu \nberusaha keras dalam beternak\nDombamu. \p"
 gText_1279_0002::
 	.string "Kudengar kamu tidak menang.\nAku tidak percaya!\p"
 @ pad hex: 0000

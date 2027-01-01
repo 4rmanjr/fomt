@@ -8,7 +8,7 @@ gText_0998_0001::
 gText_0998_0002::
 	.string "Terima kasih banyak!\nSungguh suguhan yang menyenangkan!\p"
 gText_0998_0003::
-	.string "Betapa perhatiannya Anda!\p"
+	.string "Betapa perhatiannya kamu!\p"
 gText_0998_0004::
 	.string "Terima kasih!\p"
 gText_0998_0005::
@@ -26,11 +26,11 @@ gText_0998_0010::
 gText_0998_0011::
 	.string "Ibuku selalu\nmemakai Parfum ini...\p\fAyahku akan membawanya \nkembali dari kota...\p"
 gText_0998_0012::
-	.string "Terima kasih banyak!\p\fSebagai ucapan terima kasih, aku akan mengajarimu\nresep bagus untuk campuran \njus buah dan sayuran.\p\fAku tidak punya apa-apa untuk \nmenulisnya, tapi \ningat saja ya?\p\fBahan-bahannya yang kamu butuhkan\nadalah Stroberi, Nanas,\nAnggur, Wortel, Mentimun,\p\fKubis, dan Apel. Jika Anda\nlupa salah satu dari ini, \nresep tidak akan berfungsi.\p\fAnda memerlukan Mixer, dan \nPisau jika ada.\p\fJika Anda menambahkan Gula dan Garam,\nrasanya juga akan lebih enak. \p\fAnda dapat menambahkan \nbuah atau sayuran lain yang Anda\ninginkan.\p\fSaya harap Anda menyukainya!\p"
+	.string "Terima kasih banyak!\p\fSebagai ucapan terima kasih, aku akan mengajarimu\nresep bagus untuk campuran \njus buah dan sayuran.\p\fAku tidak punya apa-apa untuk \nmenulisnya, tapi \ningat saja ya?\p\fBahan-bahannya yang kamu butuhkan\nadalah Stroberi, Nanas,\nAnggur, Wortel, Mentimun,\p\fKubis, dan Apel. Jika kamu\nlupa salah satu dari ini, \nresep tidak akan berfungsi.\p\fAnda memerlukan Mixer, dan \nPisau jika ada.\p\fJika kamu menambahkan Gula dan Garam,\nrasanya juga akan lebih enak. \p\fAnda dapat menambahkan \nbuah atau sayuran lain yang kamu\ninginkan.\p\fSaya harap kamu menyukainya!\p"
 gText_0998_0013::
 	.string "Bulu Biru...\nAda yang saya kenal...?\p"
 gText_0998_0014::
-	.string "Pernahkah Anda mendengar tentang \nForget-me-not Valley?\p\fRumornya adalah \ndokter lain yang saya kenal tinggal di sana.\p\fDia mungkin terlihat sedikit \naneh, tetapi keahliannya\nadalah yang terbaik. \p"
+	.string "Pernahkah kamu mendengar tentang \nForget-me-not Valley?\p\fRumornya adalah \ndokter lain yang saya kenal tinggal di sana.\p\fDia mungkin terlihat sedikit \naneh, tetapi keahliannya\nadalah yang terbaik. \p"
 gText_0998_0015::
 	.string "Jadi, \xFF!, \nbagaimana kehidupan pernikahannya?\p"
 gText_0998_0016::
@@ -38,7 +38,7 @@ gText_0998_0016::
 gText_0998_0017::
 	.string "Bagaimana perasaanmu akhir-akhir ini?\p"
 gText_0998_0018::
-	.string "Datanglah kapan pun Anda\n merasa tidak enak badan. \p\fTentu saja, biayanya \nsedikit, tapi \nsepadan!\p"
+	.string "Datanglah kapan pun kamu\n merasa tidak enak badan. \p\fTentu saja, biayanya \nsedikit, tapi \nsepadan!\p"
 gText_0998_0019::
 	.string "Hai, \xFF!.\nSaya harap kamu baik-baik saja?\p"
 gText_0998_0020::
@@ -50,7 +50,7 @@ gText_0998_0022::
 gText_0998_0023::
 	.string "Elli terlalu khawatir\ntentang aku...\p"
 gText_0998_0024::
-	.string "Saya bukan dokter yang baik\ncukup...\p"
+	.string "Aku bukan dokter yang baik\ncukup...\p"
 gText_0998_0025::
 	.string "Menurutku, aku bisa melakukan \napa pun jika Elli ada di\nsisiku...\p"
 gText_0998_0026::
@@ -62,7 +62,7 @@ gText_0998_0028::
 gText_0998_0029::
 	.string "Tidak terjadi apa-apa\npada Elli, kan?!\p"
 gText_0998_0030::
-	.string "Anda di sini hanya untuk \nkunjungan sosial? Kamu benar-benar\nharus kembali ke rumah!\p"
+	.string "Kamu di sini hanya untuk \nkunjungan sosial? Kamu benar-benar\nharus kembali ke rumah!\p"
 gText_0998_0031::
 	.string "Ada apa...?\p"
 gText_0998_0032::
@@ -78,7 +78,7 @@ gText_0998_0036::
 gText_0998_0037::
 	.string "Setiap kali Klinik\ntutup, aku pergi ke \nBukit Ibu untuk mencari jamu.\p\fZack mengambilkan beberapa untukku, \ntapi aku butuh lebih dari itu.\p"
 gText_0998_0038::
-	.string "Beritahu saya jika Anda menemukan\ntempat yang bagus untuk tanaman herbal, oke?\p"
+	.string "Beritahu saya jika kamu menemukan\ntempat yang bagus untuk tanaman herbal, oke?\p"
 gText_0998_0039::
 	.string "Carter itu sedikit\naneh, tapi saya percaya padanya.\p"
 gText_0998_0040::

@@ -3,7 +3,7 @@
 gText_0985_0000::
 	.string "Kupikir kamu bisa\nmelakukan pekerjaan lebih baik dari ini!\nAku percaya padamu...\p\fBerusaha lebih keras mulai\nsekarang, oke!?\p"
 gText_0985_0001::
-	.string "Kehidupan hewan-hewan\nbergantung pada Anda!\p\fAnda harus merawat mereka dengan lebih baik\ndaripada ini!\p"
+	.string "Kehidupan hewan-hewan\nbergantung pada kamu!\p\fAnda harus merawat mereka dengan lebih baik\ndaripada ini!\p"
 gText_0985_0002::
 	.string "Aku tahu mereka harus\nmati suatu saat...\nTetap saja...hiks...mendengus...\p\fAku benci kalau itu terjadi!\p"
 gText_0985_0003::

@@ -54,7 +54,7 @@ gText_1050_0024::
 gText_1050_0025::
 	.string "Tapi aku sudah memberimu \na Permata Kebenaran. \nJadi, kali ini tidak ada hadiah. \p"
 gText_1050_0026::
-	.string "Hadiah Anda adalah \nPermata Kebenaran. \p"
+	.string "Hadiah kamu adalah \nPermata Kebenaran. \p"
 gText_1050_0027::
 	.string "Tadinya aku akan memberimu \nPermata Kebenaran sebagai hadiah,\ntapi tanganmu penuh,\p\nsayang sekali. \p"
 gText_1050_0028::

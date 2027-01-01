@@ -3,9 +3,9 @@
 gText_0123_0000::
 	.string "Kemana kamu pergi?\p"
 gText_0123_0001::
-	.string "Saya belum membersihkan \nlantai atas.\nTolong jangan naik dulu.\p"
+	.string "Aku belum membersihkan \nlantai atas.\nTolong jangan naik dulu.\p"
 gText_0123_0002::
-	.string "Saya belum mengambil\ndi lantai atas.\nTolong jangan naik dulu.\p"
+	.string "Aku belum mengambil\ndi lantai atas.\nTolong jangan naik dulu.\p"
 gText_0123_0003::
 	.string "Tolong jangan naik ke atas.\p"
 @ pad hex: 0000

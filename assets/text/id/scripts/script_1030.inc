@@ -16,7 +16,7 @@ gText_1030_0005::
 gText_1030_0006::
 	.string "Apa maksudnya \nmemberiku sesuatu seperti \nini?\p"
 gText_1030_0007::
-	.string "Terima kasih telah menunjukkan ini\nkepada saya. Saya harap May tumbuh \nsehat dan bahagia seperti Anda.\p"
+	.string "Terima kasih telah menunjukkan ini\nkepada saya. Aku harap May tumbuh \nsehat dan bahagia seperti kamu.\p"
 gText_1030_0008::
 	.string "Rubah bisa berbahaya, \n lho. Lebih baik atur \nyang itu gratis. \p"
 gText_1030_0009::
@@ -26,17 +26,17 @@ gText_1030_0010::
 gText_1030_0011::
 	.string "Ahh...Baunya harum sekali!\p"
 gText_1030_0012::
-	.string "Ingin belajar cara \nmembuat es krim?\p\fMungkin aku akan membuatkannya untuk\ndia sepanjang waktu.\p\fYang kamu butuhkan hanyalah Gula, \nSusu, dan Telur, dan tentu saja \ntentu saja Kocokan dan \p\na Pot.\p\fMungkin suka saat saya mengiris \nNanas dan Apel dengan\npisauku dan menambahkannya ke \p\ndengan Madu. Saya sendiri suka \n dengan Wild Grapes. Anda \nharus mencobanya.\p"
+	.string "Ingin belajar cara \nmembuat es krim?\p\fMungkin aku akan membuatkannya untuk\ndia sepanjang waktu.\p\fYang kamu butuhkan hanyalah Gula, \nSusu, dan Telur, dan tentu saja \ntentu saja Kocokan dan \p\na Pot.\p\fMungkin suka saat saya mengiris \nNanas dan Apel dengan\npisauku dan menambahkannya ke \p\ndengan Madu. Aku sendiri suka \n dengan Wild Grapes. Kamu \nharus mencobanya.\p"
 gText_1030_0013::
 	.string "Bulu Biru, ya?\nSiapa gadis yang beruntung?\nJangan kehilangan keberanian sekarang!\p"
 gText_1030_0014::
 	.string "Pernah dengar tempat bernama\nLembah Lupakan-aku-jangan?\p\fAku dengar \xFF,\ndi sana ada \nyang bagus dengan kuda.\p"
 gText_1030_0015::
-	.string "Saya suka mengunjungi \nRumah Walikota pada hari Senin.\p"
+	.string "Aku suka mengunjungi \nRumah Walikota pada hari Senin.\p"
 gText_1030_0016::
 	.string "Hari ini adalah hari Pemandian Air Panasku.\nSyukurlah cuacanya cerah.\p"
 gText_1030_0017::
-	.string "Saya selalu merasa \nlebih baik setelah beberapa waktu di \nPemandian Air Panas!\p"
+	.string "Aku selalu merasa \nlebih baik setelah beberapa waktu di \nPemandian Air Panas!\p"
 gText_1030_0018::
 	.string "Dan saya akan pergi ke \nPemandian Air Panas hari ini! Selalu\nhujan di saat terburuk!\p"
 gText_1030_0019::
@@ -44,35 +44,35 @@ gText_1030_0019::
 gText_1030_0020::
 	.string "Hanya aku dan May yang tinggal\ndi sini, jadi pasti membosankan\nuntuk orang sepertimu. \p"
 gText_1030_0021::
-	.string "Saya memeriksa hewan setiap \ndan setiap pagi. \p\fJika Anda malas, Anda tidak akan pernah\ntahu apa yang mungkin terjadi!\p"
+	.string "Aku memeriksa hewan setiap \ndan setiap pagi. \p\fJika kamu malas, kamu tidak akan pernah\ntahu apa yang mungkin terjadi!\p"
 gText_1030_0022::
 	.string "Anjing memang pintar, \n lho. Semakin sering kamu bermain\nmenangkap dengan seekor anjing, semakin baik \p\n. \p"
 gText_1030_0023::
-	.string "Apakah Anda ingat untuk \nMeletakkan Sapi dan Ayam Anda \ndi Gudang?\p"
+	.string "Apakah kamu ingat untuk \nMeletakkan Sapi dan Ayam kamu \ndi Gudang?\p"
 gText_1030_0024::
 	.string "Kamu akan masuk angin jika\nkamu tidak berhati-hati!\p"
 gText_1030_0025::
 	.string "Apakah kamu datang untuk bermain?\p"
 gText_1030_0026::
-	.string "Datanglah kapan pun Anda mau, sekarang!\p"
+	.string "Datanglah kapan pun kamu mau, sekarang!\p"
 gText_1030_0027::
-	.string "Apakah pertanian Anda berjalan\ndengan baik? Pasti \n pekerjaan yang cukup berat untuk memulihkan tempat\p\n itu, tapi semoga berhasil!\p"
+	.string "Apakah pertanian kamu berjalan\ndengan baik? Pasti \n pekerjaan yang cukup berat untuk memulihkan tempat\p\n itu, tapi semoga berhasil!\p"
 gText_1030_0028::
-	.string "Saya yakin Anda bisa melakukan apa saja\njika Anda bertekad!\p"
+	.string "Aku yakin kamu bisa melakukan apa saja\njika kamu bertekad!\p"
 gText_1030_0029::
-	.string "Saya pikir Walikota melakukan\npekerjaan yang bagus, bukan?\p"
+	.string "Aku pikir Walikota melakukan\npekerjaan yang bagus, bukan?\p"
 gText_1030_0030::
-	.string "Ayah Thomas adalah Walikota\njuga lho. Saya ingin tahu\napa yang akan dilakukan Harris. \p"
+	.string "Ayah Thomas adalah Walikota\njuga lho. Aku ingin tahu\napa yang akan dilakukan Harris. \p"
 gText_1030_0031::
 	.string "Aku penasaran bagaimana nasib Saibara dan \nEllen. Kita semua \nharus lebih sering bertemu.\p"
 gText_1030_0032::
 	.string "Dapatkan banyak teman di sini, \n\xFF!. \nAnda tidak akan menyesalinya.\p"
 gText_1030_0033::
-	.string "Apakah Anda ingin berendam\ndi Pemandian Air Panas juga?\p"
+	.string "Apakah kamu ingin berendam\ndi Pemandian Air Panas juga?\p"
 gText_1030_0034::
 	.string "May bilang airnya \nterlalu panas, jadi dia selalu \nmenunggu di luar.\p"
 gText_1030_0035::
-	.string "Saya sangat menyukai Pemandian Air Panas!\nSenang rasanya memilikinya begitu \ndekat dengan rumah saya!\p"
+	.string "Aku sangat menyukai Pemandian Air Panas!\nSenang rasanya memilikinya begitu \ndekat dengan rumah saya!\p"
 gText_1030_0036::
 	.string "Jika aku tidak memiliki \nMusim semi yang panas untuk membuatku terus maju....\nAku rasa aku tidak bisa mempertahankan \p\nup lagi!\p"
 gText_1030_0037::

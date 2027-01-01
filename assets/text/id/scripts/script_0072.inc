@@ -8,7 +8,7 @@ gText_0072_0001::
 gText_0072_0002::
 	.string "Bergembiralah, Elli! \p"
 gText_0072_0003::
-	.string "Jika Anda berkata begitu...\p"
+	.string "Jika kamu berkata begitu...\p"
 gText_0072_0004::
 	.string "Elli membuatkan makan malam untuk Stu, \ntapi dia bilang dia tidak mau\nmemakannya dan kehabisan!\p.........\p"
 gText_0072_0005::
@@ -16,7 +16,7 @@ gText_0072_0005::
 gText_0072_0006::
 	.string "Jika aku bisa menggunakan kakiku, aku sendiri yang akan\nmenyeretnya kembali ke sini\n, tapi...\p"
 gText_0072_0007::
-	.string "Saya tahu! Maukah kamu mengambilkannya\nuntuk kami, \xFF!? \p\fDia mungkin berada di dekat \nGereja. Ya?\p"
+	.string "Aku tahu! Maukah kamu mengambilkannya\nuntuk kami, \xFF!? \p\fDia mungkin berada di dekat \nGereja. Ya?\p"
 gText_0072_0008::
 	.string "Maaf, tidak."
 gText_0072_0009::
@@ -52,7 +52,7 @@ gText_0072_0023::
 gText_0072_0024::
 	.string "Ini dia!\p"
 gText_0072_0025::
-	.string "Saya membuat bunga kering ini. \nMengapa Anda tidak menganggapnya sebagai\n terima kasih saya telah membantu kami \p\nkeluar hari ini?\p"
+	.string "Aku membuat bunga kering ini. \nMengapa kamu tidak menganggapnya sebagai\n terima kasih saya telah membantu kami \p\nkeluar hari ini?\p"
 gText_0072_0026::
 	.string "Syukurlah. \p"
 gText_0072_0027::

@@ -8,7 +8,7 @@ gText_0653_0001::
 gText_0653_0002::
 	.string "Tidak"
 gText_0653_0003::
-	.string "Apakah ini memberi Anda \nide?\p"
+	.string "Apakah ini memberi kamu \nide?\p"
 gText_0653_0004::
 	.string "Hari jadi kami"
 gText_0653_0005::

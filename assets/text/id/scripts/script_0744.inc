@@ -7,7 +7,7 @@ gText_0744_0001::
 gText_0744_0002::
 	.string "Itu indah...\p"
 gText_0744_0003::
-	.string "Anda benar-benar menemukannya...?\p"
+	.string "Kamu benar-benar menemukannya...?\p"
 gText_0744_0004::
 	.string "Sungguh luar biasa! \nIni adalah \nBunga Putih yang terkenal...\p"
 gText_0744_0005::
@@ -15,5 +15,5 @@ gText_0744_0005::
 gText_0744_0006::
 	.string "Terima kasih, \xFF!. \nSaya akan menghargainya. \p"
 gText_0744_0007::
-	.string "Anda membuat Ellen sangat \nbahagia. \p"
+	.string "Kamu membuat Ellen sangat \nbahagia. \p"
 @ pad hex: 000000

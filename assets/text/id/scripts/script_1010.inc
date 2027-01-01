@@ -14,7 +14,7 @@ gText_1010_0004::
 gText_1010_0005::
 	.string "Benar-benar kejutan!...\nTerima kasih, sekarang.\p"
 gText_1010_0006::
-	.string "Apa yang Anda harapkan dari saya\n dengan ini!?...\p"
+	.string "Apa yang kamu harapkan dari saya\n dengan ini!?...\p"
 gText_1010_0007::
 	.string "Ha ha ha...Lucu sekali!\p"
 gText_1010_0008::
@@ -26,11 +26,11 @@ gText_1010_0010::
 gText_1010_0011::
 	.string "Parfum ya?\nBukankah aku sudah memberikan yang sama\nkepada Ann bertahun-tahun yang lalu...?\p\fYah, aku akan memberikan ini \nkepadanya. Terima kasih.\p"
 gText_1010_0012::
-	.string "Sebagai ucapan terima kasih, saya akan memberi tahu\nresep Fondue Keju\nSaya yang terkenal. Pernahkah Anda\p\nmendengarnya?\p\fJangan lupakan ini sekarang.\p\fBahan satu-satunya adalah \nKeju. Gunakan Pisau untuk \nmemotongnya menjadi potongan-potongan kecil.\p\fYang kamu butuhkan hanyalah Panci!\nJika kamu ingin membuatnya\nlebih baik lagi, coba tambahkan\p\nGaram atau Anggur. \p\fAnda akan menyukainya!\p"
+	.string "Sebagai ucapan terima kasih, saya akan memberi tahu\nresep Fondue Keju\nSaya yang terkenal. Pernahkah kamu\p\nmendengarnya?\p\fJangan lupakan ini sekarang.\p\fBahan satu-satunya adalah \nKeju. Gunakan Pisau untuk \nmemotongnya menjadi potongan-potongan kecil.\p\fYang kamu butuhkan hanyalah Panci!\nJika kamu ingin membuatnya\nlebih baik lagi, coba tambahkan\p\nGaram atau Anggur. \p\fAnda akan menyukainya!\p"
 gText_1010_0013::
 	.string "Kamu memerlukan \nFeather Biru ini untuk melamar, jadi jagalah\nbaik-baik. \p\nSemoga berhasil!\p"
 gText_1010_0014::
-	.string "Tahukah Anda bahwa Pencinta Makanan yang\nmenilai Festival Memasak?\nDia benar-benar hebat dalam\p\ndunia memasak. \p\fDia makan masakan \ndi seluruh dunia lho!\p"
+	.string "Tahukah kamu bahwa Pencinta Makanan yang\nmenilai Festival Memasak?\nDia benar-benar hebat dalam\p\ndunia memasak. \p\fDia makan masakan \ndi seluruh dunia lho!\p"
 gText_1010_0015::
 	.string "Selamat datang! Oh, itu kamu,\n\xFF!.\p"
 gText_1010_0016::
@@ -38,7 +38,7 @@ gText_1010_0016::
 gText_1010_0017::
 	.string "Bagaimana kabar Ann?\p"
 gText_1010_0018::
-	.string "Saya harap Ann tidak menyebabkan\nbanyak masalah bagi Anda!\p"
+	.string "Aku harap Ann tidak menyebabkan\nbanyak masalah bagi kamu!\p"
 gText_1010_0019::
 	.string "Cliff adalah pria yang sangat baik.\nDia bilang dia mungkin akan tinggal \ndi sini selamanya!\p"
 gText_1010_0020::
@@ -52,13 +52,13 @@ gText_1010_0023::
 gText_1010_0024::
 	.string "Luangkan waktumu.\p"
 gText_1010_0025::
-	.string "Jadi, Anda akhirnya memutuskan \nuntuk berkunjung!\p"
+	.string "Jadi, kamu akhirnya memutuskan \nuntuk berkunjung!\p"
 gText_1010_0026::
 	.string "Makanlah, kamu butuh energi!\p"
 gText_1010_0027::
 	.string "Apakah kamu datang untuk \nistirahat, \xFF!?\p"
 gText_1010_0028::
-	.string "Saya tidak pernah mendapat kesempatan untuk\nliburan! \nDisertai pekerjaan,\p\nSaya kira...\p"
+	.string "Aku tidak pernah mendapat kesempatan untuk\nliburan! \nDisertai pekerjaan,\p\nSaya kira...\p"
 gText_1010_0029::
 	.string "Ini saat yang aneh...\p"
 gText_1010_0030::

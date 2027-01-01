@@ -3,7 +3,7 @@
 gText_1284_0000::
 	.string "Yaaawn!...Aku pasti\ntidur nyenyak malam ini!\p"
 gText_1284_0001::
-	.string "Saya dengar kamu menang.\nBagus sekali!\p"
+	.string "Aku dengar kamu menang.\nBagus sekali!\p"
 gText_1284_0002::
 	.string "Jangan khawatir, \n\xFF!. \p"
 @ pad hex: 00

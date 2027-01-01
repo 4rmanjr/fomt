@@ -5,7 +5,7 @@ gText_0956_0000::
 gText_0956_0001::
 	.string "Pernikahannya dilangsungkan hari ini. \nKamu ikut, kan? \p"
 gText_0956_0002::
-	.string "Anda sekarang dapat mencium pengantin wanita. \p"
+	.string "Kamu sekarang dapat mencium pengantin wanita. \p"
 gText_0956_0003::
 	.string "Bersulang untuk pengantin baru! \p"
 @ pad hex: 00

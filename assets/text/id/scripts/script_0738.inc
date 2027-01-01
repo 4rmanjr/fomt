@@ -6,29 +6,29 @@ gText_0738_0000::
 gText_0738_0001::
 	.string "Begini...\nSaya terlibat dalam pertandingan membanggakan\ndengan Walikota \p\nkota berikutnya, dan...\p"
 gText_0738_0002::
-	.string "Saya harus membawakan Berlian\nkepadanya hari ini.  \p"
+	.string "Aku harus membawakan Berlian\nkepadanya hari ini.  \p"
 gText_0738_0003::
-	.string "Saya harus membawakan Gelang\nkepadanya hari ini.  \p"
+	.string "Aku harus membawakan Gelang\nkepadanya hari ini.  \p"
 gText_0738_0004::
-	.string "Saya harus membawakan Green\nPepper untuknya hari ini.  \p"
+	.string "Aku harus membawakan Green\nPepper untuknya hari ini.  \p"
 gText_0738_0005::
-	.string "Saya harus membawakan Golden\nEgg kepadanya hari ini.  \p"
+	.string "Aku harus membawakan Golden\nEgg kepadanya hari ini.  \p"
 gText_0738_0006::
-	.string "Saya harus membawa Rumput Hitam\nkepadanya hari ini.  \p"
+	.string "Aku harus membawa Rumput Hitam\nkepadanya hari ini.  \p"
 gText_0738_0007::
-	.string "Saya harus membawakan White\nGrass kepadanya hari ini.  \p"
+	.string "Aku harus membawakan White\nGrass kepadanya hari ini.  \p"
 gText_0738_0008::
-	.string "Saya harus membawakan Truffle\nuntuknya hari ini.  \p"
+	.string "Aku harus membawakan Truffle\nuntuknya hari ini.  \p"
 gText_0738_0009::
-	.string "Saya harus membawakan Moon\nStone kepadanya hari ini.  \p"
+	.string "Aku harus membawakan Moon\nStone kepadanya hari ini.  \p"
 gText_0738_0010::
-	.string "Saya harus membawakan AEPFE\nApple kepadanya hari ini.  \p"
+	.string "Aku harus membawakan AEPFE\nApple kepadanya hari ini.  \p"
 gText_0738_0011::
-	.string "Saya harus membawakan Beras\nKue untuknya hari ini.  \p"
+	.string "Aku harus membawakan Beras\nKue untuknya hari ini.  \p"
 gText_0738_0012::
 	.string "Aku minta maaf karena menanyakan hal ini padamu\nsecara tiba-tiba, tapi kamu\nsatu-satunya orang yang bisa aku \p\nberpaling!\p\fAku mengandalkanmu!\nAku tidak ingin kehilangan muka!\p"
 gText_0738_0013::
-	.string "Bisakah saya mengandalkan Anda\nuntuk ini? \p"
+	.string "Bisakah saya mengandalkan kamu\nuntuk ini? \p"
 gText_0738_0014::
 	.string "Tentu!"
 gText_0738_0015::

@@ -23,9 +23,9 @@ gText_0891_0009::
 gText_0891_0010::
 	.string "Benarkah...?\p"
 gText_0891_0011::
-	.string "Tapi aku senang aku melakukannya. \p\fAku telah melihat semua\njenis kota, dan menjalani\nsendiri. Saya menikmati diri saya sendiri. \p"
+	.string "Tapi aku senang aku melakukannya. \p\fAku telah melihat semua\njenis kota, dan menjalani\nsendiri. Aku menikmati diri saya sendiri. \p"
 gText_0891_0012::
-	.string "Saya berharap saya bisa begitu bebas...\p"
+	.string "Aku berharap saya bisa begitu bebas...\p"
 gText_0891_0013::
 	.string "Apakah kamu serius?\p"
 gText_0891_0014::

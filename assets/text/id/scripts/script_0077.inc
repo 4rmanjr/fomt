@@ -3,6 +3,6 @@
 gText_0077_0000::
 	.string "Bagaimana kalau di sini?\nSaya rasa tidak akan ada orang yang \nmengganggu. \p"
 gText_0077_0001::
-	.string "Saya akan merasa terhormat!\p"
+	.string "Aku akan merasa terhormat!\p"
 gText_0077_0002::
 	.string "Aku akan memberi tahu nenekku\ntentang pernikahan itu. \p\fAku yakin dia dan Stu akan\nsangat bahagia untukku! \p\fAku hanya bersama ibu dan ayahku\nmasih hidup...\p"

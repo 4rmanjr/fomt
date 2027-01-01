@@ -7,7 +7,7 @@ gText_0656_0001::
 gText_0656_0002::
 	.string "Istrimu tidak sakit.\p"
 gText_0656_0003::
-	.string "Anda akan menjadi orang tua.\nSelamat!\p"
+	.string "Kamu akan menjadi orang tua.\nSelamat!\p"
 gText_0656_0004::
 	.string "Selamat, Elli.\nKamu selalu menginginkan seorang bayi.\p"
 gText_0656_0005::
@@ -15,7 +15,7 @@ gText_0656_0005::
 gText_0656_0006::
 	.string "Aku tidak percaya aku sebenarnya\nhamil!\p"
 gText_0656_0007::
-	.string "Saya tidak sabar untuk memberi tahu \nNenek dan semuanya!\nAyo pulang!\p"
+	.string "Aku tidak sabar untuk memberi tahu \nNenek dan semuanya!\nAyo pulang!\p"
 gText_0656_0008::
 	.string "Aku tidak percaya aku akan\nmenjadi seorang ayah...\nIni luar biasa!\p"
 @ pad hex: 00

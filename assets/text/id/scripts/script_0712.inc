@@ -9,7 +9,7 @@ gText_0712_0002::
 gText_0712_0003::
 	.string "Oh, jangan sungkan...\nAku hanya...err...\nkau tahu...\p"
 gText_0712_0004::
-	.string ".......\n\xFF!!\nSudah berapa lama Anda \p\nberdiri di sana!?\p"
+	.string ".......\n\xFF!!\nSudah berapa lama kamu \p\nberdiri di sana!?\p"
 gText_0712_0005::
 	.string "Dia ada di sini\nsepanjang waktu.\p"
 gText_0712_0006::

@@ -4,7 +4,7 @@
 gText_0219_0000::
 	.string "Di sini sudah ada telurnya.\nSemoga segera menetas...\p"
 gText_0219_0001::
-	.string "Inkubator\nJika Anda menaruh telur di sini,\ntelur akan menetas dalam beberapa hari.\p"
+	.string "Inkubator\nJika kamu menaruh telur di sini,\ntelur akan menetas dalam beberapa hari.\p"
 gText_0219_0002::
-	.string "Sudah penuh, jadi Anda \ntidak dapat mengerami lagi.\p"
+	.string "Sudah penuh, jadi kamu \ntidak dapat mengerami lagi.\p"
 @ pad hex: 0000

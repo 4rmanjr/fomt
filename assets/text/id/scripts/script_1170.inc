@@ -3,5 +3,5 @@
 gText_1170_0000::
 	.string "Menurutku, sangat bagus bagi anak-anak\nuntuk hidup bersama hewan. \p\fBeberapa orang tua bahkan tidak membiarkan\nanak-anak mereka memelihara anjing!\p"
 gText_1170_0001::
-	.string "Saya akan mendukung \nSapi Anda. \p"
+	.string "Aku akan mendukung \nSapi kamu. \p"
 @ pad hex: 00

@@ -3,4 +3,4 @@
 gText_1268_0000::
 	.string "Entah kenapa aku merasa \nDomba memahamiku. \p"
 gText_1268_0001::
-	.string "Domba Anda memiliki wajah yang baik. \p"
+	.string "Domba kamu memiliki wajah yang baik. \p"

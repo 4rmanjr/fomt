@@ -20,7 +20,7 @@ gText_0620_0007::
 gText_0620_0008::
 	.string "Sebaiknya aku minta maaf \nnanti...\p"
 gText_0620_0009::
-	.string "Terima kasih telah memikirkan tentang\nsaya, tetapi bukankah Anda \nlupa \xFF*?\p"
+	.string "Terima kasih telah memikirkan tentang\nsaya, tetapi bukankah kamu \nlupa \xFF*?\p"
 gText_0620_0010::
 	.string "\xFF* beruntung\nmemiliki ayah\n yang penuh perhatian!\p"
 gText_0620_0011::

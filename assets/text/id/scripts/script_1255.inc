@@ -3,5 +3,5 @@
 gText_1255_0000::
 	.string "Di sinilah kamu dapat memasang \ntaruhanmu atau menukar perlombaan\nmedali dengan hadiah.\p\fJuga, datanglah kepadaku ketika \nkamu siap untuk balapan. \p"
 gText_1255_0001::
-	.string "Anda bisa bertaruh bahkan jika Anda\nbalapan, lho. Kebanyakan orang\nbertaruh pada diri mereka sendiri. \p"
+	.string "Kamu bisa bertaruh bahkan jika kamu\nbalapan, lho. Kebanyakan orang\nbertaruh pada diri mereka sendiri. \p"
 @ pad hex: 000000

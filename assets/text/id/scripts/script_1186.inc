@@ -5,5 +5,5 @@ gText_1186_0000::
 gText_1186_0001::
 	.string "Selamat atas kemenangannya!\p"
 gText_1186_0002::
-	.string "Sayang sekali. Saya pikir\nkamu pasti menang. \p"
+	.string "Sayang sekali. Aku pikir\nkamu pasti menang. \p"
 @ pad hex: 000000

@@ -12,5 +12,5 @@ gText_0879_0003::
 gText_0879_0004::
 	.string "Untuk pasangan muda! \p"
 gText_0879_0005::
-	.string "Baiklah, datanglah jika Anda mendapat \n kesempatan. \p"
+	.string "Baiklah, datanglah jika kamu mendapat \n kesempatan. \p"
 @ pad hex: 0000

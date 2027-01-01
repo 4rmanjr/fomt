@@ -18,13 +18,13 @@ gText_0732_0006::
 gText_0732_0007::
 	.string "Jangan sebutkan itu. \nSampai waktu berikutnya. \p"
 gText_0732_0008::
-	.string "Menurutku Puding adalah mata pelajaran \n yang bagus untuk kelas hari ini. \p\fYang Anda butuhkan hanyalah Telur, Susu, \nGula, dan Oven untuk \nmemasak semuanya. \p\fRasanya lebih enak dengan\nFruit atau Corn Flakes. \nCobalah!\p"
+	.string "Menurutku Puding adalah mata pelajaran \n yang bagus untuk kelas hari ini. \p\fYang kamu butuhkan hanyalah Telur, Susu, \nGula, dan Oven untuk \nmemasak semuanya. \p\fRasanya lebih enak dengan\nFruit atau Corn Flakes. \nCobalah!\p"
 gText_0732_0009::
 	.string "Pelajaran hari ini adalah \nKue Keju. \nMakanan penutup yang cukup canggih \p\n, bukan?\p\fTerbuat dari Keju, \nTelur, dan Susu, serta \nGula sebagai pemanisnya. \p\fKamu memerlukan Panci, Pengocok, \ndan Oven. \p\fAnda juga dapat menambahkan Madu \npada acara-acara khusus. \p"
 gText_0732_0010::
 	.string "Pelajaran hari ini akan membahas \nApple Pie. \p\fSaya tahu Ellen sangat menyukai \nresep ini. \p\fDia akan senang jika kamu \nmembawakannya beberapa. \p\fBahannya adalah Telur, Tepung, \ndan Mentega. \nKamu memerlukan Pisau, Panci, \p\nA Rolling Pin, dan Oven.\p\fIni tidak mudah, tapi \nsangat lezat. \p"
 gText_0732_0011::
-	.string "Saya khawatir lain kali akan menjadi\npelajaran terakhir kita. \p"
+	.string "Aku khawatir lain kali akan menjadi\npelajaran terakhir kita. \p"
 gText_0732_0012::
 	.string "Benarkah? Mengapa?\p"
 gText_0732_0013::
@@ -38,5 +38,5 @@ gText_0732_0016::
 gText_0732_0017::
 	.string "Itu saja untuk Makanan penutup saya \nKelas. \p"
 gText_0732_0018::
-	.string "Jangan sebutkan itu. Saya \nsenang bisa berbagi\nresep ini. \p"
+	.string "Jangan sebutkan itu. Aku \nsenang bisa berbagi\nresep ini. \p"
 @ pad hex: 00

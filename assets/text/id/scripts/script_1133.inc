@@ -3,5 +3,5 @@
 gText_1133_0000::
 	.string "Anjing sangat pintar!\nMungkin sebaiknya saya memeliharanya \nsebagai anjing penjaga...\p"
 gText_1133_0001::
-	.string "Anda akan berkompetisi?\nSaya akan mendukung Anda! \p"
+	.string "Kamu akan berkompetisi?\nSaya akan mendukung kamu! \p"
 @ pad hex: 00

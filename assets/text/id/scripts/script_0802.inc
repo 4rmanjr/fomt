@@ -3,5 +3,5 @@
 gText_0802_0000::
 	.string "Sejak dia kehilangan istri \ndan putrinya di \npegunungan, Gotz mengambil \p\n untuk berpatroli \nmereka di waktu luangnya. \p"
 gText_0802_0001::
-	.string "Saya sangat berterima kasih kepada \ndia untuk itu. \p"
+	.string "Aku sangat berterima kasih kepada \ndia untuk itu. \p"
 @ pad hex: 0000

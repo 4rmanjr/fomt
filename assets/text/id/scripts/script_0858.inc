@@ -24,7 +24,7 @@ gText_0858_0009::
 gText_0858_0010::
 	.string "Ya, ini hari ulang tahunku!\p\fKamu belum bilang apa-apa, \njadi kupikir kamu lupa. \p"
 gText_0858_0011::
-	.string "Saya tidak sabar untuk memiliki anak...!\p"
+	.string "Aku tidak sabar untuk memiliki anak...!\p"
 gText_0858_0012::
 	.string "Aku sangat bersenang-senang hari ini!\nAku akan tidur nyenyak...\p"
 gText_0858_0013::

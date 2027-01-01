@@ -9,7 +9,7 @@ gText_0944_0002::
 gText_0944_0003::
 	.string "Jangan memaksakan diri terlalu \nbanyak, sekarang. \p"
 gText_0944_0004::
-	.string "Dokter...Saya tersentuh Anda \nmengkhawatirkan saya! \p"
+	.string "Dokter...Aku tersentuh kamu \nmengkhawatirkan saya! \p"
 gText_0944_0005::
 	.string "Yah, aku tidak bisa menjalankan \nClinic tanpamu! \p"
 gText_0944_0006::
@@ -19,5 +19,5 @@ gText_0944_0007::
 gText_0944_0008::
 	.string "Tidak-tidak apa-apa. \p"
 gText_0944_0009::
-	.string "Oke, jika Anda berkata begitu...\p"
+	.string "Oke, jika kamu berkata begitu...\p"
 @ pad hex: 000000

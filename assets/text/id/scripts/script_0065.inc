@@ -18,9 +18,9 @@ gText_0065_0006::
 gText_0065_0007::
 	.string "Bisakah kamu memikirkan sesuatu\nyang kamu suka? Bagi saya...?\p"
 gText_0065_0008::
-	.string "Saya suka suaranya!\n\xFF), benar!\p"
+	.string "Aku suka suaranya!\n\xFF), benar!\p"
 gText_0065_0009::
-	.string "Anda tidak keberatan jika saya terus\nbekerja di Perpustakaan,\nbukan? \p"
+	.string "Kamu tidak keberatan jika saya terus\nbekerja di Perpustakaan,\nbukan? \p"
 gText_0065_0010::
 	.string "Terima kasih, \xFF). \p"
 gText_0065_0011::

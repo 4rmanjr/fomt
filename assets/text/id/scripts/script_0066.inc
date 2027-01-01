@@ -16,15 +16,15 @@ gText_0066_0005::
 gText_0066_0006::
 	.string "Hei! Kemana kamu pergi!\p"
 gText_0066_0007::
-	.string "Halo. Anda bukan dari \nsekitar sini, kan?\p"
+	.string "Halo. Kamu bukan dari \nsekitar sini, kan?\p"
 gText_0066_0008::
-	.string "Maafkan aku. \nKamu pasti orang baru\ndi peternakan, kan? \p\fSaya pernah mendengar rumor \ntentang Anda! \p"
+	.string "Maafkan aku. \nKamu pasti orang baru\ndi peternakan, kan? \p\fSaya pernah mendengar rumor \ntentang kamu! \p"
 gText_0066_0009::
 	.string "Namaku Elli. \nSaya bekerja di Klinik. \p"
 gText_0066_0010::
 	.string "Apakah kamu merasa tidak enak badan, \n\xFF!?\p"
 gText_0066_0011::
-	.string "Benarkah? Merupakan ide\n yang bagus untuk meminta Dokter \n memeriksa Anda jika Anda \p\nmerasa sangat lelah. \p\nJaga dirimu. \p"
+	.string "Benarkah? Merupakan ide\n yang bagus untuk meminta Dokter \n memeriksa kamu jika kamu \p\nmerasa sangat lelah. \p\nJaga dirimu. \p"
 gText_0066_0012::
 	.string "Ngomong-ngomong...\p"
 gText_0066_0013::
@@ -34,11 +34,11 @@ gText_0066_0014::
 gText_0066_0015::
 	.string "Stu sangat merepotkan!\nMaaf dia merepotkan!\p"
 gText_0066_0016::
-	.string "Jangan terlalu marah. \nYang saya lakukan hanyalah menunjukkan kepada Anda\nsebuah bug!\p"
+	.string "Jangan terlalu marah. \nYang saya lakukan hanyalah menunjukkan kepada kamu\nsebuah bug!\p"
 gText_0066_0017::
 	.string "Tahukah kamu \nSaya benci serangga? \p"
 gText_0066_0018::
-	.string "Saya pikir mungkin Anda\n akan menyukainya!\p"
+	.string "Aku pikir mungkin kamu\n akan menyukainya!\p"
 gText_0066_0019::
 	.string "Jangan main-main denganku,\nStu! \p"
 gText_0066_0020::

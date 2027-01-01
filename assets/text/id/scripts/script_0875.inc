@@ -19,7 +19,7 @@ gText_0875_0007::
 gText_0875_0008::
 	.string "...Terima kasih.\p"
 gText_0875_0009::
-	.string "...Jangan sebutkan itu. \nAyo kembali, oke? \p\fDan mari kita diam tentang \nini. Saya tidak ingin siapa pun\n khawatir. \p"
+	.string "...Jangan sebutkan itu. \nAyo kembali, oke? \p\fDan mari kita diam tentang \nini. Aku tidak ingin siapa pun\n khawatir. \p"
 gText_0875_0010::
 	.string "Oke. \p"
 @ pad hex: 0000

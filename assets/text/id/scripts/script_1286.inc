@@ -3,6 +3,6 @@
 gText_1286_0000::
 	.string "Aku ingin memasukkan Dombaku,\ntapi mereka bilang \nterlalu muda!\p\nIni tidak adil! Menurutku\nusia tidak menjadi masalah sama sekali!\p"
 gText_1286_0001::
-	.string "Saya sangat senang Anda menang, \n\xFF!!\p"
+	.string "Aku sangat senang kamu menang, \n\xFF!!\p"
 gText_1286_0002::
 	.string "Jangan merasa buruk, \n\xFF!.\p"

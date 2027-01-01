@@ -8,7 +8,7 @@ gText_0349_0001::
 gText_0349_0002::
 	.string "Keluar"
 gText_0349_0003::
-	.string "Anda belum membuat apa pun.\p"
+	.string "Kamu belum membuat apa pun.\p"
 gText_0349_0004::
 	.string "Masak di sini.\nAnda tidak bisa memasak sambil \nmemegang sesuatu.\p"
 @ pad hex: 00

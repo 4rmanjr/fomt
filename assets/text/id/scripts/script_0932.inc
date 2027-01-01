@@ -3,15 +3,15 @@
 gText_0932_0000::
 	.string "Mary, novelmu \nsangat bagus! \p"
 gText_0932_0001::
-	.string "Anda bersungguh-sungguh?\nItu membuat saya senang saya \nmenulisnya. \p"
+	.string "Kamu bersungguh-sungguh?\nItu membuat saya senang saya \nmenulisnya. \p"
 gText_0932_0002::
-	.string "Saya rasa kamu akan menjadi \nlebih baik lagi dengan latihan! \p"
+	.string "Aku rasa kamu akan menjadi \nlebih baik lagi dengan latihan! \p"
 gText_0932_0003::
 	.string "Dan saya tidak bisa berbuat apa-apa...\p"
 gText_0932_0004::
 	.string "Ada apa, Gray? \p"
 gText_0932_0005::
-	.string "Aku hanya tidak menjadi lebih baik \nmenjadi pandai besi! \p\fSaya tidak punya bakat apa pun, \ntidak seperti Anda...\p"
+	.string "Aku hanya tidak menjadi lebih baik \nmenjadi pandai besi! \p\fSaya tidak punya bakat apa pun, \ntidak seperti kamu...\p"
 gText_0932_0006::
 	.string "Itu salah, Gray! \p"
 gText_0932_0007::
@@ -19,11 +19,11 @@ gText_0932_0007::
 gText_0932_0008::
 	.string "Hmm...\nApakah kamu suka menjadi \npandai besi, Gray?\p"
 gText_0932_0009::
-	.string "......Saya kira begitu.\p"
+	.string "......Aku kira begitu.\p"
 gText_0932_0010::
 	.string "Apakah kamu suka atau tidak?\p"
 gText_0932_0011::
-	.string "Saya pikir apa pun yang Anda\ncoba lakukan...\nSeorang pandai besi atau penulis.\p\fJika Anda benar-benar menyukai apa yang Anda\nlakukan, Anda akan ahli dalam hal itu.\p"
+	.string "Aku pikir apa pun yang kamu\ncoba lakukan...\nSeorang pandai besi atau penulis.\p\fJika kamu benar-benar menyukai apa yang kamu\nlakukan, kamu akan ahli dalam hal itu.\p"
 gText_0932_0012::
 	.string "Tentu saja, saya belum bisa menulis \nnovel sungguhan. \p"
 gText_0932_0013::

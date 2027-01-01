@@ -3,7 +3,7 @@
 gText_0908_0000::
 	.string "Cliff, kenapa kamu tidak mencoba \nmembuka diri kepada orang-orang\ndi kota ini lebih sering? Mereka\p\nsemuanya bagus sekali, lho. \p"
 gText_0908_0001::
-	.string "Saya tidak tahu kenapa, tapi \nsulit berbicara dengan \norang baru.\p"
+	.string "Aku tidak tahu kenapa, tapi \nsulit berbicara dengan \norang baru.\p"
 gText_0908_0002::
 	.string "Tapi kamu tidak keberatan \nberbicara denganku!\p"
 gText_0908_0003::
@@ -21,7 +21,7 @@ gText_0908_0008::
 gText_0908_0009::
 	.string "Bukankah kamu sudah memesan makan siang? \nSaya membawanya. \p"
 gText_0908_0010::
-	.string "Saya benar-benar lupa! \nSaya minta maaf. \p"
+	.string "Aku benar-benar lupa! \nSaya minta maaf. \p"
 gText_0908_0011::
 	.string "Ini dia. \p"
 gText_0908_0012::

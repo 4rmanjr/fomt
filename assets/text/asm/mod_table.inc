@@ -488,7 +488,7 @@
 		.word gScriptReloc0485
 		.word gScriptReloc0486
 		.word gScriptReloc0487
-		.word gScriptReloc0488
+		.word gScript0488
 		.word gScriptReloc0489
 		.word gScriptReloc0490
 		.word gScriptReloc0491
@@ -656,7 +656,7 @@
 		.word gScriptReloc0653
 		.word gScriptReloc0654
 		.word gScriptReloc0655
-		.word gScript0656
+		.word gScriptReloc0656
 		.word gScript0657
 		.word gScriptReloc0658
 		.word gScriptReloc0659
@@ -880,7 +880,7 @@
 		.word gScriptReloc0877
 		.word gScriptReloc0878
 		.word gScriptReloc0879
-		.word gScript0880
+		.word gScriptReloc0880
 		.word gScriptReloc0881
 		.word gScriptReloc0882
 		.word gScriptReloc0883
@@ -935,7 +935,7 @@
 		.word gScriptReloc0932
 		.word gScriptReloc0933
 		.word gScriptReloc0934
-		.word gScriptReloc0935
+		.word gScript0935
 		.word gScriptReloc0936
 		.word gScriptReloc0937
 		.word gScriptReloc0938
@@ -1089,7 +1089,7 @@
 		.word gScriptReloc1086
 		.word gScriptReloc1087
 		.word gScriptReloc1088
-		.word gScriptReloc1089
+		.word gScript1089
 		.word gScriptReloc1090
 		.word gScriptReloc1091
 		.word gScriptReloc1092
@@ -1149,7 +1149,7 @@
 		.word gScriptReloc1146
 		.word gScriptReloc1147
 		.word gScriptReloc1148
-		.word gScript1149
+		.word gScriptReloc1149
 		.word gScriptReloc1150
 		.word gScriptReloc1151
 		.word gScriptReloc1152
@@ -1208,7 +1208,7 @@
 		.word gScript1205
 		.word gScriptReloc1206
 		.word gScriptReloc1207
-		.word gScriptReloc1208
+		.word gScript1208
 		.word gScriptReloc1209
 		.word gScriptReloc1210
 		.word gScriptReloc1211

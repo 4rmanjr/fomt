@@ -3,5 +3,5 @@
 gText_1271_0000::
 	.string "Semua Domba ini terlihat \ndibesarkan dan dirawat dengan baik!\p"
 gText_1271_0001::
-	.string "Saya harap Domba Anda menang!\p"
+	.string "Aku harap Domba kamu menang!\p"
 @ pad hex: 00

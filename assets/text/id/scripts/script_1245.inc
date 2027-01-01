@@ -4,7 +4,7 @@
 gText_1245_0000::
 	.string "Besok Musim Gugur \nPacuan Kuda di Lapangan.\p\fJika kamu punya Kuda yang\nbisa masuk, kamu harus \nmencobanya. \p"
 gText_1245_0001::
-	.string "Besok Musim Gugur \nPacuan Kuda di Lapangan.\p\fJika Anda memiliki Kuda yang bagus, \nAnda harus mencoba masuk.\p"
+	.string "Besok Musim Gugur \nPacuan Kuda di Lapangan.\p\fJika kamu memiliki Kuda yang bagus, \nAnda harus mencoba masuk.\p"
 gText_1245_0002::
 	.string "Hai, \xFF!. \nBesok adalah Kuda \nPacuan di Lapangan. \p\fAnda berpikir untuk ikut serta?\p"
 gText_1245_0003::

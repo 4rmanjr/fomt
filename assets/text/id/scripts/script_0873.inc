@@ -9,7 +9,7 @@ gText_0873_0002::
 gText_0873_0003::
 	.string "Kamu tahu satu-satunya alasan \ndia pergi adalah untuk mencari cara \nuntuk menyembuhkan ibumu! \p\fDia hanya berusaha melindungi\nkeluarganya lho. \p"
 gText_0873_0004::
-	.string "...Saya kira Anda benar. \p"
+	.string "...Aku kira kamu benar. \p"
 gText_0873_0005::
 	.string "Kita harus mengurus \nsemuanya sampai dia \nkembali, kan?! \p"
 gText_0873_0006::

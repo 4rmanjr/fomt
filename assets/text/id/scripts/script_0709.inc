@@ -22,7 +22,7 @@ gText_0709_0008::
 gText_0709_0009::
 	.string "Tentu saja tidak. \nAku yakin dia akan senang\nterkejut.\p"
 gText_0709_0010::
-	.string "saya tahu. Saya tidak sabar!\p"
+	.string "saya tahu. Aku tidak sabar!\p"
 gText_0709_0011::
 	.string "Aku tahu aku tidak biasanya berada di sini,\ntapi aku ingin memesan \nhadiah untuk ibuku, tapi rahasiakan\p\nitu. \p\fItulah mengapa saya meminta Zack mail-\nmemesannya untuk saya.\p"
 gText_0709_0012::
@@ -40,7 +40,7 @@ gText_0709_0017::
 gText_0709_0018::
 	.string "Kalau begitu aku tidak akan \nmemberitahumu!\p"
 gText_0709_0019::
-	.string "Saya tidak bisa memberi tahu seseorang yang \ntidak bisa menjaga bibirnya \ntersegel!\x09\x09\x09\x09\x09\p"
+	.string "Aku tidak bisa memberi tahu seseorang yang \ntidak bisa menjaga bibirnya \ntersegel!\x09\x09\x09\x09\x09\p"
 gText_0709_0020::
 	.string "Aku pulang sekarang.\nTerima kasih, Zack. \p"
 gText_0709_0021::

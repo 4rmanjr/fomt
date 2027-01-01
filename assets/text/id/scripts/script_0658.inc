@@ -7,7 +7,7 @@ gText_0658_0001::
 gText_0658_0002::
 	.string "Istrimu tidak sakit.\p"
 gText_0658_0003::
-	.string "Anda akan menjadi orang tua.\nSelamat!\p"
+	.string "Kamu akan menjadi orang tua.\nSelamat!\p"
 gText_0658_0004::
 	.string "Mary, kamu akan punya \na bayi. Selamat!\p"
 gText_0658_0005::

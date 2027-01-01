@@ -1,4 +1,4 @@
 @ rom: (script 931) size 0x98 sha256:0869eb9d605f772707d08a28aacdc6fc0945b8eafc4d7983e9a81325fbeafac4
 @ CODE hex: 4400000023072300210600000021130000002105000000211f00000022a100212f0000002307212c0000002300212100000021200000002307230321050000002307218000000020
 gText_0931_0000::
-	.string "Novel Mary... Saya tidak sabar\nmenunggu untuk membacanya!\p"
+	.string "Novel Mary... Aku tidak sabar\nmenunggu untuk membacanya!\p"

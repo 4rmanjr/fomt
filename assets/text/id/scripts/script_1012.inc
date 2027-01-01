@@ -24,7 +24,7 @@ gText_1012_0009::
 gText_1012_0010::
 	.string "Baunya enak sekali!\p\fTerima kasih, saya akan mengingat ini!\p"
 gText_1012_0011::
-	.string "Sungguh bulu yang indah\nini! Maksudmu itu untuk \nmelamar seseorang?\p\fRomantis sekali! Saya yakin ini \nsangat efektif!\p"
+	.string "Sungguh bulu yang indah\nini! Maksudmu itu untuk \nmelamar seseorang?\p\fRomantis sekali! Aku yakin ini \nsangat efektif!\p"
 gText_1012_0012::
 	.string "Di Lembah Lupakan-aku-tidak, \ntempat tinggalku, ada\nseseorang bernama \p\n\xFF,. Dia benar-benar seorang\nnelayan ulung.\p"
 gText_1012_0013::
@@ -34,27 +34,27 @@ gText_1012_0014::
 gText_1012_0015::
 	.string "\xFF!, apakah kamu\nsuka memasak?\p\fCobalah resep ini.\p"
 gText_1012_0016::
-	.string "Pernahkah Anda mendengar tentang \nJus Anggur Liar?\p\fYang Anda perlukan hanya Liar\nAnggur, Anggur, dan Ungu\nRumput. \p\fMasukkan saja semuanya ke dalam\nPot, dan Anda sudah siap!\p\fMudah ya?\p"
+	.string "Pernahkah kamu mendengar tentang \nJus Anggur Liar?\p\fYang kamu perlukan hanya Liar\nAnggur, Anggur, dan Ungu\nRumput. \p\fMasukkan saja semuanya ke dalam\nPot, dan kamu sudah siap!\p\fMudah ya?\p"
 gText_1012_0017::
-	.string "Tahukah kamu cara membuat \nCorn Flakes?\p\fYang perlu kamu lakukan hanyalah memasukkan \nCorn ke dalam Oven atau Fry\nPan, lalu gunakan a\p\nRolling Pin. \p\fJika Anda menambahkan Susu atau \nbuah lainnya, rasanya akan lebih\nlebih enak!\p"
+	.string "Tahukah kamu cara membuat \nCorn Flakes?\p\fYang perlu kamu lakukan hanyalah memasukkan \nCorn ke dalam Oven atau Fry\nPan, lalu gunakan a\p\nRolling Pin. \p\fJika kamu menambahkan Susu atau \nbuah lainnya, rasanya akan lebih\nlebih enak!\p"
 gText_1012_0018::
 	.string "Tahukah kamu cara membuat\nKeripik Soba?\p\fYang kamu butuhkan hanyalah Soba \nTepung dan Panci. \p\fApa, menurutmu \nkedengarannya tidak enak?\p\fYah, menurutku kamu bisa \nmenambahkan kecap...\p"
 gText_1012_0019::
-	.string "Tahukah kamu cara membuat\nMountain Stew?\p\fBahannya adalah Wortel,\nRebung, dan Jamur.\p\fKamu membutuhkan Pisau dan \nGula dan Garam juga.\p\fAkan terasa seperti milikmu \n buatan ibu! Jika Anda ingin \nmeningkatkannya, tambahkan Ikan.\p"
+	.string "Tahukah kamu cara membuat\nMountain Stew?\p\fBahannya adalah Wortel,\nRebung, dan Jamur.\p\fKamu membutuhkan Pisau dan \nGula dan Garam juga.\p\fAkan terasa seperti milikmu \n buatan ibu! Jika kamu ingin \nmeningkatkannya, tambahkan Ikan.\p"
 gText_1012_0020::
 	.string "Tahukah kamu tentang \nKue Beras Panggang?\p\fYang kamu butuhkan hanyalah Kue Beras\ndan Wajan atau Oven.\p\fSemudah itu?\nKamu juga bisa menambahkan \nbumbu lainnya.\p"
 gText_1012_0021::
-	.string "Pernahkah Anda mendengar tentang \nJagung Panggang? \p\fKedengarannya enak bukan?\nYang kamu butuhkan hanya Jagung dan\nOven. Kecap membuatnya\p\nlebih enak lagi!\p"
+	.string "Pernahkah kamu mendengar tentang \nJagung Panggang? \p\fKedengarannya enak bukan?\nYang kamu butuhkan hanya Jagung dan\nOven. Kecap membuatnya\p\nlebih enak lagi!\p"
 gText_1012_0022::
-	.string "Kamu terlihat sangat lelah. Anda \ntahu apa penawar terbaik\n terhadap Kelelahan? Campurkan \p\nTurbojolt dari Klinik\ndengan Rumput Hijau dalam \nMixer! Itu akan membuat Anda\p\nmerasa lebih baik dalam sekejap!\p"
+	.string "Kamu terlihat sangat lelah. Kamu \ntahu apa penawar terbaik\n terhadap Kelelahan? Campurkan \p\nTurbojolt dari Klinik\ndengan Rumput Hijau dalam \nMixer! Itu akan membuat kamu\p\nmerasa lebih baik dalam sekejap!\p"
 gText_1012_0023::
-	.string "Tahukah kamu cara membuat\nJus Sayur?\p\fIni satu-satunya cara untuk membuat \nanak-anak muda jaman sekarang\nmakan sayur-sayuran mereka!\p\fMasukkan Mentimun, Wortel,\ndan Kubis ke dalam Mixer.\p\fTentu saja, Anda juga bisa menggunakan \nsayuran lainnya.\p\f"
+	.string "Tahukah kamu cara membuat\nJus Sayur?\p\fIni satu-satunya cara untuk membuat \nanak-anak muda jaman sekarang\nmakan sayur-sayuran mereka!\p\fMasukkan Mentimun, Wortel,\ndan Kubis ke dalam Mixer.\p\fTentu saja, kamu juga bisa menggunakan \nsayuran lainnya.\p\f"
 gText_1012_0024::
 	.string "Sudahkah kamu belajar cara membuat\nRoti Kari?\p\fKamu membutuhkan Roti, Kari\nBubuk, dan Minyak. \p\fSatu-satunya yang lain adalah \nFry Pan. \p\fAnda dapat melakukan banyak \nvariasi dengan yang satu ini.\p"
 gText_1012_0025::
-	.string "Pernahkah Anda mendengar tentang \nApple Soufle?\p\fYang Anda butuhkan hanyalah Apel\ndan Wajan Penggorengan.\p\fEnak seperti gurun pasir. \nTambahkan gula jika Anda mau.\p"
+	.string "Pernahkah kamu mendengar tentang \nApple Soufle?\p\fYang kamu butuhkan hanyalah Apel\ndan Wajan Penggorengan.\p\fEnak seperti gurun pasir. \nTambahkan gula jika kamu mau.\p"
 gText_1012_0026::
-	.string "Apakah Anda membutuhkan saya?\p"
+	.string "Apakah kamu membutuhkan saya?\p"
 gText_1012_0027::
 	.string "Ada banyak makanan enak\ndi Mineral Town.\nSaya suka makan!...\p"
 gText_1012_0028::

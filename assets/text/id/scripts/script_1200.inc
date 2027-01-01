@@ -10,7 +10,7 @@ gText_1200_0002::
 gText_1200_0003::
 	.string "Jangan mengundang."
 gText_1200_0004::
-	.string "Saya ingin sekali!\nTerima kasih sudah bertanya!\p"
+	.string "Aku ingin sekali!\nTerima kasih sudah bertanya!\p"
 gText_1200_0005::
-	.string "Anda tidak memberi tahu saya bahwa Anda \nakan datang, \n\xFF). \p"
+	.string "Kamu tidak memberi tahu saya bahwa kamu \nakan datang, \n\xFF). \p"
 @ pad hex: 000000

@@ -21,9 +21,9 @@ gText_1293_0008::
 gText_1293_0009::
 	.string "Makanlah sekarang!\p"
 gText_1293_0010::
-	.string "Saya merasa mual karena makan \nterlalu banyak yang manis-manis...Saya \nsudah merasakan gigi berlubang.\p"
+	.string "Aku merasa mual karena makan \nterlalu banyak yang manis-manis...Aku \nsudah merasakan gigi berlubang.\p"
 gText_1293_0011::
-	.string "Hari ini adalah Festival Labu \n, jadi saya membuat beberapa \nsuguhan untuk \xFF*\p\ndan kamu. Saya hanya berharap \nrasanya oke...\p"
+	.string "Hari ini adalah Festival Labu \n, jadi saya membuat beberapa \nsuguhan untuk \xFF*\p\ndan kamu. Aku hanya berharap \nrasanya oke...\p"
 gText_1293_0012::
 	.string "Hari ini adalah Festival Labu \n. \p\fAku membuat banyak camilan untuk\n\xFF* dan \nkamu. Makanlah!\p"
 gText_1293_0013::

@@ -5,7 +5,7 @@ gText_1305_0000::
 gText_1305_0001::
 	.string "Halo! \nAyo masuk! \p"
 gText_1305_0002::
-	.string "Mary mengundangmu, ya?\nSaya harap Anda menikmatinya.\p\fApakah Anda ingin mendengar tentang\ntanaman yang saya teliti?\p"
+	.string "Mary mengundangmu, ya?\nSaya harap kamu menikmatinya.\p\fApakah kamu ingin mendengar tentang\ntanaman yang saya teliti?\p"
 gText_1305_0003::
 	.string "Ayah! Jangan bosan \n\xFF!!\p"
 gText_1305_0004::

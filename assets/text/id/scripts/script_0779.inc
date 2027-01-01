@@ -16,7 +16,7 @@ gText_0779_0005::
 gText_0779_0006::
 	.string "Apa yang kulakukan...?\p\fAku baru saja...um...membersihkan\ndi sekitar sini. \p"
 gText_0779_0007::
-	.string "Jangan melihatku seperti itu!\nOK, aku akan berhenti berbohong. \p\fSaya sedang berburu \nJamur, Anda tahu. \p"
+	.string "Jangan melihatku seperti itu!\nOK, aku akan berhenti berbohong. \p\fSaya sedang berburu \nJamur, kamu tahu. \p"
 gText_0779_0008::
 	.string "Daerah ini selalu\nbagus untuk berburu Jamur.\p\fPada Musim Gugur Jamur \n keluar, dan bahkan seseorang\n seperti saya yang tidak punya uang dapat \p\nmenikmati makanan lezat. \p\fKamu tidak akan memberi tahu siapa pun \ntentang tempat ini, bukan?\p"
 gText_0779_0009::
@@ -26,11 +26,11 @@ gText_0779_0010::
 gText_0779_0011::
 	.string "Tidak"
 gText_0779_0012::
-	.string "Anda memiliki rasa terima kasih saya. \nSebagai ucapan terima kasih, aku akan membiarkan \npintu belakang ini terbuka untukmu\p\n sekitar waktu ini setiap hari.\p\fDatang dan pergi sesukamu. \p"
+	.string "Kamu memiliki rasa terima kasih saya. \nSebagai ucapan terima kasih, aku akan membiarkan \npintu belakang ini terbuka untukmu\p\n sekitar waktu ini setiap hari.\p\fDatang dan pergi sesukamu. \p"
 gText_0779_0013::
 	.string "Sekarang kembali ke \nJamur...\p"
 gText_0779_0014::
 	.string "Jangan lupa tentang \npintu ini!\p"
 gText_0779_0015::
-	.string "Saya rasa kamu benar...\nTidak benar menyimpan \ntempat seperti ini untuk \p\ndiriku sendiri. Itu terlalu egois. \p\fMulai sekarang, aku akan membiarkan \npintu belakang ini terbuka untukmu\nsekitar waktu ini setiap hari.\p\fDatang dan pergi sesukamu. \p"
+	.string "Aku rasa kamu benar...\nTidak benar menyimpan \ntempat seperti ini untuk \p\ndiriku sendiri. Itu terlalu egois. \p\fMulai sekarang, aku akan membiarkan \npintu belakang ini terbuka untukmu\nsekitar waktu ini setiap hari.\p\fDatang dan pergi sesukamu. \p"
 @ pad hex: 000000

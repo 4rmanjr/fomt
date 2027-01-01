@@ -9,7 +9,7 @@ gText_0781_0002::
 gText_0781_0003::
 	.string "Ayah! Ayo cepat! \nIni tentang Tebing!!\p"
 gText_0781_0004::
-	.string "Syukurlah Anda\n terjadi ketika Anda melakukannya, \n\xFF!. \p"
+	.string "Syukurlah kamu\n terjadi ketika kamu melakukannya, \n\xFF!. \p"
 gText_0781_0005::
 	.string "Syukurlah dia \naman! Apa yang dia lakukan \ndi sana? \p"
 gText_0781_0006::

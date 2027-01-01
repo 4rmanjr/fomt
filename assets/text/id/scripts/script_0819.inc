@@ -3,7 +3,7 @@
 gText_0819_0000::
 	.string "Apakah kamu tidak tahu bagaimana harus \nberperilaku, anak muda?\p"
 gText_0819_0001::
-	.string "Jika tujuan Anda adalah \nmenghina kami semua, \nAnda telah melakukan pekerjaan dengan baik!\p"
+	.string "Jika tujuan kamu adalah \nmenghina kami semua, \nAnda telah melakukan pekerjaan dengan baik!\p"
 gText_0819_0002::
 	.string "Tahukah kamu kenapa aku marah?\nHarusnya kamu tahu!\p"
 gText_0819_0003::
@@ -13,13 +13,13 @@ gText_0819_0004::
 gText_0819_0005::
 	.string "Bagaimana kamu bisa melakukan sesuatu\nseperti itu kepada semua orang!?\p\fBagaimana kamu bisa menghina kami \nseperti itu?!\p"
 gText_0819_0006::
-	.string "Ini adalah kesalahan besar\nyang Anda buat. \nAku tahu semua orang membuat \nkesalahan ketika mereka masih muda, \ntapi ini sungguh sangat\ntidak bisa dimaafkan!\nMengapa kamu tidak bijak?\p"
+	.string "Ini adalah kesalahan besar\nyang kamu buat. \nAku tahu semua orang membuat \nkesalahan ketika mereka masih muda, \ntapi ini sungguh sangat\ntidak bisa dimaafkan!\nMengapa kamu tidak bijak?\p"
 gText_0819_0007::
-	.string "Anda tidak punya alasan! \nIni merupakan penghinaan terhadap Alam!\p"
+	.string "Kamu tidak punya alasan! \nIni merupakan penghinaan terhadap Alam!\p"
 gText_0819_0008::
 	.string "Aku bahkan tidak tahu \n harus berkata apa padamu...\p"
 gText_0819_0009::
-	.string "Tentu saja semua orang marah \npadamu! \p\nItu karena Emas\nKayu itu! \p\fJika Anda menghormati salah satu dari kami,\nAnda akan menghapusnya sekarang!!\p"
+	.string "Tentu saja semua orang marah \npadamu! \p\nItu karena Emas\nKayu itu! \p\fJika kamu menghormati salah satu dari kami,\nAnda akan menghapusnya sekarang!!\p"
 gText_0819_0010::
 	.string "Semua orang di Kota Mineral \n marah padamu!\p\fJika kamu tidak berdamai, \nAku akan terpaksa \nmenangkapmu!\p"
 gText_0819_0011::
@@ -37,7 +37,7 @@ gText_0819_0016::
 gText_0819_0017::
 	.string "Aku bahkan pernah mendengar tentangmu \ndi kota tempat tinggalku!\p\fKamu seharusnya malu pada\ndirimu sendiri, lho!\p"
 gText_0819_0018::
-	.string "Anda telah berhasil membangkitkan\nbahkan kemarahan saya. Segera perbaiki \ncaramu!\p"
+	.string "Kamu telah berhasil membangkitkan\nbahkan kemarahan saya. Segera perbaiki \ncaramu!\p"
 gText_0819_0019::
-	.string "Apakah Anda masih menggunakan Golden\nLumber? \p\fSungguh orang yang mengerikan!\nIni merupakan penghinaan bagi semua orang,\njadi segera hapus!\p"
+	.string "Apakah kamu masih menggunakan Golden\nLumber? \p\fSungguh orang yang mengerikan!\nIni merupakan penghinaan bagi semua orang,\njadi segera hapus!\p"
 @ pad hex: 000000

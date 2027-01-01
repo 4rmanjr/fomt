@@ -16,11 +16,11 @@ gText_0993_0005::
 gText_0993_0006::
 	.string "Terima kasih, \xFF)!\nAku sangat senang bisa menikah denganmu!\p"
 gText_0993_0007::
-	.string "Saya sangat menyukainya!\nTerima kasih banyak!\p"
+	.string "Aku sangat menyukainya!\nTerima kasih banyak!\p"
 gText_0993_0008::
 	.string "Terima kasih, \xFF).\nKamu yang terhebat!\p"
 gText_0993_0009::
-	.string "Terima kasih! Saya menyukainya!\p"
+	.string "Terima kasih! Aku menyukainya!\p"
 gText_0993_0010::
 	.string "Terima kasih, \xFF).\nSaya sangat senang...\p"
 gText_0993_0011::
@@ -32,7 +32,7 @@ gText_0993_0013::
 gText_0993_0014::
 	.string "Apa ini?\nAku sama sekali tidak suka ini!\nIni makan malammu.\p"
 gText_0993_0015::
-	.string "Saya tidak suka ini!\p"
+	.string "Aku tidak suka ini!\p"
 gText_0993_0016::
 	.string "Hmmph!\nBagaimana kamu bisa \nbegitu bodoh!?...\p\fBuang ini sendiri!\p"
 gText_0993_0017::
@@ -52,17 +52,17 @@ gText_0993_0023::
 gText_0993_0024::
 	.string "Ini untukku?!...\nLuar biasa!...Aku merasa sangat...\n...seperti wanita!\p"
 gText_0993_0025::
-	.string "Anda memberikan ini kepada saya?\nSaya menyukainya! Terima kasih\nbanyak!\p\fKamu hebat, \xFF).\p"
+	.string "Kamu memberikan ini kepada saya?\nSaya menyukainya! Terima kasih\nbanyak!\p\fKamu hebat, \xFF).\p"
 gText_0993_0026::
-	.string "Ini untukku?!\nTerima kasih! Saya tidak sabar untuk \nmenunjukkannya kepada Ibu!\p"
+	.string "Ini untukku?!\nTerima kasih! Aku tidak sabar untuk \nmenunjukkannya kepada Ibu!\p"
 gText_0993_0027::
 	.string "Ini untukku?!\nTerima kasih! Baunya enak sekali!\p"
 gText_0993_0028::
 	.string "Tahukah kamu?\nKai sudah memberiku\nJenis Parfum yang sama...\p\fBerikan ini kepada seseorang yang\nsangat kamu sukai.\p"
 gText_0993_0029::
-	.string "Anda memberikan Parfum\n ini kepada saya? Benarkah?...\p\fTerima kasih banyak!\p"
+	.string "Kamu memberikan Parfum\n ini kepada saya? Benarkah?...\p\fTerima kasih banyak!\p"
 gText_0993_0030::
-	.string "Terima kasih!\nApakah Anda memberikan hadiah kepada\nsemua orang, atau hanya saya?...\p"
+	.string "Terima kasih!\nApakah kamu memberikan hadiah kepada\nsemua orang, atau hanya saya?...\p"
 gText_0993_0031::
 	.string "Terima kasih!\p\fSaya tidak sabar untuk memakannya!\nSaya tahu hari ini akan\nmenjadi luar biasa!\p"
 gText_0993_0032::
@@ -84,25 +84,25 @@ gText_0993_0039::
 gText_0993_0040::
 	.string "Hebat! Aku akan membuatkanmu makan malam\nterbaik yang pernah ada!\p"
 gText_0993_0041::
-	.string "Saya kira Anda \nterlalu sibuk...Oh baiklah...\p"
+	.string "Aku kira kamu \nterlalu sibuk...Oh baiklah...\p"
 gText_0993_0042::
 	.string "Besok adalah Festival Malam Berbintang\nMalam, jadi ayo\npesta di rumahku!\p\fAku baru belajar resep baru\nKue dari Anna!\p"
 gText_0993_0043::
-	.string "Saya pikir saya merasa \naneh...Saya hanya senang \nSaya tidak sakit!\p"
+	.string "Aku pikir saya merasa \naneh...Aku hanya senang \nSaya tidak sakit!\p"
 gText_0993_0044::
 	.string "Aku hanya sedikit \nlebih lapar dari biasanya, \nitu saja!\p"
 gText_0993_0045::
 	.string "Selamat pagi!\nAku sering berguling-guling dalam\ntidur, jadi aku sangat khawatir\p\ftentang bayiku sehingga aku tidak\ntidur sama sekali...!\p"
 gText_0993_0046::
-	.string "Atau...Apakah ada yang namanya\nterlalu senang untuk \ntidur?  Saya pikir begitu...\p"
+	.string "Atau...Apakah ada yang namanya\nterlalu senang untuk \ntidur?  Aku pikir begitu...\p"
 gText_0993_0047::
-	.string "Dokter di Klinik\nmengatakan semuanya berjalan\nbaik! Saya tidak sabar menunggu sampai\p\n ia lahir!...\p"
+	.string "Dokter di Klinik\nmengatakan semuanya berjalan\nbaik! Aku tidak sabar menunggu sampai\p\n ia lahir!...\p"
 gText_0993_0048::
 	.string "Jujur saja, aku sedikit\ntakut...\p\fIbu bilang kepadaku bahwa proses melahirkan itu\nsangat menyakitkan!\p"
 gText_0993_0049::
 	.string "................................\n................................\p"
 gText_0993_0050::
-	.string "\xFF)!!!\nElli di Klinik berkata\nbayinya akan lahir\p\nbesok! Saya sangat bersemangat!!\p"
+	.string "\xFF)!!!\nElli di Klinik berkata\nbayinya akan lahir\p\nbesok! Aku sangat bersemangat!!\p"
 gText_0993_0051::
 	.string "Ahhh....Dia lucu sekali!\p"
 gText_0993_0052::
@@ -114,7 +114,7 @@ gText_0993_0054::
 gText_0993_0055::
 	.string "Sekarang dia membuat \nsuara bayi! \nAku sangat mencintainya...!\p"
 gText_0993_0056::
-	.string "Saya akan melakukan apa saja untuk\n\xFF*....Jangan\nAnda setuju, \xFF)?\p"
+	.string "Aku akan melakukan apa saja untuk\n\xFF*....Jangan\nAnda setuju, \xFF)?\p"
 gText_0993_0057::
 	.string "\xFF* sudah bisa\nberjalan! Dia sangat maju untuk\nseusianya, bukan begitu?\p"
 gText_0993_0058::
@@ -142,13 +142,13 @@ gText_0993_0068::
 gText_0993_0069::
 	.string "Aku mendapat banyak Telur dari\nIbu, jadi kuharap ibu\nmenyukainya!\p"
 gText_0993_0070::
-	.string "Saya membuat \ntelur goreng yang enak!\p"
+	.string "Aku membuat \ntelur goreng yang enak!\p"
 gText_0993_0071::
 	.string "Selamat pagi, \xFF)!\p"
 gText_0993_0072::
 	.string "Haruskah kita berjalan kaki\n\xFF#?\p\fYah, menurutku lahan pertaniannya\nbegitu besar sehingga kita tidak perlu melakukannya!\p"
 gText_0993_0073::
-	.string "Saya suka tinggal di pertanian \nkarena makanannya \nsangat segar!\p"
+	.string "Aku suka tinggal di pertanian \nkarena makanannya \nsangat segar!\p"
 gText_0993_0074::
 	.string "Satu-satunya hal segar yang kami\nmiliki di Peternakan Unggas\nadalah Telur dan Jagung!\p"
 gText_0993_0075::
@@ -178,7 +178,7 @@ gText_0993_0086::
 gText_0993_0087::
 	.string "Hai, \xFF).\nAda apa?\p"
 gText_0993_0088::
-	.string "Saya sedang mencoba menyelesaikan beberapa \npekerjaan! Anda juga harus\nbekerja!\p"
+	.string "Aku sedang mencoba menyelesaikan beberapa \npekerjaan! Kamu juga harus\nbekerja!\p"
 gText_0993_0089::
 	.string "Selamat datang, \xFF)!\nHee-hee...\p"
 gText_0993_0090::
@@ -198,7 +198,7 @@ gText_0993_0096::
 gText_0993_0097::
 	.string "Ah, \xFF!.\nBagaimana kabarmu hari ini?\p"
 gText_0993_0098::
-	.string "Saya hanya bisa datang di\nMusim panas, jadi saya rindu \norang-orang di sini!\p"
+	.string "Aku hanya bisa datang di\nMusim panas, jadi saya rindu \norang-orang di sini!\p"
 gText_0993_0099::
 	.string "Kamu terlihat \nsibuk seperti biasa, \xFF!.\p"
 gText_0993_0100::
@@ -244,7 +244,7 @@ gText_0993_0119::
 gText_0993_0120::
 	.string "...Halo!\p"
 gText_0993_0121::
-	.string "Apakah Anda memerlukan sesuatu?\p"
+	.string "Apakah kamu memerlukan sesuatu?\p"
 gText_0993_0122::
 	.string "Apakah kamu bersenang-senang\ndi peternakanmu?\nAku sangat bosan...\p"
 gText_0993_0123::
@@ -256,9 +256,9 @@ gText_0993_0125::
 gText_0993_0126::
 	.string "Bagaimana rasanya di tempat\nAnda tinggal, \xFF!?\p"
 gText_0993_0127::
-	.string "Saya ingin mengunjungi\nbanyak tempat berbeda!\p"
+	.string "Aku ingin mengunjungi\nbanyak tempat berbeda!\p"
 gText_0993_0128::
-	.string "Saya sangat terkesan Anda\nmengelola pertanian Anda \nsendirian!\p"
+	.string "Aku sangat terkesan kamu\nmengelola pertanian kamu \nsendirian!\p"
 gText_0993_0129::
 	.string "Adikku menyukaimu,\ndan aku juga!\p"
 gText_0993_0130::
@@ -270,11 +270,11 @@ gText_0993_0132::
 gText_0993_0133::
 	.string "Dulu aku hanya menyukai \npria tampan, tapi sekarang aku \nmenyukai pria tampan, \p\nmenyukaimu...\p"
 gText_0993_0134::
-	.string "Saya selalu lebih bersantai di\nkamar saya sendiri...\p"
+	.string "Aku selalu lebih bersantai di\nkamar saya sendiri...\p"
 gText_0993_0135::
 	.string "Aku mulai mengantuk...\p"
 gText_0993_0136::
-	.string "Menurut Anda untuk apa \nGereja itu?\p\fSetiap kali saya bertanya kepada Carter, dia\n tidak akan memberi saya jawaban langsung \n!\p"
+	.string "Menurut kamu untuk apa \nGereja itu?\p\fSetiap kali saya bertanya kepada Carter, dia\n tidak akan memberi saya jawaban langsung \n!\p"
 gText_0993_0137::
 	.string "Gereja ini dibangun ketika\nSaya masih kecil.\p\fAdik saya biasa mengajak\nsaya ke sini sepanjang waktu. \p"
 gText_0993_0138::
@@ -282,10 +282,10 @@ gText_0993_0138::
 gText_0993_0139::
 	.string "Ayahku sangat mempercayai kakakku\n!\p\fDia tidak akan mengajariku \napa pun.\p"
 gText_0993_0140::
-	.string "Saya suka laut. \nPantai Mineral adalah \ntempat terbaik dari semuanya!\p"
+	.string "Aku suka laut. \nPantai Mineral adalah \ntempat terbaik dari semuanya!\p"
 gText_0993_0141::
 	.string "Ayah Kai memiliki \nrestoran di banyak \nkota.\p\fAku tidak tahu!\p"
 gText_0993_0142::
-	.string "Saya suka Musim Panas!\nPantai saat Musim Panas\nadalah favorit saya!\p"
+	.string "Aku suka Musim Panas!\nPantai saat Musim Panas\nadalah favorit saya!\p"
 gText_0993_0143::
-	.string "Pernahkah Anda makan di \nRumah Pantai?\p\fDi sana ada makanan yang\ntidak dapat Anda temukan di kota.\p"
+	.string "Pernahkah kamu makan di \nRumah Pantai?\p\fDi sana ada makanan yang\ntidak dapat kamu temukan di kota.\p"

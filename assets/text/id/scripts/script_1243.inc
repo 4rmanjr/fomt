@@ -4,7 +4,7 @@
 gText_1243_0000::
 	.string "Cantik sekali...\p"
 gText_1243_0001::
-	.string "Saya suka bulan. \p"
+	.string "Aku suka bulan. \p"
 gText_1243_0002::
 	.string "Cantik sekali!\p"
 gText_1243_0003::
@@ -20,7 +20,7 @@ gText_1243_0007::
 gText_1243_0008::
 	.string "Bulan itu sangat misterius...\nSaya pikir kita semua punya \nhubungan mendalam dengannya, tapi\p\nSaya tidak bisa mengungkapkannya dengan kata-kata. \p"
 gText_1243_0009::
-	.string "Saya selalu menyukai bulan.\nTerutama bulan pucat \nterlihat di pagi hari. \p\nCantik kan? \p"
+	.string "Aku selalu menyukai bulan.\nTerutama bulan pucat \nterlihat di pagi hari. \p\nCantik kan? \p"
 gText_1243_0010::
 	.string "Apakah hanya aku, ataukah bulan\n terlihat lebih \nindah malam ini dibandingkan \p\nbiasanya? \p"
 gText_1243_0011::
@@ -32,11 +32,11 @@ gText_1243_0013::
 gText_1243_0014::
 	.string "Bulan begitu terang, aku \nbisa melihat semuanya \nseperti di siang hari! \p"
 gText_1243_0015::
-	.string "Saya suka menghabiskan sepanjang malam\nmoongazing seperti ini...\p"
+	.string "Aku suka menghabiskan sepanjang malam\nmoongazing seperti ini...\p"
 gText_1243_0016::
 	.string "Wah! Lihat ini!\nKelihatannya enak. \nTerima kasih banyak karena \p\nmembuatnya! \p"
 gText_1243_0017::
-	.string "Anda membuat ini untuk \nberbagi dengan saya? Terima kasih!\p\fMmmm...Bagus sekali!\p"
+	.string "Kamu membuat ini untuk \nberbagi dengan saya? Terima kasih!\p\fMmmm...Bagus sekali!\p"
 gText_1243_0018::
 	.string "Kamu membuatkan Moon Dumplings\nuntukku? Kamu manis sekali!\p\fMmmm...Enak sekali!\p"
 gText_1243_0019::
@@ -54,5 +54,5 @@ gText_1243_0024::
 gText_1243_0025::
 	.string "Mengapa kita bisa melihat bulan\ndengan jelas malam ini?\p\fMengapa hanya\nmalam ini?\p"
 gText_1243_0026::
-	.string "Saya suka menghabiskan sepanjang malam \nmoongazing seperti ini...\p"
+	.string "Aku suka menghabiskan sepanjang malam \nmoongazing seperti ini...\p"
 @ pad hex: 0000

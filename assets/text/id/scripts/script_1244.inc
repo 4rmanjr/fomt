@@ -28,11 +28,11 @@ gText_1244_0011::
 gText_1244_0012::
 	.string "Meskipun bulan\nmalam ini akan sangat indah...?\p"
 gText_1244_0013::
-	.string "Anda tidak datang untuk melihat\nbulan? \p"
+	.string "Kamu tidak datang untuk melihat\nbulan? \p"
 gText_1244_0014::
 	.string "Sayang sekali!\nHanya setahun sekali...\p"
 gText_1244_0015::
 	.string "Sayang sekali.\nApakah kamu lelah? \p"
 gText_1244_0016::
-	.string "Saya akan tidur \nlebih awal malam ini. \p"
+	.string "Aku akan tidur \nlebih awal malam ini. \p"
 @ pad hex: 00

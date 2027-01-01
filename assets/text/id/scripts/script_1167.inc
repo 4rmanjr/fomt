@@ -3,5 +3,5 @@
 gText_1167_0000::
 	.string "Dulu aku tidak suka Susu,\ntapi sekarang aku menyukainya. \p"
 gText_1167_0001::
-	.string "Saya harap Anda menang, \n\xFF!. \p"
+	.string "Aku harap kamu menang, \n\xFF!. \p"
 @ pad hex: 000000

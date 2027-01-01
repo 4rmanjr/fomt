@@ -18,7 +18,7 @@ gText_0686_0006::
 gText_0686_0007::
 	.string "Jangan khawatir, ini hanya \nsebuah goresan. \p"
 gText_0686_0008::
-	.string "Saya sangat lega!\p"
+	.string "Aku sangat lega!\p"
 gText_0686_0009::
 	.string "Dia baik-baik saja kali ini, tapi kamu\nharus sangat\nwaspada di usia ini.\p"
 gText_0686_0010::

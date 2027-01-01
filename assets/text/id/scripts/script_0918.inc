@@ -5,6 +5,6 @@ gText_0918_0000::
 gText_0918_0001::
 	.string "Bisakah kamu datang \nke pesta pernikahan hari ini? \p"
 gText_0918_0002::
-	.string "Anda sekarang dapat mencium pengantin wanita. \p"
+	.string "Kamu sekarang dapat mencium pengantin wanita. \p"
 gText_0918_0003::
 	.string "Bersulang untuk pengantin baru! \p"

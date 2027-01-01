@@ -8,7 +8,7 @@ gText_0354_0001::
 gText_0354_0002::
 	.string "Ini Misteri!\p"
 gText_0354_0003::
-	.string "Saya harus meletakkan \nsesuatu terlebih dahulu.\p"
+	.string "Aku harus meletakkan \nsesuatu terlebih dahulu.\p"
 gText_0354_0004::
 	.string "Itu Orichalc!\p"
 gText_0354_0005::

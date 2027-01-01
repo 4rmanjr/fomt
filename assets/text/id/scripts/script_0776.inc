@@ -3,11 +3,11 @@
 gText_0776_0000::
 	.string "Ayo kita suruh Dokter\nmelihatmu, Stu. \p"
 gText_0776_0001::
-	.string "Saya pikir sebaiknya kita...\p"
+	.string "Aku pikir sebaiknya kita...\p"
 gText_0776_0002::
 	.string "Tapi saya merasa baik-baik saja!\p"
 gText_0776_0003::
-	.string "Anda demam!\p"
+	.string "Kamu demam!\p"
 gText_0776_0004::
 	.string "Kamu terlalu mengkhawatirkanku,\nKak!\p"
 gText_0776_0005::
@@ -17,13 +17,13 @@ gText_0776_0006::
 gText_0776_0007::
 	.string "Ah, \xFF!. \nWaktu yang tepat. \p"
 gText_0776_0008::
-	.string "tiba-tiba. \p\fMaukah Anda membantu saya dan\nmembawanya ke Klinik? \p\fSaya akan pergi mencari Dokter. \nIni hari liburnya, tapi dia akan\nmembantu kita, saya yakin. \p"
+	.string "tiba-tiba. \p\fMaukah kamu membantu saya dan\nmembawanya ke Klinik? \p\fSaya akan pergi mencari Dokter. \nIni hari liburnya, tapi dia akan\nmembantu kita, saya yakin. \p"
 gText_0776_0009::
 	.string "Terima kasih banyak. \nAku berhutang budi padamu!\p"
 gText_0776_0010::
 	.string "Ini hanya flu.\nBeri dia istirahat dan banyak\ncairan, dan dia akan baik-baik saja.\p"
 gText_0776_0011::
-	.string "Benarkah? Saya sangat lega!\p"
+	.string "Benarkah? Aku sangat lega!\p"
 gText_0776_0012::
 	.string "Lihat? Sudah kubilang!\p"
 gText_0776_0013::

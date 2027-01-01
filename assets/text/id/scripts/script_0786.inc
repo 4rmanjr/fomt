@@ -24,7 +24,7 @@ gText_0786_0009::
 gText_0786_0010::
 	.string "Itu...umm...\p"
 gText_0786_0011::
-	.string "......Saya lupa...\p"
+	.string "......Aku lupa...\p"
 gText_0786_0012::
 	.string "Sekarang kenapa aku begitu marah...?\p"
 gText_0786_0013::

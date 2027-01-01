@@ -9,7 +9,7 @@ gText_0878_0002::
 gText_0878_0003::
 	.string "(Ha!?) Apa?! Popuri!\nBagaimanapun, pernikahan kita\nhari ini, jadi sampai jumpa di sana!\p"
 gText_0878_0004::
-	.string "Anda sekarang dapat mencium pengantin wanita. \p"
+	.string "Kamu sekarang dapat mencium pengantin wanita. \p"
 gText_0878_0005::
 	.string "Ini untuk pasangan baru. \p"
 @ pad hex: 000000

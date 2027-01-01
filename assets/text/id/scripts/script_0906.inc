@@ -9,15 +9,15 @@ gText_0906_0002::
 gText_0906_0003::
 	.string "Kita belum punya banyak kesempatan \nuntuk ngobrol lho. \p"
 gText_0906_0004::
-	.string "...Saya kira.\p"
+	.string "...Aku kira.\p"
 gText_0906_0005::
 	.string "Jadi, apa yang membawamu ke \ndesa ini? \p"
 gText_0906_0006::
-	.string "...Saya sebenarnya tidak ingin \nmengatakan...\n...Maaf...\p"
+	.string "...Aku sebenarnya tidak ingin \nmengatakan...\n...Maaf...\p"
 gText_0906_0007::
 	.string "Tidak...aku minta maaf karena bertanya! \nItu bukan urusanku.\p"
 gText_0906_0008::
-	.string "Cukup beri tahu saya jika Anda membutuhkan\napa pun, oke? \p\fSaya harus kembali bekerja.\p"
+	.string "Cukup beri tahu saya jika kamu membutuhkan\napa pun, oke? \p\fSaya harus kembali bekerja.\p"
 gText_0906_0009::
 	.string "Oh, um...\p"
 gText_0906_0010::

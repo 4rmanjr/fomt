@@ -54,7 +54,7 @@ gText_1048_0024::
 gText_1048_0025::
 	.string "Penjual pengembara\nWon juga tinggal di sana.\n\n"
 gText_1048_0026::
-	.string "Dia datang dan mengambil \nbarang dari Kotak Kiriman\n Anda setiap hari (kecuali \nhari libur). Dia juga mengantarkan\napa yang Anda beli di TV \nJaringan Belanja.\n\n\n"
+	.string "Dia datang dan mengambil \nbarang dari Kotak Kiriman\n kamu setiap hari (kecuali \nhari libur). Dia juga mengantarkan\napa yang kamu beli di TV \nJaringan Belanja.\n\n\n"
 gText_1048_0027::
 	.string "Lain kali kami akan memperkenalkan\nDokter.\p"
 gText_1048_0028::

@@ -3,11 +3,11 @@
 gText_0889_0000::
 	.string "Aku senang ibumu\nmenikmati makananku. \p"
 gText_0889_0001::
-	.string "Terima kasih telah menepati \njanji Anda. \p"
+	.string "Terima kasih telah menepati \njanji kamu. \p"
 gText_0889_0002::
-	.string "Saya hanya berharap hal itu memberikan \n kebaikan baginya. \p"
+	.string "Aku hanya berharap hal itu memberikan \n kebaikan baginya. \p"
 gText_0889_0003::
-	.string "Saya juga. \p"
+	.string "Aku juga. \p"
 gText_0889_0004::
 	.string "Aku senang Rick tidak ada di rumah, \n. Dia pasti akan \n marah jika dia melihatmu \p\fdi rumahku! \p"
 gText_0889_0005::

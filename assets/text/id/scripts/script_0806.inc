@@ -5,7 +5,7 @@ gText_0806_0000::
 gText_0806_0001::
 	.string "Hei, \xFF!! \p\fAnda datang pada saat yang tepat!\p"
 gText_0806_0002::
-	.string "Soalnya, teman saya \nmeninggalkan Pancing ini untuk saya. \p\fAku tidak memancing, tapi aku juga tidak\nmembuangnya, \njuga. \p\fApakah Anda akan menggunakannya? Bagiku, kamu terlihat \nseperti nelayan yang baik!\p"
+	.string "Soalnya, teman saya \nmeninggalkan Pancing ini untuk saya. \p\fAku tidak memancing, tapi aku juga tidak\nmembuangnya, \njuga. \p\fApakah kamu akan menggunakannya? Bagiku, kamu terlihat \nseperti nelayan yang baik!\p"
 gText_0806_0003::
-	.string "Anda mendapat \nPancing!\p"
+	.string "Kamu mendapat \nPancing!\p"
 @ pad hex: 0000

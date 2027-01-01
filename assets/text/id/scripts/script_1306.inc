@@ -33,7 +33,7 @@ gText_1306_0014::
 gText_1306_0015::
 	.string "Ingin pergi ke \npuncak gunung untuk melihat \nbintang terbaik tahun ini \p\nbersama saya? \p"
 gText_1306_0016::
-	.string "Saya tidak pernah bosan \nmelihat bintang\ndari sini. \p\fMereka sangat cantik...\p"
+	.string "Aku tidak pernah bosan \nmelihat bintang\ndari sini. \p\fMereka sangat cantik...\p"
 gText_1306_0017::
 	.string "Tidak peduli berapa kali aku\nmelihatnya, mereka berubah. \p\fOrang-orang tidak berpikir begitu, tapi\ngunung dan bintang-bintang\nhidup juga lho!\p"
 gText_1306_0018::

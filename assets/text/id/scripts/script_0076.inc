@@ -12,9 +12,9 @@ gText_0076_0003::
 gText_0076_0004::
 	.string "Stu selalu membuat masalah, \ndan sama sekali tidak mempermasalahkanku!\p\fAku sudah mencoba menjadi seperti \nibu baginya, tapi menurutku tidak\n aku sudah melakukan pekerjaan dengan baik.\p"
 gText_0076_0005::
-	.string "Anda telah memanjakannya."
+	.string "Kamu telah memanjakannya."
 gText_0076_0006::
-	.string "Anda melakukan pekerjaan dengan baik!"
+	.string "Kamu melakukan pekerjaan dengan baik!"
 gText_0076_0007::
 	.string "Aku tahu seharusnya aku\nlebih ketat padanya...\p\fSemua orang di kota \nmungkin juga berpikir begitu...\nAhh...Aku akan pulang sekarang.\p"
 gText_0076_0008::

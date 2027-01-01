@@ -8,7 +8,7 @@ gText_0139_0001::
 gText_0139_0002::
 	.string "Hapus alat terkutuk."
 gText_0139_0003::
-	.string "Saya ingin mengaku."
+	.string "Aku ingin mengaku."
 gText_0139_0004::
 	.string "Hanya mengatakan 'hai'."
 gText_0139_0005::
@@ -20,7 +20,7 @@ gText_0139_0007::
 gText_0139_0008::
 	.string "Kalau begitu, mari kita berdoa...\p\fOh Harvest Goddess, tolong\nbantu kami menghilangkan \nkutukan tidak adil ini...\p"
 gText_0139_0009::
-	.string "Maaf, tetapi sepertinya Anda tidak memiliki cukup Emas.\nKembali lagi lain kali.\p"
+	.string "Maaf, tetapi sepertinya kamu tidak memiliki cukup Emas.\nKembali lagi lain kali.\p"
 gText_0139_0010::
 	.string "Apakah kamu yakin sekarang?\p"
 gText_0139_0011::
@@ -28,13 +28,13 @@ gText_0139_0011::
 gText_0139_0012::
 	.string "Bertobatlah sekali setiap hari.\p"
 gText_0139_0013::
-	.string "Apa yang ingin Anda\ntobati?\p"
+	.string "Apa yang ingin kamu\ntobati?\p"
 gText_0139_0014::
-	.string "Saya hampir tidak bisa tidur."
+	.string "Aku hampir tidak bisa tidur."
 gText_0139_0015::
-	.string "Saya terlalu banyak bekerja di HS."
+	.string "Aku terlalu banyak bekerja di HS."
 gText_0139_0016::
-	.string "Saya ingin menikah dengan HG."
+	.string "Aku ingin menikah dengan HG."
 gText_0139_0017::
 	.string "Tidur itu sangat penting\nbagi semua orang, lho!\p\fAku tahu kamu sangat sibuk,\ntapi kamu harusnya\nberistirahat sesekali.\pDewi Panen telah\nsekarang memaafkanmu.\p"
 gText_0139_0018::
@@ -42,13 +42,13 @@ gText_0139_0018::
 gText_0139_0019::
 	.string "Jangan khawatir. Harvest\nSprite membantumu karena\nmereka menginginkannya.\p\fNamun, saya menyarankan untuk memberikan\nlalu hadiah atas\nusaha mereka untuk membuat mereka bahagia.\p\fDewi Panen telah\nsekarang memaafkanmu.\p"
 gText_0139_0020::
-	.string "Apa maksudmu, kamu membuat\nSprite Panen bekerja terlalu\nkeras?! Beraninya Anda membalas\p\nkebaikan mereka dengan mengeksploitasi\nmereka! Tidakkah kamu memberi mereka\nhadiah, bajingan?\p\fDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggung akibatnya!\p"
+	.string "Apa maksudmu, kamu membuat\nSprite Panen bekerja terlalu\nkeras?! Beraninya kamu membalas\p\nkebaikan mereka dengan mengeksploitasi\nmereka! Tidakkah kamu memberi mereka\nhadiah, bajingan?\p\fDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggung akibatnya!\p"
 gText_0139_0021::
 	.string "Jadi kamu ingin menikah dengan\nDewi Panen, kan?\nSaya yakin dia sangat \p\ntersanjung dengan perhatianmu.\p\fDewi Panen telah\nsekarang memaafkanmu.\p"
 gText_0139_0022::
 	.string "A-apa!?...Kamu bilang kamu\ningin menikahi Harvest\nDewi!? Itu penghujatan!\p\nTentu saja, saya juga melakukan hal yang sama, tapi...\nTunggu! Lupakan aku bilang begitu!\p\fDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggung akibatnya!\p"
 gText_0139_0023::
-	.string "Saya tidak peduli dengan binatang."
+	.string "Aku tidak peduli dengan binatang."
 gText_0139_0024::
 	.string "Bekerja sampai saya pingsan."
 gText_0139_0025::
@@ -62,13 +62,13 @@ gText_0139_0028::
 gText_0139_0029::
 	.string "Apa maksudmu, mengerjakan\ntubuh yang diberikan kepadamu oleh \norang tuamu ke dalam\p\ntanah? Kamu harus lebih menunjukkan\nrasa hormat dan terima kasih kepada \ntubuhmu!!\p\fDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggung akibatnya!\p"
 gText_0139_0030::
-	.string "Jika penduduk kota tidak\nmenyukai Anda, itu karena alasan \p\f. Lihatlah ke dalam\nhatimu terlebih dahulu, lalu berusahalah\nmenebus kesalahan orang-orang \p\ndi sekitarmu.\p\fDewi Panen telah\nsekarang memaafkanmu.\p"
+	.string "Jika penduduk kota tidak\nmenyukai kamu, itu karena alasan \p\f. Lihatlah ke dalam\nhatimu terlebih dahulu, lalu berusahalah\nmenebus kesalahan orang-orang \p\ndi sekitarmu.\p\fDewi Panen telah\nsekarang memaafkanmu.\p"
 gText_0139_0031::
 	.string "Sekarang bahkan aku tidak terlalu menyukaimu\n! Mari kita akhiri\npercakapan ini sekarang!\p\nDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggung akibatnya!\p"
 gText_0139_0032::
-	.string "Saya kejam terhadap hewan saya."
+	.string "Aku kejam terhadap hewan saya."
 gText_0139_0033::
-	.string "Saya tidur larut malam."
+	.string "Aku tidur larut malam."
 gText_0139_0034::
 	.string "Aku membuang sampah sembarangan di jalan."
 gText_0139_0035::
@@ -78,11 +78,11 @@ gText_0139_0036::
 gText_0139_0037::
 	.string "Jangan khawatir.\nTerkadang daging lemah\nbahkan ketika roh\p\nberkehendak.\p\fDewi Panen telah\nsekarang memaafkanmu.\p"
 gText_0139_0038::
-	.string "Tidur nyenyak adalah tanda\nkemalasan di hati!\p\fSiapa yang tahu berapa banyak orang lain\nAnda merasa tidak nyaman karena\nkemalasan Anda! Kamu tidak akan mendapatkan \p\nteman yang hidup seperti itu!\p\fDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggung akibatnya!\p"
+	.string "Tidur nyenyak adalah tanda\nkemalasan di hati!\p\fSiapa yang tahu berapa banyak orang lain\nAnda merasa tidak nyaman karena\nkemalasan kamu! Kamu tidak akan mendapatkan \p\nteman yang hidup seperti itu!\p\fDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggung akibatnya!\p"
 gText_0139_0039::
 	.string "Membuang sampah\n milik sendiri seharusnya merupakan hal yang wajar.\p\fMembuang sampah orang lain\n disenyum oleh\nDewi Panen.\p\fDewi Panen telah\nsekarang memaafkanmu.\p"
 gText_0139_0040::
-	.string "...........................\n................................\nSaya sangat terperangah, saya kehilangan\nkemampuan berbicara!\p\fApa yang akan Anda pikirkan jika \nseseorang membuang sampahnya\ndi kamar tidur Anda!?\p\nAnda tidak akan menyukainya, \nmaukah?!\p\fDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggung akibatnya!\p"
+	.string "...........................\n................................\nSaya sangat terperangah, saya kehilangan\nkemampuan berbicara!\p\fApa yang akan kamu pikirkan jika \nseseorang membuang sampahnya\ndi kamar tidur kamu!?\p\nAnda tidak akan menyukainya, \nmaukah?!\p\fDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggung akibatnya!\p"
 gText_0139_0041::
 	.string "Itu cukup untuk \npengakuan hari ini.\p"
 gText_0139_0042::

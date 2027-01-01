@@ -3,5 +3,5 @@
 gText_1175_0000::
 	.string "Entah kenapa, \nkakekku tidak suka \nmengikuti kompetisi...\p\nAku yakin kami juga bisa menang!\p"
 gText_1175_0001::
-	.string "Anda akan berkompetisi, \nkan? Saya harap Anda menang!\p"
+	.string "Kamu akan berkompetisi, \nkan? Aku harap kamu menang!\p"
 @ pad hex: 000000

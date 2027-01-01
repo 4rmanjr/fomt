@@ -5,7 +5,7 @@ gText_0874_0000::
 gText_0874_0001::
 	.string "Kami memainkan permainan seperti kejar-kejaran, \ntendang kaleng, sembunyi dan \ncari...semuanya.\p"
 gText_0874_0002::
-	.string "Kami juga bergulat...\nMeskipun...Saya tidak pernah bisa \nmengalahkanmu.\p"
+	.string "Kami juga bergulat...\nMeskipun...Aku tidak pernah bisa \nmengalahkanmu.\p"
 gText_0874_0003::
 	.string "Apa maksudmu?!\nSaya tidak ingat satu pun\ntentangnya!\p"
 gText_0874_0004::

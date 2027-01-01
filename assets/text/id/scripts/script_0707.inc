@@ -23,7 +23,7 @@ gText_0707_0009::
 gText_0707_0010::
 	.string "Tapi...\p"
 gText_0707_0011::
-	.string "Saya bilang TIDAK!!...\p"
+	.string "Aku bilang TIDAK!!...\p"
 gText_0707_0012::
 	.string "Aku hanya ingin itu terlihat \nlebih bagus untukmu!!\p\fKamu tidak harus \nsangat jahat padaku...\p\fMengendus, mengendus...\p"
 gText_0707_0013::

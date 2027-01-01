@@ -3,19 +3,19 @@
 gText_0950_0000::
 	.string "Batuk...batuk...\p"
 gText_0950_0001::
-	.string "Dokter, apakah Anda baik-baik saja?\p"
+	.string "Dokter, apakah kamu baik-baik saja?\p"
 gText_0950_0002::
-	.string "Saya baik-baik saja...\p"
+	.string "Aku baik-baik saja...\p"
 gText_0950_0003::
-	.string "Mengapa Anda tidak mengambil \n hari libur? \p"
+	.string "Mengapa kamu tidak mengambil \n hari libur? \p"
 gText_0950_0004::
-	.string "Saya tidak akan pernah mengecewakan \norang-orang yang membutuhkan saya! \p"
+	.string "Aku tidak akan pernah mengecewakan \norang-orang yang membutuhkan saya! \p"
 gText_0950_0005::
 	.string "Tapi...\p"
 gText_0950_0006::
 	.string "Jangan khawatirkan aku. \nSaya tahu cara menjaga \ndiri saya sendiri. \p\f Selain itu, aku punya kamu bersamaku.\p"
 gText_0950_0007::
-	.string "Jika Anda berkata demikian, Dokter.\nJangan berlebihan! \p"
+	.string "Jika kamu berkata demikian, Dokter.\nJangan berlebihan! \p"
 gText_0950_0008::
 	.string "Jika kamu melakukannya, aku akan marah \npadamu! \p"
 gText_0950_0009::

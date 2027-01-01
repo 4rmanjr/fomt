@@ -14,11 +14,11 @@ gText_1017_0004::
 gText_1017_0005::
 	.string "Apakah kamu mencoba membujuk\naku agar kehilangan kesabaran, \n\xFF!?\p"
 gText_1017_0006::
-	.string "Saya kira Anda sudah terbiasa dengan \nbug, jika Anda bekerja di \na pertanian!\p"
+	.string "Aku kira kamu sudah terbiasa dengan \nbug, jika kamu bekerja di \na pertanian!\p"
 gText_1017_0007::
 	.string "Astaga!\nJauhkan dariku!\p"
 gText_1017_0008::
-	.string "Ini bagus sekali...!\nTerima kasih! Saya pikir saya akan memberikan \nkepada istri Harris ketika\p\ndia menikah!\p"
+	.string "Ini bagus sekali...!\nTerima kasih! Aku pikir saya akan memberikan \nkepada istri Harris ketika\p\ndia menikah!\p"
 gText_1017_0009::
 	.string "Ini sangat mewah!\p\fOh...Maksudmu ini untukku?\nAku tidak bisa menggunakannya,\ntapi aku akan memberikannya kepada \p\nistri Harris ketika dia\p\nmenikah.\p"
 gText_1017_0010::
@@ -26,15 +26,15 @@ gText_1017_0010::
 gText_1017_0011::
 	.string "Selamat!\nSiapa gadis yang beruntung, \nbolehkah saya bertanya?\p"
 gText_1017_0012::
-	.string "Pernahkah Anda mendengar tentang Lembah\nLupakan-aku-jangan?\p\fSaya mendengar ada seseorang \ndi sana bernama \xFF,\nyang sangat populer. \p\fSaya ingin bertemu dengannya...\p"
+	.string "Pernahkah kamu mendengar tentang Lembah\nLupakan-aku-jangan?\p\fSaya mendengar ada seseorang \ndi sana bernama \xFF,\nyang sangat populer. \p\fSaya ingin bertemu dengannya...\p"
 gText_1017_0013::
 	.string "Dahulu kala, seseorang\nbernama Kano pernah menginap di\nrumahku. \p\fDia dulu suka mengambil \nfoto Kota Mineral.\p\fNamun, suatu hari, dia hanya \nmeninggalkan surat dan menghilang.\p\fAku ingin tahu di mana dia sekarang?\p"
 gText_1017_0014::
 	.string "Tidak ada yang lebih \nmenyenangkan walikota selain \ndesa yang damai!\p"
 gText_1017_0015::
-	.string "Anda setidaknya harus \nberistirahat di akhir pekan, \n\xFF!!\p"
+	.string "Kamu setidaknya harus \nberistirahat di akhir pekan, \n\xFF!!\p"
 gText_1017_0016::
-	.string "Saya yakin itu tidak akan\n terjadi, bukan?\p"
+	.string "Aku yakin itu tidak akan\n terjadi, bukan?\p"
 gText_1017_0017::
 	.string "Hmmm...Sepertinya tidak\nakan berhenti. \p\fDan saya juga akan pergi ke \nAlun-Alun!\p"
 gText_1017_0018::
@@ -42,27 +42,27 @@ gText_1017_0018::
 gText_1017_0019::
 	.string "Hai, \xFF!. \nSaya berangkat berbelanja!\p"
 gText_1017_0020::
-	.string "Nah, jika bukan \n\xFF!. \p\fBagaimana Anda menikmati \nkehidupan di pertanian?\p"
+	.string "Nah, jika bukan \n\xFF!. \p\fBagaimana kamu menikmati \nkehidupan di pertanian?\p"
 gText_1017_0021::
-	.string "Saya yakin ini akan memerlukan waktu\n untuk membiasakan diri.\p\fLagipula, peternakan adalah tempat yang rumit!\p"
+	.string "Aku yakin ini akan memerlukan waktu\n untuk membiasakan diri.\p\fLagipula, peternakan adalah tempat yang rumit!\p"
 gText_1017_0022::
 	.string "Hai, \xFF!!\nApakah kamu sudah menguasai\nbertani?\p"
 gText_1017_0023::
-	.string "Saya sendiri...Saya tahu lebih banyak tentang\nmenjalankan kota daripada bertani!\p"
+	.string "Aku sendiri...Aku tahu lebih banyak tentang\nmenjalankan kota daripada bertani!\p"
 gText_1017_0024::
 	.string "Hai, \xFF!!\nSaya dengar kamu telah melakukan\ndengan baik di pertanian!\p"
 gText_1017_0025::
-	.string "Orang-orang seperti saya bergantung pada\norang-orang seperti Anda untuk menanam\nmakanan kami, \p\njadi saya berterima kasih kepada Anda!\p"
+	.string "Orang-orang seperti saya bergantung pada\norang-orang seperti kamu untuk menanam\nmakanan kami, \p\njadi saya berterima kasih kepada kamu!\p"
 gText_1017_0026::
 	.string "Hai, \xFF!. \nApakah kamu datang ke sini untuk \nberistirahat juga?\p"
 gText_1017_0027::
 	.string "Aku yakin hewan-hewan akan bahagia\ndi hari-hari seperti hari ini, ya?\p"
 gText_1017_0028::
-	.string "Halo, \xFF!. \nApakah Anda sudah menyukai \nkota kami?\p"
+	.string "Halo, \xFF!. \nApakah kamu sudah menyukai \nkota kami?\p"
 gText_1017_0029::
 	.string "Datang saja padaku jika kamu\nmendapat masalah.\nAku memberikan nasihat yang bagus.\p"
 gText_1017_0030::
-	.string "Apakah menurut Anda \nhujan ini akan terus berlanjut...?\p"
+	.string "Apakah menurut kamu \nhujan ini akan terus berlanjut...?\p"
 gText_1017_0031::
 	.string "Tadinya aku pergi ke Alun-Alun, \njadi kuharap cuacanya cerah...\p\fApakah ada sesuatu yang baru \ndi papan buletin?\nAku lupa.\p"
 gText_1017_0032::

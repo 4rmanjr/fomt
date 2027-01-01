@@ -3,9 +3,9 @@
 gText_0886_0000::
 	.string "Hebat sekali!\p\fKamu pasti punya banyak makanan\nAku belum pernah melihatnya. \p"
 gText_0886_0001::
-	.string "Mengapa Anda tahu begitu banyak \ntentang kota lain?\p"
+	.string "Mengapa kamu tahu begitu banyak \ntentang kota lain?\p"
 gText_0886_0002::
-	.string "Saya sangat benci dingin, jadi saya\nselalu menghabiskan musim dingin di \nselatan. \p\fJadi, saya sudah makan makanan dari \ndi seluruh dunia! \p"
+	.string "Aku sangat benci dingin, jadi saya\nselalu menghabiskan musim dingin di \nselatan. \p\fJadi, saya sudah makan makanan dari \ndi seluruh dunia! \p"
 gText_0886_0003::
 	.string "Sungguh...\p"
 gText_0886_0004::

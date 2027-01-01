@@ -14,7 +14,7 @@ gText_0687_0004::
 gText_0687_0005::
 	.string "Apa!?\nApakah kamu tidak khawatir tentang\n\xFF)?\p"
 gText_0687_0006::
-	.string "Tidak, saya akan pergi ke Klinik\nsekarang> Saya tidak peduli jika saya harus\nmengusir Dokter dari \p\ntempat tidur!.\p"
+	.string "Tidak, saya akan pergi ke Klinik\nsekarang> aku tidak peduli jika saya harus\nmengusir Dokter dari \p\ntempat tidur!.\p"
 gText_0687_0007::
 	.string "Jangan khawatir, ini hanya \nsebuah goresan. \p"
 gText_0687_0008::

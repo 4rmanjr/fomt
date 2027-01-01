@@ -24,13 +24,13 @@ gText_1007_0009::
 gText_1007_0010::
 	.string "Maksudmu ini untukku?\nTerima kasih, hadiah yang luar biasa \n!\p"
 gText_1007_0011::
-	.string "Maksudmu ini untukku?\nTerima kasih! Saya yakin Sasha \nakan menyukainya!\p"
+	.string "Maksudmu ini untukku?\nTerima kasih! Aku yakin Sasha \nakan menyukainya!\p"
 gText_1007_0012::
 	.string "Parfum ya?\nTerima kasih!\p"
 gText_1007_0013::
-	.string "Jadi kamu sudah mencapai usia\nitu, kan?\p\fSemoga berhasil! Saya akan \n mendukung Anda!\p"
+	.string "Jadi kamu sudah mencapai usia\nitu, kan?\p\fSemoga berhasil! Aku akan \n mendukung kamu!\p"
 gText_1007_0014::
-	.string "Apakah Anda memerlukan sesuatu?\p"
+	.string "Apakah kamu memerlukan sesuatu?\p"
 gText_1007_0015::
 	.string "Ceritakan tentang pekerjaan paruh waktu."
 gText_1007_0016::
@@ -38,7 +38,7 @@ gText_1007_0016::
 gText_1007_0017::
 	.string "Bekerja di \nWinery Duke...? \p\fSebenarnya, dia adalah seorang\npengganggu ketika kami masih kecil,\njadi aku juga tidak menyukainya \p\nbanyak...\p\fHanya rahasia kita, oke?\p"
 gText_1007_0018::
-	.string "Saya mendengar bahwa di pertanian \n\xFF+ \nmereka memiliki bunga yang \p\fdapat berbicara, dan tanaman\nlangka lainnya. \p\fAstaga, aku mau bunga \nseperti itu di toko...\p"
+	.string "Aku mendengar bahwa di pertanian \n\xFF+ \nmereka memiliki bunga yang \p\fdapat berbicara, dan tanaman\nlangka lainnya. \p\fAstaga, aku mau bunga \nseperti itu di toko...\p"
 gText_1007_0019::
 	.string "Selamat datang di toko,\n\xFF!.\p\fBagaimana kehidupan di pertanian?\p"
 gText_1007_0020::
@@ -58,7 +58,7 @@ gText_1007_0026::
 gText_1007_0027::
 	.string "Aku menyukaimu karena\nkamu selalu membayar tunai,\n\xFF!. \p"
 gText_1007_0028::
-	.string "Selamat datang!\p\fDulu sebaiknya banget\nbeli bibit lho. \p\fJangan khawatir tentang menghabiskan\nsemua uang Anda, itu akan \nkembali!\p"
+	.string "Selamat datang!\p\fDulu sebaiknya banget\nbeli bibit lho. \p\fJangan khawatir tentang menghabiskan\nsemua uang kamu, itu akan \nkembali!\p"
 gText_1007_0029::
 	.string "Itu benar!\nAnda hanya perlu memilih\ndengan sangat hati-hati!\p"
 gText_1007_0030::
@@ -68,15 +68,15 @@ gText_1007_0031::
 gText_1007_0032::
 	.string "Ah, \xFF!.\nBagaimana kabar pertaniannya?\p\fKamu semakin terlihat \nseperti petani setiap hari!\p"
 gText_1007_0033::
-	.string "Saya terinspirasi melihat Anda\nbekerja sangat keras dan melakukan hal tersebut\npekerjaan yang baik!\p\fBagaimanapun, menjalankan pertanian\nsendirian tidaklah mudah!\p"
+	.string "Aku terinspirasi melihat kamu\nbekerja sangat keras dan melakukan hal tersebut\npekerjaan yang baik!\p\fBagaimanapun, menjalankan pertanian\nsendirian tidaklah mudah!\p"
 gText_1007_0034::
-	.string "Saya pergi ke Gereja sekarang.\nIni tempat favorit saya di \nseluruh kota ini!\p"
+	.string "Aku pergi ke Gereja sekarang.\nIni tempat favorit saya di \nseluruh kota ini!\p"
 gText_1007_0035::
-	.string "Saya akan pergi ke \nKlinik sekarang.  Aku menderita \nsakit perut...\p"
+	.string "Aku akan pergi ke \nKlinik sekarang.  Aku menderita \nsakit perut...\p"
 gText_1007_0036::
 	.string "Saat ini saya akan\nmengunjungi Doug. Dia memberi\nnasihat yang bagus lho.\p"
 gText_1007_0037::
-	.string "Saya suka betapa sepinya\n di sini.\p"
+	.string "Aku suka betapa sepinya\n di sini.\p"
 gText_1007_0038::
 	.string "Itu menenangkan hati.\p"
 gText_1007_0039::
@@ -84,7 +84,7 @@ gText_1007_0039::
 gText_1007_0040::
 	.string "Entah kenapa, saya \nmerasa lebih baik saat datang\nke Klinik.\p"
 gText_1007_0041::
-	.string "Saya tidak suka Anggur...\nRasanya oke, tapi \nSaya tidak tahan dengan baunya!\p"
+	.string "Aku tidak suka Anggur...\nRasanya oke, tapi \nSaya tidak tahan dengan baunya!\p"
 gText_1007_0042::
-	.string "Saya tidak mengerti. \nDuke membuat Anggur sendiri,\p\ftapi kemudian dia membayar uang kepada\nDoug untuk meminumnya di \nPenginapan! Aneh...\p"
+	.string "Aku tidak mengerti. \nDuke membuat Anggur sendiri,\p\ftapi kemudian dia membayar uang kepada\nDoug untuk meminumnya di \nPenginapan! Aneh...\p"
 @ pad hex: 000000

@@ -5,4 +5,4 @@ gText_0472_0000::
 gText_0472_0001::
 	.string "Sayang sekali, tapi \ntanganmu sudah penuh. \n\p"
 gText_0472_0002::
-	.string "Sayang sekali, tapi Anda \ntidak punya cukup uang.\n\p"
+	.string "Sayang sekali, tapi kamu \ntidak punya cukup uang.\n\p"

@@ -3,4 +3,4 @@
 gText_1174_0000::
 	.string "Orang-orang memelihara Sapi di seluruh \ndunia, lho. \p\nMereka memberi Susu, dan mereka \nbekerja keras. Tidak heran orang\n sangat bergantung pada mereka. \p"
 gText_1174_0001::
-	.string "Apakah Anda merawat\nSapi Anda dengan baik? Kamu harus memberi\nmereka banyak perhatian, \p\n lho. \p"
+	.string "Apakah kamu merawat\nSapi kamu dengan baik? Kamu harus memberi\nmereka banyak perhatian, \p\n lho. \p"

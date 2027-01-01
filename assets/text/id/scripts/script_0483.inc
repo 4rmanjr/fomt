@@ -10,7 +10,7 @@ gText_0483_0002::
 gText_0483_0003::
 	.string "Tidak, terima kasih."
 gText_0483_0004::
-	.string "Saya akan memulai \npemeriksaan sekarang.\p\fOK, pertama buka mulutmu\ndan ucapkan AHHH...\p\f"
+	.string "Aku akan memulai \npemeriksaan sekarang.\p\fOK, pertama buka mulutmu\ndan ucapkan AHHH...\p\f"
 gText_0483_0005::
 	.string "........Hmm.....\p\f...Mungkinkah?....Tidak...\p\n...Sangat menarik...\p\f"
 gText_0483_0006::
@@ -22,7 +22,7 @@ gText_0483_0008::
 gText_0483_0009::
 	.string "Staminamu baik-baik saja, tapi\nKelelahanmu tinggi.\p\f"
 gText_0483_0010::
-	.string "Staminamu baik-baik saja, tapi\nKelelahanmu terlalu \ntinggi. Anda bisa \nruntuh kapan saja.\p\f"
+	.string "Staminamu baik-baik saja, tapi\nKelelahanmu terlalu \ntinggi. Kamu bisa \nruntuh kapan saja.\p\f"
 gText_0483_0011::
 	.string "Staminamu sedikit\nrendah, tapi kamu tidak memiliki\nKelelahan, jadi kamu seharusnya\p\nbaik-baik saja.\p\f"
 gText_0483_0012::
@@ -30,7 +30,7 @@ gText_0483_0012::
 gText_0483_0013::
 	.string "Staminamu sedikit\nrendah, tapi Kelelahanmu \nlebih mengkhawatirkan.\p\f"
 gText_0483_0014::
-	.string "Staminamu sedikit\nrendah, dan Kelelahanmu\nsangat tinggi. Anda bisa \p\nruntuh kapan saja.\p\f"
+	.string "Staminamu sedikit\nrendah, dan Kelelahanmu\nsangat tinggi. Kamu bisa \p\nruntuh kapan saja.\p\f"
 gText_0483_0015::
 	.string "Staminamu \nmenurun secara signifikan, \ntetapi kamu tidak memiliki\p\nKelelahan, jadi kamu seharusnya\nbaik-baik saja.\p\f"
 gText_0483_0016::
@@ -38,7 +38,7 @@ gText_0483_0016::
 gText_0483_0017::
 	.string "Staminamu \nmenurun secara signifikan, \ntapi Kelelahanmu \p\nlebih mengkhawatirkan.\p\f"
 gText_0483_0018::
-	.string "Staminamu \nmenurun secara signifikan, \ndan Kelelahanmu\p\nsangat tinggi. Anda bisa \nruntuh kapan saja.\p\f"
+	.string "Staminamu \nmenurun secara signifikan, \ndan Kelelahanmu\p\nsangat tinggi. Kamu bisa \nruntuh kapan saja.\p\f"
 gText_0483_0019::
 	.string "Staminamu sangat\nrendah, tapi kamu tidak memiliki\nKelelahan, jadi kamu seharusnya\p\nbaik-baik saja.\p\f"
 gText_0483_0020::
@@ -46,7 +46,7 @@ gText_0483_0020::
 gText_0483_0021::
 	.string "Staminamu sangat\nrendah, dan kamu juga memiliki \nKelelahan yang tinggi.\p\f"
 gText_0483_0022::
-	.string "Stamina Anda sangat\nrendah, dan Kelelahan Anda\nsangat tinggi. Anda bisa \p\nruntuh kapan saja.\p\f"
+	.string "Stamina kamu sangat\nrendah, dan Kelelahan kamu\nsangat tinggi. Kamu bisa \p\nruntuh kapan saja.\p\f"
 gText_0483_0023::
 	.string "Staminamu \nhampir tidak ada, \ntetapi kamu tidak memiliki\p\nKelelahan, jadi kamu seharusnya\nbaik-baik saja.\p\f"
 gText_0483_0024::
@@ -54,19 +54,19 @@ gText_0483_0024::
 gText_0483_0025::
 	.string "Staminamu \nhampir tidak ada, \ndan kamu juga mengalami \p\n Kelelahan yang tinggi.\p\f"
 gText_0483_0026::
-	.string "Staminamu \nhampir tidak ada, \ndan Kelelahanmu\p\nsangat tinggi. Anda bisa \nruntuh kapan saja.\p\f"
+	.string "Staminamu \nhampir tidak ada, \ndan Kelelahanmu\p\nsangat tinggi. Kamu bisa \nruntuh kapan saja.\p\f"
 gText_0483_0027::
 	.string "Kamu terlihat sempurna\nsehat bagiku!\n\p"
 gText_0483_0028::
-	.string "Satu botol Turbojolt\n adalah pilihan terbaik, tetapi tidur malam yang nyenyak\ndan banyak\p\nmakanan akan membuat Anda baik-baik saja!\p"
+	.string "Satu botol Turbojolt\n adalah pilihan terbaik, tetapi tidur malam yang nyenyak\ndan banyak\p\nmakanan akan membuat kamu baik-baik saja!\p"
 gText_0483_0029::
-	.string "Anda harus minum satu botol\nTurbojolt, tetapi jika Anda\ntidak mampu membelinya, pulanglah\p\frumah dan ambil sisa\n hari libur.\p"
+	.string "Kamu harus minum satu botol\nTurbojolt, tetapi jika kamu\ntidak mampu membelinya, pulanglah\p\frumah dan ambil sisa\n hari libur.\p"
 gText_0483_0030::
-	.string "Satu botol Bodigizer\n adalah yang terbaik, tetapi tidur malam yang nyenyak\p\ndan banyak\nmakanan akan membuat Anda baik-baik saja!\p"
+	.string "Satu botol Bodigizer\n adalah yang terbaik, tetapi tidur malam yang nyenyak\p\ndan banyak\nmakanan akan membuat kamu baik-baik saja!\p"
 gText_0483_0031::
-	.string "Anda sebaiknya meminum satu botol\nBodigizer dan satu botol\nTurbojolt, namun jika Anda\p\ftidak mampu membelinya, pulanglah\n dan ambil sisa\nhari libur.\p"
+	.string "Kamu sebaiknya meminum satu botol\nBodigizer dan satu botol\nTurbojolt, namun jika kamu\p\ftidak mampu membelinya, pulanglah\n dan ambil sisa\nhari libur.\p"
 gText_0483_0032::
-	.string "Sayang sekali, tetapi Anda\ntidak punya cukup uang.\p"
+	.string "Sayang sekali, tetapi kamu\ntidak punya cukup uang.\p"
 gText_0483_0033::
 	.string "Kamu positif sekarang?\nNah, jika kamu pikir kamu\nOK, maka menurutku tidak ada \p\nalasan untuk khawatir.\p\fJaga dirimu baik-baik\nsekarang, oke?\p"
 @ pad hex: 00

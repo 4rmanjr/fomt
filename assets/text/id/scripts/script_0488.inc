@@ -3,6 +3,6 @@
 gText_0488_0000::
 	.string "Penghitung\p"
 gText_0488_0001::
-	.string "Saya belum merasakan\ndorongan kreatif.\nKembali lagi nanti. \p"
+	.string "Aku belum merasakan\ndorongan kreatif.\nKembali lagi nanti. \p"
 gText_0488_0002::
 	.string "Oke, kamu mau apa?\n\p"

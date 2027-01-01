@@ -6,15 +6,15 @@ gText_0724_0000::
 gText_0724_0001::
 	.string "Halo, \xFF!.  \nAku hanya bingung memikirkan \nsebuah masalah...\p"
 gText_0724_0002::
-	.string "Anda tahu, dahulu kala saya \n menulis buku tentang Jamur. \p\fSaya baru saja menerima surat \ndari seseorang yang \n salah memahami buku dan \p\n secara tidak sengaja memakan racun \nsatu! Mereka hidup, syukurlah \nkebaikan...\p"
+	.string "Kamu tahu, dahulu kala saya \n menulis buku tentang Jamur. \p\fSaya baru saja menerima surat \ndari seseorang yang \n salah memahami buku dan \p\n secara tidak sengaja memakan racun \nsatu! Mereka hidup, syukurlah \nkebaikan...\p"
 gText_0724_0003::
-	.string "Dalam suratnya, orang tersebut \nmenyalahkan saya atas \nkesalahannya sendiri. \p\f Menurut Anda apa yang harus saya \n lakukan?\p"
+	.string "Dalam suratnya, orang tersebut \nmenyalahkan saya atas \nkesalahannya sendiri. \p\f Menurut kamu apa yang harus saya \n lakukan?\p"
 gText_0724_0004::
 	.string "Jelaskan kesalahan mereka."
 gText_0724_0005::
 	.string "Minta maaf."
 gText_0724_0006::
-	.string "Anda benar. Saya harus membantu \nmereka memahami dengan lebih baik. \p"
+	.string "Kamu benar. Aku harus membantu \nmereka memahami dengan lebih baik. \p"
 gText_0724_0007::
 	.string "Terima kasih, \xFF!. \nSekarang saya merasa lebih percaya diri\npada diri sendiri. Sekarang ke \nsurat itu...\p"
 gText_0724_0008::

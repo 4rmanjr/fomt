@@ -3,13 +3,13 @@
 gText_0718_0000::
 	.string "Kamu sudah minum \njus dan anggur kami\nlagi, bukan!?!\p"
 gText_0718_0001::
-	.string "Saya belum!\p"
+	.string "Aku belum!\p"
 gText_0718_0002::
 	.string "Jangan berbohong padaku!\p\fBagaimana dengan botol-botol itu \ndi bawah tempat tidur!\p"
 gText_0718_0003::
 	.string "Err.......\x22\p"
 gText_0718_0004::
-	.string "Saya hanya ingin meneliti\napakah saya bisa membuatnya \nlebih baik, itu saja...\p"
+	.string "Aku hanya ingin meneliti\napakah saya bisa membuatnya \nlebih baik, itu saja...\p"
 gText_0718_0005::
 	.string "Riset ya?\p\fLalu kenapa kamu minum\ndarinya setiap kali \nAku pergi tidur? \p"
 gText_0718_0006::

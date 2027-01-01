@@ -9,9 +9,9 @@ gText_0423_0002::
 gText_0423_0003::
 	.string "Ada banyak barang\nberbaris. Untuk memilih salah satu, \nberdiri di depannya dan\p\fselidiki (Tombol A).\p"
 gText_0423_0004::
-	.string "Selamat datang!\nBubuk Kari masing-masing 50G.\nBerapa banyak yang Anda butuhkan?\p\f"
+	.string "Selamat datang!\nBubuk Kari masing-masing 50G.\nBerapa banyak yang kamu butuhkan?\p\f"
 gText_0423_0005::
-	.string "Selanjutnya, putuskan saja berapa\nbanyak yang ingin Anda beli di\njendela keputusan kuantitas.\p"
+	.string "Selanjutnya, putuskan saja berapa\nbanyak yang ingin kamu beli di\njendela keputusan kuantitas.\p"
 gText_0423_0006::
 	.string "Di toko lain...\p"
 gText_0423_0007::
@@ -19,5 +19,5 @@ gText_0423_0007::
 gText_0423_0008::
 	.string "Halo! \nAda yang bisa saya bantu?\p"
 gText_0423_0009::
-	.string "Ketika jendela toko\nterbuka, cukup pilih apa yang\ningin Anda beli.\p\fPeriksa untuk melihat kapan masing-masing \ntoko buka dan tutup\npada tanda di luar.\p"
+	.string "Ketika jendela toko\nterbuka, cukup pilih apa yang\ningin kamu beli.\p\fPeriksa untuk melihat kapan masing-masing \ntoko buka dan tutup\npada tanda di luar.\p"
 @ pad hex: 00

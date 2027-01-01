@@ -22,7 +22,7 @@ gText_0855_0008::
 gText_0855_0009::
 	.string "ulang tahunku? \nHmm...\nSampai jumpa.\p"
 gText_0855_0010::
-	.string "Saya tidak berpikir kamu akan lupa! \nIni hidangan spesial\nSaya buat.\p"
+	.string "Aku tidak berpikir kamu akan lupa! \nIni hidangan spesial\nSaya buat.\p"
 gText_0855_0011::
 	.string "Aku ingin tahu apakah \xFF*\n akan bisa terbang seperti\naku ketika dia bertambah dewasa...?\p"
 gText_0855_0012::

@@ -12,17 +12,17 @@ gText_0740_0003::
 gText_0740_0004::
 	.string "Aku ingin menulis surat \n untuknya, tapi aku agak\n terjebak...\p"
 gText_0740_0005::
-	.string "Saya pikir Anda mungkin\nmenjadi orang yang baik untuk meminta \nnasihat. \p\fApakah kamu punya ide \napa yang harus aku tulis ke Aja?\p"
+	.string "Aku pikir kamu mungkin\nmenjadi orang yang baik untuk meminta \nnasihat. \p\fApakah kamu punya ide \napa yang harus aku tulis ke Aja?\p"
 gText_0740_0006::
 	.string "Katakan padanya bagaimana perasaanmu."
 gText_0740_0007::
 	.string "Pikirkan sendiri."
 gText_0740_0008::
-	.string "Anda benar! Aku \nterlalu banyak memikirkannya,\nSepertinya. Sederhana adalah yang terbaik. \p"
+	.string "Kamu benar! Aku \nterlalu banyak memikirkannya,\nSepertinya. Sederhana adalah yang terbaik. \p"
 gText_0740_0009::
 	.string "Terima kasih atas saranmu, \nAku memutuskan untuk mengambil \nkesempatan dan hanya memberitahu \p\nAja bagaimana perasaanku. \p\fTerima kasih banyak!\p"
 gText_0740_0010::
 	.string "Oke...Maaf\nmengganggumu...\p"
 gText_0740_0011::
-	.string "Oke...Maaf mengganggu Anda. \p\fJangan lupa menguncimu \npintu di malam hari. \p"
+	.string "Oke...Maaf mengganggu kamu. \p\fJangan lupa menguncimu \npintu di malam hari. \p"
 @ pad hex: 0000

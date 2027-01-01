@@ -22,7 +22,7 @@ gText_0861_0008::
 gText_0861_0009::
 	.string "Benar sekali!\nSelamat!\p"
 gText_0861_0010::
-	.string "Saya tidak sabar untuk memiliki anak...!\p"
+	.string "Aku tidak sabar untuk memiliki anak...!\p"
 gText_0861_0011::
 	.string "Aku sangat bersenang-senang hari ini!\nAku akan tidur nyenyak...\p"
 gText_0861_0012::

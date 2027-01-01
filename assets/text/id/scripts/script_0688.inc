@@ -14,7 +14,7 @@ gText_0688_0004::
 gText_0688_0005::
 	.string "Apakah kamu tidak takut dia \n bisa terluka?!...\p"
 gText_0688_0006::
-	.string "Saya sendiri yang akan membawanya ke Klinik\n, \xFF).\nAyo, \xFF*.\p"
+	.string "Aku sendiri yang akan membawanya ke Klinik\n, \xFF).\nAyo, \xFF*.\p"
 gText_0688_0007::
 	.string "Jangan khawatir, ini hanya \nsebuah goresan. \p"
 gText_0688_0008::

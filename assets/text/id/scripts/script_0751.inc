@@ -5,9 +5,9 @@ gText_0751_0000::
 gText_0751_0001::
 	.string "Hai, apa kabarmu? \p"
 gText_0751_0002::
-	.string "Bagaimana kehidupan bertani memperlakukan \nAnda? Beri tahu saya jika Anda \nmembutuhkan sesuatu. \p"
+	.string "Bagaimana kehidupan bertani memperlakukan \nAnda? Beri tahu saya jika kamu \nmembutuhkan sesuatu. \p"
 gText_0751_0003::
-	.string "Saya akan mencoba membantu Anda \nsemampu saya. \p"
+	.string "Aku akan mencoba membantu kamu \nsemampu saya. \p"
 gText_0751_0004::
 	.string "Halo? Apakah ada orang di rumah?\nHalo?\p"
 gText_0751_0005::
@@ -17,19 +17,19 @@ gText_0751_0006::
 gText_0751_0007::
 	.string "Dia datang menemuimu, sayang.\p"
 gText_0751_0008::
-	.string "Apakah Anda pemilik di sini? \p"
+	.string "Apakah kamu pemilik di sini? \p"
 gText_0751_0009::
 	.string "Ya, dan kamu? \p"
 gText_0751_0010::
-	.string "Saya Won, seorang \npenjual pengembara. \p"
+	.string "Aku Won, seorang \npenjual pengembara. \p"
 gText_0751_0011::
 	.string "Apa yang kamu inginkan dariku?\p"
 gText_0751_0012::
-	.string "Anda membuat lukisan, bukan?\p"
+	.string "Kamu membuat lukisan, bukan?\p"
 gText_0751_0013::
 	.string "Ya, saya melukis sebagai hobi. \p"
 gText_0751_0014::
-	.string "Saya kebetulan melihat\nlukisan Anda. \p\fMenurutku indah, \nMaukah kamu menjual \nme lukisan...?\p"
+	.string "Aku kebetulan melihat\nlukisan kamu. \p\fMenurutku indah, \nMaukah kamu menjual \nme lukisan...?\p"
 gText_0751_0015::
 	.string "Benarkah!? \nSaya tidak percaya ini!\p"
 gText_0751_0016::
@@ -37,13 +37,13 @@ gText_0751_0016::
 gText_0751_0017::
 	.string "Berapa\nAnda membayar...?\p"
 gText_0751_0018::
-	.string "Coba lihat...Saya akan membayar \n10000G per lukisan!\p"
+	.string "Coba lihat...Aku akan membayar \n10000G per lukisan!\p"
 gText_0751_0019::
 	.string "Sebanyak itu?!\p"
 gText_0751_0020::
-	.string "Anda harus menjual!\p"
+	.string "Kamu harus menjual!\p"
 gText_0751_0021::
-	.string ".......\nSaya minta maaf, tapi saya tidak bisa\nmenjual lukisan saya kepada Anda.\p"
+	.string ".......\nSaya minta maaf, tapi saya tidak bisa\nmenjual lukisan saya kepada kamu.\p"
 gText_0751_0022::
 	.string "...Mengapa tidak?\p"
 gText_0751_0023::
@@ -55,7 +55,7 @@ gText_0751_0025::
 gText_0751_0026::
 	.string "Jeff...\p"
 gText_0751_0027::
-	.string "Saya tahu Anda tidak akan mengubah\npikiran Anda. Sangat disayangkan \n! \p\fSaya pikir ini sangat bagus\npeluang bisnis.\p\fSaya mengagumi tekad Anda,\nmeskipun begitu. \p"
+	.string "Aku tahu kamu tidak akan mengubah\npikiran kamu. Sangat disayangkan \n! \p\fSaya pikir ini sangat bagus\npeluang bisnis.\p\fSaya mengagumi tekad kamu,\nmeskipun begitu. \p"
 gText_0751_0028::
 	.string "Aku bangga padamu, sayang. \p"
 gText_0751_0029::

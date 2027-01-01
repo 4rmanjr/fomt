@@ -4,9 +4,9 @@
 gText_0731_0000::
 	.string "...lalu apa yang kamu\nmasukkan? \p"
 gText_0731_0001::
-	.string "Anda memasukkan...\n...lalu Anda menggunakan...\p"
+	.string "Kamu memasukkan...\n...lalu kamu menggunakan...\p"
 gText_0731_0002::
-	.string "Saya tidak akan pernah\nmemikirkan hal itu!...\p"
+	.string "Aku tidak akan pernah\nmemikirkan hal itu!...\p"
 gText_0731_0003::
 	.string "Hai, \xFF!.\nAyo masuk. \p"
 gText_0731_0004::
@@ -22,9 +22,9 @@ gText_0731_0008::
 gText_0731_0009::
 	.string "Maaf, saya terlalu sibuk."
 gText_0731_0010::
-	.string "Benar-benar? \nSaya akan dengan senang hati mengajari Anda!\p"
+	.string "Benar-benar? \nSaya akan dengan senang hati mengajari kamu!\p"
 gText_0731_0011::
-	.string "Kalau begitu, Anda berdua \nmendengarkan resep Kue sederhana dan \nmudah ini. \p\fBahannya adalah Telur, Tepung, \ndan Mentega. \p\fBumbu adalah Gula, tentu saja \n. \nPertama, campurkan Telur dan \p\nMentega dengan Kocokan, lalu\ntambahkan Tepung dan masukkan semuanya ke dalam\nOven. \p\fTidak terlalu keras, bukan? \nKamu juga bisa menambahkan semua jenis\n buah-buahan agar \p\nlebih enak. Atau, Anda dapat menambahkan \nCokelat untuk menjadikannya \nKue Cokelat!\p"
+	.string "Kalau begitu, kamu berdua \nmendengarkan resep Kue sederhana dan \nmudah ini. \p\fBahannya adalah Telur, Tepung, \ndan Mentega. \p\fBumbu adalah Gula, tentu saja \n. \nPertama, campurkan Telur dan \p\nMentega dengan Kocokan, lalu\ntambahkan Tepung dan masukkan semuanya ke dalam\nOven. \p\fTidak terlalu keras, bukan? \nKamu juga bisa menambahkan semua jenis\n buah-buahan agar \p\nlebih enak. Atau, kamu dapat menambahkan \nCokelat untuk menjadikannya \nKue Cokelat!\p"
 gText_0731_0012::
 	.string "Bisakah kamu mengajariku \nhal lain?\p"
 gText_0731_0013::
@@ -32,7 +32,7 @@ gText_0731_0013::
 gText_0731_0014::
 	.string "Benarkah? Kedengarannya bagus! \p"
 gText_0731_0015::
-	.string "Tentu! Saya ingin sekali!\p"
+	.string "Tentu! Aku ingin sekali!\p"
 gText_0731_0016::
 	.string "Kamu akan datang juga, bukankah \nkamu \xFF!?\p"
 gText_0731_0017::

@@ -4,7 +4,7 @@
 gText_1290_0000::
 	.string "Hari ini adalah Festival Labu \n. \p\fAnda harus memberikan hadiah kepada\nanak-anak. Jadi, tolong berikan\nbeberapa padaku!\p"
 gText_1290_0001::
-	.string "Saya menunggu!\p"
+	.string "Aku menunggu!\p"
 gText_1290_0002::
 	.string "Terima kasih banyak!\nSekarang. \p"
 gText_1290_0003::

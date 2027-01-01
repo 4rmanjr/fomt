@@ -7,11 +7,11 @@ gText_0699_0001::
 gText_0699_0002::
 	.string "Halo, \xFF!. \p"
 gText_0699_0003::
-	.string "Apa? Kamu bilang suasana hatiku \n sedang bagus? \p\fItu karena saya!\nApakah Anda ingin tahu alasannya? \p"
+	.string "Apa? Kamu bilang suasana hatiku \n sedang bagus? \p\fItu karena saya!\nApakah kamu ingin tahu alasannya? \p"
 gText_0699_0004::
 	.string "Begini...tee-hee...\nAku mendapat surat dari \nsayangku hari ini...\p\fIni pertama kalinya \never!\p"
 gText_0699_0005::
-	.string "Apakah Anda ingin mendengar\napa yang dia tulis? \p"
+	.string "Apakah kamu ingin mendengar\napa yang dia tulis? \p"
 gText_0699_0006::
 	.string "Dear Lillia, \nBagaimana kabar Popuri dan Rick? \nSaya baik-baik saja. Aku menulis dari\p\nsebuah gurun yang luas, dimana \npencarian bunga untuk \nmenyembuhkanmu telah menuntunku. \p\fSaya yakin saya akan menemukannya\nsegera, jadi jangan menyerah\nharapan. Jaga tokonya.\p\fSemua cintaku, suamimu. \p"
 gText_0699_0007::

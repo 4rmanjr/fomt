@@ -11,11 +11,11 @@ gText_1299_0003::
 gText_1299_0004::
 	.string "Tadinya aku akan memberikannya kepada\nkamu jika kamu punya tempat\ndi ranselmu, tapi...\p\nOh baiklah, sepertinya aku akan\nmemakannya.\p"
 gText_1299_0005::
-	.string "Saya harap dia segera bangun!\nSaya tidak sabar untuk melihat \nekspresi wajahnya!\p"
+	.string "Aku harap dia segera bangun!\nSaya tidak sabar untuk melihat \nekspresi wajahnya!\p"
 gText_1299_0006::
 	.string "Acak...acak....\p"
 gText_1299_0007::
-	.string "Tembak! Saya tidak pernah memikirkan \napa yang harus dilakukan jika ranselnya\npenuh...!\p"
+	.string "Tembak! Aku tidak pernah memikirkan \napa yang harus dilakukan jika ranselnya\npenuh...!\p"
 gText_1299_0008::
 	.string "...?? \nSyukurlah dia tidak \nbangun!\p"
 gText_1299_0009::
@@ -23,7 +23,7 @@ gText_1299_0009::
 gText_1299_0010::
 	.string "...\xFF) tertidur.\nAku tak sabar melihat ekspresi \n di wajahnya!\p"
 gText_1299_0011::
-	.string "Sialan! Ranselnya\npenuh! Saya harap saya ingat\nuntuk memberikannya kepadanya nanti. \p"
+	.string "Sialan! Ranselnya\npenuh! Aku harap saya ingat\nuntuk memberikannya kepadanya nanti. \p"
 gText_1299_0012::
 	.string "Aku ingin tahu apakah \xFF)\nbahkan tahu bahwa hari ini adalah \nHari Thanksgiving Musim Dingin\p\nFestival?\p\fAku akan memasukkan ini ke dalam\nRucksack-nya!...\p"
 gText_1299_0013::

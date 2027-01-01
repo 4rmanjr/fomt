@@ -9,9 +9,9 @@ gText_0745_0002::
 gText_0745_0003::
 	.string "Apakah penjaga pertanian\nAnda sibuk?\p"
 gText_0745_0004::
-	.string "Tidak mudah menjalankan \npertanian. Saya mengagumi seseorang \nyang dapat melakukannya sendiri!\p"
+	.string "Tidak mudah menjalankan \npertanian. Aku mengagumi seseorang \nyang dapat melakukannya sendiri!\p"
 gText_0745_0005::
-	.string "Saya bisa mengambil pelajaran\ndari Anda, ya saya bisa.\p"
+	.string "Aku bisa mengambil pelajaran\ndari kamu, ya saya bisa.\p"
 gText_0745_0006::
 	.string "Elli juga bekerja keras. \p\fIni hari liburnya, tapi dia\nmempelajari buku kedokteran\nmeski begitu. \p"
 gText_0745_0007::
@@ -19,7 +19,7 @@ gText_0745_0007::
 gText_0745_0008::
 	.string "Bukan apa-apa, sungguh...\p"
 gText_0745_0009::
-	.string "Oh ya! Saya lupa mengembalikan\nbuku itu ke Dokter!\p\fDi mana saya menaruhnya...?\p"
+	.string "Oh ya! Aku lupa mengembalikan\nbuku itu ke Dokter!\p\fDi mana saya menaruhnya...?\p"
 gText_0745_0010::
 	.string "Tadi di rak ini...\nOh, ini dia! Hmm?\p"
 gText_0745_0011::
@@ -37,7 +37,7 @@ gText_0745_0016::
 gText_0745_0017::
 	.string "Mari kita lihat...\p"
 gText_0745_0018::
-	.string "Dear Ellen,\nSaya menulis ini pada \nhari cucu kami Elli\n lahir. \nSaya benar-benar bahagia, dan \nberkat memiliki Anda sebagai \nistri saya. Terima kasih. \nKapan kamu akan membaca\nsurat ini? Aku terlalu malu\nuntuk memberikannya kepadamu secara langsung,\njadi aku akan menyembunyikannya di sini saja.\nTolong, meskipun kamu \nmenemukan ini, jangan\nberi tahu aku kamu menemukannya.\nAkan sangat memalukan!\p"
+	.string "Dear Ellen,\nSaya menulis ini pada \nhari cucu kami Elli\n lahir. \nSaya benar-benar bahagia, dan \nberkat memiliki kamu sebagai \nistri saya. Terima kasih. \nKapan kamu akan membaca\nsurat ini? Aku terlalu malu\nuntuk memberikannya kepadamu secara langsung,\njadi aku akan menyembunyikannya di sini saja.\nTolong, meskipun kamu \nmenemukan ini, jangan\nberi tahu aku kamu menemukannya.\nAkan sangat memalukan!\p"
 gText_0745_0019::
 	.string "Aku tidak percaya dia menulis\nini pada hari aku dilahirkan!...\p\fMengapa dia tidak memberikan ini\nkepadamu, Nenek?\p"
 gText_0745_0020::

@@ -3,5 +3,5 @@
 gText_1169_0000::
 	.string "Gadis baik...\nSaya suka binatang, terutama \nyang lembut seperti Sapi!\p"
 gText_1169_0001::
-	.string "Saya pikir Sapi Anda memiliki \nwajah yang bagus, \xFF!. \p"
+	.string "Aku pikir Sapi kamu memiliki \nwajah yang bagus, \xFF!. \p"
 @ pad hex: 0000

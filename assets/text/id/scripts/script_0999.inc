@@ -6,7 +6,7 @@ gText_0999_0000::
 gText_0999_0001::
 	.string "Pesta Teh kita sedang berlangsung \nMusim Semi, budum.\p"
 gText_0999_0002::
-	.string "Apakah Anda membawa undangan?\nSemuanya! Siapkan Set Teh\n!...\p"
+	.string "Apakah kamu membawa undangan?\nSemuanya! Siapkan Set Teh\n!...\p"
 gText_0999_0003::
 	.string "Maaf, tapi tidak semua orang\nada di sini, kawan, jadi kami tidak bisa \nmengadakan Pesta Teh sekarang.\p"
 gText_0999_0004::
@@ -26,7 +26,7 @@ gText_0999_0010::
 gText_0999_0011::
 	.string "......!!\p"
 gText_0999_0012::
-	.string "Teman kecil bagiku!\nAku suka bekerja, kawan. Cukup \nberi tahu saya jika Anda memerlukan\p\nbantuan saya, budum.\p"
+	.string "Teman kecil bagiku!\nAku suka bekerja, kawan. Cukup \nberi tahu saya jika kamu memerlukan\p\nbantuan saya, budum.\p"
 gText_0999_0013::
 	.string "Astaga!\nKau membuatku takut, budum.\p"
 gText_0999_0014::
@@ -46,11 +46,11 @@ gText_0999_0020::
 gText_0999_0021::
 	.string "Musim semi adalah musimnya\nPesta Teh, budum.\nMana yang lebih kamu sukai,\p\npekerjaan atau Pesta Teh?\p"
 gText_0999_0022::
-	.string "Musim semi adalah musimnya\nPesta Teh, budum.\nKami menantikan \p\n kedatangan Anda di sana!\p"
+	.string "Musim semi adalah musimnya\nPesta Teh, budum.\nKami menantikan \p\n kedatangan kamu di sana!\p"
 gText_0999_0023::
 	.string "Di Tea Party, kita \nmengundang teman kita untuk \nteh dan makanan ringan, kawan?\p"
 gText_0999_0024::
-	.string "Saya tidak pernah bisa memutuskan\nantara Pesta Teh\ndan bekerja...\p"
+	.string "Aku tidak pernah bisa memutuskan\nantara Pesta Teh\ndan bekerja...\p"
 gText_0999_0025::
 	.string "Pesta Teh paling enak\nbersama teman, kawan!\p"
 gText_0999_0026::
@@ -64,23 +64,23 @@ gText_0999_0029::
 gText_0999_0030::
 	.string "Aku mengharapkanmu\nuntuk datang, kawan!\p"
 gText_0999_0031::
-	.string "Saya suka bekerja, tapi...\p"
+	.string "Aku suka bekerja, tapi...\p"
 gText_0999_0032::
-	.string "Saya suka bekerja, kawan.\p"
+	.string "Aku suka bekerja, kawan.\p"
 gText_0999_0033::
 	.string "Kalau sahabat sejati memintaku\nbekerja untuknya, sulit\nmenolaknya, budum.\p"
 gText_0999_0034::
-	.string "Saya tidak sabar untuk pergi ke\npertanianmu, budum!\p"
+	.string "Aku tidak sabar untuk pergi ke\npertanianmu, budum!\p"
 gText_0999_0035::
-	.string "Apakah Anda memerlukan sesuatu?\p"
+	.string "Apakah kamu memerlukan sesuatu?\p"
 gText_0999_0036::
-	.string "Bisakah Anda membantu saya?"
+	.string "Bisakah kamu membantu saya?"
 gText_0999_0037::
 	.string "Ayo bermain."
 gText_0999_0038::
 	.string "Tidak ada yang khusus."
 gText_0999_0039::
-	.string "Saya akan mulai \nbesok, budum.\p"
+	.string "Aku akan mulai \nbesok, budum.\p"
 gText_0999_0040::
 	.string "Aku akan membantumu jika kita menjadi\nteman baik, budum.\p"
 gText_0999_0041::
@@ -136,7 +136,7 @@ gText_0999_0065::
 gText_0999_0066::
 	.string "Sepertinya aku menjadi \nlebih baik dari sebelumnya, kawan!\p"
 gText_0999_0067::
-	.string "Saya harap saya tidak membuat \nterlalu banyak kesalahan...\p"
+	.string "Aku harap saya tidak membuat \nterlalu banyak kesalahan...\p"
 gText_0999_0068::
 	.string "Ayo mainkan game\npanen, kawan!\p"
 gText_0999_0069::
@@ -166,7 +166,7 @@ gText_0999_0080::
 gText_0999_0081::
 	.string "Ayo lakukan lebih banyak besok!"
 gText_0999_0082::
-	.string "Pekerjaan Anda sudah selesai untuk saat ini."
+	.string "Pekerjaan kamu sudah selesai untuk saat ini."
 gText_0999_0083::
 	.string "Aku akan melakukan yang terbaik, kawan.\p"
 gText_0999_0084::

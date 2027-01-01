@@ -28,13 +28,13 @@ gText_1041_0011::
 gText_1041_0012::
 	.string "Sampai jumpa sekarang.\n\p"
 gText_1041_0013::
-	.string "Anda hanya menang sekali.\nSampai jumpa. \p"
+	.string "Kamu hanya menang sekali.\nSampai jumpa. \p"
 gText_1041_0014::
-	.string "Wow!\nSaya tidak percaya Anda telah \nmenang lebih dari 100\p\n kali berturut-turut!\p"
+	.string "Wow!\nSaya tidak percaya kamu telah \nmenang lebih dari 100\p\n kali berturut-turut!\p"
 gText_1041_0015::
-	.string "Saya terkesan!\nAnda menang \xFF%\n kali berturut-turut!\p"
+	.string "Aku terkesan!\nAnda menang \xFF%\n kali berturut-turut!\p"
 gText_1041_0016::
 	.string "Aku akan memberimu ini \nsebagai hadiah. \p"
 gText_1041_0017::
-	.string "Tadinya aku akan memberimu \nsesuatu sebagai hadiah, tapi \ntanganmu penuh. \p\fSayang sekali, tapi Anda harus \nmenunggu sampai waktu berikutnya....\p\f"
+	.string "Tadinya aku akan memberimu \nsesuatu sebagai hadiah, tapi \ntanganmu penuh. \p\fSayang sekali, tapi kamu harus \nmenunggu sampai waktu berikutnya....\p\f"
 @ pad hex: 0000

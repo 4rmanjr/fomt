@@ -3,5 +3,5 @@
 gText_0725_0000::
 	.string "Terima kasih telah membantu saya menjadi \npercaya diri. Sekarang saya \nharus menulis surat itu.\p"
 gText_0725_0001::
-	.string "Saya pikir saya perlu\nsendirian sekarang. \n\p\f\p"
+	.string "Aku pikir saya perlu\nsendirian sekarang. \n\p\f\p"
 @ pad hex: 0000

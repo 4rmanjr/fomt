@@ -10,7 +10,7 @@ gText_1015_0002::
 gText_1015_0003::
 	.string "Terima kasih atas \nhadiah yang bagus!\p"
 gText_1015_0004::
-	.string "Terima kasih! Saya suka ini!\p"
+	.string "Terima kasih! Aku suka ini!\p"
 gText_1015_0005::
 	.string "Aku benci mengatakannya padamu, tapi...\nAku sangat benci ini!\p\f Tetap saja, ini hadiah, jadi\nAku akan mengambilnya...\p"
 gText_1015_0006::
@@ -32,7 +32,7 @@ gText_1015_0013::
 gText_1015_0014::
 	.string "Percayakah kamu?\p\fBasil ingin membawa \n\xFF* ke \npegunungan untuk menjadikan dirinya \p\nbotanis!\p"
 gText_1015_0015::
-	.string "Halo, \xFF!. \p\fSudahkah Anda menyiapkan buku Basil \n? Dia punya banyak \ndi Perpustakaan.\p"
+	.string "Halo, \xFF!. \p\fSudahkah kamu menyiapkan buku Basil \n? Dia punya banyak \ndi Perpustakaan.\p"
 gText_1015_0016::
 	.string "Dia mengatakan bahwa buku \ntentang kota ini lebih \npopuler daripada buku tentang\p\ntanaman...\p\fSaya pikir dia berharap hal itu terjadi\nsebaliknya!\p"
 gText_1015_0017::
@@ -46,7 +46,7 @@ gText_1015_0020::
 gText_1015_0021::
 	.string "Aku lihat hari ini hujan.\nKuharap Basil tidak \nmasuk angin!\p"
 gText_1015_0022::
-	.string "Saya berdoa untuk \ncuaca baik tadi malam, \ntapi lihat ini!\p"
+	.string "Aku berdoa untuk \ncuaca baik tadi malam, \ntapi lihat ini!\p"
 gText_1015_0023::
 	.string "Basil itu tidak peduli\njika hujan atau deras.  \nDia suka melihat tanaman!\p"
 gText_1015_0024::
@@ -54,23 +54,23 @@ gText_1015_0024::
 gText_1015_0025::
 	.string "Sebagian besar istri di kota\nberkumpul di Rose Square \nsekitar tengah hari.\p\fTapi saya tidak membawa Basil.\nDia hanya berbicara tentang tanaman!\p"
 gText_1015_0026::
-	.string "Halo, \xFF!. \nSaya senang melihat Anda \ntampak bahagia dan sehat!\p"
+	.string "Halo, \xFF!. \nSaya senang melihat kamu \ntampak bahagia dan sehat!\p"
 gText_1015_0027::
 	.string "Hari ini adalah hari belanjaku. \p\fSaya suka pergi ke \nSupermarket untuk membeli sesuatu.\p"
 gText_1015_0028::
-	.string "Pernahkah Anda menonton\nTV Shopping Network?\p\fSaya menyarankan Pot. Anda tidak bisa\nmemasak apa pun tanpanya!\p"
+	.string "Pernahkah kamu menonton\nTV Shopping Network?\p\fSaya menyarankan Pot. Kamu tidak bisa\nmemasak apa pun tanpanya!\p"
 gText_1015_0029::
 	.string "Jeff juga bekerja sangat keras.\p\fPasti sulit, \nmenjalankan toko!\p"
 gText_1015_0030::
 	.string "Aku tidak kehabisan tab!\nTapi...Terkadang aku \nlupa dompetku...\p"
 gText_1015_0031::
-	.string "Pak......melakukan....\n...Bisakah Anda percaya....\nlalu...istrinya...\p"
+	.string "Pak......melakukan....\n...Bisakah kamu percaya....\nlalu...istrinya...\p"
 gText_1015_0032::
 	.string "Untuk menyembuhkannya, \nSuami Lillia pergi\nuntuk mencari bunga yang hanya\p\nmekar di gurun sekali\nsetiap sepuluh tahun.\p\fMenurutku dia kesepian \ndia...\p\fMungkin sebaiknya aku tidak melakukannya telah memberitahu\ndia tentang bunga itu!...\p"
 gText_1015_0033::
 	.string "Hari pendakian hari Senin kami\nadalah waktu utama bersama keluarga. \p"
 gText_1015_0034::
-	.string "Tapi, yang kami lakukan hanyalah membicarakan\ntentang tanaman! Saya khawatir \nMary tidak akan tahu tentang\p\nhal-hal normal!\p"
+	.string "Tapi, yang kami lakukan hanyalah membicarakan\ntentang tanaman! Aku khawatir \nMary tidak akan tahu tentang\p\nhal-hal normal!\p"
 gText_1015_0035::
 	.string "Tetap saja, Bukit Ibu tetap menyenangkan\nkarena banyak hal \ntumbuh di sana. \p"
 gText_1015_0036::

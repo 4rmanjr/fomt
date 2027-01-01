@@ -3,5 +3,5 @@
 gText_0485_0000::
 	.string "Penghitung\p"
 gText_0485_0001::
-	.string "Selamat datang.\nBelanja hari ini?\nApa yang ingin Anda beli?\p"
+	.string "Selamat datang.\nBelanja hari ini?\nApa yang ingin kamu beli?\p"
 @ pad hex: 000000

@@ -9,17 +9,17 @@ gText_0894_0002::
 gText_0894_0003::
 	.string "Benarkah...?\nApa yang harus kulakukan...\p"
 gText_0894_0004::
-	.string "Saya mencoba meyakinkan dia untuk \ntinggal.\p"
+	.string "Aku mencoba meyakinkan dia untuk \ntinggal.\p"
 gText_0894_0005::
 	.string "Pembohong! Aku yakin kamulah\norang yang mencoba\nmengambilnya!\p"
 gText_0894_0006::
 	.string "Ini bukan salah Kai.\nItu benar-benar ideku. \p"
 gText_0894_0007::
-	.string "Saya tidak akan mengizinkannya!\p"
+	.string "Aku tidak akan mengizinkannya!\p"
 gText_0894_0008::
 	.string "Kami akan pergi, apa pun yang terjadi!\p"
 gText_0894_0009::
-	.string "Tidak apa-apa. Saya tidak keberatan. \p"
+	.string "Tidak apa-apa. Aku tidak keberatan. \p"
 gText_0894_0010::
 	.string "...M-ibu! \nApa yang kamu katakan?\p"
 gText_0894_0011::
@@ -33,7 +33,7 @@ gText_0894_0014::
 gText_0894_0015::
 	.string "Ap... Apa ini\ntiba-tiba?\p"
 gText_0894_0016::
-	.string "Anda tidak perlu menjawab \nsekarang. Coba pikirkan.\p"
+	.string "Kamu tidak perlu menjawab \nsekarang. Coba pikirkan.\p"
 gText_0894_0017::
 	.string ".....Aku akan pulang\ndan memikirkannya.\p"
 @ pad hex: 00

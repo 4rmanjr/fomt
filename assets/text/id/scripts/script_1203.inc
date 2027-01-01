@@ -4,13 +4,13 @@
 gText_1203_0000::
 	.string "Kami mengadakan Festival Musik\n besok pukul 18.00\ndi Gereja. \p\fApakah kamu ingin ikut? \p"
 gText_1203_0001::
-	.string "Saya ingin sekali."
+	.string "Aku ingin sekali."
 gText_1203_0002::
 	.string "Maaf, saya sedang sibuk."
 gText_1203_0003::
-	.string "Dalam hal ini, Anda dapat memainkan\nOcarina. \p\fSaya akan memberikannya kepada Anda \nbesok. \p"
+	.string "Dalam hal ini, kamu dapat memainkan\nOcarina. \p\fSaya akan memberikannya kepada kamu \nbesok. \p"
 gText_1203_0004::
 	.string "Jangan terlambat besok!\p"
 gText_1203_0005::
-	.string "Kamu akan bisa mendengar\nsuara indah Karen jika\nkamu datang. \p\fDatanglah jika Anda punya waktu. \p"
+	.string "Kamu akan bisa mendengar\nsuara indah Karen jika\nkamu datang. \p\fDatanglah jika kamu punya waktu. \p"
 @ pad hex: 0000

@@ -14,7 +14,7 @@ gText_0685_0004::
 gText_0685_0005::
 	.string "Apa yang kamu bicarakan!?\nBagaimana jika dia terluka!?\p"
 gText_0685_0006::
-	.string "Saya akan ke Klinik sekarang.\nSaya tidak peduli jam berapa \nsekarang!\p\fAyo, \xFF*!\p"
+	.string "Aku akan ke Klinik sekarang.\nSaya tidak peduli jam berapa \nsekarang!\p\fAyo, \xFF*!\p"
 gText_0685_0007::
 	.string "Jangan khawatir, ini hanya \nsebuah goresan. \p"
 gText_0685_0008::

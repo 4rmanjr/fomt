@@ -5,7 +5,7 @@ gText_0898_0000::
 gText_0898_0001::
 	.string "Pernikahan siapa?\n Milikku dan Popuri, tentu saja \n!\p\fKamu belum mendengar kabar dari Rick?\nIni dimulai sekarang. \nAyo pergi!\p"
 gText_0898_0002::
-	.string "Anda sekarang dapat mencium pengantin wanita.\p"
+	.string "Kamu sekarang dapat mencium pengantin wanita.\p"
 gText_0898_0003::
 	.string "Untuk pengantin baru!\p"
 @ pad hex: 000000

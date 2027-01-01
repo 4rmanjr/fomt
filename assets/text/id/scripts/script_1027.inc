@@ -24,11 +24,11 @@ gText_1027_0009::
 gText_1027_0010::
 	.string "Apa ini? Apakah ada \nsesuatu yang salah dengan \npengerjaan? \p\fBelum pernah ada orang yang mencoba\nmemberikan sesuatu kembali...\p"
 gText_1027_0011::
-	.string "Sekarang apa yang Anda \nharapkan saya lakukan dengan ini?\p"
+	.string "Sekarang apa yang kamu \nharapkan saya lakukan dengan ini?\p"
 gText_1027_0012::
-	.string "Parfum? Saya tidak melihat ini \nbanyak dalam pekerjaan saya!\p\fMengapa memberikan ini kepada saya?\p"
+	.string "Parfum? Aku tidak melihat ini \nbanyak dalam pekerjaan saya!\p\fMengapa memberikan ini kepada saya?\p"
 gText_1027_0013::
-	.string "Kamu sebaiknya makan makanan yang sederhana,\n lho. Anda akan hidup \nlebih lama, seperti saya.\p\fJika Anda setuju, saya akan memberi tahu Anda\nresep yang bagus untuk Acar\nLobak. Enak!\p\fYang kamu perlukan hanya lobak,\nCuka, dan Pisau.\p\fAnak muda sepertimu mungkin \ningin membumbuinya dengan \nGula, Garam, dan Kecap.\p"
+	.string "Kamu sebaiknya makan makanan yang sederhana,\n lho. Kamu akan hidup \nlebih lama, seperti saya.\p\fJika kamu setuju, saya akan memberi tahu kamu\nresep yang bagus untuk Acar\nLobak. Enak!\p\fYang kamu perlukan hanya lobak,\nCuka, dan Pisau.\p\fAnak muda sepertimu mungkin \ningin membumbuinya dengan \nGula, Garam, dan Kecap.\p"
 gText_1027_0014::
 	.string "Bulu Biru, ya?\nKuharap itu bukan untukku!!...\p"
 gText_1027_0015::
@@ -52,17 +52,17 @@ gText_1027_0023::
 gText_1027_0024::
 	.string "Baiklah, aku seharusnya mendapatkan\nkembali sekarang. \p"
 gText_1027_0025::
-	.string "Saya dapat melihat Anda melakukannya\ndengan baik. Kehidupan bertani cocok untukmu,\ntapi jangan terbawa suasana.\p"
+	.string "Aku dapat melihat kamu melakukannya\ndengan baik. Kehidupan bertani cocok untukmu,\ntapi jangan terbawa suasana.\p"
 gText_1027_0026::
-	.string "Anda menyukai barang-barang buatan tangan, \nbukan? Nah, apa yang\nkamu inginkan sekarang?\p"
+	.string "Kamu menyukai barang-barang buatan tangan, \nbukan? Nah, apa yang\nkamu inginkan sekarang?\p"
 gText_1027_0027::
 	.string "Maaf, \xFF!,\ntapi saya berangkat membeli \nbahan untuk makan malam!\p"
 gText_1027_0028::
 	.string "Ketika istri saya meninggal,\nSaya tidak tahu bagaimana melakukan \napa pun di sekitar rumah.\p\fSekarang, saya bisa melakukannya juga\nseperti orang lain!\p"
 gText_1027_0029::
-	.string "Pernahkah Anda mencicipi \nwine dari sekitar sini?\p\f Patut dicoba. \p"
+	.string "Pernahkah kamu mencicipi \nwine dari sekitar sini?\p\f Patut dicoba. \p"
 gText_1027_0030::
-	.string "Saya sudah mencoba arak beras, namun \nSaya tidak dapat memberi tahu Anda \nyang mana yang terasa lebih enak. \p"
+	.string "Aku sudah mencoba arak beras, namun \nSaya tidak dapat memberi tahu kamu \nyang mana yang terasa lebih enak. \p"
 gText_1027_0031::
 	.string "Hai, \xFF!. \nMalam yang menyenangkan \nmalam ini, ya?\p"
 gText_1027_0032::

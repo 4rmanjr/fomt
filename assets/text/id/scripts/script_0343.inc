@@ -7,7 +7,7 @@ gText_0343_0001::
 gText_0343_0002::
 	.string "Selamat malam!\p"
 gText_0343_0003::
-	.string "Saya selalu ingin bermain\ndi malam hari...\p"
+	.string "Aku selalu ingin bermain\ndi malam hari...\p"
 gText_0343_0004::
 	.string "Selamat malam.\p"
 gText_0343_0005::
@@ -19,15 +19,15 @@ gText_0343_0007::
 gText_0343_0008::
 	.string "\xFF), \nselamat malam.\p"
 gText_0343_0009::
-	.string "Saya tidak sabar menunggu sampai pagi!\nTidur sangat membosankan...!\p"
+	.string "Aku tidak sabar menunggu sampai pagi!\nTidur sangat membosankan...!\p"
 gText_0343_0010::
 	.string "................................\p"
 gText_0343_0011::
-	.string "Saya tidak tahan lagi!\nSaya ingin pulang ke rumah!\p"
+	.string "Aku tidak tahan lagi!\nSaya ingin pulang ke rumah!\p"
 gText_0343_0012::
 	.string "Aku begadang\nmenunggumu lho.\p"
 gText_0343_0013::
-	.string "Aku mau tidur sekarang, \n. Saya lelah!\p"
+	.string "Aku mau tidur sekarang, \n. Aku lelah!\p"
 gText_0343_0014::
 	.string "Aku mudah lelah, \n lho. \p"
 gText_0343_0015::
@@ -51,11 +51,11 @@ gText_0343_0023::
 gText_0343_0024::
 	.string "Selamat malam. Kamu punya \nsehari penuh menunggumu \nbesok, ingat.\p"
 gText_0343_0025::
-	.string "Saya berharap besok akan \nsebagus hari ini!\p"
+	.string "Aku berharap besok akan \nsebagus hari ini!\p"
 gText_0343_0026::
 	.string "......\p"
 gText_0343_0027::
-	.string "Wah, hari-hari pasti akan berlalu\ncepat ketika Anda bekerja\nkeras dan menikmatinya! Malam!\p"
+	.string "Wah, hari-hari pasti akan berlalu\ncepat ketika kamu bekerja\nkeras dan menikmatinya! Malam!\p"
 gText_0343_0028::
 	.string "Tidakkah kamu merasa \nsedikit dingin padaku akhir-akhir ini?\p"
 gText_0343_0029::
@@ -69,9 +69,9 @@ gText_0343_0032::
 gText_0343_0033::
 	.string "Kamu benar-benar terlihat lelah!\nTidurlah sekarang. \p"
 gText_0343_0034::
-	.string "Beri tahu saya jika Anda \nbermimpi tentang saya!\p"
+	.string "Beri tahu saya jika kamu \nbermimpi tentang saya!\p"
 gText_0343_0035::
-	.string "Saya suka begadang di \nmalam, terutama membaca. \nTerkadang aku terbangun dengan\p\nwajahku ada di buku!\p"
+	.string "Aku suka begadang di \nmalam, terutama membaca. \nTerkadang aku terbangun dengan\p\nwajahku ada di buku!\p"
 gText_0343_0036::
 	.string "Aku berharap kita bisa bangun\nbersama, tapi aku tahu betapa \nkerasnya kamu harus bekerja.\p"
 gText_0343_0037::
@@ -85,7 +85,7 @@ gText_0343_0040::
 gText_0343_0041::
 	.string "Jangan begadang. \nSudah tidur!\p"
 gText_0343_0042::
-	.string "Tidurlah lebih awal, \nagar Anda segar \nbesok. \p"
+	.string "Tidurlah lebih awal, \nagar kamu segar \nbesok. \p"
 gText_0343_0043::
 	.string "Cepat pergi ke \ntidur!\p"
 gText_0343_0044::

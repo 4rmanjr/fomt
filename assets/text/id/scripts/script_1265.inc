@@ -3,9 +3,9 @@
 gText_1265_0000::
 	.string "Festival Domba diadakan \nbesok di Rose Square.\p\fDomba dewasa mana pun yang tidak \nhamil, sakit, atau dicukur \ndapat berkompetisi. \p\fSaya berharap melihat entri dari\n\xFF$ tahun depan. \p\nSampai jumpa besok!\p"
 gText_1265_0001::
-	.string "Festival Domba diadakan \nbesok di Rose Square.\p\fDomba dewasa mana pun yang tidak \nhamil, sakit, atau dicukur \ndapat berkompetisi. \p\fSaya berharap dapat melihat Domba dari\n\xFF$ tahun depan. \p\nMenyenangkan; Saya harap Anda datang!\p"
+	.string "Festival Domba diadakan \nbesok di Rose Square.\p\fDomba dewasa mana pun yang tidak \nhamil, sakit, atau dicukur \ndapat berkompetisi. \p\fSaya berharap dapat melihat Domba dari\n\xFF$ tahun depan. \p\nMenyenangkan; aku harap kamu datang!\p"
 gText_1265_0002::
-	.string "Festival Domba diadakan \nbesok di Rose Square.\p\fApakah Anda ingin memasukkan \nDomba dari \xFF$?\p"
+	.string "Festival Domba diadakan \nbesok di Rose Square.\p\fApakah kamu ingin memasukkan \nDomba dari \xFF$?\p"
 gText_1265_0003::
 	.string "Tentu!"
 gText_1265_0004::
@@ -13,8 +13,8 @@ gText_1265_0004::
 gText_1265_0005::
 	.string "Maukah kamu memilih Domba yang mana?\nIngat, harus \ndewasa, dan tidak boleh sakit, \p\nhamil, atau dicukur. \p"
 gText_1265_0006::
-	.string "Benarkah? Dan saya pikir \nDomba Anda juga memiliki \npeluang bagus...\p"
+	.string "Benarkah? Dan saya pikir \nDomba kamu juga memiliki \npeluang bagus...\p"
 gText_1265_0007::
-	.string "Festival Domba diadakan \nbesok di Rose Square.\p\fDomba dewasa mana pun yang tidak \nhamil, sakit, atau dicukur \ndapat berkompetisi. \p\fAnda tidak punya domba\nDomba yang memenuhi syarat, tapi saya harap Anda tetap bisa \ndatang menonton!\p"
+	.string "Festival Domba diadakan \nbesok di Rose Square.\p\fDomba dewasa mana pun yang tidak \nhamil, sakit, atau dicukur \ndapat berkompetisi. \p\fAnda tidak punya domba\nDomba yang memenuhi syarat, tapi saya harap kamu tetap bisa \ndatang menonton!\p"
 gText_1265_0008::
 	.string "Kalau begitu, aku akan membawa yang ini bersama \naku sekarang. Jangan lupa \nuntuk datang besok. \p"

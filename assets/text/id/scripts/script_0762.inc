@@ -3,4 +3,4 @@
 gText_0762_0000::
 	.string "Apakah kamu mendengarkan? \nSungguh memalukan!\p"
 gText_0762_0001::
-	.string "Saya tidak akan pernah bisa meninggalkan Jeff\nsendirian. \p"
+	.string "Aku tidak akan pernah bisa meninggalkan Jeff\nsendirian. \p"

@@ -17,9 +17,9 @@ gText_0792_0006::
 gText_0792_0007::
 	.string "Aku tidak percaya kamu lupa\nulang tahunmu sendiri, Ayah!\p"
 gText_0792_0008::
-	.string "Anda benar! Saya benar-benar \nlupa! Kamu adalah \nputri yang baik, Ann. \p"
+	.string "Kamu benar! Aku benar-benar \nlupa! Kamu adalah \nputri yang baik, Ann. \p"
 gText_0792_0009::
-	.string "Saya akan kembali \nke toko sekarang. \p"
+	.string "Aku akan kembali \nke toko sekarang. \p"
 gText_0792_0010::
 	.string "Baiklah. Terima kasih. \p"
 @ pad hex: 00

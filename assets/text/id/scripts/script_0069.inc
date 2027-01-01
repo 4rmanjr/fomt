@@ -4,7 +4,7 @@
 gText_0069_0000::
 	.string "\xFF!, apakah ada yang \nada masalah? \p"
 gText_0069_0001::
-	.string "Jika Anda berkata begitu...\p"
+	.string "Jika kamu berkata begitu...\p"
 gText_0069_0002::
 	.string "Aduh!...\p"
 gText_0069_0003::
@@ -20,11 +20,11 @@ gText_0069_0007::
 gText_0069_0008::
 	.string "Hei, ini bukan obat \nJeff! \p"
 gText_0069_0009::
-	.string "Anda benar! \nSaya sangat menyesal. \p\fSaya akan membawa yang benar\nsegera. \p"
+	.string "Kamu benar! \nSaya sangat menyesal. \p\fSaya akan membawa yang benar\nsegera. \p"
 gText_0069_0010::
 	.string "Apakah aku akan baik-baik saja...?\p"
 gText_0069_0011::
-	.string "Saya sangat menyesal, Dokter. \p"
+	.string "Aku sangat menyesal, Dokter. \p"
 gText_0069_0012::
 	.string "Ya, semua orang membuat \nkesalahan. Cobalah untuk \nlebih berhati-hati. \p"
 gText_0069_0013::
@@ -32,9 +32,9 @@ gText_0069_0013::
 gText_0069_0014::
 	.string "Terima kasih, Dokter. \nSekarang saya harus\nkembali ke toko. \p"
 gText_0069_0015::
-	.string "Saya tidak percaya saya melakukan\nkesalahan yang sama seperti sebelumnya!...\p\fSaya harap saya masih bisa \nmenjadi perawat yang baik...\p"
+	.string "Aku tidak percaya saya melakukan\nkesalahan yang sama seperti sebelumnya!...\p\fSaya harap saya masih bisa \nmenjadi perawat yang baik...\p"
 gText_0069_0016::
-	.string "Anda akan menjadi perawat yang hebat."
+	.string "Kamu akan menjadi perawat yang hebat."
 gText_0069_0017::
 	.string "Hmm..."
 gText_0069_0018::

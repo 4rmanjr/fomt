@@ -18,13 +18,13 @@ gText_0750_0006::
 gText_0750_0007::
 	.string "Ayo bermain!\p"
 gText_0750_0008::
-	.string "Tidak, Stu. Saya yakin\n\xFF! memiliki \npekerjaan yang harus diselesaikan. \p"
+	.string "Tidak, Stu. Aku yakin\n\xFF! memiliki \npekerjaan yang harus diselesaikan. \p"
 gText_0750_0009::
 	.string "Tolong...??\p"
 gText_0750_0010::
 	.string "saya akan bermain."
 gText_0750_0011::
-	.string "Saya terlalu sibuk!"
+	.string "Aku terlalu sibuk!"
 gText_0750_0012::
 	.string "Itu bukan pemaksaan?\p"
 gText_0750_0013::

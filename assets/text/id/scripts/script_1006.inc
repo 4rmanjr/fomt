@@ -8,11 +8,11 @@ gText_1006_0001::
 gText_1006_0002::
 	.string "Hadiah, untukku?\p\fYa ampun! Sungguh \nkejutan, menerima\nhadiah dari remaja putra\p\npada usia saya! Tee-hee...\p"
 gText_1006_0003::
-	.string "Saya sangat menghargainya\nbanyak. Datanglah kapan saja,\nAnda dengar?\p"
+	.string "Aku sangat menghargainya\nbanyak. Datanglah kapan saja,\nAnda dengar?\p"
 gText_1006_0004::
 	.string "Terima kasih banyak!\nSungguh kejutan yang menyenangkan!\p"
 gText_1006_0005::
-	.string "Anda benar-benar tidak perlu\n mengalami semua masalah ini.\p"
+	.string "Kamu benar-benar tidak perlu\n mengalami semua masalah ini.\p"
 gText_1006_0006::
 	.string "Baiklah...umm...\nTerima kasih, sepertinya...\p"
 gText_1006_0007::
@@ -24,7 +24,7 @@ gText_1006_0009::
 gText_1006_0010::
 	.string "Hadiah yang luar biasa,\nanak muda!...\p\fBukankah Saibara pernah memberiku\nsesuatu seperti ini...?\p"
 gText_1006_0011::
-	.string "Anda akan memberikan \nsesuatu seperti ini kepada \nwanita tua kecil seperti saya...?\p\fSaya merasa muda kembali!...\p"
+	.string "Kamu akan memberikan \nsesuatu seperti ini kepada \nwanita tua kecil seperti saya...?\p\fSaya merasa muda kembali!...\p"
 gText_1006_0012::
 	.string "Parfum...\nHadiah yang luar biasa\nini, anak muda!\p\fSaya merasa muda kembali!...\p"
 gText_1006_0013::
@@ -32,7 +32,7 @@ gText_1006_0013::
 gText_1006_0014::
 	.string "Bulu Biru ini \npasti membawaku kembali...\p\fAku diberikan milikku lebih dari \ndari 50 tahun yang lalu!\p"
 gText_1006_0015::
-	.string "Aku dengar anak dari\norang yang tinggal di \nLembah Lupakan-aku-jangan...Siapa\p\nnama mereka...? Oh ya,\p\f\xFF,! Saya mendengar\n\xFF, anak\n\xFF- adalah \p\nsangat lucu sekali!\p"
+	.string "Aku dengar anak dari\norang yang tinggal di \nLembah Lupakan-aku-jangan...Siapa\p\nnama mereka...? Oh ya,\p\f\xFF,! Aku mendengar\n\xFF, anak\n\xFF- adalah \p\nsangat lucu sekali!\p"
 gText_1006_0016::
 	.string "Elli selalu membantu merawat\nStu, terutama \nsetelah kakiku sakit.\p"
 gText_1006_0017::

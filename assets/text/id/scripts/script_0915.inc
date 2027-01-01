@@ -3,7 +3,7 @@
 gText_0915_0000::
 	.string "Kamu lupa membawa \nmakan siang hari ini, bukan \nkamu? Ini dia. \p"
 gText_0915_0001::
-	.string "Terima kasih!\nMaaf merepotkan Anda. \p"
+	.string "Terima kasih!\nMaaf merepotkan kamu. \p"
 gText_0915_0002::
 	.string "Tidak ada masalah sama sekali. \p"
 gText_0915_0003::

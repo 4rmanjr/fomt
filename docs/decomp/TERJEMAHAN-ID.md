@@ -33,6 +33,7 @@ make compare                  # fomt.gba: OK
   teks yang lebih panjang/pendek ditangani relokasi profil `mod`.
 - Karakter Latin ASCII sudah ada di `assets/text/charmap.txt`; karakter di
   luar peta akan ditolak encoder.
+- Gaya dialog: pronomina informal `aku`/`kamu` (bukan `Saya`/`Anda`) supaya tidak kaku; normalisasi massal sudah dilakukan untuk `Anda`/`Saya`. Istilah tetap mengikuti glossary yang disepakati.
 - Satu script satu berkas overlay; validasi dengan encode sebelum build.
 
 ## Status

@@ -5,7 +5,7 @@ gText_0341_0000::
 gText_0341_0001::
 	.string "\xFF!,\nmau kemana\p?"
 gText_0341_0002::
-	.string "Anda tidak bisa mengalihkan pandangan dari \ndari\xFF*.\p"
+	.string "Kamu tidak bisa mengalihkan pandangan dari \ndari\xFF*.\p"
 gText_0341_0003::
 	.string "Mandi?"
 gText_0341_0004::

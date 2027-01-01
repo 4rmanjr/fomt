@@ -3,5 +3,5 @@
 gText_0202_0000::
 	.string "Penghitung\p"
 gText_0202_0001::
-	.string "Anda tidak akan bisa berbelanja\nkecuali Anda melihat konter\ndi mana terdapat beberapa item!\p"
+	.string "Kamu tidak akan bisa berbelanja\nkecuali kamu melihat konter\ndi mana terdapat beberapa item!\p"
 @ pad hex: 00

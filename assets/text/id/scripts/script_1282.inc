@@ -3,7 +3,7 @@
 gText_1282_0000::
 	.string "Semua Domba selalu\nsangat mengesankan. \p"
 gText_1282_0001::
-	.string "Selamat atas kemenangannya!\nUsaha Anda membuahkan hasil. \p"
+	.string "Selamat atas kemenangannya!\nUsaha kamu membuahkan hasil. \p"
 gText_1282_0002::
-	.string "Sayang sekali \ntahun ini, tapi sekarang Anda punya \ntujuan untuk tahun depan!\p"
+	.string "Sayang sekali \ntahun ini, tapi sekarang kamu punya \ntujuan untuk tahun depan!\p"
 @ pad hex: 0000

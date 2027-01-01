@@ -3,7 +3,7 @@
 gText_0867_0000::
 	.string "Hei! Pemilik peternakan ini\nmeninggal beberapa waktu lalu.\p\fAnda tidak bisa datang begitu saja \nberdansa di sini!\p"
 gText_0867_0001::
-	.string "Apa? Anda mengenalnya?\p\fDan Anda tidak tahu bahwa\ndia telah meninggal...?\p"
+	.string "Apa? Kamu mengenalnya?\p\fDan kamu tidak tahu bahwa\ndia telah meninggal...?\p"
 gText_0867_0002::
 	.string "Dia meninggal sekitar...\p\fOh, 6 bulan yang lalu, menurutku.\nSaat aku sedang membersihkan tempatnya\nAku menemukan surat wasiatnya. \p\fDi dalamnya, dia berkata \x22Saya akan meninggalkan\n lahan pertanian saya ke \xFF!.\x22\p\fJadi, sampai siapa pun yang \n muncul, saya akan mengurus\n pertanian. \p"
 gText_0867_0003::
@@ -13,7 +13,7 @@ gText_0867_0004::
 gText_0867_0005::
 	.string "Kalian menulis surat kepada \nsatu sama lain, ya?\p\fDan saat dia berhenti membalas\n, kamu datang untuk memeriksa \ndia, bukan? \p"
 gText_0867_0006::
-	.string "Sejak dia meninggalkan peternakanmu,\nladang itu milikmu jika kamu menginginkannya. \p\fNah, bagaimana menurut Anda? \p"
+	.string "Sejak dia meninggalkan peternakanmu,\nladang itu milikmu jika kamu menginginkannya. \p\fNah, bagaimana menurut kamu? \p"
 gText_0867_0007::
 	.string "Hebat! Mulai sekarang\ntempat ini milikmu!\p"
 gText_0867_0008::

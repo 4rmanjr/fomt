@@ -12,7 +12,7 @@ gText_0469_0003::
 gText_0469_0004::
 	.string "Terima kasih banyak!\p"
 gText_0469_0005::
-	.string "Anda sudah menahan\nterlalu banyak...\p"
+	.string "Kamu sudah menahan\nterlalu banyak...\p"
 gText_0469_0006::
 	.string "Benarkah? Apakah kamu yakin?\p"
 gText_0469_0007::

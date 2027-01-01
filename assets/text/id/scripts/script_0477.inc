@@ -10,7 +10,7 @@ gText_0477_0002::
 gText_0477_0003::
 	.string "Apa yang ingin kamu bungkus?\p"
 gText_0477_0004::
-	.string "Saya sarankan membungkus\nhadiah Anda. Sampai jumpa sekarang.\p"
+	.string "Aku sarankan membungkus\nhadiah kamu. Sampai jumpa sekarang.\p"
 gText_0477_0005::
 	.string "Um...Maaf, tapi...\nkamu tidak punya cukup uang.\p"
 @ pad hex: 000000

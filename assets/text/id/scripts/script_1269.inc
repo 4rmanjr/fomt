@@ -3,5 +3,5 @@
 gText_1269_0000::
 	.string "Datang untuk melihat Domba?\p"
 gText_1269_0001::
-	.string "Saya yakin Domba Anda akan\nmenang, \xFF!!\p"
+	.string "Aku yakin Domba kamu akan\nmenang, \xFF!!\p"
 @ pad hex: 000000

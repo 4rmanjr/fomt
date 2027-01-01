@@ -7,13 +7,13 @@ gText_0953_0001::
 gText_0953_0002::
 	.string "Dokter...?\p"
 gText_0953_0003::
-	.string "Saya belum pernah melakukan ini \nsebelumnya, Anda tahu...\p"
+	.string "Aku belum pernah melakukan ini \nsebelumnya, kamu tahu...\p"
 gText_0953_0004::
 	.string "Selesai apa...?\p"
 gText_0953_0005::
 	.string "...Bagaimana kabar nenekmu?\p"
 gText_0953_0006::
-	.string "Saya mencoba memijat\nkakinya setiap hari. Itu membuat\nsedikit lebih baik...\p\fSaya masih berharap untuk menyembuhkannya\nsepenuhnya!\p"
+	.string "Aku mencoba memijat\nkakinya setiap hari. Itu membuat\nsedikit lebih baik...\p\fSaya masih berharap untuk menyembuhkannya\nsepenuhnya!\p"
 gText_0953_0007::
 	.string "Elli, kamu sangat kuat...\nAku pikir itu sebabnya aku \njatuh cinta padamu...\p"
 gText_0953_0008::

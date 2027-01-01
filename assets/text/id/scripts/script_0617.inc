@@ -16,13 +16,13 @@ gText_0617_0005::
 gText_0617_0006::
 	.string "\xFF* ulang tahun."
 gText_0617_0007::
-	.string "Apakah kamu sudah pikun \n...? Saya harap tidak!\p\fIni \xFF*\nulang tahun, konyol!\p"
+	.string "Apakah kamu sudah pikun \n...? Aku harap tidak!\p\fIni \xFF*\nulang tahun, konyol!\p"
 gText_0617_0008::
 	.string "Sebaiknya aku minta maaf \nnanti...\p"
 gText_0617_0009::
 	.string "Aku tersanjung kamu \nmemikirkanku, tapi ini \p\nulang tahun putramu, \nbukan ulang tahunku, konyol!\p"
 gText_0617_0010::
-	.string "Tentu saja Anda ingat ulang tahun\n\xFF*!\nSiapa yang bisa melupakan ulang tahun putranya sendiri\p\n!\p"
+	.string "Tentu saja kamu ingat ulang tahun\n\xFF*!\nSiapa yang bisa melupakan ulang tahun putranya sendiri\p\n!\p"
 gText_0617_0011::
 	.string "Aku senang melihatnya \ntumbuh, bukan?\p"
 gText_0617_0012::

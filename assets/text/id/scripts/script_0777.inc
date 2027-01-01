@@ -11,7 +11,7 @@ gText_0777_0003::
 gText_0777_0004::
 	.string "Ada apa\npada jam segini?\p"
 gText_0777_0005::
-	.string "Hal yang Anda inginkan \n akhirnya menjadi milik Anda. \p"
+	.string "Hal yang kamu inginkan \n akhirnya menjadi milik kamu. \p"
 gText_0777_0006::
 	.string "Apa? \nAnda akhirnya menemukannya?\p"
 gText_0777_0007::
@@ -21,4 +21,4 @@ gText_0777_0008::
 gText_0777_0009::
 	.string "Ayo segera ambil.\nSampai jumpa. \p"
 gText_0777_0010::
-	.string "Saya kira suara yang \ndengar benar tentang \nnasib baik!\p\fSaya harus menghabiskan lebih banyak \nwaktu di ruang pengakuan dosa!\p"
+	.string "Aku kira suara yang \ndengar benar tentang \nnasib baik!\p\fSaya harus menghabiskan lebih banyak \nwaktu di ruang pengakuan dosa!\p"

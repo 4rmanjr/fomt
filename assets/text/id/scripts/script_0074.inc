@@ -3,5 +3,5 @@
 gText_0074_0000::
 	.string "Aku harus menjadi lebih baik dalam \nmemasak demi Stu!\p"
 gText_0074_0001::
-	.string "Saya akan mencoba \nlagi malam ini. \p"
+	.string "Aku akan mencoba \nlagi malam ini. \p"
 @ pad hex: 00

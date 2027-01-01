@@ -12,4 +12,4 @@ gText_0904_0003::
 gText_0904_0004::
 	.string "Untuk pasangan muda!! \p"
 gText_0904_0005::
-	.string "Mari bergabung bersama kami jika Anda \n punya waktu. \p"
+	.string "Mari bergabung bersama kami jika kamu \n punya waktu. \p"

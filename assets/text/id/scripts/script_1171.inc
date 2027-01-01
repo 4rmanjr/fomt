@@ -3,5 +3,5 @@
 gText_1171_0000::
 	.string "Sapi mana yang paling kamu sukai\n? \p"
 gText_1171_0001::
-	.string "Saya senang Anda ikut serta!\nMenurut Anda siapa yang akan menang? \p"
+	.string "Aku senang kamu ikut serta!\nMenurut kamu siapa yang akan menang? \p"
 @ pad hex: 00

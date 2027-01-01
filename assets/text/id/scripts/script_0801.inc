@@ -7,12 +7,12 @@ gText_0801_0001::
 gText_0801_0002::
 	.string "Senang mendengarnya...\nTidak ada yang salah di \ngunung juga. \p"
 gText_0801_0003::
-	.string "Seharusnya saya yang \n berpatroli di gunung, \nbukan Anda. \p\fTerima kasih telah membantu, \nGotz. \p"
+	.string "Seharusnya saya yang \n berpatroli di gunung, \nbukan kamu. \p\fTerima kasih telah membantu, \nGotz. \p"
 gText_0801_0004::
-	.string "Jangan khawatir tentang hal itu. \nSaya tahu lebih banyak tentang \ngunung daripada Anda.\p\f Selain itu, berpatroli adalah\nide saya. \p"
+	.string "Jangan khawatir tentang hal itu. \nSaya tahu lebih banyak tentang \ngunung daripada kamu.\p\f Selain itu, berpatroli adalah\nide saya. \p"
 gText_0801_0005::
-	.string "...........\p\fSudah cukup lama\n sejak istri dan \nputri Anda meninggal di \p\ngunung. \p"
+	.string "...........\p\fSudah cukup lama\n sejak istri dan \nputri kamu meninggal di \p\ngunung. \p"
 gText_0801_0006::
-	.string "...Saya pikir jika saya \ndapat mencegah orang lain\nmengalami nasib yang sama...\p\fKeduanya akan beristirahat \nsedikit lagi \ndengan damai...\p"
+	.string "...Aku pikir jika saya \ndapat mencegah orang lain\nmengalami nasib yang sama...\p\fKeduanya akan beristirahat \nsedikit lagi \ndengan damai...\p"
 gText_0801_0007::
 	.string "...Menurutku juga begitu. \p"

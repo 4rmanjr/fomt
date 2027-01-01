@@ -3,5 +3,5 @@
 gText_1166_0000::
 	.string "Semua Sapi di sini \nberkualitas tinggi!\p"
 gText_1166_0001::
-	.string "Anda memasukkan Sapi dari\n\xFF$, bukan? \nSaya harap Anda menang! \p"
+	.string "Kamu memasukkan Sapi dari\n\xFF$, bukan? \nSaya harap kamu menang! \p"
 @ pad hex: 00

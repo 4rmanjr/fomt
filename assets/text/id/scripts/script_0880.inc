@@ -3,5 +3,5 @@
 gText_0880_0000::
 	.string "Ini memang terasa \naneh. Lagipula, aku\nmengenal Karen selamanya. \p"
 gText_0880_0001::
-	.string "Tapi, aku suka bersamanya\nlebih dari siapa pun. Saya kira\nSaya selalu tahu ini akan \p\nterjadi. \p"
+	.string "Tapi, aku suka bersamanya\nlebih dari siapa pun. Aku kira\nSaya selalu tahu ini akan \p\nterjadi. \p"
 @ pad hex: 000000

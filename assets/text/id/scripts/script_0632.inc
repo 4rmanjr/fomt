@@ -8,7 +8,7 @@ gText_0632_0001::
 gText_0632_0002::
 	.string "Tidak"
 gText_0632_0003::
-	.string "Menurutmu makanan ini \nberbeda dengan yang \nbiasanya aku masak?\p\fItu karena hari ini \nspesial! Tahukah Anda alasannya?\p"
+	.string "Menurutmu makanan ini \nberbeda dengan yang \nbiasanya aku masak?\p\fItu karena hari ini \nspesial! Tahukah kamu alasannya?\p"
 gText_0632_0004::
 	.string "Hari jadi kami"
 gText_0632_0005::
@@ -24,7 +24,7 @@ gText_0632_0009::
 gText_0632_0010::
 	.string "Kamu benar-benar ingat?\nKamu tidak hanya menebak-nebak?\nAku sangat senang!\p"
 gText_0632_0011::
-	.string "Saya tidak sabar untuk memiliki bayi\n. Saya suka anak-anak. \p"
+	.string "Aku tidak sabar untuk memiliki bayi\n. Aku suka anak-anak. \p"
 gText_0632_0012::
 	.string "Aku sangat bersenang-senang hari ini!\nAku akan tidur nyenyak...\p"
 gText_0632_0013::

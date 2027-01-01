@@ -9,7 +9,7 @@ gText_0804_0002::
 gText_0804_0003::
 	.string "Baiklah akhir-akhir ini, \nterima kasih banyak!\p"
 gText_0804_0004::
-	.string "Saya sangat lega \n mendengarnya...!\p"
+	.string "Aku sangat lega \n mendengarnya...!\p"
 gText_0804_0005::
 	.string "Setiap kali aku mendengar kamu \nsakit, aku sangat khawatir hingga \nsulit tidur!\p"
 gText_0804_0006::
@@ -25,7 +25,7 @@ gText_0804_0010::
 gText_0804_0011::
 	.string "Tidak...Kau menjadi lebih baik \nsegera, Lillia...\p"
 gText_0804_0012::
-	.string "Saya akan melakukan yang terbaik. \p"
+	.string "Aku akan melakukan yang terbaik. \p"
 gText_0804_0013::
 	.string "Oke...aku berangkat sekarang...\p"
 gText_0804_0014::

@@ -9,6 +9,6 @@ gText_0664_0002::
 gText_0664_0003::
 	.string "Bisakah kamu mempercayainya?\p"
 gText_0664_0004::
-	.string "Dia mulai berjalan\npagi ini! Saya hampir menangis!\p"
+	.string "Dia mulai berjalan\npagi ini! Aku hampir menangis!\p"
 gText_0664_0005::
 	.string "Mereka tumbuh begitu cepat \n!\p"

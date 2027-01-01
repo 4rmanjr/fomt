@@ -9,16 +9,16 @@ gText_0929_0002::
 gText_0929_0003::
 	.string "Benarkah? Tapi ada \nbanyak buku bagus di sini! \p"
 gText_0929_0004::
-	.string "Anda baik sekali mengatakan \nitu.\p"
+	.string "Kamu baik sekali mengatakan \nitu.\p"
 gText_0929_0005::
-	.string "Aku sedang menulis novel,\nsebenarnya. Apakah Anda ingin\nmembacanya?\p\fSaya ingin mendengar \npendapat Anda. \p"
+	.string "Aku sedang menulis novel,\nsebenarnya. Apakah kamu ingin\nmembacanya?\p\fSaya ingin mendengar \npendapat kamu. \p"
 gText_0929_0006::
-	.string "Anda sedang menulis buku? \nLuar biasa! \p"
+	.string "Kamu sedang menulis buku? \nLuar biasa! \p"
 gText_0929_0007::
-	.string "Ini bukan masalah besar.\nApakah Anda ingin membacanya?\p"
+	.string "Ini bukan masalah besar.\nApakah kamu ingin membacanya?\p"
 gText_0929_0008::
-	.string "Jika Anda benar-benar ingin saya \nmembacanya, saya akan dengan senang hati melakukannya!\p"
+	.string "Jika kamu benar-benar ingin saya \nmembacanya, saya akan dengan senang hati melakukannya!\p"
 gText_0929_0009::
-	.string "Hebat! Saya akan membawakannya \nkepada Anda nanti. \p"
+	.string "Hebat! Aku akan membawakannya \nkepada kamu nanti. \p"
 gText_0929_0010::
 	.string "Oke. \p"

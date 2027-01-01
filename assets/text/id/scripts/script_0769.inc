@@ -13,12 +13,12 @@ gText_0769_0004::
 gText_0769_0005::
 	.string "Ada apa, \n\xFF!? \p"
 gText_0769_0006::
-	.string "Anda mendengar kami dari \nruang tunggu? \nMaaf...\p"
+	.string "Kamu mendengar kami dari \nruang tunggu? \nMaaf...\p"
 gText_0769_0007::
-	.string "Anda tahu, hari ini kami menemukan\nsesuatu yang sangat \npenting tentang Jeff. \p"
+	.string "Kamu tahu, hari ini kami menemukan\nsesuatu yang sangat \npenting tentang Jeff. \p"
 gText_0769_0008::
 	.string "Dahulu kala aku meminta \nDokter memeriksa golongan darahku \n, tapi sekarang dia memberitahuku\p\nitu salah!\p"
 gText_0769_0009::
-	.string "Saya sangat menyesal. \nPasti ada semacam \nkesalahan administrasi. \p"
+	.string "Aku sangat menyesal. \nPasti ada semacam \nkesalahan administrasi. \p"
 gText_0769_0010::
 	.string "Dan aku dulu berpikir bahwa \ngolongan darahku sangat cocok dengan \nkepribadianku...\p"

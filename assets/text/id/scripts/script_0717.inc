@@ -8,7 +8,7 @@ gText_0717_0001::
 gText_0717_0002::
 	.string "Maaf, saya tidak bisa."
 gText_0717_0003::
-	.string "Anda tidak dapat bekerja dengan \nsesuatu di tangan Anda, \nAnda tahu!\p"
+	.string "Kamu tidak dapat bekerja dengan \nsesuatu di tangan kamu, \nAnda tahu!\p"
 gText_0717_0004::
 	.string "Lakukan pekerjaan dengan baik sekarang!\p"
 gText_0717_0005::
@@ -16,11 +16,11 @@ gText_0717_0005::
 gText_0717_0006::
 	.string "Jangan sampai terkelupas, sekarang!\p"
 gText_0717_0007::
-	.string "Terima kasih telah membantu. \nSaya sudah menyetorkan gaji Anda.\p"
+	.string "Terima kasih telah membantu. \nSaya sudah menyetorkan gaji kamu.\p"
 gText_0717_0008::
-	.string "Terima kasih atas semua bantuan Anda.\nIni jus anggur segar.\p"
+	.string "Terima kasih atas semua bantuan kamu.\nIni jus anggur segar.\p"
 gText_0717_0009::
-	.string "Nantikan untuk mencicipi\nAnggur yang terbuat dari\nAnggur yang Anda pilih! \p"
+	.string "Nantikan untuk mencicipi\nAnggur yang terbuat dari\nAnggur yang kamu pilih! \p"
 gText_0717_0010::
 	.string "Cliff, apa pendapatmu \ntentang bekerja penuh waktu di Aja\nWinery? \p\fPanen sudah selesai, tapi \nPembuatan anggur adalah pekerjaan yang memakan waktu \nsepanjang tahun!\p"
 gText_0717_0011::
@@ -28,13 +28,13 @@ gText_0717_0011::
 gText_0717_0012::
 	.string "Dengan Aja pergi ke \nkota, sangat sulit \nhanya untuk Manna dan aku. \p"
 gText_0717_0013::
-	.string "Terima kasih. Anda tidak akan \nmenyesalinya!\p"
+	.string "Terima kasih. Kamu tidak akan \nmenyesalinya!\p"
 gText_0717_0014::
 	.string "Ini semua berkat kamu, \n\xFF!. \p"
 gText_0717_0015::
-	.string "Saya senang Anda \nbersama kami, Cliff.\p\fSekarang, izinkan saya menunjukkan kepada Anda bagaimana\nbeberapa hal lain \ndilakukan di sekitar sini...\p"
+	.string "Aku senang kamu \nbersama kami, Cliff.\p\fSekarang, izinkan saya menunjukkan kepada kamu bagaimana\nbeberapa hal lain \ndilakukan di sekitar sini...\p"
 gText_0717_0016::
-	.string "Saya kira kembali bekerja!\p"
+	.string "Aku kira kembali bekerja!\p"
 gText_0717_0017::
 	.string "Terima kasih telah memikirkan \nmengundang Cliff, \n\xFF!. \p"
 gText_0717_0018::

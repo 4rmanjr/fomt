@@ -9,7 +9,7 @@ gText_0933_0002::
 gText_0933_0003::
 	.string "Masih bagus kan?\p"
 gText_0933_0004::
-	.string "Saya kira...\p"
+	.string "Aku kira...\p"
 gText_0933_0005::
 	.string "...?\nAda apa?\p"
 gText_0933_0006::
@@ -21,12 +21,12 @@ gText_0933_0008::
 gText_0933_0009::
 	.string "Oh ya...\nSaya senang apa pun yang saya katakan \nbermanfaat...\p"
 gText_0933_0010::
-	.string "Jika Anda tidak mengatakan itu,\nmaka saya mungkin sudah menyerah!\p"
+	.string "Jika kamu tidak mengatakan itu,\nmaka saya mungkin sudah menyerah!\p"
 gText_0933_0011::
 	.string "Saibara bilang dia akan memberi \naku tes kemampuanku. \p\fJika aku lulus, ada sesuatu-\nhal yang ingin kutanyakan padamu. \p"
 gText_0933_0012::
 	.string "Ada apa!?\p"
 gText_0933_0013::
-	.string "Saya harus lulus ujian \npertama! Lupakan aku mengatakannya...\p"
+	.string "Aku harus lulus ujian \npertama! Lupakan aku mengatakannya...\p"
 gText_0933_0014::
-	.string "Jika Anda berkata begitu...\p"
+	.string "Jika kamu berkata begitu...\p"

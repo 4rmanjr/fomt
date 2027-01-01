@@ -8,5 +8,5 @@ gText_1292_0001::
 gText_1292_0002::
 	.string "Terima kasih banyak, \n\xFF!. \p"
 gText_1292_0003::
-	.string "Apakah Anda mencoba menipu saya?\p"
+	.string "Apakah kamu mencoba menipu saya?\p"
 @ pad hex: 0000

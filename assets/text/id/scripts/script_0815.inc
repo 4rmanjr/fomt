@@ -9,9 +9,9 @@ gText_0815_0002::
 gText_0815_0003::
 	.string "Pesta Tehnya \nselesai, kawan. \p"
 gText_0815_0004::
-	.string "Anda adalah tamu kami, \n\xFF!. \p"
+	.string "Kamu adalah tamu kami, \n\xFF!. \p"
 gText_0815_0005::
-	.string "Jadi, kami punya hadiah \nuntuk Anda. \p"
+	.string "Jadi, kami punya hadiah \nuntuk kamu. \p"
 gText_0815_0006::
 	.string "Datang lagi tahun depan, kawan!\p"
 @ pad hex: 0000

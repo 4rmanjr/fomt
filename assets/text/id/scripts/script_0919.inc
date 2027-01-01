@@ -12,4 +12,4 @@ gText_0919_0003::
 gText_0919_0004::
 	.string "Untuk pasangan muda! \p"
 gText_0919_0005::
-	.string "Baiklah, datanglah jika Anda mendapat \n kesempatan. \p"
+	.string "Baiklah, datanglah jika kamu mendapat \n kesempatan. \p"

@@ -13,13 +13,13 @@ gText_0756_0004::
 gText_0756_0005::
 	.string "Sungguh...\p"
 gText_0756_0006::
-	.string "Apakah Anda mendengar kabar darinya? \p"
+	.string "Apakah kamu mendengar kabar darinya? \p"
 gText_0756_0007::
-	.string "Kami mendengar kabar darinya sekarang dan \nkemudian. Saya berharap dia kembali \nke rumah sehingga kita semua bisa \nduduk dan menyelesaikannya. \nAku tidak tega membiarkannya pergi \nseperti ini.\p"
+	.string "Kami mendengar kabar darinya sekarang dan \nkemudian. Aku berharap dia kembali \nke rumah sehingga kita semua bisa \nduduk dan menyelesaikannya. \nAku tidak tega membiarkannya pergi \nseperti ini.\p"
 gText_0756_0008::
 	.string "Pasti sulit...\p"
 gText_0756_0009::
-	.string "Saya punya ide. Aku akan mencoba \nmeyakinkan Aja untuk datang\nkembali ke rumah.\p\fTerkadang hal-hal ini berhasil\nlebih baik jika bukan \norang tua yang berbicara. \p"
+	.string "Aku punya ide. Aku akan mencoba \nmeyakinkan Aja untuk datang\nkembali ke rumah.\p\fTerkadang hal-hal ini berhasil\nlebih baik jika bukan \norang tua yang berbicara. \p"
 gText_0756_0010::
 	.string "Itu ide yang bagus. \nSaya pikir kita akan mengantarnya\nlebih jauh jika kita mencoba\p\nmeyakinkannya sendiri. \p"
 gText_0756_0011::

@@ -3,12 +3,12 @@
 gText_0673_0000::
 	.string "\xFF)!\nLihat ini.\p"
 gText_0673_0001::
-	.string "Datang ke sini dan tunjukkan\nkami apa yang dapat Anda lakukan, \n\xFF*.\p"
+	.string "Datang ke sini dan tunjukkan\nkami apa yang dapat kamu lakukan, \n\xFF*.\p"
 gText_0673_0002::
 	.string "Goo-goo.\p"
 gText_0673_0003::
 	.string "Terkejut?\p"
 gText_0673_0004::
-	.string "Saya sangat terkejut \npagi ini ketika dia mulai \nberjalan! Dia sama sekali tidak bisa berjalan \p\nkemarin!\p"
+	.string "Aku sangat terkejut \npagi ini ketika dia mulai \nberjalan! Dia sama sekali tidak bisa berjalan \p\nkemarin!\p"
 gText_0673_0005::
 	.string "Dia tumbuh di depan mata kita\n!\p"

@@ -14,7 +14,7 @@ gText_0684_0004::
 gText_0684_0005::
 	.string "Apa yang kamu bicarakan!?\n\xFF* terluka,\nTidakkah kamu lihat!?\p"
 gText_0684_0006::
-	.string "Saya akan membawa \xFF*\nke Dokter sekarang, meskipun\nSaya harus mengusirnya\p\ndari tempat tidur!\p"
+	.string "Aku akan membawa \xFF*\nke Dokter sekarang, meskipun\nSaya harus mengusirnya\p\ndari tempat tidur!\p"
 gText_0684_0007::
 	.string "Jangan khawatir, ini hanya \nsebuah goresan. \p"
 gText_0684_0008::

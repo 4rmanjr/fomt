@@ -22,7 +22,7 @@ gText_0614_0008::
 gText_0614_0009::
 	.string "Apakah kamu yakin kamu tidak\nbekerja terlalu keras?\p\fSaya harap kamu tidak menderita\ngangguan mental...\p\fTentu saja ini hari ulang tahun \xFF* \n!\p"
 gText_0614_0010::
-	.string "Tentu saja Anda akan\nmengingat ulang tahun \xFF*\n!\p"
+	.string "Tentu saja kamu akan\nmengingat ulang tahun \xFF*\n!\p"
 gText_0614_0011::
 	.string "Setahun berlalu begitu cepat...\nAku ingin tahu seperti apa dia nanti\n setahun dari sekarang!...\p"
 gText_0614_0012::

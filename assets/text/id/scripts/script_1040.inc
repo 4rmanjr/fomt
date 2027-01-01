@@ -34,11 +34,11 @@ gText_1040_0014::
 gText_1040_0015::
 	.string "\xFF!\nKertas        Kertas\n     Dewi Panen\p\f"
 gText_1040_0016::
-	.string "Saya kalah kali ini.\nBeri saya pertandingan ulang! \p\f"
+	.string "Aku kalah kali ini.\nBeri saya pertandingan ulang! \p\f"
 gText_1040_0017::
 	.string "Sekali lagi, lagi! \p\f"
 gText_1040_0018::
-	.string "Saya menang! \p\f"
+	.string "Aku menang! \p\f"
 gText_1040_0019::
 	.string "Sampai jumpa sekarang. \n\p"
 gText_1040_0020::
@@ -50,7 +50,7 @@ gText_1040_0022::
 gText_1040_0023::
 	.string "Aku akan memberimu ini \nsebagai hadiah. \p"
 gText_1040_0024::
-	.string "Tadinya aku akan memberimu \nsesuatu sebagai hadiah, tapi \ntanganmu penuh. \p\fSayang sekali, tapi Anda harus \nmenunggu sampai waktu berikutnya....\p\f"
+	.string "Tadinya aku akan memberimu \nsesuatu sebagai hadiah, tapi \ntanganmu penuh. \p\fSayang sekali, tapi kamu harus \nmenunggu sampai waktu berikutnya....\p\f"
 gText_1040_0025::
 	.string "Sampai jumpa sekarang.\n\p"
 @ pad hex: 000000

@@ -4,7 +4,7 @@
 gText_0996_0000::
 	.string ".........Hai....\p"
 gText_0996_0001::
-	.string "Jadi kamu orang baru di\npertanian itu, ya?\p\fNamaku?\nIni Cliff. Senang\nbertemu dengan Anda.\p"
+	.string "Jadi kamu orang baru di\npertanian itu, ya?\p\fNamaku?\nIni Cliff. Senang\nbertemu dengan kamu.\p"
 gText_0996_0002::
 	.string "Untukku?!...\nTerima kasih banyak!\p\fHari ini ulang tahunku,\nkau tahu!\p"
 gText_0996_0003::
@@ -18,7 +18,7 @@ gText_0996_0006::
 gText_0996_0007::
 	.string "Jika kamu tidak menyukaiku, \nkamu bisa keluar dan\nmengatakan demikian, kamu tahu!\p"
 gText_0996_0008::
-	.string "Saya sangat menyukai binatang!\nDi mana saya tinggal, kami sering pergi \nke pegunungan untuk \p\nmenangkap serangga atau melihat rusa!\p"
+	.string "Aku sangat menyukai binatang!\nDi mana saya tinggal, kami sering pergi \nke pegunungan untuk \p\nmenangkap serangga atau melihat rusa!\p"
 gText_0996_0009::
 	.string "Eewwww!!...\nHal-hal itu membuatku \nmerinding!\p"
 gText_0996_0010::
@@ -28,7 +28,7 @@ gText_0996_0011::
 gText_0996_0012::
 	.string "Aku tidak menyukai kota\ntempat kami tinggal, jadi aku meninggalkan\nibu dan adikku untuk\p\n berangkat sendiri. \p\fKetika aku kembali, \nibuku telah meninggal dan\nsaudara perempuanku telah tiada...\p\nKota ini mengingatkanku pada\nyang itu...\p"
 gText_0996_0013::
-	.string "Maaf! Saya yakin Anda tidak\npeduli dengan cerita saya...\nTerima kasih untuk fotonya!\p"
+	.string "Maaf! Aku yakin kamu tidak\npeduli dengan cerita saya...\nTerima kasih untuk fotonya!\p"
 gText_0996_0014::
 	.string "Sungguh \npernak-pernik yang cantik! Bisakah saya memilikinya?\nTerima kasih!\p"
 gText_0996_0015::
@@ -46,7 +46,7 @@ gText_0996_0020::
 gText_0996_0021::
 	.string "Hmmm...Pekerjaan paruh waktu di \nPabrik Anggur?...Kau tahu, uang\nku hampir habis...\p"
 gText_0996_0022::
-	.string "Saya akan bertanya\ntentangnya besok!\p"
+	.string "Aku akan bertanya\ntentangnya besok!\p"
 gText_0996_0023::
 	.string "Duke dan Manna memperlakukanku\npraktis seperti anak mereka\nsendiri!\p"
 gText_0996_0024::
@@ -54,9 +54,9 @@ gText_0996_0024::
 gText_0996_0025::
 	.string "Ann selalu melakukan \npengiriman. Dia menyenangkan untuk \ndiajak bicara!\p"
 gText_0996_0026::
-	.string "Saya pekerja yang hebat, \n lho! Aku juga punya \nrencana hebat!\p"
+	.string "Aku pekerja yang hebat, \n lho! Aku juga punya \nrencana hebat!\p"
 gText_0996_0027::
-	.string "Saya sangat senang dengan\npekerjaan di Aja Winery!\p"
+	.string "Aku sangat senang dengan\npekerjaan di Aja Winery!\p"
 gText_0996_0028::
 	.string "Semua orang terus bertanya apakah\nSaya akan berada di sana \nsecara permanen...\p"
 gText_0996_0029::
@@ -78,7 +78,7 @@ gText_0996_0036::
 gText_0996_0037::
 	.string "Apa yang akan kamu pikirkan jika\nSudah kubilang aku akan\ntinggal di sini selamanya...\p\n...di Penginapan!\p"
 gText_0996_0038::
-	.string "Saya hanya suka \nkota ini, itu saja...\p"
+	.string "Aku hanya suka \nkota ini, itu saja...\p"
 gText_0996_0039::
 	.string "Aku sangat berterima kasih kepada Ann...\p\fDia selalu \nbaik padaku dibandingkan dengan \nyang lain!\p"
 gText_0996_0040::
@@ -102,7 +102,7 @@ gText_0996_0048::
 gText_0996_0049::
 	.string "............................\p"
 gText_0996_0050::
-	.string "Saya belum menemukan pekerjaan,\njadi saya memutuskan untuk pergi.\p\fTerima kasih atas segalanya. \p"
+	.string "Aku belum menemukan pekerjaan,\njadi saya memutuskan untuk pergi.\p\fTerima kasih atas segalanya. \p"
 gText_0996_0051::
 	.string "Apakah ini benar-benar yang \nSaya inginkan...?\p"
 gText_0996_0052::
@@ -110,6 +110,6 @@ gText_0996_0052::
 gText_0996_0053::
 	.string "Ini kota yang bagus\nkarena orang-orang yang\ntinggal di dalamnya juga baik.\p"
 gText_0996_0054::
-	.string "Hei, bagaimana kabar\ndi peternakan? Jangan pernah menyerah\nup adalah kebijakan Anda, bukan?\p"
+	.string "Hei, bagaimana kabar\ndi peternakan? Jangan pernah menyerah\nup adalah kebijakan kamu, bukan?\p"
 gText_0996_0055::
 	.string "Akhir-akhir ini, aku makan\nsemua makananku di Penginapan.\p\fSeperti yang biasa dibuatkan ibuku\n untukku!\p"

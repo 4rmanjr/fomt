@@ -22,7 +22,7 @@ gText_0623_0008::
 gText_0623_0009::
 	.string "Apa yang kamu bicarakan!?\nAku tidak percaya kamu \nlupa ini\p\n\xFF* ulang tahun!\p"
 gText_0623_0010::
-	.string "Anda adalah ayah yang baik,\n\xFF). \p\fTerima kasih telah mengingat ulang tahun \n\xFF*.\p"
+	.string "Kamu adalah ayah yang baik,\n\xFF). \p\fTerima kasih telah mengingat ulang tahun \n\xFF*.\p"
 gText_0623_0011::
 	.string "Tidak menyenangkan jika \nulang tahunmu bertepatan dengan\nulang tahun orang tuamu!\p"
 gText_0623_0012::

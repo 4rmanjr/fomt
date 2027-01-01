@@ -1,6 +1,6 @@
 @ rom: (script 1137) size 0x1D0 sha256:b5bb3651ba48e190d18be5dba5b845f518e1c3b4faff3ffa622282a601842fe9
 @ CODE hex: c8000000231c21830000002300121b160000002300181800000023011b24000000231c2180000000231c2300210600000021130000002105000000211f000000229301213d0000002300121b530000002300185500000023011b740000002320212f000000231c212c0000002300212100000018890000002320212f000000231c212c000000230121210000002120000000231c21810000002300121ba4000000230018a600000023011bb4000000231c2305217d000000231c2180000000231c2300210500000020000000
 gText_1137_0000::
-	.string "Saya semakin menantikan Hari Pantai\n sejak mereka \nmemulai Turnamen Frisbee \p\n. Saya tahu semua \nAnjing karena saya melihatnya\nketika saya sedang bekerja. \p\fJadi, saya senang siapa pun yang menang!\p"
+	.string "Aku semakin menantikan Hari Pantai\n sejak mereka \nmemulai Turnamen Frisbee \p\n. Aku tahu semua \nAnjing karena saya melihatnya\nketika saya sedang bekerja. \p\fJadi, saya senang siapa pun yang menang!\p"
 gText_1137_0001::
 	.string "Semoga sukses untuk semua orang \ndan anjing! \p"

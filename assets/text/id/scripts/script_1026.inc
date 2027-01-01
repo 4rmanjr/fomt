@@ -6,9 +6,9 @@ gText_1026_0000::
 gText_1026_0001::
 	.string "Wow! Sungguh mengejutkan!\p\fApa yang dilakukan pria berkelas sepertimu\ndi tempat seperti ini?\p"
 gText_1026_0002::
-	.string "Terima kasih! Saya suka memiliki\nteman berkelas seperti Anda.\p"
+	.string "Terima kasih! Aku suka memiliki\nteman berkelas seperti kamu.\p"
 gText_1026_0003::
-	.string "Terima kasih banyak!\nKapan pun Anda ingin memberi\nsaya sesuatu, saya siap untuk\p\nmenerima!\p"
+	.string "Terima kasih banyak!\nKapan pun kamu ingin memberi\nsaya sesuatu, saya siap untuk\p\nmenerima!\p"
 gText_1026_0004::
 	.string "Terima kasih.\p"
 gText_1026_0005::
@@ -42,15 +42,15 @@ gText_1026_0018::
 gText_1026_0019::
 	.string "Aku benci di sekitar sini.\nTidak ada yang bisa dilakukan.\nTidakkah menurutmu juga begitu?\p"
 gText_1026_0020::
-	.string "Aku bosan sekali di kota \n ini. Saya ingin kembali ke\nkota!\p"
+	.string "Aku bosan sekali di kota \n ini. Aku ingin kembali ke\nkota!\p"
 gText_1026_0021::
 	.string "Hei, \xFF!, apa \napa pendapatmu tentang gadis\nyang bekerja di Perpustakaan?\p"
 gText_1026_0022::
-	.string "Aku sering pergi ke Perpustakaan\nhari-hari ini. Saya suka membaca\nbuku secara tiba-tiba.\p"
+	.string "Aku sering pergi ke Perpustakaan\nhari-hari ini. Aku suka membaca\nbuku secara tiba-tiba.\p"
 gText_1026_0023::
 	.string "Aku tidak menyangka buku itu\nsangat menyenangkan!\p"
 gText_1026_0024::
-	.string "Tahukah Anda Mary menulis \nnovel! Itu luar biasa. \p\fSaya berharap suatu hari nanti saya bisa membuat\nsesuatu juga.\p"
+	.string "Tahukah kamu Mary menulis \nnovel! Itu luar biasa. \p\fSaya berharap suatu hari nanti saya bisa membuat\nsesuatu juga.\p"
 gText_1026_0025::
 	.string "Bekerja keras, begitu. \p"
 gText_1026_0026::
@@ -60,7 +60,7 @@ gText_1026_0027::
 gText_1026_0028::
 	.string "Yang bisa kulakukan hanyalah mencoba yang terbaik\nuntuk mempelajari \npandai besi, dan membaca banyak \p\nbuku. \p\fSemoga dia menyadarinya!\p"
 gText_1026_0029::
-	.string "Saya mendengar cerita menarik dari\nAyah Mary sepanjang waktu. \p"
+	.string "Aku mendengar cerita menarik dari\nAyah Mary sepanjang waktu. \p"
 gText_1026_0030::
 	.string "Aku juga suka buku, tapi\nAku tidak pernah menyerah \nmenjadi pandai besi.\p"
 gText_1026_0031::
@@ -68,7 +68,7 @@ gText_1026_0031::
 gText_1026_0032::
 	.string "Aku bertanya-tanya berapa umur \nkakekku...\p\fBagaimana dia bisa tetap \nkuat!?...\p"
 gText_1026_0033::
-	.string "Halo. \nApakah Anda memerlukan sesuatu?\p"
+	.string "Halo. \nApakah kamu memerlukan sesuatu?\p"
 gText_1026_0034::
 	.string "Bukankah seharusnya kamu \nkembali ke peternakan sekarang?\p"
 gText_1026_0035::
@@ -80,7 +80,7 @@ gText_1026_0037::
 gText_1026_0038::
 	.string "Tidak peduli seberapa kerasnya aku berusaha,\nkakekku tidak pernah memuji\napa pun yang aku buat atau lakukan!\p"
 gText_1026_0039::
-	.string "Saya mendengar cerita menarik \ndari ayah Mary \nsepanjang waktu.\p"
+	.string "Aku mendengar cerita menarik \ndari ayah Mary \nsepanjang waktu.\p"
 gText_1026_0040::
 	.string "Buku punya cerita yang sangat\nmenarik, \nkau tahu.\p"
 gText_1026_0041::

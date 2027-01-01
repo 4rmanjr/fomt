@@ -3,7 +3,7 @@
 gText_1143_0000::
 	.string "Percobaan yang bagus, tetapi tidak berhasil \ntahun ini. \p\nJangan terlalu keras pada \ndiri sendiri. \p\nSelalu ada tahun depan!\p"
 gText_1143_0001::
-	.string "Saya menontonnya, dan\nkamu luar biasa! \nSelamat! \p"
+	.string "Aku menontonnya, dan\nkamu luar biasa! \nSelamat! \p"
 gText_1143_0002::
-	.string "Saya tidak percaya anjing\ndapat melakukan hal menakjubkan seperti itu!\p"
+	.string "Aku tidak percaya anjing\ndapat melakukan hal menakjubkan seperti itu!\p"
 @ pad hex: 0000

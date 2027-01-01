@@ -11,5 +11,5 @@ gText_0667_0003::
 gText_0667_0004::
 	.string "Dia mulai berjalan\npagi ini! Aku tidak percaya\nmataku!\p"
 gText_0667_0005::
-	.string "Saya tidak sabar untuk melihat \ndia tumbuh dewasa...!\p"
+	.string "Aku tidak sabar untuk melihat \ndia tumbuh dewasa...!\p"
 @ pad hex: 000000

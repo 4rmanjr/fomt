@@ -3,5 +3,5 @@
 gText_1272_0000::
 	.string "Melihat Domba-Domba ini hanya\nmembuat suasana hati saya baik.\p"
 gText_1272_0001::
-	.string "Saya akan berdoa untuk\nDomba Anda. \p"
+	.string "Aku akan berdoa untuk\nDomba kamu. \p"
 @ pad hex: 000000

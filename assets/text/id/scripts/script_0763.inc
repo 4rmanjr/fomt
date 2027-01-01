@@ -8,19 +8,19 @@ gText_0763_0001::
 gText_0763_0002::
 	.string "Jika Karen menang, saya harus \nmembayar semuanya. \p\fJika saya menang, maka mereka membatalkan \nhutangnya. \p\f Kedengarannya menyenangkan ya? \p"
 gText_0763_0003::
-	.string "Apakah Anda akan menilai kontesnya? \p"
+	.string "Apakah kamu akan menilai kontesnya? \p"
 gText_0763_0004::
-	.string "Anda pasti bercanda."
+	.string "Kamu pasti bercanda."
 gText_0763_0005::
 	.string "Tentu."
 gText_0763_0006::
-	.string "Terima kasih untuk apa pun!\nYah, Anda masih bisa \nmenonton jika Anda mau. \p"
+	.string "Terima kasih untuk apa pun!\nYah, kamu masih bisa \nmenonton jika kamu mau. \p"
 gText_0763_0007::
 	.string "Mari kita mulai! \p"
 gText_0763_0008::
 	.string "Ini dia!\p"
 gText_0763_0009::
-	.string "Saya tahu kami dapat mengandalkan \nAnda, \xFF!. Terima kasih!\p"
+	.string "Aku tahu kami dapat mengandalkan \nAnda, \xFF!. Terima kasih!\p"
 gText_0763_0010::
 	.string "Ha! Sudah kubilang padamu, aku akan \nmenang tangan dowwwn! \p"
 gText_0763_0011::
@@ -28,7 +28,7 @@ gText_0763_0011::
 gText_0763_0012::
 	.string "Maaf menanyakan hal ini, \n\xFF!, tetapi apakah \nkamu akan membawa Duke pulang?\p\fSaya rasa dia tidak bisa membuat\nitu sendiri. \p"
 gText_0763_0013::
-	.string "Terima kasih. Anda seorang teman. \p"
+	.string "Terima kasih. Kamu seorang teman. \p"
 gText_0763_0014::
 	.string "Terima kasih....\nSaya sudah mendahuluinya...\p"
 gText_0763_0015::
@@ -42,7 +42,7 @@ gText_0763_0018::
 gText_0763_0019::
 	.string "Ohh....Kepalaku sakit...\nTolong jangan berteriak...\p"
 gText_0763_0020::
-	.string "Saya mendengar dari \xFF!\nbahwa kamu mengikuti pertandingan minum \n dengan Karen!\p"
+	.string "Aku mendengar dari \xFF!\nbahwa kamu mengikuti pertandingan minum \n dengan Karen!\p"
 gText_0763_0021::
 	.string "Oh... benar! \nApa yang terjadi? Apakah saya menang? \p"
 gText_0763_0022::
@@ -68,11 +68,11 @@ gText_0763_0031::
 gText_0763_0032::
 	.string "Terima kasih, \xFF!. \nMaaf soal itu...\p"
 gText_0763_0033::
-	.string "Saya minta maaf untuk suami saya, \n\xFF!. Dia\nbenar-benar idiot. \p"
+	.string "Aku minta maaf untuk suami saya, \n\xFF!. Dia\nbenar-benar idiot. \p"
 gText_0763_0034::
 	.string "Jangan panggil aku idiot!\p"
 gText_0763_0035::
-	.string "Saya hanya mengatakan \nkebenaran, itu saja!\p"
+	.string "Aku hanya mengatakan \nkebenaran, itu saja!\p"
 gText_0763_0036::
-	.string "Saya pikir sekarang adalah saat yang tepat \nuntuk pergi...\p"
+	.string "Aku pikir sekarang adalah saat yang tepat \nuntuk pergi...\p"
 @ pad hex: 000000

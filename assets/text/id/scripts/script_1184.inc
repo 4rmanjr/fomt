@@ -5,5 +5,5 @@ gText_1184_0000::
 gText_1184_0001::
 	.string "Selamat. Itu \nkarena kamu memperlakukan \nhewanmu dengan sangat baik! \p"
 gText_1184_0002::
-	.string "Jika Anda memberi hewan Anda \nlebih banyak kasih sayang, Anda bisa \nmenang tahun depan. \p"
+	.string "Jika kamu memberi hewan kamu \nlebih banyak kasih sayang, kamu bisa \nmenang tahun depan. \p"
 @ pad hex: 000000

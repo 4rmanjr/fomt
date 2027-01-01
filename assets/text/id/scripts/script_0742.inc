@@ -25,5 +25,5 @@ gText_0742_0010::
 gText_0742_0011::
 	.string "Jika kamu menemukannya, \n\xFF!, maukah kamu \nmembawakannya ke Ellen untukku? \p\fSaya akan mencoba mencarinya \n juga. \p"
 gText_0742_0012::
-	.string "Saya akan meneliti \nlebih lanjut di rumah. \p"
+	.string "Aku akan meneliti \nlebih lanjut di rumah. \p"
 @ pad hex: 000000

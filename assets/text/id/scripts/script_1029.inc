@@ -12,11 +12,11 @@ gText_1029_0003::
 gText_1029_0004::
 	.string "Ini adalah hadiah\nterindah yang pernah ada! Terima kasih!\p"
 gText_1029_0005::
-	.string "Terima kasih. Saya suka hadiah!\p"
+	.string "Terima kasih. Aku suka hadiah!\p"
 gText_1029_0006::
 	.string "Cantik sekali!\nRahasiakan ini dari\nGrampa...\p"
 gText_1029_0007::
-	.string "Saya tidak akan marah jika Anda \nmemutuskan untuk memberikan ini kepada \norang lain. \p"
+	.string "Aku tidak akan marah jika kamu \nmemutuskan untuk memberikan ini kepada \norang lain. \p"
 gText_1029_0008::
 	.string "Lucu sekali!\nBagus sekali.\p"
 gText_1029_0009::
@@ -44,13 +44,13 @@ gText_1029_0019::
 gText_1029_0020::
 	.string "Suatu kali aku masuk angin ketika \nAku bermain di luar saat \nhujan, jadi sekarang kakekku\p\nselalu membuatku tetap di\nsaat hari hujan. Aduh!\p"
 gText_1029_0021::
-	.string "Saya harap besok cerah!\p"
+	.string "Aku harap besok cerah!\p"
 gText_1029_0022::
 	.string "Ini waktunya tidurku!\p"
 gText_1029_0023::
 	.string "Terkadang saya suka \ntidur dengan kambing. Mereka \nmerasa hangat dan berbulu, \p\ndan saya bermimpi indah.\p"
 gText_1029_0024::
-	.string "Anda harus mencobanya \n juga! \n...Selamat malam!\p"
+	.string "Kamu harus mencobanya \n juga! \n...Selamat malam!\p"
 gText_1029_0025::
 	.string "Hari ini adalah \nHari Musim Semi Panas.\p Kakek"
 gText_1029_0026::
@@ -62,7 +62,7 @@ gText_1029_0028::
 gText_1029_0029::
 	.string "Halo!\nAku suka Carter, bukan?\p\fDia berbicara baik kepadaku, dan\nmemberiku hadiah!\p"
 gText_1029_0030::
-	.string "Aku suka Stu...\nTapi terkadang aku membencinya, \njuga. Saya tidak tahu kenapa.\p"
+	.string "Aku suka Stu...\nTapi terkadang aku membencinya, \njuga. Aku tidak tahu kenapa.\p"
 gText_1029_0031::
 	.string "Maukah kamu bermain denganku?\p"
 gText_1029_0032::

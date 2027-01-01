@@ -3,5 +3,5 @@
 gText_0747_0000::
 	.string "Kakek sangat pemalu. \p"
 gText_0747_0001::
-	.string "Saya senang saya menemukannya! \nNenek nampaknya sangat bahagia.\p"
+	.string "Aku senang saya menemukannya! \nNenek nampaknya sangat bahagia.\p"
 @ pad hex: 0000

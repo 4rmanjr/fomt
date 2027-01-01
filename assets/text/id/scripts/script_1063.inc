@@ -4,37 +4,37 @@
 gText_1063_0000::
 	.string "Untuk bercocok tanam, pertama-tama gunakan \nCangkulmu untuk mengolah ladangmu. \p\fTekan Tombol B untuk menggunakan\nAlat yang dilengkapi. \p"
 gText_1063_0001::
-	.string "Anda tidak bisa sampai ketika ada\nhalangan di jalan. \p\fGunakan Sabit untuk memotong Gulma,\natau mencabutnya dan membuangnya\n. \p"
+	.string "Kamu tidak bisa sampai ketika ada\nhalangan di jalan. \p\fGunakan Sabit untuk memotong Gulma,\natau mencabutnya dan membuangnya\n. \p"
 gText_1063_0002::
 	.string "Gunakan Tombol A untuk menarik\nrumput.\p"
 gText_1063_0003::
-	.string "Gunakan Tombol A untuk membuang \napa yang Anda pegang. \p"
+	.string "Gunakan Tombol A untuk membuang \napa yang kamu pegang. \p"
 gText_1063_0004::
 	.string "Gunakan Palu untuk menghancurkan\nBatu, atau ambil dan\nmembuangnya.\p"
 gText_1063_0005::
 	.string "Namun, kamu tidak boleh membuang \nBatu di ladangmu.\p\fKamu harus membawanya ke\ntepi air. \p"
 gText_1063_0006::
-	.string "Anda tidak dapat mengangkat Batu yang besar atau\nbesar. \p\fAnda harus meningkatkan \nPalu Anda di \nPandai Besi untuk menghancurkannya.\p"
+	.string "Kamu tidak dapat mengangkat Batu yang besar atau\nbesar. \p\fAnda harus meningkatkan \nPalu kamu di \nPandai Besi untuk menghancurkannya.\p"
 gText_1063_0007::
-	.string "Tahan Tombol B untuk \nmengisi daya Palu Anda, lalu \nmelepaskannya. \p\nAnda tidak dapat mengisi daya \nHammer sampai Anda meningkatkan \nit. \p"
+	.string "Tahan Tombol B untuk \nmengisi daya Palu kamu, lalu \nmelepaskannya. \p\nAnda tidak dapat mengisi daya \nHammer sampai kamu meningkatkan \nit. \p"
 gText_1063_0008::
 	.string "Gunakan Kapakmu untuk membersihkan \nCabang, atau ambil \ndan buang. \p"
 gText_1063_0009::
-	.string "Anda tidak dapat membuang \nCabang di ladang Anda. \nAnda harus membawanya ke \p\ntepi air. \p"
+	.string "Kamu tidak dapat membuang \nCabang di ladang kamu. \nAnda harus membawanya ke \p\ntepi air. \p"
 gText_1063_0010::
-	.string "Anda tidak dapat mengangkat Tunggul. \nKamu harus memotongnya dengan\nKapakmu setelah \p\npandai besi meningkatkannya.\p"
+	.string "Kamu tidak dapat mengangkat Tunggul. \nKamu harus memotongnya dengan\nKapakmu setelah \p\npandai besi meningkatkannya.\p"
 gText_1063_0011::
-	.string "Gunakan Benih di tanah yang digarap untuk \nmenanamnya dalam pola 3x3\ndi sekitar Anda. \p\fHati-hati jangan sampai menabur benih \nbelum digarap. \p"
+	.string "Gunakan Benih di tanah yang digarap untuk \nmenanamnya dalam pola 3x3\ndi sekitar kamu. \p\fHati-hati jangan sampai menabur benih \nbelum digarap. \p"
 gText_1063_0012::
-	.string "Anda dapat membeli Benih di \nSupermarket atau\ntempat lain. \p"
+	.string "Kamu dapat membeli Benih di \nSupermarket atau\ntempat lain. \p"
 gText_1063_0013::
-	.string "Gunakan Kaleng Penyiram untuk menyiram \ntanaman Anda. \p\fPertama, Anda harus mengisinya\ndengan air. \p"
+	.string "Gunakan Kaleng Penyiram untuk menyiram \ntanaman kamu. \p\fPertama, kamu harus mengisinya\ndengan air. \p"
 gText_1063_0014::
 	.string "Lengkapi Kaleng Penyiram, \nlalu tekan Tombol B \ndi dekat air. \p"
 gText_1063_0015::
 	.string "Tanamanmu hanya akan tumbuh\njika kamu menyiraminya sekali sehari\nhari selama beberapa hari. \p"
 gText_1063_0016::
-	.string "Lanjutkan menyiram dan\ntanaman Anda akan mekar. \p"
+	.string "Lanjutkan menyiram dan\ntanaman kamu akan mekar. \p"
 gText_1063_0017::
 	.string "Setelah tanaman mekar, tekan Tombol \nA untuk memanennya. \p"
 gText_1063_0018::

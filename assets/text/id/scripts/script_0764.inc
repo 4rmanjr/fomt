@@ -5,7 +5,7 @@ gText_0764_0000::
 gText_0764_0001::
 	.string "Terima kasih atas kedatanganmu. \p"
 gText_0764_0002::
-	.string "Saya hanya membawa barang\nItem dengan kualitas terbaik. Tidak usah buru-buru. \p"
+	.string "Aku hanya membawa barang\nItem dengan kualitas terbaik. Tidak usah buru-buru. \p"
 gText_0764_0003::
 	.string "Hai!\p"
 gText_0764_0004::
@@ -31,9 +31,9 @@ gText_0764_0013::
 gText_0764_0014::
 	.string "\xFF!!\nMinggir!\p"
 gText_0764_0015::
-	.string "Anda adalah \npenghalang bisnis!\p"
+	.string "Kamu adalah \npenghalang bisnis!\p"
 gText_0764_0016::
-	.string "Anda memiliki banyak \nhal menarik!\p"
+	.string "Kamu memiliki banyak \nhal menarik!\p"
 gText_0764_0017::
 	.string "Seleramu bagus!\nSaat ini adalah waktu emas \nwaktu layanan,\p\njadi kamu bisa membawa pulang \napa saja secara gratis.\p"
 gText_0764_0018::
@@ -45,5 +45,5 @@ gText_0764_0020::
 gText_0764_0021::
 	.string "Waktu pelayanan emas, ya? \nApa yang harus saya ambil...?\p"
 gText_0764_0022::
-	.string "Waktu layanan emas telah berakhir!\nAnda menginginkan sesuatu, Anda \nharus membayar!\p"
+	.string "Waktu layanan emas telah berakhir!\nAnda menginginkan sesuatu, kamu \nharus membayar!\p"
 @ pad hex: 00

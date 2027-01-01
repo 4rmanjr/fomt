@@ -3,11 +3,11 @@
 gText_0947_0000::
 	.string "Bagaimana perasaanmu? \p"
 gText_0947_0001::
-	.string "Saya merasa jauh lebih baik. \p"
+	.string "Aku merasa jauh lebih baik. \p"
 gText_0947_0002::
 	.string "Itu bagus. \p"
 gText_0947_0003::
-	.string "Saya pikir kamu sedang flu. \nMinum banyak cairan dan \nbanyak istirahat. \p"
+	.string "Aku pikir kamu sedang flu. \nMinum banyak cairan dan \nbanyak istirahat. \p"
 gText_0947_0004::
 	.string "Terima kasih, Dokter. \p"
 gText_0947_0005::
@@ -21,12 +21,12 @@ gText_0947_0008::
 gText_0947_0009::
 	.string "Jangan minta maaf, Dokter. \p"
 gText_0947_0010::
-	.string "Anda melakukan lebih dari cukup\nuntuk kami semua! \p"
+	.string "Kamu melakukan lebih dari cukup\nuntuk kami semua! \p"
 gText_0947_0011::
 	.string "......Terima kasih. \p"
 gText_0947_0012::
-	.string "Dokter, Anda harus \nkembali ke Klinik. \p"
+	.string "Dokter, kamu harus \nkembali ke Klinik. \p"
 gText_0947_0013::
-	.string "Anda benar. \nHati-hati sekarang. \p"
+	.string "Kamu benar. \nHati-hati sekarang. \p"
 gText_0947_0014::
 	.string "Sekali lagi terima kasih, Dokter. \p"

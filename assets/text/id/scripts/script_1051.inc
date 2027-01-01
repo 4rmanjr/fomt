@@ -4,13 +4,13 @@
 gText_1051_0000::
 	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Jam!\nJam waktu klasik ini \nmemberikan keanggunan pada ruangan mana pun!\n\nHarga rendah spesial kami adalah \nhanya...2.000G!\n\nMereka berjalan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
 gText_1051_0001::
-	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Cermin!\nCermin ini akan membantu Anda\ntampil terbaik setiap hari!\n\nHarga rendah spesial kami adalah \nhanya...1.000G!\n\nMereka pergi dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
+	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Cermin!\nCermin ini akan membantu kamu\ntampil terbaik setiap hari!\n\nHarga rendah spesial kami adalah \nhanya...1.000G!\n\nMereka pergi dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
 gText_1051_0002::
-	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Kulkas!\nAkhirnya Anda akan dapat \nmenyimpan banyak makanan tanpa\nmembawanya kemana-mana!\n\nHarga rendah spesial kami adalah \nhanya...2,500G!\n\nMereka melaju dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
+	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Kulkas!\nAkhirnya kamu akan dapat \nmenyimpan banyak makanan tanpa\nmembawanya kemana-mana!\n\nHarga rendah spesial kami adalah \nhanya...2,500G!\n\nMereka melaju dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
 gText_1051_0003::
-	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Rak!\nAkhirnya Anda akan dapat \nmenyimpan banyak Item tanpa\nmembawanya kemana-mana!\n\nHarga rendah spesial kami adalah \nhanya...2,500G!\n\nMereka melaju dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
+	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Rak!\nAkhirnya kamu akan dapat \nmenyimpan banyak Item tanpa\nmembawanya kemana-mana!\n\nHarga rendah spesial kami adalah \nhanya...2,500G!\n\nMereka melaju dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
 gText_1051_0004::
-	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Dapur!\nBeli saja ini dan beberapa\nPeralatan, dan Anda siap\nuntuk memasak dengan cepat!\n\nHarga rendah spesial kami adalah \nhanya...4,000G!\n\nMereka melaju dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
+	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Dapur!\nBeli saja ini dan beberapa\nPeralatan, dan kamu siap\nuntuk memasak dengan cepat!\n\nHarga rendah spesial kami adalah \nhanya...4,000G!\n\nMereka melaju dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
 gText_1051_0005::
 	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Karpet!\nKarpet ini akan membuat \nrumah menjadi lebih nyaman!\n\nHarga murah spesial kami adalah \nhanya...5,000G!\n\nMereka bergerak dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
 gText_1051_0006::
@@ -32,5 +32,5 @@ gText_1051_0013::
 gText_1051_0014::
 	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Set Bumbu!\nTawaran ini berisi:\nGaram, Gula, Cuka, Kedelai\nSaus, dan Miso! \nOur special low price is \nonly...2,500G!\n\nThey're going quick, so if\nyou want one, phone in now!\p"
 gText_1051_0015::
-	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Power Berry!\nBuah ajaib ini akan \nmeningkatkan SR maksimum Anda.\ndengan 10 poin penuh!\n\nHarga rendah spesial kami adalah \nhanya...10,000G!\n\nMereka melaju dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
+	.string "Jaringan Belanja TV\n\nIni adalah produk berharga kami \nuntuk hari ini: Power Berry!\nBuah ajaib ini akan \nmeningkatkan SR maksimum kamu.\ndengan 10 poin penuh!\n\nHarga rendah spesial kami adalah \nhanya...10,000G!\n\nMereka melaju dengan cepat, jadi jika\nAnda menginginkannya, teleponlah sekarang!\p"
 @ pad hex: 00

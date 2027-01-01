@@ -3,7 +3,7 @@
 gText_1188_0000::
 	.string "Ada banyak\nSapi bagus yang dirilis tahun ini. \p"
 gText_1188_0001::
-	.string "Anda harus merawat\nsemua hewan Anda dengan baik. \p"
+	.string "Kamu harus merawat\nsemua hewan kamu dengan baik. \p"
 gText_1188_0002::
 	.string "Sayang sekali...\p"
 @ pad hex: 00

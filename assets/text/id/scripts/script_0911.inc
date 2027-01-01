@@ -7,7 +7,7 @@ gText_0911_0001::
 gText_0911_0002::
 	.string "Terkadang dia terlihat seperti\nmengingat sesuatu \ntidak menyenangkan, bukan? \p\fSaya pikir dia pasti mengalami \nsesuatu yang sangat buruk terjadi \n padanya sebelum dia datang ke sini.\p\fSaya harap dia bertahan, jadi kita bisa \nmembuatnya lupa! \p"
 gText_0911_0003::
-	.string "Anda benar...\p"
+	.string "Kamu benar...\p"
 gText_0911_0004::
 	.string "Apa yang kamu bicarakan?\p"
 gText_0911_0005::
@@ -21,7 +21,7 @@ gText_0911_0008::
 gText_0911_0009::
 	.string "Bagaimana menurutmu, Tebing?\p"
 gText_0911_0010::
-	.string "Doug...Ann...\nTerima kasih banyak. \nApakah Anda yakin?\p"
+	.string "Doug...Ann...\nTerima kasih banyak. \nApakah kamu yakin?\p"
 gText_0911_0011::
 	.string "Tentu saja! \p"
 gText_0911_0012::

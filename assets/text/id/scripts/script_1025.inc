@@ -56,7 +56,7 @@ gText_1025_0025::
 gText_1025_0026::
 	.string "Aku bertanya-tanya mengapa Popuri menjadi\nbegitu cemburu sepanjang waktu. \p\fTerkadang aku merasa lebih baik\nsaat kami hanya bertemu \nsatu kali setahun!\p"
 gText_1025_0027::
-	.string "Saya sendiri yang menginap di penginapan ini \n, namun tidak semudah \n yang Anda harapkan. \p\fRick datang dan mabuk, \nlalu menimbulkan masalah. \nBisakah kamu percaya?!\p"
+	.string "Aku sendiri yang menginap di penginapan ini \n, namun tidak semudah \n yang kamu harapkan. \p\fRick datang dan mabuk, \nlalu menimbulkan masalah. \nBisakah kamu percaya?!\p"
 gText_1025_0028::
 	.string "Ayo datang ke tempatku\nsuatu saat. Sama-sama\ndisana lho.\p"
 gText_1025_0029::
@@ -64,11 +64,11 @@ gText_1025_0029::
 gText_1025_0030::
 	.string "Maaf, tapi saya sedang beristirahat\nsekarang. Kembali lagi nanti, oke?\p"
 gText_1025_0031::
-	.string "Saya suka pantai ini!\nLain kali saya ingin menghabiskan\nsepanjang tahun di sini!\p"
+	.string "Aku suka pantai ini!\nLain kali saya ingin menghabiskan\nsepanjang tahun di sini!\p"
 gText_1025_0032::
 	.string "Hai, \xFF!.\nSelamat datang.\p"
 gText_1025_0033::
 	.string "Pelanggan lain?\nJumlahnya tidak banyak, menurutku.\p\fBukannya aku terlalu peduli. \p"
 gText_1025_0034::
-	.string "Habiskan seluruh waktu di sini\nyang Anda suka. \p"
+	.string "Habiskan seluruh waktu di sini\nyang kamu suka. \p"
 @ pad hex: 00

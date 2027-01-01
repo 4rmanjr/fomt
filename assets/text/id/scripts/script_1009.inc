@@ -4,7 +4,7 @@
 gText_1009_0000::
 	.string "Siapa kamu?\nOh, saya tahu, anak baru di \npertanian Thomas \p\nmenyebut...\p\fNama saya Sasha, dan saya \nmenjalankan Supermarket.\p"
 gText_1009_0001::
-	.string "Wah, betapa perhatiannya\npria terhormat Anda!\p\fBagaimana Anda mengetahui\nulang tahun saya...?\p"
+	.string "Wah, betapa perhatiannya\npria terhormat kamu!\p\fBagaimana kamu mengetahui\nulang tahun saya...?\p"
 gText_1009_0002::
 	.string "Terima kasih banyak!\nBagaimana kamu menebak seleraku?\p"
 gText_1009_0003::
@@ -26,7 +26,7 @@ gText_1009_0010::
 gText_1009_0011::
 	.string "Cantik sekali!\nAku tidak percaya ini \nbenar-benar untukku.\p"
 gText_1009_0012::
-	.string "Anda ingin belajar cara\nmembuat \nKue Coklat yang luar biasa? Jeff\p\nsuka sekali resep ini.\p\fBahannya adalah Tepung,\nMentega, Telur, dan Coklat.\p\fKamu juga membutuhkan Gula \ntentu saja dan Madu adalah opsional\p\fSatu-satunya yang bisa mengimplementasikanmu \nyang dibutuhkan adalah Rolling Pin dan\nOven. \p\fKamu juga bisa bertahan dengan\nhanya Cokelat dan Kue Kering,\njuga. Karen suka minuman keras, tapi\p\nbukan yang manis-manis lho.\p"
+	.string "Kamu ingin belajar cara\nmembuat \nKue Coklat yang luar biasa? Jeff\p\nsuka sekali resep ini.\p\fBahannya adalah Tepung,\nMentega, Telur, dan Coklat.\p\fKamu juga membutuhkan Gula \ntentu saja dan Madu adalah opsional\p\fSatu-satunya yang bisa mengimplementasikanmu \nyang dibutuhkan adalah Rolling Pin dan\nOven. \p\fKamu juga bisa bertahan dengan\nhanya Cokelat dan Kue Kering,\njuga. Karen suka minuman keras, tapi\p\nbukan yang manis-manis lho.\p"
 gText_1009_0013::
 	.string "Ini benar-benar membawa kembali\nkenangan...Jeff memberiku \nhal yang sama, sekali. \p\fAku masih menyimpannya lho.\p"
 gText_1009_0014::
@@ -36,7 +36,7 @@ gText_1009_0015::
 gText_1009_0016::
 	.string "Bagaimana kabarmu?\p"
 gText_1009_0017::
-	.string "Jika Anda membutuhkan bantuan saya tentang\napa pun, jangan\ntakut untuk bertanya.\p"
+	.string "Jika kamu membutuhkan bantuan saya tentang\napa pun, jangan\ntakut untuk bertanya.\p"
 gText_1009_0018::
 	.string "Jeff bilang perutnya sakit\nsaat hujan atau salju.\nBisakah kamu percaya itu?\p"
 gText_1009_0019::
@@ -50,17 +50,17 @@ gText_1009_0022::
 gText_1009_0023::
 	.string "Namun, tidak apa-apa.\nAkhir-akhir ini aku bahkan menikmati \nmengumpulkan uang dari orang-orang yang \p\nberutang pada kita!\p"
 gText_1009_0024::
-	.string "Selamat datang! \nJika Anda butuh sesuatu, \ntanyakan saja!\p"
+	.string "Selamat datang! \nJika kamu butuh sesuatu, \ntanyakan saja!\p"
 gText_1009_0025::
-	.string "Datang lagi kapan saja!\p\fSaya selalu menikmati kunjungan Anda!\p"
+	.string "Datang lagi kapan saja!\p\fSaya selalu menikmati kunjungan kamu!\p"
 gText_1009_0026::
 	.string "Halo, \xFF!.\nCuaca cerah ya?\p"
 gText_1009_0027::
 	.string "Aku harus kembali\nrumah untuk membuat makan malam!\nBagaimana hari ini berlalu!\p"
 gText_1009_0028::
-	.string "Hai, \xFF!. \nBayangkan bertemu Anda di sini!\p"
+	.string "Hai, \xFF!. \nBayangkan bertemu kamu di sini!\p"
 gText_1009_0029::
-	.string "Saya mendengar keadaan sulit bagi \nBarley dan May di \nYodel Farm. Hanya \nmereka berdua. \p\fSilakan berkunjung\njika Anda punya waktu. \p"
+	.string "Aku mendengar keadaan sulit bagi \nBarley dan May di \nYodel Farm. Hanya \nmereka berdua. \p\fSilakan berkunjung\njika kamu punya waktu. \p"
 gText_1009_0030::
 	.string "Halo!\nSaya merasa jauh lebih baik\nsaat cuaca cerah seperti ini!\p"
 gText_1009_0031::
@@ -76,7 +76,7 @@ gText_1009_0035::
 gText_1009_0036::
 	.string "Lillia sangat kesepian \ndengan kepergiannya...\p"
 gText_1009_0037::
-	.string "Saya suka pergi ke \nRumah Ellen sekitar tengah hari.\p"
+	.string "Aku suka pergi ke \nRumah Ellen sekitar tengah hari.\p"
 gText_1009_0038::
 	.string "Karen suka menjaga\norang lain, tapi tidak dirinya sendiri!\p"
 gText_1009_0039::

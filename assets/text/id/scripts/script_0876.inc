@@ -5,15 +5,15 @@ gText_0876_0000::
 gText_0876_0001::
 	.string "Ya, dia lebih baik akhir-akhir ini...\p"
 gText_0876_0002::
-	.string "Saya senang mendengarnya!\p"
+	.string "Aku senang mendengarnya!\p"
 gText_0876_0003::
 	.string "Bagaimana kabarmu?\p"
 gText_0876_0004::
-	.string "Hai. Saya baru saja mendengar dari \nRick bahwa kesehatan Anda \nmeningkat. \p"
+	.string "Hai. Aku baru saja mendengar dari \nRick bahwa kesehatan kamu \nmeningkat. \p"
 gText_0876_0005::
 	.string "Itu benar. \p"
 gText_0876_0006::
-	.string "saya senang. Saya harap Anda \ntetap sehat selamanya!\p"
+	.string "saya senang. Aku harap kamu \ntetap sehat selamanya!\p"
 gText_0876_0007::
 	.string "Ini bukan kesehatanku, tapi \nAku khawatir tentang \nsesuatu akhir-akhir ini...\p"
 gText_0876_0008::
@@ -39,5 +39,5 @@ gText_0876_0017::
 gText_0876_0018::
 	.string "...Ha ha... \nYah, aku harus pergi...\p"
 gText_0876_0019::
-	.string "Saya juga. \p"
+	.string "Aku juga. \p"
 @ pad hex: 00

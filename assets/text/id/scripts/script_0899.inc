@@ -14,16 +14,16 @@ gText_0899_0004::
 gText_0899_0005::
 	.string "Buat Popuri bahagia saja, Kai.\p"
 gText_0899_0006::
-	.string "Saya akan melakukan yang terbaik. \nSaya berjanji. \p"
+	.string "Aku akan melakukan yang terbaik. \nSaya berjanji. \p"
 gText_0899_0007::
 	.string "Hai, \xFF!!\nHari ini adalah \nhari pernikahan Popuri dan Kai!\p\fApakah kamu ingin merayakan \nbersama kami sampai pagi?\p"
 gText_0899_0008::
 	.string "Oke!"
 gText_0899_0009::
-	.string "Saya masih memiliki pekerjaan yang harus dilakukan."
+	.string "Aku masih memiliki pekerjaan yang harus dilakukan."
 gText_0899_0010::
 	.string "Mari kita rayakan!\p"
 gText_0899_0011::
 	.string "Untuk pasangan baru!\p"
 gText_0899_0012::
-	.string "Baiklah, bergabunglah dengan kami jika Anda \npunya waktu. \p"
+	.string "Baiklah, bergabunglah dengan kami jika kamu \npunya waktu. \p"

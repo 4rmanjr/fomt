@@ -3,5 +3,5 @@
 gText_0489_0000::
 	.string "Penghitung\p"
 gText_0489_0001::
-	.string "Apakah Anda mencari\nsesuatu untuk dibeli?\p"
+	.string "Apakah kamu mencari\nsesuatu untuk dibeli?\p"
 @ pad hex: 000000

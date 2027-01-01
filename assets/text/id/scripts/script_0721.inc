@@ -17,7 +17,7 @@ gText_0721_0006::
 gText_0721_0007::
 	.string "Ya, kamu benar-benar terlihat\nseperti kamu dalam kondisi prima!\p"
 gText_0721_0008::
-	.string "Nah, jika Anda berkata begitu...\p"
+	.string "Nah, jika kamu berkata begitu...\p"
 gText_0721_0009::
 	.string "Aku sendiri mungkin akan naksir \npadamu! Sekarang, \nberapa harga makanannya...?\p"
 gText_0721_0010::
@@ -27,5 +27,5 @@ gText_0721_0011::
 gText_0721_0012::
 	.string "Aww...Sial...\p"
 gText_0721_0013::
-	.string "Saya selalu memuji Jeff\nseperti itu, dan dia selalu \nmemberi saya kesepakatan. \nTidak pernah gagal!...\p"
+	.string "Aku selalu memuji Jeff\nseperti itu, dan dia selalu \nmemberi saya kesepakatan. \nTidak pernah gagal!...\p"
 @ pad hex: 00

@@ -9,4 +9,4 @@ gText_0863_0002::
 gText_0863_0003::
 	.string "\xFF*...\nItu nama yang bagus. \p\fTolong jaga dia. \nAku harus kembali menjadi\nDewi Panen sekarang.\p"
 gText_0863_0004::
-	.string "Saya seorang ayah sekarang!\nTunggu saja, \n\xFF*! \p\fKita akan bersenang-senang \n!\p"
+	.string "Aku seorang ayah sekarang!\nTunggu saja, \n\xFF*! \p\fKita akan bersenang-senang \n!\p"

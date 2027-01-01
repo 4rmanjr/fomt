@@ -80,5 +80,5 @@ gText_0316_0037::
 gText_0316_0038::
 	.string "Pemain"
 gText_0316_0039::
-	.string "Anda tidak dapat menemukannya...\n\p"
+	.string "Kamu tidak dapat menemukannya...\n\p"
 @ pad hex: 0000

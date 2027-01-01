@@ -3,4 +3,4 @@
 gText_0920_0000::
 	.string "Sudahkah aku memberitahumu Ann dan aku\n akan menikah?\p"
 gText_0920_0001::
-	.string "Saya akan tinggal di sini \nselamanya, sekarang. \nSaya senang di sini. \p"
+	.string "Aku akan tinggal di sini \nselamanya, sekarang. \nSaya senang di sini. \p"

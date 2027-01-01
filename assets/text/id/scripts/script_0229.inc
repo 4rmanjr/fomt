@@ -7,7 +7,7 @@ gText_0229_0001::
 gText_0229_0002::
 	.string "Begini...Aku...\p\fAku tidak suka tempat tinggalku,\njadi aku meninggalkan ibuku dan \nsaudara perempuanku untuk menyerang \p\nsendiri.\p\fSaat aku kembali, ibuku\ntelah meninggal dan saudara perempuanku\npergi di suatu tempat...\p\fDi mana, aku tidak tahu...\p\fKota ini mengingatkanku pada itu\nkota lain, dahulu kala...\p"
 gText_0229_0003::
-	.string "Maaf mengganggumu\ndengan ceritaku. Saya yakin Anda\ntidak ingin mendengarnya...\p"
+	.string "Maaf mengganggumu\ndengan ceritaku. Aku yakin kamu\ntidak ingin mendengarnya...\p"
 gText_0229_0004::
 	.string "Cliff sedang tidur nyenyak...\p"
 gText_0229_0005::

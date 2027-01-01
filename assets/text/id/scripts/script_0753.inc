@@ -23,7 +23,7 @@ gText_0753_0009::
 gText_0753_0010::
 	.string "Lakukan saja pembayaran \npelanggan berikutnya, oke?\p"
 gText_0753_0011::
-	.string "Oke. Saya akan. Saya berjanji. \p"
+	.string "Oke. Aku akan. Aku berjanji. \p"
 gText_0753_0012::
 	.string "Sepertinya ada \n datang. Kemarilah, \n\xFF!. \p"
 gText_0753_0013::
@@ -31,7 +31,7 @@ gText_0753_0013::
 gText_0753_0014::
 	.string "Hai, Adipati...\p"
 gText_0753_0015::
-	.string "Saya datang untuk \nberbelanja!\p"
+	.string "Aku datang untuk \nberbelanja!\p"
 gText_0753_0016::
 	.string "T-luangkan waktumu...\p"
 gText_0753_0017::
@@ -49,7 +49,7 @@ gText_0753_0022::
 gText_0753_0023::
 	.string "Tidak ada kredit lagi!\p"
 gText_0753_0024::
-	.string "Baik! Saya tidak punya \nuang sekarang, \njadi saya akan datang lagi nanti!\p"
+	.string "Baik! Aku tidak punya \nuang sekarang, \njadi saya akan datang lagi nanti!\p"
 gText_0753_0025::
 	.string "Tentu... \p"
 gText_0753_0026::
@@ -57,7 +57,7 @@ gText_0753_0026::
 gText_0753_0027::
 	.string "Ya...aku tidak bisa \npercaya aku yang melakukannya!\p"
 gText_0753_0028::
-	.string "Sekarang Anda dapat melakukan hal yang sama\nuntuk pelanggan lain\njuga...kan?\p"
+	.string "Sekarang kamu dapat melakukan hal yang sama\nuntuk pelanggan lain\njuga...kan?\p"
 gText_0753_0029::
 	.string "Benar!\p"
 gText_0753_0030::

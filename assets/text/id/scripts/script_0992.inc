@@ -22,17 +22,17 @@ gText_0992_0008::
 gText_0992_0009::
 	.string "Cantik sekali.\nAku yakin ibu akan menyukainya!\p"
 gText_0992_0010::
-	.string "Saya tidak akan menggunakannya, tapi\nSaya yakin ibu akan menyukainya!\p"
+	.string "Aku tidak akan menggunakannya, tapi\nSaya yakin ibu akan menyukainya!\p"
 gText_0992_0011::
 	.string "Jika kamu membawa barang seperti itu\nke mana-mana...kamu akan \nterlihat seperti Kai!...\p"
 gText_0992_0012::
 	.string "Pernikahan ya?\nBagus sekali! Peternakan \nseharusnya menjadi lebih\p\nmenyenangkan!\p"
 gText_0992_0013::
-	.string "Saya mendengar bahwa \n\xFF+ memiliki banyak \n hewan. Teruskan\p\fkerja bagus!\p"
+	.string "Aku mendengar bahwa \n\xFF+ memiliki banyak \n hewan. Teruskan\p\fkerja bagus!\p"
 gText_0992_0014::
 	.string "Hei, bagaimana kabar Karen?\p"
 gText_0992_0015::
-	.string "Bisakah saya datang ke tempat Anda\nnanti? Terima kasih!\p"
+	.string "Bisakah saya datang ke tempat kamu\nnanti? Terima kasih!\p"
 gText_0992_0016::
 	.string "Datanglah ke Toko nanti.\nSemua Ayam kami menghasilkan \ntelur lezat!\p"
 gText_0992_0017::

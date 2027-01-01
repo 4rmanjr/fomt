@@ -32,19 +32,19 @@ gText_1049_0013::
 gText_1049_0014::
 	.string "Hari ke-14 Musim Semi\nHari ini adalah Musim Semi \nFestival Thanksgiving. \nSekarang adalah kesempatanmu untuk \nmenyukai gadis spesial dengan\nKue. \p"
 gText_1049_0015::
-	.string "Hari ke-15 Musim Semi\nPacuan Kuda Musim Semi \nsegera tiba. Jika Anda memiliki\nSeekor Kuda, coba masukkan.\nJika tidak, bertaruh pada\nbalapan juga menyenangkan!\p"
+	.string "Hari ke-15 Musim Semi\nPacuan Kuda Musim Semi \nsegera tiba. Jika kamu memiliki\nSeekor Kuda, coba masukkan.\nJika tidak, bertaruh pada\nbalapan juga menyenangkan!\p"
 gText_1049_0016::
-	.string "Hari ke-16 Musim Semi\nPacuan Kuda Musim Semi \nsebentar lagi. Jika Anda memiliki\nSeekor Kuda, coba masukkan.\nJika tidak, bertaruh pada\nbalapan juga menyenangkan!\p"
+	.string "Hari ke-16 Musim Semi\nPacuan Kuda Musim Semi \nsebentar lagi. Jika kamu memiliki\nSeekor Kuda, coba masukkan.\nJika tidak, bertaruh pada\nbalapan juga menyenangkan!\p"
 gText_1049_0017::
-	.string "Hari ke-17 Musim Semi\nBesok adalah Musim Semi\nFestival Pacuan Kuda. \nJika Anda memasukkan \nKuda, beri tahu Walikota\nsaat dia mampir.\p"
+	.string "Hari ke-17 Musim Semi\nBesok adalah Musim Semi\nFestival Pacuan Kuda. \nJika kamu memasukkan \nKuda, beri tahu Walikota\nsaat dia mampir.\p"
 gText_1049_0018::
 	.string "Hari ke-18 Musim Semi\nPacuan Kuda dimulai pada \npagi hari di Rose Square.\nBerkumpul untuk bersenang-senang!\p"
 gText_1049_0019::
-	.string "Hari ke-19 Musim Semi\nFestival Memasak diadakan pada \ntanggal 22. Jika Anda merasa \nbisa menang, cobalah.\nJika tidak, berkumpul untuk menonton!\p"
+	.string "Hari ke-19 Musim Semi\nFestival Memasak diadakan pada \ntanggal 22. Jika kamu merasa \nbisa menang, cobalah.\nJika tidak, berkumpul untuk menonton!\p"
 gText_1049_0020::
-	.string "Hari ke-20 Musim Semi\nFestival Memasak diadakan pada \ntanggal 22. Jika Anda merasa \nbisa menang, cobalah.\nJika tidak, berkumpul untuk menonton!\p"
+	.string "Hari ke-20 Musim Semi\nFestival Memasak diadakan pada \ntanggal 22. Jika kamu merasa \nbisa menang, cobalah.\nJika tidak, berkumpul untuk menonton!\p"
 gText_1049_0021::
-	.string "Hari ke-21 Musim Semi\nFestival Memasak diadakan \nbesok. Jika Anda merasa \nbisa menang, cobalah.\nJika tidak, berkumpul untuk menonton!\p"
+	.string "Hari ke-21 Musim Semi\nFestival Memasak diadakan \nbesok. Jika kamu merasa \nbisa menang, cobalah.\nJika tidak, berkumpul untuk menonton!\p"
 gText_1049_0022::
 	.string "Tanggal 22 Musim Semi\nHari ini Festival Memasak \n diadakan di Rose Square.\nMakanan yang akan dibuat \ndiumumkan pada pagi hari, \ndan penjurian diadakan pada\nsore hari.\p"
 gText_1049_0023::
@@ -62,9 +62,9 @@ gText_1049_0028::
 gText_1049_0029::
 	.string "Hari ke-29 Musim Semi\nMusim panas hampir tiba!\nBersiaplah untuk Hari Pantai dan\nTurnamen Frisbee pada \nhari pertama Musim Panas.\p"
 gText_1049_0030::
-	.string "Hari ke-30 Musim Semi\nHari Pantai besok \npagi di Pantai. Semoga\nberuntung jika Anda berkompetisi di\nTurnamen Frisbee!\p"
+	.string "Hari ke-30 Musim Semi\nHari Pantai besok \npagi di Pantai. Semoga\nberuntung jika kamu berkompetisi di\nTurnamen Frisbee!\p"
 gText_1049_0031::
-	.string "Hari pertama Musim Panas\nHari Pantai adalah \npagi di Pantai. Semoga\nberuntung jika Anda berkompetisi di\nTurnamen Frisbee!\p"
+	.string "Hari pertama Musim Panas\nHari Pantai adalah \npagi di Pantai. Semoga\nberuntung jika kamu berkompetisi di\nTurnamen Frisbee!\p"
 gText_1049_0032::
 	.string "Hari ke-2 Musim Panas\nAcara Musim Ini\n7: Festival Ayam\n20: Festival Sapi\n24: Festival Kembang Api\p"
 gText_1049_0033::
@@ -74,7 +74,7 @@ gText_1049_0034::
 gText_1049_0035::
 	.string "Hari ke-5 Musim Panas\nAcara Musim Ini\n7: Festival Ayam\n20: Festival Sapi\n24: Festival Kembang Api\p"
 gText_1049_0036::
-	.string "Hari ke 6 Musim Panas\nBesok adalah Ayam\nFestival di Rose Square.\nJika Anda ingin berkompetisi,\ndaftarkan Ayam Anda.\p"
+	.string "Hari ke 6 Musim Panas\nBesok adalah Ayam\nFestival di Rose Square.\nJika kamu ingin berkompetisi,\ndaftarkan Ayam kamu.\p"
 gText_1049_0037::
 	.string "Hari ke 7 Musim Panas\nFestival Ayam \npagi ini di Rose Square.\nJika kamu ingin berkompetisi,\njangan terlambat.\p"
 gText_1049_0038::
@@ -96,13 +96,13 @@ gText_1049_0045::
 gText_1049_0046::
 	.string "Hari ke-15 Musim Panas\nAcara Musim Ini\n20: Festival Sapi\n24: Festival Kembang Api\p"
 gText_1049_0047::
-	.string "Hari ke-16 Musim Panas\nFestival Sapi diadakan pada tanggal\n20. Jika Anda punya Sapi,\npertimbangkan untuk memasukkannya dalam\nkompetisi. Namun, itu harus\norang dewasa yang tidak hamil.\p"
+	.string "Hari ke-16 Musim Panas\nFestival Sapi diadakan pada tanggal\n20. Jika kamu punya Sapi,\npertimbangkan untuk memasukkannya dalam\nkompetisi. Namun, itu harus\norang dewasa yang tidak hamil.\p"
 gText_1049_0048::
-	.string "Hari ke-17 Musim Panas\nFestival Sapi diadakan pada tanggal\n20. Jika Anda punya Sapi,\npertimbangkan untuk memasukkannya dalam\nkompetisi. Namun, itu harus\norang dewasa yang tidak hamil.\p"
+	.string "Hari ke-17 Musim Panas\nFestival Sapi diadakan pada tanggal\n20. Jika kamu punya Sapi,\npertimbangkan untuk memasukkannya dalam\nkompetisi. Namun, itu harus\norang dewasa yang tidak hamil.\p"
 gText_1049_0049::
-	.string "Hari ke-18 Musim Panas\nFestival Sapi diadakan pada tanggal\n20. Jika Anda punya Sapi,\npertimbangkan untuk memasukkannya dalam\nkompetisi. Namun, itu harus\norang dewasa yang tidak hamil.\p"
+	.string "Hari ke-18 Musim Panas\nFestival Sapi diadakan pada tanggal\n20. Jika kamu punya Sapi,\npertimbangkan untuk memasukkannya dalam\nkompetisi. Namun, itu harus\norang dewasa yang tidak hamil.\p"
 gText_1049_0050::
-	.string "Hari ke-19 Musim Panas\nFestival Sapi besok\npagi di Rose Square.\nJika Anda ingin berkompetisi,\ndaftarkan Sapi Anda.\p"
+	.string "Hari ke-19 Musim Panas\nFestival Sapi besok\npagi di Rose Square.\nJika kamu ingin berkompetisi,\ndaftarkan Sapi kamu.\p"
 gText_1049_0051::
 	.string "Hari ke-20 Musim Panas\nFestival Sapi \npagi ini di Rose Square.\nJika kamu ingin bertanding,\njangan terlambat.\p"
 gText_1049_0052::
@@ -158,17 +158,17 @@ gText_1049_0076::
 gText_1049_0077::
 	.string "Hari ke-15 Musim Gugur\nAcara Musim Ini\n18: Pacuan Kuda Musim Gugur\n21: Festival Sapi\p"
 gText_1049_0078::
-	.string "Hari ke-16 Musim Gugur\nPacuan Kuda Musim Gugur \nsebentar lagi. Jika Anda memiliki\nSeekor Kuda, coba masukkan.\nJika tidak, bertaruh pada\nbalapan juga menyenangkan!\p"
+	.string "Hari ke-16 Musim Gugur\nPacuan Kuda Musim Gugur \nsebentar lagi. Jika kamu memiliki\nSeekor Kuda, coba masukkan.\nJika tidak, bertaruh pada\nbalapan juga menyenangkan!\p"
 gText_1049_0079::
-	.string "Hari ke-17 Musim Gugur\nBesok adalah Musim Gugur\nFestival Pacuan Kuda. \nJika Anda memasukkan \nKuda, beri tahu Walikota\nsaat dia mampir.\p"
+	.string "Hari ke-17 Musim Gugur\nBesok adalah Musim Gugur\nFestival Pacuan Kuda. \nJika kamu memasukkan \nKuda, beri tahu Walikota\nsaat dia mampir.\p"
 gText_1049_0080::
 	.string "Hari ke-18 Musim Gugur\nPacuan Kuda dimulai pada \npagi hari di Rose Square.\nBerkumpul untuk bersenang-senang!\p"
 gText_1049_0081::
-	.string "Hari ke-19 Musim Gugur\nFestival Domba diadakan pada tanggal\n21. Jika Anda punya Domba,\npertimbangkan untuk memasukkannya ke dalam \nkompetisi. Namun, itu haruslah orang dewasa yang\ntidak hamil dengan \nmantel penuh.\p"
+	.string "Hari ke-19 Musim Gugur\nFestival Domba diadakan pada tanggal\n21. Jika kamu punya Domba,\npertimbangkan untuk memasukkannya ke dalam \nkompetisi. Namun, itu haruslah orang dewasa yang\ntidak hamil dengan \nmantel penuh.\p"
 gText_1049_0082::
-	.string "Hari ke-20 Musim Gugur\nFestival Domba besok\npagi di Rose Square.\nJika Anda ingin berkompetisi,\ndaftarkan Domba Anda.\p"
+	.string "Hari ke-20 Musim Gugur\nFestival Domba besok\npagi di Rose Square.\nJika kamu ingin berkompetisi,\ndaftarkan Domba kamu.\p"
 gText_1049_0083::
-	.string "Hari ke-21 Musim Gugur\nFestival Domba \npagi ini di Rose Square.\nJika Anda ingin berkompetisi,\njangan terlambat.\p"
+	.string "Hari ke-21 Musim Gugur\nFestival Domba \npagi ini di Rose Square.\nJika kamu ingin berkompetisi,\njangan terlambat.\p"
 gText_1049_0084::
 	.string "Hari ke-22 Musim Gugur\nMusim gugur hampir berakhir. \nBisakah kamu memanen tanamanmu\nsebelum Musim Dingin tiba?\nJangan biarkan tanamanmu layu\npada pokok anggur!\p"
 gText_1049_0085::
@@ -216,7 +216,7 @@ gText_1049_0105::
 gText_1049_0106::
 	.string "Hari ke-13 Musim Dingin\nBesok adalah Musim Dingin\nFestival Thanksgiving, di mana\ngadis memberi anak laki-laki yang mereka sukai\nCokelat.\p"
 gText_1049_0107::
-	.string "Hari ke-14 Musim Dingin\nHari ini adalah Musim Dingin \nFestival Thanksgiving. \nApakah Anda cukup beruntung untuk\nmendapatkan hadiah Cokelat?\p"
+	.string "Hari ke-14 Musim Dingin\nHari ini adalah Musim Dingin \nFestival Thanksgiving. \nApakah kamu cukup beruntung untuk\nmendapatkan hadiah Cokelat?\p"
 gText_1049_0108::
 	.string "Hari ke-15 Musim Dingin\nAcara Musim Ini\n24: Festival Malam Berbintang\n30: Festival Akhir Tahun\p"
 gText_1049_0109::
@@ -240,12 +240,12 @@ gText_1049_0117::
 gText_1049_0118::
 	.string "Hari ke 25 Musim Dingin\nJika kamu gantung kaus kakimu\nmalam ini, kamu mungkin menerima hadiah\nMalam Berbintang.\p"
 gText_1049_0119::
-	.string "Hari ke 26 Musim Dingin\nMusim semi akan datang. \nKetika saatnya tiba, Anda akan\nbisa bercocok tanam lagi.\nSekarang adalah kesempatan Anda untuk\nmengganti waktu yang hilang!\p"
+	.string "Hari ke 26 Musim Dingin\nMusim semi akan datang. \nKetika saatnya tiba, kamu akan\nbisa bercocok tanam lagi.\nSekarang adalah kesempatan kamu untuk\nmengganti waktu yang hilang!\p"
 gText_1049_0120::
-	.string "Hari ke 27 Musim Dingin\nMusim semi akan datang. \nKetika saatnya tiba, Anda akan\nbisa bercocok tanam lagi.\nSekarang adalah kesempatan Anda untuk\nmengganti waktu yang hilang!\p"
+	.string "Hari ke 27 Musim Dingin\nMusim semi akan datang. \nKetika saatnya tiba, kamu akan\nbisa bercocok tanam lagi.\nSekarang adalah kesempatan kamu untuk\nmengganti waktu yang hilang!\p"
 gText_1049_0121::
-	.string "Hari ke 28 Musim Dingin\nMusim semi akan datang. \nKetika saatnya tiba, Anda akan\nbisa bercocok tanam lagi.\nSekarang adalah kesempatan Anda untuk\nmengganti waktu yang hilang!\p"
+	.string "Hari ke 28 Musim Dingin\nMusim semi akan datang. \nKetika saatnya tiba, kamu akan\nbisa bercocok tanam lagi.\nSekarang adalah kesempatan kamu untuk\nmengganti waktu yang hilang!\p"
 gText_1049_0122::
-	.string "Hari ke-29 Musim Dingin\nMusim semi akan datang. \nKetika saatnya tiba, Anda akan\nbisa bercocok tanam lagi.\nSekarang adalah kesempatan Anda untuk\nmengganti waktu yang hilang!\p"
+	.string "Hari ke-29 Musim Dingin\nMusim semi akan datang. \nKetika saatnya tiba, kamu akan\nbisa bercocok tanam lagi.\nSekarang adalah kesempatan kamu untuk\nmengganti waktu yang hilang!\p"
 gText_1049_0123::
 	.string "Hari ke-30 Musim Dingin, \nhari terakhir tahun ini\nBerkumpul di Rose Square pada \nmalam atau di puncak \nMother's Hill untuk menyaksikan \nmatahari terbit pertama tahun ini.\p"

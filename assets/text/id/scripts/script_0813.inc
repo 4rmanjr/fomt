@@ -1,4 +1,4 @@
 @ rom: (script 813) size 0x1FC sha256:15be80a93f5131c02bd5b3f08dbad49464f0b78f237c649bfd8ae1daaa2e9c88
 @ CODE hex: d4000000213f0000002301121b140000002300181600000023011b2a0000002300229201210d00000018340000002300225201210d000000232122e40022910023012102000000232122d808210d000000230223012134000000211f000000228e00212f0000002321212c000000230021210000002120000000232123032105000000232122dc08210d0000002321223f01230121080000002321210c000000232123012105000000232123002301210a0000002321210c0000002321210f00000023212180000000223b012302213e0000002020000000
 gText_0813_0000::
-	.string "Senang sekali bisa berkenalan dengan\nAnda. \p\fNama saya Van, dan saya adalah \npedagang keliling dengan\nbanyak barang \p\nlangka dan berharga. \p\fSaya buka untuk bisnis setiap\nRabu di lantai \nkedua Penginapan. \p\fSaya berharap dapat melakukan \nbisnis dengan Anda. \p"
+	.string "Senang sekali bisa berkenalan dengan\nAnda. \p\fNama saya Van, dan saya adalah \npedagang keliling dengan\nbanyak barang \p\nlangka dan berharga. \p\fSaya buka untuk bisnis setiap\nRabu di lantai \nkedua Penginapan. \p\fSaya berharap dapat melakukan \nbisnis dengan kamu. \p"

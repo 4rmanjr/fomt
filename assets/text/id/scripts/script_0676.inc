@@ -11,5 +11,5 @@ gText_0676_0003::
 gText_0676_0004::
 	.string "Menjadi orang tua benar-benar menunjukkan \nkegembiraan hidup,\nbukankah begitu?\p"
 gText_0676_0005::
-	.string "Saya tidak sabar untuk melihat\napa yang dia lakukan selanjutnya!\p"
+	.string "Aku tidak sabar untuk melihat\napa yang dia lakukan selanjutnya!\p"
 @ pad hex: 000000

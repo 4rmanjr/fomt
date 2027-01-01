@@ -3,13 +3,13 @@
 gText_0710_0000::
 	.string "Ini aku. Bagaimana kabarmu?\p"
 gText_0710_0001::
-	.string "Anda belum siap untuk \nkembali...?\p\f...Begitu.\p\fSaya akan menelepon lagi. Hati-hati.\p"
+	.string "Kamu belum siap untuk \nkembali...?\p\f...Begitu.\p\fSaya akan menelepon lagi. Hati-hati.\p"
 gText_0710_0002::
 	.string "Apakah itu Joanna? \p"
 gText_0710_0003::
 	.string "..Ya...\p\fMungkin setiap hari menunggu dia\n pulang, \p\ntapi dia tidak mau...!\p"
 gText_0710_0004::
-	.string "Saya yakin dia punya alasannya sendiri.\p"
+	.string "Aku yakin dia punya alasannya sendiri.\p"
 gText_0710_0005::
 	.string "Mungkinkah ada yang\nlebih penting daripada putrinya sendiri\n?!\p\fKasihan Mei...\p"
 gText_0710_0006::

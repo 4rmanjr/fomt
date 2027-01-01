@@ -3,7 +3,7 @@
 gText_1303_0000::
 	.string "Halo. \nWaktu yang tepat. Kami \nbaru saja akan memulai. \p"
 gText_1303_0001::
-	.string "Saya sangat senang kita memiliki \nperusahaan! Biasanya hanya\nkita bertiga...\p"
+	.string "Aku sangat senang kita memiliki \nperusahaan! Biasanya hanya\nkita bertiga...\p"
 gText_1303_0002::
 	.string "Dokter selalu makan di \nGereja bersama Carter. \p\fElli mencoba mengundangnya \nsebelumnya!\p"
 gText_1303_0003::

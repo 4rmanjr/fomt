@@ -22,13 +22,13 @@ gText_1022_0008::
 gText_1022_0009::
 	.string "Hmm...\nTerlihat sangat berharga. Tentu \nAnda ingin memberikannya?\p"
 gText_1022_0010::
-	.string "Parfum ini kelas atas.\p\fMaksudmu ini hadiah?\nBetapa murah hati Anda!\p"
+	.string "Parfum ini kelas atas.\p\fMaksudmu ini hadiah?\nBetapa murah hati kamu!\p"
 gText_1022_0011::
-	.string "Bulu yang bagus. \nSaya yakin saya bisa menjualnya dengan harga \nbanyak...\p\fMaksud Anda untuk \nmelamar? Maaf...\p"
+	.string "Bulu yang bagus. \nSaya yakin saya bisa menjualnya dengan harga \nbanyak...\p\fMaksud kamu untuk \nmelamar? Maaf...\p"
 gText_1022_0012::
-	.string "Pernahkah Anda mendengar tentang pertanian\p\f\xFF+ di\nForget-me-not Valley?\p\fSaya dengar mereka menghasilkan \nuntung besar! Saya ingin tahu apakah \nmereka melakukan sesuatu \p\nilegal...\p"
+	.string "Pernahkah kamu mendengar tentang pertanian\p\f\xFF+ di\nForget-me-not Valley?\p\fSaya dengar mereka menghasilkan \nuntung besar! Aku ingin tahu apakah \nmereka melakukan sesuatu \p\nilegal...\p"
 gText_1022_0013::
-	.string "Saya berharap bisa segera sampai ke\nLembah Lupakan-aku-jangan.\p"
+	.string "Aku berharap bisa segera sampai ke\nLembah Lupakan-aku-jangan.\p"
 gText_1022_0014::
 	.string "Lembah Forget-me-not sepertinya \n penuh dengan \npeluang.\nSaya akan segera pergi ke sana.\p"
 gText_1022_0015::
@@ -36,13 +36,13 @@ gText_1022_0015::
 gText_1022_0016::
 	.string "Ada apa?\p"
 gText_1022_0017::
-	.string "Saya punya pilihan terbaik\nbarang langka!\p"
+	.string "Aku punya pilihan terbaik\nbarang langka!\p"
 gText_1022_0018::
-	.string "Saya telah mengumpulkan barang langka\ndari seluruh dunia. \p"
+	.string "Aku telah mengumpulkan barang langka\ndari seluruh dunia. \p"
 gText_1022_0019::
-	.string "Mau tak mau aku ingin \nmengumpulkan barang langka! Apakah menurut Anda \n itu adalah \n kesalahan karakter?\p"
+	.string "Mau tak mau aku ingin \nmengumpulkan barang langka! Apakah menurut kamu \n itu adalah \n kesalahan karakter?\p"
 gText_1022_0020::
 	.string "Dari semua perjalananku, \nLembah Lupakan-aku-jangan mungkin\ntempat favoritku. \p\fDi sana damai sekali...\p"
 gText_1022_0021::
-	.string "Anda harus melihat seperti apa \nForget-me-not Valley\ndengan mata kepala Anda sendiri!\p\fSaya yakin Anda akan menyukainya.\p"
+	.string "Kamu harus melihat seperti apa \nForget-me-not Valley\ndengan mata kepala kamu sendiri!\p\fSaya yakin kamu akan menyukainya.\p"
 @ pad hex: 00

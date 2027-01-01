@@ -11,5 +11,5 @@ gText_0796_0003::
 gText_0796_0004::
 	.string "Sampai jumpa. \p"
 gText_0796_0005::
-	.string "Saya rasa Anda tidak berada di sini\nmusim panas lalu. \p\fNamanya Kai. \p\fTahukah pondok kecil di \npantai itu? Saya menjalankannya selama\nmusim panas. \p\fDatanglah berkunjung suatu saat nanti. \p\fSampai jumpa. \p"
+	.string "Aku rasa kamu tidak berada di sini\nmusim panas lalu. \p\fNamanya Kai. \p\fTahukah pondok kecil di \npantai itu? Aku menjalankannya selama\nmusim panas. \p\fDatanglah berkunjung suatu saat nanti. \p\fSampai jumpa. \p"
 @ pad hex: 0000

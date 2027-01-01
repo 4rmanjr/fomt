@@ -12,7 +12,7 @@ gText_0605_0003::
 gText_0605_0004::
 	.string "Ulang tahunku?!?\nIni berarti kamu tidak \nbenar-benar mengingat ulang tahun\p\n atau hari jadi kita!\p\fBegitu banyak hadiahmu!\p"
 gText_0605_0005::
-	.string "Tentu saja! Saya tahu \nAnda akan mengingatnya! Kamu sangat\n perhatian, \xFF).\p\fIni hadiah untukmu!\p"
+	.string "Tentu saja! Aku tahu \nAnda akan mengingatnya! Kamu sangat\n perhatian, \xFF).\p\fIni hadiah untukmu!\p"
 gText_0605_0006::
 	.string "Ini dia, \xFF).\p"
 gText_0605_0007::
