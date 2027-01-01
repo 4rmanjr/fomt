@@ -7,5 +7,5 @@ gText_1302_0001::
 gText_1302_0002::
 	.string "Ayah! Jika kamu terus berbicara \nseperti itu, dia tidak akan pernah \ningin datang lagi!\p"
 gText_1302_0003::
-	.string "Menghabiskan Festival Malam Berbintang bersama keluarga Ann\npasti menyenangkan.\p"
+	.string "Menghabiskan Festival\nMalam Berbintang bersama\nkeluarga Ann pasti seru.\p"
 @ pad hex: 000000

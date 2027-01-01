@@ -11,5 +11,5 @@ gText_1305_0003::
 gText_1305_0004::
 	.string "Kalau begitu, aku ingin \nmendengar tentang pertanian ini!\p"
 gText_1305_0005::
-	.string "Menghabiskan Festival Malam Berbintang bersama keluarga Mary\ntentunya menyenangkan! \p"
+	.string "Menghabiskan Festival\nMalam Berbintang bersama\nkeluarga Mary menyenangkan! \p"
 @ pad hex: 00

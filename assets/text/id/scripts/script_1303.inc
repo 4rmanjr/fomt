@@ -3,11 +3,11 @@
 gText_1303_0000::
 	.string "Halo. \nWaktu yang tepat. Kami \nbaru saja akan memulai. \p"
 gText_1303_0001::
-	.string "Aku sangat senang kita punya tamu! Biasanya hanya\nkita bertiga...\p"
+	.string "Aku senang sekali kita\npunya tamu! Biasanya hanya\nkita bertiga...\p"
 gText_1303_0002::
 	.string "Dokter selalu makan di \nGereja bersama Carter. \p\fElli mencoba mengundangnya \nsebelumnya!\p"
 gText_1303_0003::
 	.string "Stu, maukah kamu tutup\nmulut besarmu!\p"
 gText_1303_0004::
-	.string "Menghabiskan Festival Malam Berbintang bersama keluarga Elli\ntentunya menyenangkan. \p"
+	.string "Menghabiskan Festival\nMalam Berbintang bersama\nkeluarga Elli menyenangkan. \p"
 @ pad hex: 0000

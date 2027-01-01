@@ -5,8 +5,8 @@ gText_1301_0000::
 gText_1301_0001::
 	.string "Selamat malam. \nSilakan masuk.\p"
 gText_1301_0002::
-	.string "Jadi Popuri mengundangmu?\nKamu tinggal sendiri kan?\p\fSelalu menyenangkan bisa bersama\nteman untuk Festival \nMalam Berbintang, lho!\p"
+	.string "Jadi Popuri mengundangmu?\nKamu tinggal sendiri kan?\p\fSelalu seru bisa bersama\nteman di Festival Malam\nBerbintang, lho!\p"
 gText_1301_0003::
 	.string "Kalau begitu, mari kita mulai\npesta...!\p"
 gText_1301_0004::
-	.string "Menghabiskan Festival Malam Berbintang bersama keluarga \n Popuri sangat menyenangkan!\p"
+	.string "Menghabiskan Festival\nMalam Berbintang bersama\nkeluarga Popuri seru sekali!\p"
