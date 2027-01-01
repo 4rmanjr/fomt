@@ -10,7 +10,7 @@ gText_0593_0002::
 gText_0593_0003::
 	.string "Ulang tahunku"
 gText_0593_0004::
-	.string "Ulang tahunku? \nBukan, ini hari jadi kita, \nbodoh! Aku tak percaya kamu\p\nlupa! Aku sudah tidak sabar\nuntuk memberimu hadiah!\p\fYah, aku tidak akan memberikannya \nkepadamu lagi!\p"
+	.string "Ulang tahunku? \nBukan, ini hari jadi kita, \nbodoh! Aku tak percaya kamu\p\nlupa! Aku sudah tidak sabar\nuntuk memberimu hadiah!\p\fYah, aku tak akan memberinya \nlagi!\p"
 gText_0593_0005::
 	.string "Kamu benar!\nKamu suami \nyang manis! Ini hadiah \p\nuntukmu!\p"
 gText_0593_0006::

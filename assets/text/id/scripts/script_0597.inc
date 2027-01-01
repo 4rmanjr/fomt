@@ -10,7 +10,7 @@ gText_0597_0002::
 gText_0597_0003::
 	.string "Ulang tahunku"
 gText_0597_0004::
-	.string "Ulang tahunku? \nBukan, ini hari jadi kita, \nbodoh! Aku tak percaya kamu \p\nlupa! Aku sudah tidak sabar\nuntuk memberimu hadiah!\p\fAku tidak akan memberikannya kepada \nseseorang yang begitu ceroboh!\p"
+	.string "Ulang tahunku? \nBukan, ini hari jadi kita, \nbodoh! Aku tak percaya kamu \p\nlupa! Aku sudah tidak sabar\nuntuk memberimu hadiah!\p\fTak akan kuberikan pada \nseseorang yang ceroboh!\p"
 gText_0597_0005::
 	.string "Kamu benar!\nAku takut kamu lupa,\ntapi kamu sangat luar biasa \p\nkamu selalu mengejutkanku!\p\fAku mencintaimu, \xFF)!\p"
 gText_0597_0006::
