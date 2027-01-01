@@ -14,7 +14,7 @@ gText_0996_0004::
 gText_0996_0005::
 	.string "Terima kasih!\p"
 gText_0996_0006::
-	.string "Apa sebenarnya ini\nini...?\p"
+	.string "Apa sebenarnya ini...?\p"
 gText_0996_0007::
 	.string "Jika kamu tidak menyukaiku, \nkamu bisa keluar dan\nmengatakan demikian, kamu tahu!\p"
 gText_0996_0008::
@@ -26,9 +26,9 @@ gText_0996_0010::
 gText_0996_0011::
 	.string "Ahh..Jadi kamu bilang \nAnn dan yang lainnya untukku.\p\fFoto ini menunjukkan aku bersama\nibu dan adikku.\p\f"
 gText_0996_0012::
-	.string "Aku tidak menyukai kota\ntempat kami tinggal, jadi aku meninggalkan\nibu dan adikku untuk\p\n berangkat sendiri. \p\fKetika aku kembali, \nibuku telah meninggal dan\nsaudara perempuanku telah tiada...\p\nKota ini mengingatkanku pada\nyang itu...\p"
+	.string "Aku tidak menyukai kota\ntempat kami tinggal, jadi aku meninggalkan\nibu dan adikku untuk\p\nmerantau sendiri. \p\fKetika aku kembali, \nibuku telah meninggal dan\nsaudara perempuanku telah tiada...\p\nKota ini mengingatkanku pada\nyang itu...\p"
 gText_0996_0013::
-	.string "Maaf! Aku yakin kamu tidak\npeduli dengan cerita aku...\nTerima kasih untuk fotonya!\p"
+	.string "Maaf! Aku yakin kamu tidak\npeduli dengan ceritaku...\nTerima kasih untuk fotonya!\p"
 gText_0996_0014::
 	.string "Sungguh \npernak-pernik yang cantik! Bisakah aku memilikinya?\nTerima kasih!\p"
 gText_0996_0015::

@@ -4,7 +4,7 @@
 gText_0997_0000::
 	.string "Hai, apa kabar!\nNama aku Zack, dan aku\nbertanggung jawab atas pengiriman \p\ndi sekitar sini.\p\fAku akan datang untuk mengambil \napa pun yang harus kamu kirim\nsetiap hari kecuali hari libur.\p"
 gText_0997_0001::
-	.string "Awww...sialan...!\nBagaimana kamu tahu ini \nulang tahunku? Aku tersentuh!\p"
+	.string "Awww...ah...!\nBagaimana kamu tahu ini \nulang tahunku? Aku tersentuh!\p"
 gText_0997_0002::
 	.string "Terima kasih banyak!\nIni sungguh luar biasa!\p"
 gText_0997_0003::
@@ -12,7 +12,7 @@ gText_0997_0003::
 gText_0997_0004::
 	.string "Terima kasih banyak.\p"
 gText_0997_0005::
-	.string "Pikiran itu dihargai,\ntapi aku tidak terlalu membutuhkannya \nitu...\p"
+	.string "Niatnya kuhargai,\ntapi aku tidak terlalu membutuhkannya \nitu...\p"
 gText_0997_0006::
 	.string "Aku tidak percaya kamu akan\nmencoba memberikan ini!\p"
 gText_0997_0007::
@@ -28,7 +28,7 @@ gText_0997_0011::
 gText_0997_0012::
 	.string "Oh, benar!\nTadinya aku akan memberi tahumu \ncara membuat \p\nMie Goreng yang lezat!\p\fYang kamu lakukan hanyalah memasukkan Minyak ke dalam \na Wajan, lalu goreng\nmie! Selesai!\p\fKamu bahkan dapat menambahkan Telur atau\nSayuran untuk membuatnya\nrasanya lebih enak.\p"
 gText_0997_0013::
-	.string "Hmm! Kamu beruntung \nberuntung, kamu tahu itu!?...\p\fGadis yang ingin kunikahi\nup dan menikah dengan orang lain \nlain! Dan kupikir dia \p\fakan menunggu sampai aku \nlebih tua...\p"
+	.string "Hmm! Kamu beruntung \nberuntung, kamu tahu itu!?...\p\fGadis yang ingin kunikahi\nmalah menikah dengan orang lain!\nDan kupikir dia \p\fakan menunggu sampai aku\nlebih tua...\p"
 gText_0997_0014::
 	.string "Kamu tahu Pancing\nAku memberimu?\p\fItu milik Greg, yang \ndulu tinggal di rumahku.\nDia suka memancing.\p\fDia bilang dia akan \nmenangkap semua jenis ikan\nyang ada, dan dia bangun dan\p\fkiri! Aku penasaran bagaimana \n yang dia lakukan dalam misinya...?\p"
 gText_0997_0015::
@@ -56,7 +56,7 @@ gText_0997_0025::
 gText_0997_0026::
 	.string "Selesai untuk hari ini, \n\xFF!? \p\fSepertinya kamu adalah \npekerja keras. Teruskan!\p"
 gText_0997_0027::
-	.string "Hai, \xFF!.\nAku mengirimkan Bijih\noff itu ke Saibara untuk kamu!\p"
+	.string "Hai, \xFF!.\nAku mengirimkan Bijih\nitu ke Saibara untukmu!\p"
 gText_0997_0028::
 	.string "Terjual lebih baik jika \nSaibara membuatnya menjadi \nsesuatu dulu, lihat.\p"
 gText_0997_0029::
