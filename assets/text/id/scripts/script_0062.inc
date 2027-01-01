@@ -4,7 +4,7 @@
 gText_0062_0000::
 	.string "Ada apa dengannya?\p"
 gText_0062_0001::
-	.string "Aku tidak tahu…\p"
+	.string "Aku tidak tahu...\p"
 gText_0062_0002::
 	.string "Hai, \xFF!. \p"
 gText_0062_0003::
