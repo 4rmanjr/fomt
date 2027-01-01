@@ -5,7 +5,7 @@ gText_0229_0000::
 gText_0229_0001::
 	.string "Oh...begitu...\nKamu memberitahu Ann dan\nyang lain untukku.\p\fFoto ini menunjukkan \nibuku dan saudara perempuanku...\p"
 gText_0229_0002::
-	.string "Begini...Aku...\p\fAku tidak suka tempat tinggalku,\njadi aku meninggalkan ibuku dan \nsaudara perempuanku untuk menyerang \p\nsendiri.\p\fSaat aku kembali, ibuku\ntelah meninggal dan saudara perempuanku\npergi di suatu tempat...\p\fDi mana, aku tidak tahu...\p\fKota ini mengingatkanku pada itu\nkota lain, dahulu kala...\p"
+	.string "Begini...Aku...\p\fAku tidak suka tempat tinggalku,\njadi aku meninggalkan ibuku dan \nsaudara perempuanku untuk merantau \p\nsendiri.\p\fSaat aku kembali, ibuku\ntelah meninggal dan saudara perempuanku\npergi di suatu tempat...\p\fDi mana, aku tidak tahu...\p\fKota ini mengingatkanku pada\nkota lain itu, dahulu kala...\p"
 gText_0229_0003::
 	.string "Maaf mengganggumu\ndengan ceritaku. Aku yakin kamu\ntidak ingin mendengarnya...\p"
 gText_0229_0004::
