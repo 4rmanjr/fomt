@@ -1,7 +1,7 @@
 @ rom: (script 423) size 0x6EB sha256:9be7ddebdff821e59233fb5eb3069529861d3fc4e396b8866999acfec1d76b26
 @ CODE hex: 8c020000230223012133000000230223012134000000211f000000230021210000002120000000230223012133000000211f000000230121210000002120000000230f2290002240012116000000230022900022400123012102000000211f0000002302212100000021200000002302230121340000002300225e01210d00000023002200012302210a000000229000220001230221170000002300210c00000023002302210500000023002340230221080000002340220001230221170000002300210c000000230023012105000000230023782302210a00000023402378230221170000002300210c0000002300229201210d000000211f000000230321210000002120000000230023022105000000230022c601210d000000230023282301210800000023282378230121170000002300210c0000002300229201210d000000231e2136000000211f0000002343212f0000002311212c000000230421210000002120000000231e2136000000230223012133000000211f000000230521210000002120000000233c2136000000211f000000230621210000002120000000230a237822d00021160000002300237822d00023012102000000230122d80022a00023022102000000230223012134000000230022c601210d000000230022a0002301210a0000002300210c0000002300229201210d000000211f000000230721210000002120000000230023032105000000230022c601210d000000230022b000230121080000002300210c0000002300229201210d000000231e2136000000211f000000230e212f0000002301212c000000230821210000002120000000231e2136000000230223012133000000211f00000023092121000000212000000023022301213400000020200000
 gText_0423_0000::
-	.string "Berpindah Item:\nTekan Tombol L sambil\nmenahan Tombol A.\p\fBeralih Item:\p\fAtau, tekan Tombol A \nsambil menahan Tombol \nL.\p\fBeralih Alat:\nTekan Tombol L sambil\nmenahan Tombol B.\p\fAlat Pengalih:\p\fAtau, tekan Tombol B \nsambil menahan Tombol \nL.\p\fPengalihan Alat: \p\fAnda tidak dapat mengganti Alat \nsambil menahan \nan Item. \p\fBuka Peta Dunia:\nTekan Mulai sambil menahan\ntombol L.\p\fBuka Peta Peternakan:\nTekan Pilih sambil menahan\ntombol L.\p"
+	.string "Berpindah Item:\nTekan Tombol L sambil\nmenahan Tombol A.\p\fBeralih Item:\p\fAtau, tekan Tombol A \nsambil menahan Tombol \nL.\p\fBeralih Alat:\nTekan Tombol L sambil\nmenahan Tombol B.\p\fAlat Pengalih:\p\fAtau, tekan Tombol B \nsambil menahan Tombol \nL.\p\fPengalihan Alat: \p\fKamu tidak bisa mengganti Alat \nsambil menahan \nan Item. \p\fBuka Peta Dunia:\nTekan Start sambil menahan\ntombol L.\p\fBuka Peta Peternakan:\nTekan Select sambil menahan\ntombol L.\p"
 gText_0423_0001::
 	.string "Bagaimana kalau sesuatu\nseperti ini?\n\p"
 gText_0423_0002::
@@ -11,7 +11,7 @@ gText_0423_0003::
 gText_0423_0004::
 	.string "Selamat datang!\nBubuk Kari masing-masing 50G.\nBerapa banyak yang kamu butuhkan?\p\f"
 gText_0423_0005::
-	.string "Selanjutnya, putuskan saja berapa\nbanyak yang ingin kamu beli di\njendela keputusan kuantitas.\p"
+	.string "Selanjutnya, putuskan saja berapa\nbanyak yang ingin kamu beli di\njendela jumlah pembelian.\p"
 gText_0423_0006::
 	.string "Di toko lain...\p"
 gText_0423_0007::
@@ -19,5 +19,5 @@ gText_0423_0007::
 gText_0423_0008::
 	.string "Halo! \nAda yang bisa aku bantu?\p"
 gText_0423_0009::
-	.string "Ketika jendela toko\nterbuka, cukup pilih apa yang\ningin kamu beli.\p\fPeriksa untuk melihat kapan masing-masing \ntoko buka dan tutup\npada tanda di luar.\p"
+	.string "Ketika jendela toko\nterbuka, cukup pilih apa yang\ningin kamu beli.\p\fCek tanda di luar untuk melihat\nkapan masing-masing toko\nbuka dan tutup.\p"
 @ pad hex: 00
