@@ -524,9 +524,7 @@ gUnk_080FAAA4::
 	.string ""
 @ blob gUnk_080FAACC off=0xFAACC size=20
 gUnk_080FAACC::
-	.string "\fGanti pikiran?\p"
-	.string ""
-	.string ""
+	.string "\fBerubah pikiran?\p"
 	.string ""
 @ blob gUnk_080FAAE0 off=0xFAAE0 size=28
 gUnk_080FAAE0::
@@ -701,8 +699,7 @@ gUnk_080FAE6A::
 @ hex: 300031003200330034003500360037003800390020007800470059006F007500720020006D006500640061006C0073000000
 @ blob gUnk_080FAE9C off=0xFAE9C size=28
 gUnk_080FAE9C::
-	.string "Lomba  Tiket Menang    "
-	.string ""
+	.string "Lomba  Tiket Berhadiah  "
 	.string ""
 	.string ""
 	.string ""
@@ -714,7 +711,7 @@ gUnk_080FAEB8::
 	.string ""
 @ blob gUnk_080FAEC4 off=0xFAEC4 size=260
 gUnk_080FAEC4::
-	.string "  Medali untuk Menang     "
+	.string "  Medali Kemenangan     "
 	.string "Arah Atas/Bawah:"
 	.string "  Pilih kuda taruhan."
 	.string "Arah Kiri/Kanan:"
@@ -725,6 +722,8 @@ gUnk_080FAEC4::
 	.string "Arahkan kursor ke OK."
 	.string "Beli dengan Tombol A."
 	.string "Batal dengan Tombol B."
+	.string ""
+	.string ""
 	.string ""
 	.string ""
 	.string ""
@@ -1025,16 +1024,7 @@ gUnk_080FB284::
 	.string ""
 @ blob gUnk_080FB2D0 off=0xFB2D0 size=36
 gUnk_080FB2D0::
-	.string "\f\xFF?\p\fOh! Tak temukan\n\xFF!\p"
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
+	.string "\f\xFF?\p\fAduh! Tak bisa\nmenemukan \xFF!\p"
 	.string ""
 @ blob gUnk_080FB2F4 off=0xFB2F4 size=12
 gUnk_080FB2F4::
@@ -1873,7 +1863,7 @@ gUnk_080FBFC8::
 @ hex: 44200000
 @ blob gUnk_080FBFCC off=0xFBFCC size=28
 gUnk_080FBFCC::
-	.string "Level Bawah Tambang■■■"
+	.string "Level Dasar Tambang■■■"
 	.string ""
 	.string ""
 @ blob gUnk_080FBFE8 off=0xFBFE8 size=8
@@ -3441,15 +3431,21 @@ gUnk_080FEC44::
 	.string "RAM habis"
 	.string "            Peningkatan "
 	.string "Tingkatkan Alat"
-	.string "Buat Pembuat Mayones"
+	.string "Buat Mesin Mayones"
 	.string "Biaya membuat ini\nEmas   20.000G\nBijih   Adamantit"
-	.string "Buat Pembuat Keju"
-	.string "Buat Pembuat Benang"
+	.string "Buat Mesin Keju"
+	.string "Buat Mesin Benang"
 	.string "Buat Kalung"
 	.string "Biaya membuat ini\nEmas   1.000G\nBijih   Orichalc"
 	.string "Buat Anting"
 	.string "Buat Gelang"
 	.string "Buat Bros"
+	.string ""
+	.string ""
+	.string ""
+	.string ""
+	.string ""
+	.string ""
 	.string ""
 	.string ""
 	.string ""

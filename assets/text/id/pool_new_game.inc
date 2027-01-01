@@ -106,8 +106,7 @@ gUnk_080E877C::
 	.string ""
 @ blob gUnk_080E878C off=0xE878C size=24
 gUnk_080E878C::
-	.string "Belum ada data simpan."
-	.string ""
+	.string "Tak ada data tersimpan."
 @ blob gUnk_080E87A4 off=0xE87A4 size=88
 gUnk_080E87A4::
 	.string "Kontrol         1       2\nTombol Arah     Jalan   Lari\nTombol R        Lari    Jalan"
@@ -171,14 +170,9 @@ gUnk_080E890C::
 	.string ""
 @ blob gUnk_080E8914 off=0xE8914 size=32
 gUnk_080E8914::
-	.string "Timpa?"
+	.string "Timpa data?"
 	.string "RAM habis"
 	.string "Kesalahan"
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
 @ blob gUnk_080E8934 off=0xE8934 size=8
 gUnk_080E8934::
 	.string "Milikmu"

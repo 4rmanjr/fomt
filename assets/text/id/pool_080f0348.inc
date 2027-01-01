@@ -64,7 +64,7 @@ gUnk_080F05C0::
 	.string ""
 @ blob gUnk_080F05C8 off=0xF05C8 size=12
 gUnk_080F05C8::
-	.string "Tips Bagus"
+	.string "Kiat Bagus"
 	.string ""
 @ blob gUnk_080F05D4 off=0xF05D4 size=5
 gUnk_080F05D4::
@@ -83,7 +83,12 @@ gUnk_080F065C::
 @ hex: 0C000000
 @ blob gUnk_080F0660 off=0xF0660 size=28
 gUnk_080F0660::
-	.string "Hari ini, seekor/para hewan"
+	.string "Hari ini, seekor hewan"
+	.string ""
+	.string ""
+	.string ""
+	.string ""
+	.string ""
 @ blob gUnk_080F067C off=0xF067C size=8
 gUnk_080F067C::
 	.string "dari "
@@ -357,11 +362,8 @@ gUnk_080F1948::
 @ blob - off=0xF1968 size=56
 	.string "RAM habis"
 	.string "Si Kaya "
-	.string "Setelan tanpa nama"
+	.string "Pengaturan tanpa nama"
 	.string "RAM habis"
-	.string ""
-	.string ""
-	.string ""
 	.string ""
 	.string ""
 	.string ""
