@@ -3,7 +3,8 @@
 
 Memindai overlay `assets/text/id/scripts` vs source EN dan memberi skor
 tiap string: token placeholder mismatch, non-ASCII, susunan kontrol beda,
-baris >30 karakter, dan string multi-kata yang belum berubah.
+baris lebih lebar dari EN + toleransi 3 (minimum 30 karakter), dan string
+multi-kata yang belum berubah.
 
   python3 tools/scripts/translation_qa_queue.py [--limit N] [--tsv]
 """
@@ -43,7 +44,9 @@ def rows():
             cb = sorted(x for x in tb if x in CTRL)
             if ca != cb:
                 score += 2; reasons.append("kontrol")
-            if any(len(part) > 30 for part in re.split(r"\\[npf]", b)):
+            lebar_en = max(len(part) for part in re.split(r"\\[npf]", a))
+            lebar_id = max(len(part) for part in re.split(r"\\[npf]", b))
+            if lebar_id > max(30, lebar_en + 3):
                 score += 1; reasons.append("baris>30")
             if a == b and len(re.findall(r"[A-Za-z]{3,}", a)) >= 2:
                 score += 2; reasons.append("identik-EN")
