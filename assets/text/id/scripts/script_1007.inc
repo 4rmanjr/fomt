@@ -36,7 +36,7 @@ gText_1007_0015::
 gText_1007_0016::
 	.string "Jangan katakan apa pun."
 gText_1007_0017::
-	.string "Bekerja di \nWinery Duke...? \p\fSebenarnya, dia adalah seorang\npengganggu ketika kami masih kecil,\njadi aku juga tidak menyukainya \p\nbanyak...\p\fHanya rahasia kita, oke?\p"
+	.string "Bekerja di \nPabrik Anggur Duke...? \p\fSebenarnya, dia adalah seorang\npengganggu ketika kami masih kecil,\njadi aku juga tidak menyukainya \p\nbanyak...\p\fHanya rahasia kita, oke?\p"
 gText_1007_0018::
 	.string "Aku mendengar bahwa di pertanian \n\xFF+ \nmereka memiliki bunga yang \p\fdapat berbicara, dan tanaman\nlangka lainnya. \p\fAstaga, aku mau bunga \nseperti itu di toko...\p"
 gText_1007_0019::

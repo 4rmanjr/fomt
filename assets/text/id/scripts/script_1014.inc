@@ -260,7 +260,7 @@ gText_1014_0127::
 gText_1014_0128::
 	.string "Perpustakaan tutup pada\nKamis sekarang. \nJangan lupa!\p"
 gText_1014_0129::
-	.string "Aku suka pergi ke puncak\nBukit Ibu saat \nhari cerah sekitar tengah hari.\p\fSaibara kadang-kadang ada di sana,\njuga, tapi entah kenapa\nAbu-abu tidak pernah datang!\p"
+	.string "Aku suka pergi ke puncak\nBukit Ibu saat \nhari cerah sekitar tengah hari.\p\fSaibara kadang-kadang ada di sana,\njuga, tapi entah kenapa\nGray tidak pernah datang!\p"
 gText_1014_0130::
 	.string "Pada hari Kamis ketika \ncuaca tidak bagus, Gray\ndan aku biasanya mengunjungi kakeknya\p\n. \p"
 gText_1014_0131::

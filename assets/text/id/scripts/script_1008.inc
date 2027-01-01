@@ -14,7 +14,7 @@ gText_1008_0004::
 gText_1008_0005::
 	.string "Apakah kamu yakin ingin\nmemberiku sesuatu\nyang begitu bagus? Aku tersentuh...\p"
 gText_1008_0006::
-	.string "Benarkah? Untukku?\nAku senang aku menikah \nkamu, \xFF!.\p\fTee-hee...\p"
+	.string "Benarkah? Untukku?\nAku senang menikah\ndenganmu, \xFF!.\p\fTee-hee...\p"
 gText_1008_0007::
 	.string "Aku tidak percaya kamu\ntahu betapa \nAku menyukai hal-hal seperti ini!\p"
 gText_1008_0008::
@@ -44,9 +44,9 @@ gText_1008_0019::
 gText_1008_0020::
 	.string "Singkirkan dari \nsaya...cepat!\p"
 gText_1008_0021::
-	.string "Apa yang \npikirkan!?....\p"
+	.string "Apa yang kamu\npikirkan!?....\p"
 gText_1008_0022::
-	.string "Bagi aku?...\nSungguh kejutan!\nTerima kasih...!\p"
+	.string "Untukku?...\nSungguh kejutan!\nTerima kasih...!\p"
 gText_1008_0023::
 	.string "Apakah kamu yakin \nkamu bersedia memberikan\nini kepadaku...?\p"
 gText_1008_0024::
