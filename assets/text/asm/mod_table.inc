@@ -104,7 +104,7 @@
 		.word gScriptReloc0101
 		.word gScriptReloc0102
 		.word gScriptReloc0103
-		.word gScript0104
+		.word gScriptReloc0104
 		.word gScript0105
 		.word gScriptReloc0106
 		.word gScriptReloc0107
@@ -488,7 +488,7 @@
 		.word gScriptReloc0485
 		.word gScriptReloc0486
 		.word gScriptReloc0487
-		.word gScript0488
+		.word gScriptReloc0488
 		.word gScriptReloc0489
 		.word gScriptReloc0490
 		.word gScriptReloc0491
