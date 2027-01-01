@@ -6,6 +6,10 @@
 
 BUILD_NAME := fomt
 PROFILE ?= match
+ifeq ($(origin LANG),command line)
+  TEXT_LANG := $(LANG)
+endif
+TEXT_LANG ?= en
 
 INCLUDE_DIRS := \
   tools/agbcc/include \
@@ -237,8 +241,15 @@ $(BUILD_DIR)/asm/data/data_080F9EB8.o: $(TEXT_POOL_BINS)
 
 ifeq ($(PROFILE),mod)
 MOD_ASM_FILES := assets/text/asm/mod_bank.inc assets/text/asm/mod_table.inc assets/text/asm/mod_reloc.inc
-$(MOD_ASM_FILES): tools/assets/script_str.py assets/text/charmap.txt $(wildcard assets/text/scripts/script_*.inc)
-	@python3 tools/assets/script_str.py gen-mod-asm --rom baserom.gba --outdir assets/text/asm --build-dir $(BUILD_DIR)
+.PHONY: FORCE
+FORCE:
+$(BUILD_DIR)/.mod-lang: FORCE
+	@mkdir -p $(BUILD_DIR)
+	@printf '%s\n' '$(TEXT_LANG)' > $@.tmp
+	@cmp -s $@.tmp $@ || cp $@.tmp $@
+	@rm -f $@.tmp
+$(MOD_ASM_FILES): $(BUILD_DIR)/.mod-lang tools/assets/script_str.py assets/text/charmap.txt $(wildcard assets/text/scripts/script_*.inc) $(wildcard assets/text/*/scripts/script_*.inc)
+	@python3 tools/assets/script_str.py gen-mod-asm --rom baserom.gba --outdir assets/text/asm --build-dir $(BUILD_DIR) --lang $(TEXT_LANG)
 $(BUILD_DIR)/asm/data/data_0813B288.o: assets/text/asm/mod_bank.inc
 $(BUILD_DIR)/asm/data/data_080F1A80.o: assets/text/asm/mod_table.inc
 $(BUILD_DIR)/asm/mod/mod_scripts.o: assets/text/asm/mod_reloc.inc

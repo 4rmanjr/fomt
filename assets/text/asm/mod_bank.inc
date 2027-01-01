@@ -5,10 +5,10 @@ gScript0001:
 	.incbin "build-mod/assets/script_0001.bin"
 	.global gScript0002
 gScript0002:
-	.incbin "build-mod/assets/script_0002.bin"
+	.incbin "baserom.gba", 0x2AC154, 0x54
 	.global gScript0003
 gScript0003:
-	.incbin "build-mod/assets/script_0003.bin"
+	.incbin "baserom.gba", 0x2AC1A8, 0x50
 	.global gScript0004
 gScript0004:
 	.incbin "build-mod/assets/script_0004.bin"

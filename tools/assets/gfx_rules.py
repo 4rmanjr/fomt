@@ -120,11 +120,13 @@ def script_bank_rows(meta):
         targets.append(f"$(BUILD_DIR)/assets/{stem}.bin")
         lines.append(f"$(BUILD_DIR)/assets/{stem}.bin: "
                      f"{path.relative_to(REPO).as_posix()} "
-                     f"{charmap} tools/assets/script_str.py")
+                     f"{charmap} tools/assets/script_str.py "
+                     f"$(wildcard assets/text/*/scripts/{path.name})")
         lines.append(f"\t@mkdir -p $(dir $@)")
         lines.append("\t@echo \"ASSET $@\"")
         lines.append(f"\t@python3 tools/assets/script_str.py encode "
-                     f"--json {path.relative_to(REPO).as_posix()} --out $@")
+                     f"--json {path.relative_to(REPO).as_posix()} "
+                     f"--lang $(TEXT_LANG) --out $@")
         lines.append("")
     return targets, lines
 

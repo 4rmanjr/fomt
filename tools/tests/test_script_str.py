@@ -230,6 +230,20 @@ class ModProfile(unittest.TestCase):
             self.assertIn('.incbin "baserom.gba", 0x2AC154, 0x54', bank)
 
 
+
+class OverlayBahasa(unittest.TestCase):
+    def test_overlay_id_dan_fallback_en(self):
+        id_path = script_str.script_source_path(2, "id")
+        if not (REPO / "assets" / "text" / "id" / "scripts" / "script_0002.inc").exists():
+            self.skipTest("overlay id belum ada")
+        self.assertEqual(id_path.name, "script_0002.inc")
+        self.assertIn("assets/text/id/scripts", id_path.as_posix())
+        self.assertIn("Sudah sembuh!", id_path.read_text())
+        en_path = script_str.script_source_path(1, "id")
+        self.assertIn("assets/text/scripts", en_path.as_posix())
+
+
 if __name__ == "__main__":
     unittest.main()
+
 

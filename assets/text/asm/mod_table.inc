@@ -2,8 +2,8 @@
 	@ PROFIL=mod: entri script relokasi menunjuk gScriptReloc<idx>.
 		.word 0
 		.word gScript0001
-		.word gScript0002
-		.word gScript0003
+		.word gScriptReloc0002
+		.word gScriptReloc0003
 		.word gScript0004
 		.word gScript0005
 		.word gScript0006

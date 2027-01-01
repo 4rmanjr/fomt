@@ -336,6 +336,15 @@ def verify_bank(bankdir, rom, charmap):
 SCRIPT_SYMBOL = "gScript{:04d}"
 
 
+def script_source_path(idx, lang=None):
+    """Path .inc untuk script idx: overlay bahasa bila ada, fallback EN."""
+    if lang and lang != "en":
+        p = REPO / "assets" / "text" / lang / "scripts" / f"script_{idx:04d}.inc"
+        if p.exists():
+            return p
+    return REPO / "assets" / "text" / "scripts" / f"script_{idx:04d}.inc"
+
+
 def bank_asm(rom):
     """Dua berkas asm hasil generate untuk Task 8 (Fase 2).
 
@@ -613,7 +622,7 @@ def pool_asm(meta):
 MOD_SCRIPT_SYMBOL = "gScriptReloc{:04d}"
 
 
-def gen_mod_asm(rom, charmap, outdir, build_dir="build-mod"):
+def gen_mod_asm(rom, charmap, outdir, build_dir="build-mod", lang=None):
     """Tulis mod_bank.inc, mod_table.inc, mod_reloc.inc untuk PROFIL=mod.
 
     Script yang ukurannya tetap di tempat (label gScript<idx>); script
@@ -634,7 +643,7 @@ def gen_mod_asm(rom, charmap, outdir, build_dir="build-mod"):
     table.append("\t\t.word 0")
     changed = []
     for idx, off, blob in entries:
-        path = REPO / "assets" / "text" / "scripts" / f"script_{idx:04d}.inc"
+        path = script_source_path(idx, lang)
         encoded = encode_script(path.read_text(), charmap=charmap)
         orig = bytes(blob)
         label = SCRIPT_SYMBOL.format(idx)
@@ -740,6 +749,8 @@ def main(argv=None):
                    help="berkas .inc, atau metadata bank (source.dir)")
     e.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
     e.add_argument("--out", required=True)
+    e.add_argument("--lang", default=None,
+                   help="overlay bahasa: assets/text/<lang>/scripts/ (fallback EN)")
     dp = sub.add_parser("decode-pool",
                          help="decode rentang text_pool (meta) -> .inc")
     dp.add_argument("--rom", default="baserom.gba")
@@ -761,6 +772,8 @@ def main(argv=None):
     gm.add_argument("--rom", default="baserom.gba")
     gm.add_argument("--outdir", default=str(REPO / "assets" / "text" / "asm"))
     gm.add_argument("--build-dir", default="build-mod")
+    gm.add_argument("--lang", default=None,
+                   help="overlay bahasa: assets/text/<lang>/scripts/ (fallback EN)")
     gm.add_argument("--charmap", default=str(REPO / "assets" / "text" / "charmap.txt"))
     v = sub.add_parser("verify")
     v.add_argument("--json", help="berkas .inc (wajib kecuali --bank)")
@@ -795,7 +808,7 @@ def main(argv=None):
             return 0
         if args.cmd == "gen-mod-asm":
             changed = gen_mod_asm(Path(args.rom).read_bytes(), charmap,
-                                  args.outdir, args.build_dir)
+                                  args.outdir, args.build_dir, args.lang)
             reloc = sum(1 for _i, kind in changed if kind == "reloc")
             print(f"gen-mod-asm: {len(changed)} script berubah "
                   f"({reloc} relokasi, {len(changed)-reloc} in-place) -> {args.outdir}")
@@ -826,7 +839,14 @@ def main(argv=None):
             return 0
         if not args.json:
             raise ScriptError("verify single wajib --json")
-        text = Path(args.json).read_text()
+        src_path = Path(args.json)
+        if args.cmd == "encode" and args.json.endswith(".inc"):
+            lang = getattr(args, "lang", None)
+            if lang and lang != "en":
+                alt = REPO / "assets" / "text" / lang / "scripts" / src_path.name
+                if alt.exists():
+                    src_path = alt
+        text = src_path.read_text()
         if args.cmd == "encode" and args.json.endswith(".json"):
             # kontrak manifest/gfx_rules: encode --json <meta bank> --out <bin>
             try:

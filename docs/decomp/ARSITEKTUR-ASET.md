@@ -415,6 +415,12 @@ make PROFILE=mod        # menulis fomt-mod.gba, build di build-mod/
   rentang relokasi, serta perluasan luar 8 MB.
 - Profil `match` tidak berubah: `make compare` tetap HIJAU tanpa
   `PROFILE=mod`.
+- **Overlay terjemahan**: taruh berkas terjemahan di
+  `assets/text/<lang>/scripts/script_<idx>.inc` (bentuk sama dengan source
+  EN; script tanpa overlay fallback ke EN), lalu bangun dengan
+  `make PROFILE=mod LANG=id`. `gfx_rules.mk` dan `gen-mod-asm` menerima
+  `--lang`; `charmap.txt` tetap dipakai bersama. Source EN tetap kanonik
+  sehingga profil `match` tetap hijau.
 Permukaan teks EN lain yang masih `.incbin` (T1–T3) dan aturan
 pengerjaannya per permukaan tercatat di `docs/decomp/EKSTRAKSI-TEKS-EN.md`.
 
