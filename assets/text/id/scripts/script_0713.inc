@@ -15,7 +15,7 @@ gText_0713_0005::
 gText_0713_0006::
 	.string "Aku bahkan tidak bisa keluar\ndengan kaki ini!\p"
 gText_0713_0007::
-	.string "Aku ingat dulu kita jalan-jalan\nke pegunungan, pantai, dan\nbanyak \p\ntempat bersama...!\p\fSayang kini tak bisa lagi,\nsemua karena kakiku ini...\p"
+	.string "Aku ingat dulu kita pergi\nke pegunungan, pantai, dan\nbanyak \p\ntempat bersama...!\p\fSayang kini tak bisa,\nsemua karena kaki ini\nyang menyebalkan!\p"
 gText_0713_0008::
 	.string "Jangan berkata begitu!\nAku yakin kakimu akan \nlebih baik, dan kita bisa \p\nberjalan lagi! \p"
 gText_0713_0009::

@@ -5,9 +5,9 @@ gText_0777_0000::
 gText_0777_0001::
 	.string "Aku sedang berlutut di ruang \npengakuan dosa, seperti yang \nselalu kulakukan, dan kupikir\p\naku mendengar sebuah suara. \p"
 gText_0777_0002::
-	.string "Ia memberi tahu bahwa aku akan \nbertemu dengan keberuntungan. \p\fAku ingin tahu apakah itu \nmimpi, atau apa...?\p"
+	.string "Ia bilang aku akan bertemu\nkeberuntungan. \p\fEntah itu mimpi atau\napa...?\p"
 gText_0777_0003::
-	.string "Apakah kamu sudah bangun, Carter? \p"
+	.string "Kamu sudah bangun, Carter? \p"
 gText_0777_0004::
 	.string "Ada apa\npada jam segini?\p"
 gText_0777_0005::
@@ -15,10 +15,10 @@ gText_0777_0005::
 gText_0777_0006::
 	.string "Apa? \nKamu akhirnya menemukannya?\p"
 gText_0777_0007::
-	.string "Aku kesulitan menemukan \nitu, tapi akhirnya aku berhasil \nmendapatkannya. \p"
+	.string "Aku susah mencarinya,\ntapi akhirnya berhasil\nmendapatkannya. \p"
 gText_0777_0008::
 	.string "Terima kasih banyak. \p"
 gText_0777_0009::
 	.string "Ayo segera ambil.\nSampai jumpa. \p"
 gText_0777_0010::
-	.string "Aku kira suara yang kudengar\nmemang benar soal \nnasib baik!\p\fAku harus menghabiskan lebih banyak \nwaktu di ruang pengakuan dosa!\p"
+	.string "Sepertinya suara itu benar\nsoal keberuntungan!\p\fAku harus lebih sering ke\nruang pengakuan dosa!\p"

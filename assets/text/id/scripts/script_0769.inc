@@ -7,7 +7,7 @@ gText_0769_0001::
 gText_0769_0002::
 	.string "Aku tidak percaya itu\nselama bertahun-tahun...\p"
 gText_0769_0003::
-	.string "Segala sesuatunya memang sebagaimana adanya.\nKamu sebaiknya \nmenerimanya...\p"
+	.string "Begitulah adanya.\nSebaiknya kamu \nmenerimanya...\p"
 gText_0769_0004::
 	.string ".......\p"
 gText_0769_0005::
@@ -15,10 +15,10 @@ gText_0769_0005::
 gText_0769_0006::
 	.string "Kamu mendengar kami dari \nruang tunggu? \nMaaf...\p"
 gText_0769_0007::
-	.string "Kamu tahu, hari ini kami menemukan\nsesuatu yang sangat \npenting tentang Jeff. \p"
+	.string "Kamu tahu, hari ini kami\ntemukan hal penting tentang\nJeff. \p"
 gText_0769_0008::
-	.string "Dahulu kala aku meminta \nDokter memeriksa golongan darahku \n, tapi sekarang dia memberi tahu\p\nitu salah!\p"
+	.string "Dulu aku minta Dokter\nperiksa golongan darahku,\ntapi kini dia bilang \p\nitu salah!\p"
 gText_0769_0009::
 	.string "Aku sangat menyesal. \nPasti ada semacam \nkesalahan administrasi. \p"
 gText_0769_0010::
-	.string "Dan aku dulu berpikir bahwa \ngolongan darahku sangat cocok dengan \nkepribadianku...\p"
+	.string "Dulu kupikir golongan darahku\nsangat cocok dengan\nkepribadianku...\p"

@@ -3,15 +3,15 @@
 gText_0874_0000::
 	.string "Kami biasa bermain di sini \nsepanjang waktu. \p"
 gText_0874_0001::
-	.string "Kami memainkan permainan seperti kejar-kejaran, \ntendang kaleng, sembunyi dan \ncari...semuanya.\p"
+	.string "Kami main kejar-kejaran,\ntendang kaleng, sembunyi-\ncari...semuanya.\p"
 gText_0874_0002::
-	.string "Kami juga bergulat...\nMeskipun...Aku tidak pernah bisa \nmengalahkanmu.\p"
+	.string "Kami juga bergulat...\nMeski...aku tak pernah bisa\nmengalahkanmu.\p"
 gText_0874_0003::
 	.string "Apa maksudmu?!\nAku tidak ingat satu pun\ntentangnya!\p"
 gText_0874_0004::
-	.string "Apakah kamu tidak ingat bagaimana aku \nbiasa menangis ketika kamu melempar\naku ke tanah?\p"
+	.string "Tak ingat aku dulu menangis\nsaat kamu melemparku ke\ntanah?\p"
 gText_0874_0005::
-	.string "Sudah kubilang aku tidak ingat,\njadi aku tidak ingat!\nAku pulang sekarang!\p"
+	.string "Sudah kubilang tak ingat,\njadi tak ingat!\nAku pulang sekarang!\p"
 gText_0874_0006::
 	.string "Apa yang membuatmu marah?\nTunggu!\p"
 @ pad hex: 000000
