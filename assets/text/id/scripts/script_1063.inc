@@ -26,7 +26,7 @@ gText_1063_0010::
 gText_1063_0011::
 	.string "Gunakan Benih di tanah yang digarap untuk \nmenanamnya dalam pola 3x3\ndi sekitar kamu. \p\fHati-hati jangan sampai menabur benih \nbelum digarap. \p"
 gText_1063_0012::
-	.string "Kamu dapat membeli Benih di \nSupermarket atau\ntempat lain. \p"
+	.string "Kamu bisa membeli Benih di \nSupermarket atau\ntempat lain. \p"
 gText_1063_0013::
 	.string "Gunakan Kaleng Penyiram untuk menyiram \ntanaman kamu. \p\fPertama, kamu harus mengisinya\ndengan air. \p"
 gText_1063_0014::

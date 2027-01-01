@@ -24,7 +24,7 @@ gText_0731_0009::
 gText_0731_0010::
 	.string "Benar-benar? \nSaya akan dengan senang hati mengajari kamu!\p"
 gText_0731_0011::
-	.string "Kalau begitu, kamu berdua \nmendengarkan resep Kue sederhana dan \nmudah ini. \p\fBahannya adalah Telur, Tepung, \ndan Mentega. \p\fBumbu adalah Gula, tentu saja \n. \nPertama, campurkan Telur dan \p\nMentega dengan Kocokan, lalu\ntambahkan Tepung dan masukkan semuanya ke dalam\nOven. \p\fTidak terlalu keras, bukan? \nKamu juga bisa menambahkan semua jenis\n buah-buahan agar \p\nlebih enak. Atau, kamu dapat menambahkan \nCokelat untuk menjadikannya \nKue Cokelat!\p"
+	.string "Kalau begitu, kamu berdua \nmendengarkan resep Kue sederhana dan \nmudah ini. \p\fBahannya adalah Telur, Tepung, \ndan Mentega. \p\fBumbu adalah Gula, tentu saja \n. \nPertama, campurkan Telur dan \p\nMentega dengan Kocokan, lalu\ntambahkan Tepung dan masukkan semuanya ke dalam\nOven. \p\fTidak terlalu keras, bukan? \nKamu juga bisa menambahkan semua jenis\n buah-buahan agar \p\nlebih enak. Atau, kamu bisa menambahkan \nCokelat untuk menjadikannya \nKue Cokelat!\p"
 gText_0731_0012::
 	.string "Bisakah kamu mengajariku \nhal lain?\p"
 gText_0731_0013::

@@ -17,7 +17,7 @@ gText_1060_0006::
 gText_1060_0007::
 	.string "Sapi dewasa yang sehat dapat \ndiperah sekali sehari. \p"
 gText_1060_0008::
-	.string "Kamu dapat menjual Susu dari \npeternakan kamu dengan menekan Tombol \nA di depan \p\nKotak pengiriman.  \p"
+	.string "Kamu bisa menjual Susu dari \npeternakan kamu dengan menekan Tombol \nA di depan \p\nKotak pengiriman.  \p"
 gText_1060_0009::
 	.string "Jika Sapimu sakit, \nkamu bisa menyembuhkannya dengan \nObat Hewan. \p\fIni dapat dibeli di\nPeternakan Unggas atau Yodel\nFarm. \p"
 gText_1060_0010::
@@ -39,7 +39,7 @@ gText_1060_0017::
 gText_1060_0018::
 	.string "Terakhir, biarkan Sapi kamu \n keluar untuk merumput. \p"
 gText_1060_0019::
-	.string "Kamu dapat mendorong Sapi kamu ke\narah tertentu dengan \nberdiri di belakangnya dan\p\nbergerak. \p"
+	.string "Kamu bisa mendorong Sapi kamu ke\narah tertentu dengan \nberdiri di belakangnya dan\p\nbergerak. \p"
 gText_1060_0020::
 	.string "Beberapa jam setelah \ndibiarkan merumput, Sapi kamu\nakan memakan Rumput dewasa. \p\fDorong mereka menuju Gudang \nuntuk memasukkannya ke dalam lagi. \p"
 @ pad hex: 000000

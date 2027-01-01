@@ -102,7 +102,7 @@ gText_1018_0048::
 gText_1018_0049::
 	.string "Kata Dokter, bayinya\njatuh tempo besok, jadi \nbertahanlah, oke?\p"
 gText_1018_0050::
-	.string "Jangan khawatir, kamu dapat menyerahkan\nbagian yang sulit \nkepada Dokter!\p"
+	.string "Jangan khawatir, kamu bisa menyerahkan\nbagian yang sulit \nkepada Dokter!\p"
 gText_1018_0051::
 	.string "Stu memberi tahu semua orang\nbahwa dia akan memiliki\nadik laki-laki!\p"
 gText_1018_0052::

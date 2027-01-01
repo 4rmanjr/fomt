@@ -8,7 +8,7 @@ gText_1203_0001::
 gText_1203_0002::
 	.string "Maaf, saya sedang sibuk."
 gText_1203_0003::
-	.string "Dalam hal ini, kamu dapat memainkan\nOcarina. \p\fSaya akan memberikannya kepada kamu \nbesok. \p"
+	.string "Dalam hal ini, kamu bisa memainkan\nOcarina. \p\fSaya akan memberikannya kepada kamu \nbesok. \p"
 gText_1203_0004::
 	.string "Jangan terlambat besok!\p"
 gText_1203_0005::

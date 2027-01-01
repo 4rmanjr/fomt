@@ -1,7 +1,7 @@
 @ rom: (script 1255) size 0x1C5 sha256:3974254257065381afc0c38cb22eb7dcb8326ef2469a4ad9ae919992ae344c39
 @ CODE hex: d0000000230d21830000002300121b160000002300181800000023011b24000000230d2180000000230d230021060000002113000000210500000022ab01213d0000002300121b4e0000002300185000000023011b79000000211f0000002376212f000000230d212c0000002300212100000021200000001898000000211f0000002376212f000000230d212c000000230121210000002120000000230d21810000002300121bae000000230018b000000023011bbe000000230d2305217d000000230d2180000000230d230021050000002000
 gText_1255_0000::
-	.string "Di sinilah kamu dapat memasang \ntaruhanmu atau menukar perlombaan\nmedali dengan hadiah.\p\fJuga, datanglah kepadaku ketika \nkamu siap untuk balapan. \p"
+	.string "Di sinilah kamu bisa memasang \ntaruhanmu atau menukar perlombaan\nmedali dengan hadiah.\p\fJuga, datanglah kepadaku ketika \nkamu siap untuk balapan. \p"
 gText_1255_0001::
 	.string "Kamu bisa bertaruh bahkan jika kamu\nbalapan, lho. Kebanyakan orang\nbertaruh pada diri mereka sendiri. \p"
 @ pad hex: 000000

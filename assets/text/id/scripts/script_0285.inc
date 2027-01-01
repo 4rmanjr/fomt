@@ -6,7 +6,7 @@ gText_0285_0000::
 gText_0285_0001::
 	.string "Ada telepon.\p"
 gText_0285_0002::
-	.string "Kamu dapat melakukan panggilan untuk 10G."
+	.string "Kamu bisa melakukan panggilan untuk 10G."
 gText_0285_0003::
 	.string "Lakukan panggilan."
 gText_0285_0004::

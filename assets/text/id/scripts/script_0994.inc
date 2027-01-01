@@ -38,7 +38,7 @@ gText_0994_0016::
 gText_0994_0017::
 	.string "Toko tutup \nhari ini, karena saya harus \npergi ke Klinik.\p"
 gText_0994_0018::
-	.string "Jika kamu datang untuk membeli Pakan Ayam\n, saya sarankan kamu membuatnya\n sendiri.\p\fAda Penggilingan di \npeternakan kamu, bukan? Kamu dapat \nmembuat Umpan di dalamnya.\p"
+	.string "Jika kamu datang untuk membeli Pakan Ayam\n, saya sarankan kamu membuatnya\n sendiri.\p\fAda Penggilingan di \npeternakan kamu, bukan? Kamu bisa \nmembuat Umpan di dalamnya.\p"
 gText_0994_0019::
 	.string "Bagaimana \xFF*?\nAku yakin dia sudah berkembang pesat\nsekarang!\p"
 gText_0994_0020::

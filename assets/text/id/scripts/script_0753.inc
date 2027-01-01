@@ -57,7 +57,7 @@ gText_0753_0026::
 gText_0753_0027::
 	.string "Ya...aku tidak bisa \npercaya aku yang melakukannya!\p"
 gText_0753_0028::
-	.string "Sekarang kamu dapat melakukan hal yang sama\nuntuk pelanggan lain\njuga...kan?\p"
+	.string "Sekarang kamu bisa melakukan hal yang sama\nuntuk pelanggan lain\njuga...kan?\p"
 gText_0753_0029::
 	.string "Benar!\p"
 gText_0753_0030::

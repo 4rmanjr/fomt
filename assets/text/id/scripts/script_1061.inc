@@ -17,7 +17,7 @@ gText_1061_0006::
 gText_1061_0007::
 	.string "Bawa Telur ke\nKotak Pengiriman dan tekan tombol\nA lagi untuk mengirimkannya.\p"
 gText_1061_0008::
-	.string "Jika Ayammu\nsakit, kamu dapat menyembuhkannya dengan\nObat Hewan. \p\fIni dapat dibeli di\nPeternakan Unggas atau Yodel\nFarm. \p"
+	.string "Jika Ayammu\nsakit, kamu bisa menyembuhkannya dengan\nObat Hewan. \p\fIni dapat dibeli di\nPeternakan Unggas atau Yodel\nFarm. \p"
 gText_1061_0009::
 	.string "Kamu bisa menyembuhkan Ayam yang sakit \ndengan menggunakan Obat Hewan\ndi sebelahnya. \p"
 gText_1061_0010::

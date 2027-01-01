@@ -52,7 +52,7 @@ gText_1027_0023::
 gText_1027_0024::
 	.string "Baiklah, aku seharusnya mendapatkan\nkembali sekarang. \p"
 gText_1027_0025::
-	.string "Aku dapat melihat kamu melakukannya\ndengan baik. Kehidupan bertani cocok untukmu,\ntapi jangan terbawa suasana.\p"
+	.string "Aku bisa melihat kamu melakukannya\ndengan baik. Kehidupan bertani cocok untukmu,\ntapi jangan terbawa suasana.\p"
 gText_1027_0026::
 	.string "Kamu menyukai barang-barang buatan tangan, \nbukan? Nah, apa yang\nkamu inginkan sekarang?\p"
 gText_1027_0027::

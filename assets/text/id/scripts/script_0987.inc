@@ -18,7 +18,7 @@ gText_0987_0006::
 gText_0987_0007::
 	.string "Kamu bisa sampai ke danau tambang\ndi musim dingin. Aku dengar\nada permata di dalamnya.\p\nAyo gali.\p"
 gText_0987_0008::
-	.string "Kamu dapat menjual beberapa item dari\npegunungan dan hutan.\nCarilah mereka.\p"
+	.string "Kamu bisa menjual beberapa item dari\npegunungan dan hutan.\nCarilah mereka.\p"
 gText_0987_0009::
 	.string "Mengapa kamu tidak menanam beberapa\ntanaman? Benih ada di\nsupermarket.\p"
 gText_0987_0010::

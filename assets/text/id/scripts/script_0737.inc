@@ -22,7 +22,7 @@ gText_0737_0008::
 gText_0737_0009::
 	.string "Apakah kamu yakin? Kamu tidak \nharus menahan \nakun saya. \p\fNah, jika ingin mendengar lebih lanjut \nnanti, kamu cukup menekan \nSTART kapan saja. Mengerti? \p"
 gText_0737_0010::
-	.string "Ini adalah peternakanmu, dan kamu dapat \nmelakukan apapun yang kamu suka. \p\fTetapi, tujuan pertama kamu seharusnya\nadalah menghasilkan uang untuk\nhidup. \p\fMisalnya, kamu dapat \nmengumpulkan berbagai barang di \ngunung untuk dijual. \p"
+	.string "Ini adalah peternakanmu, dan kamu bisa \nmelakukan apapun yang kamu suka. \p\fTetapi, tujuan pertama kamu seharusnya\nadalah menghasilkan uang untuk\nhidup. \p\fMisalnya, kamu bisa \nmengumpulkan berbagai barang di \ngunung untuk dijual. \p"
 gText_0737_0011::
 	.string "Setelah kamu memahami \npertanian, cobalah menjelajahi \nkota. \p\fBelok kanan di jalan \n di luar peternakanmu, \ndan kamu akan melihat Peternakan Yodel\p\ndan Peternakan Unggas.\p\fCoba tanyakan di sana. \p"
 gText_0737_0012::
@@ -40,7 +40,7 @@ gText_0737_0017::
 gText_0737_0018::
 	.string "Kamu juga memiliki Ayam\nKandang untuk Ayam kamu dan\nLumbung untuk Sapi dan Domba. \p"
 gText_0737_0019::
-	.string "Kamu dapat mengirimkan apa pun yang \ntumbuh atau temukan di\ngunung. \p\fAtau, tentu saja, Telur, Wol\natau Susu dari hewan ternak. \p"
+	.string "Kamu bisa mengirimkan apa pun yang \ntumbuh atau temukan di\ngunung. \p\fAtau, tentu saja, Telur, Wol\natau Susu dari hewan ternak. \p"
 gText_0737_0020::
 	.string "Bekerja keras, tapi jangan terlalu keras!\p\fJika wajahmu membiru, \nitu berarti kamu akan\nkolaps. \p\fJika itu terjadi, kamu akan \ndikirim ke Klinik, dan \nAnda akan kehilangan komisi\p\nuntuk sementara waktu!\p"
 gText_0737_0021::

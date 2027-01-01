@@ -30,7 +30,9 @@ def rows():
         for n, (a, b) in enumerate(zip(el, il), 1):
             reasons = []
             score = 0
-            ta, tb = TOK.findall(a), TOK.findall(b)
+            aq = a.replace("\u201c", "\\x22").replace("\u201d", "\\x22")
+            bq = b.replace("\u201c", "\\x22").replace("\u201d", "\\x22")
+            ta, tb = TOK.findall(aq), TOK.findall(bq)
             pa = sorted(x for x in ta if x.startswith("\\x"))
             pb = sorted(x for x in tb if x.startswith("\\x"))
             if pa != pb:

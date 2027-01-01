@@ -122,7 +122,7 @@ gText_1014_0058::
 gText_1014_0059::
 	.string "Dia tetap manis meski\ndia tersandung!\p"
 gText_1014_0060::
-	.string "Kamu dapat melihat bahwa dia sedang mencoba \n untuk berbicara! Tapi aku tidak mengerti\napa yang dia katakan...\p"
+	.string "Kamu bisa melihat bahwa dia sedang mencoba \n untuk berbicara! Tapi aku tidak mengerti\napa yang dia katakan...\p"
 gText_1014_0061::
 	.string "Aku hanya tahu dia \nakan senang bermain \ndi luar bersamamu! Dia terlihat\p\nseperti terlahir sebagai petani!\p"
 gText_1014_0062::
@@ -220,7 +220,7 @@ gText_1014_0107::
 gText_1014_0108::
 	.string "Apakah kehidupan di pertanian\nsibuk akhir-akhir ini, \n\xFF!?\p"
 gText_1014_0109::
-	.string "Apakah kehidupan pernikahan lebih mudah daripada\nkehidupan sebagai bujangan?\p\fSekarang kamu dapat berkonsentrasi pada\npekerjaan di pertanian, bukan?\p"
+	.string "Apakah kehidupan pernikahan lebih mudah daripada\nkehidupan sebagai bujangan?\p\fSekarang kamu bisa berkonsentrasi pada\npekerjaan di pertanian, bukan?\p"
 gText_1014_0110::
 	.string "Hai, \xFF!. \nBagaimana kabar istrimu?\p"
 gText_1014_0111::
