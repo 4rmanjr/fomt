@@ -4,7 +4,7 @@
 gText_1013_0000::
 	.string "Hai? Apakah kamu\nseorang turis? Tidak,\nkamu baru di kota?\p\fKota ini indah, dan\norang-orangnya baik, jadi Aku\nyakin kamu akan suka di sini.\p\fSaya? Oh, maaf, namanya\nBasil. Aku sedang mempelajari\nflora di area ini.\p\f"
 gText_1013_0001::
-	.string "Ini adalah hadiah yang luar biasa.\nSiapa yang memberi tahumu hari ulang tahunku?\p"
+	.string "Ini hadiah luar biasa.\nSiapa yang bilang ultahku?\p"
 gText_1013_0002::
 	.string "Terima kasih banyak!\nApakah seleraku \njelas?\p"
 gText_1013_0003::
@@ -20,7 +20,7 @@ gText_1013_0007::
 gText_1013_0008::
 	.string "Maaf, tapi hal seperti ini\n membuatku merinding...!\nMengapa tidak membebaskannya?\p"
 gText_1013_0009::
-	.string "Wah, terima kasih atas pemikirannya!\p\fAku biasanya tidak berbuat banyak untuk\nAnna, jadi aku akan memberikan ini\nkepadanya. Dia akan menyukainya.\p"
+	.string "Wah, makasih perhatiannya!\p\fAku biasanya tak banyak untuk\nAnna, jadi ini akan kuberikan\npadanya. Dia pasti suka.\p"
 gText_1013_0010::
 	.string "Terima kasih. Aku akan\nmencoba memberikan ini\nkepada Anna!...\p"
 gText_1013_0011::
@@ -28,7 +28,7 @@ gText_1013_0011::
 gText_1013_0012::
 	.string "Aku sudah lama ingin memberi\ntahu kamu resep ini...Ini\nuntuk Fruit Latte yang lezat.\p\fAmbil buah seperti Nanas,\nApel, Anggur Liar, atau buah\nlainnya dan masukkan ke dalam\pMixer dengan\nSusu.\p\fRasanya juga enak\ndengan Stroberi,\nAnggur Jus, atau Madu.\p"
 gText_1013_0013::
-	.string "Hmm....\nSungguh kebiasaan yang menarik \nini!...\p"
+	.string "Hmm....\nKebiasaan yang menarik \nini!...\p"
 gText_1013_0014::
 	.string "Sepertinya ada \nsesuatu yang ingin\nbicarakan. Apakah ada?\p"
 gText_1013_0015::
@@ -36,29 +36,29 @@ gText_1013_0015::
 gText_1013_0016::
 	.string "Jangan cerita soal kerjaan."
 gText_1013_0017::
-	.string "Terima kasih sudah memberi tahuku, tapi aku\ntidak bisa. Aku mungkin terlihat seperti\nAku punya banyak waktu luang, \p\ftapi aku sangat sibuk mempelajari\ntanaman!\p"
+	.string "Terima kasih sudah bilang, tapi\ntak bisa. Aku mungkin tampak\nAku punya banyak waktu luang, \p\ftapi aku sibuk mempelajari\ntanaman!\p"
 gText_1013_0018::
 	.string "Cuaca bagus yang \nalami hari ini!\p"
 gText_1013_0019::
-	.string "Manusia itu seperti\ntanaman. Mereka membutuhkan sinar matahari\natau mereka akan layu...\p"
+	.string "Manusia itu seperti\ntanaman. Mereka butuh cahaya\natau mereka akan layu...\p"
 gText_1013_0020::
-	.string "Tumbuhan bisa merasakan apa yang kita\npikirkan lho.  \nItulah yang aku jelaskan di\p\nbuku baru aku.\p"
+	.string "Tumbuhan bisa merasakan yang kita\npikirkan lho.  \nItulah yang aku jelaskan di\p\nbuku baru aku.\p"
 gText_1013_0021::
 	.string "Hujan turun sepanjang hari!\p"
 gText_1013_0022::
-	.string "Tumbuhan memiliki kekuatan\nhidup yang paling menakjubkan! Jika kamu menemukan \nbenih dari 100 tahun yang lalu, \p\flalu beri air dan sinar matahari,\nitu akan mekar!\p"
+	.string "Tumbuhan memiliki kekuatan\nhidup paling menakjubkan! Kalau kau temukan \nbenih 100 tahun lalu, \p\flalu beri air dan matahari,\nitu akan mekar!\p"
 gText_1013_0023::
 	.string "Hai, \xFF!. \nBagaimana \xFF*?\p"
 gText_1013_0024::
 	.string "Aku tidak sabar untuk membawa\n\xFF* hiking! Apakah menurut\nkamu dia akan menyukainya?\p"
 gText_1013_0025::
-	.string "Mothers Hill adalah rumah bagi banyak\nspesies flora yang berbeda.\p\fItulah mengapa kami datang ke\nkota ini sejak awal!\p"
+	.string "Bukit Ibu rumah bagi banyak\nspesies flora yang berbeda.\p\fItulah mengapa kami datang ke\nkota ini sejak awal!\p"
 gText_1013_0026::
 	.string "Ada tanaman di sekitar\ndi sini yang tidak tumbuh \ndi tempat lain!\p"
 gText_1013_0027::
 	.string "Kamu bercocok tanam, bukan?\p\fSungguh usaha yang luar biasa \nyang pasti berhasil!\p"
 gText_1013_0028::
-	.string "Aku sangat sibuk menulis \nbuku aku sehingga aku hampir tidak punya waktu \nuntuk kerja lapangan!\p"
+	.string "Aku sangat sibuk menulis \nbuku sampai tak punya waktu \nuntuk kerja lapangan!\p"
 gText_1013_0029::
 	.string "Betapa bagusnya cuaca\nyang kita hari ini!\p"
 gText_1013_0030::
@@ -68,15 +68,15 @@ gText_1013_0031::
 gText_1013_0032::
 	.string "Tanaman banyak berubah hanya\ndalam satu minggu lho.\nTerutama jika hujan atau\p\nsalju!\p"
 gText_1013_0033::
-	.string "Aku sangat menyukai pekerjaan aku!\p"
+	.string "Aku sangat suka pekerjaanku!\p"
 gText_1013_0034::
 	.string "Kukira aku bisa menghabiskan\nseluruh waktuku dengan\ntanaman, tapi aku hanya bisa\pseminggu\nsekali.\p"
 gText_1013_0035::
-	.string "Kota ini memiliki\nanggur yang enak. Aku seharusnya tidak ikut serta\nsering seperti yang aku lakukan...\p"
+	.string "Kota ini memiliki\nanggur enak. Aku tak ikut serta\nsesering biasanya...\p"
 gText_1013_0036::
 	.string "Kota ini memiliki udara yang\nbagus dan air yang bagus, yang\nberarti tanamannya bahagia.\p\fKota ini juga menghasilkan\nanggur yang enak!\p"
 gText_1013_0037::
 	.string "Apakah kamu minum anggur?\nMary tidak minum banyak,\p\ftapi dia bisa menyimpan\nbanyak saat dia minum!\p"
 gText_1013_0038::
-	.string "Mary juga menyukai tanaman, tapi\nMenurutku dia menginginkan sesuatu\p\fbersemangat, seperti apa yang \nmiliki untuk pertanianmu.\p"
+	.string "Mary juga suka tanaman, tapi\nMenurutku dia ingin sesuatu\p\fbersemangat, seperti apa yang \nmiliki untuk pertanianmu.\p"
 @ pad hex: 000000

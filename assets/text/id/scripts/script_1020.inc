@@ -8,7 +8,7 @@ gText_1020_0001::
 gText_1020_0002::
 	.string "Terima kasih! Aku senang bisa \nmakan makanan enak \nsaat bekerja!\p"
 gText_1020_0003::
-	.string "Terima kasih banyak! \nKayaknya akan kusembunyikan dari\nManna dan memakannya sendiri!\p"
+	.string "Terima kasih banyak! \nKayaknya kusembunyikan dari\nManna dan memakannya sendiri!\p"
 gText_1020_0004::
 	.string "Terima kasih banyak!\nAku akan mengingat ini.\p"
 gText_1020_0005::
@@ -32,7 +32,7 @@ gText_1020_0013::
 gText_1020_0014::
 	.string "Mau bantu aku dan\nbicara dengan Manna? Aku yakin\nmenghargainya!\p"
 gText_1020_0015::
-	.string "Aku tidak pergi ke Bar untuk\nminum anggur aku, kamu tahu, \ntapi untuk ngobrol dengan teman.\p"
+	.string "Aku tidak pergi ke Bar untuk\nminum anggur aku, kamu tahu, \ntapi buat ngobrol dengan teman.\p"
 gText_1020_0016::
 	.string "Cliff di Penginapan itu...\nDia tidak banyak minum, tapi\ndia benar-benar tahu banyak\p\ntentang anggur!\p"
 gText_1020_0017::
@@ -48,7 +48,7 @@ gText_1020_0021::
 gText_1020_0022::
 	.string "Apa yang kamu lakukan di sini\npada jam segini? Aku hanya\nmenjual anggur di siang hari.\p"
 gText_1020_0023::
-	.string "Cuma Manna dan aku yang tinggal\ndi sini, jadi kami senang\nsaat ada tamu yang datang!\p"
+	.string "Cuma Manna dan aku di rumah\ndi sini, jadi kami senang\nsaat ada tamu yang datang!\p"
 gText_1020_0024::
 	.string "Jika kamu ingin membeli \nwine, bicaralah dengan Manna. \nDia yang bertanggung jawab. \p"
 gText_1020_0025::
@@ -72,7 +72,7 @@ gText_1020_0033::
 gText_1020_0034::
 	.string "Hai, \xFF!!\nSelesai bekerja?\p"
 gText_1020_0035::
-	.string "Aku bekerja keras setiap \nhari, lho! \p\fPria tak bisa disalahkan karena \nminum sedikit...!\p"
+	.string "Aku bekerja keras setiap \nhari, lho! \p\fPria tak bisa disalahkan bila \nminum sedikit...!\p"
 gText_1020_0036::
 	.string "Kerjaku jauh lebih mudah, \nsekarang Cliff membantu.\p\fTerima kasih banyak, \xFF!.\p"
 gText_1020_0037::

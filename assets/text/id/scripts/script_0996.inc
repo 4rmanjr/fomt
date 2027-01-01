@@ -80,7 +80,7 @@ gText_0996_0037::
 gText_0996_0038::
 	.string "Aku hanya suka \nkota ini, itu saja...\p"
 gText_0996_0039::
-	.string "Terima kasih banyak pada Ann...\p\fDia selalu \nbaik padaku dibanding \nyang lain!\p"
+	.string "Makasih banyak, Ann...\p\fDia selalu \nbaik padaku dibanding \nyang lain!\p"
 gText_0996_0040::
 	.string "Dulu aku mengira Ann\nterlihat seperti adikku,\ntapi sekarang tidak lagi...\p"
 gText_0996_0041::

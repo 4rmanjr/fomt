@@ -22,9 +22,9 @@ gText_0992_0008::
 gText_0992_0009::
 	.string "Cantik sekali. Aku yakin\nibu akan menyukainya!\p"
 gText_0992_0010::
-	.string "Aku tidak akan menggunakannya, tapi\nAku yakin ibu akan menyukainya!\p"
+	.string "Aku tak akan pakai, tapi\nKuyakin Ibu akan suka!\p"
 gText_0992_0011::
-	.string "Jika kamu membawa barang seperti itu\nke mana-mana...kamu akan \nterlihat seperti Kai!...\p"
+	.string "Kalau bawa barang seperti itu\nke mana-mana...kamu akan \nterlihat seperti Kai!...\p"
 gText_0992_0012::
 	.string "Pernikahan ya?\nBagus sekali! Peternakan \nseharusnya menjadi lebih\p\nmenyenangkan!\p"
 gText_0992_0013::
@@ -38,7 +38,7 @@ gText_0992_0016::
 gText_0992_0017::
 	.string "Tahukah kamu Karen, gadis\nyang bekerja di\nSupermarket?\p\fDia sangat baik.\p"
 gText_0992_0018::
-	.string "Apakah kamu tahu berapa\nbanyak pekerjaan yang dilakukan untuk memberi makan semua\nAyam ini setiap hari?\p"
+	.string "Apakah kamu tahu berapa\nkerja untuk memberi makan\nAyam ini setiap hari?\p"
 gText_0992_0019::
 	.string "Ini akan menjadi lebih mudah\nsetelah ayahku kembali...\p"
 gText_0992_0020::
@@ -50,7 +50,7 @@ gText_0992_0022::
 gText_0992_0023::
 	.string "Tapi, jangan bilang\npadanya aku bilang itu!\nAku akan sangat malu!\p"
 gText_0992_0024::
-	.string "Namun akhir-akhir ini, Karen nampaknya\nsangat pendiam...Tapi dia \ntidak mau memberi tahuku alasannya.\p"
+	.string "Akhir-akhir ini Karen tampak\nsangat pendiam...Tapi dia \ntak mau bilang alasannya.\p"
 gText_0992_0025::
 	.string "Hanya Karen yang \nbenar-benar memahamiku, \p\f lho. Yang dilakukan Popuri\nadalah menyuruhku diam!\p"
 gText_0992_0026::
@@ -68,29 +68,29 @@ gText_0992_0031::
 gText_0992_0032::
 	.string "Aku butuh istirahat\nsekali dari pekerjaan.\nAku masih muda, tahu?\p"
 gText_0992_0033::
-	.string "Apakah Popuri melakukan pekerjaan \n dengan baik? Aku yakin dia mengeluh\nsetiap hari!\p"
+	.string "Popuri mengerjakan tugasnya \ndengan baik? Dia pasti mengeluh\nsetiap hari!\p"
 gText_0992_0034::
 	.string "Aku bisa mengunjungi adikku\nkapan saja di tempatmu!\p\fJika dia menikah dengan\nKai, aku mungkin tidak akan\npernah melihatnya lagi!\p"
 gText_0992_0035::
-	.string "Orang itu Kai...\nAku benci dia! Dia selalu datang\nuntuk mengganggu kakakku di Musim Panas!\p"
+	.string "Orang itu Kai...\nAku benci! Dia selalu datang\nganggu kakakku musim panas!\p"
 gText_0992_0036::
 	.string "Aku tidak percaya Popuri\nmenyukai pria itu!...\p\fDia tidak tahu betapa \nberbahayanya dia!\p"
 gText_0992_0037::
-	.string "Popuri kembali di\nmusim panas.\p\fItulah mengapa aku selalu menantikan\nmenantikan Musim Panas!\p"
+	.string "Popuri kembali di\nmusim panas.\p\fItu sebabnya aku menantikan\nmenantikan Musim Panas!\p"
 gText_0992_0038::
 	.string "Ibu selalu senang ketika\nPopuri juga kembali.\p\fAku hanya berharap dia\nbisa tinggal lebih lama...\p"
 gText_0992_0039::
-	.string "Popuri nampaknya sangat bahagia.\p\fDia mengirim surat sekali\nseminggu, dan berkunjung \nselama musim panas!\p"
+	.string "Popuri tampak sangat bahagia.\p\fDia mengirim surat sekali\nseminggu, dan berkunjung \nselama musim panas!\p"
 gText_0992_0040::
 	.string "Tapi, dia hanya menulis\ntentang Kai, dan dia datang\nbersamanya di musim panas...\p\fDia tidak peduli padaku\nlagi, sepertinya...\p"
 gText_0992_0041::
-	.string "Aku menyukai semua orang di \ndesa...kecuali Kai.\p\fDia datang ke desa\nsetiap musim panas hanya untuk bersenang-senang\n, dan menyebabkan banyak \p\fmasalah. Suatu hari nanti...\p"
+	.string "Aku menyukai semua orang di \ndesa...kecuali Kai.\p\fDia datang ke desa\nmusim panas untuk bersenang\n, dan menyebabkan banyak \p\fmasalah. Suatu hari nanti...\p"
 gText_0992_0042::
 	.string "Ibu dan Popuri tidak\nmembenci dia seperti aku.\p\fDia punya cara tersendiri\ndengan wanita, kurasa.\p"
 gText_0992_0043::
 	.string "Cuacanya cukup buruk \nhari ini ya?\p"
 gText_0992_0044::
-	.string "Terkadang, Ayam\ntampaknya sangat mudah dirawat\n! Aku ingin tahu apa yang membuat \nmereka dalam suasana hati yang baik?\p"
+	.string "Terkadang, Ayam\ntampaknya sangat mudah dirawat\n! Apa yang membuat \nmereka senang begitu?\p"
 gText_0992_0045::
 	.string "Aneh melihatmu \nsekitar jam segini!\p"
 gText_0992_0046::
@@ -100,7 +100,7 @@ gText_0992_0047::
 gText_0992_0048::
 	.string "Supermarket tutup pada\nSelasa, jadi aku tidak sempat\npergi ke sana. \p\fMengapa hari Selasa \nselalu cerah?\p"
 gText_0992_0049::
-	.string "Selesai dengan semua pekerjaanmu?\p"
+	.string "Sudah selesai semua kerjaanmu?\p"
 gText_0992_0050::
 	.string "Selalu menyenangkan untuk\nminum minum sepulang kerja!\p"
 gText_0992_0051::

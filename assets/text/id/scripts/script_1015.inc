@@ -4,7 +4,7 @@
 gText_1015_0000::
 	.string "Sekarang, kamu adalah wajah\nbaru di sekitar sini...Oh, aku\ntahu. kamu adalah anak baru di\p\npertanian!\p\fNamaku Anna, dan senang\nsenang bertemu denganmu!\p"
 gText_1015_0001::
-	.string "Benar-benar? Ini untukku?\p\fBiasanya hanya keluargaku \n yang memberiku hadiah...Makasih!\p"
+	.string "Benar-benar? Ini untukku?\p\fBiasanya hanya keluargaku \n yang beri aku hadiah...Makasih!\p"
 gText_1015_0002::
 	.string "Terima kasih banyak! Ini\nadalah hadiah ulang tahun\nkejutan yang luar biasa!\p"
 gText_1015_0003::
@@ -12,7 +12,7 @@ gText_1015_0003::
 gText_1015_0004::
 	.string "Terima kasih! Aku suka ini!\p"
 gText_1015_0005::
-	.string "Aku tak suka bilang ini, tapi...\nAku sangat benci ini!\p\f Tetap saja, ini hadiah, jadi\nAku akan mengambilnya...\p"
+	.string "Aku tak suka bilang, tapi...\nAku sangat benci ini!\p\f Tetap saja, ini hadiah, jadi\nAku akan mengambilnya...\p"
 gText_1015_0006::
 	.string "Kotor! Ada apa...?\p"
 gText_1015_0007::
@@ -22,7 +22,7 @@ gText_1015_0008::
 gText_1015_0009::
 	.string "Betapa indahnya! Apakah\nini merek desainer...?\p\fCuma bercanda, aku yakin\nSaibara berhasil, kan?\p\f"
 gText_1015_0010::
-	.string "Terima kasih! Aku baru berpikir\nAku ingin salah satu ini...\p\fTidak seperti suamiku, kamu \ntahu apa yang wanita mau!\p"
+	.string "Terima kasih! Aku baru pikir\nAku ingin salah satu ini...\p\fTidak seperti suamiku, kamu \ntahu apa yang wanita mau!\p"
 gText_1015_0011::
 	.string "Wanginya enak sekali!\nWanita suka sekali menerima\nParfum lho. \p"
 gText_1015_0012::
@@ -58,7 +58,7 @@ gText_1015_0026::
 gText_1015_0027::
 	.string "Hari ini hari belanjaku. \p\fAku suka pergi ke \nSupermarket untuk belanja.\p"
 gText_1015_0028::
-	.string "Pernahkah kamu menonton\nTV Shopping Network?\p\fAku sarankan Pot. Kamu tak bisa\nmemasak apa pun tanpanya!\p"
+	.string "Pernahkah kamu menonton\nTV Shopping Network?\p\fAku sarankan Pot. Kamu tak\nmemasak apa pun tanpanya!\p"
 gText_1015_0029::
 	.string "Jeff juga kerja sangat keras.\p\fPasti sulit, \nmenjalankan toko!\p"
 gText_1015_0030::

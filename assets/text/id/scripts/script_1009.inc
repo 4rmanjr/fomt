@@ -26,11 +26,11 @@ gText_1009_0010::
 gText_1009_0011::
 	.string "Cantik sekali!\nAku tidak percaya ini \nbenar-benar untukku.\p"
 gText_1009_0012::
-	.string "Kamu ingin belajar cara\nmembuat \nKue Coklat yang luar biasa? Jeff\p\nsuka sekali resep ini.\p\fBahannya adalah Tepung,\nMentega, Telur, dan Coklat.\p\fKamu juga membutuhkan Gula \ntentu saja dan Madu adalah opsional\p\fSatu-satunya yang bisa mengimplementasikanmu \nyang dibutuhkan adalah Rolling Pin dan\nOven. \p\fKamu juga bisa bertahan dengan\nhanya Cokelat dan Kue Kering,\njuga. Karen suka minuman keras, tapi\p\nbukan yang manis-manis lho.\p"
+	.string "Kamu ingin belajar cara\nmembuat \nKue Cokelat luar biasa? Jeff\p\nsuka sekali resep ini.\p\fBahannya adalah Tepung,\nMentega, Telur, dan Coklat.\p\fKamu juga membutuhkan Gula \ntentu, Madu opsional\p\fYang kau butuhkan hanya \nRolling Pin dan\nOven. \p\fKamu juga bisa bertahan dengan\nhanya Cokelat dan Kue Kering,\njuga. Karen suka minum, tapi\p\nbukan yang manis-manis lho.\p"
 gText_1009_0013::
-	.string "Ini benar-benar membawa kembali\nkenangan...Jeff memberiku \nhal yang sama, sekali. \p\fAku masih menyimpannya lho.\p"
+	.string "Ini mengingatkanku lagi\nkenangan...Jeff memberiku \nhal yang sama, sekali. \p\fAku masih menyimpannya lho.\p"
 gText_1009_0014::
-	.string "Selamat datang, \xFF!.\p\fBagaimana kehidupan bersama Karen?\p"
+	.string "Selamat datang, \xFF!.\p\fBagaimana hidup dengan Karen?\p"
 gText_1009_0015::
 	.string "Bagaimana \xFF*?\nDia sangat mirip\nibunya...\p\fAku tidak sabar untuk melihat \ndia lagi!\p"
 gText_1009_0016::
@@ -44,15 +44,15 @@ gText_1009_0019::
 gText_1009_0020::
 	.string "Selamat datang!\nMenikmati kehidupan bertani?\p"
 gText_1009_0021::
-	.string "Setiap hari menyenangkan bagiku!\nTidak ada yang lebih baik \ndaripada menikmati pekerjaanmu!\p"
+	.string "Tiap hari seru bagiku!\nTidak ada yang lebih baik \ndaripada kerjaanmu!\p"
 gText_1009_0022::
 	.string "Jeff biarkan seseorang\nmenjalankan tab lagi hari ini!\p"
 gText_1009_0023::
-	.string "Namun, tidak apa-apa.\nAkhir-akhir ini aku bahkan menikmati \nmengumpulkan uang dari orang-orang yang \p\nberutang pada kita!\p"
+	.string "Namun, tidak apa-apa.\nAkhir-akhir ini aku bahkan \nmenagih uang dari mereka yang \p\nberutang pada kita!\p"
 gText_1009_0024::
 	.string "Selamat datang! \nJika kamu butuh sesuatu, \ntanyakan saja!\p"
 gText_1009_0025::
-	.string "Datang lagi kapan saja!\p\fAku selalu menikmati kunjungan kamu!\p"
+	.string "Datang lagi kapan saja!\p\fAku selalu suka kunjunganmu!\p"
 gText_1009_0026::
 	.string "Halo, \xFF!.\nCuaca cerah ya?\p"
 gText_1009_0027::
@@ -64,15 +64,15 @@ gText_1009_0029::
 gText_1009_0030::
 	.string "Halo!\nAku merasa jauh lebih baik\nsaat cuaca cerah seperti ini!\p"
 gText_1009_0031::
-	.string "Apakah kamu sudah meminta Barley\n untuk mengajarimu banyak hal?\p\fDia sangat baik, lho.\nDia banyak mengajariku.\p"
+	.string "Sudahkah kamu minta Barley\n untuk mengajarimu banyak hal?\p\fDia sangat baik, lho.\nDia banyak mengajariku.\p"
 gText_1009_0032::
 	.string "Kesehatan Lillia\nselalu rapuh.\p\fKetika ayah Dokter datang ke\nkota, dia mengatakan kepadanya\ndia tidak bisa berjalan\plebih lama\nlagi.\p"
 gText_1009_0033::
-	.string "Aku adalah sahabatnya saat itu.\nItu membuatku ingin menangis, \ntapi dia tetap menjaga \nsemangatnya entah bagaimana...\p"
+	.string "Aku sahabatnya saat itu.\nItu membuatku ingin menangis, \ntapi dia tetap menjaga \nsemangatnya entah bagaimana...\p"
 gText_1009_0034::
-	.string "Ketika dia kehilangan kemampuan untuk\nberjalan, aku bertekad \nuntuk membantu sebanyak \p\nsemampu aku.\p"
+	.string "Saat dia kehilangan kemampuan\nberjalan, aku bertekad \nuntuk membantu sebanyak \p\nsemampu aku.\p"
 gText_1009_0035::
-	.string "Suami Lillia adalah pria\nbaik, tapi dia bisa menjadi\nterobsesi. \p\fAku ingin tahu di mana dia sekarang...\p"
+	.string "Suami Lillia adalah pria\nbaik, tapi dia bisa menjadi\nterobsesi. \p\fKuharap dia baik di sana...\p"
 gText_1009_0036::
 	.string "Lillia sangat kesepian \ndengan kepergiannya...\p"
 gText_1009_0037::
@@ -82,7 +82,7 @@ gText_1009_0038::
 gText_1009_0039::
 	.string "Stu adalah anak yang baik,\ntapi dia benar-benar membuat\ntangan Ellen tetap penuh!\p"
 gText_1009_0040::
-	.string "Namun, lebih baik memiliki \nanak yang aktif dan penuh rasa ingin tahu\ndaripada anak yang pasif.\p\fAnak-anak harus memiliki rasa ingin tahu!\p"
+	.string "Namun, lebih baik memiliki \nanak yang aktif dan ingin tahu\ndaripada anak yang pasif.\p\fAnak harus punya rasa ingin tahu!\p"
 gText_1009_0041::
 	.string "Tidaa...Kamu tidak bilang....?\p"
 gText_1009_0042::
