@@ -10,7 +10,7 @@ gText_1022_0002::
 gText_1022_0003::
 	.string "Terima kasih banyak. \p"
 gText_1022_0004::
-	.string "Aku tidak pernah benar-benar menyukai \nini...Tapi kurasa aku akan\nmelakukan sesuatu dengannya...\p"
+	.string "Aku tak pernah benar-benar\nsuka ini...Tapi kurasa akan\nkulakukan sesuatu dengannya...\p"
 gText_1022_0005::
 	.string "Apa ini!? Tidak ada\nnilainya sama sekali!\p"
 gText_1022_0006::
@@ -26,13 +26,13 @@ gText_1022_0010::
 gText_1022_0011::
 	.string "Bulu yang bagus. Aku\nyakin aku bisa menjualnya\ndengan harga banyak...\p\fMaksud kamu untuk\nmelamar? Maaf...\p"
 gText_1022_0012::
-	.string "Pernahkah kamu mendengar tentang pertanian\p\f\xFF+ di\nForget-me-not Valley?\p\fAku dengar mereka menghasilkan \nuntung besar! Aku ingin tahu apakah \nmereka melakukan sesuatu \p\nilegal...\p"
+	.string "Dengar soal pertanian\p\f\xFF+ di\nLembah Lupakan-aku-jangan?\p\fKatanya mereka untung\nbesar! Apa mereka melakukan \p\nsesuatu ilegal...\p"
 gText_1022_0013::
-	.string "Aku berharap bisa segera sampai ke\nLembah Lupakan-aku-jangan.\p"
+	.string "Kuharap segera bisa ke\nLembah Lupakan-aku-jangan.\p"
 gText_1022_0014::
 	.string "Lembah Forget-me-not\nsepertinya penuh dengan\npeluang. Aku akan\nsegera pergi ke sana.\p"
 gText_1022_0015::
-	.string "Sepertinya aku akan pergi ke \nLembah Lupakan-aku-jangan lagi.\p"
+	.string "Sepertinya aku akan ke \nLembah Lupakan-aku-jangan lagi.\p"
 gText_1022_0016::
 	.string "Ada apa?\p"
 gText_1022_0017::
@@ -44,5 +44,5 @@ gText_1022_0019::
 gText_1022_0020::
 	.string "Dari semua perjalananku,\nLembah Lupakan-aku-jangan\nmungkin tempat favoritku.\p\fDi sana damai sekali...\p"
 gText_1022_0021::
-	.string "Kamu harus melihat seperti apa \nForget-me-not Valley\ndengan mata kepala kamu sendiri!\p\fAku yakin kamu akan menyukainya.\p"
+	.string "Kamu harus lihat sendiri\nLembah Lupakan-aku-jangan\ndengan matamu!\p\fAku yakin kamu suka.\p"
 @ pad hex: 00

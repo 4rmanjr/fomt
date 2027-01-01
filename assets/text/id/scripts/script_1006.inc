@@ -4,7 +4,7 @@
 gText_1006_0000::
 	.string "Ah, jadi kamu\n\xFF!?\p\fNamaku Ellen.\nSenang berkenalan...\p"
 gText_1006_0001::
-	.string "Kakiku? Kondisinya menjadi\nburuk ketika aku sakit bertahun-tahun\nyang lalu, jadi aku tidak bisa banyak bergerak \p\n.\p"
+	.string "Kakiku? Kondisinya jadi\nburuk sejak sakit bertahun-tahun\nlalu, jadi tak bisa banyak \p\nbergerak.\p"
 gText_1006_0002::
 	.string "Hadiah, untukku?\p\fYa ampun! Sungguh \nkejutan, menerima\nhadiah dari remaja putra\p\npada usia aku! Tee-hee...\p"
 gText_1006_0003::
@@ -20,9 +20,9 @@ gText_1006_0007::
 gText_1006_0008::
 	.string "Sekarang betapa lucunya ini!\p"
 gText_1006_0009::
-	.string "Sungguh hadiah yang mengejutkan!\p"
+	.string "Hadiah yang mengejutkan!\p"
 gText_1006_0010::
-	.string "Hadiah yang luar biasa,\nanak muda!...\p\fBukankah Saibara pernah memberiku\nsesuatu seperti ini...?\p"
+	.string "Hadiah yang luar biasa,\nanak muda!...\p\fBukankah dulu Saibara\nmemberiku ini...?\p"
 gText_1006_0011::
 	.string "Kamu akan memberikan sesuatu\nseperti ini kepada wanita\ntua kecil seperti aku...?\p\fAku merasa muda kembali!...\p"
 gText_1006_0012::
@@ -52,8 +52,8 @@ gText_1006_0023::
 gText_1006_0024::
 	.string "Aku suka Musim Gugur, karena \nselalu ada banyak \nenak dimakan!\p\fAku juga makan banyak lho!\p"
 gText_1006_0025::
-	.string "Kadang-kadang, Dokter\n membawakan aku jamur yang \ndikumpulkannya ketika dia pergi ke\p\nmemetik tanaman obat. \p\fDia manis sekali!\p"
+	.string "Kadang Dokter membawakanku\njamur yang dia kumpulkan\nsaat pergi ke \p\nmemetik tanaman obat. \p\fDia manis sekali!\p"
 gText_1006_0026::
 	.string "Perhatikan bagaimana salju\n menumpuk di luar? \nItu terjadi setiap tahun.\p\fDingin sekali Pak Sun\ntidak bisa mencairkan salju.\p"
 gText_1006_0027::
-	.string "Peternakan adalah tempat yang sepi\ndi musim dingin...\p\fAku belum pernah ke peternakanmu, \ntapi aku yakin Ayam dan\nSapi tidak sabar menunggu \p\nuntuk Musim Semi \p"
+	.string "Peternakan itu sepi\ndi musim dingin...\p\fAku belum pernah ke sana,\ntapi Ayam dan Sapi pasti\ntak sabar menunggu \p\nMusim Semi \p"
