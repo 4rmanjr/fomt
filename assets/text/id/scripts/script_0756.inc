@@ -13,17 +13,17 @@ gText_0756_0004::
 gText_0756_0005::
 	.string "Sungguh...\p"
 gText_0756_0006::
-	.string "Apakah kamu mendengar kabar darinya? \p"
+	.string "Kamu dengar kabar darinya? \p"
 gText_0756_0007::
-	.string "Kami mendengar kabar darinya sekarang dan \nkemudian. Aku berharap dia kembali \nke rumah sehingga kita semua bisa \nduduk dan menyelesaikannya. \nAku tidak tega membiarkannya pergi \nseperti ini.\p"
+	.string "Kami kadang dengar kabarnya.\nKuharap dia pulang agar\nkita bisa duduk bicara.\nAku tak bisa membiarkan\nkeadaan ini \nterus begini.\p"
 gText_0756_0008::
 	.string "Pasti sulit...\p"
 gText_0756_0009::
-	.string "Aku punya ide. Aku akan mencoba \nmeyakinkan Aja untuk datang\nkembali ke rumah.\p\fTerkadang hal-hal ini berhasil\nlebih baik jika bukan \norang tua yang berbicara. \p"
+	.string "Aku punya ide. Aku akan coba\nyakinkan Aja pulang\nkembali. \p\fKadang lebih berhasil\nkalau bukan orang tua\nyang bicara. \p"
 gText_0756_0010::
-	.string "Itu ide yang bagus. \nAku justru khawatir kita akan\nmembuatnya makin menjauh jika kita mencoba\p\nmeyakinkannya sendiri. \p"
+	.string "Ide bagus. \nAku khawatir kita malah\nmembuatnya makin menjauh\p\nkalau mencoba sendiri. \p"
 gText_0756_0011::
-	.string "Terima kasih, Sasha dan Anna. \nAku lega sudah menceritakannya. \p\nTeman memang \npenting ya. \p"
+	.string "Terima kasih, Sasha, Anna. \nAku lega sudah cerita. \p\nTeman itu memang \npenting, ya. \p"
 gText_0756_0012::
 	.string "Sama-sama!\nUntuk itulah kami ada di sini!\p"
 gText_0756_0013::

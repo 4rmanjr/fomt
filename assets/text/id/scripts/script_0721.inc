@@ -11,15 +11,15 @@ gText_0721_0003::
 gText_0721_0004::
 	.string "Tunggu sebentar. \p"
 gText_0721_0005::
-	.string "Kamu terlihat sangat tampan\nakhir-akhir ini, Jeff. Kamu rajin olahraga? \p"
+	.string "Kamu tampan sekali akhir-\nakhir ini, Jeff. Rajin\nolahraga ya? \p"
 gText_0721_0006::
 	.string "Hah? \p"
 gText_0721_0007::
-	.string "Ya, kamu benar-benar terlihat\nseperti kamu dalam kondisi prima!\p"
+	.string "Ya, kamu tampak bugar\nsekali!\p"
 gText_0721_0008::
-	.string "Nah, jika kamu berkata begitu...\p"
+	.string "Yah, kalau begitu...\p"
 gText_0721_0009::
-	.string "Aku sendiri mungkin akan naksir \npadamu! Sekarang, \nberapa harga makanannya...?\p"
+	.string "Aku bisa naksir padamu!\nSekarang, berapa harga\nmakanannya...?\p"
 gText_0721_0010::
 	.string "Umm...Setengah harga untukmu \nhari ini, Manna. \p"
 gText_0721_0011::

@@ -3,7 +3,7 @@
 gText_1146_0000::
 	.string "Festival Ayam \nbesok di Rose Square.\p\fKita lihat saja siapa yang \nAyam terkuat di antara semuanya!\p\fTadinya aku akan mengundangmu, \ntapi sepertinyaa kamu tidak punya\nAyam yang memenuhi syarat. \p"
 gText_1146_0001::
-	.string "Festival Ayam \nbesok di Rose Square.\p\fKita lihat saja siapa yang \nAyam terkuat dari semuanya!\p\fAnak Ayam tidak bisa bersaing. Itu terlalu berbahaya.\p"
+	.string "Festival Ayam besok di\nRose Square.\p\fKita lihat siapa Ayam\nterkuat tahun ini!\p\fAnak ayam tak boleh ikut.\nTerlalu berbahaya.\p"
 gText_1146_0002::
 	.string "Festival Ayam \nbesok di Rose Square.\p\fKita lihat siapakah Ayam \nyang terkuat dari semuanya!\p\fApakah kamu ingin ikut serta? \p"
 gText_1146_0003::
@@ -11,11 +11,11 @@ gText_1146_0003::
 gText_1146_0004::
 	.string "Tidak, aku tidak melakukannya."
 gText_1146_0005::
-	.string "Maukah kamu memilih \nAyam mana yang ingin kamu tandingi?\p"
+	.string "Mau pilih Ayam mana yang\nmau kamu ikutkan?\p"
 gText_1146_0006::
 	.string "Festival Ayam \nbesok di Rose Square.\p\fKita lihat saja siapa yang \nAyam terkuat dari semuanya!\p\fAku akan mengundangmu, \ntapi sepertinya tidak ada \nAyammu yang memenuhi syarat. \p"
 gText_1146_0007::
-	.string "Namun, menyenangkan untuk mendukung \nAyam lainnya, jadi kamu \nharus turun! \p"
+	.string "Tapi seru juga mendukung\nAyam lain, jadi datanglah! \p"
 gText_1146_0008::
-	.string "Kalau begitu, aku akan membawa \n\xFF% sekarang.\nAcaranya dimulai jam 10 pagi. \p"
+	.string "Kalau begitu, kubawa\n\xFF% sekarang.\nMulai jam 10 pagi. \p"
 @ pad hex: 000000
