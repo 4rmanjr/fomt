@@ -6,11 +6,11 @@ gText_1236_0000::
 gText_1236_0001::
 	.string "Hai, \xFF!. \nApakah kamu membawa sesuatu \nuntuk campurannya? \p"
 gText_1236_0002::
-	.string "aku melakukannya."
+	.string "Aku melakukannya."
 gText_1236_0003::
-	.string "aku tidak melakukannya."
+	.string "Aku tidak melakukannya."
 gText_1236_0004::
 	.string "Ini yang kamu bawa?\nAyo kita masukkan dan \nmakan!\p"
 gText_1236_0005::
-	.string "Apakah itu semacam lelucon?\nKami tidak bisa memasukkannya ke dalam! \p"
+	.string "Apakah itu semacam lelucon?\nKita tidak bisa memasukkannya! \p"
 @ pad hex: 000000
