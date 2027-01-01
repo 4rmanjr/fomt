@@ -16,7 +16,7 @@ gText_0403_0005::
 gText_0403_0006::
 	.string "☆Festival Sapi\nHari ke-20 Musim Panas, 10.00\nDi Rose Square\p\fBawakan Sapi Terbaikmu!\n           Wali Kota\n\p"
 gText_0403_0007::
-	.string "☆Festival Kembang Api\nHari ke-24 Musim Panas, 18.00\nPantai Mineral\p\fAyo rayakan akhir\nMusim Panas!           Wali Kota\n\p"
+	.string "☆Festival Kembang Api\nHari ke-24 Musim Panas, 18.00\nPantai Mineral\p\fAyo rayakan akhir\nMusim Panas!      Wali Kota\n\p"
 gText_0403_0008::
 	.string "☆Festival Musik\nHari ke-3 Musim Gugur, 18.00\nDi Gereja\p\fAyo rayakan Ekuinoks\nMusim Gugur!       Wali Kota\n\p"
 gText_0403_0009::
