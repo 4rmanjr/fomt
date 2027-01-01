@@ -45,4 +45,4 @@ gText_0737_0020::
 	.string "Kerja keras, jangan lebay!\p\fKalau wajahmu membiru, \nberarti kamu akan\nkolaps. \p\fKalau begitu, kamu akan \ndibawa ke Klinik, dan \ntak bisa aktivitas\p\nsementara waktu!\p"
 gText_0737_0021::
 	.string "Sampai jumpa. Dan ingat:\njam 5 sore tiap hari!\p"
-@ pad hex: 00
+@ pad hex: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
