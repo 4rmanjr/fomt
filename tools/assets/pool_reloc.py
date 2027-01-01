@@ -61,8 +61,8 @@ def relocation_map(charmap):
         new = string_addresses(read_blobs(idp), charmap)
         if len(old) != len(new):
             raise SystemExit(f"{en.name}: jumlah string berbeda {len(old)} != {len(new)}")
-        for (oa, ot), (na, nt) in zip(old, new):
-            if ot != nt and oa != na:
+        for (oa, _ot), (na, _nt) in zip(old, new):
+            if oa != na:
                 mapping[oa] = na
     return mapping
 
