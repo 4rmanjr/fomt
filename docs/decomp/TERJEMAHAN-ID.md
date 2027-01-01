@@ -60,7 +60,8 @@ Aturan umum: [`docs/ops/BATCH-QA.md`](../ops/BATCH-QA.md). Batch default 30–50
 string; setiap batch wajib lolos cek mekanis + review gaya sebelum lanjut.
 
 - [x] Batch 1: `pool_new_game`, `pool_080f0348`, dan `pool_080f9eb8` indeks 0–199
-- [ ] Batch berikutnya: `pool_080f9eb8` indeks 200–249
+- [x] Batch 2: `pool_080f9eb8` indeks 200–249
+- [ ] Batch berikutnya: `pool_080f9eb8` indeks 250–299
 
 ## Status
 

@@ -1440,8 +1440,7 @@ gUnk_080FB9C4::
 @ hex: 44200000
 @ blob gUnk_080FB9C8 off=0xFB9C8 size=20
 gUnk_080FB9C8::
-	.string "Ayam ini OK?"
-	.string ""
+	.string "Ayam ini oke?"
 	.string ""
 	.string ""
 	.string ""
@@ -1457,14 +1456,12 @@ gUnk_080FB9E0::
 	.string "Tak"
 @ blob gUnk_080FB9E4 off=0xFB9E4 size=16
 gUnk_080FB9E4::
-	.string "Sapi ini OK?"
-	.string ""
+	.string "Sapi ini oke?"
 	.string ""
 	.string ""
 @ blob gUnk_080FB9F4 off=0xFB9F4 size=20
 gUnk_080FB9F4::
-	.string "Domba ini OK?"
-	.string ""
+	.string "Domba ini oke?"
 	.string ""
 	.string ""
 	.string ""
@@ -1630,20 +1627,25 @@ gUnk_080FBC9C::
 	.string ""
 @ blob gUnk_080FBCB8 off=0xFBCB8 size=40
 gUnk_080FBCB8::
-	.string "Baiklah. Pikirkan\nlain kali.\p"
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
+	.string "Baiklah. Pikirkan\nlagi lain kali.\p"
 	.string ""
 	.string ""
 	.string ""
 	.string ""
 @ blob gUnk_080FBCE0 off=0xFBCE0 size=56
 gUnk_080FBCE0::
-	.string "Baiklah. Pikirkan untuk\nikut lain kali.\p"
+	.string "Baiklah. Coba ikut\nlain kali.\p"
 	.string "RAM habis"
+	.string ""
+	.string ""
+	.string ""
+	.string ""
+	.string ""
+	.string ""
+	.string ""
+	.string ""
+	.string ""
+	.string ""
 	.string ""
 	.string ""
 	.string ""
@@ -1700,10 +1702,7 @@ gUnk_080FBE67::
 	.string ""
 @ blob gUnk_080FBE7C off=0xFBE7C size=16
 gUnk_080FBE7C::
-	.string "Jumlah Kirim"
-	.string ""
-	.string ""
-	.string ""
+	.string "Jumlah Terkirim"
 @ blob gUnk_080FBE8C off=0xFBE8C size=4
 gUnk_080FBE8C::
 @ hex: 20200000
