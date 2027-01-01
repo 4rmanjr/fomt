@@ -19,7 +19,7 @@ gText_0343_0007::
 gText_0343_0008::
 	.string "\xFF), \nselamat malam.\p"
 gText_0343_0009::
-	.string "Aku tidak sabar menunggu sampai pagi!\nTidur sangat membosankan...!\p"
+	.string "Aku tak sabar menunggu pagi!\nTidur sangat membosankan...!\p"
 gText_0343_0010::
 	.string "............................\p"
 gText_0343_0011::
@@ -41,7 +41,7 @@ gText_0343_0018::
 gText_0343_0019::
 	.string "Hah...\nAku merasa sangat tertekan.\p"
 gText_0343_0020::
-	.string "Baik! Lakukan apapun yang kamu mau!\p"
+	.string "Baik! Terserah kamu!\p"
 gText_0343_0021::
 	.string "(Menguap)...\nAku sangat lelah hari ini...\p"
 gText_0343_0022::
@@ -55,7 +55,7 @@ gText_0343_0025::
 gText_0343_0026::
 	.string "......\p"
 gText_0343_0027::
-	.string "Wah, hari-hari pasti akan berlalu\ncepat ketika kamu bekerja\nkeras dan menikmatinya! Malam!\p"
+	.string "Wah, hari cepat sekali\nberlalu kalau kerja keras\ndan menikmatinya! Malam!\p"
 gText_0343_0028::
 	.string "Tidakkah kamu merasa sedikit\ndingin padaku akhir-akhir ini?\p"
 gText_0343_0029::

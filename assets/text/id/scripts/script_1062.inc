@@ -9,7 +9,7 @@ gText_1062_0002::
 gText_1062_0003::
 	.string "Tekan Tombol A tutup \nke Domba kamu untuk berbicara \nkepada mereka. \p"
 gText_1062_0004::
-	.string "Kamu terlihat baik hari ini, Domba. \p"
+	.string "Domba tampak sehat hari ini.\p"
 gText_1062_0005::
 	.string "Kalau pakai Kuas, kamu\njuga bisa menyikatnya. \p"
 gText_1062_0006::
@@ -17,7 +17,7 @@ gText_1062_0006::
 gText_1062_0007::
 	.string "Jika kamu menggunakan\nClippers, kamu dapat mencukur\nWol dari Domba dewasa.\p"
 gText_1062_0008::
-	.string "Kamu bisa menjual Wool dari \npertanian kamu dengan menekan Tombol \nA di depan \nKotak pengiriman.  \p"
+	.string "Kamu bisa jual Wool dari\npeternakanmu dengan menekan\nTombol A di depan \nKotak Pengiriman.  \p"
 gText_1062_0009::
 	.string "Jika Domba kamu sakit,\nKamu dapat menyembuhkannya\ndengan Pengobatan Hewan.\p\fIni dapat dibeli di\nPeternakan Unggas\natau Yodel Farm.\p"
 gText_1062_0010::
@@ -41,5 +41,5 @@ gText_1062_0018::
 gText_1062_0019::
 	.string "Kamu bisa mendorong Dombamu ke\narah tertentu dengan\nberdiri di belakangnya dan\p\nbergerak. \p"
 gText_1062_0020::
-	.string "Beberapa jam setelah \ndibiarkan merumput, Domba\nakan memakan Rumput dewasa. \p\fDorong mereka menuju Gudang \nuntuk memasukkannya ke dalam lagi. \p"
+	.string "Beberapa jam setelah\ndibiarkan merumput, Domba\nakan makan Rumput dewasa. \p\fDorong mereka ke Kandang \nuntuk memasukkannya lagi. \p"
 @ pad hex: 000000

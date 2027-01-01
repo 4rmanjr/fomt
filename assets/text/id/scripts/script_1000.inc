@@ -58,7 +58,7 @@ gText_1000_0026::
 gText_1000_0027::
 	.string "Selamat datang...budum.\p"
 gText_1000_0028::
-	.string "Apakah kamu berjanji untuk selalu\nbersikap baik padaku, kawan?\p"
+	.string "Janji selalu baik padaku,\nkawan?\p"
 gText_1000_0029::
 	.string "Aku bersedia melakukan \n bantuan untukmu, budum.\p"
 gText_1000_0030::
@@ -70,7 +70,7 @@ gText_1000_0032::
 gText_1000_0033::
 	.string "Kamu baik sekali, \xFF!.\p"
 gText_1000_0034::
-	.string "Apakah kamu menginginkan sesuatu?\p"
+	.string "Kamu mau sesuatu?\p"
 gText_1000_0035::
 	.string "Bisakah kamu membantu aku?"
 gText_1000_0036::
@@ -142,7 +142,7 @@ gText_1000_0068::
 gText_1000_0069::
 	.string "Apa? Kamu tidak ingin\nbermain, kawan? \nSayang sekali...\p"
 gText_1000_0070::
-	.string "Aku sudah selesai hari ini, kawan!\p"
+	.string "Aku selesai hari ini, kawan!\p"
 gText_1000_0071::
 	.string "Aku belum terlalu\nbaik dalam hal itu, kawan...\p"
 gText_1000_0072::

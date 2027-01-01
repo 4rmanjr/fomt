@@ -30,7 +30,7 @@ gText_1029_0012::
 gText_1029_0013::
 	.string "Cantik sekali!\nApa itu?\p"
 gText_1029_0014::
-	.string "Beberapa hari yang lalu, aku \nberbicara dengan ibu aku di\ntelepon! Senang rasanya mendengar \p\nsuaranya, tapi kuharap dia \nbisa segera pulang...\p"
+	.string "Beberapa hari lalu aku\nbicara dengan Ibu lewat\ntelepon! Senang dengar \p\nsuaranya, tapi kuharap dia\nsegera pulang...\p"
 gText_1029_0015::
 	.string "Hai!\p"
 gText_1029_0016::
@@ -38,11 +38,11 @@ gText_1029_0016::
 gText_1029_0017::
 	.string "Kakek selalu diam\nsaat aku membicarakan ibu...\p"
 gText_1029_0018::
-	.string "Aku merasa ingin menangis setiap kali\nGrampa terlihat marah atau sedih.\p\fTapi dia selalu menyemangatiku \nup!\p"
+	.string "Aku ingin menangis tiap kali\nKakek marah atau sedih.\p\fTapi dia selalu menghiburkku!\p"
 gText_1029_0019::
 	.string "Aku benci cuaca buruk\nkarena hal ini membuatku\ntidak bisa bermain di luar!\p"
 gText_1029_0020::
-	.string "Suatu kali aku masuk angin ketika \nAku bermain di luar saat \nhujan, jadi sekarang kakekku\p\nselalu menyuruhku tetap\ndi dalam saat hujan. Aduh!\p"
+	.string "Dulu aku masuk angin karena\nbermain di luar saat hujan,\njadi sekarang Kakek \p\nselalu menyuruhku di dalam\nsaat hujan. Aduh!\p"
 gText_1029_0021::
 	.string "Aku harap besok cerah!\p"
 gText_1029_0022::
