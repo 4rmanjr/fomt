@@ -1,4 +1,4 @@
 @ rom: (script 162) size 0x4C sha256:925e911bd9e2591d3a5f2e1a2202afe943f041abccd769e0e5e828f5d16653e8
 @ CODE hex: 14000000211f000000230021230000002120000000200000
 gText_0162_0000::
-	.string "Kotak Pengiriman\p"
+	.string "Kotak Pengiriman→\p"

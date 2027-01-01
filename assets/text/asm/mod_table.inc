@@ -104,7 +104,7 @@
 		.word gScriptReloc0101
 		.word gScriptReloc0102
 		.word gScriptReloc0103
-		.word gScriptReloc0104
+		.word gScript0104
 		.word gScript0105
 		.word gScriptReloc0106
 		.word gScriptReloc0107
@@ -122,7 +122,7 @@
 		.word gScriptReloc0119
 		.word gScript0120
 		.word gScriptReloc0121
-		.word gScript0122
+		.word gScriptReloc0122
 		.word gScriptReloc0123
 		.word gScript0124
 		.word gScriptReloc0125
@@ -133,7 +133,7 @@
 		.word gScriptReloc0130
 		.word gScriptReloc0131
 		.word gScriptReloc0132
-		.word gScript0133
+		.word gScriptReloc0133
 		.word gScript0134
 		.word gScriptReloc0135
 		.word gScript0136
@@ -141,7 +141,7 @@
 		.word gScript0138
 		.word gScriptReloc0139
 		.word gScript0140
-		.word gScript0141
+		.word gScriptReloc0141
 		.word gScript0142
 		.word gScriptReloc0143
 		.word gScriptReloc0144
@@ -161,7 +161,7 @@
 		.word gScriptReloc0158
 		.word gScriptReloc0159
 		.word gScriptReloc0160
-		.word gScriptReloc0161
+		.word gScript0161
 		.word gScriptReloc0162
 		.word gScriptReloc0163
 		.word gScriptReloc0164
