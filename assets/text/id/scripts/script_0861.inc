@@ -30,11 +30,11 @@ gText_0861_0012::
 gText_0861_0013::
 	.string "ulang tahunku"
 gText_0861_0014::
-	.string "\xFF* ulang tahun"
+	.string "ulang tahun \xFF*"
 gText_0861_0015::
 	.string "Kamu sekarang sudah menjadi pria dewasa.\nMeskipun begitu, kamu masih terlihat \nlebih seperti bayi bagiku...\p"
 gText_0861_0016::
-	.string "\xFF* ulang tahun? \nHmm...\nSampai jumpa.\p"
+	.string "ulang tahun \xFF*? \nHmm...\nSampai jumpa.\p"
 gText_0861_0017::
 	.string "Cepat selesaikan pekerjaan. \p"
 @ pad hex: 0000

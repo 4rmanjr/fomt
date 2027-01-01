@@ -3,5 +3,5 @@
 gText_1270_0000::
 	.string "Aku suka Domba. Mereka\nmakhluk yang begitu lembut. \p"
 gText_1270_0001::
-	.string "Domba kamu juga akan \nbersaing? \nSaya harap kamu menang!\p"
+	.string "Domba kamu juga akan \nbersaing? \nKuharap kamu menang!\p"
 @ pad hex: 00

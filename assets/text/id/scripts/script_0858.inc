@@ -28,10 +28,10 @@ gText_0858_0011::
 gText_0858_0012::
 	.string "Aku sangat bersenang-senang hari ini!\nAku akan tidur nyenyak...\p"
 gText_0858_0013::
-	.string "\xFF* ulang tahun"
+	.string "ulang tahun \xFF*"
 gText_0858_0014::
 	.string "Berapa umur aku...?\nSaya lupa!\p"
 gText_0858_0015::
-	.string "\xFF* ulang tahun? \nHmm...\nSampai jumpa.\p"
+	.string "ulang tahun \xFF*? \nHmm...\nSampai jumpa.\p"
 gText_0858_0016::
 	.string "Cepat selesaikan pekerjaan. \p"

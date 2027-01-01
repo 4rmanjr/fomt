@@ -296,7 +296,7 @@ gText_1011_0145::
 gText_1011_0146::
 	.string "Harvest Goddess Spring\nsangat baik untuk\nkesehatanmu lho. \p\fDan air terjunnya \nluar biasa!\p"
 gText_1011_0147::
-	.string "Suatu hari nanti, \npelanggan lain yang harus diurus!\nSaya harap kita sibuk...\p"
+	.string "Suatu hari nanti, \npelanggan lain yang harus diurus!\nKuharap kita sibuk...\p"
 gText_1011_0148::
 	.string "Ahh...Aku pasti suka berada di sini\ndi sini!...\p"
 gText_1011_0149::

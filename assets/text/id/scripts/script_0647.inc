@@ -28,7 +28,7 @@ gText_0647_0011::
 gText_0647_0012::
 	.string "Yah, mungkin aku seharusnya tidak\nmengharapkanmu mengingat ulang tahunku\n, tapi setidaknya \p\ningatlah hari ulang tahunmu SENDIRI!\p"
 gText_0647_0013::
-	.string "\xFF* ulang tahun"
+	.string "ulang tahun \xFF*"
 gText_0647_0014::
 	.string "Sekarang kamu setahun lebih tua dan\nseorang ayah juga, jadi inilah waktunya\nuntuk berhenti bermain-main!\p"
 gText_0647_0015::

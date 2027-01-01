@@ -3,4 +3,4 @@
 gText_1250_0000::
 	.string "Ini hari yang sempurna \nuntuk pacuan kuda!\p"
 gText_1250_0001::
-	.string "Apakah kamu sedang balapan? \nSaya harap kamu menang! \p"
+	.string "Apakah kamu sedang balapan? \nKuharap kamu menang! \p"

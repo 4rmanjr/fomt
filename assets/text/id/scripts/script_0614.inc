@@ -10,17 +10,17 @@ gText_0614_0002::
 gText_0614_0003::
 	.string "Hari ini adalah hari yang spesial!\nKamu pasti tahu alasannya kan...?\p"
 gText_0614_0004::
-	.string "ulang tahunku."
+	.string "Ulang tahunku."
 gText_0614_0005::
-	.string "ulang tahunmu."
+	.string "Ulang tahunmu."
 gText_0614_0006::
-	.string "\xFF* ulang tahun."
+	.string "ulang tahun \xFF*."
 gText_0614_0007::
 	.string "Bagaimana kamu bisa melupakan \nulang tahun putramu sendiri!?\p\fAku tidak percaya padamu!\p"
 gText_0614_0008::
 	.string "Sebaiknya aku minta maaf \nnanti...\p"
 gText_0614_0009::
-	.string "Apakah kamu yakin kamu tidak\nbekerja terlalu keras?\p\fSaya harap kamu tidak menderita\ngangguan mental...\p\fTentu saja ini hari ulang tahun \xFF* \n!\p"
+	.string "Apakah kamu yakin kamu tidak\nbekerja terlalu keras?\p\fKuharap kamu tidak menderita\ngangguan mental...\p\fTentu saja ini hari ulang tahun \xFF* \n!\p"
 gText_0614_0010::
 	.string "Tentu saja kamu akan\nmengingat ulang tahun \xFF*\n!\p"
 gText_0614_0011::

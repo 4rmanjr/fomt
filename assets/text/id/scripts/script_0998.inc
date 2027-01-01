@@ -26,7 +26,7 @@ gText_0998_0010::
 gText_0998_0011::
 	.string "Ibuku selalu\nmemakai Parfum ini...\p\fAyahku akan membawanya \nkembali dari kota...\p"
 gText_0998_0012::
-	.string "Terima kasih banyak!\p\fSebagai ucapan terima kasih, aku akan mengajarimu\nresep bagus untuk campuran \njus buah dan sayuran.\p\fAku tidak punya apa-apa untuk \nmenulisnya, tapi \ningat saja ya?\p\fBahan-bahannya yang kamu butuhkan\nadalah Stroberi, Nanas,\nAnggur, Wortel, Mentimun,\p\fKubis, dan Apel. Jika kamu\nlupa salah satu dari ini, \nresep tidak akan berfungsi.\p\fAnda memerlukan Mixer, dan \nPisau jika ada.\p\fJika kamu menambahkan Gula dan Garam,\nrasanya juga akan lebih enak. \p\fAnda dapat menambahkan \nbuah atau sayuran lain yang kamu\ninginkan.\p\fSaya harap kamu menyukainya!\p"
+	.string "Terima kasih banyak!\p\fSebagai ucapan terima kasih, aku akan mengajarimu\nresep bagus untuk campuran \njus buah dan sayuran.\p\fAku tidak punya apa-apa untuk \nmenulisnya, tapi \ningat saja ya?\p\fBahan-bahannya yang kamu butuhkan\nadalah Stroberi, Nanas,\nAnggur, Wortel, Mentimun,\p\fKubis, dan Apel. Jika kamu\nlupa salah satu dari ini, \nresep tidak akan berfungsi.\p\fAnda memerlukan Mixer, dan \nPisau jika ada.\p\fJika kamu menambahkan Gula dan Garam,\nrasanya juga akan lebih enak. \p\fAnda dapat menambahkan \nbuah atau sayuran lain yang kamu\ninginkan.\p\fKuharap kamu menyukainya!\p"
 gText_0998_0013::
 	.string "Bulu Biru...\nAda yang aku kenal...?\p"
 gText_0998_0014::
@@ -40,7 +40,7 @@ gText_0998_0017::
 gText_0998_0018::
 	.string "Datanglah kapan pun kamu\n merasa tidak enak badan. \p\fTentu saja, biayanya \nsedikit, tapi \nsepadan!\p"
 gText_0998_0019::
-	.string "Hai, \xFF!.\nSaya harap kamu baik-baik saja?\p"
+	.string "Hai, \xFF!.\nKuharap kamu baik-baik saja?\p"
 gText_0998_0020::
 	.string "Aku tidak bisa berbuat apa-apa\ndi sini tanpa \nElli, lho.\p"
 gText_0998_0021::

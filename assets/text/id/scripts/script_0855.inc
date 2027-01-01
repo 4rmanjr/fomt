@@ -14,7 +14,7 @@ gText_0855_0004::
 gText_0855_0005::
 	.string "ulang tahunmu"
 gText_0855_0006::
-	.string "\xFF* ulang tahun"
+	.string "ulang tahun \xFF*"
 gText_0855_0007::
 	.string "ulang tahunmu? \nHmm...\nSampai jumpa.\p"
 gText_0855_0008::

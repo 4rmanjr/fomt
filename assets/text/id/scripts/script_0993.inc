@@ -220,7 +220,7 @@ gText_0993_0107::
 gText_0993_0108::
 	.string "Aku mencoba membuat Kai \ntinggal bersama kami di rumah,\ntapi dia bersikeras untuk tinggal\p\ndi penginapan!\p\fAku penasaran kenapa...?\p"
 gText_0993_0109::
-	.string "Hai, \xFF!.\nSaya harap aku bisa datang ke sini\nlebih dari sekadar \p\nMusim panas, kadang-kadang!\p"
+	.string "Hai, \xFF!.\nKuharap aku bisa datang ke sini\nlebih dari sekadar \p\nMusim panas, kadang-kadang!\p"
 gText_0993_0110::
 	.string "Aku selalu berharap ayahku\nkembali kali ini ketika aku \nkembali, tapi dia \p\ntidak pernah...\p"
 gText_0993_0111::

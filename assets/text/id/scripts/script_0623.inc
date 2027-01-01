@@ -14,13 +14,13 @@ gText_0623_0004::
 gText_0623_0005::
 	.string "Ini hari ulang tahunmu."
 gText_0623_0006::
-	.string "\xFF* ulang tahun."
+	.string "ulang tahun \xFF*."
 gText_0623_0007::
 	.string "Sangat lucu. Terkadang aku \nberpikir kamu benar-benar seperti karakter \n dalam novel.\p\fTentu saja ini ulang tahun \xFF*\n.\p"
 gText_0623_0008::
 	.string "Sebaiknya aku minta maaf \nnanti...\p"
 gText_0623_0009::
-	.string "Apa yang kamu bicarakan!?\nAku tidak percaya kamu \nlupa ini\p\n\xFF* ulang tahun!\p"
+	.string "Apa yang kamu bicarakan!?\nAku tidak percaya kamu \nlupa ini\p\nulang tahun \xFF*!\p"
 gText_0623_0010::
 	.string "Kamu adalah ayah yang baik,\n\xFF). \p\fTerima kasih telah mengingat ulang tahun \n\xFF*.\p"
 gText_0623_0011::

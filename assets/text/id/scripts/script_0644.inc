@@ -28,7 +28,7 @@ gText_0644_0011::
 gText_0644_0012::
 	.string "Ulang tahunku!?...\nBersiaplah! Ini \nulang tahun ANDA!\p"
 gText_0644_0013::
-	.string "\xFF* ulang tahun"
+	.string "ulang tahun \xFF*"
 gText_0644_0014::
 	.string "Berhenti membodohiku!\nAku tahu kamu tahu ini hari ulang tahunmu\nsendiri!\p"
 gText_0644_0015::

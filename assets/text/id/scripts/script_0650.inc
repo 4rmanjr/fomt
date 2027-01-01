@@ -28,7 +28,7 @@ gText_0650_0011::
 gText_0650_0012::
 	.string "Ha ha ha! Aku tidak \npercaya kamu mengacaukan \nulang tahun kami! Kamu sungguh \p\nimut, \xFF).\p"
 gText_0650_0013::
-	.string "\xFF* ulang tahun"
+	.string "ulang tahun \xFF*"
 gText_0650_0014::
 	.string "Itu benar! Ayo \nmenghabiskan malam \n merayakan!\p"
 gText_0650_0015::

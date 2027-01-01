@@ -28,7 +28,7 @@ gText_0653_0011::
 gText_0653_0012::
 	.string "Aku tidak percaya kamu salah mengartikan\nulang tahunmu dan ulang tahunku!\nTerkadang aku bertanya-tanya apa \p\n yang ada di kepalamu, \n\xFF).\p"
 gText_0653_0013::
-	.string "\xFF* ulang tahun"
+	.string "ulang tahun \xFF*"
 gText_0653_0014::
 	.string "Apakah kamu lupa\nulang tahunmu sendiri, serta \n\xFF*? \p\nSebaiknya jangan lupa\ntahun depan, atau aku akan\n marah, \xFF)! \p"
 gText_0653_0015::

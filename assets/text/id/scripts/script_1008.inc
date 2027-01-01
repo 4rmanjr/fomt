@@ -60,7 +60,7 @@ gText_1008_0027::
 gText_1008_0028::
 	.string "Wah, terima kasih!\nBolehkah aku memakainya di\nFestival mendatang?\p\fBaunya harum sekali!\p"
 gText_1008_0029::
-	.string "Luar biasa sekali!\nSaya harap Rick tidak marah\nsaat aku bilang padanya aku dapat ini!\p"
+	.string "Luar biasa sekali!\nKuharap Rick tidak marah\nsaat aku bilang padanya aku dapat ini!\p"
 gText_1008_0030::
 	.string "Kelihatannya mahal sekali!\nBolehkah aku menerima ini?\p\fYay! Aku tidak sabar untuk\nmemamerkannya!\p"
 gText_1008_0031::

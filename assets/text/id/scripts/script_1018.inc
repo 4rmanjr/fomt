@@ -122,7 +122,7 @@ gText_1018_0058::
 gText_1018_0059::
 	.string "Selamat pagi!\p\f\xFF* ingin\nbicara denganmu, lihat!\p"
 gText_1018_0060::
-	.string "Bagaimana jika dia menjadi lancang\nseperti Stu dulu...?\p\fSaya harap aku membesarkannya dengan benar...\p"
+	.string "Bagaimana jika dia menjadi lancang\nseperti Stu dulu...?\p\fKuharap aku membesarkannya dengan benar...\p"
 gText_1018_0061::
 	.string "Maaf, tapi aku terlalu lelah\nuntuk bicara sekarang...\p"
 gText_1018_0062::

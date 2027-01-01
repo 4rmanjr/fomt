@@ -10,11 +10,11 @@ gText_0620_0002::
 gText_0620_0003::
 	.string "Kue ini kelihatannya enak bukan?\nKamu tahu kenapa aku memanggangnya, \nkan?\p"
 gText_0620_0004::
-	.string "ulang tahunku."
+	.string "Ulang tahunku."
 gText_0620_0005::
-	.string "ulang tahunmu."
+	.string "Ulang tahunmu."
 gText_0620_0006::
-	.string "\xFF* ulang tahun."
+	.string "ulang tahun \xFF*."
 gText_0620_0007::
 	.string "Aku tidak percaya kamu akan\nbingung dengan ulang tahunmu sendiri \ndengan ulang tahun putramu!\p\fKamu benar-benar lucu, \n\xFF).\p"
 gText_0620_0008::

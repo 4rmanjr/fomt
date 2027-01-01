@@ -96,7 +96,7 @@ gText_1024_0045::
 gText_1024_0046::
 	.string "Cliff telah meninggalkan kota ini, \ntapi takdirnya terletak di\nbahunya sendiri...\p"
 gText_1024_0047::
-	.string "Aku yakin sebagian alasan \ndia pergi adalah karena dia tidak\nmempunyai cukup uang.\p\fSaya harap aku bisa membantu \ndia lebih banyak lagi... \p"
+	.string "Aku yakin sebagian alasan \ndia pergi adalah karena dia tidak\nmempunyai cukup uang.\p\fKuharap aku bisa membantu \ndia lebih banyak lagi... \p"
 gText_1024_0048::
 	.string "Cliff melakukan banyak hal \nlebih baik sejak mendapatkan\npekerjaan di kilang anggur.\p\fSemuanya berkat kamu.\p"
 gText_1024_0049::

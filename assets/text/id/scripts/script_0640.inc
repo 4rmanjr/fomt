@@ -26,7 +26,7 @@ gText_0640_0010::
 gText_0640_0011::
 	.string "Bagaimana kamu bisa mengacaukan ulang tahunku\n dengan hari ulang tahunmu?!\nKamu luar biasa!\p"
 gText_0640_0012::
-	.string "\xFF* ulang tahun"
+	.string "ulang tahun \xFF*"
 gText_0640_0013::
 	.string "Mari kita selalu bersama,\nOK? Tidak peduli berapa umur kita \ndapatkan...\p"
 gText_0640_0014::

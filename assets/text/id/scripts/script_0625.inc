@@ -28,7 +28,7 @@ gText_0625_0011::
 gText_0625_0012::
 	.string "Aku sangat bersenang-senang hari ini!\nAku akan tidur nyenyak...\p"
 gText_0625_0013::
-	.string "\xFF* ulang tahun"
+	.string "ulang tahun \xFF*"
 gText_0625_0014::
 	.string "Ayah macam apa \nkamu!? \p\fBagaimana kamu bisa melupakan ulang tahun\n\xFF*\ndan ulang tahunku!?\p"
 gText_0625_0015::
