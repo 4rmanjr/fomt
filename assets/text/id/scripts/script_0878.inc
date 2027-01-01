@@ -7,7 +7,7 @@ gText_0878_0001::
 gText_0878_0002::
 	.string "Jadi maksudmu berkat \nPopuri kamu \nmenikah? \p"
 gText_0878_0003::
-	.string "(Ha!?) Apa?! Popuri!\nBagaimanapun, pernikahan kita\nhari ini, jadi sampai jumpa di sana!\p"
+	.string "(Ha!?) Apa?! Popuri!\nBagaimanapun, pernikahan kami\nhari ini, jadi sampai jumpa di sana!\p"
 gText_0878_0004::
 	.string "Kamu sekarang dapat mencium pengantin wanita. \p"
 gText_0878_0005::

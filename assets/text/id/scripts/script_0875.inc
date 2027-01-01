@@ -3,13 +3,13 @@
 gText_0875_0000::
 	.string "Kamu bodoh sekali!...\p"
 gText_0875_0001::
-	.string "Nggak usah digosok \nin lho. \p"
+	.string "Tak perlu diungkit lagi, lho. \p"
 gText_0875_0002::
 	.string "Terluka saat\nmelindungiku dari \nanjing liar itu...Bodoh!\p"
 gText_0875_0003::
 	.string "Aku senang lukanya\ntidak lebih parah!\p"
 gText_0875_0004::
-	.string "Bodoh!\nSatu gigitan tetap satu gigitan! \p\fJangan biarkan dirimu sendiri\ntersakiti demi aku, titik!\p"
+	.string "Bodoh!\nGigitan ya gigitan! \p\fJangan biarkan dirimu sendiri\ntersakiti demi aku, titik!\p"
 gText_0875_0005::
 	.string "Karen...\p"
 gText_0875_0006::
