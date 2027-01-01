@@ -4,25 +4,25 @@
 gText_0316_0000::
 	.string "Tidak ada buku di sini.\n\p"
 gText_0316_0001::
-	.string "Sebelumnya halaman"
+	.string "Halaman sebelumnya"
 gText_0316_0002::
-	.string "Begitu"
+	.string "Tak"
 gText_0316_0003::
 	.string "Manna"
 gText_0316_0004::
 	.string "Halaman berikutnya"
 gText_0316_0005::
-	.string "Cahaya"
+	.string "Lumin"
 gText_0316_0006::
 	.string "Sebastian"
 gText_0316_0007::
 	.string "Wally"
 gText_0316_0008::
-	.string "Kris"
+	.string "Chris"
 gText_0316_0009::
 	.string "Hugh"
 gText_0316_0010::
-	.string "Hibah"
+	.string "Grant"
 gText_0316_0011::
 	.string "Sam"
 gText_0316_0012::
@@ -32,7 +32,7 @@ gText_0316_0013::
 gText_0316_0014::
 	.string "Nina"
 gText_0316_0015::
-	.string "Daril"
+	.string "Daryl"
 gText_0316_0016::
 	.string "Gustafa"
 gText_0316_0017::
@@ -46,19 +46,19 @@ gText_0316_0020::
 gText_0316_0021::
 	.string "Tim"
 gText_0316_0022::
-	.string "rubi"
+	.string "Ruby"
 gText_0316_0023::
 	.string "Nancy"
 gText_0316_0024::
-	.string "Batu"
+	.string "Rock"
 gText_0316_0025::
 	.string "Garcia"
 gText_0316_0026::
-	.string "murung"
+	.string "Muffy"
 gText_0316_0027::
-	.string "Tukang gerobak"
+	.string "Carter"
 gText_0316_0028::
-	.string "Tumbuhan"
+	.string "Flora"
 gText_0316_0029::
 	.string "Vesta"
 gText_0316_0030::
@@ -66,17 +66,17 @@ gText_0316_0030::
 gText_0316_0031::
 	.string "Celia"
 gText_0316_0032::
-	.string "kuat"
+	.string "Hardy"
 gText_0316_0033::
-	.string "mobil van"
+	.string "Van"
 gText_0316_0034::
 	.string "Mooky"
 gText_0316_0035::
-	.string "Daud"
+	.string "David"
 gText_0316_0036::
-	.string "bagus"
+	.string "Nic"
 gText_0316_0037::
-	.string "brad"
+	.string "Brad"
 gText_0316_0038::
 	.string "Pemain"
 gText_0316_0039::
