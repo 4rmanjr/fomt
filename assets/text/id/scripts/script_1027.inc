@@ -14,7 +14,7 @@ gText_1027_0004::
 gText_1027_0005::
 	.string "Wajib sekali.\p"
 gText_1027_0006::
-	.string "Maaf, tapi aku tidak pernah membutuhkan\nhal seperti ini. \p"
+	.string "Maaf, tapi aku tidak pernah\nmembutuhkan hal seperti ini.\p"
 gText_1027_0007::
 	.string "Apa yang kamu pikirkan!?\nAnak-anak muda jaman sekarang \nmemiliki perilaku yang paling buruk!\p"
 gText_1027_0008::
@@ -28,21 +28,21 @@ gText_1027_0011::
 gText_1027_0012::
 	.string "Parfum? Aku tidak melihat ini \nbanyak dalam pekerjaan aku!\p\fMengapa memberikan ini kepada aku?\p"
 gText_1027_0013::
-	.string "Kamu sebaiknya makan makanan yang sederhana,\n lho. Kamu akan hidup \nlebih lama, seperti aku.\p\fJika kamu setuju, aku akan memberi tahu kamu\nresep yang bagus untuk Acar\nLobak. Enak!\p\fYang kamu perlukan hanya lobak,\nCuka, dan Pisau.\p\fAnak muda sepertimu mungkin \ningin membumbuinya dengan \nGula, Garam, dan Kecap.\p"
+	.string "Kamu sebaiknya makan makanan\nyang sederhana, lho. Kamu akan\nhidup lebih lama, seperti aku.\p\fJika kamu setuju, aku akan\nmemberi tahu kamu resep yang\nbagus untuk Acar Lobak. Enak!\p\fYang kamu perlukan hanya\nlobak, Cuka, dan Pisau.\p\fAnak muda sepertimu mungkin\ningin membumbuinya dengan\nGula, Garam, dan Kecap.\p"
 gText_1027_0014::
 	.string "Bulu Biru, ya?\nKuharap itu bukan untukku!!...\p"
 gText_1027_0015::
 	.string "Ayahku sering memberi tahuku \nterbit saat fajar adalah \nkunci menuju umur panjang. \p"
 gText_1027_0016::
-	.string "Pekerjaan paling penting di pertanian\n dilakukan pada pagi hari \n. Tidurlah dan kamu \p\ngagal, Nak.\p"
+	.string "Pekerjaan paling penting di\npertanian dilakukan pada pagi\nhari . Tidurlah dan kamu\pgagal,\nNak.\p"
 gText_1027_0017::
 	.string "Kamu butuh sesuatu?\p"
 gText_1027_0018::
-	.string "Jangan bermalas-malasan di sini \nsekarang, anak muda!\p"
+	.string "Jangan bermalas-malasan di\nsini sekarang, anak muda!\p"
 gText_1027_0019::
 	.string "Peternakan membutuhkan \nkerja yang stabil sekarang, jangan lupa!\p"
 gText_1027_0020::
-	.string "Semua kehidupan adalah belajar, \nKamu mengerti.\p"
+	.string "Semua kehidupan adalah\nbelajar, Kamu mengerti.\p"
 gText_1027_0021::
 	.string "Selamat pagi! Kami telah \ndiberkati dengan hari yang cerah!\p"
 gText_1027_0022::
@@ -50,11 +50,11 @@ gText_1027_0022::
 gText_1027_0023::
 	.string "Aku mau keluar sekarang,\ntapi kenapa kamu tidak ikut\nbersamaku?\p\fMereka yang bekerja keras \nbisa bermain keras!\p"
 gText_1027_0024::
-	.string "Baiklah, aku seharusnya mendapatkan\nkembali sekarang. \p"
+	.string "Baiklah, aku seharusnya\nmendapatkan kembali sekarang.\p"
 gText_1027_0025::
 	.string "Aku bisa melihat kamu melakukannya\ndengan baik. Kehidupan bertani cocok untukmu,\ntapi jangan terbawa suasana.\p"
 gText_1027_0026::
-	.string "Kamu menyukai barang-barang buatan tangan, \nbukan? Nah, apa yang\nkamu inginkan sekarang?\p"
+	.string "Kamu menyukai barang-barang\nbuatan tangan, bukan? Nah, apa\nyang kamu inginkan sekarang?\p"
 gText_1027_0027::
 	.string "Maaf, \xFF!,\ntapi aku berangkat membeli \nbahan untuk makan malam!\p"
 gText_1027_0028::
@@ -68,10 +68,10 @@ gText_1027_0031::
 gText_1027_0032::
 	.string "Aku semakin tua, dan\nAku ingin mengajari Gray \nbanyak sebelum aku mati...!\p"
 gText_1027_0033::
-	.string "Percayakah kamu...\nDia bahkan tidak mau pergi gunung \nmendaki bersamaku sekarang \p\nbahwa dia sudah menikah!\p"
+	.string "Percayakah kamu... Dia bahkan\ntidak mau pergi gunung\nmendaki bersamaku sekarang\pbahwa dia\nsudah menikah!\p"
 gText_1027_0034::
-	.string "Lagi pula, lebih mudah tanpa Gray\n! Itu seperti \nitu sebelumnya...\p"
+	.string "Lagi pula, lebih mudah\ntanpa Gray ! Itu seperti\nitu sebelumnya...\p"
 gText_1027_0035::
-	.string "Kamu suka mendaki gunung, \njuga, \xFF!?\p\fAku selalu menutup toko \nuntuk pergi hiking pada hari Kamis.\p"
+	.string "Kamu suka mendaki\ngunung, juga, \xFF!?\p\fAku selalu menutup toko untuk\npergi hiking pada hari Kamis.\p"
 gText_1027_0036::
-	.string "Kamu harus menemukan cara untuk\nberistirahat juga!\p"
+	.string "Kamu harus menemukan cara\nuntuk beristirahat juga!\p"

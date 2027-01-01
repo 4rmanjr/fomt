@@ -20,9 +20,9 @@ gText_0732_0007::
 gText_0732_0008::
 	.string "Menurutku Puding adalah mata pelajaran \n yang bagus untuk kelas hari ini. \p\fYang kamu butuhkan hanyalah Telur, Susu, \nGula, dan Oven untuk \nmemasak semuanya. \p\fRasanya lebih enak dengan\nBuah atau Corn Flakes. \nCobalah!\p"
 gText_0732_0009::
-	.string "Pelajaran hari ini adalah \nKue Keju. \nMakanan penutup yang cukup canggih \p\n, bukan?\p\fTerbuat dari Keju, \nTelur, dan Susu, serta \nGula sebagai pemanisnya. \p\fKamu memerlukan Panci, Pengocok, \ndan Oven. \p\fkamu juga bisa menambah Madu \npada acara-acara khusus. \p"
+	.string "Pelajaran hari ini adalah\nKue Keju. Makanan penutup\nyang cukup canggih\p,\nbukan?\p\fTerbuat dari Keju,\nTelur, dan Susu, serta\nGula sebagai pemanisnya.\p\fKamu memerlukan Panci,\nPengocok, dan Oven.\p\fkamu juga bisa menambah Madu\npada acara-acara khusus.\p"
 gText_0732_0010::
-	.string "Pelajaran hari ini akan membahas \nApple Pie. \p\fAku tahu Ellen sangat menyukai \nresep ini. \p\fDia akan senang jika kamu \nmembawakannya beberapa. \p\fBahannya adalah Telur, Tepung, \ndan Mentega. \nKamu memerlukan Pisau, Panci, \p\nPenggulung, dan Oven.\p\fIni tidak mudah, tapi \nsangat lezat. \p"
+	.string "Pelajaran hari ini akan\nmembahas Apple Pie.\p\fAku tahu Ellen sangat\nmenyukai resep ini.\p\fDia akan senang jika kamu\nmembawakannya beberapa.\p\fBahannya adalah Telur,\nTepung, dan Mentega. Kamu\nmemerlukan Pisau, Panci,\pPenggulung,\ndan Oven.\p\fIni tidak mudah,\ntapi sangat lezat.\p"
 gText_0732_0011::
 	.string "Kurasa lain kali pelajaran\nterakhir kita. \p"
 gText_0732_0012::
@@ -34,7 +34,7 @@ gText_0732_0014::
 gText_0732_0015::
 	.string "Maaf, \xFF!, \nhanya itu yang bisa\nkuajarkan. \p"
 gText_0732_0016::
-	.string "Pelajaran terakhir kita adalah tentang \nIce Cream. \nSemua orang menyukai Es Krim. \p\fKamu membutuhkan Susu, Telur, \ndan tentu saja Gula. \p\fKamu juga membutuhkan Panci \ndan Pengocok. \p\fSemua anak menyukai ini!\p"
+	.string "Pelajaran terakhir kita\nadalah tentang Ice Cream.\nSemua orang menyukai Es Krim.\p\fKamu membutuhkan Susu,\nTelur, dan tentu saja Gula.\p\fKamu juga membutuhkan\nPanci dan Pengocok.\p\fSemua anak menyukai ini!\p"
 gText_0732_0017::
 	.string "Sekian kelas penutupku. \p"
 gText_0732_0018::

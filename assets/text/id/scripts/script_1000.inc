@@ -30,11 +30,11 @@ gText_1000_0012::
 gText_1000_0013::
 	.string "Itu menakutkan! \nSingkirkan, kawan!\p"
 gText_1000_0014::
-	.string "Terima kasih banyak!\nIni benar-benar untukku, budum?\p"
+	.string "Terima kasih banyak! Ini\nbenar-benar untukku, budum?\p"
 gText_1000_0015::
 	.string "Wah, cium cium...\nBaunya enak...\p"
 gText_1000_0016::
-	.string "Bulu yang luar biasa!\nHanya melihatnya saja sudah membuat\nsaya bahagia, kawan!\p"
+	.string "Bulu yang luar biasa! Hanya\nmelihatnya saja sudah\nmembuat saya bahagia, kawan!\p"
 gText_1000_0017::
 	.string "Aku mendengar rumor bahwa ada\nada teman kita di\nLembah Terlupakan, kawan?\p"
 gText_1000_0018::

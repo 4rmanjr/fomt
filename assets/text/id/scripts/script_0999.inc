@@ -26,13 +26,13 @@ gText_0999_0010::
 gText_0999_0011::
 	.string "......!!\p"
 gText_0999_0012::
-	.string "Teman kecil bagiku!\nAku suka bekerja, kawan. Cukup \nberi tahu aku jika kamu memerlukan\p\nbantuan aku, budum.\p"
+	.string "Teman kecil bagiku! Aku suka\nbekerja, kawan. Cukup beri\ntahu aku jika kamu memerlukan\pbantuan\naku, budum.\p"
 gText_0999_0013::
 	.string "Astaga!\nKau membuatku takut, budum.\p"
 gText_0999_0014::
 	.string "Woww...\nBerkilau cantik seperti\nberlian, budum...\p"
 gText_0999_0015::
-	.string "Terima kasih banyak!\nApakah ini benar-benar untukku,\nbudum?\p"
+	.string "Terima kasih banyak!\nApakah ini benar-benar\nuntukku, budum?\p"
 gText_0999_0016::
 	.string "Baunya enak sekali!\nHutannya tidak berbau \nseperti ini, budum!\p"
 gText_0999_0017::
@@ -50,13 +50,13 @@ gText_0999_0022::
 gText_0999_0023::
 	.string "Di Tea Party, kita \nmengundang teman kita untuk \nteh dan makanan ringan, kawan?\p"
 gText_0999_0024::
-	.string "Aku tidak pernah bisa memutuskan\nantara Pesta Teh\ndan bekerja...\p"
+	.string "Aku tidak pernah bisa\nmemutuskan antara Pesta\nTeh dan bekerja...\p"
 gText_0999_0025::
 	.string "Pesta Teh paling enak\nbersama teman, kawan!\p"
 gText_0999_0026::
-	.string "Jika kamu datang ke \nTea Party kami, aku tidak akan keberatan \nmelewatkan pekerjaan, kawan.\p"
+	.string "Jika kamu datang ke Tea Party\nkami, aku tidak akan keberatan\nmelewatkan pekerjaan, kawan.\p"
 gText_0999_0027::
-	.string "Apakah kamu datang untuk meminta\npekerjaan, budum?\p"
+	.string "Apakah kamu datang untuk\nmeminta pekerjaan, budum?\p"
 gText_0999_0028::
 	.string "Selamat datang, sobat!\nKerja?\p"
 gText_0999_0029::

@@ -24,7 +24,7 @@ gText_0737_0009::
 gText_0737_0010::
 	.string "Ini adalah peternakanmu, dan kamu bisa \nmelakukan apapun yang kamu suka. \p\fTetapi, tujuan pertama kamu seharusnya\nadalah menghasilkan uang untuk\nhidup. \p\fMisalnya, kamu bisa \nmengumpulkan berbagai barang di \ngunung untuk dijual. \p"
 gText_0737_0011::
-	.string "Setelah kamu memahami \npertanian, cobalah menjelajahi \nkota. \p\fBelok kanan di jalan \n di luar peternakanmu, \ndan kamu akan melihat Peternakan Yodel\p\ndan Peternakan Unggas.\p\fCoba tanyakan di sana. \p"
+	.string "Setelah kamu memahami\npertanian, cobalah\nmenjelajahi kota.\p\fBelok kanan di jalan di luar\npeternakanmu, dan kamu akan\nmelihat Peternakan Yodel\pdan Peternakan\nUnggas.\p\fCoba tanyakan di sana.\p"
 gText_0737_0012::
 	.string "Oh ya, kutinggalkan\nPedometer lamaku di Kotak\nAlat di peternakanmu. \p\fBerguna untuk tahu berapa\njauh kamu berjalan, kan? \p"
 gText_0737_0013::

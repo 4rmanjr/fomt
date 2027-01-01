@@ -32,7 +32,7 @@ gText_0750_0013::
 gText_0750_0014::
 	.string "Ayo main lagi!\p"
 gText_0750_0015::
-	.string "Cukup, Stu.\n\xFF! ada \nhal lain yang harus dikerjakan. \p"
+	.string "Cukup, Stu. \xFF!\nada hal lain yang\nharus dikerjakan.\p"
 gText_0750_0016::
 	.string "...... Oke. \p"
 gText_0750_0017::

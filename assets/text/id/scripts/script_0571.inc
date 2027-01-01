@@ -6,11 +6,11 @@ gText_0571_0000::
 gText_0571_0001::
 	.string "Nah, kalau bukan \n\xFF!.\p\fBagaimana aku tahu nama kamu?\nAnggap saja aku tahu \nbanyak hal. \p\fTerima kasih telah memberikan \npersembahan. \p\f"
 gText_0571_0002::
-	.string "Nah, kalau bukan \n\xFF!.\p\fKamu datang lagi.\nTerima kasih telah membuat \npersembahan di hari ulang tahunku! \p\f"
+	.string "Nah, kalau\nbukan \xFF!.\p\fKamu datang lagi. Terima kasih\ntelah membuat persembahan di\nhari ulang tahunku!\p\f"
 gText_0571_0003::
 	.string "Nah, kalau bukan \n\xFF!.\p\fKamu datang lagi.\nTerima kasih telah memberikan \npersembahan! \p\f"
 gText_0571_0004::
-	.string "Apakah kamu ingin berkomunikasi \ndengan GameCube? \p"
+	.string "Apakah kamu ingin\nberkomunikasi dengan GameCube?\p"
 gText_0571_0005::
 	.string "Ya"
 gText_0571_0006::
@@ -112,7 +112,7 @@ gText_0571_0053::
 gText_0571_0054::
 	.string "Beberapa peristiwa baru \nmungkin terjadi di masa depan...\p"
 gText_0571_0055::
-	.string "Banyak peristiwa baru \nmungkin terjadi di masa depan...\p"
+	.string "Banyak peristiwa baru mungkin\nterjadi di masa depan...\p"
 gText_0571_0056::
 	.string "Sangat banyak peristiwa baru \nmungkin terjadi di masa depan...\p"
 gText_0571_0057::
@@ -148,7 +148,7 @@ gText_0571_0071::
 gText_0571_0072::
 	.string "Elli sudah menikah dengan \nDokter! \p\fIni, aku akan memberimu ini\nsebagai gantinya. Hanya saja, jangan menimbulkan\nmasalah apa pun!\p"
 gText_0571_0073::
-	.string "Aku akan membuat Elli merasa lebih \nromantis \nterhadapmu. Satu detik...\p\f"
+	.string "Aku akan membuat Elli\nmerasa lebih romantis\nterhadapmu. Satu detik...\p\f"
 gText_0571_0074::
 	.string "...Semua selesai! \p\fJangan jadi orang asing sekarang. \p"
 gText_0571_0075::
@@ -156,25 +156,25 @@ gText_0571_0075::
 gText_0571_0076::
 	.string "Mary sudah menikah dengan \nGray! \p\fIni, aku akan memberimu ini\nsebagai gantinya. Hanya saja, jangan menimbulkan\nmasalah apa pun!\p"
 gText_0571_0077::
-	.string "Aku akan membuat Mary merasa lebih \nromantis \nterhadapmu. Satu detik...\p\f"
+	.string "Aku akan membuat Mary\nmerasa lebih romantis\nterhadapmu. Satu detik...\p\f"
 gText_0571_0078::
 	.string "Oke, Popuri itu.\p\f"
 gText_0571_0079::
 	.string "Popuri sudah menikah dengan \nKai! \p\fIni, aku akan memberimu ini\nsebagai gantinya. Hanya saja, jangan menimbulkan\nmasalah apa pun!\p"
 gText_0571_0080::
-	.string "Aku akan membuat Popuri merasa lebih \nromantis \nterhadapmu. Satu detik...\p\f"
+	.string "Aku akan membuat Popuri\nmerasa lebih romantis\nterhadapmu. Satu detik...\p\f"
 gText_0571_0081::
 	.string "Oke, Ann.\p\f"
 gText_0571_0082::
 	.string "Ann sudah menikah dengan \nCliff! \p\fIni, aku akan memberimu ini\nsebagai gantinya. Hanya saja, jangan menimbulkan\nmasalah apa pun!\p"
 gText_0571_0083::
-	.string "Aku akan membuat Ann merasa lebih \nromantis \nterhadapmu. Satu detik...\p\f"
+	.string "Aku akan membuat Ann\nmerasa lebih romantis\nterhadapmu. Satu detik...\p\f"
 gText_0571_0084::
 	.string "Oke, Karen.\p\f"
 gText_0571_0085::
 	.string "Karen sudah menikah dengan \nRick! \p\fIni, aku akan memberimu ini\nsebagai gantinya. Hanya saja, jangan menimbulkan\nmasalah apa pun!\p"
 gText_0571_0086::
-	.string "Aku akan membuat Karen merasa lebih \nromantis \nterhadapmu. Satu detik...\p\f"
+	.string "Aku akan membuat Karen\nmerasa lebih romantis\nterhadapmu. Satu detik...\p\f"
 gText_0571_0087::
 	.string "Ini luar biasa!!\nTerima kasih banyak! \p\fIni, anggap ini sebagai\nterima kasihku. \p"
 gText_0571_0088::
@@ -184,15 +184,15 @@ gText_0571_0089::
 gText_0571_0090::
 	.string "Ngomong-ngomong, aku hanya \nmenyukai persembahan terakhir itu.\pSampai jumpa. \p"
 gText_0571_0091::
-	.string "Ngomong-ngomong, aku sangat \nmenyukai persembahan terakhir itu.\nSampai jumpa. \p"
+	.string "Ngomong-ngomong, aku sangat\nmenyukai persembahan\nterakhir itu. Sampai jumpa.\p"
 gText_0571_0092::
 	.string "Ngomong-ngomong, aku tidak terlalu \nmenyukai atau tidak menyukai \npersembahan terakhir itu. Sampai jumpa sekarang. \p"
 gText_0571_0093::
 	.string "Ngomong-ngomong, aku benar-benar tidak \nmenyukai persembahan terakhir itu.\nSampai jumpa. \p"
 gText_0571_0094::
-	.string "Ngomong-ngomong, aku benar-benar \nbenci persembahan terakhir itu.\nSampai jumpa. \p"
+	.string "Ngomong-ngomong, aku\nbenar-benar benci persembahan\nterakhir itu. Sampai jumpa.\p"
 gText_0571_0095::
 	.string "Tidak, tidak di sini.\p"
 gText_0571_0096::
-	.string "Ngomong-ngomong, \npersembahan terakhir itu benar-benar kurang berkesan.\nSampai jumpa. \p"
+	.string "Ngomong-ngomong, persembahan\nterakhir itu benar-benar\nkurang berkesan. Sampai jumpa.\p"
 @ pad hex: 000000

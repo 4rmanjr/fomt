@@ -16,9 +16,9 @@ gText_1041_0005::
 gText_1041_0006::
 	.string "\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\n\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\n\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\xFF%\p"
 gText_1041_0007::
-	.string "Angka pertama \xFF&,\nkedua \xFF%.\nKamu pilih \x22Lebih besar,\x22 jadi...\p"
+	.string "Angka pertama \xFF&, kedua\n\xFF%. Kamu pilih \x22Lebih\nbesar,\x22 jadi...\p"
 gText_1041_0008::
-	.string "Angka pertama \xFF&,\nkedua \xFF%.\nKamu pilih \x22Lebih kecil,\x22 jadi...\p"
+	.string "Angka pertama \xFF&, kedua\n\xFF%. Kamu pilih \x22Lebih\nkecil,\x22 jadi...\p"
 gText_1041_0009::
 	.string "Benar! \p\fSekali lagi, sekarang.\p"
 gText_1041_0010::

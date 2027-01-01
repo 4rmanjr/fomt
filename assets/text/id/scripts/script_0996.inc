@@ -24,17 +24,17 @@ gText_0996_0009::
 gText_0996_0010::
 	.string "!\nDi mana kamu menemukan\nsesuatu seperti itu!?...\p"
 gText_0996_0011::
-	.string "Ahh..Jadi kamu bilang \nAnn dan yang lainnya untukku.\p\fFoto ini menunjukkan aku bersama\nibu dan adikku.\p\f"
+	.string "Ahh..Jadi kamu bilang Ann\ndan yang lainnya untukku.\p\fFoto ini menunjukkan aku\nbersama ibu dan adikku.\p\f"
 gText_0996_0012::
 	.string "Aku tidak menyukai kota\ntempat kami tinggal, jadi aku meninggalkan\nibu dan adikku untuk\p\nmerantau sendiri. \p\fKetika aku kembali, \nibuku telah meninggal dan\nsaudara perempuanku telah tiada...\p\nKota ini mengingatkanku pada\nyang itu...\p"
 gText_0996_0013::
 	.string "Maaf! Aku yakin kamu tidak\npeduli dengan ceritaku...\nTerima kasih untuk fotonya!\p"
 gText_0996_0014::
-	.string "Sungguh \npernak-pernik yang cantik! Bisakah aku memilikinya?\nTerima kasih!\p"
+	.string "Sungguh pernak-pernik\nyang cantik! Bisakah aku\nmemilikinya? Terima kasih!\p"
 gText_0996_0015::
-	.string "Terima kasih!...Aku tidak menyangka\nkamu akan memberiku sesuatu\nsangat bagus!\p"
+	.string "Terima kasih!...Aku tidak\nmenyangka kamu akan memberiku\nsesuatu sangat bagus!\p"
 gText_0996_0016::
-	.string "Menarik sekali\napa yang kamu punya di sana...\nBolehkah aku memilikinya?...Terima kasih!\p"
+	.string "Menarik sekali apa yang kamu\npunya di sana... Bolehkah aku\nmemilikinya?...Terima kasih!\p"
 gText_0996_0017::
 	.string "Ah, Bulu Biru!\nDi kota tempat aku dibesarkan\nup, kami menggunakan Bulu Biru\p\nuntuk melamar juga!\p"
 gText_0996_0018::
@@ -44,21 +44,21 @@ gText_0996_0019::
 gText_0996_0020::
 	.string "Jangan bilang."
 gText_0996_0021::
-	.string "Hmmm...Pekerjaan paruh waktu di \nPabrik Anggur?...Kau tahu, uang\nku hampir habis...\p"
+	.string "Hmmm...Pekerjaan paruh waktu\ndi Pabrik Anggur?...Kau tahu,\nuang ku hampir habis...\p"
 gText_0996_0022::
 	.string "Aku akan bertanya\ntentangnya besok!\p"
 gText_0996_0023::
 	.string "Duke dan Manna memperlakukanku\npraktis seperti anak mereka\nsendiri!\p"
 gText_0996_0024::
-	.string "Tapi...Manna selalu meminta\nsaya untuk bertemu putri mereka.\nAku heran kenapa...\p"
+	.string "Tapi...Manna selalu meminta\nsaya untuk bertemu putri\nmereka. Aku heran kenapa...\p"
 gText_0996_0025::
-	.string "Ann selalu melakukan \npengiriman. Dia menyenangkan untuk \ndiajak bicara!\p"
+	.string "Ann selalu melakukan\npengiriman. Dia menyenangkan\nuntuk diajak bicara!\p"
 gText_0996_0026::
 	.string "Aku pekerja yang hebat, \n lho! Aku juga punya \nrencana hebat!\p"
 gText_0996_0027::
 	.string "Aku sangat senang dengan\npekerjaan di Aja Winery!\p"
 gText_0996_0028::
-	.string "Semua orang terus bertanya apakah\nAku akan berada di sana \nsecara permanen...\p"
+	.string "Semua orang terus bertanya\napakah Aku akan berada di\nsana secara permanen...\p"
 gText_0996_0029::
 	.string "Hai, \xFF!!\nApa kabarmu?\p"
 gText_0996_0030::
@@ -76,13 +76,13 @@ gText_0996_0035::
 gText_0996_0036::
 	.string "Ann sangat mirip\nadikku...Terutama \nsenyumnya. \p"
 gText_0996_0037::
-	.string "Apa yang akan kamu pikirkan jika\nSudah kubilang aku akan\ntinggal di sini selamanya...\p\n...di Penginapan!\p"
+	.string "Apa yang akan kamu pikirkan\njika Sudah kubilang aku akan\ntinggal di sini selamanya...\p...di\nPenginapan!\p"
 gText_0996_0038::
 	.string "Aku hanya suka \nkota ini, itu saja...\p"
 gText_0996_0039::
 	.string "Aku sangat berterima kasih kepada Ann...\p\fDia selalu \nbaik padaku dibandingkan dengan \nyang lain!\p"
 gText_0996_0040::
-	.string "Dulu aku mengira Ann terlihat\nseperti adikku, tapi sekarang tidak \nlagi...\p"
+	.string "Dulu aku mengira Ann\nterlihat seperti adikku,\ntapi sekarang tidak lagi...\p"
 gText_0996_0041::
 	.string "Apakah aku akan menginap di\nPenginapan ini selamanya?\p\fHa ha! Pertanyaan bagus.\p"
 gText_0996_0042::
@@ -94,11 +94,11 @@ gText_0996_0044::
 gText_0996_0045::
 	.string "..................\p"
 gText_0996_0046::
-	.string "Hei, \xFF!.\p\fUangku hampir habis\nAku membawanya, jadi aku \nmungkin harus meninggalkan kota!\p"
+	.string "Hei, \xFF!.\p\fUangku hampir habis Aku\nmembawanya, jadi aku mungkin\nharus meninggalkan kota!\p"
 gText_0996_0047::
 	.string "Pekerjaanku di Pabrik Anggur\nberjalan dengan baik! \nTerima kasih, \xFF!!\p"
 gText_0996_0048::
-	.string "Carter mengatakan pekerjaan baruku\nadalah tanda bahwa aku milik \ndi kota ini!\p"
+	.string "Carter mengatakan pekerjaan\nbaruku adalah tanda bahwa\naku milik di kota ini!\p"
 gText_0996_0049::
 	.string "............................\p"
 gText_0996_0050::
@@ -106,10 +106,10 @@ gText_0996_0050::
 gText_0996_0051::
 	.string "Apakah ini benar-benar yang \nAku inginkan...?\p"
 gText_0996_0052::
-	.string "Hei! Bukankah ruang bawah tanahnya\nenak dan sejuk?\p\fPantas saja anggurnya jadi\nrasanya enak sekali!\p"
+	.string "Hei! Bukankah ruang bawah\ntanahnya enak dan sejuk?\p\fPantas saja anggurnya\njadi rasanya enak sekali!\p"
 gText_0996_0053::
 	.string "Ini kota yang bagus\nkarena orang-orang yang\ntinggal di dalamnya juga baik.\p"
 gText_0996_0054::
 	.string "Hei, bagaimana kabar\ndi peternakan? Jangan pernah menyerah\nup adalah kebijakan kamu, bukan?\p"
 gText_0996_0055::
-	.string "Akhir-akhir ini, aku makan\nsemua makananku di Penginapan.\p\fSeperti yang biasa dibuatkan ibuku\n untukku!\p"
+	.string "Akhir-akhir ini, aku makan\nsemua makananku di Penginapan.\p\fSeperti yang biasa\ndibuatkan ibuku untukku!\p"

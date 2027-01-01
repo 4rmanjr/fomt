@@ -20,13 +20,13 @@ gText_1026_0007::
 gText_1026_0008::
 	.string "S-jauhkan itu dari\naku...Sekarang!\p"
 gText_1026_0009::
-	.string "Apakah kakek yang membuat ini?\p\fTerima kasih. Bukan berarti aku bisa\nmelihat karyanya atau\napa pun...\p"
+	.string "Apakah kakek yang membuat ini?\p\fTerima kasih. Bukan\nberarti aku bisa melihat\nkaryanya atau apa pun...\p"
 gText_1026_0010::
-	.string "Itu sangat bagus! \nAku pikir aku akan mengirimkannya ke \nibu aku. \p"
+	.string "Itu sangat bagus!\nAku pikir aku akan\nmengirimkannya ke ibu aku.\p"
 gText_1026_0011::
 	.string "Ini hadiah yang bagus untuk\ngadis, bukan?\p"
 gText_1026_0012::
-	.string "Kamu tidak akan mengenalku jika kamu \nberpikir aku akan menyukainya!\nYah, mungkin...\p"
+	.string "Kamu tidak akan mengenalku\njika kamu berpikir aku akan\nmenyukainya! Yah, mungkin...\p"
 gText_1026_0013::
 	.string "Sesuatu yang ingin kamu \nberitahukan padaku?\p"
 gText_1026_0014::
@@ -50,11 +50,11 @@ gText_1026_0022::
 gText_1026_0023::
 	.string "Aku tidak menyangka buku itu\nsangat menyenangkan!\p"
 gText_1026_0024::
-	.string "Tahukah kamu Mary menulis \nnovel! Itu luar biasa. \p\fAku berharap suatu hari nanti aku bisa membuat\nsesuatu juga.\p"
+	.string "Tahukah kamu Mary menulis\nnovel! Itu luar biasa.\p\fAku berharap suatu hari nanti\naku bisa membuat sesuatu juga.\p"
 gText_1026_0025::
 	.string "Bekerja keras, begitu. \p"
 gText_1026_0026::
-	.string "Akhir-akhir ini aku menjadi \nlebih baik dengan kakek. \p\fAku semakin menikmati bekerja sebagai \npandai besi.\p"
+	.string "Akhir-akhir ini aku menjadi\nlebih baik dengan kakek.\p\fAku semakin menikmati\nbekerja sebagai pandai besi.\p"
 gText_1026_0027::
 	.string "Mary berbeda dari \ngadis lain. \p\fAku ingin dia menyukaiku!\p"
 gText_1026_0028::
@@ -66,7 +66,7 @@ gText_1026_0030::
 gText_1026_0031::
 	.string "Kakekku sangat keras pada \naku untuk setiap hal kecil!\nAku hampir tidak tahan!\p"
 gText_1026_0032::
-	.string "Aku bertanya-tanya berapa umur \nkakekku...\p\fBagaimana dia bisa tetap \nkuat!?...\p"
+	.string "Aku bertanya-tanya\nberapa umur kakekku...\p\fBagaimana dia bisa\ntetap kuat!?...\p"
 gText_1026_0033::
 	.string "Halo. \nAda yang kamu butuhkan?\p"
 gText_1026_0034::
@@ -74,9 +74,9 @@ gText_1026_0034::
 gText_1026_0035::
 	.string "Kedua orang tua Mary\nsangat baik padaku. \p"
 gText_1026_0036::
-	.string "Kakekku sepertinya\ntidak punya banyak energi akhir-akhir ini.\nDia bahkan tidak membentakku!\p"
+	.string "Kakekku sepertinya tidak punya\nbanyak energi akhir-akhir ini.\nDia bahkan tidak membentakku!\p"
 gText_1026_0037::
-	.string "Aku akan membuat lelaki \n tua itu memujiku, tidak peduli\napa!\p"
+	.string "Aku akan membuat lelaki\ntua itu memujiku, tidak\npeduli apa!\p"
 gText_1026_0038::
 	.string "Tidak peduli seberapa kerasnya aku berusaha,\nkakekku tidak pernah memuji\napa pun yang aku buat atau lakukan!\p"
 gText_1026_0039::
@@ -86,7 +86,7 @@ gText_1026_0040::
 gText_1026_0041::
 	.string "Mary selalu menyarankan\nbuku bagus untuk aku baca.\p"
 gText_1026_0042::
-	.string "Kakek selalu membuatku pergi\nmendaki gunung di hari libur. Dia\nbilang ini latihan untuk \p\nkonsentrasi.\p"
+	.string "Kakek selalu membuatku pergi\nmendaki gunung di hari libur.\nDia bilang ini latihan untuk\p\nkonsentrasi.\p"
 gText_1026_0043::
 	.string "...Konsentrasi....\n...Konsentrasi...\p"
 @ pad hex: 000000

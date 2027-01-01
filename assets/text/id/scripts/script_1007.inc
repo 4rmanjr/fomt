@@ -14,15 +14,15 @@ gText_1007_0004::
 gText_1007_0005::
 	.string "Terima kasih. Kamu \nsangat ramah!\p"
 gText_1007_0006::
-	.string "Maaf, tapi aku tidak bisa\nmengatakan aku sangat menyukai sesuatu\nseperti ini...\p"
+	.string "Maaf, tapi aku tidak bisa\nmengatakan aku sangat menyukai\nsesuatu seperti ini...\p"
 gText_1007_0007::
 	.string "Umm...Apakah kamu \nmencoba menjadikanku \nmusuh...?\p"
 gText_1007_0008::
 	.string "Lucu sekali!\p"
 gText_1007_0009::
-	.string "Hanya saja, jangan bawa itu\ndekat padaku, oke...?\nAku tidak tahu bagaimana kamu bisa \p\nbertahan...\p"
+	.string "Hanya saja, jangan bawa itu\ndekat padaku, oke...? Aku\ntidak tahu bagaimana kamu bisa\p\nbertahan...\p"
 gText_1007_0010::
-	.string "Maksudmu ini untukku?\nTerima kasih, hadiah yang luar biasa \n!\p"
+	.string "Maksudmu ini untukku?\nTerima kasih, hadiah\nyang luar biasa !\p"
 gText_1007_0011::
 	.string "Maksudmu ini untukku?\nTerima kasih! Aku yakin Sasha \nakan menyukainya!\p"
 gText_1007_0012::
@@ -38,7 +38,7 @@ gText_1007_0016::
 gText_1007_0017::
 	.string "Bekerja di \nPabrik Anggur Duke...? \p\fSebenarnya, dia adalah seorang\npengganggu ketika kami masih kecil,\njadi aku juga tidak menyukainya \p\nbanyak...\p\fHanya rahasia kita, oke?\p"
 gText_1007_0018::
-	.string "Aku mendengar bahwa di pertanian \n\xFF+ \nmereka memiliki bunga yang \p\fdapat berbicara, dan tanaman\nlangka lainnya. \p\fAstaga, aku mau bunga \nseperti itu di toko...\p"
+	.string "Aku mendengar bahwa di\npertanian \xFF+ mereka\nmemiliki bunga yang\p\fdapat berbicara, dan\ntanaman langka lainnya.\p\fAstaga, aku mau bunga\nseperti itu di toko...\p"
 gText_1007_0019::
 	.string "Selamat datang di toko,\n\xFF!.\p\fBagaimana kehidupan di pertanian?\p"
 gText_1007_0020::
@@ -58,13 +58,13 @@ gText_1007_0026::
 gText_1007_0027::
 	.string "Aku menyukaimu karena\nkamu selalu membayar tunai,\n\xFF!. \p"
 gText_1007_0028::
-	.string "Selamat datang!\p\fDulu sebaiknya banget\nbeli bibit lho. \p\fJangan khawatir tentang menghabiskan\nsemua uang kamu, itu akan \nkembali!\p"
+	.string "Selamat datang!\p\fDulu sebaiknya banget\nbeli bibit lho.\p\fJangan khawatir tentang\nmenghabiskan semua uang\nkamu, itu akan kembali!\p"
 gText_1007_0029::
 	.string "Itu benar!\nKamu hanya perlu memilih\ndengan sangat hati-hati!\p"
 gText_1007_0030::
 	.string "Kamu kelihatannya\nbekerja terlalu keras, hanya\nseperti aku!\p"
 gText_1007_0031::
-	.string "Ini adalah kota kecil, jadi kita\nsemua harus berusaha untuk rukun\n. Bahkan jika ada \p\norang yang sebenarnya tidak kita miliki...\p"
+	.string "Ini adalah kota kecil, jadi\nkita semua harus berusaha\nuntuk rukun . Bahkan jika ada\porang yang sebenarnya\ntidak kita miliki...\p"
 gText_1007_0032::
 	.string "Ah, \xFF!.\nBagaimana kabar pertaniannya?\p\fKamu semakin terlihat \nseperti petani setiap hari!\p"
 gText_1007_0033::

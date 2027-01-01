@@ -14,7 +14,7 @@ gText_1019_0004::
 gText_1019_0005::
 	.string "Aku pikir mungkin aku akan\nmemberikan ini kepada Nenek...!\p"
 gText_1019_0006::
-	.string "Tidak bisakah kamu memberikan ini\nkepada orang lain?\p"
+	.string "Tidak bisakah kamu memberikan\nini kepada orang lain?\p"
 gText_1019_0007::
 	.string "Wah, terima kasih!\p"
 gText_1019_0008::
@@ -38,17 +38,17 @@ gText_1019_0016::
 gText_1019_0017::
 	.string "Maukah kamu bermain denganku?\p"
 gText_1019_0018::
-	.string "Elli selalu bekerja, \ndan Nenek tidak bisa berjalan \nbaik, jadi aku tidak punya \p\nsiapa pun untuk diajak bermain!\p"
+	.string "Elli selalu bekerja, dan\nNenek tidak bisa berjalan\nbaik, jadi aku tidak punya\psiapa pun untuk\ndiajak bermain!\p"
 gText_1019_0019::
 	.string "Besok adalah hari Gereja!\p\fApakah kamu ikut juga? Pernah \npernah ke pengakuan dosa?\p"
 gText_1019_0020::
 	.string "Carter bilang kita bisa\ndimaafkan atas segalanya jika\nkita benar-benar merasa menyesal.\p\fAku agak merasa tidak enak karena \nmeletakkan serangga di tempat tidur Elli.\p"
 gText_1019_0021::
-	.string "Aku bosan sekali...!\nAku ingin tahu apakah May ada di rumah?\p"
+	.string "Aku bosan sekali...! Aku ingin\ntahu apakah May ada di rumah?\p"
 gText_1019_0022::
-	.string "Aku berharap ada seseorang yang\nakan membawaku ke Gereja\nsaat hujan...\p\fMungkin Carter akan datang...\p"
+	.string "Aku berharap ada seseorang\nyang akan membawaku ke\nGereja saat hujan...\p\fMungkin Carter akan datang...\p"
 gText_1019_0023::
-	.string "Hari ini bukan hari Gereja.\p\fKakku Elli ada waktu luang pada \nRabu, dan pada hari Senin\nMay pergi bersamanya\p\nkakek.\p"
+	.string "Hari ini bukan hari Gereja.\p\fKakku Elli ada waktu luang\npada Rabu, dan pada hari\nSenin May pergi bersamanya\p\nkakek.\p"
 gText_1019_0024::
 	.string "Aku tidak suka bermain ibu\nseharian lho!\p"
 gText_1019_0025::

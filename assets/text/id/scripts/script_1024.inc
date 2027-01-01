@@ -6,7 +6,7 @@ gText_1024_0000::
 gText_1024_0001::
 	.string "Ini untukku?\nSungguh memalukan!...\nSemoga Dewi Panen \nmemberkatimu.\p"
 gText_1024_0002::
-	.string "Terima kasih banyak. \p\fAku tidak mendapat gaji, jadi hal \nseperti ini dihargai.\p"
+	.string "Terima kasih banyak.\p\fAku tidak mendapat gaji, jadi\nhal seperti ini dihargai.\p"
 gText_1024_0003::
 	.string "Terima kasih. Aku \n berhutang padamu. \p"
 gText_1024_0004::
@@ -14,7 +14,7 @@ gText_1024_0004::
 gText_1024_0005::
 	.string "Umm...Terima kasih...\p"
 gText_1024_0006::
-	.string "Aku tidak yakin mengapa kamu\nmemilih ini sebagai hadiah...\p\fAku akan meminta bimbingan dari Harvest \nDewi.\p"
+	.string "Aku tidak yakin mengapa kamu\nmemilih ini sebagai hadiah...\p\fAku akan meminta bimbingan\ndari Harvest Dewi.\p"
 gText_1024_0007::
 	.string "Lucu sekali!...\p"
 gText_1024_0008::
@@ -24,7 +24,7 @@ gText_1024_0009::
 gText_1024_0010::
 	.string "Terima kasih banyak.\p\fAku tidak yakin harus berbuat apa\ndengan itu, tapi aku akan merenungkan \nmasalah ini dengan hati-hati...\p"
 gText_1024_0011::
-	.string "Aku pikir ada sesuatu yang berbau\nmenyenangkan! Parfum, bukan? \nTerima kasih banyak!\p"
+	.string "Aku pikir ada sesuatu yang\nberbau menyenangkan! Parfum,\nbukan? Terima kasih banyak!\p"
 gText_1024_0012::
 	.string "Izinkan aku memberi tahu kamu resep\nsesuatu yang sering aku buat \nuntuk anak-anak. \p\fGampang, jadi kamu harus\nbisa mengingatnya.\p\fYang perlu kamu lakukan hanyalah memasukkan \nStroberi dan Susu ke dalam \na Mixer! Enak!\p\fKadang aku juga masukkan\nMadu, Gula, dan Garam. \p"
 gText_1024_0013::
@@ -56,7 +56,7 @@ gText_1024_0025::
 gText_1024_0026::
 	.string "Sepertinya kebanyakan orang, \nterutama anak-anak, \n tinggal di rumah. \p\fKamu juga pulang, \nsebelum kamu masuk angin!\p"
 gText_1024_0027::
-	.string "Ah, waktu yang tepat.\nIngin mendengarkan khotbah aku?\nBisa memakan waktu lama.\p"
+	.string "Ah, waktu yang tepat. Ingin\nmendengarkan khotbah aku?\nBisa memakan waktu lama.\p"
 gText_1024_0028::
 	.string "Dengar."
 gText_1024_0029::
@@ -76,17 +76,17 @@ gText_1024_0035::
 gText_1024_0036::
 	.string "Sekarang coba aku lihat....\p"
 gText_1024_0037::
-	.string "Suatu ketika, ada seorang gadis cantik\n. Dia mempunyai bibir semerah \nseperti ceri, dan kulit\nputih seperti salju. \p\fIbu tiri gadis itu adalah seorang\npenyihir, yang memiliki cermin \nyang dapat menjawab \npertanyaan apa pun.\p\f"
+	.string "Suatu ketika, ada seorang\ngadis cantik . Dia mempunyai\nbibir semerah seperti ceri,\ndan kulit putih seperti salju.\p\fIbu tiri gadis itu adalah\nseorang penyihir, yang\nmemiliki cermin yang dapat\nmenjawab pertanyaan apa pun.\p\f"
 gText_1024_0038::
-	.string "Suatu hari, ibu tiri \nbertanya ke cermin siapa \norang tercantik di \ndunia. \n\x22kamu, tentu saja\x22, berkata \ncermin, tanpa ragu-ragu,\ndan penyihir itu senang.\p\f"
+	.string "Suatu hari, ibu tiri\nbertanya ke cermin\nsiapa orang tercantik\ndi dunia. \x22kamu,\ntentu saja\x22, berkata\ncermin, tanpa ragu-ragu,\ndan penyihir itu senang.\p\f"
 gText_1024_0039::
-	.string "Jika cermin menjawab\nbahwa gadis kecil itu \nyang paling cantik dari semuanya,\npasti penyihir itu akan\nmembunuhnya karena cemburu.\p\f"
+	.string "Jika cermin menjawab bahwa\ngadis kecil itu yang paling\ncantik dari semuanya, pasti\npenyihir itu akan\nmembunuhnya karena cemburu.\p\f"
 gText_1024_0040::
 	.string "Cermin mengetahui hal ini, \ndan menyelamatkan nyawa \n gadis itu dengan kebohongan.\p\f"
 gText_1024_0041::
-	.string "Apakah tidak bermoral jika \ncermin berbohong dalam kasus ini?\nPikirkan baik-baik.\p"
+	.string "Apakah tidak bermoral jika\ncermin berbohong dalam kasus\nini? Pikirkan baik-baik.\p"
 gText_1024_0042::
-	.string "Ini adalah kisah sebelum \nAku menjadi pendeta. \nAku tidak punya uang, dan tinggal \ndi sebuah apartemen kecil. \p\fDari jendela, aku bisa melihat\ndi dalam apartemen sebelah.\p\fDi sana tinggal sepasang suami istri, \ndan setiap hari wanita itu \n pergi bekerja, \nmeninggalkan suaminya.\p\f"
+	.string "Ini adalah kisah sebelum Aku\nmenjadi pendeta. Aku tidak\npunya uang, dan tinggal di\nsebuah apartemen kecil.\p\fDari jendela, aku bisa melihat\ndi dalam apartemen sebelah.\p\fDi sana tinggal sepasang\nsuami istri, dan setiap hari\nwanita itu pergi bekerja,\nmeninggalkan suaminya.\p\f"
 gText_1024_0043::
 	.string "Seiring waktu aku memperhatikan bahwa\nsuami tidak pernah bergerak. \nDia duduk di tempat yang sama \nsetiap hari, terkadang \nberbicara dengan istrinya, atau \nmenggelengkan kepala. Namun tubuhnya\ntidak pernah bergerak. \p\fSuatu hari, aku melihat kebakaran\n mulai terjadi di \napartemen itu. Aku mengira\npria itu akan melarikan diri, tapi dia tetap\nduduk di sana, tidak bergerak!\p\fDalam kepanikan, aku bergegas \nke apartemen untuk menyelamatkan\ndia. Saat aku membuka pintu\n, tempat itu penuh dengan \nasap, namun laki-laki itu menatap\nke arahku dengan ekspresi \n kosong. \p\fAku mencoba memindahkannya, tapi\ndia berat secara misterius!\nSaat aku melihat ke bawah ke\nlantai, aku melihat lengan \ndan kakinya tumbuh\ndari lantai!!!\p\f"
 gText_1024_0044::
@@ -94,17 +94,17 @@ gText_1024_0044::
 gText_1024_0045::
 	.string "Terkadang aku suka menceritakan \nkisah ini hanya untuk melihat\napakah kamu memperhatikan!\p\f"
 gText_1024_0046::
-	.string "Cliff telah meninggalkan kota ini, \ntapi takdirnya terletak di\nbahunya sendiri...\p"
+	.string "Cliff telah meninggalkan kota\nini, tapi takdirnya terletak\ndi bahunya sendiri...\p"
 gText_1024_0047::
-	.string "Aku yakin sebagian alasan \ndia pergi adalah karena dia tidak\nmempunyai cukup uang.\p\fKuharap aku bisa membantu \ndia lebih banyak lagi... \p"
+	.string "Aku yakin sebagian alasan\ndia pergi adalah karena dia\ntidak mempunyai cukup uang.\p\fKuharap aku bisa membantu\ndia lebih banyak lagi...\p"
 gText_1024_0048::
 	.string "Cliff melakukan banyak hal \nlebih baik sejak mendapatkan\npekerjaan di kilang anggur.\p\fSemuanya berkat kamu.\p"
 gText_1024_0049::
 	.string "Kaulah yang menyelamatkan\nCliff. \p\fAkhir-akhir ini, aku berpikir \nbahwa kekuatan manusia untuk\nmenyelamatkan manusia lain \nsangat besar. \p"
 gText_1024_0050::
-	.string "Tahukah kamu bahwa Cliff \ndatang ke Gereja hampir\nsetiap hari untuk mengaku dosa?\p"
+	.string "Tahukah kamu bahwa Cliff\ndatang ke Gereja hampir setiap\nhari untuk mengaku dosa?\p"
 gText_1024_0051::
-	.string "Semua dosa kita diampuni\nsegera setelah kita berkeinginan\nmengakuinya!\p"
+	.string "Semua dosa kita diampuni\nsegera setelah kita\nberkeinginan mengakuinya!\p"
 gText_1024_0052::
 	.string "Terkadang aku bertanya-tanya tentang\nJeff.  Dia tampaknya tidak\nmenangani stres dengan baik...!\p"
 gText_1024_0053::
@@ -112,19 +112,19 @@ gText_1024_0053::
 gText_1024_0054::
 	.string "Setiap kali cuaca buruk\npada hari Rabu, Dokter\n membawakanku sebotol anggur\p\ndan kami mengobrol.\p"
 gText_1024_0055::
-	.string "Jadi...Aku sebenarnya berharap \nhujan di hari Rabu sekarang!\p"
+	.string "Jadi...Aku sebenarnya berharap\nhujan di hari Rabu sekarang!\p"
 gText_1024_0056::
 	.string "Kami tidak membicarakan \napa pun secara khusus, tapi\nAku masih sangat menikmatinya.\p"
 gText_1024_0057::
 	.string "Selamat malam untukmu.\p"
 gText_1024_0058::
-	.string "Aku tidur di ruang bawah tanah Gereja\n. \p"
+	.string "Aku tidur di ruang\nbawah tanah Gereja .\p"
 gText_1024_0059::
 	.string "Ha ha. Hanya bercanda.\p"
 gText_1024_0060::
-	.string "Apakah kamu ingin tahu mengapa aku\ntidak berkhotbah di kota?\p"
+	.string "Apakah kamu ingin tahu mengapa\naku tidak berkhotbah di kota?\p"
 gText_1024_0061::
-	.string "Orang-orang di sini hidup sesuai keinginan \nDewi Panen mereka \njuga. \p\fTidak ada yang perlu aku \najarkan!\p"
+	.string "Orang-orang di sini\nhidup sesuai keinginan\nDewi Panen mereka juga.\p\fTidak ada yang\nperlu aku ajarkan!\p"
 gText_1024_0062::
 	.string "Tapi, di sinilah aku tinggal, \njadi sekarang aku harus mencari \njalan lain untuk diikuti. \p"
 @ pad hex: 000000

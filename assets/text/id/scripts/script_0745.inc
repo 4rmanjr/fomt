@@ -37,7 +37,7 @@ gText_0745_0016::
 gText_0745_0017::
 	.string "Mari kita lihat...\p"
 gText_0745_0018::
-	.string "Dear Ellen,\nAku menulis ini pada \nhari cucu kami Elli\n lahir. \nAku benar-benar bahagia, dan\nbersyukur memilikimu sebagai\nistriku. Terima kasih. \nKapan kamu akan membaca\nsurat ini? Aku terlalu malu\nuntuk memberikannya kepadamu secara langsung,\njadi aku akan menyembunyikannya di sini saja.\nTolong, meskipun kamu \nmenemukan ini, jangan\nberi tahu aku kamu menemukannya.\nAkan sangat memalukan!\p"
+	.string "Dear Ellen, Aku menulis ini\npada hari cucu kami Elli\nlahir. Aku benar-benar\nbahagia, dan bersyukur\nmemilikimu sebagai istriku.\nTerima kasih. Kapan kamu\nakan membaca surat ini? Aku\nterlalu malu untuk\nmemberikannya kepadamu secara\nlangsung, jadi aku akan\nmenyembunyikannya di sini\nsaja. Tolong, meskipun kamu\nmenemukan ini, jangan beri\ntahu aku kamu menemukannya.\nAkan sangat memalukan!\p"
 gText_0745_0019::
 	.string "Tak percaya dia menulis ini\nsaat aku lahir!...\p\fKenapa tak diberikannya\npadamu, Nenek?\p"
 gText_0745_0020::

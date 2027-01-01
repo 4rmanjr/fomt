@@ -13,7 +13,7 @@ gText_0819_0004::
 gText_0819_0005::
 	.string "Bagaimana kamu bisa melakukan sesuatu\nseperti itu kepada semua orang!?\p\fBagaimana kamu bisa menghina kami \nseperti itu?!\p"
 gText_0819_0006::
-	.string "Ini adalah kesalahan besar\nyang kamu buat. \nAku tahu semua orang membuat \nkesalahan ketika mereka masih muda, \ntapi ini sungguh sangat\ntidak bisa dimaafkan!\nMengapa kamu tidak bijak?\p"
+	.string "Ini adalah kesalahan\nbesar yang kamu buat. Aku\ntahu semua orang membuat\nkesalahan ketika mereka\nmasih muda, tapi ini sungguh\nsangat tidak bisa dimaafkan!\nMengapa kamu tidak bijak?\p"
 gText_0819_0007::
 	.string "Kamu tidak punya alasan! \nIni merupakan penghinaan terhadap Alam!\p"
 gText_0819_0008::
@@ -23,13 +23,13 @@ gText_0819_0009::
 gText_0819_0010::
 	.string "Semua orang di Kota Mineral \n marah padamu!\p\fJika kamu tidak berdamai, \nAku akan terpaksa \nmenangkapmu!\p"
 gText_0819_0011::
-	.string "Aku juga suka bercanda dengan \norang, tapi ini \nberbeda! \p\nBagaimana kamu bisa begitu jahat...!?\p"
+	.string "Aku juga suka bercanda\ndengan orang, tapi ini\nberbeda!\pBagaimana kamu bisa\nbegitu jahat...!?\p"
 gText_0819_0012::
 	.string "Butuh banyak hal untuk membuatku \nmarah, tapi kamu sudah \nmelakukannya kali ini...!\p"
 gText_0819_0013::
-	.string "Bagaimana kamu bisa begitu \ntidak berpikir! Dan aku juga dulu \n menyukaimu!\p"
+	.string "Bagaimana kamu bisa begitu\ntidak berpikir! Dan aku\njuga dulu menyukaimu!\p"
 gText_0819_0014::
-	.string "Para dewa pasti akan menghukum \nkamu jika kamu melanjutkan ini\nkebodohan!\p"
+	.string "Para dewa pasti akan\nmenghukum kamu jika kamu\nmelanjutkan ini kebodohan!\p"
 gText_0819_0015::
 	.string "Apakah kamu terlalu bodoh untuk memikirkan \napa yang membuat orang \nsangat marah!?...\p"
 gText_0819_0016::
@@ -37,7 +37,7 @@ gText_0819_0016::
 gText_0819_0017::
 	.string "Aku bahkan pernah mendengar tentangmu \ndi kota tempat tinggalku!\p\fKamu seharusnya malu pada\ndirimu sendiri, lho!\p"
 gText_0819_0018::
-	.string "Kamu telah berhasil membangkitkan\nbahkan kemarahan aku. Segera perbaiki \ncaramu!\p"
+	.string "Kamu telah berhasil\nmembangkitkan bahkan kemarahan\naku. Segera perbaiki caramu!\p"
 gText_0819_0019::
 	.string "Apakah kamu masih menggunakan Golden\nLumber? \p\fSungguh orang yang mengerikan!\nIni merupakan penghinaan bagi semua orang,\njadi segera hapus!\p"
 @ pad hex: 000000

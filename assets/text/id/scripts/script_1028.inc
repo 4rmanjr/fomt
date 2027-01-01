@@ -12,13 +12,13 @@ gText_1028_0003::
 gText_1028_0004::
 	.string "Terima kasih banyak. \nAku bisa menggunakan ini. \p"
 gText_1028_0005::
-	.string "Untuk apa ini?\nApa yang kamu harapkan dari aku \nlakukan dengan ini?!...\p"
+	.string "Untuk apa ini? Apa yang\nkamu harapkan dari aku\nlakukan dengan ini?!...\p"
 gText_1028_0006::
 	.string "Kamu menganggapku apa,\norang bodoh?!\p\fKembalikan ini ke tempat\nasalnya!\p"
 gText_1028_0007::
 	.string "Ha...Aku melihat hal-hal \nseperti ini setiap hari di \ngunung. \p"
 gText_1028_0008::
-	.string "Apakah kamu mencoba menakut-nakuti\naku, atau apa!?\nAku tidak suka bermain game!\p"
+	.string "Apakah kamu mencoba\nmenakut-nakuti aku, atau apa!?\nAku tidak suka bermain game!\p"
 gText_1028_0009::
 	.string "Jika putriku masih\nhidup, dia akan cukup umur\nuntuk memakai ini...\p\fMengapa kamu tidak memberikannya kepada \nKaren di Supermarket?\p"
 gText_1028_0010::
@@ -26,7 +26,7 @@ gText_1028_0010::
 gText_1028_0011::
 	.string "Apa yang terjadi? Aku merasa \nagak pusing...\p"
 gText_1028_0012::
-	.string "Apakah kamu suka Pancake Gurih?\nYang kamu lakukan hanyalah menambahkan \nbahan dan \p\ngoreng!\p"
+	.string "Apakah kamu suka Pancake\nGurih? Yang kamu lakukan\nhanyalah menambahkan bahan dan\p\ngoreng!\p"
 gText_1028_0013::
 	.string "Yang kamu butuhkan hanyalah...\nApa itu tadi...?\p\fOh ya! Tepung, dan...Telur,\ndan...Kubis! Itu dia!\p\f"
 gText_1028_0014::
@@ -34,17 +34,17 @@ gText_1028_0014::
 gText_1028_0015::
 	.string "Jika kamu ingin \nmenikah, kamu harus menjaga\nkeluargamu selamanya!\p"
 gText_1028_0016::
-	.string "Aku mendengar bahwa peralatan\nyang mereka dapatkan di \n\xFF+ semuanya\p\nyang terbaik. Kamu harus pergi \nlihat.\p"
+	.string "Aku mendengar bahwa\nperalatan yang mereka\ndapatkan di \xFF+ semuanya\pyang terbaik.\nKamu harus\npergi lihat.\p"
 gText_1028_0017::
 	.string "Dahulu kala, seorang pria bernama \nLouis tinggal di rumah aku.\p\fDia mempelajari serangga, dan berkata \nbahwa Kota Mineral penuh \nserangga langka. \p\fSuatu hari, dia pergi keluar untuk \nmenangkap kupu-kupu dan \ntidak pernah kembali!\p"
 gText_1028_0018::
-	.string "Aku sedang beristirahat sekarang. \nJangan ganggu aku. \nKembali lagi nanti. \p"
+	.string "Aku sedang beristirahat\nsekarang. Jangan ganggu\naku. Kembali lagi nanti.\p"
 gText_1028_0019::
 	.string "Jangan ganggu aku jika kamu\ntidak bertanya tentang pekerjaan.\p"
 gText_1028_0020::
-	.string "Apa yang kamu inginkan, \p\f\xFF!?\nJangan pedulikan aku, aku kasar pada \nsemua orang. \p"
+	.string "Apa yang kamu inginkan,\p\f\xFF!? Jangan pedulikan\naku, aku kasar pada\nsemua orang.\p"
 gText_1028_0021::
-	.string "Tinggal sendirian di\npegunungan, terkadang kamu \nmelihat hal-hal aneh...\p\fTapi aku tidak pernah bisa menjelaskannya, \n.\p"
+	.string "Tinggal sendirian di\npegunungan, terkadang kamu\nmelihat hal-hal aneh...\p\fTapi aku tidak pernah\nbisa menjelaskannya, .\p"
 gText_1028_0022::
 	.string "Berhati-hatilah saat mendaki\ngunung sendiri. \p"
 gText_1028_0023::
@@ -62,7 +62,7 @@ gText_1028_0028::
 gText_1028_0029::
 	.string "Aku suka datang ke kota pada\nSabtu. Beli telur dan susu,\nhal-hal seperti itu. \p"
 gText_1028_0030::
-	.string "Jika aku berada di \ngunung terlalu lama, orang-orang akan\nmelupakanku, dan aku\p\ntidak akan bekerja!...\p"
+	.string "Jika aku berada di gunung\nterlalu lama, orang-orang\nakan melupakanku, dan aku\ptidak akan\nbekerja!...\p"
 gText_1028_0031::
 	.string "Terus berkarya,\n\xFF!?\p"
 gText_1028_0032::
@@ -76,7 +76,7 @@ gText_1028_0035::
 gText_1028_0036::
 	.string "Oh, itu kamu, \xFF!. \p"
 gText_1028_0037::
-	.string "Jika kamu tidak segera turun dari \ngunung, kamu akan \nterperangkap dalam kegelapan.\p"
+	.string "Jika kamu tidak segera turun\ndari gunung, kamu akan\nterperangkap dalam kegelapan.\p"
 gText_1028_0038::
 	.string "Halo!\nBagaimana kabarnya?\p"
 gText_1028_0039::

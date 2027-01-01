@@ -4,31 +4,31 @@
 gText_1063_0000::
 	.string "Untuk bercocok tanam, pertama-tama gunakan \nCangkulmu untuk mengolah ladangmu. \p\fTekan Tombol B untuk menggunakan\nAlat yang sedang dipakai. \p"
 gText_1063_0001::
-	.string "Kamu tidak bisa mencangkul jika ada\nhalangan di jalannya. \p\fGunakan Sabit untuk memotong Gulma,\natau mencabutnya dan membuangnya\n. \p"
+	.string "Kamu tidak bisa mencangkul\njika ada halangan di jalannya.\p\fGunakan Sabit untuk memotong\nGulma, atau mencabutnya dan\nmembuangnya .\p"
 gText_1063_0002::
 	.string "Gunakan Tombol A untuk menarik\nrumput.\p"
 gText_1063_0003::
-	.string "Gunakan Tombol A untuk membuang \napa yang kamu pegang. \p"
+	.string "Gunakan Tombol A untuk\nmembuang apa yang kamu pegang.\p"
 gText_1063_0004::
-	.string "Gunakan Palu untuk menghancurkan\nBatu, atau ambil dan\nmembuangnya.\p"
+	.string "Gunakan Palu untuk\nmenghancurkan Batu, atau\nambil dan membuangnya.\p"
 gText_1063_0005::
-	.string "Namun, kamu tidak boleh membuang \nBatu di ladangmu.\p\fKamu harus membawanya ke\ntepi air. \p"
+	.string "Namun, kamu tidak boleh\nmembuang Batu di ladangmu.\p\fKamu harus membawanya\nke tepi air.\p"
 gText_1063_0006::
 	.string "Kamu tidak dapat mengangkat Batu berukuran besar atau\nsangat besar. \p\fKamu harus meningkatkan \nPalu kamu di \nPandai Besi untuk menghancurkannya.\p"
 gText_1063_0007::
 	.string "Tahan Tombol B untuk \nmengisi daya Palumu, lalu\nmelepaskannya. \p\nKamu tidak dapat mengisi daya \nPalu sampai kamu meningkatkan \nit. \p"
 gText_1063_0008::
-	.string "Gunakan Kapakmu untuk membersihkan \nCabang, atau ambil \ndan buang. \p"
+	.string "Gunakan Kapakmu untuk\nmembersihkan Cabang,\natau ambil dan buang.\p"
 gText_1063_0009::
 	.string "Kamu tidak dapat membuang \nCabang di ladang kamu. \nKamu harus membawanya ke \p\ntepi air. \p"
 gText_1063_0010::
 	.string "Kamu tidak dapat mengangkat Tunggul. \nKamu harus memotongnya dengan\nKapakmu setelah \p\npandai besi meningkatkannya.\p"
 gText_1063_0011::
-	.string "Gunakan Benih di tanah yang digarap untuk \nmenanamnya dalam pola 3x3\ndi sekitar kamu. \p\fHati-hati jangan sampai menabur benih \nbelum digarap. \p"
+	.string "Gunakan Benih di tanah yang\ndigarap untuk menanamnya dalam\npola 3x3 di sekitar kamu.\p\fHati-hati jangan sampai\nmenabur benih belum digarap.\p"
 gText_1063_0012::
 	.string "Kamu bisa membeli Benih di \nSupermarket atau\ntempat lain. \p"
 gText_1063_0013::
-	.string "Gunakan Kaleng Penyiram untuk menyiram \ntanaman kamu. \p\fPertama, kamu harus mengisinya\ndengan air. \p"
+	.string "Gunakan Kaleng Penyiram\nuntuk menyiram tanaman kamu.\p\fPertama, kamu harus\nmengisinya dengan air.\p"
 gText_1063_0014::
 	.string "Pakai Kaleng Penyiram, \nlalu tekan Tombol B \ndi dekat air. \p"
 gText_1063_0015::
@@ -36,7 +36,7 @@ gText_1063_0015::
 gText_1063_0016::
 	.string "Lanjutkan menyiram dan\ntanaman kamu akan mekar. \p"
 gText_1063_0017::
-	.string "Setelah tanaman mekar, tekan Tombol \nA untuk memanennya. \p"
+	.string "Setelah tanaman mekar, tekan\nTombol A untuk memanennya.\p"
 gText_1063_0018::
-	.string "Untuk mengirimkan hasil panen, \ntekan Tombol A di depan\nkotak Pengiriman. \p"
+	.string "Untuk mengirimkan hasil\npanen, tekan Tombol A di\ndepan kotak Pengiriman.\p"
 @ pad hex: 000000

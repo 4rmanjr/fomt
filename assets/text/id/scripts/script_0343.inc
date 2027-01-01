@@ -11,7 +11,7 @@ gText_0343_0003::
 gText_0343_0004::
 	.string "Selamat malam.\p"
 gText_0343_0005::
-	.string "Jika kamu tidak pergi ke\ntidur sekarang, kamu akan menyesalinya\ndi pagi hari!\p"
+	.string "Jika kamu tidak pergi ke\ntidur sekarang, kamu akan\nmenyesalinya di pagi hari!\p"
 gText_0343_0006::
 	.string "Selamat malam.\nKerja bagus hari ini!\p"
 gText_0343_0007::
@@ -35,7 +35,7 @@ gText_0343_0015::
 gText_0343_0016::
 	.string "Kamu kelihatan kelelahan!\nHari yang berat di pertanian, \n\xFF)?\p"
 gText_0343_0017::
-	.string "Hal terbaik untuk bekerja keras\nsehari adalah tidur \nmalam yang nyenyak!\p"
+	.string "Hal terbaik untuk bekerja\nkeras sehari adalah tidur\nmalam yang nyenyak!\p"
 gText_0343_0018::
 	.string "Apakah kamu tidak lelah?\nAku akan segera tidur.\nKamu juga harusnya.\p"
 gText_0343_0019::
@@ -57,17 +57,17 @@ gText_0343_0026::
 gText_0343_0027::
 	.string "Wah, hari-hari pasti akan berlalu\ncepat ketika kamu bekerja\nkeras dan menikmatinya! Malam!\p"
 gText_0343_0028::
-	.string "Tidakkah kamu merasa \nsedikit dingin padaku akhir-akhir ini?\p"
+	.string "Tidakkah kamu merasa sedikit\ndingin padaku akhir-akhir ini?\p"
 gText_0343_0029::
-	.string "Aku tahu kamu harus bekerja, tapi\n luangkan waktu untuk\naku juga!\p"
+	.string "Aku tahu kamu harus\nbekerja, tapi luangkan\nwaktu untuk aku juga!\p"
 gText_0343_0030::
 	.string "Selamat malam. \p"
 gText_0343_0031::
 	.string "Aku akan tidur nanti. Aku\ntidak lelah sekarang. \p"
 gText_0343_0032::
-	.string "Jangan khawatir! Aku tidak akan pergi\nke mana pun selagi kamu \ntidur!\p"
+	.string "Jangan khawatir! Aku\ntidak akan pergi ke mana\npun selagi kamu tidur!\p"
 gText_0343_0033::
-	.string "Kamu benar-benar terlihat lelah!\nTidurlah sekarang. \p"
+	.string "Kamu benar-benar terlihat\nlelah! Tidurlah sekarang.\p"
 gText_0343_0034::
 	.string "Beri tahu aku jika kamu \nbermimpi tentang aku!\p"
 gText_0343_0035::
@@ -91,6 +91,6 @@ gText_0343_0043::
 gText_0343_0044::
 	.string "Selamat malam, \xFF). \p"
 gText_0343_0045::
-	.string "Aku akan begadang, jadi kamu pergi \ntidur dulu, oke?\p"
+	.string "Aku akan begadang, jadi\nkamu pergi tidur dulu, oke?\p"
 gText_0343_0046::
 	.string "Tempat Tidur Besar\p"

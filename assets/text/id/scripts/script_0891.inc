@@ -31,7 +31,7 @@ gText_0891_0013::
 gText_0891_0014::
 	.string "...Ya. \p"
 gText_0891_0015::
-	.string "ibumu dan Rick?\p\fTerlalu baik untuk ditinggalkan,\nsepertinya...\p"
+	.string "ibumu dan Rick?\p\fTerlalu baik untuk\nditinggalkan, sepertinya...\p"
 gText_0891_0016::
 	.string "...\p"
 @ pad hex: 0000

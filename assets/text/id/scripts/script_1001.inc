@@ -26,13 +26,13 @@ gText_1001_0010::
 gText_1001_0011::
 	.string "......!!\p"
 gText_1001_0012::
-	.string "Itu lucu, tapi tolong jangan\nbiarkan binatang masuk ke dalam rumah,\nbudum.\p"
+	.string "Itu lucu, tapi tolong jangan\nbiarkan binatang masuk ke\ndalam rumah, budum.\p"
 gText_1001_0013::
 	.string "Aduh! \nApakah itu menggigit, kawan?\p"
 gText_1001_0014::
 	.string "Hebat sekali!\nBagaimana cara memainkannya?\nApakah ini mainan, kawan?\p"
 gText_1001_0015::
-	.string "Terima kasih banyak!\nIni benar-benar untukku, budum?\p"
+	.string "Terima kasih banyak! Ini\nbenar-benar untukku, budum?\p"
 gText_1001_0016::
 	.string "\p"
 gText_1001_0017::
@@ -46,11 +46,11 @@ gText_1001_0020::
 gText_1001_0021::
 	.string "Musim semi adalah musimnya\nPesta Teh, budum.\nApakah kamu suka Pesta Teh?\p"
 gText_1001_0022::
-	.string "Musim semi adalah musimnya\nPesta Teh, budum.\nJika kita mengadakan Pesta Teh\p\nsetiap hari, maukah kamu datang?\p"
+	.string "Musim semi adalah musimnya\nPesta Teh, budum. Jika\nkita mengadakan Pesta Teh\psetiap hari, maukah\nkamu datang?\p"
 gText_1001_0023::
 	.string "Saat musim semi tiba, \n Pesta Teh menjadi satu-satunya hal yang \n terpikirkan olehku, kawan!\p"
 gText_1001_0024::
-	.string "Kami mengirimkan undangan paty teh\n ke teman-teman kami.\p"
+	.string "Kami mengirimkan undangan\npaty teh ke teman-teman kami.\p"
 gText_1001_0025::
 	.string "Aku bertanggung jawab atas dekorasi\nuntuk Pesta Teh, budum.\p"
 gText_1001_0026::
@@ -70,7 +70,7 @@ gText_1001_0032::
 gText_1001_0033::
 	.string "Apa yang harus kita mainkan\nhari ini? Aku sangat bersemangat!\p"
 gText_1001_0034::
-	.string "Kamu adalah \nteman bermain favoritku, budum!\p"
+	.string "Kamu adalah teman bermain\nfavoritku, budum!\p"
 gText_1001_0035::
 	.string "Ada yang kamu butuhkan?\p"
 gText_1001_0036::

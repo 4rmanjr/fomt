@@ -22,13 +22,13 @@ gText_1020_0008::
 gText_1020_0009::
 	.string "Apakah kamu benar-benar memberikan \nini padaku? Tapi \nbagus sekali!...\p\fMungkin aku akan mengirimkannya ke Aja?\nAtau haruskah aku memberikannya ke \nManna?\p"
 gText_1020_0010::
-	.string "Apakah kamu benar-benar memberikan\nini padaku? \nAgak aneh...\p\fMungkin aku kirim ke\nAja. Aku ragu Manna akan\nmenyukainya!\p"
+	.string "Apakah kamu benar-benar\nmemberikan ini padaku?\nAgak aneh...\p\fMungkin aku kirim ke\nAja. Aku ragu Manna\nakan menyukainya!\p"
 gText_1020_0011::
-	.string "Parfum?! Apa yang \nseorang pria butuhkan dengan Parfum?\p\fApa?! Kamu bilang kamu \nmemberikannya kepadaku?!...\p"
+	.string "Parfum?! Apa yang seorang\npria butuhkan dengan Parfum?\p\fApa?! Kamu bilang kamu\nmemberikannya kepadaku?!...\p"
 gText_1020_0012::
 	.string "Heh heh...Semoga berhasil!\p"
 gText_1020_0013::
-	.string "Halo, \xFF!. \nJika kamu ingin membeli anggur, \npergi ke rumah.\p"
+	.string "Halo, \xFF!. Jika kamu\ningin membeli anggur,\npergi ke rumah.\p"
 gText_1020_0014::
 	.string "Mau bantu aku dan\nbicara dengan Manna? Aku yakin\nmenghargainya!\p"
 gText_1020_0015::
@@ -46,7 +46,7 @@ gText_1020_0020::
 gText_1020_0021::
 	.string "Hai, \xFF!. \p"
 gText_1020_0022::
-	.string "Apa yang kamu lakukan di sini \npada jam segini? Aku hanya menjual\nanggur di siang hari.\p"
+	.string "Apa yang kamu lakukan di sini\npada jam segini? Aku hanya\nmenjual anggur di siang hari.\p"
 gText_1020_0023::
 	.string "Hanya Manna dan aku yang tinggal\ndi sini sendirian, jadi kami senang\nsaat ada tamu yang datang!\p"
 gText_1020_0024::
@@ -54,17 +54,17 @@ gText_1020_0024::
 gText_1020_0025::
 	.string "Manna suka bicara, jadi\nmembeli wine darinya bisa \nmembutuhkan waktu lama. \p\fDia kesepian, jadi\nmaafkan dia. \p"
 gText_1020_0026::
-	.string "Apakah kamu menikmati\npekerjaan kamu? Minumlah segelas anggur\ndan nikmatilah!\p"
+	.string "Apakah kamu menikmati\npekerjaan kamu? Minumlah\nsegelas anggur dan nikmatilah!\p"
 gText_1020_0027::
-	.string "Kamu tahu apa yang mereka katakan: \nSegelas anggur sehari \nmenjauhkan dokter!\p"
+	.string "Kamu tahu apa yang mereka\nkatakan: Segelas anggur\nsehari menjauhkan dokter!\p"
 gText_1020_0028::
-	.string "Hari ini kita semua akan\nmakan di luar! Dulu kita makan \nkeluar dulu\p\nAja berangkat...\p"
+	.string "Hari ini kita semua akan\nmakan di luar! Dulu kita\nmakan keluar dulu\pAja\nberangkat...\p"
 gText_1020_0029::
 	.string "Hari ini aku pergi ke Gereja \nbersama Cliff.  \p\fAku belum pernah ke sana, tapi\nterkadang enak duduk\ndi tempat yang tenang, tahu?\p"
 gText_1020_0030::
-	.string "Apakah kamu datang untuk makan juga,\n\xFF!?\p"
+	.string "Apakah kamu datang untuk\nmakan juga, \xFF!?\p"
 gText_1020_0031::
-	.string "Terkadang aku tidak\nmengerti Manna!\p\fDia lebih suka bergosip dengan \ntetangga daripada mentraktir\nkita makan malam!\p"
+	.string "Terkadang aku tidak\nmengerti Manna!\p\fDia lebih suka bergosip\ndengan tetangga daripada\nmentraktir kita makan malam!\p"
 gText_1020_0032::
 	.string "Sepertinya kamu \nbekerja cukup keras.\nCliff juga menghabiskan banyak\p\njam.\p"
 gText_1020_0033::
@@ -78,7 +78,7 @@ gText_1020_0036::
 gText_1020_0037::
 	.string "Cliff juga berterima kasih padamu, \n. Jika dia tidak memiliki\npekerjaan ini, dia harus \p\nmeninggalkan kota!\p"
 gText_1020_0038::
-	.string "Apa yang kamu lakukan di sini\ndi ruang bawah tanah?\p\fJika kamu ingin membeli anggur, \nbeli di rumah. \p"
+	.string "Apa yang kamu lakukan di\nsini di ruang bawah tanah?\p\fJika kamu ingin membeli\nanggur, beli di rumah.\p"
 gText_1020_0039::
 	.string "Ruang bawah tanahnya menyenangkan, \n bukan? Apakah kamu mendengarnya?\nSuara anggur menua?\p\fAnggur juga hidup, lho.\p"
 gText_1020_0040::

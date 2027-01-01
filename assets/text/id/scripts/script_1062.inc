@@ -3,7 +3,7 @@
 gText_1062_0000::
 	.string "Kamu harus memberi hewanmu \nPakan Hewan tiap hari. \p\fAmbil Pakan Ternak dari \nTempat Pakan lalu taruh di\nKotak Pakan. \p"
 gText_1062_0001::
-	.string "Taruh satu gantang Pakan Ternak \ndi Kotak Pakan untuk setiap\nDomba yang kamu punya. \p\fJika kamu tidak memberi mereka\ncukup, Dombamu akan\nmenjadi tidak bahagia. \p"
+	.string "Taruh satu gantang Pakan\nTernak di Kotak Pakan untuk\nsetiap Domba yang kamu punya.\p\fJika kamu tidak memberi\nmereka cukup, Dombamu akan\nmenjadi tidak bahagia.\p"
 gText_1062_0002::
 	.string "Untuk memelihara hewan sehat,\nperlu banyak waktu\nbersama mereka. \p"
 gText_1062_0003::
@@ -13,21 +13,21 @@ gText_1062_0004::
 gText_1062_0005::
 	.string "Kalau pakai Kuas, kamu\njuga bisa menyikatnya. \p"
 gText_1062_0006::
-	.string "Kamu juga bisa memotong Wol dari\nDombamu dengan memakai \nGunting. \p"
+	.string "Kamu juga bisa memotong\nWol dari Dombamu dengan\nmemakai Gunting.\p"
 gText_1062_0007::
-	.string "Jika kamu menggunakan Clippers, \nkamu dapat mencukur Wol dari \nDomba dewasa. \p"
+	.string "Jika kamu menggunakan\nClippers, kamu dapat mencukur\nWol dari Domba dewasa.\p"
 gText_1062_0008::
 	.string "Kamu bisa menjual Wool dari \npertanian kamu dengan menekan Tombol \nA di depan \nKotak pengiriman.  \p"
 gText_1062_0009::
-	.string "Jika Domba kamu sakit, \nKamu dapat menyembuhkannya dengan \nPengobatan Hewan. \p\fIni dapat dibeli di\nPeternakan Unggas atau Yodel\nFarm. \p"
+	.string "Jika Domba kamu sakit,\nKamu dapat menyembuhkannya\ndengan Pengobatan Hewan.\p\fIni dapat dibeli di\nPeternakan Unggas\natau Yodel Farm.\p"
 gText_1062_0010::
-	.string "Kamu bisa menyembuhkan Domba yang sakit \ndengan menggunakan Obat Hewan\ndi sebelahnya. \p"
+	.string "Kamu bisa menyembuhkan Domba\nyang sakit dengan menggunakan\nObat Hewan di sebelahnya.\p"
 gText_1062_0011::
 	.string "Domba itu disembuhkan!\p"
 gText_1062_0012::
-	.string "Gunakan Ramuan Ajaib Domba\npada Domba dewasa untuk membuat \nhamil. \p\fIni dijual di Yodel Farm.\p"
+	.string "Gunakan Ramuan Ajaib\nDomba pada Domba dewasa\nuntuk membuat hamil.\p\fIni dijual di Yodel Farm.\p"
 gText_1062_0013::
-	.string "Gunakan Ramuan Ajaib Domba \ndi sebelah Domba dewasa yang sehat \nDomba yang belum dicukur untuk \nmenghamilinya. \p"
+	.string "Gunakan Ramuan Ajaib Domba\ndi sebelah Domba dewasa\nyang sehat Domba yang belum\ndicukur untuk menghamilinya.\p"
 gText_1062_0014::
 	.string "Domba sekarang sedang hamil.\p"
 gText_1062_0015::

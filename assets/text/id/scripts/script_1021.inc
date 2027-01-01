@@ -4,7 +4,7 @@
 gText_1021_0000::
 	.string "Oh, kamu adalah wajah baru\ndi sini, bukan? Oh, apakah kamu\n\xFF!? Thomas menyebutkan\nkamu, kalau dipikir-pikir.\nOh, maaf! Nama aku Manna.\nSuami aku Duke dan aku menjalankan\nPabrik Anggur Aja. Senang\nbertemu dengan kamu. Tidak banyak\ndi sekitar sini, tapi setidaknya\norang-orangnya baik! Cukup\nberi tahu aku jika kamu memerlukan \napa saja, oke? Aku harap aku \nbelum menutup telinga kamu!\p"
 gText_1021_0001::
-	.string "Ini untukku?\nTerima kasih banyak!\nKamu benar-benar pria yang hebat\n, kamu tahu itu? \nSuami aku bisa mengambil \nsatu atau dua pelajaran... \n"
+	.string "Ini untukku? Terima\nkasih banyak! Kamu\nbenar-benar pria yang\nhebat , kamu tahu\nitu? Suami aku bisa\nmengambil satu atau\ndua pelajaran..."
 gText_1021_0002::
 	.string "Adipati itu! Dia benar-benar \nlupa ini hari ulang tahunku,\njadi dia pergi minum dengan \ntemannya lagi! \p\f"
 gText_1021_0003::
@@ -12,85 +12,85 @@ gText_1021_0003::
 gText_1021_0004::
 	.string "Lalu dia akan lari ke \nSupermarket, dan, \nmeskipun hari Selasa\ndan toko tersebut tutup \p\f"
 gText_1021_0005::
-	.string "...dia akan berteriak pada Jeff untuk \nmenjualnya hadiah! \p\f"
+	.string "...dia akan berteriak pada\nJeff untuk menjualnya hadiah!\p\f"
 gText_1021_0006::
 	.string "!!!!!!! \p\f"
 gText_1021_0007::
-	.string "Lalu dia akan memberikannya kepada \nme seolah-olah tidak terjadi apa-apa \n! \p"
+	.string "Lalu dia akan memberikannya\nkepada me seolah-olah tidak\nterjadi apa-apa !\p"
 gText_1021_0008::
 	.string "Tahu apa yang akan aku lakukan? \nAku akan menukarnya dengan \nsesuatu yang sangat aku inginkan. \p\fDuke tidak akan menyadarinya karena \ndia tidak akan tahu apa yang \ndi dalamnya!... \p"
 gText_1021_0009::
 	.string "Bagaimanapun, terima kasih banyak! \napakah kamu selalu memberikan hadiah\nkepada penduduk kota seperti\njika kamu ingin memberikannya\nkepada beberapa orang, kamu harus memberikan \nkepada semua orang, sekarang! \nBukan hanya gadis-gadis cantik, \nkamu dengar?! Ha ha... \nPokoknya, sekali lagi terima kasih! \p"
 gText_1021_0010::
-	.string "Terima kasih! Kamu adalah anak yang \nsangat baik! \nSungguh hal yang menyegarkan \nsetelah sekian lama bertahan dengan \nseseorang seperti Duke \n...! \p"
+	.string "Terima kasih! Kamu\nadalah anak yang sangat\nbaik! Sungguh hal yang\nmenyegarkan setelah sekian\nlama bertahan dengan\nseseorang seperti Duke ...!\p"
 gText_1021_0011::
-	.string "Terima kasih. \nOh ya, apakah kamu memberi \norang apa yang mereka sukai? \nOrang yang berbeda menyukai \nhal yang berbeda, \njadi pastikan untuk memperhatikan \nreaksi mereka. \nMereka belum tentu langsung memberi tahu \nkamu, tetapi \njika kamu mengamatinya \ndengan cermat, kamu akan dapat\nmengetahui apakah mereka senang atau \ntidak. \p"
+	.string "Terima kasih. Oh ya, apakah\nkamu memberi orang apa yang\nmereka sukai? Orang yang\nberbeda menyukai hal yang\nberbeda, jadi pastikan\nuntuk memperhatikan reaksi\nmereka. Mereka belum tentu\nlangsung memberi tahu kamu,\ntetapi jika kamu\nmengamatinya dengan cermat,\nkamu akan dapat mengetahui\napakah mereka senang atau\ntidak.\p"
 gText_1021_0012::
-	.string "Maaf, tapi aku benar-benar \ntidak suka ini! \nAku akan menerimanya, tentu saja,\nkarena aku tahu maksud kamu baik.\nTetap saja, aku lebih memilih \nsesuatu yang sebenarnya aku \nsuka...\p"
+	.string "Maaf, tapi aku benar-benar\ntidak suka ini! Aku akan\nmenerimanya, tentu saja,\nkarena aku tahu maksud\nkamu baik. Tetap saja, aku\nlebih memilih sesuatu yang\nsebenarnya aku suka...\p"
 gText_1021_0013::
-	.string "Sekarang apa ini!? \nAku menyukaimu, jadi aku akan menerimanya\nitu, tapi orang lain mungkin akan \ngila, lho! \nKebanyakan orang di \nkota ini tidak memiliki\nselera humor yang baik, \njadi berhati-hatilah! \n"
+	.string "Sekarang apa ini!? Aku\nmenyukaimu, jadi aku\nakan menerimanya itu,\ntapi orang lain mungkin\nakan gila, lho!\nKebanyakan orang di\nkota ini tidak memiliki\nselera humor yang baik,\njadi berhati-hatilah!"
 gText_1021_0014::
-	.string "Kamu tidak hanya baik, \ntapi juga murni. \nStu juga sama. \nTerkadang dia sengaja menunjukkan padaku \nhal-hal menjijikkan, \n. Dia masih muda, \n, jadi aku biarkan dia \n lolos begitu saja! \p"
+	.string "Kamu tidak hanya baik,\ntapi juga murni. Stu\njuga sama. Terkadang\ndia sengaja menunjukkan\npadaku hal-hal\nmenjijikkan, . Dia masih\nmuda, , jadi aku biarkan\ndia lolos begitu saja!\p"
 gText_1021_0015::
 	.string "Ah! \nTahukah kamu aku tidak bisa \nmenahan ini!? \nAku akan memaafkanmu jika \nkamu tidak mengetahuinya. \p"
 gText_1021_0016::
-	.string "Benarkah? Ini untukku?\nAku benar-benar bisa menerimanya?!\nBerapa banyak yang harus kamu\nmembayar Saibara untuk membuat ini?\n"
+	.string "Benarkah? Ini untukku?\nAku benar-benar bisa\nmenerimanya?! Berapa banyak\nyang harus kamu membayar\nSaibara untuk membuat ini?"
 gText_1021_0017::
-	.string "Aku tidak tahu Saibara juga\nmembuat benda seperti ini!\p\fApakah kamu harus membawakannya\nbatu itu sendiri?\n"
+	.string "Aku tidak tahu Saibara juga\nmembuat benda seperti ini!\p\fApakah kamu harus\nmembawakannya\nbatu itu sendiri?"
 gText_1021_0018::
-	.string "Dia menuntut banyak uang \nuntuk pekerjaannya bukan? \nItu karena dia pria yang \nbangga! Gray terus \nmemberontak melawannya, tapi\nuntuk beberapa alasan dia tidak pernah\npergi...\p"
+	.string "Dia menuntut banyak uang\nuntuk pekerjaannya bukan?\nItu karena dia pria yang\nbangga! Gray terus\nmemberontak melawannya,\ntapi untuk beberapa alasan\ndia tidak pernah pergi...\p"
 gText_1021_0019::
-	.string "Tapi itu tidak jadi masalah sekarang,\n, karena dia punya \ncucu!\p\f"
+	.string "Tapi itu tidak jadi\nmasalah sekarang, ,\nkarena dia punya cucu!\p\f"
 gText_1021_0020::
-	.string "Bukankah itu bagus!\nApa? Maksudmu ini untukku?\nAku sangat senang! Terima kasih \nsangat banyak!\p"
+	.string "Bukankah itu bagus! Apa?\nMaksudmu ini untukku? Aku\nsangat senang! Terima\nkasih sangat banyak!\p"
 gText_1021_0021::
-	.string "Bukankah itu enak!\nBaunya harum sekali. Aku yakin \nkamu populer di kalangan \npara gadis!\p"
+	.string "Bukankah itu enak!\nBaunya harum sekali.\nAku yakin kamu populer\ndi kalangan para gadis!\p"
 gText_1021_0022::
-	.string "Apakah kamu memasak? \nAku akan memberi tahumu \nresep Bayam Rebus yang enak?\nJangan lupa, sekarang.\nYang harus kamu lakukan hanyalah merebus\nBayam dalam panci lalu\ntaruh kecap asin di atasnya.\nSesederhana itu!\nApakah kamu yakin tidak? perlu\nuntuk menuliskannya? Ya, \nkalau kamu bilang begitu!\p"
+	.string "Apakah kamu memasak? Aku akan\nmemberi tahumu resep Bayam\nRebus yang enak? Jangan lupa,\nsekarang. Yang harus kamu\nlakukan hanyalah merebus\nBayam dalam panci lalu taruh\nkecap asin di atasnya.\nSesederhana itu! Apakah kamu\nyakin tidak? perlu untuk\nmenuliskannya? Ya, kalau kamu\nbilang begitu!\p"
 gText_1021_0023::
 	.string "Itu bukan untukku, kan?\nYah, itu melegakan!\nNah, maukah kamu memberi tahuku siapa\ngadis yang beruntung itu?\nAtau, apakah kamu terlalu gugup untuk\nberi tahu aku? Hee-hee...\p"
 gText_1021_0024::
 	.string "Dengarkan ini, \xFF!.\nHari-hari ini putriku\nmenulis surat kepadaku\nmiliknya seminggu sekali! \p\fDia tidak pernah menulis sama sekali\nsemuanya, tapi Sasha meyakinkan \ndia. Syukurlah untuk \nteman, itulah yang aku katakan!\p"
 gText_1021_0025::
-	.string "Hai, \xFF!,\napa kabarmu dong?\nBagaimana kamu menikmati kehidupan\nbertani?\nMaaf, aku tidak bisa bicara dengan benar\nsekarang. Aku sedang dalam perjalanan ke \nRose Square!\p"
+	.string "Hai, \xFF!, apa kabarmu\ndong? Bagaimana kamu\nmenikmati kehidupan\nbertani? Maaf, aku tidak\nbisa bicara dengan benar\nsekarang. Aku sedang dalam\nperjalanan ke Rose Square!\p"
 gText_1021_0026::
 	.string "Baru-baru ini aku berhenti \nmengobrol dengan\nwanita lain di Rose Square. \nJauh lebih menyenangkan \nberbicara dengan Duke dan \nCliff di Bar!\p"
 gText_1021_0027::
-	.string "Ahh...kuharap ini akan beres\nnanti! Kapanpun aku ingin \npergi ke suatu tempat, hujan turun!\nAku bosan berbicara \nhanya kepada keluargaku...\nLagipula mereka tidak pernah mendengarkanku \n!\p"
+	.string "Ahh...kuharap ini akan beres\nnanti! Kapanpun aku ingin\npergi ke suatu tempat, hujan\nturun! Aku bosan berbicara\nhanya kepada keluargaku...\nLagipula mereka tidak pernah\nmendengarkanku !\p"
 gText_1021_0028::
-	.string "Cliff suka mendengar Carter\nberbicara di Gereja.\nApa yang dia katakan tidak pernah \n masuk akal bagiku!.\p"
+	.string "Cliff suka mendengar Carter\nberbicara di Gereja. Apa\nyang dia katakan tidak\npernah masuk akal bagiku!.\p"
 gText_1021_0029::
-	.string "Saat ini aku akan \nke rumah Anna. Sasha \nmuak padaku, dan Lillia \ndalam suasana hati yang buruk secara permanen.\nAnna benar-benar orang suci!\p"
+	.string "Saat ini aku akan ke rumah\nAnna. Sasha muak padaku, dan\nLillia dalam suasana hati\nyang buruk secara permanen.\nAnna benar-benar orang suci!\p"
 gText_1021_0030::
 	.string "Percayakah kamu dengan waktu?!\nHari sepertinya berlalu \nbegitu cepat! Aku tidak bisa membuang\nlebih banyak waktu untuk berbicara dengan Duke!\p"
 gText_1021_0031::
 	.string "Kamu bangun pagi,\n\xFF!. Aku kira kamu\ntidak bisa tidur jika kamu menjalankan\npertanian sendirian!\nApa? Kamu bilang kamu kadang-kadang\nmelakukannya?! Ya, aku katakan sekali dalam \nsementara kamu layak istirahat!\nJangan terlalu keras pada\ndiri sendiri - itulah yang \nAku selalu katakan!\p"
 gText_1021_0032::
-	.string "Hai, \xFF!.\nApakah kamu masih di sini?\nKamu bekerja terlalu keras, hanya \nseperti Elli, \ncucu Ellen. \nDia tidak hanya bekerja untuk\nDokter, tapi dia juga mencoba\nmembantu membesarkan Stu! Sungguh \ngadis yang malang!...\nStu juga sering kesepian.\nAnak yang malang!...Tidakkah kamu\nberpikir begitu, \xFF!?\p"
+	.string "Hai, \xFF!. Apakah kamu\nmasih di sini? Kamu bekerja\nterlalu keras, hanya seperti\nElli, cucu Ellen. Dia tidak\nhanya bekerja untuk Dokter,\ntapi dia juga mencoba\nmembantu membesarkan Stu!\nSungguh gadis yang\nmalang!... Stu juga sering\nkesepian. Anak yang\nmalang!...Tidakkah kamu\nberpikir begitu, \xFF!?\p"
 gText_1021_0033::
-	.string "Aku tahu aku belum banyak bicara dengan \nkamu, tapi \nputriku pergi untuk tinggal di\nkota lain.\nDan...suamiku Duke \nmenghabiskan setiap malam untuk minum\ndi Bar! Bagaimana semuanya\nmenjadi seperti ini...?\p"
+	.string "Aku tahu aku belum banyak\nbicara dengan kamu, tapi\nputriku pergi untuk tinggal\ndi kota lain. Dan...suamiku\nDuke menghabiskan setiap\nmalam untuk minum di Bar!\nBagaimana semuanya menjadi\nseperti ini...?\p"
 gText_1021_0034::
-	.string "Aku merasa sangat kesepian, aku akhirnya\nberbicara dengan banyak orang,\ntapi pada akhirnya hanya \nmembuatku semakin merindukan putriku\nbahkan lebih!...\nKamu datang ke kota ini oleh\nsendiri, bukan? \nBetapa beraninya!\p"
+	.string "Aku merasa sangat kesepian,\naku akhirnya berbicara dengan\nbanyak orang, tapi pada\nakhirnya hanya membuatku\nsemakin merindukan putriku\nbahkan lebih!... Kamu datang\nke kota ini oleh sendiri,\nbukan? Betapa beraninya!\p"
 gText_1021_0035::
 	.string "Hai, \xFF!!\nApakah kamu sudah banyak bicara dengan Kai\n? Dia pertama kali datang ke kota\nketika dia masih remaja.\nDia meminta Gotz - dia adalah \npenebang kayu yang tinggal di\npegunungan - untuk membangunkannya sebuah pondok \n di Pantai Mineral.\p"
 gText_1021_0036::
 	.string "Lalu, Kai mengecat \nrumah barunya dengan warna putih! Sungguh\nhal yang aneh untuk dilakukan!\nCarter adalah topik besar \npercakapan ketika dia pertama kali \ndatang ke kota juga, tapi \nKai tampaknya mengganggu semua \npria lain.\nJika aku bilang aku menyukai Kai, \nDuke-ku akan meledakkannya atas!\nPria sangat konyol ketika mereka\nterlalu sombong!\p"
 gText_1021_0037::
-	.string "Hai, \xFF!.\nBagaimana kehidupan di pertanian?\nBerbicara tentang pertanian,\ngadis dari Peternakan Yodel meninggalkan \nkota ini pada waktu yang sama\nsebagai putri aku sendiri. \nBarley sudah sangat tua, \ndan dia sendirian!\nAku merasa sangat kasihan padanya...\nDan, ketika dia akhirnya \nkembali, setelah 10 tahun, \nJoanna membawa kembali \ngadis kecil bersamanya!\nBarley pasti sangat\nkaget! Lalu, sebagai tambahan \noff, Joanna meninggalkan gadis kecilnya\n, May, dan berangkat \nlagi! Aku merasa kasihan pada\ngadis kecil yang malang...!\p"
+	.string "Hai, \xFF!. Bagaimana\nkehidupan di pertanian?\nBerbicara tentang pertanian,\ngadis dari Peternakan Yodel\nmeninggalkan kota ini pada\nwaktu yang sama sebagai putri\naku sendiri. Barley sudah\nsangat tua, dan dia sendirian!\nAku merasa sangat kasihan\npadanya... Dan, ketika dia\nakhirnya kembali, setelah 10\ntahun, Joanna membawa kembali\ngadis kecil bersamanya! Barley\npasti sangat kaget! Lalu,\nsebagai tambahan off, Joanna\nmeninggalkan gadis kecilnya ,\nMay, dan berangkat lagi! Aku\nmerasa kasihan pada gadis\nkecil yang malang...!\p"
 gText_1021_0038::
-	.string "Putri Barley, Joanna\n tidak akan kembali sampai sekarang.\nBarley mengatakan bahwa dia \ntidak akan menyerahkan May hingga\nJoanna bahkan jika dia kembali\ndan mencoba membawanya pergi.\nItu bukan urusanku, \ntentu saja, tapi bisakah kamu \nbayangkan dampaknya\n terhadap May yang malang!?...\p"
+	.string "Putri Barley, Joanna tidak\nakan kembali sampai sekarang.\nBarley mengatakan bahwa dia\ntidak akan menyerahkan May\nhingga Joanna bahkan jika dia\nkembali dan mencoba membawanya\npergi. Itu bukan urusanku,\ntentu saja, tapi bisakah kamu\nbayangkan dampaknya terhadap\nMay yang malang!?...\p"
 gText_1021_0039::
 	.string "Halo, \xFF!.\nBagaimana kabar peternakannya?\n"
 gText_1021_0040::
-	.string "Kamu belum pernah mendengar tentang \nRod, bukan? \nDia suami Lillian, \ndan orang yang membawa\npengirim Zack ke kota ini.\nKetika Rod bertemu Zack dalam \nperjalanannya, dan mendengar bahwa dia\ntidak punya keluarga atau pekerjaan, dia\nsegera membawanya\nkembali ke rumahnya sendiri. \nSegala sesuatunya pasti banyak bergerak\nlebih lancar di sini\ndengan Zack yang sedang bekerja,\nitu pasti!\p"
+	.string "Kamu belum pernah mendengar\ntentang Rod, bukan? Dia suami\nLillian, dan orang yang\nmembawa pengirim Zack ke kota\nini. Ketika Rod bertemu Zack\ndalam perjalanannya, dan\nmendengar bahwa dia tidak\npunya keluarga atau pekerjaan,\ndia segera membawanya kembali\nke rumahnya sendiri. Segala\nsesuatunya pasti banyak\nbergerak lebih lancar di sini\ndengan Zack yang sedang\nbekerja, itu pasti!\p"
 gText_1021_0041::
 	.string "Tapi tahukah kamu?\nZack jatuh cinta pada \nLillia! Dia adalah istri dari \nseseorang yang menyelamatkannya, jadi\ndia tidak bisa menindaklanjutinya, tapi dia\ntidak bisa melupakan cintanya, \njuga! Oh, kemanusiaan!\nLillian bukan tipe \norang yang akan \nmenyadarinya, dan tentu saja aku\ntidak akan pernah memberi tahunya.\n\x22Jangan membuat masalah\x22,\nadalah apa yang selalu aku katakan!\p"
 gText_1021_0042::
-	.string "Dan bagaimana kabarmu\nhari ini, \xFF!?\nAku baru saja selesai berbicara \ndengan Anna. Dia dulu tinggal\ndekat tempat tinggal putriku\n sekarang. Aku ingin tahu\nkehidupan seperti apa yang dia jalani...\p"
+	.string "Dan bagaimana kabarmu hari\nini, \xFF!? Aku baru saja\nselesai berbicara dengan Anna.\nDia dulu tinggal dekat tempat\ntinggal putriku sekarang. Aku\ningin tahu kehidupan seperti\napa yang dia jalani...\p"
 gText_1021_0043::
 	.string "Anna hebat dalam membuat\nsuguhan, jadi aku selalu menikmati \nkunjungannya di hari Sabtu.\p"
 gText_1021_0044::
-	.string "Dengarkan ini!\nItu adalah sesuatu yang baru saja \ndengar!...\n...lalu dia...\n...lalu dia...\nBisakah kamu percaya dia \nmengatakan itu!?\p"
+	.string "Dengarkan ini! Itu\nadalah sesuatu yang\nbaru saja dengar!...\n...lalu dia...\n...lalu dia...\nBisakah kamu percaya\ndia mengatakan itu!?\p"
 gText_1021_0045::
 	.string "........................\p"
 gText_1021_0046::
@@ -100,19 +100,19 @@ gText_1021_0047::
 gText_1021_0048::
 	.string "Menurut kamu mengapa dia...\p"
 gText_1021_0049::
-	.string "Iya! Itu cocok \ndengan apa yang aku dengar dari...\p"
+	.string "Iya! Itu cocok dengan apa\nyang aku dengar dari...\p"
 gText_1021_0050::
 	.string "Halo, \xFF!.\nMendengar gosip menarik \nakhir-akhir ini?\p"
 gText_1021_0051::
-	.string "Percayakah kamu!\nDuke membuka tab lain di\nSupermarket!\n5000G! Aku sangat malu!\nDia bahkan tidak memberi tahuku!\p"
+	.string "Percayakah kamu! Duke\nmembuka tab lain di\nSupermarket! 5000G! Aku\nsangat malu! Dia bahkan\ntidak memberi tahuku!\p"
 gText_1021_0052::
 	.string "Jeff bahkan tidak boleh membiarkan\nDuke membeli barang secara kredit\nlagi! Lagi pula,\nsayalah yang harus membayarnya \nsemua! Doug juga memberi tahuku \nbahwa Duke menelepon Aja dari\nPenginapan hampir setiap hari!\nBayangkan saja tagihan telepon\n! Apa yang harus dilakukan seorang istri?!\p"
 gText_1021_0053::
 	.string "Halo, \xFF!.\nSejak Cliff mulai \ndatang, kami semua makan \ndi Penginapan pada hari Sabtu\nsebelum pergi ke Gereja.\nIni hampir seperti\nkeluarga sungguhan!\p"
 gText_1021_0054::
-	.string "Cliff juga memberikan pengaruh yang baik\npada Duke. \nHari ini dia hampir \nbahagia seperti saat Aja bersama\nkami! Cliff anak yang baik\n, dan dia serta Duke rukun\ndengan sangat baik!\p"
+	.string "Cliff juga memberikan\npengaruh yang baik pada Duke.\nHari ini dia hampir bahagia\nseperti saat Aja bersama\nkami! Cliff anak yang baik ,\ndan dia serta Duke rukun\ndengan sangat baik!\p"
 gText_1021_0055::
-	.string "Cliff juga anak yang baik,\n. Dia sangat pendiam dan \n penuh hormat. \nDia pergi ke Gereja\nsering, dan Carter memberi tahu kita \nbetapa sulitnya kehidupan yang dia alami.\nAku suka menjadi \nibu bagi anak laki-laki itu...\nJika dia mau, dia bahkan bisa\nmengambil alih kilang anggur dari\nkita saat kita pensiun...\nDuke tidak ingin merasa\nseperti dia menyerah pada Aja,\ntapi dia harus melihat ke\nmasa depan juga, tahu?\p"
+	.string "Cliff juga anak yang baik, .\nDia sangat pendiam dan penuh\nhormat. Dia pergi ke Gereja\nsering, dan Carter memberi\ntahu kita betapa sulitnya\nkehidupan yang dia alami. Aku\nsuka menjadi ibu bagi anak\nlaki-laki itu... Jika dia mau,\ndia bahkan bisa mengambil alih\nkilang anggur dari kita saat\nkita pensiun... Duke tidak\ningin merasa seperti dia\nmenyerah pada Aja, tapi dia\nharus melihat ke masa depan\njuga, tahu?\p"
 gText_1021_0056::
 	.string "Kamu harus \ntenang di Gereja!\p"
 @ pad hex: 000000

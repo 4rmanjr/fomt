@@ -4,7 +4,7 @@
 gText_0687_0000::
 	.string "\xFF), bangun!\nTolong, sekarang!\p"
 gText_0687_0001::
-	.string "Waktu bangun pagi ini,\n\xFF* jatuh dari tempat tidur\ndan terluka.\p\nApa yang harus kami lakukan?!...\p"
+	.string "Waktu bangun pagi ini,\n\xFF* jatuh dari tempat\ntidur dan terluka.\pApa yang harus\nkami lakukan?!...\p"
 gText_0687_0002::
 	.string "Waaa...!!!!\p"
 gText_0687_0003::

@@ -4,11 +4,11 @@
 gText_0994_0000::
 	.string "Hai, aku belum pernah melihatmu\ndi sekitar sini sebelumnya!\p\fAh...Aku tahu, kamu \n\xFF!, kan? \nThomas menyebutmu.\p\fAku Lillia. Senang sekali\nbertemu dengan kamu!\p"
 gText_0994_0001::
-	.string "Hari ini adalah hari ulang tahunku, \n lho. \p\fTerima kasih banyak!\p\fBerapa umurku...?\p"
+	.string "Hari ini adalah hari\nulang tahunku, lho.\p\fTerima kasih banyak!\p\fBerapa umurku...?\p"
 gText_0994_0002::
 	.string "Oh...Terima kasih banyak!\nSuamiku biasa\nmembawakanku ini...\p"
 gText_0994_0003::
-	.string "Terima kasih!\p\fAku berharap Rick tahu apa yang \nsuka juga...\p"
+	.string "Terima kasih!\p\fAku berharap Rick tahu\napa yang suka juga...\p"
 gText_0994_0004::
 	.string "Terima kasih!\p"
 gText_0994_0005::
@@ -22,7 +22,7 @@ gText_0994_0008::
 gText_0994_0009::
 	.string "Ini untukku? Benarkah?\p\fSudah lama sekali sejak\n seorang pria memberiku hadiah\n yang bagus! Tee-hee...\p"
 gText_0994_0010::
-	.string "Ini untukku...?\nTerima kasih...Aku tersanjung...\p"
+	.string "Ini untukku...? Terima\nkasih...Aku tersanjung...\p"
 gText_0994_0011::
 	.string "Suatu kali, suamiku pergi ke\nkota untuk membelikanku Parfum\nuntuk ulang tahunku, tapi dia \p\ntidak kembali sampai\nulang tahun setelah itu!\p"
 gText_0994_0012::
@@ -32,19 +32,19 @@ gText_0994_0013::
 gText_0994_0014::
 	.string "Suamiku mengirimiku pesan \nbeberapa waktu yang lalu, mengatakan dia\nakan menulis lebih banyak surat.\p\fAku ingin tahu di mana\ndia sekarang...?\p"
 gText_0994_0015::
-	.string "Oh, maafkan aku.\nSaat aku istirahat,\ntoko harus tutup.\p\fAnak-anakku tidak ada di rumah\nsepanjang waktu, jadi hanya aku\nyang bisa menjaga toko.\p"
+	.string "Oh, maafkan aku.\nSaat aku istirahat,\ntoko harus tutup.\p\fAnak-anakku tidak ada di rumah\nsepanjang waktu, jadi hanya\naku yang bisa menjaga toko.\p"
 gText_0994_0016::
 	.string "Aku tidak bisa mengurus\nAyam, jadi setidaknya aku\nharus menjaga \p\ntoko!\p"
 gText_0994_0017::
 	.string "Toko tutup \nhari ini, karena aku harus \npergi ke Klinik.\p"
 gText_0994_0018::
-	.string "Jika kamu datang untuk membeli Pakan Ayam\n, aku sarankan kamu membuatnya\n sendiri.\p\fAda Penggilingan di \npeternakan kamu, bukan? Kamu bisa \nmembuat Umpan di dalamnya.\p"
+	.string "Jika kamu datang untuk membeli\nPakan Ayam , aku sarankan kamu\nmembuatnya sendiri.\p\fAda Penggilingan di peternakan\nkamu, bukan? Kamu bisa membuat\nUmpan di dalamnya.\p"
 gText_0994_0019::
-	.string "Bagaimana \xFF*?\nAku yakin dia sudah berkembang pesat\nsekarang!\p"
+	.string "Bagaimana \xFF*? Aku yakin\ndia sudah berkembang pesat\nsekarang!\p"
 gText_0994_0020::
-	.string "Sasha bilang aku terlihat sangat\nmuda untuk usiaku dan tidak\nterlihat seperti nenek.\p"
+	.string "Sasha bilang aku terlihat\nsangat muda untuk usiaku dan\ntidak terlihat seperti nenek.\p"
 gText_0994_0021::
-	.string "Aku belum merasa\nbaik-baik saja akhir-akhir ini, jadi aku belum\nkeluar. \p\fItulah mengapa akhir-akhir ini aku jarang bertemu\nkamu.\p"
+	.string "Aku belum merasa baik-baik\nsaja akhir-akhir ini, jadi\naku belum keluar.\p\fItulah mengapa akhir-akhir\nini aku jarang bertemu kamu.\p"
 gText_0994_0022::
 	.string "Suamiku pergi mencari\nherbal untuk menyembuhkanku.\p\fAku berharap dia tetap tinggal\ndi rumah...\p"
 gText_0994_0023::
@@ -60,5 +60,5 @@ gText_0994_0027::
 gText_0994_0028::
 	.string "Akan menyenangkan untuk\nmelakukan sesuatu yang menyenangkan \nuntuk perubahan...\p"
 gText_0994_0029::
-	.string "Jika aku terlahir kembali, aku berharap\nAku menjadi seseorang yang sehat\nsepertimu, \xFF!!\p"
+	.string "Jika aku terlahir kembali, aku\nberharap Aku menjadi seseorang\nyang sehat sepertimu, \xFF!!\p"
 @ pad hex: 00

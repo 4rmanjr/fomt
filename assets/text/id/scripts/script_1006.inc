@@ -10,7 +10,7 @@ gText_1006_0002::
 gText_1006_0003::
 	.string "Aku sangat berterima kasih.\nDatanglah kapan saja,\nya?\p"
 gText_1006_0004::
-	.string "Terima kasih banyak!\nSungguh kejutan yang menyenangkan!\p"
+	.string "Terima kasih banyak! Sungguh\nkejutan yang menyenangkan!\p"
 gText_1006_0005::
 	.string "Kamu tak perlu repot-repot\nsegala ini.\p"
 gText_1006_0006::
@@ -24,15 +24,15 @@ gText_1006_0009::
 gText_1006_0010::
 	.string "Hadiah yang luar biasa,\nanak muda!...\p\fBukankah Saibara pernah memberiku\nsesuatu seperti ini...?\p"
 gText_1006_0011::
-	.string "Kamu akan memberikan \nsesuatu seperti ini kepada \nwanita tua kecil seperti aku...?\p\fAku merasa muda kembali!...\p"
+	.string "Kamu akan memberikan sesuatu\nseperti ini kepada wanita\ntua kecil seperti aku...?\p\fAku merasa muda kembali!...\p"
 gText_1006_0012::
 	.string "Parfum...\nHadiah yang luar biasa\nini, anak muda!\p\fAku merasa muda kembali!...\p"
 gText_1006_0013::
 	.string "Mau \nresep Sandwich yang enak?\p\fApa tadi...?\nOh ya, ini dia.\p\fPertama, oleskan Mentega pada \nbeberapa Roti, lalu masukkan\nbeberapa Mentimun dan \p\fTomat. Telur rebus \nenak juga.\p\fElli mencoba banyak masakan\nbaru di Stu lho.\p"
 gText_1006_0014::
-	.string "Bulu Biru ini \npasti membawaku kembali...\p\fAku diberikan milikku lebih dari \ndari 50 tahun yang lalu!\p"
+	.string "Bulu Biru ini pasti\nmembawaku kembali...\p\fAku diberikan milikku lebih\ndari dari 50 tahun yang lalu!\p"
 gText_1006_0015::
-	.string "Aku dengar anak dari\norang yang tinggal di \nLembah Lupakan-aku-jangan...Siapa\p\nnama mereka...? Oh ya,\p\f\xFF,! Aku mendengar\n\xFF, anak\n\xFF- adalah \p\nsangat lucu sekali!\p"
+	.string "Aku dengar anak dari orang\nyang tinggal di Lembah\nLupakan-aku-jangan...Siapa\pnama mereka...?\nOh ya,\p\f\xFF,! Aku\nmendengar \xFF,\nanak \xFF- adalah\psangat lucu\nsekali!\p"
 gText_1006_0016::
 	.string "Elli selalu membantu merawat\nStu, terutama \nsetelah kakiku sakit.\p"
 gText_1006_0017::
@@ -42,11 +42,11 @@ gText_1006_0018::
 gText_1006_0019::
 	.string "Dan bagaimana kabar\n\xFF*?\p\fKalau saja kakiku sembuh, aku\nbisa berkunjung!\p"
 gText_1006_0020::
-	.string "Pastinya menjadi \nlebih hangat, bukan?\nStu menunjukkan kepadaku serangga baru\p\nyang dia tangkap setiap hari!\p"
+	.string "Pastinya menjadi lebih hangat,\nbukan? Stu menunjukkan\nkepadaku serangga baru\pyang dia tangkap\nsetiap hari!\p"
 gText_1006_0021::
 	.string "Panas ini membuatku jadi\nngantuk! Mungkin aku akan\ntertidur sebentar...\p"
 gText_1006_0022::
-	.string "Wow, kamu sungguh \nberkeringat! Di dalam ruangan sejuk,\nkarena matahari tidak \p\nmenerpa rumah.\p"
+	.string "Wow, kamu sungguh\nberkeringat! Di dalam ruangan\nsejuk, karena matahari tidak\pmenerpa\nrumah.\p"
 gText_1006_0023::
 	.string "Saat berkeringat,\nkamu harus selalu mandi\nsaat mandi.\p\fJika tidak, kamu \nbisa masuk angin!\p"
 gText_1006_0024::

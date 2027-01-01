@@ -3,7 +3,7 @@
 gText_1060_0000::
 	.string "Kamu harus memberi hewanmu \nPakan Hewan tiap hari. \p\fAmbil Pakan Ternak dari \nTempat Pakan lalu taruh di\nKotak Pakan. \p"
 gText_1060_0001::
-	.string "Taruh satu gantang Pakan Ternak \ndi Kotak Pakan untuk setiap\nSapi yang kamu miliki. \p\fJika kamu tidak memberi mereka\ncukup, Sapi kamu akan\nmenjadi tidak bahagia. \p"
+	.string "Taruh satu gantang Pakan\nTernak di Kotak Pakan untuk\nsetiap Sapi yang kamu miliki.\p\fJika kamu tidak memberi\nmereka cukup, Sapi kamu\nakan menjadi tidak bahagia.\p"
 gText_1060_0002::
 	.string "Untuk memelihara hewan sehat,\nperlu banyak waktu\nbersama mereka. \p"
 gText_1060_0003::
@@ -19,15 +19,15 @@ gText_1060_0007::
 gText_1060_0008::
 	.string "Kamu bisa menjual Susu dari \npeternakan kamu dengan menekan Tombol \nA di depan \p\nKotak pengiriman.  \p"
 gText_1060_0009::
-	.string "Jika Sapimu sakit, \nkamu bisa menyembuhkannya dengan \nObat Hewan. \p\fIni dapat dibeli di\nPeternakan Unggas atau Yodel\nFarm. \p"
+	.string "Jika Sapimu sakit, kamu\nbisa menyembuhkannya\ndengan Obat Hewan.\p\fIni dapat dibeli di\nPeternakan Unggas\natau Yodel Farm.\p"
 gText_1060_0010::
-	.string "Kamu bisa menyembuhkan Sapi yang sakit \ndengan menggunakan Obat Hewan\ndi sebelahnya. \p"
+	.string "Kamu bisa menyembuhkan Sapi\nyang sakit dengan menggunakan\nObat Hewan di sebelahnya.\p"
 gText_1060_0011::
 	.string "Sapi itu sembuh!\p"
 gText_1060_0012::
-	.string "Gunakan Ramuan Keajaiban Sapi\npada Sapi dewasa untuk membuat \nhamil. \p\fIni dijual di Yodel Farm.\p"
+	.string "Gunakan Ramuan Keajaiban\nSapi pada Sapi dewasa\nuntuk membuat hamil.\p\fIni dijual di Yodel Farm.\p"
 gText_1060_0013::
-	.string "Gunakan Ramuan Ajaib Sapi \ndi sebelah Sapi dewasa yang sehat\nuntuk menghamilinya. \p"
+	.string "Gunakan Ramuan Ajaib Sapi\ndi sebelah Sapi dewasa yang\nsehat untuk menghamilinya.\p"
 gText_1060_0014::
 	.string "Sapi itu sekarang sedang hamil.\p"
 gText_1060_0015::
@@ -39,7 +39,7 @@ gText_1060_0017::
 gText_1060_0018::
 	.string "Terakhir, biarkan Sapi kamu \n keluar untuk merumput. \p"
 gText_1060_0019::
-	.string "Kamu bisa mendorong Sapi kamu ke\narah tertentu dengan \nberdiri di belakangnya dan\p\nbergerak. \p"
+	.string "Kamu bisa mendorong Sapi\nkamu ke arah tertentu dengan\nberdiri di belakangnya dan\p\nbergerak. \p"
 gText_1060_0020::
 	.string "Beberapa jam setelah \ndibiarkan merumput, Sapi kamu\nakan memakan Rumput dewasa. \p\fDorong mereka menuju Gudang \nuntuk memasukkannya ke dalam lagi. \p"
 @ pad hex: 000000

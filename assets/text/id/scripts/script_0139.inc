@@ -46,7 +46,7 @@ gText_0139_0020::
 gText_0139_0021::
 	.string "Jadi kamu ingin menikah dengan\nDewi Panen?\nAku yakin dia sangat \p\ntersanjung oleh perhatianmu.\p\fDewi Panen kini\nsudah memaafkanmu.\p"
 gText_0139_0022::
-	.string "A-apa!?...Kamu \ningin menikahi Dewi\nPanen!? Itu penghujatan!\p\nTentu saja, aku juga, tapi...\nTunggu! Lupakan ucapanku!\p\fDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggungnya!\p"
+	.string "A-apa!?...Kamu ingin\nmenikahi Dewi Panen!?\nItu penghujatan!\pTentu saja, aku juga,\ntapi... Tunggu!\nLupakan ucapanku!\p\fDewi Panen belum memaafkanmu,\ndan suatu hari nanti kamu\nakan menanggungnya!\p"
 gText_0139_0023::
 	.string "Aku tidak peduli pada hewan."
 gText_0139_0024::
@@ -60,11 +60,11 @@ gText_0139_0027::
 gText_0139_0028::
 	.string "Keinginanmu bekerja keras\nsangat mengagumkan. Namun, \ntubuhmu punya batas.\p\fJika kamu bekerja sampai tumbang,\nkamu mengabaikan batas\nyang ditetapkan Dewi Panen \p\nbagi kita.\p\fLain kali, makan dan\nistirahatlah dulu sebelum\nbekerja keras.\p\fDewi Panen kini\nsudah memaafkanmu.\p"
 gText_0139_0029::
-	.string "Apa maksudmu, membiarkan\ntubuh yang diberikan orang tuamu \nrusak?\p\nKamu harus lebih\nmenghormati dan mensyukuri\ntubuhmu!!\p\fDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggung akibatnya!\p"
+	.string "Apa maksudmu, membiarkan\ntubuh yang diberikan\norang tuamu rusak?\pKamu harus lebih\nmenghormati dan\nmensyukuri\ntubuhmu!!\p\fDewi Panen belum memaafkanmu,\ndan suatu hari nanti kamu\nakan menanggung akibatnya!\p"
 gText_0139_0030::
 	.string "Jika penduduk kota tidak\nmenyukaimu, itu pasti ada \p\falasannya. Introspeksi dulu,\nlalu berbaikan\ndengan orang-orang \p\ndi sekitarmu.\p\fDewi Panen kini\nsudah memaafkanmu.\p"
 gText_0139_0031::
-	.string "Sekarang bahkan aku pun tak\nterlalu menyukaimu! Ayo akhiri\npercakapan ini sekarang!\p\nDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggung akibatnya!\p"
+	.string "Sekarang bahkan aku pun tak\nterlalu menyukaimu! Ayo akhiri\npercakapan ini sekarang!\pDewi Panen belum\nmemaafkanmu, dan suatu\nhari nanti kamu akan\nmenanggung akibatnya!\p"
 gText_0139_0032::
 	.string "Aku kejam terhadap hewan-hewanku."
 gText_0139_0033::
@@ -74,7 +74,7 @@ gText_0139_0034::
 gText_0139_0035::
 	.string "Hati manusia itu lemah, dan\nsering kita ingin merasa lebih\nbaik dengan menindas\p\nyang lebih\nlemah. \p\fIngatlah bahwa kekuatan\nsejati ada pada kebaikan\nterhadap sesama, \nterutama yang lebih lemah\ndarimu.\p\fDewi Panen kini\nsudah memaafkanmu.\p"
 gText_0139_0036::
-	.string "Aku tak percaya ini!\nBagaimana kamu bisa begitu...begitu...\nkejam pada hewan tak berdaya\p\n! Oh, sungguh tak manusiawi!\p\fTak ada harapan bagi\njiwa yang begitu gelap!\p\fDewi Panen belum\nmemaafkanmu, dan suatu hari nanti\nkamu akan menanggung akibatnya!\p"
+	.string "Aku tak percaya ini! Bagaimana\nkamu bisa begitu...begitu...\nkejam pada hewan tak berdaya\p! Oh, sungguh\ntak manusiawi!\p\fTak ada harapan bagi\njiwa yang begitu gelap!\p\fDewi Panen belum memaafkanmu,\ndan suatu hari nanti kamu\nakan menanggung akibatnya!\p"
 gText_0139_0037::
 	.string "Jangan khawatir.\nKadang jasmani lemah\nmeski roh \p\ntetap berkemauan.\p\fDewi Panen kini\nsudah memaafkanmu.\p"
 gText_0139_0038::

@@ -10,7 +10,7 @@ gText_1003_0002::
 gText_1003_0003::
 	.string "Maaf, tak semua orang ada\ndi sini, kawan, jadi kita\ntak bisa Pesta Teh sekarang.\p"
 gText_1003_0004::
-	.string "Ini bukan waktunya untuk mengadakan\npesta teh sekarang.\nKami menjaga jadwal kami.\p"
+	.string "Ini bukan waktunya untuk\nmengadakan pesta teh sekarang.\nKami menjaga jadwal kami.\p"
 gText_1003_0005::
 	.string "Kita tidak bisa mengadakan \nPesta Teh di sini, kawan!\p"
 gText_1003_0006::
@@ -34,7 +34,7 @@ gText_1003_0014::
 gText_1003_0015::
 	.string "Aku tidak suka ini!\nItu membuat segalanya terasa \nburuk, budum.\p"
 gText_1003_0016::
-	.string "Aku akan beritahu kamu cara membuat\nbeberapa Manisan \nKentang yang lezat. \p\fBahkan Doug di Inn\ntidak bisa membuat ini, bubum!\p\fItu juga hidangan favorit kami \ndi Pesta Teh kami.\p\fBahan-bahannya Manis \nKentang, Telur, Mentega, dan\nGula, bubum.\p\fCampurkan semua ini dalam panci dan\nlalu panggang dalam Oven.\nItu semua juga\p\nitu, bubum!\p\fNggak banget butuh\napa pun yang lain.\p\fCobalah saat kamu sampai di rumah.\nAku rasa kamu akan menyukainya,\nbubum!\p"
+	.string "Aku akan beritahu kamu cara\nmembuat beberapa Manisan\nKentang yang lezat.\p\fBahkan Doug di Inn tidak\nbisa membuat ini, bubum!\p\fItu juga hidangan favorit\nkami di Pesta Teh kami.\p\fBahan-bahannya Manis\nKentang, Telur, Mentega,\ndan Gula, bubum.\p\fCampurkan semua ini dalam\npanci dan lalu panggang\ndalam Oven. Itu semua juga\pitu,\nbubum!\p\fNggak banget butuh\napa pun yang lain.\p\fCobalah saat kamu sampai\ndi rumah. Aku rasa kamu\nakan menyukainya, bubum!\p"
 gText_1003_0017::
 	.string "Cantik sekali\nbulu, bubum!\nSayang kamu tidak bisa memasak\ndengan itu...\p"
 gText_1003_0018::
@@ -46,7 +46,7 @@ gText_1003_0020::
 gText_1003_0021::
 	.string "Musim semi adalah musimnya\nPesta Teh, budum.\nApakah kamu suka Pesta Teh?\p"
 gText_1003_0022::
-	.string "Musim semi adalah musimnya\nPesta Teh, budum.\nJika kamu datang, aku akan mengadakan\p\nsetiap hari, budum!\p"
+	.string "Musim semi adalah musimnya\nPesta Teh, budum. Jika kamu\ndatang, aku akan mengadakan\psetiap hari,\nbudum!\p"
 gText_1003_0023::
 	.string "Aku suka Musim Semi karena\nartinya Pesta Teh, kawan!\p"
 gText_1003_0024::
@@ -58,11 +58,11 @@ gText_1003_0026::
 gText_1003_0027::
 	.string "Selamat datang, kawan.\p"
 gText_1003_0028::
-	.string "Selamat datang.\nTerima kasih sudah datang, budum.\p"
+	.string "Selamat datang. Terima\nkasih sudah datang, budum.\p"
 gText_1003_0029::
 	.string "Oh, ini \n\xFF!, kawan!\p"
 gText_1003_0030::
-	.string "Aku tidak tahu kenapa, \ntapi aku punya firasat kamu akan\n datang hari ini, kawan!\p"
+	.string "Aku tidak tahu kenapa, tapi\naku punya firasat kamu akan\ndatang hari ini, kawan!\p"
 gText_1003_0031::
 	.string "Aku hanya suka \nmemasak, kawan!\p"
 gText_1003_0032::
@@ -144,7 +144,7 @@ gText_1003_0069::
 gText_1003_0070::
 	.string "Apa? Kamu tidak ingin\nbermain, kawan? \nSayang sekali...\p"
 gText_1003_0071::
-	.string "Beritahu aku jika\nkamu membutuhkanku nanti, kawan.\p"
+	.string "Beritahu aku jika kamu\nmembutuhkanku nanti, kawan.\p"
 gText_1003_0072::
 	.string "Kita sudah selesai\nbekerja untuk hari ini!\p"
 gText_1003_0073::

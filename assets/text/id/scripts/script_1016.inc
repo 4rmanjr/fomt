@@ -6,7 +6,7 @@ gText_1016_0000::
 gText_1016_0001::
 	.string "Hari ini adalah hari ulang tahunku!\nIni sungguh luar biasa!\p\fIni adalah hadiah terbaik \nsejak aku meninggalkan Tiongkok!\p"
 gText_1016_0002::
-	.string "Kamu orang yang sangat baik\n, memberikan hadiah\n yang sangat bagus kepada orang sepertiku.\p"
+	.string "Kamu orang yang sangat baik ,\nmemberikan hadiah yang sangat\nbagus kepada orang sepertiku.\p"
 gText_1016_0003::
 	.string "Terima kasih.\nAku suka ini.\nIngin membeli sesuatu?\p"
 gText_1016_0004::
@@ -18,15 +18,15 @@ gText_1016_0006::
 gText_1016_0007::
 	.string "Apakah kamu suka binatang?\nAku punya hewan-hewan bagus untuk\ndijual! Harga rahasia hanya untuk\p\nkamu. Bug langka juga!\p"
 gText_1016_0008::
-	.string "Maaf, tapi aku tidak bisa\nmenjual ini kepada siapa pun! \nCoba berikan kepada orang lain \nlainnya, oke?\p"
+	.string "Maaf, tapi aku tidak bisa\nmenjual ini kepada siapa\npun! Coba berikan kepada\norang lain lainnya, oke?\p"
 gText_1016_0009::
 	.string "Maksudmu kamu memberikan\nini kepadaku secara GRATIS?\p\fAku bisa menjual ini dengan harga banyak...\p\fMaksudku, er...Aku akan menghargai \nitu selamanya. Terima kasih!\p"
 gText_1016_0010::
 	.string "Maksudmu kamu memberikan\nini kepadaku secara GRATIS?\p\fAku bisa menjual ini dengan harga banyak kepada\nwanita yang tepat...\p\fMaksudku, er...Aku akan menghargai \nitu selamanya. Terima kasih!\p"
 gText_1016_0011::
-	.string "Aku akan membelinya darimu dengan\nharga yang mahal!\p\fMaksudmu itu hadiah?\nKamu benar-benar orang suci!\p"
+	.string "Aku akan membelinya darimu\ndengan harga yang mahal!\p\fMaksudmu itu hadiah? Kamu\nbenar-benar orang suci!\p"
 gText_1016_0012::
-	.string "Semoga berhasil! Jika\ntidak berhasil, aku \nberjanji untuk membelinya kembali.\p"
+	.string "Semoga berhasil! Jika tidak\nberhasil, aku berjanji\nuntuk membelinya kembali.\p"
 gText_1016_0013::
 	.string "Ada apa?\p"
 gText_1016_0014::
@@ -34,8 +34,8 @@ gText_1016_0014::
 gText_1016_0015::
 	.string "Nah, apakah kamu akan \nmembeli sesuatu atau tidak?\p"
 gText_1016_0016::
-	.string "Aku benci orang murahan.\nOrang dengan \nselera mahal...itu adalah tipe orang\p\n dariku!\p"
+	.string "Aku benci orang murahan.\nOrang dengan selera\nmahal...itu adalah tipe orang\p\n dariku!\p"
 gText_1016_0017::
 	.string "Terima kasih sudah datang,\n\xFF!! \nLuangkan waktumu!\p"
 gText_1016_0018::
-	.string "Di manakah semua \npelanggan? Semua orang mengabaikan\naku kecuali kamu, \xFF!!\p"
+	.string "Di manakah semua pelanggan?\nSemua orang mengabaikan aku\nkecuali kamu, \xFF!!\p"

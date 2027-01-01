@@ -6,9 +6,9 @@ gText_1009_0000::
 gText_1009_0001::
 	.string "Wah, betapa perhatiannya\npria terhormat kamu!\p\fBagaimana kamu mengetahui\nulang tahun aku...?\p"
 gText_1009_0002::
-	.string "Terima kasih banyak!\nBagaimana kamu menebak seleraku?\p"
+	.string "Terima kasih banyak! Bagaimana\nkamu menebak seleraku?\p"
 gText_1009_0003::
-	.string "Terima kasih banyak!\nSungguh kejutan yang luar biasa!\p"
+	.string "Terima kasih banyak! Sungguh\nkejutan yang luar biasa!\p"
 gText_1009_0004::
 	.string "Terima kasih banyak.\p"
 gText_1009_0005::
@@ -22,7 +22,7 @@ gText_1009_0008::
 gText_1009_0009::
 	.string "Sungguh luar biasa!\nIni benar-benar untukku?!...\p"
 gText_1009_0010::
-	.string "Sungguh luar biasa!\p\fKamu benar-benar tahu cara memenangkan\nhati seorang gadis, \n\xFF!.\p\fAku yakin semua gadis \nmengejarmu, bukan?\p"
+	.string "Sungguh luar biasa!\p\fKamu benar-benar tahu\ncara memenangkan hati\nseorang gadis, \xFF!.\p\fAku yakin semua gadis\nmengejarmu, bukan?\p"
 gText_1009_0011::
 	.string "Cantik sekali!\nAku tidak percaya ini \nbenar-benar untukku.\p"
 gText_1009_0012::
@@ -36,7 +36,7 @@ gText_1009_0015::
 gText_1009_0016::
 	.string "Bagaimana kabarmu?\p"
 gText_1009_0017::
-	.string "Jika kamu membutuhkan bantuan aku tentang\napa pun, jangan\ntakut untuk bertanya.\p"
+	.string "Jika kamu membutuhkan\nbantuan aku tentang apa pun,\njangan takut untuk bertanya.\p"
 gText_1009_0018::
 	.string "Jeff bilang perutnya sakit\nsaat hujan atau salju.\nBisakah kamu percaya itu?\p"
 gText_1009_0019::
@@ -46,7 +46,7 @@ gText_1009_0020::
 gText_1009_0021::
 	.string "Setiap hari menyenangkan bagiku!\nTidak ada yang lebih baik \ndaripada menikmati pekerjaanmu!\p"
 gText_1009_0022::
-	.string "Jeff biarkan seseorang menjalankan\ntab lagi hari ini!\p"
+	.string "Jeff biarkan seseorang\nmenjalankan tab lagi hari ini!\p"
 gText_1009_0023::
 	.string "Namun, tidak apa-apa.\nAkhir-akhir ini aku bahkan menikmati \nmengumpulkan uang dari orang-orang yang \p\nberutang pada kita!\p"
 gText_1009_0024::
@@ -56,17 +56,17 @@ gText_1009_0025::
 gText_1009_0026::
 	.string "Halo, \xFF!.\nCuaca cerah ya?\p"
 gText_1009_0027::
-	.string "Aku harus kembali\nrumah untuk membuat makan malam!\nBagaimana hari ini berlalu!\p"
+	.string "Aku harus kembali rumah\nuntuk membuat makan malam!\nBagaimana hari ini berlalu!\p"
 gText_1009_0028::
-	.string "Hai, \xFF!. \nBayangkan bertemu kamu di sini!\p"
+	.string "Hai, \xFF!. Bayangkan\nbertemu kamu di sini!\p"
 gText_1009_0029::
-	.string "Aku mendengar keadaan sulit bagi \nBarley dan May di \nYodel Farm. Hanya \nmereka berdua. \p\fSilakan berkunjung\njika kamu punya waktu. \p"
+	.string "Aku mendengar keadaan\nsulit bagi Barley dan\nMay di Yodel Farm.\nHanya mereka berdua.\p\fSilakan berkunjung\njika kamu punya waktu.\p"
 gText_1009_0030::
 	.string "Halo!\nAku merasa jauh lebih baik\nsaat cuaca cerah seperti ini!\p"
 gText_1009_0031::
 	.string "Apakah kamu sudah meminta Barley\n untuk mengajarimu banyak hal?\p\fDia sangat baik, lho.\nDia banyak mengajariku.\p"
 gText_1009_0032::
-	.string "Kesehatan Lillia \nselalu rapuh.\p\fKetika ayah Dokter\n datang ke kota, dia mengatakan kepadanya\ndia tidak bisa berjalan\p\nlebih lama lagi.\p"
+	.string "Kesehatan Lillia\nselalu rapuh.\p\fKetika ayah Dokter datang ke\nkota, dia mengatakan kepadanya\ndia tidak bisa berjalan\plebih lama\nlagi.\p"
 gText_1009_0033::
 	.string "Aku adalah sahabatnya saat itu.\nItu membuatku ingin menangis, \ntapi dia tetap menjaga \nsemangatnya entah bagaimana...\p"
 gText_1009_0034::
@@ -76,11 +76,11 @@ gText_1009_0035::
 gText_1009_0036::
 	.string "Lillia sangat kesepian \ndengan kepergiannya...\p"
 gText_1009_0037::
-	.string "Aku suka pergi ke \nRumah Ellen sekitar tengah hari.\p"
+	.string "Aku suka pergi ke Rumah\nEllen sekitar tengah hari.\p"
 gText_1009_0038::
-	.string "Karen suka menjaga\norang lain, tapi tidak dirinya sendiri!\p"
+	.string "Karen suka menjaga orang lain,\ntapi tidak dirinya sendiri!\p"
 gText_1009_0039::
-	.string "Stu adalah anak yang baik, tapi\ndia benar-benar membuat \ntangan Ellen tetap penuh!\p"
+	.string "Stu adalah anak yang baik,\ntapi dia benar-benar membuat\ntangan Ellen tetap penuh!\p"
 gText_1009_0040::
 	.string "Namun, lebih baik memiliki \nanak yang aktif dan penuh rasa ingin tahu\ndaripada anak yang pasif.\p\fAnak-anak harus memiliki rasa ingin tahu!\p"
 gText_1009_0041::

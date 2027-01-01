@@ -52,7 +52,7 @@ gText_0072_0023::
 gText_0072_0024::
 	.string "Ini dia!\p"
 gText_0072_0025::
-	.string "Aku membuat bunga kering ini. \nMau terima ini sebagai tanda\nterima kasihku \p\nkarena sudah bantu kami hari ini?\p"
+	.string "Aku membuat bunga kering\nini. Mau terima ini sebagai\ntanda terima kasihku\pkarena sudah bantu\nkami hari ini?\p"
 gText_0072_0026::
 	.string "Syukurlah. \p"
 gText_0072_0027::

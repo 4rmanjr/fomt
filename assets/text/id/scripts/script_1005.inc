@@ -34,7 +34,7 @@ gText_1005_0014::
 gText_1005_0015::
 	.string "Terima kasih!\nAku senang!"
 gText_1005_0016::
-	.string "Ini bulu yang bagus,\ntapi tidak akan membuatku kenyang \nup, budum.\p"
+	.string "Ini bulu yang bagus, tapi\ntidak akan membuatku\nkenyang up, budum.\p"
 gText_1005_0017::
 	.string "Aku mendengar rumor bahwa \nada teman kita di\nLembah Lupakan Aku, kawan?\p"
 gText_1005_0018::
@@ -58,7 +58,7 @@ gText_1005_0026::
 gText_1005_0027::
 	.string "Apakah kamu membawa sesuatu\nuntuk aku makan, budum?\p"
 gText_1005_0028::
-	.string "Ah, \xFF!.\nApa yang akan kamu berikan padaku\nhari ini, budum?\p"
+	.string "Ah, \xFF!. Apa yang\nakan kamu berikan\npadaku hari ini, budum?\p"
 gText_1005_0029::
 	.string "Setiap kali aku lapar,\nkamu sepertinya ikut, \nbudum.\p"
 gText_1005_0030::

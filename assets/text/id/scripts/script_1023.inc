@@ -4,7 +4,7 @@
 gText_1023_0000::
 	.string "Halo, disana! Kamu pasti \n\xFF!.\p\fNama aku Harris, dan aku\npolisi kota ini.\p\fSangat aman dan damai\ndi sini, jadi kamu tidak perlu\nkhawatir!\p"
 gText_1023_0001::
-	.string "Terima kasih banyak!\p\fMerupakan suatu kehormatan menerima\nhadiah ulang tahun dari\norang yang aku lindungi.\p"
+	.string "Terima kasih banyak!\p\fMerupakan suatu kehormatan\nmenerima hadiah ulang tahun\ndari orang yang aku lindungi.\p"
 gText_1023_0002::
 	.string "Terima kasih. Kamu \nsangat baik!\p"
 gText_1023_0003::
@@ -22,7 +22,7 @@ gText_1023_0008::
 gText_1023_0009::
 	.string "Wow, bagus sekali!\nApa? Maksudmu itu hadiah\nuntukku?!\p\fKamu tidak mencoba menyuap\naku, kan?\p"
 gText_1023_0010::
-	.string "Terima kasih banyak!\nSungguh suguhan yang tak terduga!\p"
+	.string "Terima kasih banyak! Sungguh\nsuguhan yang tak terduga!\p"
 gText_1023_0011::
 	.string "Kai dan anak-anak muda lainnya\n sangat suka berpetualang.\p\fMembuatku berpikir tentang\nAja...\p"
 gText_1023_0012::
@@ -30,29 +30,29 @@ gText_1023_0012::
 gText_1023_0013::
 	.string "Apakah kamu akan menikah \p\f? Aku juga ingin \nmenikah segera...\p"
 gText_1023_0014::
-	.string "Aku hampir selesai hari ini!\nTidak ada yang lebih baik daripada\nhari yang lancar \p\nsegera!\p"
+	.string "Aku hampir selesai hari ini!\nTidak ada yang lebih baik\ndaripada hari yang lancar\p\nsegera!\p"
 gText_1023_0015::
-	.string "Kamu juga sampai di rumah sekarang, \n\xFF!. Anjing liar \nkeluar pada malam hari. \p"
+	.string "Kamu juga sampai di rumah\nsekarang, \xFF!. Anjing liar\nkeluar pada malam hari.\p"
 gText_1023_0016::
 	.string "Hari ini hujan, tapi aku \ntidak mengubah patroli aku \nuntuk cuaca!\p"
 gText_1023_0017::
 	.string "Aku harap kamu tidak pergi \nmendaki gunung pada hari \nseperti hari ini! Itu berbahaya!\p"
 gText_1023_0018::
-	.string "Apakah ada sesuatu yang mengganggu\nkamu, \xFF!?\p"
+	.string "Apakah ada sesuatu yang\nmengganggu kamu, \xFF!?\p"
 gText_1023_0019::
 	.string "Ini adalah kota yang \ndamai...\p"
 gText_1023_0020::
-	.string "Apakah ada masalah?!\p\fTidak, aku rasa tidak...Tidak di \nkota seperti ini!...\p"
+	.string "Apakah ada masalah?!\p\fTidak, aku rasa tidak...Tidak\ndi kota seperti ini!...\p"
 gText_1023_0021::
 	.string "Hari berat lainnya \nsegera!\p"
 gText_1023_0022::
 	.string "Selamat pagi!\nHari lain untuk melindungi \nKota Mineral!\p"
 gText_1023_0023::
-	.string "Aku sangat senang\nmelihat warga kota di \nperdamaian...Aku menyukai pekerjaan aku!\p"
+	.string "Aku sangat senang melihat\nwarga kota di perdamaian...Aku\nmenyukai pekerjaan aku!\p"
 gText_1023_0024::
 	.string "Apakah kamu mengambil cuti, \njuga, \xFF!?\p\fSemua orang perlu istirahat\nsekali-sekali!\p"
 gText_1023_0025::
-	.string "Tidak apa-apa. Semua orang tahu aku\ndi sini saat ini. \p"
+	.string "Tidak apa-apa. Semua orang\ntahu aku di sini saat ini.\p"
 gText_1023_0026::
 	.string "Aku beristirahat di rumah Gotz\nsaat aku sedang berpatroli. \p"
 gText_1023_0027::

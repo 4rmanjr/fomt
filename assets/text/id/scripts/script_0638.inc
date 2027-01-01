@@ -22,7 +22,7 @@ gText_0638_0008::
 gText_0638_0009::
 	.string "Ha! Kamu benar-benar seperti\nkarakter cerita! Ini ultahku,\nkonyol!\p"
 gText_0638_0010::
-	.string "Itu benar. \nHari ini aku setahun lebih tua,\ndan semoga lebih bijaksana. \p"
+	.string "Itu benar. Hari ini aku\nsetahun lebih tua, dan\nsemoga lebih bijaksana.\p"
 gText_0638_0011::
 	.string "Tak seru kalau ultahmu\nsama dengan hari jadi\norang tuamu!\p"
 gText_0638_0012::

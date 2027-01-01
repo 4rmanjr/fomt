@@ -20,7 +20,7 @@ gText_1025_0007::
 gText_1025_0008::
 	.string "Kamu pikir kamu ini siapa?!\nKamu mencoba berkelahi?\p"
 gText_1025_0009::
-	.string "Astaga, terima kasih! Cewek\nmenyukai hal semacam ini.\p\fDan, mereka suka kalau \npria memberikannya kepada mereka\nbahkan lebih...\p"
+	.string "Astaga, terima kasih! Cewek\nmenyukai hal semacam ini.\p\fDan, mereka suka kalau\npria memberikannya kepada\nmereka bahkan lebih...\p"
 gText_1025_0010::
 	.string "Ini sungguh bagus!\nAku pikir aku akan memberikannya kepada seorang\ngadis dan lihat apa yang terjadi.\p"
 gText_1025_0011::
@@ -32,7 +32,7 @@ gText_1025_0013::
 gText_1025_0014::
 	.string "Hai, \xFF!.\p"
 gText_1025_0015::
-	.string "Bagaimana kabar Popuri? \nAku akan segera mengunjunginya. \p"
+	.string "Bagaimana kabar Popuri? Aku\nakan segera mengunjunginya.\p"
 gText_1025_0016::
 	.string "Hei, bagaimana kabarmu?\p"
 gText_1025_0017::
@@ -56,19 +56,19 @@ gText_1025_0025::
 gText_1025_0026::
 	.string "Aku bertanya-tanya mengapa Popuri menjadi\nbegitu cemburu sepanjang waktu. \p\fTerkadang aku merasa lebih baik\nsaat kami hanya bertemu \nsatu kali setahun!\p"
 gText_1025_0027::
-	.string "Aku sendiri yang menginap di penginapan ini \n, namun tidak semudah \n yang kamu harapkan. \p\fRick datang dan mabuk, \nlalu menimbulkan masalah. \nBisakah kamu percaya?!\p"
+	.string "Aku sendiri yang menginap di\npenginapan ini , namun tidak\nsemudah yang kamu harapkan.\p\fRick datang dan mabuk,\nlalu menimbulkan masalah.\nBisakah kamu percaya?!\p"
 gText_1025_0028::
 	.string "Ayo datang ke tempatku\nsuatu saat. Sama-sama\ndisana lho.\p"
 gText_1025_0029::
-	.string "Sepertinya waktu berlalu \nlebih lambat di sini dibandingkan di tempat\nsaya tinggal!\p"
+	.string "Sepertinya waktu berlalu lebih\nlambat di sini dibandingkan di\ntempat saya tinggal!\p"
 gText_1025_0030::
 	.string "Maaf, tapi aku sedang beristirahat\nsekarang. Kembali lagi nanti, oke?\p"
 gText_1025_0031::
-	.string "Aku suka pantai ini!\nLain kali aku ingin menghabiskan\nsepanjang tahun di sini!\p"
+	.string "Aku suka pantai ini! Lain\nkali aku ingin menghabiskan\nsepanjang tahun di sini!\p"
 gText_1025_0032::
 	.string "Hai, \xFF!.\nSelamat datang.\p"
 gText_1025_0033::
-	.string "Pelanggan lain?\nJumlahnya tidak banyak, menurutku.\p\fBukannya aku terlalu peduli. \p"
+	.string "Pelanggan lain? Jumlahnya\ntidak banyak, menurutku.\p\fBukannya aku terlalu peduli.\p"
 gText_1025_0034::
 	.string "Habiskan seluruh waktu di sini\nyang kamu suka. \p"
 @ pad hex: 00

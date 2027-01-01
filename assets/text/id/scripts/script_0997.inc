@@ -8,11 +8,11 @@ gText_0997_0001::
 gText_0997_0002::
 	.string "Terima kasih banyak!\nIni sungguh luar biasa!\p"
 gText_0997_0003::
-	.string "Terima kasih. Kamu benar-benar \nseharusnya tidak...\p"
+	.string "Terima kasih. Kamu benar-benar\nseharusnya tidak...\p"
 gText_0997_0004::
 	.string "Terima kasih banyak.\p"
 gText_0997_0005::
-	.string "Niatnya kuhargai,\ntapi aku tidak terlalu membutuhkannya \nitu...\p"
+	.string "Niatnya kuhargai, tapi\naku tidak terlalu\nmembutuhkannya itu...\p"
 gText_0997_0006::
 	.string "Aku tidak percaya kamu akan\nmencoba memberikan ini!\p"
 gText_0997_0007::
@@ -22,13 +22,13 @@ gText_0997_0008::
 gText_0997_0009::
 	.string "Kamu benar-benar memberikan ini\nkepadaku....? Aku selalu \nmenginginkannya juga!\p\fApakah sulit menemukannya?\p"
 gText_0997_0010::
-	.string "Kamu benar-benar memberikan ini\nkepada aku? Aku pikir aku akan\nmemberikannya kepada...\p"
+	.string "Kamu benar-benar memberikan\nini kepada aku? Aku pikir aku\nakan memberikannya kepada...\p"
 gText_0997_0011::
 	.string "Parfum ya?\nTerima kasih!\p"
 gText_0997_0012::
 	.string "Oh, benar!\nTadinya aku akan memberi tahumu \ncara membuat \p\nMie Goreng yang lezat!\p\fYang kamu lakukan hanyalah memasukkan Minyak ke dalam \na Wajan, lalu goreng\nmie! Selesai!\p\fKamu bahkan dapat menambahkan Telur atau\nSayuran untuk membuatnya\nrasanya lebih enak.\p"
 gText_0997_0013::
-	.string "Hmm! Kamu beruntung \nberuntung, kamu tahu itu!?...\p\fGadis yang ingin kunikahi\nmalah menikah dengan orang lain!\nDan kupikir dia \p\fakan menunggu sampai aku\nlebih tua...\p"
+	.string "Hmm! Kamu beruntung\nberuntung, kamu tahu itu!?...\p\fGadis yang ingin kunikahi\nmalah menikah dengan orang\nlain! Dan kupikir dia\p\fakan menunggu sampai\naku lebih tua...\p"
 gText_0997_0014::
 	.string "Kamu tahu Pancing\nAku memberimu?\p\fItu milik Greg, yang \ndulu tinggal di rumahku.\nDia suka memancing.\p\fDia bilang dia akan \nmenangkap semua jenis ikan\nyang ada, dan dia bangun dan\p\fkiri! Aku penasaran bagaimana \n yang dia lakukan dalam misinya...?\p"
 gText_0997_0015::
@@ -36,7 +36,7 @@ gText_0997_0015::
 gText_0997_0016::
 	.string "Biarkan saja \npengiriman itu datang!\p"
 gText_0997_0017::
-	.string "Menyenangkan sekali mengirim barang,\n lho.\p"
+	.string "Menyenangkan sekali\nmengirim barang, lho.\p"
 gText_0997_0018::
 	.string "Salah satu keuntungannya adalah kamu akhirnya\nmengenal semua orang!\p\fAku suka berbicara dengan orang lain.\p"
 gText_0997_0019::
@@ -44,11 +44,11 @@ gText_0997_0019::
 gText_0997_0020::
 	.string "Aku akan datang lagi sekitar jam 5\nuntuk mengambil barang. \nKirimkan sebanyak yang kamu bisa!\p"
 gText_0997_0021::
-	.string "Hanya antara kau dan aku...\nAda seorang wanita yang membuatku\nhatiku.\p\fDia sudah menikah,\nmeskipun...\nAku tidak memberi tahu siapa!\p"
+	.string "Hanya antara kau dan\naku... Ada seorang wanita\nyang membuatku hatiku.\p\fDia sudah menikah,\nmeskipun... Aku tidak\nmemberi tahu siapa!\p"
 gText_0997_0022::
 	.string "Aku ingin tahu kapan Rod \nkembali...\nIni membuatku khawatir!\p"
 gText_0997_0023::
-	.string "Hei, \xFF!!\nJangan bekerja terlalu keras sekarang!\p"
+	.string "Hei, \xFF!! Jangan bekerja\nterlalu keras sekarang!\p"
 gText_0997_0024::
 	.string "Bagaimana kabar\nkirimanmu?\nAku mengandalkanmu sekarang!\p"
 gText_0997_0025::
@@ -64,7 +64,7 @@ gText_0997_0029::
 gText_0997_0030::
 	.string "Oh, sudahlah...\nLupakan aku menyebutkannya!\p"
 gText_0997_0031::
-	.string "Haruskah aku pergi ke sana dan mengambil\nitu, atau ke tempat lain\ndan mengambil \p\nlainnya dulu...?\p"
+	.string "Haruskah aku pergi ke sana\ndan mengambil itu, atau ke\ntempat lain dan mengambil\plainnya\ndulu...?\p"
 gText_0997_0032::
 	.string "\xFF!,\nAku sedang bekerja sekarang!\p"
 gText_0997_0033::

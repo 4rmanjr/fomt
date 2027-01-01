@@ -10,9 +10,9 @@ gText_1128_0002::
 gText_1128_0003::
 	.string "Tekstur di lidah \nbercampur dengan karamel \nsaus dalam harmoni\p\n yang menggugah selera. \p\fEnak sekali!\p"
 gText_1128_0004::
-	.string "Roti dipadukan dengan \n Kari pedas untuk merangsang \n nafsu makan. Usaha yang bagus!\p"
+	.string "Roti dipadukan dengan Kari\npedas untuk merangsang nafsu\nmakan. Usaha yang bagus!\p"
 gText_1128_0005::
-	.string "Mie ini benar-benar\nsempurna! Beberapa dari \nterbaik yang pernah aku rasakan.\p"
+	.string "Mie ini benar-benar sempurna!\nBeberapa dari terbaik yang\npernah aku rasakan.\p"
 gText_1128_0006::
 	.string "Nasi Goreng sepertinya \nhidangan sederhana, namun \nsangat sulit untuk dikuasai.\p\fIni sungguh luar biasa!\p"
 gText_1128_0007::
@@ -20,13 +20,13 @@ gText_1128_0007::
 gText_1128_0008::
 	.string "Hmm...Susu menyatukan \nberagam rasa...\p\fKerja bagus!\p"
 gText_1128_0009::
-	.string "Ini adalah tingkat\nrasa manis yang tepat!\p\nTidak ada anak yang bisa menolak ini.\nBagus sekali. \p"
+	.string "Ini adalah tingkat\nrasa manis yang tepat!\pTidak ada anak\nyang bisa menolak\nini. Bagus sekali.\p"
 gText_1128_0010::
 	.string "Roti hangat meleleh \nMentega...Lezat!\p\fSederhana namun sangat enak!\p"
 gText_1128_0011::
 	.string "Mie dan Tempura\n saling mengimbangi \ndengan sempurna! Kerja bagus. \p"
 gText_1128_0012::
-	.string "Enak sekali...\nTelurnya tercampur sempurna dengan\nNasinya. \p"
+	.string "Enak sekali... Telurnya\ntercampur sempurna\ndengan Nasinya.\p"
 gText_1128_0013::
 	.string "Berikutnya adalah Lillia! \p"
 gText_1128_0014::
@@ -34,11 +34,11 @@ gText_1128_0014::
 gText_1128_0015::
 	.string "Kue ini empuk tapi \nkaya. memang sangat menarik! \p"
 gText_1128_0016::
-	.string "Roti dan Selainya terasa \nsangat enak dipadukan...\p\nIni membawaku kembali ke\nmasa mudaku! Memang sangat bagus! \p"
+	.string "Roti dan Selainya terasa\nsangat enak dipadukan...\pIni membawaku kembali\nke masa mudaku!\nMemang sangat bagus!\p"
 gText_1128_0017::
-	.string "Rasa Kari dan\nMienya \nseimbang sempurna. Sangat bagus! \p"
+	.string "Rasa Kari dan Mienya\nseimbang sempurna.\nSangat bagus!\p"
 gText_1128_0018::
-	.string "Ini pedas, tapi juga \nmemiliki kedalaman. Luar biasa! \p"
+	.string "Ini pedas, tapi juga memiliki\nkedalaman. Luar biasa!\p"
 gText_1128_0019::
 	.string "Berikutnya adalah Manna!\p"
 gText_1128_0020::
@@ -46,11 +46,11 @@ gText_1128_0020::
 gText_1128_0021::
 	.string "Jumlah \nmanisnya pas, dan teksturnya \n juga enak!\p"
 gText_1128_0022::
-	.string "Apple Jam yang segar menghadirkan\n kehangatan \nRoti segar. Mantap!\p"
+	.string "Apple Jam yang segar\nmenghadirkan kehangatan\nRoti segar. Mantap!\p"
 gText_1128_0023::
 	.string "Sederhana, namun mendalam. \nEnak!\p"
 gText_1128_0024::
-	.string "Jamur dan Nasi\n saling mengimbangi dengan cara yang \nhalus. Cukup enak!\p"
+	.string "Jamur dan Nasi saling\nmengimbangi dengan cara\nyang halus. Cukup enak!\p"
 gText_1128_0025::
 	.string "Yang terakhir adalah Karen!\p"
 gText_1128_0026::
@@ -72,11 +72,11 @@ gText_1128_0033::
 gText_1128_0034::
 	.string "Wow...ini...\p"
 gText_1128_0035::
-	.string "Ini luar biasa\nluar biasa.\p\fKamu bisa mengalahkan koki\nprofesional dengan makanan ini!\nAku terkesan.\p"
+	.string "Ini luar biasa\nluar biasa.\p\fKamu bisa mengalahkan koki\nprofesional dengan makanan\nini! Aku terkesan.\p"
 gText_1128_0036::
 	.string "Lezat!\nKamu bisa menjadi\nkoki profesional!\p\fMenakjubkan.\p"
 gText_1128_0037::
-	.string "Ini benar-benar buatan sendiri.\nBagus sekali.\p"
+	.string "Ini benar-benar buatan\nsendiri. Bagus sekali.\p"
 gText_1128_0038::
 	.string "Mmmm...\nAda yang hilang.\nApa itu...?\p"
 gText_1128_0039::

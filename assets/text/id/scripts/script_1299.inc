@@ -3,13 +3,13 @@
 gText_1299_0000::
 	.string "Raba...raba...\p"
 gText_1299_0001::
-	.string "Aku tidak percaya ransel\nnya begitu penuh. Ini bahkan tidak \nakan muat!\p"
+	.string "Aku tidak percaya ransel\nnya begitu penuh. Ini\nbahkan tidak akan muat!\p"
 gText_1299_0002::
 	.string "Sekarang apa yang harus kulakukan...?\nKenapa dia memakai \nranselnya bahkan saat dia \p\ftidur? Besar! Cocok!\p"
 gText_1299_0003::
 	.string "Hmm...raba...raba....\p"
 gText_1299_0004::
-	.string "Tadinya aku akan memberikannya kepada\nkamu jika kamu punya tempat\ndi ranselmu, tapi...\p\nOh baiklah, sepertinya aku akan\nmemakannya.\p"
+	.string "Tadinya aku akan memberikannya\nkepada kamu jika kamu punya\ntempat di ranselmu, tapi...\pOh baiklah,\nsepertinya aku\nakan memakannya.\p"
 gText_1299_0005::
 	.string "Aku harap dia segera bangun!\nAku tidak sabar untuk melihat \nekspresi wajahnya!\p"
 gText_1299_0006::
@@ -21,15 +21,15 @@ gText_1299_0008::
 gText_1299_0009::
 	.string "Sialan! Ranselnya \nsudah penuh! \p\fAku juga tidak bisa mengeluarkan apa pun\n...Oh, aku menyerah!!\p"
 gText_1299_0010::
-	.string "...\xFF) tertidur.\nAku tak sabar melihat ekspresi \n di wajahnya!\p"
+	.string "...\xFF) tertidur.\nAku tak sabar melihat\nekspresi di wajahnya!\p"
 gText_1299_0011::
-	.string "Sialan! Ranselnya\npenuh! Aku harap aku ingat\nuntuk memberikannya kepadanya nanti. \p"
+	.string "Sialan! Ranselnya penuh!\nAku harap aku ingat untuk\nmemberikannya kepadanya nanti.\p"
 gText_1299_0012::
-	.string "Aku ingin tahu apakah \xFF)\nbahkan tahu bahwa hari ini adalah \nFestival Syukur\p\nMusim Dingin?\p\fAku akan memasukkan ini ke dalam\nranselnya!...\p"
+	.string "Aku ingin tahu apakah \xFF)\nbahkan tahu bahwa hari ini\nadalah Festival Syukur\pMusim\nDingin?\p\fAku akan memasukkan ini\nke dalam ranselnya!...\p"
 gText_1299_0013::
 	.string "Apa...? Dia tertidur? \p"
 gText_1299_0014::
-	.string "Beraninya ranselnya\npenuh, padahal aku sudah matang-matangan\nberusaha...!\p"
+	.string "Beraninya ranselnya\npenuh, padahal aku sudah\nmatang-matangan berusaha...!\p"
 gText_1299_0015::
-	.string "\xFF!, aku membawa \nsesuatu yang bagus untukmu!\nBangun!\p\fDia tidur nyenyak!\nAku tahu...Aku akan menaruhnya di\nranselnya!\p"
+	.string "\xFF!, aku membawa\nsesuatu yang bagus\nuntukmu! Bangun!\p\fDia tidur nyenyak!\nAku tahu...Aku akan\nmenaruhnya di ranselnya!\p"
 @ pad hex: 0000
