@@ -30,7 +30,7 @@ gText_1028_0012::
 gText_1028_0013::
 	.string "Yang kamu butuhkan hanyalah...\nApa itu tadi...?\p\fOh ya! Tepung, dan...Telur,\ndan...Kubis! Itu dia!\p\f"
 gText_1028_0014::
-	.string "Campur semuanya hingga rata,\nlalu masukkan ke dalam Wajan\ndengan minyak. 'Tentu saja, kau \p\nharus memotong Kubis \ndengan Pisau terlebih dahulu. \p\fKamu juga bisa masukkan banyak\nbarang lainnya!\p"
+	.string "Campur semuanya hingga rata,\nlalu masukkan ke dalam Wajan\ndengan minyak. 'Tentu, kau \p\nharus memotong Kubis \ndengan Pisau terlebih dahulu. \p\fKamu juga bisa masukkan banyak\nbarang lainnya!\p"
 gText_1028_0015::
 	.string "Jika kamu ingin \nmenikah, kamu harus menjaga\nkeluargamu selamanya!\p"
 gText_1028_0016::

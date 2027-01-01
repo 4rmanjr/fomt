@@ -252,7 +252,7 @@ gText_1014_0123::
 gText_1014_0124::
 	.string "Jadi kamu datang!\nTerima kasih!\p"
 gText_1014_0125::
-	.string "Aku tak bisa bayangkan berhenti \nkerjaku di sini hanya karena\nAku menikah. \p\fAku ingin lebih banyak orang \ndatang dan membaca buku!\p"
+	.string "Aku tak bisa bayangkan \nkerjaku di sini hanya karena\nAku menikah. \p\fAku ingin lebih banyak orang \ndatang dan membaca buku!\p"
 gText_1014_0126::
 	.string "Sial-ooh....\p"
 gText_1014_0127::

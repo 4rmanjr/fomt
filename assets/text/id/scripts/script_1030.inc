@@ -46,7 +46,7 @@ gText_1030_0020::
 gText_1030_0021::
 	.string "Aku memeriksa hewan setiap \ndan setiap pagi. \p\fKalau malas, kamu tak pernah\ntahu apa yang mungkin terjadi!\p"
 gText_1030_0022::
-	.string "Anjing memang pintar, \n lho. Makin sering kamu main\nmenangkap dengan anjing, makin \p\n. \p"
+	.string "Anjing memang pintar, \n lho. Makin sering kamu main\nmenangkap dengan anjing, makin\p\n. \p"
 gText_1030_0023::
 	.string "Apakah kamu ingat untuk \nMeletakkan Sapi dan Ayam kamu \ndi Gudang?\p"
 gText_1030_0024::
@@ -56,7 +56,7 @@ gText_1030_0025::
 gText_1030_0026::
 	.string "Datang kapan pun kamu mau!\p"
 gText_1030_0027::
-	.string "Apakah pertanian kamu berjalan\ndengan baik? Pasti \n kerja berat untuk pulihkan tempat\p\n itu, tapi semoga berhasil!\p"
+	.string "Apakah pertanian kamu berjalan\ndengan baik? Pasti \n kerja berat untuk pulihkan itu\p\n itu, tapi semoga berhasil!\p"
 gText_1030_0028::
 	.string "Aku yakin kamu bisa melakukan\napa saja jika kamu bertekad!\p"
 gText_1030_0029::

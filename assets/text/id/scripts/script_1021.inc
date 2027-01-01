@@ -62,7 +62,7 @@ gText_1021_0028::
 gText_1021_0029::
 	.string "Saat ini aku akan ke rumah\nAnna. Sasha muak padaku, dan\nLillia dalam suasana hati\nyang buruk secara permanen.\nAnna benar-benar orang suci!\p"
 gText_1021_0030::
-	.string "Percayakah kamu dengan waktu?!\nHari sepertinya berlalu \nbegitu cepat! Aku tak bisa buang\nwaktu lebih untuk bicara dengan Duke!\p"
+	.string "Percayakah kamu dengan waktu?!\nHari sepertinya berlalu \nbegitu cepat! Aku tak buang\nwaktu buat bicara dengan Duke!\p"
 gText_1021_0031::
 	.string "Kamu bangun pagi, \xFF!. Aku\nkira kamu tak bisa tidur\nkalau kamu mengurus pertanian\nsendirian! Apa? Katamu kamu\nkadang melakukannya?! Ya,\nsekali dalam sementara kamu\nperlu istirahat! Jangan\nterlalu keras pada diri\nsendiri - itulah yang Aku\nselalu katakan!\p"
 gText_1021_0032::

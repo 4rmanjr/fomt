@@ -92,7 +92,7 @@ gText_1011_0043::
 gText_1011_0044::
 	.string "Sekarang aku menjadi \nmalu...\p"
 gText_1011_0045::
-	.string "Saat bilang ke Elli, kupikir aku\nmakan terlalu banyak, dia\nhanya menertawakanku!\p"
+	.string "Saat bilang ke Elli, kupikir\nmakan terlalu banyak, dia\nhanya menertawakanku!\p"
 gText_1011_0046::
 	.string "Selamat pagi! Aku merasa\njauh lebih baik hari ini!\p"
 gText_1011_0047::
@@ -262,7 +262,7 @@ gText_1011_0128::
 gText_1011_0129::
 	.string "Selamat datang.\p"
 gText_1011_0130::
-	.string "Belakangan aku banyak berpikir.\nItu bagus...tapi akhirnya aku\nmemecahkan banyak piring!\p"
+	.string "Belakangan aku banyak pikir.\nItu bagus...tapi akhirnya aku\nmemecahkan banyak piring!\p"
 gText_1011_0131::
 	.string "...Oh, maaf!\nApa yang kamu inginkan?\p"
 gText_1011_0132::

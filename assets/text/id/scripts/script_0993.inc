@@ -202,7 +202,7 @@ gText_0993_0098::
 gText_0993_0099::
 	.string "Kamu terlihat \nsibuk seperti biasa, \xFF!.\p"
 gText_0993_0100::
-	.string "Sepertinya selalu \nMusim panas saat tinggal dengan\nKai. Aku kelihatan cokelat?\p"
+	.string "Sepertinya selalu \nMusim panas tinggal dengan\nKai. Aku kelihatan cokelat?\p"
 gText_0993_0101::
 	.string "Halo, \xFF!!\nBagaimana kabarmu?\p"
 gText_0993_0102::
