@@ -73,7 +73,8 @@ string; setiap batch wajib lolos cek mekanis + review gaya sebelum lanjut.
 - [x] Batch 12: `pool_080f9eb8` indeks 700–749
 - [x] Batch 13: `pool_080f9eb8` indeks 750–799
 - [x] Batch 14: `pool_080f9eb8` indeks 800–849
-- [ ] Batch berikutnya: `pool_080f9eb8` indeks 850–899
+- [x] Batch 15: `pool_080f9eb8` indeks 850–899 (dinilai sudah layak)
+- [ ] Batch berikutnya: `pool_080f9eb8` indeks 900–949
 
 ## Status
 
