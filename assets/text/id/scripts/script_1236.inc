@@ -12,5 +12,5 @@ gText_1236_0003::
 gText_1236_0004::
 	.string "Ini yang kamu bawa?\nAyo kita masukkan dan \nmakan!\p"
 gText_1236_0005::
-	.string "Apakah itu semacam lelucon?\nKita tidak bisa memasukkannya! \p"
+	.string "Itu semacam lelucon?\nKita tak bisa masukkan itu! \p"
 @ pad hex: 000000

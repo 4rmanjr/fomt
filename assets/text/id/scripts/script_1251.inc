@@ -3,5 +3,5 @@
 gText_1251_0000::
 	.string "Sepertinya Saibara membiarkan \nGray datang hari ini. \p"
 gText_1251_0001::
-	.string "Semoga beruntung dalam perlombaan!\p"
+	.string "Semoga sukses di lomba!\p"
 @ pad hex: 00

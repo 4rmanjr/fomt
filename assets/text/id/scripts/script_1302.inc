@@ -5,7 +5,7 @@ gText_1302_0000::
 gText_1302_0001::
 	.string "Kamu bisa datang kapan saja,\nlho. Kamu bahkan harus \nberpikir untuk menikahi Ann...\p"
 gText_1302_0002::
-	.string "Ayah! Jika kamu terus berbicara \nseperti itu, dia tidak akan pernah \ningin datang lagi!\p"
+	.string "Ayah! Kalau terus bicara\nseperti itu, dia tak akan\npernah mau datang lagi!\p"
 gText_1302_0003::
 	.string "Menghabiskan Festival\nMalam Berbintang bersama\nkeluarga Ann pasti seru.\p"
 @ pad hex: 000000

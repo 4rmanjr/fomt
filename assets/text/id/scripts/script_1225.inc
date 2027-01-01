@@ -3,5 +3,5 @@
 gText_1225_0000::
 	.string "Karena semua orang membantu\nmembuatnya, rasanya, ya...\p"
 gText_1225_0001::
-	.string "Apakah kamu bersenang-senang? \nTerkadang menyenangkan untuk makan\nbersama semua orang, bukan? \p"
+	.string "Apakah kamu bersenang-senang? \nKadang seru makan bersama\nsemua orang, bukan? \p"
 @ pad hex: 00

@@ -1,5 +1,5 @@
 @ rom: (script 1315) size 0x181 sha256:ae154d22c231c3387284b2c3c0bdc7548e411840e6521e7b73dd5dfd50dcfe03
 @ CODE hex: 94000000230921830000002300121b160000002300181800000023011b240000002309218000000023092300210600000021130000002105000000211f000000228a00212f0000002309212c0000002300212200000021300000002120000000230921810000002300121b720000002300187400000023011b8200000023092305217d000000230921800000002309230321050000002000
 gText_1315_0000::
-	.string "Kamu datang untuk Mie Tahun Baru\njuga? Aku sangat menyukai\nmie ini! Menurutku Mie \nSoba adalah yang terbaik. \nMienya bergizi, dan \nrasanya enak...Aku jadi\nlapar ngomong!\nDimana Mienya?\p"
+	.string "Kamu datang untuk Mie Tahun\nBaru juga? Aku suka sekali\nmie ini! Menurutku Mie Soba\nyang terbaik. Mienya\nbergizi, dan \nrasanya enak...Aku jadi\nlapar ngobrol!\nMana Mienya?\p"
 @ pad hex: 000000

@@ -3,7 +3,7 @@
 gText_1297_0000::
 	.string "Ini dari aku. \nKuharap kamu menyukainya. \p"
 gText_1297_0001::
-	.string "Ini untuk kue kering\n yang kamu berikan padaku di musim semi. \p"
+	.string "Ini untuk kue kering\nyang kauberi musim semi. \p"
 gText_1297_0002::
 	.string "Aku datang untuk memberi kamu \nsesuatu. \p"
 @ pad hex: 000000
