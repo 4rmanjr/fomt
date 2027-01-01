@@ -3,5 +3,5 @@
 gText_1253_0000::
 	.string "Aku sangat bersemangat dengan\nbalapan, aku tidak bisa tidur \nmalam sebelumnya. \p"
 gText_1253_0001::
-	.string "Jika kamu akan berlomba, \nsebaiknya kamu menang!\p"
+	.string "Jika kamu akan berlomba, \nmending kamu menang!\p"
 @ pad hex: 000000
