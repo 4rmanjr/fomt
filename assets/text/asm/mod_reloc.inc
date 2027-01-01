@@ -1377,9 +1377,6 @@ gScriptReloc0669:
 	.global gScriptReloc0670
 gScriptReloc0670:
 	.incbin "build-mod/assets/script_0670.bin"
-	.global gScriptReloc0672
-gScriptReloc0672:
-	.incbin "build-mod/assets/script_0672.bin"
 	.global gScriptReloc0673
 gScriptReloc0673:
 	.incbin "build-mod/assets/script_0673.bin"

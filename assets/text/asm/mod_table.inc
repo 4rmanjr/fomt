@@ -672,7 +672,7 @@
 		.word gScriptReloc0669
 		.word gScriptReloc0670
 		.word gScript0671
-		.word gScriptReloc0672
+		.word gScript0672
 		.word gScriptReloc0673
 		.word gScript0674
 		.word gScript0675

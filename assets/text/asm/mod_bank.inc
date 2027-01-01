@@ -2015,7 +2015,7 @@ gScript0671:
 	.incbin "build-mod/assets/script_0671.bin"
 	.global gScript0672
 gScript0672:
-	.incbin "baserom.gba", 0x349C44, 0x8C
+	.incbin "build-mod/assets/script_0672.bin"
 	.global gScript0673
 gScript0673:
 	.incbin "baserom.gba", 0x349CD0, 0x368

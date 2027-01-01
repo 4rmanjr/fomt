@@ -9,11 +9,11 @@ gText_0699_0002::
 gText_0699_0003::
 	.string "Apa? Kamu bilang suasana hatiku \n sedang bagus? \p\fItu karena aku!\nApakah kamu ingin tahu alasannya? \p"
 gText_0699_0004::
-	.string "Begini...tee-hee...\nAku mendapat surat dari \nsayangku hari ini...\p\fIni pertama kalinya \never!\p"
+	.string "Begini...tee-hee...\nAku mendapat surat dari \nsayangku hari ini...\p\fIni pertama kalinya\nseumur hidup!\p"
 gText_0699_0005::
 	.string "Apakah kamu ingin mendengar\napa yang dia tulis? \p"
 gText_0699_0006::
-	.string "Dear Lillia, \nBagaimana kabar Popuri dan Rick? \nSaya baik-baik saja. Aku menulis dari\p\nsebuah gurun yang luas, dimana \npencarian bunga untuk \nmenyembuhkanmu telah menuntunku. \p\fSaya yakin aku akan menemukannya\nsegera, jadi jangan menyerah\nharapan. Jaga tokonya.\p\fSemua cintaku, suamimu. \p"
+	.string "Lillia sayang, \nBagaimana kabar Popuri dan Rick? \nAku baik-baik saja. Aku menulis dari\p\nsebuah gurun yang luas, di mana \npencarian bunga untuk \nmenyembuhkanmu telah menuntunku. \p\faku yakin aku akan menemukannya\nsegera, jadi jangan menyerah\nharapan. Jaga tokonya.\p\fDengan cinta, suamimu. \p"
 gText_0699_0007::
 	.string "Bukankah dia luar biasa...?\p"
 gText_0699_0008::

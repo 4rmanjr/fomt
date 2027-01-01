@@ -7,13 +7,13 @@ gText_0704_0001::
 gText_0704_0002::
 	.string "Aku hanya ingin tahu kapan\nayahku akan kembali...\p"
 gText_0704_0003::
-	.string "Dia bepergian sepanjang waktu, \n bukan? Aku hanya pernah melihat \nmelihatnya beberapa kali.\p"
+	.string "Dia sering bepergian, kan?\nAku hanya pernah melihatnya\nbeberapa kali.\p"
 gText_0704_0004::
 	.string "Popuri sudah menikah dan tidak\ntinggal di sini lagi...\p\fAku khawatir dengan tokonya.\p"
 gText_0704_0005::
-	.string "Jangan khawatir! Kamu \nmelupakanku!\p\fAku akan bekerja lebih dari yang pernah dilakukan Popuri\n!\p"
+	.string "Jangan khawatir! Kamu lupa\npada aku!\p\fAku akan bekerja lebih dari yang pernah dilakukan Popuri\n!\p"
 gText_0704_0006::
 	.string "Wah Karen...Terima kasih!\p"
 gText_0704_0007::
-	.string "Kamu tidak perlu berterima kasih padaku!\nKita sudah menikah, bukan?\nItulah yang dilakukan pasangan.\p"
+	.string "Kamu tidak perlu berterima kasih padaku!\nKita sudah menikah, bukan?\nItu yang biasanya dilakukan suami istri.\p"
 @ pad hex: 00
