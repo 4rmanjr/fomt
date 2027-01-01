@@ -6808,7 +6808,8 @@ gUnk_08107A30::
 	.string ""
 @ blob gUnk_08107A4C off=0x107A4C size=12
 gUnk_08107A4C::
-	.string "Tak, trims"
+	.string "Tak usah."
+	.string ""
 	.string ""
 @ blob gUnk_08107A58 off=0x107A58 size=16
 gUnk_08107A58::
@@ -6885,7 +6886,8 @@ gUnk_08107B28::
 	.string ""
 @ blob gUnk_08107B5C off=0x107B5C size=188
 gUnk_08107B5C::
-	.string "\fTugasmu menyemangati\nAyam-mu dengan menekan\nTombol A.\p\nGunakan saat Ayammu\ntampak butuh bantuan.\nTujuannya mendorong\p\nAyam lawan keluar\ndari ring.\p"
+	.string "\fTugasmu menyemangati\nAyammu dengan menekan\nTombol A.\p\nGunakan saat Ayammu\ntampak butuh bantuan.\nTujuannya mendorong\p\nAyam lawan keluar\ndari ring.\p"
+	.string ""
 	.string ""
 	.string ""
 	.string ""
