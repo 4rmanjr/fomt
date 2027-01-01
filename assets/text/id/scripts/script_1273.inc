@@ -3,5 +3,5 @@
 gText_1273_0000::
 	.string "Melihat \ndomba ini membuatku ingin \nmengenakan sweter wol!\p"
 gText_1273_0001::
-	.string "Aku yakin domba kamu memiliki peluang \nbagus. \p"
+	.string "Aku yakin domba kamu \npunya peluang bagus. \p"
 @ pad hex: 000000

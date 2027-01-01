@@ -5,5 +5,5 @@ gText_1282_0000::
 gText_1282_0001::
 	.string "Selamat atas kemenangannya!\nUsaha kamu membuahkan hasil. \p"
 gText_1282_0002::
-	.string "Sayang sekali \ntahun ini, tapi sekarang kamu punya \ntujuan untuk tahun depan!\p"
+	.string "Sayang sekali tahun ini,\ntapi sekarang kamu punya \ntujuan untuk tahun depan!\p"
 @ pad hex: 0000

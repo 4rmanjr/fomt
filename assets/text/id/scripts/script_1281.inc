@@ -3,6 +3,6 @@
 gText_1281_0000::
 	.string "Hanya melihat domba \nmembuatku merasa tenang...\p"
 gText_1281_0001::
-	.string "Selamat! \nAku yakin domba kamu\nakan menjadi sweter yang bagus!\p"
+	.string "Selamat! \nAku yakin dombamu akan\njadi sweter yang bagus!\p"
 gText_1281_0002::
 	.string "Dan menurutku dombamu\npasti menjadi pemenang juga!\p"
