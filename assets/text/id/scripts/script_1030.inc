@@ -56,7 +56,7 @@ gText_1030_0025::
 gText_1030_0026::
 	.string "Datang kapan pun kamu mau!\p"
 gText_1030_0027::
-	.string "Apakah pertanian kamu berjalan\ndengan baik? Pasti \n kerja berat untuk pulihkan itu\p\n itu, tapi semoga berhasil!\p"
+	.string "Apakah pertanian kamu berjalan\ndengan baik? Pasti kerja berat\nuntuk pulihkan itu\pitu, tapi semoga\nberhasil!\p"
 gText_1030_0028::
 	.string "Aku yakin kamu bisa melakukan\napa saja jika kamu bertekad!\p"
 gText_1030_0029::

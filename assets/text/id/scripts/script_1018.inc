@@ -20,7 +20,7 @@ gText_1018_0007::
 gText_1018_0008::
 	.string "Terima kasih, \xFF). \nAku suka ini lho. \p"
 gText_1018_0009::
-	.string "Terima kasih! Hadiah \n yang luar biasa? Ini untukku? \p"
+	.string "Terima kasih! Hadiah yang\nluar biasa? Ini untukku?\p"
 gText_1018_0010::
 	.string "Kamu selalu baik\npadaku! Terima kasih!\p"
 gText_1018_0011::
@@ -158,7 +158,7 @@ gText_1018_0076::
 gText_1018_0077::
 	.string "Menurut kamu apa\nyang sedang kamu\nlakukan , \xFF)...?!\p"
 gText_1018_0078::
-	.string "Jangan khawatir, bayinya akan\nbaik-baik! Kita dapat mengandalkan \npada Dokter.\p"
+	.string "Jangan khawatir, bayinya\nakan baik-baik! Kita dapat\nmengandalkan pada Dokter.\p"
 gText_1018_0079::
 	.string "Daripada khawatir, kenapa\nkamu tidak berangkat kerja?\p"
 gText_1018_0080::
@@ -210,7 +210,7 @@ gText_1018_0102::
 gText_1018_0103::
 	.string "Halo, \xFF!.\p"
 gText_1018_0104::
-	.string "Bagaimana perasaan kamu?\nKalau kamu merasa tak enak, jangan \nragu bilang ke Dokter!\p"
+	.string "Bagaimana perasaan kamu?\nKalau kamu merasa tak enak,\njangan ragu bilang ke Dokter!\p"
 gText_1018_0105::
 	.string "Kamu tampak sangat\nbahagia, \xFF!.\p\fAku tersenyum hanya\ndengan melihat padamu!\p"
 gText_1018_0106::
@@ -236,7 +236,7 @@ gText_1018_0115::
 gText_1018_0116::
 	.string "Flu tampaknya menyebar\n, jadi cucilah tangan kamu\n5 kali sehari.\p"
 gText_1018_0117::
-	.string "Kamu kenal nenek aku, \nbukan? \p\fAku berharap aku bisa belajar \ncukup untuk bantu dia di sini. \p"
+	.string "Kamu kenal nenek\naku, bukan?\p\fAku berharap aku bisa belajar\ncukup untuk bantu dia di sini.\p"
 gText_1018_0118::
 	.string "Hai, \xFF!. Apakah kamu\nsudah terbiasa dengan\nkehidupan bertani?\p"
 gText_1018_0119::
@@ -252,7 +252,7 @@ gText_1018_0123::
 gText_1018_0124::
 	.string "Selamat pagi, \xFF!. Hari\nini Klinik tutup, jadi aku\ntinggal di rumah untuk\pmenjaga\nNenek.\p"
 gText_1018_0125::
-	.string "Dokter suka mencari \n tumbuhan liar di \ngunung lho.\p\f Namun saat hujan, dia\nbicara dengan Carter. Penasaran \napa yang mereka bicarakan?...\p"
+	.string "Dokter suka mencari\ntumbuhan liar di\ngunung lho.\p\fNamun saat hujan, dia bicara\ndengan Carter. Penasaran apa\nyang mereka bicarakan?...\p"
 gText_1018_0126::
 	.string "Selamat pagi, \xFF!.\nAku rasa Dokter\nbisa menemuimu sekarang.\p"
 gText_1018_0127::
