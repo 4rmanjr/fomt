@@ -13,20 +13,20 @@ gText_0933_0004::
 gText_0933_0005::
 	.string "...?\nAda apa?\p"
 gText_0933_0006::
-	.string "Aku baru saja berpikir bahwa \naku berutang segalanya padamu. \p"
+	.string "Aku baru berpikir bahwa\naku berutang segalanya\npadamu. \p"
 gText_0933_0007::
 	.string "Aku? Tapi aku belum \nmelakukan apa pun! \p"
 gText_0933_0008::
 	.string "Berbicara denganmu di puncak\ngunung membuatku\nmenyadari apa yang salah \p\ndenganku.\p"
 gText_0933_0009::
-	.string "Oh ya...\nAku senang apa pun yang aku katakan \nbermanfaat...\p"
+	.string "Oh ya...\nSenang omonganku\nberguna...\p"
 gText_0933_0010::
-	.string "Jika kamu tidak mengatakan itu,\nmaka aku mungkin sudah menyerah!\p"
+	.string "Kalau kamu tak bilang itu,\nmungkin aku sudah menyerah!\p"
 gText_0933_0011::
-	.string "Saibara bilang dia akan memberi \naku tes kemampuanku. \p\fJika aku lulus, ada sesuatu-\nhal yang ingin kutanyakan padamu. \p"
+	.string "Saibara bilang dia akan\nmengujiku. \p\fKalau aku lulus, ada sesuatu\nyang ingin kutanyakan. \p"
 gText_0933_0012::
 	.string "Ada apa!?\p"
 gText_0933_0013::
-	.string "Aku harus lulus ujian \npertama! Lupakan aku mengatakannya...\p"
+	.string "Aku harus lulus ujian dulu!\nLupakan ucapanku...\p"
 gText_0933_0014::
 	.string "Jika kamu berkata begitu...\p"
