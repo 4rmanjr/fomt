@@ -3,5 +3,5 @@
 gText_1319_0000::
 	.string "Aku pikir sudah hampir waktunya!\p"
 gText_1319_0001::
-	.string "Aku harap tahun baru ini \n tahun yang baik untuk semua orang.\p"
+	.string "Aku harap tahun baru ini \nmenjadi tahun yang baik untuk semua orang.\p"
 @ pad hex: 00
