@@ -19,5 +19,5 @@ gText_0867_0007::
 gText_0867_0008::
 	.string "Tak akan mudah, tapi kalau\ntekun kamu bisa bikin\ndia bangga. \p"
 gText_0867_0009::
-	.string "\nKemudian, keesokan harinya...\p"
+	.string "\nLalu, esok harinya...\p"
 @ pad hex: 0000
