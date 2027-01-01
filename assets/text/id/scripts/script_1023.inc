@@ -26,7 +26,7 @@ gText_1023_0010::
 gText_1023_0011::
 	.string "Kai dan anak-anak muda lainnya\n sangat suka berpetualang.\p\fMembuatku berpikir tentang\nAja...\p"
 gText_1023_0012::
-	.string "Aku yakin kamu seperti aku: \nterlalu sibuk untuk menghabiskan banyak \nwaktu memasak. Nah, inilah \p\nresep yang sangat praktis \nuntuk Nasi Goreng. \p\fPertama, masukkan sedikit minyak ke dalam \nPenggorengan, lalu tambahkan \nTelur dan Bola Nasi. \p\fKamu dapat menambahkan \nbahan lain sesuai selera, namun \npastikan untuk memotongnya terlebih dahulu dengan\nPisau kamu. \p\fBumbu dengan Gula, Garam,\ndan Kecap membuat\nterasa lebih nikmat!\p"
+	.string "Kamu pasti sama sepertiku: \nterlalu sibuk untuk banyak \nmasak. Nah, ini \p\nresep praktis \nuntuk Nasi Goreng. \p\fPertama, taruh sedikit minyak di \nPenggorengan, lalu tambah \nTelur dan Bola Nasi. \p\fKamu bisa tambahkan \nbahan lain sesuai selera, tapi \npotong dulu dengan\nPisau. \p\fBumbui dengan Gula, Garam,\ndan Kecap bikin\nlebih nikmat!\p"
 gText_1023_0013::
 	.string "Apakah kamu akan menikah \p\f? Aku juga ingin \nmenikah segera...\p"
 gText_1023_0014::
@@ -36,7 +36,7 @@ gText_1023_0015::
 gText_1023_0016::
 	.string "Hari ini hujan, tapi aku \ntidak mengubah patroli aku \nuntuk cuaca!\p"
 gText_1023_0017::
-	.string "Aku harap kamu tidak pergi \nmendaki gunung pada hari \nseperti hari ini! Itu berbahaya!\p"
+	.string "Kuharap kamu tak mendaki\ngunung di hari seperti ini!\nItu berbahaya!\p"
 gText_1023_0018::
 	.string "Apakah ada sesuatu yang\nmengganggu kamu, \xFF!?\p"
 gText_1023_0019::
@@ -58,7 +58,7 @@ gText_1023_0026::
 gText_1023_0027::
 	.string "Dan, pada hari Sabtu, \nGotz datang ke rumah aku.\p"
 gText_1023_0028::
-	.string "Apakah ada masalah di mana pun!?\nHa! Tentu saja tidak ada!\p"
+	.string "Ada masalah di mana pun!?\nHa! Tentu tak ada!\p"
 gText_1023_0029::
-	.string "Sebaiknya kamu pulang sekarang,ret>\xFF!. Anjing liar \nkeluar pada malam hari. \p"
+	.string "Sebaiknya pulang sekarang,ret>\xFF!.\nAnjing liar keluar malam. \p"
 @ pad hex: 000000
