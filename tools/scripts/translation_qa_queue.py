@@ -50,7 +50,7 @@ def rows():
             cb = sorted(x for x in tb if x in ("\\p", "\\f"))
             if ca != cb:
                 score += 2; reasons.append("kontrol")
-            lebar_en = max(len(part) for part in re.split(r"\\[npf]", a))
+            lebar_en = max(_wide(part) for part in re.split(r"\\[npf]", a))
             lebar_id = max(_wide(part) for part in re.split(r"\\[npf]", b))
             if lebar_id > max(30, lebar_en + 3):
                 score += 1; reasons.append("baris>30")
