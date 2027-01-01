@@ -3,7 +3,7 @@
 gText_0791_0000::
 	.string "Aku mulai khawatir \ndi sana!...\p"
 gText_0791_0001::
-	.string "Ketika keduanya mulai \nbertarung, bahkan aku tidak bisa menghentikan\nmereka sendirian. \p\fTerima kasih, \xFF!. \p"
+	.string "Ketika keduanya mulai \nbertengkar, bahkan aku tidak bisa menghentikan\nmereka sendirian. \p\fTerima kasih, \xFF!. \p"
 gText_0791_0002::
 	.string "Aku harus menghentikan ini. \p"
 gText_0791_0003::

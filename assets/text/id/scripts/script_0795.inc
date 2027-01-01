@@ -19,7 +19,7 @@ gText_0795_0007::
 gText_0795_0008::
 	.string "Masuklah semuanya!\p"
 gText_0795_0009::
-	.string "Masih ada lagi \ndatang!\p"
+	.string "Masih banyak yang datang!\p"
 gText_0795_0010::
 	.string "Ha ha ha!! \nAku rasa kamu juga mengundang \nbanyak yang cocok!\p"
 gText_0795_0011::
@@ -33,5 +33,5 @@ gText_0795_0014::
 gText_0795_0015::
 	.string "Terima kasih banyak atas bantuan kamu \nhari ini, \xFF!. \p"
 gText_0795_0016::
-	.string "Aku juga kalah!\nWaktunya pulang dan tidur. \p"
+	.string "Aku juga capek!\nWaktunya pulang dan tidur. \p"
 @ pad hex: 00

@@ -3,5 +3,5 @@
 gText_0788_0000::
 	.string "Hah, percayakah kamu ini?\p"
 gText_0788_0001::
-	.string "Ayah!...\nSudah berhenti berdebat!!\p"
+	.string "Ayah!...\nBerhenti berdebat!!\p"
 @ pad hex: 000000
