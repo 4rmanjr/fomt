@@ -49,6 +49,8 @@ python3 tools/scripts/dialog_gallery.py -o /tmp/dialog-gallery.html
   lolos cek lebar statis tidak perlu diuji satu per satu di emulator.
 - Verifikasi di mGBA cukup untuk adegan yang dicurigai: boot ROM `PROFILE=mod
   LANG=id`, lalu cek kotak dialog di layar.
+- **Pool teks** (`assets/text/pool_*.inc`, mis. teks "Mother/Father", kontes,
+  UI) belum tercakup overlay ini; statusnya dilacak di blok STATUS di atas.
 
 ## Status
 
@@ -57,6 +59,9 @@ Script berteks (EN): **1167**
 Overlay ID: **1167** · tersisa: **0**
 Sudah diterjemahkan: 0001-0003, 0005-0013, 0016-0079, 0085, 0087, 0094-0096, 0098-0110, 0116-0123, 0125-0133, 0135-0141, 0143-0152, 0154-0164, 0166-0172, 0174, 0179-0187, 0189-0200, 0202-0205, 0207-0221, 0223-0225, 0227-0237, 0239-0249, 0251-0267, 0269-0272, 0276-0283, 0285-0292, 0294-0299, 0301-0305, 0316-0318, 0320-0328, 0330-0337, 0340-0344, 0346-0347, 0349-0351, 0354-0359, 0362-0378, 0382-0388, 0390-0398, 0402-0414, 0416-0421, 0423, 0425, 0427, 0429-0439, 0441-0461, 0463-0518, 0520, 0522-0523, 0528, 0530-0533, 0535-0536, 0538-0549, 0551-0558, 0560-0567, 0569, 0571-0608, 0610-0611, 0613-0614, 0616-0617, 0619-0620, 0622-0623, 0625-0626, 0628-0629, 0631-0632, 0634-0635, 0637-0638, 0640-0641, 0643-0644, 0646-0647, 0649-0650, 0652-0834, 0842-0852, 0854-0855, 0857-0858, 0860-0867, 0873-0963, 0969-0973, 0976, 0978-0979, 0984-0987, 0990-1063, 1066-1079, 1082-1099, 1101-1113, 1115-1130, 1132-1160, 1162-1164, 1166-1188, 1190, 1192-1204, 1206-1216, 1219-1240, 1243-1245, 1248-1265, 1267-1287, 1289-1299, 1301-1307, 1309-1317, 1319-1326
 Berikutnya: -
+Pool teks (EN): **3** file · **3303** string
+Overlay pool ID: **0** · tersisa: **3303**
+Pool belum: pool_080f0348(72), pool_080f9eb8(3163), pool_new_game(68)
 <!-- STATUS:END -->
 
 - [x] Pilot overlay: `script_0002`, `script_0003`
@@ -65,3 +70,5 @@ Berikutnya: -
   lihat perintah di atas)
 - [x] Terjemahan massal 1.108 script sisa (mesin, Google Translate; placeholder/escape dilindungi, hasil)
 - [ ] QA manusia + in-game untuk teks panjang/overflow, line break, dan gaya bahasa
+- [ ] Overlay ID untuk text pool T1/T2/T3 (`pool_080f9eb8`, `pool_080f0348`, `pool_new_game`) — lihat blok STATUS di atas untuk jumlah sisa
+- [ ] Wiring `PROFILE=mod LANG=id` untuk text pool (bila overlay pool sudah ada)

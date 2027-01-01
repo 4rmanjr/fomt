@@ -17,6 +17,8 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 EN_DIR = REPO / "assets" / "text" / "scripts"
 ID_DIR = REPO / "assets" / "text" / "id" / "scripts"
+POOL_DIR = REPO / "assets" / "text"
+POOL_ID_DIR = REPO / "assets" / "text" / "id"
 DOC = REPO / "docs" / "decomp" / "TERJEMAHAN-ID.md"
 BEGIN = "<!-- STATUS:BEGIN -->"
 END = "<!-- STATUS:END -->"
@@ -51,6 +53,22 @@ def ranges(nums):
     return ", ".join(out)
 
 
+def pool_counts():
+    total = 0
+    done = 0
+    names = []
+    for p in sorted(POOL_DIR.glob("pool_*.inc")):
+        n = sum(1 for v in re.findall(r'\.string "(.*)"', p.read_text()) if v.strip())
+        total += n
+        q = POOL_ID_DIR / p.name
+        if q.exists():
+            k = sum(1 for v in re.findall(r'\.string "(.*)"', q.read_text()) if v.strip())
+            done += min(n, k)
+        else:
+            names.append(f"{p.stem}({n})")
+    return total, done, names
+
+
 def report():
     total = text_indices()
     done = done_indices()
@@ -65,6 +83,11 @@ def report():
     ]
     if extra:
         lines.append(f"Overlay tanpa teks EN (cek manual): {', '.join(f'{n:04d}' for n in extra)}")
+    pt, pd, pn = pool_counts()
+    lines.append(f"Pool teks (EN): **{len(list(POOL_DIR.glob('pool_*.inc')))}** file · **{pt}** string")
+    lines.append(f"Overlay pool ID: **{pd}** · tersisa: **{pt - pd}**")
+    if pn:
+        lines.append("Pool belum: " + ", ".join(pn))
     return "\n".join(lines)
 
 
