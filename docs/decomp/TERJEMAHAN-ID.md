@@ -119,7 +119,8 @@ string; setiap batch wajib lolos cek mekanis + review gaya sebelum lanjut.
 - [x] Batch 58: `pool_080f9eb8` indeks 3000–3049 (dinilai sudah layak)
 - [x] Batch 59: `pool_080f9eb8` indeks 3050–3099 (dinilai sudah layak)
 - [x] Batch 60: `pool_080f9eb8` indeks 3100–3149
-- [ ] Batch berikutnya: `pool_080f9eb8` indeks 3150–3162
+- [x] Batch 61: `pool_080f9eb8` indeks 3150–3162 (dinilai sudah layak)
+- [x] QA seluruh pool selesai: `pool_new_game`, `pool_080f0348`, `pool_080f9eb8`
 
 ## Status
 
