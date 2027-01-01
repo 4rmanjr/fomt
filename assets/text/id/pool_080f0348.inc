@@ -5,14 +5,10 @@ gUnk_080F04E4::
 	.string "RAM habis"
 @ blob gUnk_080F04EE off=0xF04EE size=30
 gUnk_080F04EE::
-	.string "Semi"
-	.string "Panas"
-	.string "Gugur"
+	.string "Semi  "
+	.string "Panas "
+	.string "Gugur "
 	.string "Dingin"
-	.string ""
-	.string ""
-	.string ""
-	.string ""
 	.string ""
 	.string ""
 @ blob gUnk_080F050C off=0xF050C size=3
