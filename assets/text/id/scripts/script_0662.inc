@@ -19,7 +19,7 @@ gText_0662_0007::
 gText_0662_0008::
 	.string "Itu anak yang sehat. \nKamu harus bersama \nKaren sekarang.\p"
 gText_0662_0009::
-	.string "Aku tidak percaya aku seorang ibu!\nApakah kamu sudah memikirkan nama\n yang bagus?\p"
+	.string "Tak percaya aku jadi ibu!\nSudah pikirkan nama yang\nbagus?\p"
 gText_0662_0010::
 	.string "\xFF*?\nSudah berapa lama kamu\nmemikirkan hal itu?\p"
 gText_0662_0011::

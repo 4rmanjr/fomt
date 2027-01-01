@@ -3,5 +3,5 @@
 gText_0743_0000::
 	.string "Aku hanya ingin melihatnya \nsekali sebelum aku mati...\p"
 gText_0743_0001::
-	.string "Aku tahu aku mungkin tidak akan pernah\nmendapatkan keinginanku, tapi...\p"
+	.string "Aku tahu mungkin tak akan\npernah dapat keinginanku...\p"
 @ pad hex: 00

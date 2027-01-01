@@ -13,7 +13,7 @@ gText_0712_0004::
 gText_0712_0005::
 	.string "Dia ada di sini\nsepanjang waktu.\p"
 gText_0712_0006::
-	.string "Uhuk...uhuk...\nBaiklah, aku akan pulang\nsekarang. Selamat siang, Ellen.\p"
+	.string "Uhuk...uhuk...\nBaiklah, aku pulang dulu.\nSelamat siang, Ellen.\p"
 gText_0712_0007::
 	.string "Ada apa dengan Sai?\nWajahmu memerah \ntiba-tiba!\p"
 @ pad hex: 00

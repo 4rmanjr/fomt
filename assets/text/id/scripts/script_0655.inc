@@ -15,7 +15,7 @@ gText_0655_0005::
 gText_0655_0006::
 	.string "Seorang bayi... \nPercayakah kamu, \p\f\xFF)?!\p"
 gText_0655_0007::
-	.string "Aku tak sabar memberi tahu ayahku!\nAyo pulang, \n\xFF).\p"
+	.string "Aku tak sabar cerita ke Ayah!\nAyo pulang, \n\xFF).\p"
 gText_0655_0008::
 	.string "Aku tidak percaya aku akan\nmenjadi seorang ayah...\nIni luar biasa!\p"
 @ pad hex: 0000

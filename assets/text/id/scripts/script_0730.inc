@@ -3,5 +3,5 @@
 gText_0730_0000::
 	.string "Basil benar-benar \nseorang jenius! \p"
 gText_0730_0001::
-	.string "Aku senang memiliki seseorang \nseperti itu di keluargaku sendiri!\p"
+	.string "Aku senang ada seseorang\nseperti itu di keluargaku!\p"
 @ pad hex: 00

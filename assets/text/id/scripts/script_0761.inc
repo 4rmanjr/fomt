@@ -3,5 +3,5 @@
 gText_0761_0000::
 	.string "Senang rasanya memiliki\nsuami di sisimu sepanjang \nwaktu, bukan? \p"
 gText_0761_0001::
-	.string "Kalian berdua benar-benar menjadi\npasangan yang serasi. \p"
+	.string "Kalian berdua memang\npasangan yang serasi. \p"
 @ pad hex: 0000

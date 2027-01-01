@@ -1,4 +1,4 @@
 @ rom: (script 728) size 0xB4 sha256:6c460f749c69b8233ac8a69f712d8fbf3da1c8dbb8f5e5e139ed252ea4b38713
 @ CODE hex: 44000000230c2300210600000021130000002105000000211f0000002367212f000000230c212c000000230021210000002120000000230c2180000000230c230121050000002020
 gText_0728_0000::
-	.string "Aku sangat bangga padamu, Ayah.\nSekarang aku harus melakukan \nmenulis novelku lebih baik lagi!\p"
+	.string "Aku sangat bangga padamu,\nAyah. Sekarang aku harus\nmenulis novelku lebih baik!\p"

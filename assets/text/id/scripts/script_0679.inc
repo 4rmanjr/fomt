@@ -3,4 +3,4 @@
 gText_0679_0000::
 	.string "Aku tidak percaya aku pingsan\nseperti itu! Sepertinya aku \nbekerja terlalu keras ya?\p"
 gText_0679_0001::
-	.string "Aku mengantuk, jadi kupikir aku akan \nmencoba untuk tidur sekarang.\p"
+	.string "Aku mengantuk, jadi kukira aku \nakan coba tidur sekarang.\p"
