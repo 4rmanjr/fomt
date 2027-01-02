@@ -4,6 +4,8 @@
 
 **Goal:** Dialog game bisa dibaca dan diubah sebagai teks (bukan `.incbin` asm), dengan `make compare` **wajib HIJAU** di setiap langkah.
 
+**Status (diverifikasi ulang 2027-01-02):** Task 0–8 dan Verifikasi akhir SELESAI — bukti di riwayat commit (`64ca9fc1` Task 0 sampai `ec36b2ba` Task 8), `script_str.py verify --bank` MATCH, dan `make gate` hijau. Task 9–11 SELESAI (profil `mod`). Sisa di luar rencana ini: QA in-game penuh, dilacak di `docs/decomp/TERJEMAHAN-ID.md`.
+
 **Architecture:** Ikuti pola aset `rom-exact` yang sudah terbukti untuk graphics di `ARSITEKTUR-ASET.md` §3–§6: decode byte ROM → source `.inc` + `charmap.txt` (pola pokeemerald-expansion) → encoder deterministik → `build/assets/<symbol>.bin` → `.incbin` menunjuk hasil generate. Simbol, offset, ukuran, dan urutan byte tidak berubah di profil `match`; hanya representasi source-nya yang berubah.
 
 **Tech Stack:** Python 3 (`tools/assets/`), `.inc` + `charmap.txt` (`assets/text/`), GNU as/ld (`fomt.lds`), `make compare` (SHA1 vs `baserom.gba`).
@@ -58,25 +60,25 @@
 - Read: `src/script_engine.cc:30-86` (aritmetika framing), `asm/data/data_0813B288.s:3-6`, `asm/data/data_080F1A80.s:133-135`, `tools/scripts/asset_inventory.py`
 - Create sementara di `/tmp`: skrip probe
 
-- [ ] **Step 1: Catat baseline hijau**
+- [x] **Step 1: Catat baseline hijau**
 
 Run: `make compare > /tmp/cmp0.log 2>&1; echo exit:$?; tail -2 /tmp/cmp0.log`
 Expected: exit 0, `fomt.gba: OK`. Baseline ini OLD untuk semua klaim sesi.
 
-- [ ] **Step 2: Probe framing persis dari Load()**
+- [x] **Step 2: Probe framing persis dari Load()**
 
 Tulis probe `/tmp/probe_dialog.py` yang menerapkan aritmetika `Load()` harfiah (offset mulai setelah header 12 B; per chunk `offset += 8` lalu `offset += chunk.length` — buktikan dari kode C, jangan berasumsi `length` termasuk header), lalu untuk ke-1328 entri tabel `gUnk_080F89D4` buktikan: magic `RIFF`/`SCR ` cocok, semua chunk habis, `STR ` count/offset/pool konsisten, akhir script = awal script berikutnya atau berakhir tepat di batas region. Luaran `/tmp/dialog_inventory.json` berisi per script `{index, offset, computed_end, next_offset, gap_after, chunks[], str_count}` + ringkasan gap pra dan pasca.
 Expected: nol script gagal parse; semua gap terinventaris (gap boleh ada — dicatat ukurannya, dipetakan sebagai segmen hex, bukan dipaksa hilang).
 
-- [ ] **Step 3: Pindai pemakai pointer lain ke region**
+- [x] **Step 3: Pindai pemakai pointer lain ke region**
 
 Metode `asset_inventory.py`: pindai seluruh ROM per kata 32-bit sejajar yang nilainya mengarah ke dalam `[0x13B288, 0x4F90CC)` selain tabel `gUnk_080F89D4`. Pointer ke tengah script = risiko representasi diam-diam. Laporkan ke bagian `other_pointers` inventory. Hasil kosong = syarat Fase 2 terpenuhi; tidak kosong = Task 8 dibatalkan, bank tetap satu blob.
 
-- [ ] **Step 4: Tabel arti byte kontrol dari renderer**
+- [x] **Step 4: Tabel arti byte kontrol dari renderer**
 
 Dari pemakai `func_080D0D28` (antara lain `asm/code_0803EE94.s:27942,28076`) dan kode render dialog, catat perilaku tiap byte kontrol di pool (`0x05,0x09,0x0C,0x0D,0x0A,0xFF`): berhenti, newline, ganti halaman, placeholder variabel, dst. Tiap baris wajib rujukan `berkas.s:baris`. Baris tanpa bukti tetap escape hex di Task 1.
 
-- [ ] **Step 5: Commit inventaris**
+- [x] **Step 5: Commit inventaris**
 
 Tulis ringkasan ke `docs/decomp/DIALOG-INVENTARIS.md` (dihasilkan probe; cara regenerate di kepalanya, pola `ASET-INVENTARIS.md`). Angka hanya di dokumen hasil-generate ini — dokumen hidup lain tidak menyalin angka (AGENTS.md R8).
 Commit: `git add docs/decomp/DIALOG-INVENTARIS.md` lalu commit berpesan "dialog: inventaris bank script RIFF/STR dari Load() (probe read-only)".
@@ -85,16 +87,16 @@ Commit: `git add docs/decomp/DIALOG-INVENTARIS.md` lalu commit berpesan "dialog:
 
 **Files:** Create `tools/assets/script_str.py`, `tools/tests/test_script_str.py`; Modify `docs/ops/TOOLS.md` (entri katalog)
 
-- [ ] **Step 1: Tulis tes yang gagal dulu**
+- [x] **Step 1: Tulis tes yang gagal dulu**
 
 Kasus wajib: (1) decode script pilot entri `[2]` (`0x2AC1A8`, batas akhir dari inventory Task 0 — nilai eksplisit, bukan tebakan) memuat teks `Nothing happened.` + escape hex untuk `0x05`; (2) round-trip `encode_script(decode_script(blob)) == blob` untuk entri `[1]`, `[2]`, `[3]` + 3 script acak dari inventory; (3) magic salah / byte tak dikenal ditolak dengan `ScriptError`.
 
-- [ ] **Step 2: Jalankan tes — harus gagal (modul belum ada)**
+- [x] **Step 2: Jalankan tes — harus gagal (modul belum ada)**
 
 Run: `python3 -m unittest tools.tests.test_script_str -v > /tmp/t1.log 2>&1; echo exit:$?; tail -5 /tmp/t1.log`
 Expected: `ImportError`.
 
-- [ ] **Step 3: Tulis codec minimal**
+- [x] **Step 3: Tulis codec minimal**
 
 Ikuti badan `glyph_index.py` (`sha256()`, `decode_blob`/`encode_values`, `argparse` tiga subcommand `decode`/`encode`/`verify`). Kontrak:
 - `decode_script(blob) -> str` (teks `.inc`): header provenance (rom offset/size/sha256, hasil generate — jangan diedit), chunk `CODE`/`JUMP` disimpan sebagai baris hex verbatim di kepala berkas, tiap string `STR ` menjadi label + `.string "..."`; byte kontrol yang Task 0 buktikan artinya ditulis escape bernama (`\n`, `\p`, dst — persis `preproc` pokeemerald), yang belum terbukti tetap escape hex (`\x05`).
@@ -102,11 +104,11 @@ Ikuti badan `glyph_index.py` (`sha256()`, `decode_blob`/`encode_values`, `argpar
 - `charmap.txt` dibuat oleh mode `decode` dari `glyph_index_084fa7a0.json` + `glyph_index_08523290.json` (kode yang glyph-nya ada = karakter sah); setiap karakter hasil decode wajib ada peta-nya, selain itu decode gagal keras.
 - CLI `verify`: encode lalu bandingkan sha256 dengan slice `baserom.gba`; exit 1 bila beda.
 
-- [ ] **Step 4: Tes hijau + verifikasi manusia milestone 1**
+- [x] **Step 4: Tes hijau + verifikasi manusia milestone 1**
 
 Run sama seperti Step 2. Expected: `OK`. Buka `.inc` pilot: teks dialog masuk akal, bukan sampah (cek pemetaan SJIS terhadap `glyph_index.py`).
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 `git add tools/assets/script_str.py tools/tests/test_script_str.py docs/ops/TOOLS.md` + commit "dialog: codec script_str decode/encode/verify + tes round-trip script pilot". (`tools/scripts/check_docs.py` gagal bila tool baru tanpa entri katalog — itu disengaja.)
 
@@ -117,24 +119,24 @@ Run sama seperti Step 2. Expected: `OK`. Buka `.inc` pilot: teks dialog masuk ak
 - Create: `assets/text/charmap.txt` (hasil generate dari glyph_index)
 - Create: `assets/text/script_bank.meta.json` (metadata agregat: `rom` = rentang bank dari inventory Task 0, `kind: script_bank`, `status: rom-exact`, encoder `script_str.py` v1)
 
-- [ ] **Step 1: Generate .inc + charmap**
+- [x] **Step 1: Generate .inc + charmap**
 
 Per entri tabel tulis satu `.inc`: kepala berkas berisi provenance + hex chunk non-`STR `, lalu satu blok label+`.string` per string. `charmap.txt` digenerate dari kedua glyph_index; baris escape bernama hanya untuk byte yang Task 0 Step 4 buktikan dari renderer.
 
-- [ ] **Step 2: Buktikan round-trip seluruh bank**
+- [x] **Step 2: Buktikan round-trip seluruh bank**
 
 Run: `python3 tools/assets/script_str.py verify --bank assets/text/scripts --charmap assets/text/charmap.txt --rom baserom.gba > /tmp/t2.log 2>&1; echo exit:$?`
 Expected: exit 0 — encode(concat semua script + gap) byte-sama dengan slice ROM dari script pertama sampai script terakhir.
-- [ ] **Step 3: Commit source** — "dialog: source kanonik bank script sebagai .inc + charmap, round-trip penuh". Build belum berubah; jangan klaim compare di task ini.
+- [x] **Step 3: Commit source** — "dialog: source kanonik bank script sebagai .inc + charmap, round-trip penuh". Build belum berubah; jangan klaim compare di task ini.
 
 ### Task 3: Registrasi manifest + schema + rules (build belum berubah)
 
 **Files:** Modify `tools/assets/manifest_schema.json` (enum `kind` += `script_bank`), `tools/assets/asset_manifest.py` (`ENCODERS["script_bank"]="script_str.py"`, tambah `TEXT_DIR` ke `ASSET_DIRS`); bila `asset_verify.py` generiknya belum menelan encoder baru, sesuaikan di sana. Generate `gfx_rules.mk` + `assets/manifest.json`.
 
-- [ ] **Step 1: Baseline tes** — `make test-tools > /tmp/t3.log 2>&1; echo exit:$?` hijau sebelum perubahan.
-- [ ] **Step 2: Perubahan minimal + regenerate** — `python3 tools/assets/gfx_rules.py && python3 tools/assets/asset_manifest.py > /tmp/t3.log 2>&1; echo exit:$?`. Expected: manifest memuat entri `text/script_bank` `rom-exact`. Penolakan (aturan id/semantics) diperbaiki di metadata — status tidak diturunkan paksa.
-- [ ] **Step 3: Gate aset + dokumen** — `make assets-check` 0 dan `check_docs.py` 0. `make compare` tidak dijalankan ulang di task ini (tidak ada byte build berubah) — nyatakan itu di laporan, jangan klaim hijau yang tidak dijalankan.
-- [ ] **Step 4: Commit** — manifest/schema/rules, pesan menyebut build belum berubah.
+- [x] **Step 1: Baseline tes** — `make test-tools > /tmp/t3.log 2>&1; echo exit:$?` hijau sebelum perubahan.
+- [x] **Step 2: Perubahan minimal + regenerate** — `python3 tools/assets/gfx_rules.py && python3 tools/assets/asset_manifest.py > /tmp/t3.log 2>&1; echo exit:$?`. Expected: manifest memuat entri `text/script_bank` `rom-exact`. Penolakan (aturan id/semantics) diperbaiki di metadata — status tidak diturunkan paksa.
+- [x] **Step 3: Gate aset + dokumen** — `make assets-check` 0 dan `check_docs.py` 0. `make compare` tidak dijalankan ulang di task ini (tidak ada byte build berubah) — nyatakan itu di laporan, jangan klaim hijau yang tidak dijalankan.
+- [x] **Step 4: Commit** — manifest/schema/rules, pesan menyebut build belum berubah.
 
 ### Task 4: Pilot satu script di dalam build (bukti ujung-ke-ujung)
 
@@ -142,33 +144,33 @@ Expected: exit 0 — encode(concat semua script + gap) byte-sama dengan slice RO
 
 **Files:** Modify `asm/data/data_0813B288.s` (hanya blok `.LDATA_BEG`); Read `Makefile:211`, `fomt.lds:202`
 
-- [ ] **Step 1: Bin pilot** — `script_str.py encode` satu script; sha256(OFF) == sha256 slice ROM script itu.
-- [ ] **Step 2: Pecah blob tepat di titik pilot** — `.incbin` tanpa nama menjadi `[pra-pilot][incbin build/assets pilot][pasca-pilot]`; ukuran persis dari inventory; urutan & total sama.
-- [ ] **Step 3: Gerbang wajib** — `make compare > /tmp/cmp4.log 2>&1; echo exit:$?; tail -2 /tmp/cmp4.log`. Expected: exit 0 `fomt.gba: OK`. Merah = diagnosis per `docs/ops/VERIFIKASI.md`, berhenti.
-- [ ] **Step 4: Commit pilot** — asm (+ metadata pilot bila ada), pesan menyebut bukti compare.
+- [x] **Step 1: Bin pilot** — `script_str.py encode` satu script; sha256(OFF) == sha256 slice ROM script itu.
+- [x] **Step 2: Pecah blob tepat di titik pilot** — `.incbin` tanpa nama menjadi `[pra-pilot][incbin build/assets pilot][pasca-pilot]`; ukuran persis dari inventory; urutan & total sama.
+- [x] **Step 3: Gerbang wajib** — `make compare > /tmp/cmp4.log 2>&1; echo exit:$?; tail -2 /tmp/cmp4.log`. Expected: exit 0 `fomt.gba: OK`. Merah = diagnosis per `docs/ops/VERIFIKASI.md`, berhenti.
+- [x] **Step 4: Commit pilot** — asm (+ metadata pilot bila ada), pesan menyebut bukti compare.
 
 ### Task 5: Alihkan seluruh bank script
 
 **Files:** Modify `asm/data/data_0813B288.s` (pilot disatukan jadi satu `.incbin "build/assets/gUnk_0813B288_scripts.bin"`; gap pra/pasca tetap `.incbin baserom` — itu bukan dialog, jangan dipaksa).
 
-- [ ] **Step 1:** Edit asm + `gfx_rules.py` + `asset_manifest.py` ulang. Tidak ada `.incbin "baserom.gba"` tersisa di dalam rentang bank script.
-- [ ] **Step 2: Gerbang berurutan** — `make assets-check > /tmp/t5.log 2>&1; echo exit:$? && make compare > /tmp/cmp5.log 2>&1; echo exit:$?; tail -2 /tmp/cmp5.log`. Expected keduanya 0 / `fomt.gba: OK`.
-- [ ] **Step 3: Uji edit nyata (profil match)** — ubah satu `.string` di `.inc` pilot menjadi teks lain sepanjang byte sama; regenerate; `make compare` tetap hijau secara framing (SHA1 berubah karena isi memang berubah — buktikan dengan `cmp` dua build bahwa hanya byte string itu yang berbeda). Kembalikan string asal; `make compare` hijau lagi dengan SHA1 = `fomt.sha1`. Jangan tinggalkan string uji.
-- [ ] **Step 4: Commit** — asm + `assets/text/` + `gfx_rules.mk` + manifest; pesan menyebut bukti HIJAU sesi itu.
+- [x] **Step 1:** Edit asm + `gfx_rules.py` + `asset_manifest.py` ulang. Tidak ada `.incbin "baserom.gba"` tersisa di dalam rentang bank script.
+- [x] **Step 2: Gerbang berurutan** — `make assets-check > /tmp/t5.log 2>&1; echo exit:$? && make compare > /tmp/cmp5.log 2>&1; echo exit:$?; tail -2 /tmp/cmp5.log`. Expected keduanya 0 / `fomt.gba: OK`.
+- [x] **Step 3: Uji edit nyata (profil match)** — ubah satu `.string` di `.inc` pilot menjadi teks lain sepanjang byte sama; regenerate; `make compare` tetap hijau secara framing (SHA1 berubah karena isi memang berubah — buktikan dengan `cmp` dua build bahwa hanya byte string itu yang berbeda). Kembalikan string asal; `make compare` hijau lagi dengan SHA1 = `fomt.sha1`. Jangan tinggalkan string uji.
+- [x] **Step 4: Commit** — asm + `assets/text/` + `gfx_rules.mk` + manifest; pesan menyebut bukti HIJAU sesi itu.
 
 ### Task 6: Tes regresi + gate penuh
 
 **Files:** Modify `tools/tests/test_script_str.py` (kasus bank penuh: encode bank dari `.inc` repo == slice ROM, pola `test_raw_assets.py`)
 
-- [ ] **Step 1:** `make test-tools > /tmp/t6.log 2>&1; echo exit:$?; tail -3 /tmp/t6.log` → 0. Lalu `make gate > /tmp/gate.log 2>&1; echo exit:$?` (`gate` = check_docs + compare + assets-check + test-tools) → semua 0.
-- [ ] **Step 2: Commit** regresi + katalog tool.
+- [x] **Step 1:** `make test-tools > /tmp/t6.log 2>&1; echo exit:$?; tail -3 /tmp/t6.log` → 0. Lalu `make gate > /tmp/gate.log 2>&1; echo exit:$?` (`gate` = check_docs + compare + assets-check + test-tools) → semua 0.
+- [x] **Step 2: Commit** regresi + katalog tool.
 
 ### Task 7: Dokumentasi + tutup sesi
 
 **Files:** Modify `docs/decomp/ARSITEKTUR-ASET.md` (status porsi dialog kini source `.inc` + charmap; tanpa angka populasi — tulis perintah pengambilnya, AGENTS.md R8), `docs/decomp/DIALOG-INVENTARIS.md` (regenerate); Create `docs/SESI-<tanggal>.md`
 
-- [ ] **Step 1: Panduan edit** di `ARSITEKTUR-ASET.md`: (1) ubah teks di `assets/text/scripts/*.inc` — jaga panjang byte, escape kontrol apa adanya; (2) `script_str.py verify --bank ... --rom baserom.gba`; (3) `make compare`. Batasan eksplisit: teks lebih panjang tidak didukung profil `match` (butuh profil `mod`: script direlokasi per-script, lihat Task 9–11).
-- [ ] **Step 2: Tutup sesi** per `docs/ops/VERIFIKASI.md`: `make compare`, `audit_consistency.py`, `check_docs.py` ketiganya exit 0 (output ke `/tmp`, ringkasan saja di chat). `fomt verify` tidak dijalankan kecuali diminta user. Tulis `docs/SESI-<tanggal>.md`; commit hanya berkas milik pekerjaan ini + push (AGENTS.md R3/R6).
+- [x] **Step 1: Panduan edit** di `ARSITEKTUR-ASET.md`: (1) ubah teks di `assets/text/scripts/*.inc` — jaga panjang byte, escape kontrol apa adanya; (2) `script_str.py verify --bank ... --rom baserom.gba`; (3) `make compare`. Batasan eksplisit: teks lebih panjang tidak didukung profil `match` (butuh profil `mod`: script direlokasi per-script, lihat Task 9–11).
+- [x] **Step 2: Tutup sesi** per `docs/ops/VERIFIKASI.md`: `make compare`, `audit_consistency.py`, `check_docs.py` ketiganya exit 0 (output ke `/tmp`, ringkasan saja di chat). `fomt verify` tidak dijalankan kecuali diminta user. Tulis `docs/SESI-<tanggal>.md`; commit hanya berkas milik pekerjaan ini + push (AGENTS.md R3/R6).
 
 ### Task 8 (Fase 2, opsional): tabel pointer ter-generate
 
@@ -187,10 +189,10 @@ Hanya bila Task 0 Step 3 kosong (tidak ada pointer lain ke region). Ganti `.incb
 
 ## Verifikasi akhir
 
-- [ ] `grep -c 'incbin "baserom'` di `data_0813B288.s` turun tepat sebesar porsi bank script (gap pra/pasca tetap terhitung — bandingkan dengan inventory, bukan nol).
-- [ ] `make gate` hijau penuh.
-- [ ] Satu edit teks nyata (panjang sama) terbukti byte-lokal via `cmp` dua build, lalu dikembalikan.
-- [ ] `docs/SESI-<tanggal>.md` berisi output tool sesi itu, bukan klaim tanpa bukti.
+- [x] `grep -c 'incbin "baserom'` di `data_0813B288.s` turun tepat sebesar porsi bank script (gap pra/pasca tetap terhitung — bandingkan dengan inventory, bukan nol).
+- [x] `make gate` hijau penuh.
+- [x] Satu edit teks nyata (panjang sama) terbukti byte-lokal via `cmp` dua build, lalu dikembalikan.
+- [x] `docs/SESI-<tanggal>.md` berisi output tool sesi itu, bukan klaim tanpa bukti.
 ## Jalur mod: relokasi per-script + perluas ROM (Task 9-11)
 
 Dua profil build (ARSITEKTUR-ASET.md §1.5): profil match (Task 0-7) membuktikan codec byte-exact; profil mod memakai codec yang sama untuk terjemahan bebas panjang. Encoder menolak teks lebih panjang HANYA di profil match.
