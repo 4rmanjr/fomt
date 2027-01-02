@@ -137,6 +137,7 @@ Overlay pool ID: **3303** · tersisa: **0**
 - [x] Batch awal: `script_0001`, `script_0005`–`script_0010`
 - [x] Batch berikutnya — tidak ada sisa; lihat blok STATUS di atas (overlay script + pool lengkap)
 - [x] Terjemahan massal 1.108 script sisa (mesin, Google Translate; placeholder/escape dilindungi, hasil)
-- [x] QA mekanis + review gaya seluruh script (QC batch 1-117, `make translation-qa` 0 bendera, galeri dialog); uji in-game hanya untuk adegan yang dicurigai (lihat bagian Menguji dialog tanpa menamatkan game)
+- [x] QA mekanis + review gaya seluruh script (QC batch 1-117, `make translation-qa` 0 bendera, galeri dialog)
+- [ ] QA in-game penuh semua adegan — belum dikerjakan; uji di mGBA dibatasi pada adegan yang dicurigai (lihat bagian Menguji dialog tanpa menamatkan game: font dialog monospace dan cek lebar statis sudah lolos)
 - [x] Overlay ID untuk text pool T1/T2/T3 (`pool_080f9eb8`, `pool_080f0348`, `pool_new_game`)
 - [x] Wiring `PROFILE=mod LANG=id` untuk text pool
