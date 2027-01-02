@@ -6,10 +6,14 @@
 
 BUILD_NAME := fomt
 PROFILE ?= match
-ifeq ($(origin LANG),command line)
-  TEXT_LANG := $(LANG)
+# Bahasa hanya berlaku untuk profil mod; profil match selalu EN supaya
+# gerbang sha1 tidak bisa berubah karena LANG dari command line.
+TEXT_LANG := en
+ifeq ($(PROFILE),mod)
+  ifeq ($(origin LANG),command line)
+    TEXT_LANG := $(LANG)
+  endif
 endif
-TEXT_LANG ?= en
 
 INCLUDE_DIRS := \
   tools/agbcc/include \
@@ -20,6 +24,9 @@ SRC_DIR = src
 ASM_DIR = asm
 DATA_ASM_DIR = asm/data
 BUILD_DIR = build
+# Aset non-teks berbyte sama untuk semua profil; `asm/data/*.s` merujuk
+# `build/assets/...` sehingga semua profil berbagi folder ini.
+SHARED_ASSET_DIR := build
 ifeq ($(PROFILE),mod)
   BUILD_NAME := fomt-mod
   BUILD_DIR := build-mod
@@ -111,6 +118,12 @@ $(shell mkdir -p $(SUBDIRS))
 # Hanya aset `rom-exact` punya aturan, jadi `.incbin` tidak pernah menunjuk
 # byte yang belum lolos gate hash.
 include gfx_rules.mk
+
+# Stamp bahasa: isinya baru disentuh saat TEXT_LANG berubah, sehingga semua bin
+# yang isinya bergantung bahasa (script + text pool) dan asm mod dibangun ulang
+# saat LANG berganti; build dengan bahasa sama tidak mengulang encode.
+LANG_STAMP := $(BUILD_DIR)/.lang
+$(SCRIPT_BINS) $(TEXT_POOL_BINS): $(LANG_STAMP)
 
 .DEFAULT_GOAL := compare
 
@@ -253,14 +266,9 @@ $(BUILD_DIR)/asm/data/data_080F9EB8.o: $(TEXT_POOL_BINS)
 ifeq ($(PROFILE),mod)
 MOD_ASM_FILES := assets/text/asm/mod_bank.inc assets/text/asm/mod_table.inc assets/text/asm/mod_reloc.inc \
   assets/text/asm/mod_pool_080f0348.inc assets/text/asm/mod_pool_080f9eb8.inc assets/text/asm/mod_pool_new_game.inc
-.PHONY: FORCE
-FORCE:
-$(BUILD_DIR)/.mod-lang: FORCE
-	@mkdir -p $(BUILD_DIR)
-	@printf '%s\n' '$(TEXT_LANG)' > $@.tmp
-	@cmp -s $@.tmp $@ || cp $@.tmp $@
-	@rm -f $@.tmp
-$(MOD_ASM_FILES): $(BUILD_DIR)/.mod-lang tools/assets/script_str.py assets/text/charmap.txt $(wildcard assets/text/scripts/script_*.inc) $(wildcard assets/text/*/scripts/script_*.inc)
+# Target bergrup (GNU make >= 4.3): resep gen-mod-asm menulis keenam berkas
+# sekaligus, jadi tidak boleh berjalan ganda/bersamaan saat `make -j`.
+$(MOD_ASM_FILES) &: $(LANG_STAMP) tools/assets/script_str.py assets/text/charmap.txt $(wildcard assets/text/scripts/script_*.inc) $(wildcard assets/text/*/scripts/script_*.inc) $(wildcard assets/text/pool_*.meta.json)
 	@python3 tools/assets/script_str.py gen-mod-asm --rom baserom.gba --outdir assets/text/asm --build-dir $(BUILD_DIR) --lang $(TEXT_LANG)
 $(BUILD_DIR)/asm/data/data_0813B288.o: assets/text/asm/mod_bank.inc
 $(BUILD_DIR)/asm/data/data_080F1A80.o: assets/text/asm/mod_table.inc
@@ -276,6 +284,14 @@ $(BUILD_DIR)/src/m4a.o: CC1 := $(OLD_CC1)
 # pendamping ini dikompilasi dgn CC1 lama, sama seperti preseden src/m4a.o.
 $(BUILD_DIR)/src/pop_r2.o: CC1 := $(OLD_CC1)
 
+.PHONY: FORCE
+FORCE:
+$(LANG_STAMP): FORCE
+	@mkdir -p $(dir $@)
+	@printf '%s\n' '$(TEXT_LANG)' > $@.tmp
+	@cmp -s $@.tmp $@ || cp $@.tmp $@
+	@rm -f $@.tmp
+
 clean:
 	@echo "RM $(ROM) $(ELF) $(MAP) $(BUILD_DIR)"
 	@rm -f $(ROM) $(ELF) $(MAP) 
@@ -284,6 +300,8 @@ clean:
 .PHONY: clean
 
 ifneq (clean,$(MAKECMDGOALS))
+ifneq ($(FOMT_NO_DEPS),1)
 -include $(ALL_DEPS)
 .PRECIOUS: $(BUILD_DIR)/%.d
+endif
 endif

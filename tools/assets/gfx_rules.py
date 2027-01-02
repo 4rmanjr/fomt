@@ -8,8 +8,10 @@ cukup letakkan PNG/palet + JSON, jalankan tool ini.
 
 Yang dihasilkan:
 
-- variabel `ASSET_BINS` berisi `build/assets/<symbol>.bin` untuk setiap aset
-  berstatus `rom-exact`;
+- variabel `ASSET_BINS` berisi `$(SHARED_ASSET_DIR)/assets/<symbol>.bin`
+  untuk aset `rom-exact` non-teks (byte sama untuk semua profil);
+- aset teks (`script_bank`, `text_pool`) memakai `$(BUILD_DIR)/assets` karena
+  isinya bergantung profil/bahasa;
 - satu aturan per aset: target bergantung pada JSON, PNG, palet (bila ada), dan
   berkas encoder, lalu memanggil `encoder encode --json ... --out ...`.
 
@@ -145,8 +147,8 @@ def render(rows):
             script_targets.extend(targets)
         if row.get("kind") == TEXT_POOL_ASM:
             pool_targets.append(f"$(BUILD_DIR)/assets/{row['symbol']}.bin")
-    bins = [f"$(BUILD_DIR)/assets/{row['symbol']}.bin" for row in rows
-            if row.get("kind") not in (SCRIPT_BANK_ASM,)]
+    bins = [f"$(SHARED_ASSET_DIR)/assets/{row['symbol']}.bin" for row in rows
+            if row.get("kind") not in (SCRIPT_BANK_ASM, TEXT_POOL_ASM)]
     out.append(" \\\n".join(f"  {b}" for b in bins))
     out.append("")
     if script_targets:
@@ -162,10 +164,12 @@ def render(rows):
             _targets, lines = script_bank_rows(row["_meta"])
             out.extend(lines)
             continue
-        target = f"$(BUILD_DIR)/assets/{row['symbol']}.bin"
+        is_pool = row.get("kind") == TEXT_POOL_ASM
+        asset_dir = "$(BUILD_DIR)" if is_pool else "$(SHARED_ASSET_DIR)"
+        target = f"{asset_dir}/assets/{row['symbol']}.bin"
         out.append(f"{target}: \\")
         deps = [f"    {dep}" for dep in row["deps"]]
-        if row.get("kind") == TEXT_POOL_ASM:
+        if is_pool:
             pool_name = Path((row["_meta"].get("source") or {}).get("file", "")).name
             if pool_name:
                 deps.append(f"    $(wildcard assets/text/*/{pool_name})")

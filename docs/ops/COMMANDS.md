@@ -85,7 +85,15 @@ make assets-check   # gate: aturan + manifest tidak basi, hash cocok slice ROM
 make clean-assets   # hapus build/assets (ROM/ELF tidak disentuh)
 make test-tools     # regresi tools/ (encoder, manifest, inventory, CLI)
 make gate           # check_docs + compare + assets-check + test-tools
+make PROFILE=mod LANG=id  # ROM mod + overlay ID di build-mod/ (mandiri, tanpa build match)
 ```
+
+`PROFILE=mod` memakai `build-mod/` untuk bin teks (`script_*.bin`, `gTextPool*.bin`)
+dan asm mod; aset non-teks berbyte sama berbagi `build/assets` (`SHARED_ASSET_DIR`).
+`LANG` hanya berlaku untuk `PROFILE=mod` (profil match selalu EN). Stamp
+`$(BUILD_DIR)/.lang` berubah saat `LANG` berganti sehingga semua bin bahasa dan
+`gen-mod-asm` dibangun ulang; resep `gen-mod-asm` adalah target bergrup (`&:`)
+sehingga aman untuk `make -j`.
 
 Alur lengkap sprite + tabel padanan pret/pokeemerald-expansion ada di
 `docs/decomp/ARSITEKTUR-ASET.md` §18. Aturan kerjanya: `.incbin` hanya boleh

@@ -242,6 +242,91 @@ class OverlayBahasa(unittest.TestCase):
         en_path = script_str.script_source_path(9999, "id")
         self.assertIn("assets/text/scripts", en_path.as_posix())
 
+    def test_encode_id_dan_en_berbeda_dan_deterministik(self):
+        """Bin per-script mengikuti overlay bahasa; balik ke en mengembalikan byte en."""
+        if not (REPO / "assets" / "text" / "id" / "scripts" / "script_0001.inc").exists():
+            self.skipTest("overlay id belum ada")
+        charmap = script_str.load_charmap(REPO / "assets" / "text" / "charmap.txt")
+        def enc(lang):
+            return script_str.encode_script(
+                script_str.script_source_path(1, lang).read_text(), charmap)
+        en1 = enc("en")
+        id1 = enc("id")
+        self.assertNotEqual(en1, id1)
+        self.assertEqual(enc("en"), en1)
+        self.assertEqual(enc("id"), id1)
+
+
+class ModOverlayBahasa(unittest.TestCase):
+    """gen_mod_asm: overlay bahasa + relokasi (beda panjang) + in-place."""
+
+    @classmethod
+    def setUpClass(cls):
+        import shutil, tempfile
+        if not ROM:
+            raise unittest.SkipTest("baserom.gba tidak ada")
+        cls._tmp = tempfile.TemporaryDirectory()
+        cls.root = Path(cls._tmp.name)
+        src = cls.root / "assets" / "text" / "scripts"
+        shutil.copytree(REPO / "assets" / "text" / "scripts", src)
+        overlay = cls.root / "assets" / "text" / "id" / "scripts"
+        overlay.mkdir(parents=True)
+        s2 = (src / "script_0002.inc").read_text()
+        assert "The sickness is gone!" in s2
+        (overlay / "script_0002.inc").write_text(
+            s2.replace("The sickness is gone!",
+                       "The sickness has completely gone!"))
+        s3 = (src / "script_0003.inc").read_text()
+        assert "Nothing happened." in s3
+        (overlay / "script_0003.inc").write_text(
+            s3.replace("Nothing happened.", "Nothing occurred."))
+        cls.charmap = script_str.load_charmap(
+            REPO / "assets" / "text" / "charmap.txt")
+
+    @classmethod
+    def tearDownClass(cls):
+        cls._tmp.cleanup()
+
+    def _gen(self, lang):
+        old_repo = script_str.REPO
+        script_str.REPO = self.root
+        try:
+            out = self.root / "asm" / (lang or "en")
+            changed = script_str.gen_mod_asm(
+                ROM, self.charmap, out, "build-mod", lang)
+        finally:
+            script_str.REPO = old_repo
+        return changed, out
+
+    def test_overlay_relokasi_dan_inplace(self):
+        changed, out = self._gen("id")
+        self.assertEqual(sorted(changed), [(2, "reloc"), (3, "in-place")])
+        table = (out / "mod_table.inc").read_text()
+        reloc = (out / "mod_reloc.inc").read_text()
+        bank = (out / "mod_bank.inc").read_text()
+        self.assertIn(".word gScriptReloc0002", table)
+        self.assertNotIn(".word gScriptReloc0003", table)
+        self.assertIn(".word gScript0003", table)
+        self.assertIn('build-mod/assets/script_0002.bin', reloc)
+        self.assertNotIn('script_0003.bin', reloc)
+        self.assertIn('build-mod/assets/script_0003.bin', bank)
+        self.assertIn('.incbin "baserom.gba", 0x2AC154, 0x54', bank)
+
+    def test_en_mengabaikan_overlay_id(self):
+        changed, out = self._gen("en")
+        self.assertEqual(changed, [])
+        table = (out / "mod_table.inc").read_text()
+        self.assertIn(".word gScript0002", table)
+        self.assertIn(".word gScript0003", table)
+        reloc = (out / "mod_reloc.inc").read_text()
+        self.assertNotIn("gScriptReloc", reloc)
+
+    def test_fallback_script_tanpa_overlay(self):
+        _changed, out = self._gen("id")
+        table = (out / "mod_table.inc").read_text()
+        self.assertIn(".word gScript0001", table)
+        self.assertNotIn("gScriptReloc0001", table)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -51,10 +51,25 @@ def string_addresses(blobs, charmap):
     return out
 
 
-def relocation_map(charmap):
+def validate_lang(lang):
+    """Pastikan overlay pool untuk `lang` ada; tolak bahasa tak didukung."""
+    if lang == "en":
+        return
+    if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", lang or ""):
+        raise SystemExit(f"pool_reloc: kode bahasa tidak valid: {lang!r}")
+    overlay_dir = REPO / "assets" / "text" / lang
+    if not overlay_dir.is_dir() or not any(overlay_dir.glob("pool_*.inc")):
+        raise SystemExit(
+            f"pool_reloc: bahasa {lang!r} tidak didukung "
+            f"(overlay pool tidak ada di {overlay_dir})")
+
+
+def relocation_map(charmap, lang="id"):
     mapping = {}
+    if lang == "en":
+        return mapping
     for en in sorted((REPO / "assets" / "text").glob("pool_*.inc")):
-        idp = REPO / "assets" / "text" / "id" / en.name
+        idp = REPO / "assets" / "text" / lang / en.name
         if not idp.exists():
             continue
         old = string_addresses(read_blobs(en), charmap)
@@ -67,16 +82,17 @@ def relocation_map(charmap):
     return mapping
 
 
-def main():
+def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--rom", required=True)
     ap.add_argument("--lang", default="en")
-    args = ap.parse_args()
+    args = ap.parse_args(argv)
     if args.lang == "en":
         print("pool_reloc: lang en, tidak ada relokasi")
         return 0
+    validate_lang(args.lang)
     charmap = script_str.load_charmap(REPO / "assets" / "text" / "charmap.txt")
-    mapping = relocation_map(charmap)
+    mapping = relocation_map(charmap, args.lang)
     path = Path(args.rom)
     data = bytearray(path.read_bytes())
     changes = 0
@@ -87,7 +103,8 @@ def main():
             struct.pack_into("<I", data, off, new)
             changes += 1
     path.write_bytes(data)
-    print(f"pool_reloc: {changes} pointer di-relokasi ({len(mapping)} string bergeser)")
+    print(f"pool_reloc: {changes} pointer di-relokasi "
+          f"({len(mapping)} string bergeser, lang={args.lang})")
     return 0
 
 

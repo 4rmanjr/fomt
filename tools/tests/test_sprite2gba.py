@@ -490,15 +490,18 @@ class GfxRules(unittest.TestCase):
                 self.assertIn("SCRIPT_BINS :=", text)
                 self.assertIn("$(BUILD_DIR)/assets/script_0001.bin", text)
                 self.assertIn("$(BUILD_DIR)/assets/script_1328.bin:", text)
-            else:
+            elif row.get("kind") == "text_pool":
                 self.assertIn(f"$(BUILD_DIR)/assets/{row['symbol']}.bin:", text)
+                self.assertIn(row["json"], text)
+            else:
+                self.assertIn(f"$(SHARED_ASSET_DIR)/assets/{row['symbol']}.bin:", text)
                 self.assertIn(row["json"], text)
 
     def test_recipe_not_joined_to_prerequisites(self):
         text = (REPO / "gfx_rules.mk").read_text()
         # prasyarat terakhir tidak boleh berakhir `\` (recipe ikut tersambung)
         for block in text.split("\n\n"):
-            if not block.startswith("$(BUILD_DIR)"):
+            if not block.startswith(("$(BUILD_DIR)", "$(SHARED_ASSET_DIR)")):
                 continue
             deps = block.split("\t@echo")[0].rstrip().splitlines()
             self.assertFalse(deps[-1].endswith("\\"), deps[-1])
